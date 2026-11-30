@@ -1,6 +1,30 @@
 {
   "subjects": [
     {
+      "subject": "dinh-duong",
+      "subject_label": "Dinh Dưỡng",
+      "exams": [
+        {
+          "exam_id": "Y21-70",
+          "cohort": "Y21",
+          "title": "Y21-70",
+          "default_time_sec": 3600,
+          "question_count": 47,
+          "group_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 3,
+            "4": 26,
+            "5": 8,
+            "6": 0,
+            "7": 10,
+            "8": 0
+          },
+          "conflict_count": 0
+        }
+      ]
+    },
+    {
       "subject": "noi-tiet",
       "subject_label": "Nội Tiết",
       "exams": [
