@@ -563,7 +563,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 Tiếp cận đau bụng vùng 1/4 dưới phải (hố chậu phải) nhằm trả lời 3 câu hỏi mục tiêu chính: bệnh nhân có đau bụng ngoại khoa không, nguyên nhân đau bụng là gì, và đã xuất hiện biến chứng hay chưa.
 
-### 1. Khai thác bệnh sử có hệ thống (bám sát Giáo trình & PDF)
+### Khai thác bệnh sử có hệ thống (bám sát Giáo trình & PDF)
  * Thời gian và kiểu khởi phát:
    * Thời gian đau: Đau dưới 7 ngày, không chấn thương, tiến triển nhanh đến mức nhiều là đau bụng cấp; hỏi thêm tiền sử từng có cơn đau tương tự trước đây chưa và đã điều trị/uống thuốc gì, đáp ứng ra sao.
    * Đau tăng từ từ trong nhiều giờ: Gợi ý viêm ruột thừa cấp, viêm túi thừa đại tràng.
@@ -580,7 +580,7 @@ Tiếp cận đau bụng vùng 1/4 dưới phải (hố chậu phải) nhằm tr
    * Yếu tố tăng – giảm và rối loạn tiêu hóa: Đau tăng khi xoay trở, ho, cử động (gợi ý viêm phúc mạc). Thay đổi thói quen đi cầu (tiêu chảy, táo bón xen kẽ) gợi ý ung thư đại tràng phải dạng chồi sùi; đi cầu phân đen gặp ở 6–17% bệnh nhân ung thư đại tràng; bí trung đại tiện kèm nôn, trướng bụng gợi ý tắc ruột cơ học.
    * Triệu chứng tiết niệu – sinh dục: Tiểu lắt nhắt, tiểu gắt (do kích thích bàng quang) hay mót rặn (do kích thích trực tràng) gặp trong viêm ruột thừa thể tiểu khung. Đau hông lưng lan xuống bẹn – hố chậu kèm tiểu máu gợi ý sỏi thận/niệu quản. Ở nữ trong độ tuổi sinh sản, cần khai thác chu kỳ kinh nguyệt vì trễ kinh kèm đau hố chậu là dấu hiệu báo động thai ngoài tử cung.
  * Tiền căn liên quan: Khai thác tiền sử phẫu thuật ổ bụng cũ (tắc ruột do dính) hoặc khối phồng vùng bẹn – đùi xuất hiện khi đi đứng, làm nặng (thoát vị bẹn/đùi nghẹt).
-### 2. Thăm khám thực thể (bám sát Giáo trình & PDF)
+### Thăm khám thực thể (bám sát Giáo trình & PDF)
  * Toàn trạng và sinh hiệu: Đánh giá hội chứng đáp ứng viêm toàn thân (sốt, mạch nhanh) hoặc dấu hiệu sốc, thiếu máu cấp (trong xuất huyết nội do vỡ thai ngoài tử cung, hoặc nhiễm khuẩn nặng/sốc nhiễm khuẩn do viêm phúc mạc).
  * Khám bụng theo trình tự Nhìn – Nghe – Gõ – Sờ:
    * Đau khi ấn ở vùng bụng 1/4 dưới phải: Ghi nhận các điểm đau McBurney, Lanz, Clado; bệnh nhân có thể dùng ngón tay chỉ đúng vị trí đau (dấu hiệu ngón tay chỉ) hoặc có vùng tăng cảm da ở tam giác Sherren (vùng tạo bởi ba đường thẳng nối rốn với gai chậu trước trên bên phải và thành bụng trước).
