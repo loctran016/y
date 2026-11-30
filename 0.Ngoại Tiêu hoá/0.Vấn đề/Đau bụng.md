@@ -1,4 +1,5 @@
-## Ba loại đau: tạng, thành, quy chiếu
+## Lý thuyết đại cương
+### Ba loại đau: tạng, thành, quy chiếu
 
 | Loại đau | Nguồn gốc | Đặc điểm | Ví dụ |
 |---|---|---|---|
@@ -10,7 +11,7 @@
 - **Đau tạng:** cảm giác đau âm ỉ, mơ hồ ở vùng đường giữa bụng, xuất phát trực tiếp từ việc kích thích thụ thể trên các cơ quan nội tạng.
 - **Đau quy chiếu:** cảm giác đau xuất hiện ở vùng da hoặc cơ nằm xa ổ bụng. Nguyên nhân là các đường dẫn truyền thần kinh hội tụ tại cùng một khoanh tủy sống.
 
-### So sánh đau tạng và đau quy chiếu
+#### So sánh đau tạng và đau quy chiếu
 
 | Tiêu chí | Đau tạng | Đau quy chiếu |
 |---|---|---|
@@ -19,7 +20,7 @@
 | **Tính chất cơn đau** | Đau âm ỉ, tức nặng (trong viêm, thiếu máu) hoặc đau quặn từng cơn (trong tắc nghẽn tạng rỗng). | Đau nhức nhối, ê ẩm hoặc đau buốt lan tỏa. |
 | **Triệu chứng kèm theo & khám** | Thường kèm phản xạ thần kinh thực vật: buồn nôn, nôn, vã mồ hôi, tái nhợt, bồn chồn (bệnh nhân hay lăn lộn tìm tư thế giảm đau). Ấn bụng chưa có điểm đau chói cố định hay đề kháng thành bụng. | Có thể tăng cảm giác da tại vùng quy chiếu. Ấn trực tiếp vào vùng da/cơ ở xa này không làm tăng cơn đau của tạng. |
 
-### Ví dụ trong ngoại khoa tiêu hóa
+#### Ví dụ trong ngoại khoa tiêu hóa
 - **Đau tạng trong viêm ruột thừa cấp giai đoạn sớm:** những giờ đầu, viêm mới khu trú ở niêm mạc ruột thừa. Xung động đau theo thần kinh giao cảm vào khoanh tủy ngực **T10**, nên bệnh nhân đau âm ỉ, mơ hồ ở quanh rốn hoặc trên rốn.
 - **Đau tạng trong tắc ruột cơ học đơn thuần:** nhu động tăng co bóp và ruột căng giãn trên chỗ tắc gây cơn đau quặn từng cơn. Vị trí là quanh rốn (tắc ruột non) hoặc dưới rốn (tắc đại tràng).
 - **Đau quy chiếu trong chấn thương lách (dấu hiệu Kehr):** khối máu tụ sát cơ hoành trái kích thích thần kinh hoành (rễ cổ **C3–C5**), gây đau quy chiếu lên vai trái. Vùng da này cũng do C3–C5 chi phối.
@@ -27,7 +28,7 @@
   - Cơn đau quặn mật do sỏi đường mật thường khởi phát ở dưới sườn phải hoặc thượng vị, rồi quy chiếu lên bả vai phải hoặc ra sau lưng.
   - Viêm tụy cấp hoặc mạn thường gây đau thượng vị lan xuyên ra sau lưng.
 
-### Ý nghĩa lâm sàng
+#### Ý nghĩa lâm sàng
 Phân biệt rõ các kiểu đau giúp đánh giá mức độ tiến triển của tổn thương. Nhiều cấp cứu bụng ngoại khoa (như viêm ruột thừa cấp) diễn tiến như sau:
 1. Khởi đầu bằng **đau tạng** mơ hồ ở giữa bụng, có thể kèm đau quy chiếu.
 2. Chuyển thành **đau thành** (đau thực thể) khi viêm lan ra kích thích phúc mạc thành.
@@ -35,7 +36,7 @@ Phân biệt rõ các kiểu đau giúp đánh giá mức độ tiến triển c
 
 ---
 
-## Phân chia vị trí đau theo phôi thai
+### Phân chia vị trí đau theo phôi thai
 
 | Phần phôi thai | Cấu trúc | Vùng đau |
 |---|---|---|
@@ -43,14 +44,14 @@ Phân biệt rõ các kiểu đau giúp đánh giá mức độ tiến triển c
 | **Ruột giữa (midgut)** | Ruột non, manh tràng, ruột thừa, đại tràng lên | **Quanh rốn** (T10) |
 | **Ruột sau (hindgut)** | Đại tràng ngang/xuống, trực tràng | **Hạ vị** (T11–L1) |
 
-### Vì sao đau tạng luôn quy chiếu về đường giữa bụng?
+#### Vì sao đau tạng luôn quy chiếu về đường giữa bụng?
 - Trong thời kỳ bào thai, ống ruột nguyên thủy **treo lơ lửng trên đường giữa** nhờ mạc treo lưng và mạc treo bụng.
 - Ống ruột nhận hệ thần kinh tự động phân bố **đối xứng hai bên**.
 - Các sợi hướng tâm từ nội tạng đưa tín hiệu về sừng sau tủy sống tại các khoanh tủy ngực – thắt lưng tương ứng. Não không định vị được trái hay phải, nên phóng chiếu cảm giác đau lên **vùng da đường giữa** của khoanh tủy đó.
 
 Ranh giới giữa các đoạn ruột phôi thai được xác định theo **động mạch cấp máu chính** (thân tạng, mạc treo tràng trên, mạc treo tràng dưới). Chính điều này quyết định vị trí khởi phát đau tạng.
 
-### A. Ruột trước — vùng thượng vị (T5–T9)
+#### A. Ruột trước — vùng thượng vị (T5–T9)
 
 - **Giới hạn giải phẫu** (cấp máu bởi động mạch thân tạng):
   - Thực quản bụng, dạ dày.
@@ -64,7 +65,7 @@ Ranh giới giữa các đoạn ruột phôi thai được xác định theo **�
     - Hẹp môn vị giai đoạn tăng trương lực gây đau quặn từng cơn vùng trên rốn sau ăn, giảm sau khi nôn.
     - Ngược lại, thủng ổ loét dạ dày – tá tràng kích thích phúc mạc thành tức thì: đau đột ngột, dữ dội như dao đâm ở thượng vị, nhanh chóng lan khắp bụng, kèm co cứng thành bụng ("bụng cứng như gỗ").
 
-### B. Ruột giữa — vùng quanh rốn (T10)
+#### B. Ruột giữa — vùng quanh rốn (T10)
 
 - **Giới hạn giải phẫu** (cấp máu bởi động mạch mạc treo tràng trên): từ đoạn D2 tá tràng dưới nhú tá lớn, toàn bộ ruột non (hỗng tràng, hồi tràng), manh tràng, ruột thừa, đại tràng lên và **2/3 phải đại tràng ngang**.
 - **Dẫn truyền thần kinh:** sợi hướng tâm giao cảm đi qua đám rối mạc treo tràng trên về T10 (tương ứng khoanh da vùng rốn).
@@ -72,7 +73,7 @@ Ranh giới giữa các đoạn ruột phôi thai được xác định theo **�
   - **Tắc ruột non cơ học:** nhu động tăng co bóp chống lại chỗ tắc, gây cơn đau quặn quanh rốn với chu kỳ ngắn (cách nhau **2–5 phút**). Ngoài cơn bệnh nhân dễ chịu hẳn. Nếu chuyển sang tắc ruột thắt nghẹt (xoắn ruột, thoát vị nghẹt), thiếu máu mạc treo và kích thích phúc mạc làm đau trở nên liên tục, dữ dội trên nền âm ỉ.
   - **Viêm ruột thừa giai đoạn sớm:** đau âm ỉ hoặc quặn nhẹ mơ hồ quanh rốn trong những giờ đầu, trước khi viêm lan ra thanh mạc.
 
-### C. Ruột sau — vùng hạ vị (T11–L1/L2 và S2–S4)
+#### C. Ruột sau — vùng hạ vị (T11–L1/L2 và S2–S4)
 
 - **Giới hạn giải phẫu** (cấp máu bởi động mạch mạc treo tràng dưới): **1/3 trái đại tràng ngang**, đại tràng xuống, đại tràng sigma, trực tràng và phần trên ống hậu môn.
   - Đại tràng ngang bị chia đôi về phôi thai: 2/3 phải thuộc ruột giữa, chỉ 1/3 trái thuộc ruột sau.
@@ -90,7 +91,7 @@ Ranh giới giữa các đoạn ruột phôi thai được xác định theo **�
     | **Cảm giác đau** | Hầu như không nhạy với đau cắt/đốt (trĩ nội đơn thuần không đau) | Cực kỳ nhạy đau |
     | **Hệ quả** | | Nứt hậu môn, trĩ ngoại huyết khối, áp xe quanh hậu môn gây đau nhói dữ dội |
 
-### Cơ chế "dấu hiệu di chuyển" trong viêm ruột thừa cấp
+#### Cơ chế "dấu hiệu di chuyển" trong viêm ruột thừa cấp
 
 **Giai đoạn 1 (0–6 giờ đầu): đau tạng tại T10**
 - Lòng ruột thừa bị tắc (sỏi phân, tăng sản mô bạch huyết...) làm áp lực trong lòng tăng lên **50–65 mmHg**. Hoặc niêm mạc ruột thừa bắt đầu viêm loét xuất tiết. Cả hai đều kích thích thụ thể căng giãn và hóa học ở thành ruột thừa.
@@ -118,13 +119,13 @@ Ranh giới giữa các đoạn ruột phôi thai được xác định theo **�
 
 - **Khoảng "giảm đau dối trá":** trong viêm phúc mạc hai thì hoặc thủng bít, khi ruột thừa vỡ làm áp lực căng giãn trong lòng tạng giảm đột ngột, đau tạng có thể dịu tạm thời vài giờ. Sau đó dịch mủ lan rộng gây viêm phúc mạc toàn thể và đề kháng thành bụng dữ dội.
 
-### Ứng dụng của bản đồ phôi thai
+#### Ứng dụng của bản đồ phôi thai
 - Cơn đau khởi phát ở **đường giữa** (thượng vị, quanh rốn, hạ vị) gợi ý tổn thương còn khu trú ở thành tạng của phân khu ruột tương ứng.
 - Khi đau **lệch tâm, khu trú cố định, kèm dấu hiệu kích thích phúc mạc**, tổn thương đã xuyên thành ra phúc mạc thành và thường cần can thiệp ngoại khoa kịp thời.
 
 ---
 
-## Quy luật tạng rỗng và tạng đặc
+### Quy luật tạng rỗng và tạng đặc
 
 | Tạng | Đặc điểm đau | Cơ chế |
 |---|---|---|
@@ -140,7 +141,7 @@ Theo tài liệu Bệnh học Ngoại khoa Tiêu hóa, sự khác biệt này b�
 
 *Ghi chú của tài liệu:* thận, niệu quản, tử cung (tiết niệu, sản phụ khoa) nằm ngoài phạm vi tài liệu ngoại khoa tiêu hóa này, chỉ được nhắc ở mục chẩn đoán phân biệt với viêm ruột thừa cấp.
 
-### Cơ chế đau quặn từng cơn của tạng rỗng
+#### Cơ chế đau quặn từng cơn của tạng rỗng
 
 Khi lòng tạng rỗng bị cản trở lưu thông, các sóng nhu động co thắt mạnh xuất hiện từng đợt. Chúng làm tăng áp lực đột ngột lên thành tạng và tạo cảm giác đau quặn theo nhịp co bóp.
 
@@ -163,7 +164,7 @@ Khi lòng tạng rỗng bị cản trở lưu thông, các sóng nhu động co 
   - Co cơ phân đoạn mạnh trên một đoạn đại tràng chậu hông tạo buồng kín, áp lực lòng ruột vượt **90 mmHg**, gây đau quặn ở 1/4 dưới trái (70% trường hợp viêm túi thừa).
   - Tương tự, ở co thắt tâm vị, cơ thắt thực quản dưới không mở, thức ăn ứ đọng gây đau ngực sau xương ức khi ăn, hết đau khi thực quản được làm trống.
 
-### Cơ chế đau liên tục của tạng đặc
+#### Cơ chế đau liên tục của tạng đặc
 
 Tạng đặc có nhu mô đặc, được bao bọc bởi **vỏ bao xơ giàu thụ thể cảm nhận sức căng**, không có lòng ống và cơ trơn co bóp theo chu kỳ.
 
@@ -178,7 +179,7 @@ Tạng đặc có nhu mô đặc, được bao bọc bởi **vỏ bao xơ giàu 
   - Bệnh nhân đau thượng vị hoặc 1/4 trên trái, lan xuyên ra sau lưng (giảm khi ngồi cúi gập người ra trước).
   - Khi hình thành khối viêm đầu tụy hoặc nang giả tụy, cơn đau trở nên liên tục, âm ỉ, dai dẳng nhiều tháng đến nhiều năm.
 
-### Ngoại lệ: khi nào tạng rỗng gây đau liên tục?
+#### Ngoại lệ: khi nào tạng rỗng gây đau liên tục?
 
 Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các tình huống sau, đau chuyển sang liên tục:
 
@@ -203,7 +204,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 ---
 
-## Phân loại nguyên nhân đau bụng
+### Phân loại nguyên nhân đau bụng
 
 ```
 ĐAU BỤNG
@@ -219,7 +220,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 └── Thành bụng: cơ, cân, thần kinh
 ```
 
-## Phân loại theo cơ chế bệnh sinh
+### Phân loại theo cơ chế bệnh sinh
 
 | Cơ chế | Ví dụ | Đặc điểm đau |
 |---|---|---|
@@ -230,8 +231,6 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 | **Xuất huyết** | Vỡ gan/lách, vỡ thai ngoài TC | Đau + sốc + thiếu máu |
 
 ---
-
-# PHẦN 2. LÂM SÀNG: HỎI VÀ KHÁM
 
 ## Hỏi bệnh sử: khung 7 ô
 
@@ -289,7 +288,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 ## Khám lâm sàng
 
-### a) Khám toàn thân
+### Khám toàn thân
 - **Sinh hiệu:** mạch, HA, nhiệt độ, nhịp thở, SpO₂ → tầm soát **SIRS/sốc**.
 - Tri giác; da niêm (vàng, nhợt, xuất huyết); hạch; phù.
 
@@ -301,7 +300,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 **SIRS + ổ nhiễm trùng = sepsis.**
 
-### b) Khám bụng: trình tự "Nhìn – Nghe – Gõ – Sờ"
+### Khám bụng: trình tự "Nhìn – Nghe – Gõ – Sờ"
 
 | Bước | Nội dung | Dấu hiệu đặc hiệu |
 |---|---|---|
@@ -312,7 +311,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 🔍 **Phải "Nghe trước Sờ":** sờ trước sẽ làm thay đổi nhu động ruột, làm mất dấu hiệu tắc ruột sớm.
 
-### c) Khám đặc hiệu theo vùng
+### Khám đặc hiệu theo vùng
 
 | Vùng | Dấu hiệu | Bệnh |
 |---|---|---|
@@ -330,7 +329,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 - **Obturator:** gấp háng phải 90° rồi xoay trong → đau (ruột thừa vùng chậu).
 - **Cullen:** bầm tím quanh rốn. **Turner:** bầm tím hông lưng. Cả hai gợi ý xuất huyết sau phúc mạc/viêm tụy xuất huyết.
 
-### d) Khám bắt buộc, không được quên
+### Khám bắt buộc, không được quên
 - **Thăm trực tràng/âm đạo** nếu nghi bệnh vùng chậu/phụ khoa.
 - **Khám phổi, tim** (loại trừ nguyên nhân ngoài ổ bụng).
 - **Khám mạch (mạch bẹn, chi)** nếu nghi thiếu máu mạch treo.
@@ -352,9 +351,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 ---
 
-# PHẦN 3. SUY LUẬN LÂM SÀNG: TỪ TRIỆU CHỨNG ĐẾN CHẨN ĐOÁN
-
-## Quy trình 5 bước
+## Biện luận lâm sàng
 
 ### Bước 1 — Xác định hội chứng
 
@@ -435,9 +432,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 ---
 
-# PHẦN 4. LIÊN HỆ: TỪ ĐAU BỤNG ĐẾN SỎI TÚI MẬT
-
-## Cơ chế sỏi túi mật gây đau
+### Cơ chế sỏi túi mật gây đau
 
 1. **Sỏi kẹt cổ/ống túi mật** → túi mật co bóp chống tắc → **đau tạng** ở thượng vị/HSP.
 2. **Túi mật căng** → kích thích phúc mạc thành → **đau thành**, khu trú HSP.
@@ -445,7 +440,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 🔍 **Cơ chế phân tử:** sỏi kẹt → tăng áp lực lòng túi mật → phù nề, thiếu máu thành túi mật → thủy phân lipid màng, giải phóng **prostaglandin/lysolecithin** → viêm → bội nhiễm vi khuẩn (*E. coli* 31–44%, *Klebsiella* 9–20%).
 
-## "Chìa khóa" nhận diện: cơn đau quặn mật và viêm túi mật cấp
+### "Chìa khóa" nhận diện: cơn đau quặn mật và viêm túi mật cấp
 
 | Đặc điểm | Cơn đau quặn mật | Viêm túi mật cấp |
 |---|---|---|
@@ -460,7 +455,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 > **Quy tắc vàng:** đau HSP sau ăn béo + kéo dài **> 6 giờ** + sốt → **chuyển từ cơn đau quặn mật sang viêm túi mật cấp**.
 
-## Áp dụng khung 7 ô vào sỏi túi mật
+### Áp dụng khung 7 ô vào sỏi túi mật
 
 | Ô | Câu hỏi | Gợi ý trong sỏi túi mật |
 |---|---|---|
@@ -472,7 +467,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 | **Kèm** | Sốt? Nôn? Vàng da? | Sốt (viêm túi mật); nôn; vàng da (Mirizzi/sỏi OMC) |
 | **Nền** | Tiền căn? | Nữ, sinh nhiều, béo phì, ≥ 40 tuổi; tán huyết; xơ gan |
 
-## Phân biệt sỏi túi mật với các nguyên nhân đau HSP khác
+### Phân biệt sỏi túi mật với các nguyên nhân đau HSP khác
 
 | Bệnh | Đặc điểm phân biệt |
 |---|---|
@@ -484,7 +479,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 | **NMCT thành dưới** | Đau thượng vị, ECG ST chênh, troponin tăng, lớn tuổi/THA/hút thuốc |
 | **Sỏi thận P** | Đau quặn hông lưng lan bẹn, tiểu máu, siêu âm thận |
 
-## Biến chứng sỏi túi mật: khi nào nghĩ đến?
+### Biến chứng sỏi túi mật: khi nào nghĩ đến?
 
 | Biến chứng | Dấu hiệu gợi ý |
 |---|---|
@@ -495,9 +490,9 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 | **Tắc ruột do sỏi mật** | Tam chứng tắc ruột + tiền căn sỏi mật; Trên X-quang bụng không sửa soạn, hình ảnh đặc hiệu của tắc ruột do sỏi mật là tam chứng Rigler (hình ảnh tắc ruột cơ học + sỏi cản quang lạc chỗ trong lòng ruột + hơi trong đường mật). |
 | **Ung thư túi mật** | Sỏi > 2,5 cm, túi mật sứ, thành dày bất thường |
 
-## TG18: chẩn đoán và phân độ viêm túi mật cấp
+### TG18: chẩn đoán và phân độ viêm túi mật cấp
 
-### Chẩn đoán
+#### Chẩn đoán
 
 | Nhóm | Dấu hiệu |
 |---|---|
@@ -508,7 +503,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 - **Nghi ngờ:** A + B.
 - **Xác định:** A + B + C.
 
-### Phân độ
+#### Phân độ
 
 | Độ | Tiêu chuẩn |
 |---|---|
@@ -516,12 +511,12 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 | **II — Trung bình** | BC > 18.000/µL; khối căng đau HSP; kéo dài > 72h; biến chứng tại chỗ (viêm hoại tử, áp xe quanh túi mật, áp xe gan, viêm phúc mạc mật, thủng túi mật) |
 | **I — Nhẹ** | Không đủ tiêu chuẩn độ II/III |
 
-### Điều trị theo TG18
+#### Điều trị theo TG18
 - **Độ I:** PTNS cắt túi mật sớm (< 72h).
 - **Độ II:** PTNS sớm nếu đủ kinh nghiệm. Nếu nguy cơ cao (CCI ≥ 6, ASA ≥ III) → **PTGBD**, rồi cắt túi mật hoãn **6–12 tuần**.
 - **Độ III:** hồi sức + **PTGBD khẩn cấp** → cắt túi mật chương trình khi ổn định.
 
-## Điều trị sỏi túi mật: các mốc cần nhớ
+### Điều trị sỏi túi mật: các mốc cần nhớ
 
 - **Không triệu chứng (70–80%):** theo dõi. **Chỉ mổ dự phòng** khi có một trong các yếu tố:
   - tán huyết mạn (thalassemia, hồng cầu liềm),
@@ -535,7 +530,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 - **Viêm tụy cấp do sỏi:** sau khi ổn định → **cắt túi mật nội soi ngay trong cùng đợt nằm viện** để phòng tái phát.
 - **Viêm túi mật mạn:** cắt túi mật chương trình.
 
-## Tóm tắt: "từ đau bụng đến sỏi túi mật"
+### Tóm tắt: "từ đau bụng đến sỏi túi mật"
 
 > - **Đau HSP sau ăn béo + lan vai P + < 6h = cơn đau quặn mật.**
 > - **Thêm sốt + > 6h + Murphy (+) = viêm túi mật cấp.**
@@ -544,7 +539,7 @@ Tạng rỗng không phải lúc nào cũng đau quặn từng cơn. Trong các 
 
 ---
 
-# PHẦN 5. CÂU HỎI TỰ KIỂM TRA TỔNG HỢP
+## Câu hỏi tự ôn
 
 1. Phân biệt đau tạng – đau thành – đau quy chiếu. Cho ví dụ mỗi loại.
 2. Tại sao viêm ruột thừa sớm đau quanh rốn, muộn đau hố chậu P?
