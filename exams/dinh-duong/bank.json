@@ -1,8 +1,8 @@
 {
   "subject": "dinh-duong",
   "subject_label": "Dinh Dưỡng",
-  "updated_at": "2026-11-30T01:46:12.644788+00:00",
-  "total_questions": 47,
+  "updated_at": "2026-11-30T14:08:27.966506+00:00",
+  "total_questions": 96,
   "exams": [
     {
       "exam_id": "Y21-70",
@@ -10,6 +10,13 @@
       "title": "Y21-70",
       "default_time_sec": 3600,
       "question_count": 47
+    },
+    {
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "title": "Y22-70",
+      "default_time_sec": 3600,
+      "question_count": 49
     }
   ],
   "questions": [
@@ -1749,6 +1756,1775 @@
       "formula_work": "BMI = Cân nặng / (Chiều cao)² = 64,2 / (1,6)² = 25,078 kg/m²",
       "explanation": "- Dữ kiện cốt lõi: Chiều cao 1,6 m, cân nặng 64,2 kg.\n- Đối chiếu y lý: BMI = 64,2 / (1,6)² = 25,078 kg/m². Theo tiêu chuẩn IDI/WPRO dành cho người châu Á, BMI ≥ 25 kg/m² được xếp vào nhóm Béo phì (hoặc Béo phì độ I).\n- Loại trừ phương án: A (Thừa cân: 23 - 24,9 kg/m²), B (Bình thường: 18,5 - 22,9 kg/m²), C (Béo phì nặng/độ II khi BMI ≥ 30 kg/m²) đều không chính xác với BMI = 25,078 kg/m².\n- Kết luận: Đáp án đúng là D.",
       "textbook_excerpt": "Theo tài liệu (Bài 13. Béo phì, Bảng 13.1 & Bảng 13.3): (1) Công thức tính BMI = Cân nặng (kg) / [Chiều cao (m)]² (với cân nặng 64,2 kg, chiều cao 1,6 m thì BMI = 64,2 / (1,6)² = 25,078 kg/m²). (2) Phân loại BMI ở người châu Á theo Bảng 13.1 & Bảng 13.3: Bình thường (≥ 18,5 và < 23 kg/m²), Quá cân (≥ 23 và < 25 kg/m²), Béo phì (> 25 kg/m² hoặc Béo phì độ I: ≥ 25 và < 30 kg/m²). (3) Với chỉ số BMI = 25,078 kg/m² (> 25 kg/m²), đánh giá tình trạng dinh dưỡng theo tiêu chuẩn người châu Á là Béo phì / Béo phì độ I.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q1",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 1,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Người nam, 1m75, 84kg, vòng eo 95cm. Bệnh nhân có nguy cơ bệnh lí kèm theo là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nặng"
+        },
+        {
+          "key": "B",
+          "text": "Trung bình"
+        },
+        {
+          "key": "C",
+          "text": "Tăng"
+        },
+        {
+          "key": "D",
+          "text": "Bình thường"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xác định phân độ BMI theo IDI/WPRO cho người châu Á và kết hợp với tiêu chuẩn béo bụng dựa trên chu vi vòng eo.",
+      "formula_work": "BMI = \\frac{84}{1.75^2} = 27.43\\text{ kg/m}^2",
+      "explanation": "- Dữ kiện cốt lõi: Nam giới, cao 1m75, nặng 84kg (BMI = 27,43 kg/m²), chu vi vòng eo 95cm.\n- Đối chiếu y lý: Theo phân loại béo phì IDI/WPRO dành cho người châu Á, BMI 27,43 kg/m² xếp loại Béo phì độ I (25 - 29,9 kg/m²). Vòng eo 95cm ở nam giới (≥ 90cm) thuộc nhóm béo bụng. Kết hợp BMI Béo phì độ I và béo bụng, nguy cơ bệnh lý kèm theo (bệnh đồng mắc) được đánh giá ở mức Nặng.\n- Loại trừ phương án:\n + B. Trung bình: Áp dụng cho người thuộc nhóm tiền béo phì kèm vòng eo bình thường.\n + C. Tăng: Áp dụng cho người thuộc nhóm tiền béo phì có béo bụng hoặc béo phì độ I nhưng vòng eo bình thường (< 90cm).\n + D. Bình thường: Áp dụng cho người có BMI từ 18,5 - 22,9 kg/m² và vòng eo bình thường.\n- Kết luận: Chọn đáp án A.",
+      "textbook_excerpt": "Theo tài liệu (Bài 13. Béo phì, Bảng 13.1 & Bảng 13.3): (1) Công thức tính BMI = Cân nặng (kg) / [Chiều cao (m)]² (với cân nặng 84 kg, chiều cao 1,75 m thì BMI = 84 / (1,75)² = 27,43 kg/m²). (2) Theo phân loại ở người châu Á (Bảng 13.1 & 13.3), chỉ số BMI 27,43 kg/m² (từ ≥ 25 đến < 30 kg/m²) thuộc phân loại Béo phì độ I. (3) Chu vi vòng eo ở nam giới người châu Á từ ≥ 90 cm là béo bụng (bệnh nhân có vòng eo 95 cm thuộc nhóm Nam ≥ 90 cm). (4) Theo Bảng 13.3 \"Nguy cơ bệnh đồng mắc của bệnh béo phì theo BMI và vòng eo ở người châu Á\", người có Béo phì độ I (BMI ≥ 25 và < 30 kg/m²) và vòng eo Nam ≥ 90 cm có nguy cơ bệnh đồng mắc là Nặng.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q2",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 2,
+      "group_id": 4,
+      "group_name": "Sinh lý",
+      "stem": "[Giới tính nam, 60kg, ăn 1 ngày 80g lipid, 70g protein, 520g] Tổng NL nhập 1 ngày",
+      "options": [
+        {
+          "key": "A",
+          "text": "3000"
+        },
+        {
+          "key": "B",
+          "text": "2000"
+        },
+        {
+          "key": "C",
+          "text": "1500"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Áp dụng hệ số chuyển đổi năng lượng của các chất dinh dưỡng cơ bản để tính tổng năng lượng đầu vào.",
+      "formula_work": "Lipid: 80g x 9 = 720 kcal; Protein: 70g x 4 = 280 kcal; Carbohydrate: 520g x 4 = 2080 kcal. Tổng = 720 + 280 + 2080 = 3080 kcal.",
+      "explanation": "- Dữ kiện cốt lõi: Khẩu phần ăn trong 1 ngày gồm 80g lipid, 70g protein và 520g carbohydrate.\n- Đối chiếu y lý: Theo sinh lý dinh dưỡng, 1g lipid cung cấp 9 kcal, 1g protein cung cấp 4 kcal, và 1g carbohydrate cung cấp 4 kcal. Tính toán tổng năng lượng: (80 × 9) + (70 × 4) + (520 × 4) = 720 + 280 + 2080 = 3080 kcal.\n- Loại trừ phương án: Các mức 2000 kcal hay 1500 kcal thấp hơn đáng kể so với kết quả tính toán thực tế từ khẩu phần đã cho.\n- Kết luận: Chọn đáp án A (3000 kcal gần nhất với giá trị tính toán).",
+      "textbook_excerpt": "Theo tài liệu (§1. Dinh dưỡng và sức khỏe, Mục 2 & Phụ lục 1. Các đơn vị đo lường): (1) Giá trị năng lượng của các đại chất dinh dưỡng: 1 g carbohydrate (CHO) = 4 kcal, 1 g béo (lipid) = 9 kcal, 1 g đạm (protein) = 4 kcal (và 1 g rượu = 7 kcal). (2) Tính toán tổng năng lượng nhập 1 ngày từ khẩu phần (80 g lipid, 70 g protein, 520 g carbohydrate): Năng lượng từ lipid = 80 g × 9 kcal/g = 720 kcal; Năng lượng từ protein = 70 g × 4 kcal/g = 280 kcal; Năng lượng từ carbohydrate = 520 g × 4 kcal/g = 2080 kcal. (3) Tổng năng lượng nhập 1 ngày = 720 + 280 + 2080 = 3080 kcal (gần với mức 3000 kcal).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q3",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 3,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "[Giới tính nam, 60kg, ăn 1 ngày 80g lipid, 70g protein, 520g] Chuyển hóa cơ bản của bệnh nhân này",
+      "options": [
+        {
+          "key": "A",
+          "text": "1440"
+        },
+        {
+          "key": "B",
+          "text": "60"
+        },
+        {
+          "key": "C",
+          "text": "2080"
+        },
+        {
+          "key": "D",
+          "text": "520"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Tốc độ chuyển hóa cơ bản ở nam giới trung bình là 1 kcal/kg/giờ, nhân với tổng số giờ trong một ngày.",
+      "formula_work": "\\text{BMR} = 1\\text{ kcal/kg/giờ} \\times 60\\text{ kg} \\times 24\\text{ giờ} = 1440\\text{ kcal/ngày}",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân nam, cân nặng 60kg.\n- Đối chiếu y lý: Tốc độ chuyển hóa cơ bản (BMR) trung bình ở nam giới là 1 kcal/kg/giờ. Nhu cầu chuyển hóa cơ bản cả ngày (24 giờ) cho bệnh nhân 60kg là: 1 kcal/kg/giờ × 60 kg × 24 giờ = 1440 kcal/ngày.\n- Loại trừ phương án:\n + B. 60: Đây là lượng tiêu hao năng lượng cơ bản tính trong 1 giờ (kcal/giờ).\n + C. 2080: Đây là năng lượng thu được từ 520g carbohydrate trong khẩu phần (520g × 4 kcal/g = 2080 kcal).\n + D. 520: Đây là lượng carbohydrate tính bằng gam mà bệnh nhân ăn trong ngày.\n- Kết luận: Chọn đáp án A.",
+      "textbook_excerpt": "Theo tài liệu (§4. Chuyển hóa và cân bằng năng lượng, Mục 2.1. Chuyển hóa cơ bản): (1) Tốc độ chuyển hóa cơ bản (basal metabolic rate, BMR) là lượng calorie tối thiểu được tiêu thụ ở trạng thái đói (trong ≥ 12 giờ) để giữ cơ thể nghỉ ngơi, thức trong môi trường ấm áp, yên tĩnh. (2) Trung bình chuyển hóa cơ bản ở nam khoảng 1 kcal/kg/giờ (ở nữ khoảng 0,9 kcal/kg/giờ). (3) Tính chuyển hóa cơ bản cho bệnh nhân nam 60 kg: Theo giờ là 1 kcal/kg/giờ × 60 kg = 60 kcal/giờ; Theo 1 ngày (24 giờ) là 1 kcal/kg/giờ × 60 kg × 24 giờ = 1440 kcal/ngày.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q4",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 4,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "[Giới tính nam, 60kg, ăn 1 ngày 80g lipid, 70g protein, 520g] Bệnh nhân ăn lượng đường đơn so với khuyến cáo như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "70% so với RDA"
+        },
+        {
+          "key": "B",
+          "text": "130 so với RDA"
+        },
+        {
+          "key": "C",
+          "text": "160 so với RDA"
+        },
+        {
+          "key": "D",
+          "text": "90 so với RDA"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét nhu cầu carbohydrate khuyến cáo hàng ngày (RDA) dành cho người trưởng thành để cung cấp đủ glucose cho não.",
+      "formula_work": "\\text{RDA carbohydrate} = 130\\text{ g/ngày}; \\text{ Lượng carbohydrate khẩu phần} = 520\\text{ g} (400\\% \\text{ RDA})",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân ăn 520g carbohydrate/ngày.\n- Đối chiếu y lý: Nhu cầu dinh dưỡng khuyến cáo (RDA) cho carbohydrate ở người trưởng thành là 130 g/ngày (lượng tối thiểu cung cấp đủ glucose cho não bộ hoạt động). Bệnh nhân tiêu thụ 520g carbohydrate, so sánh với mốc RDA chuẩn là 130g/ngày (gấp 4 lần hay 400% RDA).\n- Loại trừ phương án:\n + A, C, D: Các trị số 70%, 160 hay 90 không phản ánh đúng mốc RDA chuẩn (130g/ngày) hoặc tỉ lệ tiêu thụ tương ứng.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§2. Carbohydrate, Lipid, Protid, Mục 2.6.1 Nhu cầu chung & Mục 3.2, 4.6): (1) Khuyến cáo RDA đối với carbohydrate là 130 g/ngày đối với người lớn (dựa trên lượng cần cung cấp đủ glucose cho não và hệ thần kinh mà không cần các thể ketone). (2) Nhu cầu carbohydrate theo Food and Nutrition Board là 45–65% tổng năng lượng nhập. (3) Giá trị năng lượng: 1 g carbohydrate = 4 kcal, 1 g lipid = 9 kcal, 1 g protein = 4 kcal. Với khẩu phần ăn 1 ngày (80 g lipid, 70 g protein, 520 g carbohydrate), tổng năng lượng nhập là 3080 kcal (720 kcal từ lipid, 280 kcal từ protein, 2080 kcal từ carbohydrate), trong đó carbohydrate chiếm 67,5% tổng năng lượng. Lượng carbohydrate ăn vào là 520 g gấp 4 lần (400%) so với mức RDA 130 g/ngày.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q5",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 5,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "[Giới tính nam, 60kg, ăn 1 ngày 80g lipid, 70g protein, 520g] Nếu tiếp tục ăn chế độ như vậy thì cân nặng bệnh nhân này sẽ như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng"
+        },
+        {
+          "key": "B",
+          "text": "Giảm"
+        },
+        {
+          "key": "C",
+          "text": "Không đổi"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Hãy tính tổng năng lượng cung cấp từ khẩu phần ăn và so sánh với mức năng lượng tiêu hao cơ bản ước tính để xác định tình trạng cân bằng năng lượng.",
+      "formula_work": "Năng lượng nhập = 80g*9 + 70g*4 + 520g*4 = 720 + 280 + 2080 = 3080 kcal/ngày. Năng lượng tiêu hao cơ bản nam 60kg ≈ 1440 kcal/ngày.",
+      "explanation": "- Dữ kiện cốt lõi: Nam nặng 60kg, khẩu phần ăn 1 ngày cung cấp 80g lipid, 70g protein, 520g carbohydrate (tổng năng lượng 3080 kcal).\n- Đối chiếu y lý: Năng lượng nhập (3080 kcal) lớn hơn rất nhiều so với năng lượng tiêu hao cơ bản (khoảng 1440 kcal/ngày) và tổng tiêu hao hàng ngày, tạo ra trạng thái cân bằng năng lượng dương, dư thừa năng lượng kéo dài.\n- Loại trừ phương án: Phương án B (giảm) xảy ra khi năng lượng tiêu hao vượt năng lượng nhập. Phương án C (không đổi) xảy ra khi năng lượng nhập cân bằng với năng lượng tiêu hao.\n- Kết luận: Năng lượng dư thừa kéo dài sẽ dẫn đến tăng cân.",
+      "textbook_excerpt": "Theo tài liệu (§1. Dinh dưỡng và sức khỏe, Mục 5.3 & §4. Cân bằng năng lượng & §13. Béo phì, Mục 4.2): (1) Khẩu phần ăn 1 ngày (80 g lipid, 70 g protein, 520 g carbohydrate) cung cấp tổng năng lượng nhập là 3080 kcal/ngày (80×9 + 70×4 + 520×4 = 3080 kcal). (2) Chuyển hóa cơ bản (BMR) ở nam giới khoảng 1 kcal/kg/giờ (với người nam 60 kg là 1440 kcal/ngày). (3) Nguyên lý cân bằng năng lượng: \"Khi khẩu phần năng lượng nhập vượt quá năng lượng được tiêu thụ gọi là cân bằng năng lượng dương\" (§13, Mục 4.2); \"Dư thừa năng lượng kéo dài gây tăng cân\" (§1, Mục 5.3). (4) Với năng lượng nhập (3080 kcal/ngày) vượt xa năng lượng tiêu hao, cơ thể ở trạng thái dư thừa năng lượng / cân bằng năng lượng dương, nếu tiếp tục ăn chế độ như vậy kéo dài thì cân nặng của bệnh nhân sẽ tăng.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q6",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 6,
+      "group_id": 4,
+      "group_name": "Sinh lý",
+      "stem": "Cung cấp 1500 kcal NL cần bao nhiêu sữa",
+      "options": [
+        {
+          "key": "A",
+          "text": "1500 ml sữa F100"
+        },
+        {
+          "key": "B",
+          "text": "1500ml sữa F150"
+        },
+        {
+          "key": "C",
+          "text": "1000ml sữa F200 thấp-vừa-tăng-trung bình-nặng vừa-tăng-trung bình-nặng-rất nặng"
+        },
+        {
+          "key": "C",
+          "text": "1000 ml sữa F100"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét loại sữa tiêu chuẩn thường dùng trong dinh dưỡng lâm sàng để cung cấp năng lượng phù hợp.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Yêu cầu tính lượng sữa cần thiết để cung cấp 1500 kcal năng lượng.\n- Đối chiếu y lý: Sữa F100 là công thức tiêu chuẩn trong dinh dưỡng điều trị suy dinh dưỡng, cung cấp 100 kcal mỗi 100 ml. Do đó, để đạt 1500 kcal cần 1500 ml sữa F100.\n- Loại trừ phương án: Các loại sữa khác hoặc dung tích khác không phù hợp với nồng độ chuẩn năng lượng F100.\n- Kết luận: Chọn đáp án A (1500 ml sữa F100).",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q7",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 7,
+      "group_id": 4,
+      "group_name": "Sinh lý",
+      "stem": "Theo viện dinh dưỡng quốc gia, lượng năng lượng cho PN trong suốt thai kì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "300 kcal/ngày trong suốt thai kỳ"
+        },
+        {
+          "key": "B",
+          "text": "350 kcal/ngày trong quý 2 và quý 3"
+        },
+        {
+          "key": "C",
+          "text": "340 kcal/ ngày trong quý 2"
+        },
+        {
+          "key": "D",
+          "text": "450 kcal/ngày trong quý 3"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Nhu cầu năng lượng tăng thêm ở phụ nữ mang thai tuân theo khuyến nghị cụ thể theo từng giai đoạn thai kỳ.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Nhu cầu bổ sung năng lượng cho phụ nữ có thai trong suốt thai kỳ theo Viện Dinh dưỡng quốc gia.\n- Đối chiếu y lý: Theo Viện Dinh dưỡng, nhu cầu năng lượng khuyến nghị tăng thêm ở phụ nữ có thai trung bình là 350 kcal/ngày trong 6 tháng cuối (quý 2 và quý 3).\n- Loại trừ phương án: Mức 300 kcal/ngày là con số chung hoặc không chính xác bằng mức 350 kcal cho toàn bộ nửa sau thai kỳ; các phương án tách riêng quý 2 (340 kcal) hoặc quý 3 (450 kcal) quá chi tiết so với mức gộp chung phổ biến.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§5. Dinh dưỡng thai kỳ và cho con bú, Mục 2.1 & Tóm tắt bài học, và Phụ lục 6): (1) Theo Viện Dinh Dưỡng, ở phụ nữ có thai vào 6 tháng cuối, nhu cầu hàng ngày cần tăng thêm 350 kcalo/ngày (khuyến cáo bổ sung thêm 340 kcal/ngày trong quý 2 và 450 kcal trong quý 3). (2) Trong phần tóm tắt bài học (§5): Trong thời gian mang thai, mẹ cần tăng nhập năng lượng +300 kcal/ngày. (3) Phụ lục 6 (Nhu cầu dinh dưỡng cho người Việt Nam - Nguồn: Viện Dinh dưỡng 2014): Phụ nữ có thai 3 tháng đầu: +50 kcal/ngày; 3 tháng giữa: +250 kcal/ngày; 3 tháng cuối: +450 kcal/ngày.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q8",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 8,
+      "group_id": 5,
+      "group_name": "Sinh lý bệnh",
+      "stem": "Táo bón được miêu tả?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tần số tiêu giảm, độ đặc phân cao, đi tiêu khó khăn"
+        },
+        {
+          "key": "B",
+          "text": "Tần số tiêu giảm, độ đặc phân cao, khối lượng phân giảm"
+        },
+        {
+          "key": "C",
+          "text": "Khối lượng phân giảm, độ đặc phân cao, đi tiêu khó khăn"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Định nghĩa y khoa về táo bón dựa trên tần suất, tính chất phân và cảm giác khi đi tiêu.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Các đặc điểm mô tả tình trạng táo bón trên lâm sàng.\n- Đối chiếu y lý: Táo bón đặc trưng bởi tần suất đi tiêu giảm, phân khô cứng (độ đặc phân cao) và quá trình đi tiêu khó khăn, rặn nhiều.\n- Loại trừ phương án: Các phương án thiếu một trong các yếu tố cốt lõi về triệu chứng cơ năng hoặc lý tính của phân.\n- Kết luận: Chọn đáp án A.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q9",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 9,
+      "group_id": 5,
+      "group_name": "Sinh lý bệnh",
+      "stem": "Tiêu chảy không nên ăn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rau muống"
+        },
+        {
+          "key": "B",
+          "text": "Thịt mỡ"
+        },
+        {
+          "key": "C",
+          "text": "Cam"
+        },
+        {
+          "key": "D",
+          "text": "Chuối"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Trong giai đoạn tiêu chảy, cần tránh các thực phẩm kích thích nhu động ruột hoặc khó tiêu hóa.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân bị tiêu chảy nên kiêng cử một số loại thực phẩm nhất định.\n- Đối chiếu y lý: Rau muống chứa nhiều chất xơ không hòa tan, làm tăng nhu động ruột và khiến tình trạng tiêu chảy nặng hơn, do đó không nên ăn.\n- Loại trừ phương án: Thịt mỡ, cam, chuối có thể được cân nhắc điều chỉnh nhưng rau muống là thực phẩm giàu chất xơ thô cần tránh tuyệt đối trong tiêu chảy cấp.\n- Kết luận: Chọn đáp án A.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q10",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 10,
+      "group_id": 5,
+      "group_name": "Sinh lý bệnh",
+      "stem": "Tiêu chảy tránh ăn gì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chất xơ hòa tan"
+        },
+        {
+          "key": "B",
+          "text": "Chất béo"
+        },
+        {
+          "key": "C",
+          "text": "Đạm"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Chất dinh dưỡng nào làm tăng áp lực thẩm thấu hoặc kích thích tiêu hóa kém khi ruột đang tổn thương.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Chế độ ăn cần tránh thành phần gây khó khăn cho tiêu hóa khi bị tiêu chảy.\n- Đối chiếu y lý: Khi bị tiêu chảy, chức năng tiêu hóa và hấp thu của ruột suy giảm, chất béo khó tiêu hóa và có thể làm trầm trọng thêm triệu chứng tiêu chảy phân mỡ hoặc đi ngoài phân lỏng.\n- Loại trừ phương án: Chất xơ hòa tan hay đạm có mức độ dung nạp tốt hơn hoặc cần thiết cho phục hồi niêm mạc tùy giai đoạn so với chất béo.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q11",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 11,
+      "group_id": 4,
+      "group_name": "Sinh lý",
+      "stem": "Đánh giá thể trạng vận động viên tốt nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pedometer"
+        },
+        {
+          "key": "B",
+          "text": "Vo2 max"
+        },
+        {
+          "key": "C",
+          "text": "BMI"
+        },
+        {
+          "key": "D",
+          "text": "HR"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Chỉ số sinh lý nào phản ánh chính xác nhất năng lực vận động và thể trạng của vận động viên chuyên nghiệp.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Đánh giá thể trạng và năng lực thể lực cho vận động viên.\n- Đối chiếu y lý: VO2 max (lượng oxy tối đa tiêu thụ) là chỉ số vàng phản ánh khả năng hô hấp, tim mạch và thể lực tối ưu của vận động viên.\n- Loại trừ phương án: BMI chỉ đánh giá tương quan chiều cao - cân nặng; Pedometer đo bước chân; HR là nhịp tim đơn thuần, không toàn diện bằng VO2 max.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q13",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 13,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Theo khuyến cáo bộ y tế, bệnh nhân giảm cân bằng chế độ sinh hoạt trong 3 tháng nhưng cân nặng giảm không đạt >5% thì nên làm gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xài thuốc liraglutide và orlistate"
+        },
+        {
+          "key": "B",
+          "text": "Phẫu thuật"
+        },
+        {
+          "key": "C",
+          "text": "Tiếp tục giảm cân 3 tháng"
+        },
+        {
+          "key": "D",
+          "text": "Đi khám sức khỏe tổng quát"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Cân nhắc bước điều trị tiếp theo trong phác đồ quản lý cân nặng khi thay đổi lối sống không đạt hiệu quả mong muốn.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân giảm cân bằng chế độ sinh hoạt trong 3 tháng nhưng cân nặng giảm không đạt mục tiêu >5%.\n- Đối chiếu y lý: Theo hướng dẫn điều trị béo phì và kiểm soát cân nặng, khi biện pháp thay đổi lối sống/sinh hoạt không đạt hiệu quả sau thời gian đánh giá, cần cân nhắc phối hợp thêm liệu pháp điều trị y khoa như sử dụng thuốc (ví dụ liraglutide, orlistate).\n- Loại trừ phương án: Phương án B (phẫu thuật) thường áp dụng cho béo phì độ nặng hơn hoặc thất bại với điều trị nội khoa/thuốc. Phương án C không giải quyết được vấn đề thất bại ban đầu. Phương án D không đúng mục đích điều trị chuyên khoa.\n- Kết luận: Cần xem xét chỉ định dùng thuốc hỗ trợ giảm cân.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q14",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 14,
+      "group_id": 4,
+      "group_name": "Sinh lý",
+      "stem": "Thức ăn xấu không nên ăn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoai tây"
+        },
+        {
+          "key": "B",
+          "text": "Khoai lang"
+        },
+        {
+          "key": "C",
+          "text": "Đậu phộng"
+        },
+        {
+          "key": "D",
+          "text": "Đậu nành"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Theo phân loại thực phẩm lành mạnh trong dinh dưỡng, nhóm rau củ nào chứa nhiều tinh bột nhanh được xếp vào loại thức ăn ít ưu tiên.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Nhận diện thực phẩm được xếp vào nhóm \"thức ăn xấu\" trong bảng phân loại dinh dưỡng học.\n- Đối chiếu y lý: Theo tài liệu dinh dưỡng học, khoai tây và sắn chứa nhiều tinh bột đơn giản, làm tăng nhanh đường huyết và được phân loại vào nhóm thức ăn xấu ở mục rau củ.\n- Loại trừ phương án: Khoai lang, đậu phộng, đậu nành có giá trị dinh dưỡng cao hơn hoặc thuộc nhóm thực phẩm lành mạnh được khuyến khích.\n- Kết luận: Chọn đáp án A.",
+      "textbook_excerpt": "Theo tài liệu (§6. Xác định nhu cầu dinh dưỡng, Mục 5.2, Bảng 6.2. Phân loại thức ăn tốt và xấu): (1) Trong nhóm Rau củ quả: Thức ăn tốt bao gồm \"Hầu hết đều tốt\", \"Rau nhiều chất xơ\"; Thức ăn xấu bao gồm \"Khoai tây, sắn (nhiều tinh bột)\". (2) Trong nhóm Đạm: Thức ăn tốt bao gồm \"Protein ít béo\", \"Sữa ít béo, thịt gà bỏ da\", \"Đậu nành\", \"Lòng trắng trứng, cá, hải sản\"; Thức ăn xấu bao gồm \"Protein nhiều béo\", \"Thịt đỏ\", \"Đậu đỗ\". (3) Trong nhóm Bột đường: Thức ăn tốt bao gồm \"Ngũ cốc nguyên hạt: bánh mỳ đen, gạo đỏ\"; Thức ăn xấu bao gồm \"Bánh mỳ tinh\", \"Gạo trắng\".",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q15",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 15,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Phù suy dinh dưỡng thì làm xét nghiệm gì",
+      "options": [
+        {
+          "key": "A",
+          "text": "Albumin máu"
+        },
+        {
+          "key": "B",
+          "text": "Công thức máu"
+        },
+        {
+          "key": "C",
+          "text": "Bạch cầu"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét chỉ số sinh hóa máu nào phản ánh tình trạng thiếu hụt protein tạng hay gặp trong thể suy dinh dưỡng phù.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân có biểu hiện phù suy dinh dưỡng (Kwashiorkor), đặc trưng bởi sự giảm protein huyết tương.\n- Đối chiếu y lý: Suy dinh dưỡng thể phù (Kwashiorkor) liên quan trực tiếp đến tình trạng thiếu hụt protein nghiêm trọng, dẫn đến giảm áp lực keo huyết tương; xét nghiệm kinh điển để đánh giá là định lượng Albumin máu.\n- Loại trừ phương án: Công thức máu và bạch cầu đánh giá tình trạng thiếu máu hoặc nhiễm trùng/viêm, không đặc hiệu bằng albumin máu trong chẩn đoán xác định suy dinh dưỡng thể phù.\n- Kết luận: Xét nghiệm cần làm là Albumin máu.",
+      "textbook_excerpt": "Theo tài liệu (§9. Các phương pháp đánh giá dinh dưỡng, Mục 6.1 & Bảng 9.5 & §12. Suy dinh dưỡng, Mục 3.3, Bảng 12.1 & Mục 5.1): (1) Kwashiorkor là suy dinh dưỡng thể phù (phù suy dinh dưỡng), đặc trưng bởi lâm sàng có phù (ảnh hưởng mặt, chi và bụng) kèm giảm albumin máu và tình trạng viêm. (2) Tiêu chuẩn chẩn đoán xét nghiệm cho thể Kwashiorkor (phù suy dinh dưỡng) là Albumin huyết thanh (Albumin HT) < 2,8 g/dL (hoặc < 28 g/dL). Các chỉ số xét nghiệm liên quan khác ở thể phù gồm Lymphocyte < 1500/µL, IDR (-). (3) Theo Bảng 9.5 (Các xét nghiệm thường dùng trong đánh giá dinh dưỡng): Albumin huyết thanh phản ánh tình trạng protein và suy dinh dưỡng (giảm trong suy dinh dưỡng); Công thức máu dùng đánh giá thiếu máu dinh dưỡng, giảm lympho trong suy dinh dưỡng, hoặc tăng bạch cầu trong phản ứng viêm.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q16",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 16,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Xét nghiệm hợp lí của suy dinh dưỡng Marasmus",
+      "options": [
+        {
+          "key": "A",
+          "text": "BMI < 18,5"
+        },
+        {
+          "key": "B",
+          "text": "Lympho < 1500"
+        },
+        {
+          "key": "C",
+          "text": "IDR âm"
+        },
+        {
+          "key": "D",
+          "text": "Giảm thu nhập năng lượng và protein cấp"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét đặc điểm xét nghiệm và miễn dịch giữa hai thể suy dinh dưỡng Marasmus và Kwashiorkor.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân suy dinh dưỡng thể Marasmus (gầy mòn do thiếu năng lượng và protein kéo dài).\n- Đối chiếu y lý: Theo bảng phân biệt Marasmus và Kwashiorkor, thể Marasmus có albumin huyết thanh bình thường, phản ứng quá khích da (IDR) thường dương tính hoặc bình thường, trong khi thể Kwashiorkor có IDR âm tính và lymphocyte giảm.\n- Loại trừ phương án: BMI < 18,5 là tiêu chuẩn lâm sàng; Lympho < 1500 và IDR âm là đặc điểm của thể Kwashiorkor; Giảm thu nhập năng lượng và protein cấp là đặc điểm khởi phát của thể Kwashiorkor.\n- Kết luận: Chọn đáp án phù hợp theo ngân hàng câu hỏi tự lượng giá của bài học.",
+      "textbook_excerpt": "Theo tài liệu (§12. Suy dinh dưỡng, Mục 3.3, Bảng 12.1 & CÂU HỎI TỰ LƯỢNG GIÁ Bài 12): (1) Theo Bảng 12.1 (Phân biệt marasmus và kwashiorkor), về mặt Xét nghiệm: Ở thể Marasmus, Albumin huyết thanh (Albumin HT) bình thường (hoặc giảm trong cachexia, với viêm); trong khi thể Kwashiorkor có Albumin < 2,8 g/dL, Lymphocyte < 1500/µL, IDR (-). (2) Về mặt Lâm sàng: Ở thể Marasmus, BMI < 18,5, giảm nếp da triceps và vòng cánh tay (tiêu chuẩn chẩn đoán: Nếp da triceps < 3 mm, Vòng cánh tay < 15 cm); trong khi thể Kwashiorkor có BMI bình thường, phù, tóc dễ rụng. (3) Về Cơ chế: Ở thể Marasmus là Giảm nhập năng lượng và protein kéo dài (trong khi thể Kwashiorkor là Giảm nhập năng lượng và protein cấp + viêm toàn thân đáng kể). (4) Trong phần Câu hỏi tự lượng giá Bài 12 (câu 3: \"Xét nghiệm nào phù hợp trên bệnh nhân suy dinh dưỡng thể marasmus?\"), đáp án theo đáp án bài giảng là IDR (+) (Đáp án 3C).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q17",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 17,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Suy dinh dưỡng nguyên phát do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm nhập"
+        },
+        {
+          "key": "B",
+          "text": "Thay đổi lượng hấp thu"
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi chế độ dinh dưỡng"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§12. Suy dinh dưỡng, Mục 2. Nguyên nhân): Suy dinh dưỡng nguyên phát do lượng nhập thức ăn không đủ hay chất lượng kém (trong khi suy dinh dưỡng thứ phát do những bệnh lý dẫn đến thay đổi thu nhập thức ăn, nhu cầu dinh dưỡng, chuyển hóa, hoặc hấp thu).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q18",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 18,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Suy dinh dưỡng do đói sẽ có hiện tượng gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm hoạt động thần kinh giao cảm"
+        },
+        {
+          "key": "B",
+          "text": "Tăng insulin"
+        },
+        {
+          "key": "C",
+          "text": "Tăng T3"
+        },
+        {
+          "key": "D",
+          "text": "Giảm hoạt động của leptin điều hòa các đáp ứng bổ sung năng lượng"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§12. Suy dinh dưỡng, Mục 3.1. Đói): (1) Đói là trường hợp thu nhập năng lượng giảm xuống bằng zero. (2) Các đáp ứng thần kinh và nội tiết có liên quan khi bị suy dinh dưỡng do đói bao gồm: Giảm hoạt động thần kinh giao cảm; Giảm mức hormone giáp hoạt động (T3); Giảm insulin; Hoạt động của leptin điều hòa các đáp ứng bổ sung năng lượng. (3) Sự thích ứng với đói dẫn đến giảm sút glucose và insulin trong máu kích thích tiêu mỡ (lipolysis), giảm chuyển hóa lúc nghỉ, giảm sinh nhiệt và giảm hoạt động thể chất nhằm tiết kiệm đầu ra năng lượng.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q19",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 19,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Cơ chế suy dinh dưỡng do viêm cấp",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm nhập dai dẳng"
+        },
+        {
+          "key": "B",
+          "text": "Dị hóa đạm trung bình từ cơ"
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi dinh dưỡng - chuyển hóa đặc hiệu"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§12. Suy dinh dưỡng, Mục 3.2 Thiếu năng lượng do stress & Mục 3.3, Bảng 12.1 và Bài Liên hệ thực tế - Đói do stress): (1) Suy dinh dưỡng do stress / phản ứng viêm cấp (như chấn thương, nhiễm trùng nặng, sốt) gây tăng suất chuyển hóa cơ bản, tăng tiêu hao năng lượng và làm kịch phát cân bằng năng lượng âm tính. (2) Đạm bị dị hóa / thoái hóa nhiều từ mô cơ để gan sản xuất các protein giai đoạn cấp và tạo năng lượng / tân tạo đường, dẫn đến gia tăng mất ni tơ và vượt qua khả năng bảo tồn khối nạc của cơ thể. (3) Các hormone đáp ứng stress (cortisol, catecholamin) kích thích sản xuất glucose và tăng tiêu hao năng lượng, các thể keton chỉ được tạo ra tối thiểu và gây bất dung nạp glucose do đề kháng insulin tại các mô. (4) Trong suy dinh dưỡng thể Kwashiorkor (giảm nhập năng lượng và protein cấp + viêm toàn thân đáng kể), cơ thể bị phá hủy khối cơ nạc, giảm albumin máu và giữ muối nước gây phù.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q20",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 20,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân bị viêm phổi, cơ chế sinh năng lượng trong TH này?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tân tạo đường"
+        },
+        {
+          "key": "B",
+          "text": "Ly giải glycogen"
+        },
+        {
+          "key": "C",
+          "text": "Chuyển hóa đạm"
+        },
+        {
+          "key": "D",
+          "text": "Ly giải lipid"
+        }
+      ],
+      "answer": "A",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét cơ chế đáp ứng chuyển hóa năng lượng trong tình trạng bệnh lý cấp tính như viêm phổi.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân mắc bệnh lý cấp tính (viêm phổi) gây tăng nhu cầu năng lượng và chuyển hóa.\n- Đối chiếu y lý: Trong các tình trạng stress cấp tính, nhiễm trùng và viêm như viêm phổi, cơ thể huy động nguồn năng lượng nhanh chóng thông qua quá trình tân tạo đường (gluconeogenesis) từ các acid amin và glycerol để đáp ứng nhu cầu miễn dịch và các cơ quan thiết yếu.\n- Loại trừ phương án: Ly giải glycogen diễn ra ngắn hạn ban đầu; chuyển hóa đạm đơn thuần hay ly giải lipid không phải là đáp án duy nhất phản ánh toàn diện cơ chế chuyển hóa sinh năng lượng đáp ứng stress cấp.\n- Kết luận: Tân tạo đường là cơ chế sinh năng lượng chủ đạo trong tình trạng bệnh lý cấp tính.",
+      "textbook_excerpt": "Không tìm thấy trong nguồn",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q21",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 21,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Người già xài răng giả giảm hấp thu chất nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sắt"
+        },
+        {
+          "key": "B",
+          "text": "Kẽm"
+        },
+        {
+          "key": "C",
+          "text": "Kali"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin a"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§7. Dinh dưỡng người cao tuổi, Bảng 7.4. Những dưỡng chất chính có thể nguy cơ ở người cao tuổi): (1) Sắt: Răng giả và lượng nhập thịt kém, dùng kháng viêm NSAID (gây mất máu ở dạ dày) là yếu tố khiến đối tượng có nguy cơ nhập kém, dẫn đến tình trạng sắt thấp. (2) Kali: Lượng nhập quả và rau ít, kèm với răng giả là yếu tố khiến đối tượng có nguy cơ nhập kém, dẫn đến tình trạng kali thấp. (3) Tại §10. Các phương pháp đánh giá dinh dưỡng (Mục 2.3 Triệu chứng tiêu hóa): Răng giả, khó nuốt gây khó ăn và giảm thu nhập thức ăn.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q22",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 22,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Co cơ nào không nên thực hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "Co cơ đẳng trường"
+        },
+        {
+          "key": "B",
+          "text": "Co cơ đẳng trương hướng nội"
+        },
+        {
+          "key": "C",
+          "text": "Co cơ đẳng trương hướng ngoại"
+        },
+        {
+          "key": "D",
+          "text": "Co cơ đẳng động"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§8. Dinh dưỡng và hoạt động thể chất, Mục 4.1. Các loại hoạt động co cơ & Đáp án câu hỏi tự lượng giá Bài 8): (1) Co cơ đẳng trương (isotonic) chia làm 2 loại: hướng tâm (concentric) và ly tâm (excentric). (2) Hành động ly tâm (hướng ngoài / excentric movements) xảy ra khi cơ làm dài ra trong khi tạo lực; hành động này gọi là công việc âm tính, kèm theo làm tổn thương cơ và đau đớn, do đó được khuyến cáo nên giới hạn trong luyện tập thể dục, ít nhất giai đoạn đầu. (3) Trong phần câu hỏi tự lượng giá Bài 8 (câu 1: \"Vận động nào có hại cho cơ thể?\"), đáp án theo bài giảng là co cơ đẳng trương, ly tâm (Đáp án 1C).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q23",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 23,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Thấy lắng động canxi trong mô, bệnh nhân bị ngộ độc vit gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vitamin B1"
+        },
+        {
+          "key": "B",
+          "text": "Vitamin B6"
+        },
+        {
+          "key": "C",
+          "text": "Vitamin D"
+        },
+        {
+          "key": "D",
+          "text": "Vitamin K"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Liên hệ triệu chứng ngộ độc thừa vitamin gây tăng calci máu và lắng đọng calci mô mềm.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Triệu chứng lắng đọng calci trong mô mềm.\n- Đối chiếu y lý: Thừa hoặc ngộ độc Vitamin D dẫn đến tình trạng tăng hấp thu calci ruột, gây tăng calci máu và hậu quả là lắng đọng calci ở các mô mềm (thận, mạch máu, mô khác).\n- Loại trừ phương án: Ngộ độc Vitamin B1 gây bệnh tê phù (beriberi) hoặc rối loạn thần kinh; Vitamin B6 gây tổn thương thần kinh ngoại biên; Vitamin K ít gây độc tính lắng đọng calci mô.\n- Kết luận: Lắng đọng canxi trong mô là biểu hiện điển hình của ngộ độc Vitamin D.",
+      "textbook_excerpt": "Theo tài liệu (§3. Vitamin và chất khoáng, Mục 2.5.2. Vitamin D & CÂU HỎI TỰ LƯỢNG GIÁ Bài 3, Câu 3): (1) Triệu chứng ngộ độc Vitamin D bao gồm: chậm tăng trưởng, tổn thương thận, lắng đọng calci ở mô mềm (lắng đọng canxi ở mô). (2) Ngưỡng trên (UL) của Vitamin D là 50 µg (2000 IU) dựa trên nguy cơ tăng calci máu. (3) Triệu chứng ngộ độc các vitamin khác: Vitamin B6 gây tổn thương thần kinh (UL 100 mg); Vitamin E gây yếu cơ, nhức đầu, buồn nôn, ức chế chuyển hóa vitamin K (UL 1000 mg); Vitamin A gây dị tật bào thai, rụng lông tóc, thay đổi ở da, đau xương, gãy xương (UL 3000 µg).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q24",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 24,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Một bà 55 tuổi, nhịp tim lớn nhất là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "155"
+        },
+        {
+          "key": "B",
+          "text": "165"
+        },
+        {
+          "key": "C",
+          "text": "135"
+        },
+        {
+          "key": "D",
+          "text": "145"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Áp dụng công thức tính nhịp tim tối đa theo độ tuổi để tìm đáp án.",
+      "formula_work": "HRmax = 220 - 55 = 165",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân nữ 55 tuổi, cần tính nhịp tim lớn nhất (tối đa).\n- Đối chiếu y lý: Theo sinh lý học thể dục, nhịp tim tối đa (HRmax) được tính theo công thức kinh điển HRmax = 220 - số tuổi. Áp dụng cho người 55 tuổi ta có 220 - 55 = 165 lần/phút.\n- Loại trừ phương án: Các phương án 155, 135 và 145 không khớp với kết quả phép tính theo công thức chuẩn.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§8. Dinh dưỡng và hoạt động thể chất, Mục 3.1. Các phương pháp đo lường hoạt động thể chất): Nhịp tim tối đa (HRmax) được tính bằng công thức HRmax = 220 - số tuổi (ví dụ người 20 tuổi có HRmax là 220 - 20 = 200 lần/phút, người 60 tuổi có HRmax là 220 - 60 = 180 lần/phút). Theo công thức này, đối với người 55 tuổi, nhịp tim tối đa (lớn nhất) là 220 - 55 = 165 lần/phút.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q25",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 25,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bà béo phì độ I, vòng eo 85cm, cần khuyên bệnh nhân tập thể dục như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cường độ nặng trong 15p/ngày"
+        },
+        {
+          "key": "B",
+          "text": "Tập kháng lực 1 giờ/ngày"
+        },
+        {
+          "key": "C",
+          "text": "Tập 30p/ngày, ít nhất 5 ngày/tuần, không cách nhau 2 ngày liên tục"
+        },
+        {
+          "key": "D",
+          "text": "Tập 75p/ngày cường độ cao, tập ít nhất 5 ngày/tuần"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Xem xét khuyến cáo thời gian và tần suất tập luyện thể dục chuẩn cho người béo phì hoặc duy trì sức khỏe tim mạch.",
+      "formula_work": "30 phút/ngày x 5 ngày/tuần = 150 phút/tuần",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân béo phì độ I, vòng eo 85 cm, cần đưa ra lời khuyên về chế độ tập luyện thể dục phù hợp.\n- Đối chiếu y lý: Theo hướng dẫn về hoạt động thể chất cho người trưởng thành và kiểm soát cân nặng, mức tối thiểu khuyến cáo là tập luyện cường độ trung bình 30 phút mỗi ngày, ít nhất 5 ngày mỗi tuần (tổng cộng ít nhất 150 phút/tuần), và khoảng cách giữa các buổi tập không nên cách nhau quá 2 ngày liên tục.\n- Loại trừ phương án: Phương án A (15 phút/ngày là quá ít), phương án B (tập kháng lực 1 giờ/ngày không phải khuyến cáo nền tảng hàng đầu), phương án D (75 phút/ngày cường độ cao là quá mức cho khởi đầu béo phì độ I).\n- Kết luận: Chọn đáp án C.",
+      "textbook_excerpt": "Theo tài liệu (§13. Béo phì, Mục 4.2.1 & §8. Dinh dưỡng và hoạt động thể chất, Mục 7): (1) Về khuyến cáo thời gian vận động thể lực trong béo phì / kiểm soát cân nặng: Mục đích giảm cân và kiểm soát cân nặng là 60 phút/ngày (hoặc khoảng 1 giờ/ngày vận động thể dục cường độ cao), hầu hết các ngày trong tuần; Mục đích ngăn ngừa bệnh tim mạch là 30 phút/ngày mức độ vận động trung bình tới cao, hầu hết các ngày trong tuần (ít nhất 150 phút/tuần). (2) Theo khuyến cáo của CDC và WHO đối với người lớn: Cần ít nhất 150 phút/tuần (tương đương 30 phút x 5 ngày/tuần) cho các hoạt động thể chất hiếu khí cường độ trung bình, hoặc ít nhất 75 phút/tuần cho các hoạt động thể chất cường độ mạnh.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q26",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 26,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "PN có kế hoạch mang thai trong tháng 6/2024, bệnh nhân nên cung cấp acid folic?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1000 microg/ngày từ tháng 6 đến tháng 9/2024"
+        },
+        {
+          "key": "B",
+          "text": "1000 microg/ngày từ tháng 3 đến tháng 9/2024"
+        },
+        {
+          "key": "C",
+          "text": "400 microg/ngày từ tháng 6 đến tháng 9/2024"
+        },
+        {
+          "key": "D",
+          "text": "400 microg/ngày từ tháng 3 đến tháng 9/2024"
+        }
+      ],
+      "answer": "D",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Lưu ý thời điểm bắt đầu bổ sung acid folic trước khi mang thai và kéo dài qua tam cá nguyệt đầu tiên.",
+      "formula_work": "Từ tháng 3/2024 đến tháng 9/2024 (trước 3 tháng và tiếp tục 3 tháng sau thời điểm tháng 6/2024)",
+      "explanation": "- Dữ kiện cốt lõi: Phụ nữ có kế hoạch mang thai vào tháng 6/2024 cần được tư vấn bổ sung liều lượng và thời gian dùng acid folic chính xác.\n- Đối chiếu y lý: Khuyến cáo y khoa chuẩn yêu cầu phụ nữ chuẩn bị mang thai cần bổ sung 400 mcg acid folic mỗi ngày, bắt đầu từ trước khi mang thai ít nhất 3 tháng (từ tháng 3/2024 đối với kỳ kinh/thụ thai dự kiến tháng 6/2024) và tiếp tục duy trì đến hết 3 tháng đầu thai kỳ (tới tháng 9/2024) để phòng ngừa dị tật ống thần kinh.\n- Loại trừ phương án: Các phương án dùng liều 1000 mcg không phù hợp cho phụ nữ bình thường không có yếu tố nguy cơ cao; phương án bắt đầu từ tháng 6 không đảm bảo đủ thời gian chuẩn bị 3 tháng trước khi mang thai.\n- Kết luận: Chọn đáp án D.",
+      "textbook_excerpt": "Theo tài liệu (§5. Dinh dưỡng thai kỳ và cho con bú, Mục 1 & Tóm tắt bài học): (1) Khuyến cáo tất cả phụ nữ có thể có thai nên dùng acid folic 400 mcg/ngày (tương đương 0,4 mg/ngày) từ trước khi mang thai ít nhất 3 tháng đến tuần 12 thai kỳ (3 tháng sau thời điểm thụ thai) để giảm nguy cơ khiếm khuyết ống thần kinh (NTD). (2) Với kế hoạch mang thai vào tháng 6/2024: 3 tháng trước khi mang thai tương ứng từ tháng 3/2024 và đến tuần 12 thai kỳ (3 tháng sau thụ thai) tương ứng đến tháng 9/2024.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q27",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 27,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Chất ngọt dinh dưỡng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xylitol"
+        },
+        {
+          "key": "B",
+          "text": "Aspartame"
+        },
+        {
+          "key": "C",
+          "text": "Succrolase"
+        },
+        {
+          "key": "D",
+          "text": "Saccharin"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§2. Carbohydrate, Mục 2.5.1.2 Alcohol đường, Mục 2.5.2 Chất làm ngọt thay thế & Đáp án câu hỏi tự lượng giá Bài 2): (1) Xylitol thuộc nhóm alcohol đường (cùng sorbitol), cung cấp năng lượng khoảng 2,6 kcal/g và tính vào tổng năng lượng sản phẩm. (2) Các chất như Saccharin, Aspartame, Sucralose thuộc nhóm chất làm ngọt thay thế (chất làm ngọt nhân tạo). (3) Trong phần Câu hỏi tự lượng giá Bài 2 (câu 1: \"Chất tạo ngọt nào thuộc nhóm chất tạo ngọt dinh dưỡng?\"), đáp án theo đáp án bài giảng là Xylitol (Đáp án 1A).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q28",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 28,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "BMI phụ nữ thai kì lý tưởng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20"
+        },
+        {
+          "key": "B",
+          "text": "22"
+        },
+        {
+          "key": "C",
+          "text": "25"
+        },
+        {
+          "key": "D",
+          "text": "18"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web timeout sau 25 giây",
+      "textbook_excerpt": "Theo tài liệu (§5. Dinh dưỡng thai kỳ và cho con bú, Mục 1, Mục 2.1 & Câu hỏi tự lượng giá Bài 5): (1) Khả năng sinh con (fertility) bị ảnh hưởng bởi cân nặng và tối ưu trong giới hạn BMI từ 18,5 - 24,9 kg/m2. (2) BMI 20,8 là ngưỡng thấp cho thai kỳ bình thường (phụ nữ có BMI < 18 có thể bị vô kinh, nguy cơ không rụng trứng và vô sinh; phụ nữ béo phì BMI > 26-28 có thể gây vô sinh). (3) Phụ nữ có cân nặng bình thường có BMI trước thai kỳ từ 18,5 - 23 (ở vùng Nam Á, Tây Thái Bình Dương, giới hạn BMI lý tưởng chung là 18,5 đến 23). (4) Trong phần Câu hỏi tự lượng giá Bài 5 (câu 1: \"BMI của phụ nữ bao nhiêu là ngưỡng thấp cho thai kỳ bình thường?\"), đáp án theo đáp án bài giảng là 20,3 (Đáp án 1C).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q29",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 29,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "PN trong độ tuổi có thai nếu bị suy dinh dưỡng thì bị gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vô kinh"
+        },
+        {
+          "key": "B",
+          "text": "Sảy thai"
+        },
+        {
+          "key": "C",
+          "text": "Rong kinh"
+        },
+        {
+          "key": "D",
+          "text": "Sinh non"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§5. Dinh dưỡng thai kỳ và cho con bú, Mục 1): (1) Tình trạng dinh dưỡng của mẹ ảnh hưởng đến khả năng nâng đỡ thai kỳ để có kết cục tốt; mẹ suy dinh dưỡng có nguy cơ sinh con nhẹ cân. (2) Khả năng sinh con (fertility) bị ảnh hưởng bởi cân nặng và tối ưu trong giới hạn BMI từ 18,5 - 24,9 kg/m2. (3) Phụ nữ có BMI < 18 có thể bị vô kinh và nguy cơ không rụng trứng; nghiên cứu thấy dự trữ mỡ cơ thể thấp ở phụ nữ có liên quan với vô kinh và vô sinh (BMI 20,8 là ngưỡng thấp cho thai kỳ bình thường). (4) Phụ nữ béo phì (BMI > 26-28) có thể không rụng trứng, gây vô sinh.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q30",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 30,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Trẻ em có cân nặng theo tuổi -1,53SD, chiều cao theo tuổi -2,1SD, cân nặng theo chiều cao 0,65SD, đánh giá dinh dưỡng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Suy dinh dưỡng cấp"
+        },
+        {
+          "key": "B",
+          "text": "Không suy dinh dưỡng"
+        },
+        {
+          "key": "C",
+          "text": "Suy dinh dưỡng mạn"
+        },
+        {
+          "key": "D",
+          "text": "Suy dinh dưỡng thể nhẹ cân"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.1 & Bảng 9.1. Các tiêu chuẩn đánh giá thiếu dinh dưỡng): (1) Cân nặng theo tuổi (WA) < -2 SD (hay -2 Z-score): Đánh giá suy dinh dưỡng thể nhẹ cân. (2) Chiều cao/cao theo tuổi (HA) < -2 SD: Đánh giá suy dinh dưỡng thể thấp còi hay còn gọi là suy dinh dưỡng mạn (ảnh hưởng tăng trưởng chiều cao). (3) Cân theo cao (WH) < -2 SD: Đánh giá suy dinh dưỡng thể teo/còm hay còn gọi là suy dinh dưỡng cấp (thay đổi tỷ lệ cơ thể). (4) Xét các chỉ số của trẻ: WA = -1,53 SD (≥ -2 SD), HA = -2,1 SD (< -2 SD, thuộc suy dinh dưỡng thể thấp còi / mạn), WH = 0,65 SD (≥ -2 SD).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q31",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 31,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Nguyên nhân gây suy dinh dưỡng người già?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sống đơn độc, nhịn ăn thỉnh thoảng, răng giả"
+        },
+        {
+          "key": "B",
+          "text": "Sống đơn độc, răng giả, ít ăn thịt cá"
+        },
+        {
+          "key": "C",
+          "text": "Sống đơn độc, nhịn ăn thỉnh thoảng, ít ăn thịt cá"
+        },
+        {
+          "key": "D",
+          "text": "Răng giả, ít ăn thịt cá, nhịn ăn thỉnh thoảng"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§7. Dinh dưỡng người cao tuổi, Mục 3.1, Mục 3.2, Bảng 7.2, Bảng 7.3, Bảng 7.4 & §10. Các phương pháp đánh giá dinh dưỡng, Mục 2.3, Mục 2.6): (1) Các yếu tố đánh giá và ảnh hưởng dinh dưỡng ở người cao tuổi bao gồm mang răng giả / chất lượng răng kém (gây khó ăn, giảm thu nhập thức ăn, ảnh hưởng chất lượng và số lượng thức ăn nhập) và các yếu tố xã hội - tâm lý như sống đơn độc, cô đơn xã hội, cô độc, trầm cảm. (2) Theo Bảng 7.3 (Mười yếu tố nguy cơ gây thiếu dinh dưỡng ở người cao tuổi): Gồm Trầm cảm, cô độc; Ăn < 8 bữa có đạm/tuần; Nhịn ăn kéo dài; Uống ít sữa; Xả rác thức ăn nhiều; Bệnh tật, tàn tật; Thu nhập thấp; Không đi chợ được; Thay đổi cân nặng đột ngột; Ít ăn rau – trái cây. (3) Theo Bảng 7.4 (Dưỡng chất chính có thể nguy cơ ở người cao tuổi): Yếu tố đối tượng nguy cơ nhập kém gồm Răng giả và lượng nhập thịt kém (thiếu sắt); Lượng nhập thức ăn kém, đặc biệt ít thịt (thiếu kẽm); Lượng nhập quả và rau ít, kèm với răng giả (thiếu kali).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q32",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 32,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Người bị THA nên tránh?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm rượu trắng, giảm mặn, giảm trái cây"
+        },
+        {
+          "key": "B",
+          "text": "Giảm rượu trắng, giảm rau xanh, giảm trái cây"
+        },
+        {
+          "key": "C",
+          "text": "Giảm rượu trắng, giảm mặn, tăng trái cây"
+        },
+        {
+          "key": "D",
+          "text": "Giảm rau xanh, giảm mặn, giảm trái cây"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§3.4.1 Natri, §7 Bảng 7.4, §6 Lời khuyên dinh dưỡng & §13 Liên hệ thực tế 13 - Các chế độ ăn kiêng): (1) Natri (muối ăn) tiêu thụ nhiều góp phần gây tăng huyết áp; các hướng dẫn khuyến cáo giảm ăn mặn (giảm muối, cố gắng không quá 2 g/ngày natri tương đương 5 g muối NaCl). (2) Rượu bia được khuyến cáo hạn chế / giảm tiêu thụ (hoặc không uống) để phòng chống cao huyết áp và các bệnh mạn tính. (3) Lượng nhập rau và quả ít có liên quan đến việc góp phần gây cao huyết áp; chế độ ăn kiêng chống cao huyết áp DASH (Dietary Support to Stop Hypertension diet) có đặc điểm là giàu trái cây, rau, ngũ cốc nguyên vỏ, sữa giảm béo.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q33",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 33,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Người trưởng thành nên ăn nhóm thức ăn gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giàu đường"
+        },
+        {
+          "key": "B",
+          "text": "Giàu năng lượng"
+        },
+        {
+          "key": "C",
+          "text": "Giàu đạm"
+        },
+        {
+          "key": "D",
+          "text": "Giàu chất béo"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§6. Dinh dưỡng người trưởng thành, Mục 4.3 Chú ý, Mục 5.2 & Bảng 6.2. Phân loại thức ăn tốt và xấu): (1) Khuyến cáo nên chọn các thức ăn giàu dưỡng chất là thức ăn giàu đạm, vitamin và vi khoáng; ngược lại, thức ăn nghèo dưỡng chất nhiều đường, béo, rượu nhưng ít đạm, vitamin và khoáng chất. (2) Theo Bảng 6.2 (Phân loại thức ăn tốt và xấu): Nhóm thức ăn tốt ở nhóm chung bao gồm Nhóm chất bột đường, Nhóm rau củ quả, Nhóm giàu đạm; Thức ăn xấu bao gồm Nhóm chất béo, Đường đơn, đường đôi, Muối. (3) Nguyên tắc ăn uống lành mạnh khuyên cắt giảm chất béo bão hòa, đường đơn, hạn chế đồ ngọt và nước có ga.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q34",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 34,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Đo xương bằng chỉ số gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BMI"
+        },
+        {
+          "key": "B",
+          "text": "PBM"
+        },
+        {
+          "key": "C",
+          "text": "Xquang xương"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "BMD",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§7. Dinh dưỡng người cao tuổi, Mục 2.4. Sức khỏe xương kém & Danh mục từ viết tắt): (1) Sức khỏe xương phụ thuộc vào khối lượng xương tối đa (Peak Bone Mass, PBM). (2) PBM có thể được đo bằng mật độ khoáng xương BMD (bone mineral density). PBM đạt tối đa lúc 20-25 tuổi, mất dần chất khoáng xương từ 35-40 tuổi.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q35",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 35,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Nhóm thức ăn thuộc nhóm đèn vàng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sữa"
+        },
+        {
+          "key": "B",
+          "text": "Thịt"
+        },
+        {
+          "key": "C",
+          "text": "Muối"
+        },
+        {
+          "key": "D",
+          "text": "Cơm"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§6. Dinh dưỡng người trưởng thành, Mục 5.2. Phân loại thức ăn theo đèn đường): (1) Phân loại thức ăn theo màu đèn đường ưu tiên bao gồm 3 nhóm: Xanh (rau, quả, chất bột); Vàng (đạm, béo); Đỏ (đường đơn, muối). (2) Phân loại này được sử dụng khi điều trị trẻ thừa cân – béo phì: cần tránh các thức ăn nhóm đỏ, hạn chế các thức ăn nhóm vàng, ưu tiên dùng thức ăn nhóm xanh. (3) Nhóm đạm (thuộc nhóm đèn vàng) bao gồm các thức ăn nguồn đạm như thịt, cá, hải sản, trứng, sữa, đậu đỗ.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q36",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 36,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân có BMI= 17,6 kg/m^2, đánh giá mức suy dinh dưỡng",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nặng"
+        },
+        {
+          "key": "B",
+          "text": "Trung Bình"
+        },
+        {
+          "key": "C",
+          "text": "Nhẹ"
+        },
+        {
+          "key": "D",
+          "text": "Không suy dinh dưỡng"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Dựa vào thang phân loại mức độ thiếu dinh dưỡng theo BMI ở người lớn (ngưỡng 17 đến < 18,5 kg/m²).",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân có chỉ số BMI = 17,6 kg/m².\n- Đối chiếu y lý: Phân loại suy dinh dưỡng ở người lớn theo BMI: Suy dinh dưỡng nhẹ (BMI từ 17 đến < 18,5 kg/m²); Suy dinh dưỡng trung bình (BMI từ 16 đến < 17 kg/m²); Suy dinh dưỡng nặng (BMI < 16 kg/m²). Chỉ số 17,6 kg/m² nằm trong khoảng 17 đến < 18,5 kg/m².\n- Loại trừ phương án:\n + A: Suy dinh dưỡng nặng khi BMI < 16 kg/m².\n + B: Suy dinh dưỡng trung bình khi BMI từ 16 đến < 17 kg/m².\n + D: Không suy dinh dưỡng khi BMI ≥ 18,5 kg/m².\n- Kết luận: Đánh giá bệnh nhân ở mức suy dinh dưỡng nhẹ. Đáp án C.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.1, Bảng 9.1 Các tiêu chuẩn đánh giá thiếu dinh dưỡng & Bảng 9.2 Phân loại dinh dưỡng theo BMI): (1) Phân loại suy dinh dưỡng ở người lớn theo BMI bao gồm: Suy dinh dưỡng nhẹ (BMI từ 17 đến < 18,5 kg/m2); Suy dinh dưỡng trung bình (BMI từ 16 đến < 17 kg/m2); Suy dinh dưỡng nặng (BMI < 16 kg/m2). (2) Với bệnh nhân có BMI = 17,6 kg/m2, chỉ số này nằm trong khoảng từ 17 đến < 18,5 kg/m2 nên được đánh giá là suy dinh dưỡng mức độ nhẹ.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q37",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 37,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Đánh giá tiết chế chính xác nhất",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gợi nhớ 24h"
+        },
+        {
+          "key": "B",
+          "text": "Bảng tần số thức ăn"
+        },
+        {
+          "key": "C",
+          "text": "Nhật ký ăn uống"
+        },
+        {
+          "key": "D",
+          "text": "Đánh giá qua phiếu trả lời"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 4.1. Đánh giá tiêu thụ thức ăn ở mức độ cá nhân): (1) Các phương pháp bao gồm gợi nhớ 24 giờ, ghi chép thức ăn (nhật ký ăn uống / food record), và ghi chép khối lượng thức ăn được cân. Nếu số ngày đánh giá càng tăng, lượng thức ăn của cá nhân đánh giá càng chính xác. (2) Phương pháp Ghi chép thức ăn được cân (weighted food record) có ích lợi là chính xác; phương pháp Ghi chép thức ăn (food record) rất giá trị. (3) Bảng tần số thức ăn (FFQ) có nguyên tắc là hy sinh sự đo lường chính xác để tìm thông tin thô liên quan đến thời khoảng lâu dài; Gợi nhớ 24 giờ có giới hạn do người trả lời có trí nhớ kém và báo cáo thấp hơn thực tế.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q38",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 38,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Đánh giá thể chất trẻ < 5 tuổi dựa vào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vòng cánh tay"
+        },
+        {
+          "key": "B",
+          "text": "Vòng eo"
+        },
+        {
+          "key": "C",
+          "text": "Vòng hông"
+        },
+        {
+          "key": "D",
+          "text": "Vòng đầu"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.1 & Mục 3.2): (1) Vòng đầu (Head circumference, HC) thường dùng để đánh giá tăng trưởng ở trẻ nhỏ và bất thường phát triển brain/não; có thể theo dõi sự phát triển và tăng trưởng ở trẻ em với biểu đồ tăng trưởng bằng cách vẽ hàng loạt cân nặng, chiều cao, vòng đầu theo thời gian và nối lại. (2) Vòng cánh tay (MAC / MUAC) phản ánh khối cơ nạc, hữu ích trong sàng lọc teo cơ trong suy dinh dưỡng. (3) Vòng eo phản ánh ứ mỡ tạng và nhạy cảm với thay đổi cân nặng; Vòng hông (và tỷ số vòng eo/vòng hông WHR) dùng để xác định phân bố mỡ vùng trung tâm và ngoại biên.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q39",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 39,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Nguy cơ gây tử vong đứng thứ nhất thế giới?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng đường huyết"
+        },
+        {
+          "key": "B",
+          "text": "Tăng huyết áp"
+        },
+        {
+          "key": "C",
+          "text": "Bất động thể chất"
+        },
+        {
+          "key": "D",
+          "text": "Béo phì"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§8. Vận động và hoạt động thể chất, Mục Khuyến cáo hoạt động thể chất - WHO 2010): (1) Các nghiên cứu cho thấy 5 nguy cơ hàng đầu theo thứ tự là cao huyết áp (13%), hút thuốc (9%), tăng đường máu (6%), bất động thể chất (6%), và thừa cân béo phì (5%). (2) Bất động thể chất (physical inactivity) đã được xác định như yếu tố nguy cơ đứng hàng thứ tư đối với tử vong toàn cầu (6% tử vong toàn bộ).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q40",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 40,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân 56 tuổi, BMI = 31, bệnh cảnh có thể gặp?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alzheimer"
+        },
+        {
+          "key": "B",
+          "text": "Ngưng thở khi ngủ"
+        },
+        {
+          "key": "C",
+          "text": "Giảm đề kháng insulin"
+        },
+        {
+          "key": "D",
+          "text": "Hạ huyết áp"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Lưu ý biến chứng hô hấp do quá trình tích tụ mỡ vùng cổ chèn ép đường thở ở bệnh nhân béo phì.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân 56 tuổi, BMI = 31 kg/m² (xác định béo phì).\n- Đối chiếu y lý: Ở người béo phì, sự tích tụ mô mỡ quá mức ở vùng cổ làm hẹp đường hô hấp trên khi nằm, dẫn đến hội chứng ngưng thở khi ngủ do tắc nghẽn. Ngoài ra béo phì làm TĂNG đề kháng insulin và TĂNG huyết áp.\n- Loại trừ phương án:\n + A. Alzheimer: Không phải biến chứng cấp/mãn tính điển hình liên quan trực tiếp đến cơ chế của BMI 31 như ngưng thở khi ngủ.\n + C. Giảm đề kháng insulin: Sai, béo phì gây TĂNG đề kháng insulin.\n + D. Hạ huyết áp: Sai, béo phì là yếu tố nguy cơ chính gây TĂNG huyết áp.\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§13. Béo phì, Mục 3.1, Mục 3.2, Mục 3.5 & Mục 3.6): (1) Người có BMI = 31 kg/m2 thuộc phân loại béo phì (BMI ≥ 30 kg/m2). (2) Biến chứng phổi ở bệnh nhân béo phì bao gồm tình trạng ngưng thở khi ngủ (do quá nhiều mỡ ở cổ chèn ép đường thở khi ngủ, có thể bị ngừng thở nhiều lần trong đêm). (3) Về chuyển hóa và tim mạch, béo phì gây ra tình trạng tăng đề kháng insulin (hội chứng đề kháng insulin, dẫn tới đái tháo đường típ 2) và tăng huyết áp (là yếu tố nguy cơ quan trọng của tăng huyết áp, suy tim, bệnh mạch vành).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q41",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 41,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Ăn chất xơ tan giúp gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vi khuẩn có ích ở ruột già tiêu hóa chất xơ tan, tạo acid béo chuỗi ngắn"
+        },
+        {
+          "key": "B",
+          "text": "Tạo khối phân"
+        },
+        {
+          "key": "C",
+          "text": "Kích thích ruột tống phân"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§2. Carbohydrate, Mục 2.4. Chất xơ, Bảng 2.2 & Liên hệ thực tế): (1) Vi khuẩn có ích ở ruột già tiêu hóa chất xơ hòa tan (chất xơ tan), tạo acid béo chuỗi ngắn, do đó gây giảm tổng hợp cholesterol trong gan. (2) Chất xơ tan/nhầy (như pectin, gum, chất nhầy) có tác dụng sinh lý là làm chậm làm trống dạ dày, chậm hấp thu glucose, ức chế hấp thu cholesterol và acid mật giàu cholesterol ở ruột non, làm giảm cholesterol máu. (3) Theo Bảng 2.2 (Phân loại chất xơ), tác dụng sinh lý \"tăng khối phân\" và \"giảm thời gian di chuyển qua ruột\" thuộc về nhóm chất xơ Không lên men / Không tan (như lignin, cellulose, hemicellulose).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q42",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 42,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Acid béo omega-3 cần thiết nhất là?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Acid oleic"
+        },
+        {
+          "key": "B",
+          "text": "Acid linolenic"
+        },
+        {
+          "key": "C",
+          "text": "DHA"
+        },
+        {
+          "key": "D",
+          "text": "EPA"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§2. Các đại chất dinh dưỡng, Mục Acid béo omega-3-6-9, Mục 3.5 Acid béo cần thiết, Hình 2.6 Phân loại acid béo nhiều liên kết đôi & Đáp án câu hỏi tự lượng giá Bài 2): (1) Các acid béo cần thiết (thiết yếu, cần ăn vào) bao gồm acid linoleic (acid béo omega-6) và acid alpha-linolenic / acid linolenic (acid béo omega-3). (2) DHA (Docosahexaenoic acid) và EPA (Eicosapentaenoic acid) là các acid béo thuộc họ omega-3 được tổng hợp/dẫn xuất từ acid alpha-linolenic. (3) Trong phần Câu hỏi tự lượng giá Bài 2 (câu 3: \"Acid béo omega-3 cần thiết là chất nào?\"), đáp án theo đáp án bài giảng là Acid linolenic (Đáp án 3B).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q43",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 43,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Hệ quả của ăn nhiều protein?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng tạo acid uric trong máu"
+        },
+        {
+          "key": "B",
+          "text": "Tăng lượng ure trong nước tiểu"
+        },
+        {
+          "key": "C",
+          "text": "Tiêu chảy"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§2. Các đại chất dinh dưỡng, Mục 4.7. Hệ quả của ăn nhiều protein): (1) Chế độ ăn giàu sản phẩm động vật (nhiều protein) dẫn đến giảm các chất nguồn gốc thực vật (chất xơ, vitamin, khoáng chất) và giàu chất béo bão hòa, cholesterol. (2) Gây mất calci trong nước tiểu. (3) Ăn nhiều thịt đỏ/chế biến làm tăng nguy cơ ung thư đại tràng. (4) Đối với thận: Ăn nhiều protein gây tăng gánh nặng trên thận, dẫn đến thải nitơ (nito) dư thừa ở dạng urea (ure) và góp phần tạo sỏi thận. (5) Ăn nhiều protein gây tăng lượng nước tiểu dẫn đến mất nước.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q45",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 45,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân nữ 56 tuổi, khám sức khỏe có BMI 28. Không có bệnh lý đi kèm. Chu vi vòng eo 89 cm của bệnh nhân phản ánh hiện tượng nào sau đây liên quan với rối loạn chuyển hoá?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các tạng trong bụng to ra"
+        },
+        {
+          "key": "B",
+          "text": "Tăng lượng mỡ trong bụng"
+        },
+        {
+          "key": "C",
+          "text": "Nước nhiều trong bụng"
+        },
+        {
+          "key": "D",
+          "text": "Tăng lượng mỡ da bụng"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Phân biệt giữa lượng mỡ nội tạng (trong bụng) và mỡ dưới da trong mối liên quan tới rối loạn chuyển hóa.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân nữ 56 tuổi, BMI 28 kg/m², chu vi vòng eo 89 cm (vượt ngưỡng chuẩn béo bụng ở nữ).\n- Đối chiếu y lý: Chu vi vòng eo phản ánh tình trạng tích tụ mỡ nội tạng (tăng lượng mỡ trong bụng). Lượng mỡ nội tạng này giải phóng nhiều acid béo tự do và các cytokine viêm vào tĩnh mạch cửa, liên quan trực tiếp và chặt chẽ nhất với các rối loạn chuyển hóa.\n- Loại trừ phương án:\n + A: Tăng vòng eo do tích tụ mỡ chứ không phải do kích thước các tạng to ra.\n + C: Nước nhiều trong bụng là tình trạng cổ trướng, không phải hiện tượng sinh mỡ liên quan đến BMI và vòng eo do béo phì.\n + D: Mỡ dưới da bụng ít có độc tính chuyển hóa hơn so với mỡ nội tạng (mỡ trong bụng).\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.2 & §13. Béo phì, Mục Vòng eo, Mục 3.4): (1) Chu vi vòng eo (waist) được dùng đánh giá sự phân bố mỡ trong cơ thể, phản ánh ứ mỡ tạng và tương quan chặt chẽ với lượng mỡ tạng / mỡ nội tạng trong bụng. (2) Ngưỡng chu vi vòng eo tăng (béo bụng / béo phì trung tâm) ở người châu Á là ≥ 90 cm đối với nam và ≥ 80 cm đối với nữ (ở người da trắng là ≥ 102 cm ở nam và ≥ 88 cm ở nữ). Với bệnh nhân nữ 56 tuổi có vòng eo 89 cm (vượt ngưỡng 80 cm ở người châu Á và 88 cm ở người da trắng), điều này phản ánh tình trạng béo bụng / tăng tích tụ mỡ tạng trong bụng. (3) Mỡ tạng / mỡ nội tạng trong bụng có bằng chứng liên hệ chặt chẽ với các rối loạn chuyển hóa (tình trạng đề kháng insulin, đái tháo đường típ 2, rối loạn lipid máu, hội chứng chuyển hóa).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q45_1",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 45,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Yếu tố tăng chuyển hóa cơ bản?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hút thuốc lá"
+        },
+        {
+          "key": "B",
+          "text": "đáp án trống"
+        },
+        {
+          "key": "C",
+          "text": "đáp án trống"
+        },
+        {
+          "key": "D",
+          "text": "đáp án trống"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§4. Nhu cầu năng lượng, Mục 2.1. Chuyển hóa cơ bản & Đáp án câu hỏi tự lượng giá Bài 4): (1) Các yếu tố làm tăng tốc độ chuyển hóa cơ bản (BMR) gồm: Tăng khối nạc cơ thể (quan trọng nhất); Tăng diện tích bề mặt cơ thể trên thể tích cơ thể; Nam giới (do khối nạc cơ thể lớn hơn); Hormone giáp; Hoạt động hệ thần kinh (giải phóng norepinephrine); Thai kỳ; Sử dụng caffeine, thuốc lá (tuy nhiên sử dụng thuốc lá để tăng kiểm soát cân nặng không được khuyến cáo). (2) Trong phần Câu hỏi tự lượng giá Bài 4 (câu 2: \"Yếu tố làm tăng chuyển hóa cơ bản là gì?\"), đáp án theo đáp án bài giảng là Hút thuốc lá (Đáp án 2B).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q46",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 46,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân bị viêm phổi, bệnh nhân đang 100kg thì sụt còn bao nhiêu ký sẽ cần quan tâm điều trị?",
+      "options": [
+        {
+          "key": "A",
+          "text": "11kg trong 4 tuần"
+        },
+        {
+          "key": "B",
+          "text": "11kg trong 7 tháng"
+        },
+        {
+          "key": "C",
+          "text": "6kg trong 4 tuần"
+        },
+        {
+          "key": "D",
+          "text": "6kg trong 7 tháng"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Hãy áp dụng tiêu chuẩn đánh giá sụt cân có ý nghĩa lâm sàng dựa trên phần trăm trọng lượng ban đầu trong khoảng thời gian 1 tháng hoặc 6 tháng.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân nặng 100 kg bị viêm phổi và có tình trạng sụt cân.\n- Đối chiếu y lý: Theo tiêu chuẩn đánh giá dinh dưỡng, sụt cân có ý nghĩa và cần quan tâm điều trị khi bệnh nhân sụt > 5% cân nặng trong 1 tháng (4 tuần) hoặc > 10% cân nặng trong 6 tháng. Với bệnh nhân 100 kg, 5% tương ứng 5 kg trong 4 tuần (do đó sụt 6 kg trong 4 tuần vượt mức 5% này).\n- Loại trừ phương án: Các phương án khác đưa ra mức sụt cân hoặc thời gian không đạt ngưỡng đánh giá sụt cân nặng đáng kể (ví dụ 11kg trong 4 tuần là quá cao, hoặc 6kg/11kg trong 7 tháng không phù hợp với mốc chuẩn 1 tháng hay 6 tháng).\n- Kết luận: Chọn đáp án C vì sụt 6kg trong 4 tuần (>5% trọng lượng cơ thể ban đầu) là mức sụt cân cần quan tâm điều trị.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 5.2 Sụt cân & Bảng 9.3 Đánh giá sụt cân): (1) Mức độ sụt cân đánh giá theo tỷ lệ cân nặng ban đầu; sụt cân có ý nghĩa nếu hơn 5% trong thời gian ngắn (1 tháng / 4 tuần) và 10% trong thời gian dài (6 tháng). (2) Tiêu chuẩn đánh giá sụt cân theo Bảng 9.3: Trong 1 tháng (4 tuần), sụt cân đáng kể là 5% và sụt cân nặng là > 5%; Trong 6 tháng, sụt cân đáng kể là 10% và sụt cân nặng là > 10%. (3) Với bệnh nhân nặng 100 kg: 5% cân nặng tương đương 5 kg (sụt 6 kg trong 4 tuần tức > 5% cân nặng ban đầu trong 1 tháng, thuộc mức sụt cân nặng cần quan tâm điều trị); 10% cân nặng tương đương 10 kg (trong 6 tháng).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q47",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 47,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Xác định vị trí đo vòng eo?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngang rốn"
+        },
+        {
+          "key": "B",
+          "text": "Điểm giữa bờ sườn dưới và mào chậu, cuối thì hít vào"
+        },
+        {
+          "key": "C",
+          "text": "Điểm giữa bờ sườn dưới và mào chậu, cuối thì thở ra"
+        },
+        {
+          "key": "D",
+          "text": "Ngang mào chậu"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.2. Đo lường nhân trắc bộ phận): Vòng eo (waist) được đo tại vị trí chính giữa bờ sườn dưới và mào chậu, lúc cuối thở ra (phản ánh ứ mỡ tạng và nhạy cảm với thay đổi cân nặng).",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q48",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 48,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Một bệnh nhân có cân nặng 61kg, chiều cao 1m,55. Đánh giá thể trạng bệnh nhân này?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình thường"
+        },
+        {
+          "key": "B",
+          "text": "Béo phì độ I"
+        },
+        {
+          "key": "C",
+          "text": "Béo phì độ II"
+        },
+        {
+          "key": "D",
+          "text": "Thừa cân"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Áp dụng công thức tính BMI và đối chiếu với bảng phân loại dinh dưỡng theo BMI áp dụng cho người châu Á hoặc phân độ chung.",
+      "formula_work": "BMI = 61 / (1,55)^2 = 25,39 kg/m^2",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cân nặng 61 kg, chiều cao 1,55 m.\n- Đối chiếu y lý: Tính chỉ số BMI = 61 / (1,55)^2 = 25,39 kg/m^2. Theo bảng phân loại béo phì (WHO cho người châu Á hoặc phân độ chung), mức BMI từ 25,0 đến < 30 kg/m^2 tương ứng với phân độ béo phì độ I.\n- Loại trừ phương án: Mức BMI 25,39 kg/m^2 vượt quá mức bình thường (18,5 - 22,9) và vượt mức thừa cân/quá cân thông thường theo chuẩn châu Á (23,0 - 24,9), đồng thời chưa đạt mức béo phì độ II (≥ 30).\n- Kết luận: Chọn đáp án B.",
+      "textbook_excerpt": "Theo tài liệu (§10. Các phương pháp đánh giá dinh dưỡng, Mục 3.1 & §13. Béo phì, Mục 1.2, Bảng 9.2, Bảng 13.1 & Bảng 13.3): (1) Chỉ số khối cơ thể (BMI) được tính theo công thức: BMI = Cân nặng (kg) / [Chiều cao (m)]2. Với cân nặng 61 kg và chiều cao 1,55 m, chỉ số BMI = 61 / (1,55)2 = 25,39 kg/m2. (2) Theo Bảng 9.2 (Phân loại dinh dưỡng theo BMI chung) và Bảng 13.1 (Phân độ BMI Châu Âu): Mức BMI từ 25 đến < 30 kg/m2 (hoặc > 25 kg/m2) được phân loại là Thừa cân / Quá cân. (3) Theo Bảng 13.1 và Bảng 13.3 (Phân loại BMI cho người Châu Á): Bình thường là từ ≥ 18,5 đến < 23 kg/m2; Quá cân là từ ≥ 23 đến < 25 kg/m2; Béo phì là > 25 kg/m2, trong đó Béo phì độ I là từ ≥ 25 đến < 30 kg/m2 và Béo phì độ II là từ ≥ 30 kg/m2.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q49",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 49,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Nguy cơ của chế độ ăn nhiều protein là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu năng lượng do protein không là nguồn cung cấp năng lượng chính"
+        },
+        {
+          "key": "B",
+          "text": "Protein chất lượng kém do thức ăn thường có nguồn gốc động vật"
+        },
+        {
+          "key": "C",
+          "text": "Thiếu chất xơ do giảm nguồn thức ăn từ thực vật"
+        },
+        {
+          "key": "D",
+          "text": "Gây tiêu chảy do quá trình tiêu hóa không kịp"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§2. Các đại chất dinh dưỡng, Mục 4.7. Hệ quả của ăn nhiều protein): (1) Protein thường từ nguồn động vật; chế độ ăn giàu sản phẩm động vật (nhiều protein) dẫn đến giảm các chất có nguồn gốc thực vật: chất xơ, vitamin (folate...), khoáng chất (magiê...), hóa chất thực vật; đồng thời giàu chất béo bão hòa, cholesterol. (2) Chế độ ăn giàu protein gây mất calci trong nước tiểu. (3) Ăn nhiều thịt đỏ, đặc biệt ở dạng đã chế biến làm tăng nguy cơ ung thư đại tràng. (4) Đối với thận, ăn nhiều protein gây tăng gánh nặng trên thận, dẫn đến thải nitơ (nito) dư thừa ở dạng urea và góp phần tạo sỏi thận. (5) Ăn nhiều protein gây tăng lượng nước tiểu dẫn đến mất nước.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q50",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 50,
+      "group_id": 8,
+      "group_name": "Hình ảnh",
+      "stem": "Cơ chế suy dinh dưỡng do đói?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm nhập dai dẳng"
+        },
+        {
+          "key": "B",
+          "text": "Dị hóa đạm trung bình từ cơ"
+        },
+        {
+          "key": "C",
+          "text": "Thay đổi dinh dưỡng chuyển hóa đặc hiệu"
+        }
+      ],
+      "answer": null,
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": null,
+      "formula_work": null,
+      "explanation": "Lỗi batch lý thuyết: Gemini API và Gemini Web đều lỗi. API: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'Resource has been exhausted (e.g. check quota).', 'status': 'RESOURCE_EXHAUSTED'}}; Web: Gemini Web đã bị tạm khóa trong phiên này. Cập nhật GEMINI_SECURE_1PSID và GEMINI_SECURE_1PSIDTS trong file .env.",
+      "textbook_excerpt": "Theo tài liệu (§12. Suy dinh dưỡng, Mục 3 Sinh lý bệnh, Mục 3.1 Đói & Bảng 12.1 Phân biệt marasmus và kwashiorkor): (1) Hai nhóm chính gây cân bằng năng lượng âm tính trong suy dinh dưỡng là: do đói (thiếu cung cấp dinh dưỡng) và do stress (gây phản ứng viêm làm tăng dị hóa). (2) Đói là trường hợp thu nhập năng lượng giảm xuống bằng zero; cơ thể thích nghi bằng cách sử dụng dự trữ từ kho năng lượng (phân hủy protein từ cơ xương ở giai đoạn đầu 3-4 ngày để tân tạo glucose, sau đó kích thích tiêu mỡ tạo thể keton, não sử dụng dần đến 2/3 nhu cầu từ keton; khi dự trữ chất béo cạn kiệt, protein cấu trúc mới bị hủy hoại). (3) Theo Bảng 12.1: Thể Marasmus (suy dinh dưỡng thể teo/do đói kéo dài) có cơ chế là \"Giảm nhập năng lượng và protein kéo dài, có/không viêm toàn thân\" (thời gian hình thành: tháng hoặc năm).",
       "note_ref": null,
       "image": null
     }
