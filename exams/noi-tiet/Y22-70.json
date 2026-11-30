@@ -5,7 +5,7 @@
   "subject_label": "Nội Tiết",
   "title": "Y22-70",
   "default_time_sec": 3600,
-  "question_count": 86,
+  "question_count": 88,
   "questions": [
     {
       "id": "Y22-70_Q1",
@@ -39,7 +39,7 @@
       "student_note": null,
       "hint": "Quan sát khoảng chứa dịch não tủy hình ngôi sao/ngũ giác tăng tín hiệu nằm ngay phía trên hố yên trên hình ảnh MRI lát cắt ngang.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Phim MRI sọ não chuỗi xung T2 lát cắt ngang qua vùng đáy não, mũi tên vàng chỉ vào vùng bể chứa dịch brain/dịch não tủy (tăng tín hiệu sáng) hình ngôi sao nằm ở vị trí phía trên hố yên.\n- Đối chiếu y lý: Bể trên yên (suprasellar cistern) là một bể dịch não tủy quan trọng vùng đáy não có hình ngôi sao năm cánh hoặc sáu cánh, bao quanh giao thoa thị giác và cuống tuyến yên.\n- Loại trừ phương án:\n + A (Giao thoa thị giác): Là cấu trúc mô thần kinh dạng dải hình chữ X nằm bên trong bể trên yên, không phải là toàn bộ khoảng bể dịch được chỉ định.\n + B (Cuống tuyến yên): Là cấu trúc dạng dải nhỏ nối vùng hạ đồi với tuyến yên nằm ở trung tâm bể.\n + D (Dải thị): Là phần tiếp nối sau giao thoa thị chạy về phía sau tới thể gối ngoài.\n- Kết luận: Cấu trúc được chỉ bởi mũi tên vàng là Bể trên yên (Đáp án C).",
+      "explanation": "- Dữ kiện cốt lõi: Phim MRI sọ não chuỗi xung T2 lát cắt ngang qua vùng đáy não, mũi tên vàng chỉ vào vùng bể chứa dịch não tủy (tăng tín hiệu sáng) hình ngôi sao nằm ở vị trí phía trên hố yên.\n- Đối chiếu y lý: Bể trên yên (suprasellar cistern) là một bể dịch não tủy quan trọng vùng đáy não có hình ngôi sao năm cánh hoặc sáu cánh, bao quanh giao thoa thị giác và cuống tuyến yên.\n- Loại trừ phương án:\n + A (Giao thoa thị giác): Là cấu trúc mô thần kinh dạng dải hình chữ X nằm bên trong bể trên yên, không phải là toàn bộ khoảng bể dịch được chỉ định.\n + B (Cuống tuyến yên): Là cấu trúc dạng dải nhỏ nối vùng hạ đồi với tuyến yên nằm ở trung tâm bể.\n + D (Dải thị): Là phần tiếp nối sau giao thoa thị chạy về phía sau tới thể gối ngoài.\n- Kết luận: Cấu trúc được chỉ bởi mũi tên vàng là Bể trên yên (Đáp án C).",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": "assets/Q1_1_p1.png"
@@ -236,7 +236,7 @@
       "num": 7,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "BN nghi ngờ có HC Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào đểchẩn đoán về tình trạng rối loạn hormone?",
+      "stem": "BN nghi ngờ có HC Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào để chẩn đoán về tình trạng rối loạn hormone?",
       "options": [
         {
           "key": "A",
@@ -470,7 +470,7 @@
         },
         {
           "key": "C",
-          "text": "Bình thường Nếu cortisol sau 30-60p trên 18 mg/dl thì phải thực hiện nghiệm pháp hạđường huyết bằng insulin để phân biệt đáp án B và C."
+          "text": "Bình thường Nếu cortisol sau 30-60p trên 18 mg/dl thì phải thực hiện nghiệm pháp hạ đường huyết bằng insulin để phân biệt đáp án B và C."
         },
         {
           "key": "D",
@@ -582,6 +582,10 @@
         {
           "key": "C",
           "text": "Hoạt hoá hệ RAA"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết Na+ ở ống lượn xa"
         }
       ],
       "answer": "A",
@@ -590,7 +594,7 @@
       "student_note": null,
       "hint": "Nhớ lại cơ chế tác động của aldosterone lên biểu mô ống lượn xa và ống góp qua thụ thể nhân.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường aldosterone biểu hiện tăng huyết áp; cần xác định cơ chế phân tử/tế bào gây ra tình trạng này.\n- Đối chiếu y lý: Aldosterone khuếch tán vào tế bào biểu mô ống lượn xa và ống góp, gắn với thụ thể mineralocorticoid (MR) trong bào tương rồi chuyển vào nhân để kích hoạt phiên mã gen, làm tăng biểu hiện và tổng hợp các kênh natri biểu mô (ENaC) ở bờ lòng ống. Tăng kênh Na⁺ thúc đẩy tái hấp thu Na⁺ và nước vào máu, làm tăng thể tích nội mạch và gây tăng huyết áp.\n- Loại trừ phương án: Phương án B sai vì tăng huyết áp ở đây không bắt nguồn từ cường giao cảm. Phương án C sai vì cường aldosterone nguyên phát sẽ gây ức chế ngược hệ renin-angiotensin (RAA làm giảm renin), không phải hoạt hóa hệ RAA.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường aldosterone biểu hiện tăng huyết áp; cần xác định cơ chế phân tử/tế bào gây ra tình trạng này.\n- Đối chiếu y lý: Aldosterone khuếch tán vào tế bào biểu mô ống lượn xa và ống góp, gắn với thụ thể mineralocorticoid (MR) trong bào tương rồi chuyển vào nhân để kích hoạt phiên mã gen, làm tăng biểu hiện và tổng hợp các kênh natri biểu mô (ENaC) ở bờ lòng ống. Tăng kênh Na⁺ thúc đẩy tái hấp thu Na⁺ và nước vào máu, làm tăng thể tích nội mạch và gây tăng huyết áp.\n- Loại trừ phương án: Phương án B sai vì tăng huyết áp ở đây không bắt nguồn từ cường giao cảm. Phương án C sai vì cường aldosterone nguyên phát sẽ gây ức chế ngược hệ renin-angiotensin (RAA làm giảm renin), không phải hoạt hóa hệ RAA. Phương án D sai vì aldosterone làm tăng tái hấp thu (không phải tăng bài tiết) Na⁺ ở ống lượn xa và ống góp.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 4. Sinh lý hormone thượng thận - Mục 1.2.2 \"Các tác động của aldosterone tại mô đích\", Mục 1.2.3 / Hình 4.2 & CÂU HỎI TỰ LƯỢNG GIÁ Bài 4):\n1. Cơ chế tác động của Aldosterone tại ống thận:\n - Aldosterone từ máu khuếch tán qua màng tế bào biểu mô (ống lượn xa và ống góp), gắn với thụ thể tương ứng (MR) trong bào tương. Phức hợp hormone – thụ thể di chuyển vào nhân tế bào biểu mô, kích hoạt sự phiên mã của gen mã hóa kênh Na⁺ biểu mô (kích thích sự tổng hợp và đưa lên màng các protein bao gồm kênh Na⁺ trên bờ lòng ống, kênh K⁺ và bơm Na⁺-K⁺-ATPase trên bờ màng đáy).\n - Tăng biểu hiện các kênh Na⁺ giúp tái hấp thu chủ động ion Na⁺ từ dịch ống về lại máu, kéo theo sự di chuyển thụ động của nước, đồng thời bài tiết K⁺ và H⁺ ra nước tiểu.\n2. Cơ chế gây tăng huyết áp trong cường / tăng bài tiết aldosterone:\n - Sự gia tăng nồng độ và tác động của aldosterone làm tăng tái hấp thu Na⁺ và nước ở ống lượn xa và ống góp, dẫn đến làm tăng thể tích dịch ngoại bào và tăng thể tích máu, từ đó gây tăng huyết áp (tăng áp suất động mạch).",
       "note_ref": null,
       "image": null
@@ -750,7 +754,7 @@
       "num": 21,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Glucocagon có tác dụng tăng đường huyết đói, cơ chế của quá trình này là?",
+      "stem": "Glucagon có tác dụng tăng đường huyết đói, cơ chế của quá trình này là?",
       "options": [
         {
           "key": "A",
@@ -763,6 +767,10 @@
         {
           "key": "C",
           "text": "Tăng tổng hợp glycogen"
+        },
+        {
+          "key": "D",
+          "text": "Tăng vận chuyển glucose vào tế bào cơ"
         }
       ],
       "answer": "A",
@@ -771,7 +779,7 @@
       "student_note": null,
       "hint": "Glucagon huy động nguồn năng lượng bằng cách tạo glucose mới từ các tiền chất không phải carbohydrate.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Cơ chế tăng đường huyết đói của Glucagon.\n- Đối chiếu y lý: Khi đói, Glucagon kích thích tăng phân giải glycogen và đẩy mạnh quá trình tân tạo glucose (gluconeogenesis) tại gan từ amino acid, glycerol và lactate để duy trì nồng độ glucose máu.\n- Loại trừ phương án: Glucagon thúc đẩy dị hóa lipid (tăng giáng hóa lipid) và phân giải glycogen (giảm tổng hợp glycogen và lipid).\n- Kết luận: Cơ chế là tăng tân tạo glucose (Đáp án A).",
+      "explanation": "- Dữ kiện cốt lõi: Cơ chế tăng đường huyết đói của Glucagon.\n- Đối chiếu y lý: Khi đói, Glucagon kích thích tăng phân giải glycogen và đẩy mạnh quá trình tân tạo glucose (gluconeogenesis) tại gan từ amino acid, glycerol và lactate để duy trì nồng độ glucose máu.\n- Loại trừ phương án: Glucagon thúc đẩy dị hóa lipid (tăng giáng hóa lipid) và phân giải glycogen (giảm tổng hợp glycogen và lipid). Phương án D sai vì tăng vận chuyển glucose vào tế bào cơ là tác dụng của insulin, không phải của glucagon.\n- Kết luận: Cơ chế là tăng tân tạo glucose (Đáp án A).",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 6. Sinh lý hormone tụy nội tiết - Mục 3.1 & Mục 3.2):\n1. Tác dụng tăng phóng thích glucose máu của Glucagon tại mô gan:\n - Glucagon do các tế bào alpha đảo tụy bài tiết khi nồng độ glucose huyết giảm (dưới 70 mg/dL), có tác dụng thúc đẩy sự dị hóa, huy động glucose và acid béo từ nơi dự trữ.\n - Tại tế bào gan, glucagon gắn vào thụ thể màng liên kết protein G làm tăng tạo AMP vòng (cAMP), dẫn đến tăng phóng thích glucose vào máu thông qua 2 cơ chế:\n (1) Thoái biến glycogen dự trữ: cAMP kích thích enzyme protein kinase hoạt hóa phosphorylase xúc tác thủy phân glycogen thành G-6-P, rồi nhờ enzyme G-6-Pase ly giải thành glucose tự do đưa vào máu.\n (2) Tân tạo glucose (gluconeogenesis): cAMP hoạt hóa các enzyme tham gia chuỗi phản ứng tân tạo glucose từ các tiền chất không phải carbohydrate (như các acid amin, glycerol), nhất là enzyme PEPCK (phosphoenolpyruvate carboxykinase) giúp chuyển pyruvate thành phosphoenolpyruvate.\n2. Mối liên hệ với sự điều hòa:\n - Khi glucose huyết giảm dưới 70 mg/dL hoặc khi nồng độ acid amin (alanin, arginine) trong máu tăng, bài tiết glucagon tăng giúp đẩy mạnh quá trình tân tạo glucose tại gan.",
       "note_ref": null,
       "image": null
@@ -1227,15 +1235,32 @@
       "num": 34,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Mục đích của nghiệm pháp cosyntropin là gì? Khảo sát suy tuyến thượng thận nguyên phát qua hai hormone trong huyết tương là cortisol và ACTH",
-      "options": [],
+      "stem": "Mục đích của nghiệm pháp cosyntropin là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khảo sát suy tuyến thượng thận nguyên phát qua hai hormone trong huyết tương là cortisol và ACTH"
+        },
+        {
+          "key": "B",
+          "text": "Chẩn đoán hội chứng Cushing nội sinh qua nồng độ cortisol máu lúc 8 giờ sáng"
+        },
+        {
+          "key": "C",
+          "text": "Phân biệt u tuyến yên tiết ACTH với hội chứng ACTH lạc chỗ"
+        },
+        {
+          "key": "D",
+          "text": "Đánh giá chức năng tuyến giáp qua hai hormone trong huyết tương là TSH và T4"
+        }
+      ],
       "answer": "A",
       "status": "ai_only",
       "legacy_key": null,
       "student_note": null,
       "hint": "Nghiệm pháp kích thích bằng ACTH tổng hợp dùng để đánh giá khả năng dự trữ và sản xuất cortisol của vỏ tuyến thượng thận.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Nghiệm pháp Cosyntropin (tiêm ACTH tổng hợp).\n- Đối chiếu y lý: Nghiệm pháp cosyntropin được chỉ định nhằm khảo sát và xác định chẩn đoán suy tuyến thượng thận nguyên phát thông qua việc đo nồng độ cortisol và ACTH trong huyết tương trước và sau khi kích thích.\n- Loại trừ phương án: Đề bài đã đưa ra mục đích khảo sát chính xác của nghiệm pháp cosyntropin.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Nghiệm pháp Cosyntropin (tiêm ACTH tổng hợp).\n- Đối chiếu y lý: Nghiệm pháp cosyntropin được chỉ định nhằm khảo sát và xác định chẩn đoán suy tuyến thượng thận nguyên phát thông qua việc đo nồng độ cortisol và ACTH trong huyết tương trước và sau khi kích thích.\n- Loại trừ phương án: B sai vì chẩn đoán hội chứng Cushing dùng nghiệm pháp ức chế bằng dexamethasone; C sai vì việc phân biệt nguồn gốc tiết ACTH không phải mục đích của nghiệm pháp cosyntropin; D sai vì cosyntropin không dùng để đánh giá chức năng tuyến giáp.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 10. Sinh lý bệnh suy thượng thận mạn - Mục 5.1 & Mục 5.2):\n1. Mục đích và nguyên lý của nghiệm pháp kích thích bằng ACTH tổng hợp (cosyntropin):\n - Dùng để xác định chẩn đoán suy thượng thận nguyên phát bằng cách đánh giá khả năng đáp ứng của tuyến thượng thận (sự tiết cortisol) khi kích thích bằng cosyntropin ngoại sinh.\n2. Quy trình thực hiện:\n - 08 giờ 00 sáng, lấy máu để đo nồng độ cortisol huyết tương.\n - Tiêm bắp hoặc tĩnh mạch 250 µg cosyntropin.\n - Sau 30 và 60 phút, lấy máu lại để đo nồng độ cortisol huyết tương.\n3. Tiêu chuẩn đánh giá:\n - Ở người bình thường: Nồng độ cortisol huyết tương sau khi tiêm cosyntropin tăng cao hơn 18 µg/dL.\n - Bệnh nhân bệnh Addison (suy thượng thận nguyên phát): Nồng độ cortisol huyết tương lúc 08 giờ 00 thấp (kèm ACTH máu lúc sáng tăng rất cao) và nồng độ cortisol máu không tăng / không thay đổi sau khi tiêm cosyntropin.\n - Bệnh nhân suy thượng thận thứ phát: Nghiệm pháp kích thích bằng cosyntropin (250 µg) thường cho kết quả đáp ứng cortisol máu tăng như người bình thường, không giúp nhận ra suy tuyến yên – thượng thận (khi đó tiêu chuẩn vàng là nghiệm pháp hạ glucose huyết bằng insulin).",
       "note_ref": null,
       "image": null
@@ -1247,7 +1272,7 @@
       "num": 35,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Test synacthen là thực hiện tiêm chât nào sau đây?",
+      "stem": "Test synacthen là thực hiện tiêm chất nào sau đây?",
       "options": [
         {
           "key": "A",
@@ -1469,7 +1494,7 @@
       "num": 41,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Hormon giáp được sử dụng để điều trị các trường hợp suy giáp trên lâm sàng. khi điều trị với hormongiáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
+      "stem": "Hormon giáp được sử dụng để điều trị các trường hợp suy giáp trên lâm sàng. Khi điều trị với hormon giáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
       "options": [
         {
           "key": "A",
@@ -1811,6 +1836,14 @@
         {
           "key": "B",
           "text": "Hủy cốt bào"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào sụn"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào mỡ"
         }
       ],
       "answer": "A",
@@ -1819,7 +1852,7 @@
       "student_note": null,
       "hint": "Liệu pháp tiêm PTH ngắt quãng thúc đẩy quá trình tạo xương bằng cách kích thích trực tiếp loại tế bào tạo xương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: PTH sử dụng trong điều trị loãng xương tác động vào loại tế bào nào.\n- Đối chiếu y lý: Khi được dùng dưới dạng tiêm ngắt quãng (intermittent PTH), PTH gắn trực tiếp lên các thụ thể PTH1R trên Tạo cốt bào (osteoblast), kích thích sự tăng sinh và hoạt động của tạo cốt bào, thúc đẩy quá trình tân tạo xương.\n- Loại trừ phương án:\n + B sai: PTH chỉ kích thích hủy cốt bào một cách gián tiếp khi hiện diện liên tục kéo dài ở nồng độ cao (thông qua hệ thống RANKL/OPG do tạo cốt bào tiết ra), không phải là cơ chế đồng hóa chính trong điều trị loãng xương.\n- Kết luận: Chọn A. Tạo cốt bào.",
+      "explanation": "- Dữ kiện cốt lõi: PTH sử dụng trong điều trị loãng xương tác động vào loại tế bào nào.\n- Đối chiếu y lý: Khi được dùng dưới dạng tiêm ngắt quãng (intermittent PTH), PTH gắn trực tiếp lên các thụ thể PTH1R trên Tạo cốt bào (osteoblast), kích thích sự tăng sinh và hoạt động của tạo cốt bào, thúc đẩy quá trình tân tạo xương.\n- Loại trừ phương án:\n + B sai: PTH chỉ kích thích hủy cốt bào một cách gián tiếp khi hiện diện liên tục kéo dài ở nồng độ cao (thông qua hệ thống RANKL/OPG do tạo cốt bào tiết ra), không phải là cơ chế đồng hóa chính trong điều trị loãng xương.\n + C, D sai: Trong điều trị loãng xương, PTH tác động chủ yếu lên tế bào xương (tạo cốt bào), không phải tế bào sụn hay tế bào mỡ.\n- Kết luận: Chọn A. Tạo cốt bào.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 7. Điều hòa cân bằng calci và phosphate - Mục 2.1: Vai trò của hormone PTH):\n1. Tác động của PTH trong điều trị loãng xương:\n - Khi được phóng thích / tiêm ngắt quãng thành từng nhịp (intermittent PTH exposure), PTH có tác dụng đồng hóa trên khối lượng xương, thúc đẩy quá trình tạo xương bằng cách kích thích sự tăng sinh của các Tạo cốt bào (osteoblast).\n - Liệu pháp tiêm PTH ngắt quãng được ứng dụng như một chiến lược hiệu quả trong điều trị loãng xương.\n2. Vị trí thụ thể và cơ chế tác động của PTH:\n - Thụ thể của PTH (PTH1R) nằm trên các Tạo cốt bào.\n - Khi phóng thích ngắt quãng, PTH kích thích sự tăng sinh trực tiếp các Tạo cốt bào.\n - Khi phóng thích liên tục, PTH gắn lên thụ thể trên Tạo cốt bào làm tăng biểu hiện RANKL và ức chế OPG, từ đó gián tiếp thông qua sự tương tác RANKL-RANK thúc đẩy sự biệt hóa và tăng sinh của các Hủy cốt bào (osteoclast).",
       "note_ref": null,
       "image": null
@@ -2312,7 +2345,7 @@
       "num": 64,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từ một khối u trong cơ thể. Hỏi khả năng khối u nằm ở vịtrí nào là cao nhất?",
+      "stem": "Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từ một khối u trong cơ thể. Hỏi khả năng khối u nằm ở vị trí nào là cao nhất?",
       "options": [
         {
           "key": "A",
@@ -2328,8 +2361,29 @@
         },
         {
           "key": "D",
-          "text": "Ung thư gan \"Câu 65: Để chẩn đoán hội chứng Cushing nội sinh, người ta dùng nghiệm pháp ức chế bằng dexamethasone 1mg, sau đó đo nồng độ cortisol máu lúc 8h sáng. Hỏi nồng độ cortisol máu vượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?\""
-        },
+          "text": "Ung thư gan"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": null,
+      "hint": "Khối u tiết ACTH lạc chỗ thường có nguồn gốc từ hệ hô hấp.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân mắc hội chứng Cushing nội sinh phụ thuộc ACTH do khối u ngoài tuyến yên (tiết ACTH lạc chỗ); cần xác định vị trí thường gặp nhất của khối u này.\n- Đối chiếu y lý: Trong hội chứng ACTH lạc chỗ (ectopic ACTH syndrome), các khối u có nguồn gốc từ lồng ngực/đường hô hấp, đặc biệt là ung thư phế quản (carcinoma tế bào nhỏ hoặc u carcinoid phế quản), chiếm tỷ lệ cao nhất (khoảng trên 50% các trường hợp tiết ACTH lạc chỗ).\n- Loại trừ phương án: Các khối u đường tiêu hóa như ung thư đại tràng, ung thư ruột non hay ung thư gan ít khi tiết ACTH ngoại vị hơn rất nhiều so với ung thư phế quản.\n- Kết luận: Vị trí khối u có khả năng cao nhất là ung thư phế quản, chọn đáp án B.",
+      "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 11. Sinh lý bệnh hội chứng Cushing - Mục 2.1 & Mục 4):\n1. Vị trí khối u tiết ACTH lạc chỗ trong hội chứng Cushing nội sinh phụ thuộc ACTH:\n - Khối u tiết ACTH lạc chỗ thường gặp nhất ở khối u có nguồn gốc từ phế quản (carcinoma phế quản / phổi), ngoài ra có thể từ trung thất, tủy thượng thận, tuyến tụy.\n2. Tiêu chuẩn / Ngưỡng chẩn đoán trong Nghiệm pháp ức chế bằng Dexamethasone 1 mg qua đêm:\n - Nghiệm pháp được thực hiện bằng cách cho bệnh nhân uống 1 mg dexamethasone lúc 23 giờ và lấy máu định lượng nồng độ cortisol máu lúc 08 giờ sáng hôm sau.\n - Ở người bình thường, nồng độ cortisol máu lúc 08 giờ sáng sau nghiệm pháp thường dưới 1,8 µg/dL.\n - Ở bệnh nhân có hội chứng Cushing (Cushing nội sinh), nồng độ cortisol máu không bị ức chế và vượt ngưỡng > 1,8 µg/dL.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q65",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 65,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Để chẩn đoán hội chứng Cushing nội sinh, người ta dùng nghiệm pháp ức chế bằng dexamethasone 1mg, sau đó đo nồng độ cortisol máu lúc 8h sáng. Hỏi nồng độ cortisol máu vượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?",
+      "options": [
         {
           "key": "A",
           "text": "> 0,8 μg/dl"
@@ -2381,8 +2435,29 @@
         },
         {
           "key": "D",
-          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bề mặt tế bào cơ tim \"Câu 67: Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chế điều hòa ngược nào dưới đây là phù hợp?\""
-        },
+          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bề mặt tế bào cơ tim"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": null,
+      "hint": "Hormone giáp làm tăng tính nhạy cảm của tế bào cơ tim với hệ thần kinh giao cảm thông qua các thụ thể bề mặt.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường giáp có triệu chứng nhịp tim nhanh, hồi hộp, đánh trống ngực; cần giải thích cơ chế tác động của hormone tuyến giáp lên tim.\n- Đối chiếu y lý: Nồng độ hormone giáp (T3, T4) tăng cao thúc đẩy quá trình phiên mã và tổng hợp thụ thể catecholamine (đặc biệt là thụ thể beta-adrenergic) trên màng tế bào cơ tim. Sự gia tăng mật độ các thụ thể này khiến mô cơ tim nhạy cảm hơn với tác động của hệ giao cảm (epinephrine/norepinephrine), dẫn đến tăng nhịp tim và tăng co bóp cơ tim.\n- Loại trừ phương án: Mặc dù hormone giáp cũng điều hòa một số kênh ion và bơm SERCA2a, nhưng cơ chế kinh điển gây tăng nhịp tim nổi bật và nhạy cảm giao cảm là tăng tổng hợp các thụ thể catecholamine. Các cơ chế như tăng tiếp nhận acid amin hay tăng biểu hiện kênh natri đơn thuần không phải là nguyên nhân chính gây nhịp tim nhanh.\n- Kết luận: Cơ chế phù hợp nhất là tăng tổng hợp thụ thể catecholamine trên bề mặt tế bào cơ tim, chọn đáp án C.",
+      "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 5. Sinh lý hormone giáp - Mục 2.1 & Mục 3.2.3; Bài 10. Sinh lý bệnh suy thượng thận mạn - Mục 4.1.1):\n1. Cơ chế gây nhịp tim nhanh ở bệnh nhân cường giáp (Câu 66):\n - Hormone giáp làm tăng tổng hợp / tăng số lượng thụ thể alpha và beta của catecholamine trên hệ tim mạch (mô cơ tim).\n - Do đó, tim trở nên nhạy cảm hơn với catecholamine (adrenaline/noradrenaline), dẫn đến tăng sức co bóp cơ tim và tăng nhịp tim, gây ra cảm giác hồi hộp, đánh trống ngực.\n2. Cơ chế điều hòa ngược trong suy thượng thận nguyên phát do lao phá hủy 2 thượng thận (Câu 67):\n - Suy thượng thận nguyên phát (do lao) làm tuyến thượng thận bị phá hủy, dẫn tới giảm sản xuất và giảm nồng độ cortisol máu.\n - Theo cơ chế điều hòa ngược âm tính (negative feedback), nồng độ cortisol máu giảm thấp làm mất tác dụng ức chế lên hạ đồi và tuyến yên, khiến tuyến yên phản ứng bằng cách tăng tổng hợp và tăng tiết ACTH (Adrenocorticotropic hormone) vào máu.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q67",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 67,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chế điều hòa ngược nào dưới đây là phù hợp?",
+      "options": [
         {
           "key": "A",
           "text": "Tăng TRH"
@@ -2400,7 +2475,7 @@
           "text": "Giảm ACTH"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "status": "ai_only",
       "legacy_key": null,
       "student_note": null,
@@ -2542,6 +2617,10 @@
         {
           "key": "C",
           "text": "Tác dụng hiệp đồng với GH"
+        },
+        {
+          "key": "D",
+          "text": "Gắn trực tiếp vào thụ thể GH trên tế bào đích"
         }
       ],
       "answer": "B",
@@ -2550,7 +2629,7 @@
       "student_note": null,
       "hint": "IGFBP-3 là protein gắn chuyên biệt giúp bảo vệ và duy trì mức IGF-1 trong huyết tương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Vai trò của IGFBP-3 (Insulin-like growth factor-binding protein 3).\n- Đối chiếu y lý: Trong máu, đại đa số IGF-1 liên kết với protein vận chuyển IGFBP-3. Sự liên kết này giúp ngăn chặn sự phân hủy nhanh chóng của IGF-1, từ đó làm tăng thời gian bán hủy của IGF-1 trong tuần hoàn hệ thống.\n- Loại trừ phương án:\n + A: Tăng phát triển nguyên bào sụn là tác dụng trực tiếp của IGF-1 lên mô xương/sụn.\n + C: IGFBP-3 là protein gắn kết để điều hòa hoạt tính và thời gian tồn tại của IGF-1 chứ không phải yếu tố hiệp đồng trực tiếp với GH.\n- Kết luận: Đáp án đúng là B.",
+      "explanation": "- Dữ kiện cốt lõi: Vai trò của IGFBP-3 (Insulin-like growth factor-binding protein 3).\n- Đối chiếu y lý: Trong máu, đại đa số IGF-1 liên kết với protein vận chuyển IGFBP-3. Sự liên kết này giúp ngăn chặn sự phân hủy nhanh chóng của IGF-1, từ đó làm tăng thời gian bán hủy của IGF-1 trong tuần hoàn hệ thống.\n- Loại trừ phương án:\n + A: Tăng phát triển nguyên bào sụn là tác dụng trực tiếp của IGF-1 lên mô xương/sụn.\n + C: IGFBP-3 là protein gắn kết để điều hòa hoạt tính và thời gian tồn tại của IGF-1 chứ không phải yếu tố hiệp đồng trực tiếp với GH.\n + D: IGFBP-3 gắn với IGF-1 trong huyết tương chứ không gắn trực tiếp vào thụ thể GH trên tế bào đích.\n- Kết luận: Đáp án đúng là B.",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": null
@@ -2710,7 +2789,7 @@
       "num": 76,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào ?",
+      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào?",
       "options": [
         {
           "key": "A",
@@ -2936,15 +3015,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Chocalciferol vitD3 - là kết quả của việc tổng hợp dưới xúc tác của mặt trời / D2"
+          "text": "Cholecalciferol vitD3 - là kết quả của việc tổng hợp dưới xúc tác của mặt trời / D2"
         },
         {
           "key": "B",
-          "text": "Calcidiol chuyển hóa bước đầu tại gan từ vitD3 chuyển hóa và được tái hấp thu ở thận từ caicidiol"
+          "text": "Calcidiol chuyển hóa bước đầu tại gan từ vitD3 chuyển hóa và được tái hấp thu ở thận từ calcidiol"
         },
         {
           "key": "C",
           "text": "Calcitriol"
+        },
+        {
+          "key": "D",
+          "text": "Ergocalciferol vitD2 - có nguồn gốc từ thức ăn, chưa qua hydroxyl hóa"
         }
       ],
       "answer": "C",
@@ -2953,7 +3036,7 @@
       "student_note": null,
       "hint": "Dạng này được tạo ra sau phản ứng 1-alpha-hydroxyl hóa tại thận.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Vitamin D được tổng hợp hoặc tiếp nhận dưới dạng cholecalciferol, qua gan thành calcidiol và qua thận thành dạng hoạt động sinh học.\n- Đối chiếu y lý: Calcitriol (1,25-dihydroxyvitamin D) là dạng có hoạt tính sinh học mạnh nhất và là dạng hoạt động chính của vitamin D trong cơ thể.\n- Loại trừ phương án: A (Cholecalciferol là dạng tiền chất chưa qua hydroxyl hóa), B (Calcidiol/25-OH-D là dạng lưu hành dự trữ chính trong máu nhưng chưa phải dạng hoạt động chính).\n- Kết luận: Chọn đáp án C.",
+      "explanation": "- Dữ kiện cốt lõi: Vitamin D được tổng hợp hoặc tiếp nhận dưới dạng cholecalciferol, qua gan thành calcidiol và qua thận thành dạng hoạt động sinh học.\n- Đối chiếu y lý: Calcitriol (1,25-dihydroxyvitamin D) là dạng có hoạt tính sinh học mạnh nhất và là dạng hoạt động chính của vitamin D trong cơ thể.\n- Loại trừ phương án: A (Cholecalciferol là dạng tiền chất chưa qua hydroxyl hóa), B (Calcidiol/25-OH-D là dạng lưu hành dự trữ chính trong máu nhưng chưa phải dạng hoạt động chính). D (Ergocalciferol - vitamin D2 là dạng tiền chất đưa vào từ thức ăn, chưa có hoạt tính, cần được hydroxyl hóa ở gan và thận).\n- Kết luận: Chọn đáp án C.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 7. Điều hòa cân bằng calci và phosphate - Mục 2.2: Vai trò của hormone calcitriol):\n1. Quá trình tổng hợp và chuyển hóa Vitamin D:\n - Vitamin D3 (cholecalciferol) có thể được tổng hợp tại da từ 7-dehydrocholesterol dưới tác động của tia cực tím trong ánh sáng mặt trời, hoặc cung cấp qua thức ăn ở dạng D2 (ergocalciferol).\n - Tại gan, vitamin D trải qua phản ứng hydroxyl hóa (enzyme 25-hydroxylase) tạo thành 25-hydroxyvitamin D (calcidiol).\n - Calcidiol được lọc qua cầu thận, tái hấp thu lại tại ống lượn gần và chuyển hóa nhờ enzyme 1-alpha-hydroxylase (CYP27B1) thành 1,25-dihydroxyvitamin D (còn gọi là Calcitriol).\n2. Dạng hoạt động chính của Vitamin D:\n - 1,25-dihydroxyvitamin D (còn gọi là Calcitriol) là dạng hoạt động (dạng hoạt động 1,25-dihydroxyvitamin D) của vitamin D trong cơ thể, đóng vai trò làm tăng nồng độ calci huyết tương thông qua cơ chế tác động trên thụ thể nhân đặc hiệu tại các tế bào biểu mô của ruột non và ống thận.",
       "note_ref": null,
       "image": null
@@ -3002,11 +3085,23 @@
       "num": 84,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân sử dụng prednisone để điều trị viêm khớp. Sau một thời gian thấy yếu cơ, cơ chế gây yếu cơ ở bệnh nhân này",
+      "stem": "Bệnh nhân sử dụng prednisone để điều trị viêm khớp. Sau một thời gian thấy yếu cơ, cơ chế gây yếu cơ ở bệnh nhân này là?",
       "options": [
         {
           "key": "A",
           "text": "Giảm hấp thu calci ở ruột"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tổng hợp protein ở cơ"
+        },
+        {
+          "key": "C",
+          "text": "Tăng hấp thu calci ở ruột"
+        },
+        {
+          "key": "D",
+          "text": "Tăng nhạy cảm của cơ với insulin"
         }
       ],
       "answer": "A",
@@ -3015,7 +3110,7 @@
       "student_note": null,
       "hint": "Xem xét các rối loạn chuyển hóa khoáng chất và điện giải toàn thân do glucocorticoid tác động gián tiếp lên chức năng cơ xương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân dùng prednisone dài ngày điều trị viêm khớp, sau đó xuất hiện triệu chứng yếu cơ.\n- Đối chiếu y lý: Glucocorticoid như prednisone đối kháng với vitamin D tại ruột làm giảm hấp thu calci, đồng thời tăng thải calci qua thận. Tình trạng này phối hợp với rối loạn chuyển hóa khoáng chất và điện giải góp phần vào suy giảm chức năng cơ học của hệ cơ xương khớp.\n- Loại trừ phương án: Trong danh sách phương án đưa ra, hiện tượng giảm hấp thu calci ở ruột là tác động chuyển hóa đặc trưng được ghi nhận của prednisone.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân dùng prednisone dài ngày điều trị viêm khớp, sau đó xuất hiện triệu chứng yếu cơ.\n- Đối chiếu y lý: Glucocorticoid như prednisone đối kháng với vitamin D tại ruột làm giảm hấp thu calci, đồng thời tăng thải calci qua thận. Tình trạng này phối hợp với rối loạn chuyển hóa khoáng chất và điện giải góp phần vào suy giảm chức năng cơ học của hệ cơ xương khớp.\n- Loại trừ phương án: B sai vì glucocorticoid làm giảm (không phải tăng) tổng hợp protein ở cơ; C sai vì glucocorticoid ức chế (không phải tăng) hấp thu calci ở ruột; D sai vì glucocorticoid gây đề kháng insulin ở cơ.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 11. Sinh lý bệnh hội chứng Cushing - Mục 3.3 & Bài 13. Dược lý của nhóm thuốc glucocorticoid - Mục 2.3, Mục 4.2.2 & Mục 4.2.4):\n1. Loại thuốc Prednisone:\n - Prednisone là một thuốc glucocorticoid tổng hợp tác dụng trung bình được sử dụng điều trị trong các bệnh lý viêm như viêm khớp.\n2. Cơ chế gây yếu cơ / bệnh cơ do Glucocorticoid (Prednisone) / quá nhiều Cortisol:\n - Quá trình dị hóa protein quá mức, giảm tổng hợp protein và dị hóa/chống đồng hóa trên mô cơ, kèm theo đề kháng insulin ở cơ, dẫn đến giảm khối cơ, tiêu hao cơ và yếu cơ (đặc biệt là yếu cơ gốc chi).\n3. Tác động của Glucocorticoid đối với sự hấp thu Calci ở ruột:\n - Glucocorticoid làm giảm hấp thu Calci ở ruột (và tăng thải Calci qua đường niệu) do ức chế tác dụng của vitamin D và ức chế sự hydroxyl hóa vitamin D tại gan; tuy nhiên tác động này dẫn đến mất khối xương, thiếu xương, loãng xương và tăng nguy cơ gãy xương chứ không phải là cơ chế trực tiếp gây teo cơ/yếu cơ.",
       "note_ref": null,
       "image": null
@@ -3077,6 +3172,10 @@
         {
           "key": "C",
           "text": "Nang giáp trái kích thước 5x7mm"
+        },
+        {
+          "key": "D",
+          "text": "Nhân giáp đồng âm, bờ đều, kích thước 8x6mm"
         }
       ],
       "answer": "B",
@@ -3085,7 +3184,7 @@
       "student_note": null,
       "hint": "Nhân giáp đặc có phản âm kém (giảm âm) với kích thước ≥ 10mm thể hiện nguy cơ ác tính cao hơn hẳn so với tổn thương dạng nang đơn thuần.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Kết quả siêu âm bướu giáp mô tả các đặc tính hình thái; cần xác định dấu hiệu có giá trị nhất để chỉ định chọc hút tế bào bằng kim nhỏ (FNA).\n- Đối chiếu y lý: Theo khuyến cáo của Hiệp hội Giáp Hoa Kỳ (ATA) và hệ thống phân loại ACR TI-RADS, nang đơn thuần (pure cyst) hầu như là tổn thương lành tính (nguy cơ ác tính < 1%). Ngược lại, nhân giáp dạng đặc có phản âm kém (hypoechoic) là dấu hiệu nghi ngờ ác tính cao, khi kích thước ≥ 10mm (1cm) thì có chỉ định sinh thiết FNA rõ ràng nhất để tầm soát ung thư giáp.\n- Loại trừ phương án:\n + A. Nang giáp phải kích thước 15x20mm: Nang đơn thuần dù kích thước lớn chỉ cân nhắc chọc tháo dịch nếu gây chèn ép, nguy cơ ác tính rất thấp nên không phải dấu hiệu ưu tiên hàng đầu để sinh thiết FNA chẩn đoán ung thư.\n + C. Nang giáp trái kích thước 5x7mm: Tổn thương dạng nang kích thước nhỏ (< 10mm), lành tính, không có chỉ định FNA.\n- Kết luận: Phương án B là đáp án chính xác nhất.",
+      "explanation": "- Dữ kiện cốt lõi: Kết quả siêu âm bướu giáp mô tả các đặc tính hình thái; cần xác định dấu hiệu có giá trị nhất để chỉ định chọc hút tế bào bằng kim nhỏ (FNA).\n- Đối chiếu y lý: Theo khuyến cáo của Hiệp hội Giáp Hoa Kỳ (ATA) và hệ thống phân loại ACR TI-RADS, nang đơn thuần (pure cyst) hầu như là tổn thương lành tính (nguy cơ ác tính < 1%). Ngược lại, nhân giáp dạng đặc có phản âm kém (hypoechoic) là dấu hiệu nghi ngờ ác tính cao, khi kích thước ≥ 10mm (1cm) thì có chỉ định sinh thiết FNA rõ ràng nhất để tầm soát ung thư giáp.\n- Loại trừ phương án:\n + A. Nang giáp phải kích thước 15x20mm: Nang đơn thuần dù kích thước lớn chỉ cân nhắc chọc tháo dịch nếu gây chèn ép, nguy cơ ác tính rất thấp nên không phải dấu hiệu ưu tiên hàng đầu để sinh thiết FNA chẩn đoán ung thư.\n + C. Nang giáp trái kích thước 5x7mm: Tổn thương dạng nang kích thước nhỏ (< 10mm), lành tính, không có chỉ định FNA.\n + D. Nhân giáp đồng âm, bờ đều, kích thước 8x6mm: Nhân đồng âm, bờ đều, kích thước nhỏ (< 10mm) có nguy cơ ác tính thấp, chưa có chỉ định FNA.\n- Kết luận: Phương án B là đáp án chính xác nhất.",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": "assets/Q86_84_p17.png"

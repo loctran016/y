@@ -1,8 +1,8 @@
 {
   "subject": "noi-tiet",
   "subject_label": "Nội Tiết",
-  "updated_at": "2026-11-28T09:55:55.566777+00:00",
-  "total_questions": 416,
+  "updated_at": "2026-11-30T04:49:56.137950+00:00",
+  "total_questions": 419,
   "exams": [
     {
       "exam_id": "20 Y20 ko ans",
@@ -37,14 +37,14 @@
       "cohort": "Y20",
       "title": "Y20-70",
       "default_time_sec": 3600,
-      "question_count": 90
+      "question_count": 91
     },
     {
       "exam_id": "Y22-70",
       "cohort": "Y22",
       "title": "Y22-70",
       "default_time_sec": 3600,
-      "question_count": 86
+      "question_count": 88
     }
   ],
   "questions": [
@@ -2279,19 +2279,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Giúp thải K+ ở ống lượn gần"
+          "text": "Giúp thải K+ ở ống lượn gần"
         },
         {
           "key": "B",
-          "text": "​ Giúp thải Na+ ở ống lượn xa"
+          "text": "Giúp thải Na+ ở ống lượn xa"
         },
         {
           "key": "C",
-          "text": "​ Tham gia điều hòa toan kiềm"
+          "text": "Tham gia điều hòa toan kiềm"
         },
         {
           "key": "D",
-          "text": "​ Thúc đẩy tuyến yên sau bài tiết antidiuretic hormone"
+          "text": "Thúc đẩy tuyến yên sau bài tiết antidiuretic hormone"
         }
       ],
       "answer": "C",
@@ -2316,19 +2316,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Thyroxine"
+          "text": "Thyroxine"
         },
         {
           "key": "B",
-          "text": "​ Prolactin"
+          "text": "Prolactin"
         },
         {
           "key": "C",
-          "text": "​ Melatonin"
+          "text": "Melatonin"
         },
         {
           "key": "D",
-          "text": "​ Oxytocin"
+          "text": "Oxytocin"
         }
       ],
       "answer": "B",
@@ -2353,19 +2353,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Giảm phosphate máu ức chế bài tiết calcitriol"
+          "text": "Giảm phosphate máu ức chế bài tiết calcitriol"
         },
         {
           "key": "B",
-          "text": "​ Tăng calci máu kích thích bài tiết calcitriol"
+          "text": "Tăng calci máu kích thích bài tiết calcitriol"
         },
         {
           "key": "C",
-          "text": "​ PTH trực tiếp kích thích tổng hợp calcitriol"
+          "text": "PTH trực tiếp kích thích tổng hợp calcitriol"
         },
         {
           "key": "D",
-          "text": "​ Estrogen đóng vai trò chính trong điều hòa calcitriol"
+          "text": "Estrogen đóng vai trò chính trong điều hòa calcitriol"
         }
       ],
       "answer": "C",
@@ -2390,19 +2390,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Bệnh khổng lồ"
+          "text": "Bệnh khổng lồ"
         },
         {
           "key": "B",
-          "text": "​ Cường vỏ thượng thận"
+          "text": "Cường vỏ thượng thận"
         },
         {
           "key": "C",
-          "text": "​ ĐTĐ"
+          "text": "ĐTĐ"
         },
         {
           "key": "D",
-          "text": "​ Bệnh to đầu chi"
+          "text": "Bệnh to đầu chi"
         }
       ],
       "answer": "A",
@@ -2427,19 +2427,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Bệnh Graves"
+          "text": "Bệnh Graves"
         },
         {
           "key": "B",
-          "text": "​ Nhân giáp độc"
+          "text": "Nhân giáp độc"
         },
         {
           "key": "C",
-          "text": "​ Phình giáp"
+          "text": "Phình giáp"
         },
         {
           "key": "D",
-          "text": "​ Viêm giáp Hashimoto"
+          "text": "Viêm giáp Hashimoto"
         }
       ],
       "answer": "D",
@@ -2464,19 +2464,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ GHIH"
+          "text": "GHIH"
         },
         {
           "key": "B",
-          "text": "​ GHRH"
+          "text": "GHRH"
         },
         {
           "key": "C",
-          "text": "​ GnRH"
+          "text": "GnRH"
         },
         {
           "key": "D",
-          "text": "​ IGF-1"
+          "text": "IGF-1"
         }
       ],
       "answer": "D",
@@ -2501,19 +2501,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Gắn lên thụ thể hormon trong khu vực nội bào"
+          "text": "Gắn lên thụ thể hormon trong khu vực nội bào"
         },
         {
           "key": "B",
-          "text": "​ Làm mở các kênh ion nằm trên màng tế bào"
+          "text": "Làm mở các kênh ion nằm trên màng tế bào"
         },
         {
           "key": "C",
-          "text": "​ Kích thích tế bào đích tạo ra chất truyền tin thứ 2"
+          "text": "Kích thích tế bào đích tạo ra chất truyền tin thứ 2"
         },
         {
           "key": "D",
-          "text": "​ Kích hoạt yếu tố dịch mã trong tế bào chất"
+          "text": "Kích hoạt yếu tố dịch mã trong tế bào chất"
         }
       ],
       "answer": "C",
@@ -2538,19 +2538,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Cơ chế phản hồi trực tiếp qua nồng độ glucose"
+          "text": "Cơ chế phản hồi trực tiếp qua nồng độ glucose"
         },
         {
           "key": "B",
-          "text": "​ Cơ chế phản hồi trực tiếp qua nồng độ insulin"
+          "text": "Cơ chế phản hồi trực tiếp qua nồng độ insulin"
         },
         {
           "key": "C",
-          "text": "​ Cơ chế phản hồi ngược âm tính"
+          "text": "Cơ chế phản hồi ngược âm tính"
         },
         {
           "key": "D",
-          "text": "​ Cơ chế phản hồi ngược dương tính"
+          "text": "Cơ chế phản hồi ngược dương tính"
         }
       ],
       "answer": "A",
@@ -2575,19 +2575,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Nghiệm pháp kích thích bằng Dexamethasone"
+          "text": "Nghiệm pháp kích thích bằng Dexamethasone"
         },
         {
           "key": "B",
-          "text": "​ Nghiệm pháp ức chế bằng Dexamethasone"
+          "text": "Nghiệm pháp ức chế bằng Dexamethasone"
         },
         {
           "key": "C",
-          "text": "​ Nghiệm pháp kích thích bằng ACTH"
+          "text": "Nghiệm pháp kích thích bằng ACTH"
         },
         {
           "key": "D",
-          "text": "​ Nghiệm pháp ức chế bằng ACTH"
+          "text": "Nghiệm pháp ức chế bằng ACTH"
         }
       ],
       "answer": "B",
@@ -2612,19 +2612,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Buổi sáng"
+          "text": "Buổi sáng"
         },
         {
           "key": "B",
-          "text": "​ Buổi trưa"
+          "text": "Buổi trưa"
         },
         {
           "key": "C",
-          "text": "​ Buổi chiều"
+          "text": "Buổi chiều"
         },
         {
           "key": "D",
-          "text": "​ Buổi tối"
+          "text": "Buổi tối"
         }
       ],
       "answer": "A",
@@ -2649,19 +2649,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tân tạo glucose"
+          "text": "Tân tạo glucose"
         },
         {
           "key": "B",
-          "text": "​ Ly giải mô mỡ"
+          "text": "Ly giải mô mỡ"
         },
         {
           "key": "C",
-          "text": "​ Dự trữ đường dưới dạng glycogen"
+          "text": "Dự trữ đường dưới dạng glycogen"
         },
         {
           "key": "D",
-          "text": "​ Tổng hợp protein"
+          "text": "Tổng hợp protein"
         }
       ],
       "answer": "A",
@@ -2686,19 +2686,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tăng natri niệu"
+          "text": "Tăng natri niệu"
         },
         {
           "key": "B",
-          "text": "​ Tăng natri máu"
+          "text": "Tăng natri máu"
         },
         {
           "key": "C",
-          "text": "​ Giảm kali máu"
+          "text": "Giảm kali máu"
         },
         {
           "key": "D",
-          "text": "​ Hạ đường huyết"
+          "text": "Hạ đường huyết"
         }
       ],
       "answer": "A",
@@ -2723,19 +2723,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Da nhợt nhạt"
+          "text": "Da nhợt nhạt"
         },
         {
           "key": "B",
-          "text": "​ Giảm aldosterone máu nặng"
+          "text": "Giảm aldosterone máu nặng"
         },
         {
           "key": "C",
-          "text": "​ Không bị hạ đường huyết"
+          "text": "Không bị hạ đường huyết"
         },
         {
           "key": "D",
-          "text": "​ Không thiếu các hormone khác của tuyến yên"
+          "text": "Không thiếu các hormone khác của tuyến yên"
         }
       ],
       "answer": "A",
@@ -2760,19 +2760,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Chán ăn"
+          "text": "Chán ăn"
         },
         {
           "key": "B",
-          "text": "​ Tăng huyết áp"
+          "text": "Tăng huyết áp"
         },
         {
           "key": "C",
-          "text": "​ Tăng kali máu"
+          "text": "Tăng kali máu"
         },
         {
           "key": "D",
-          "text": "​ Tăng cân"
+          "text": "Tăng cân"
         }
       ],
       "answer": "A",
@@ -2797,19 +2797,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ fT4 ức chế ngược lên vùng hạ đồi"
+          "text": "fT4 ức chế ngược lên vùng hạ đồi"
         },
         {
           "key": "B",
-          "text": "​ fT4 ức chế ngược lên vùng tuyến yên"
+          "text": "fT4 ức chế ngược lên vùng tuyến yên"
         },
         {
           "key": "C",
-          "text": "​ fT4 ức chế ngược lên cả vùng tuyến yên và hạ đồi"
+          "text": "fT4 ức chế ngược lên cả vùng tuyến yên và hạ đồi"
         },
         {
           "key": "D",
-          "text": "​ fT4 ức chế ngược lên cả vùng tuyến yên, hạ đồi và tuyến giáp"
+          "text": "fT4 ức chế ngược lên cả vùng tuyến yên, hạ đồi và tuyến giáp"
         }
       ],
       "answer": "C",
@@ -2834,19 +2834,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tăng tân sinh đường"
+          "text": "Tăng tân sinh đường"
         },
         {
           "key": "B",
-          "text": "​ Cải thiện tác dụng của insulin"
+          "text": "Cải thiện tác dụng của insulin"
         },
         {
           "key": "C",
-          "text": "​ Tăng glucose huyết lúc đói"
+          "text": "Tăng glucose huyết lúc đói"
         },
         {
           "key": "D",
-          "text": "​ Tăng HbA1C"
+          "text": "Tăng HbA1C"
         }
       ],
       "answer": "B",
@@ -2871,19 +2871,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Giảm vận chuyển glucose vào tế bào"
+          "text": "Giảm vận chuyển glucose vào tế bào"
         },
         {
           "key": "B",
-          "text": "​ Giảm phân giải lipid"
+          "text": "Giảm phân giải lipid"
         },
         {
           "key": "C",
-          "text": "​ Giảm sản xuất glucose ở gan"
+          "text": "Giảm sản xuất glucose ở gan"
         },
         {
           "key": "D",
-          "text": "​ Tăng sử dụng glucose ở mô cơ và mô mỡ"
+          "text": "Tăng sử dụng glucose ở mô cơ và mô mỡ"
         }
       ],
       "answer": "A",
@@ -2908,19 +2908,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Cortisol máu bình thường chứng tỏ không có tăng tiết cortisol nội sinh"
+          "text": "Cortisol máu bình thường chứng tỏ không có tăng tiết cortisol nội sinh"
         },
         {
           "key": "B",
-          "text": "​ Cần đo ACTH để chẩn đoán xác định HC Cushing"
+          "text": "Cần đo ACTH để chẩn đoán xác định HC Cushing"
         },
         {
           "key": "C",
-          "text": "​ Cần làm thêm nghiệm pháp ức chế Dexamethasone liều thấp"
+          "text": "Cần làm thêm nghiệm pháp ức chế Dexamethasone liều thấp"
         },
         {
           "key": "D",
-          "text": "​ Cortisol không tăng chứng tỏ không có hội chứng Cushing"
+          "text": "Cortisol không tăng chứng tỏ không có hội chứng Cushing"
         }
       ],
       "answer": "C",
@@ -2945,19 +2945,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Suy thượng thận thứ phát"
+          "text": "Suy thượng thận thứ phát"
         },
         {
           "key": "B",
-          "text": "​ U ác tính di căn"
+          "text": "U ác tính di căn"
         },
         {
           "key": "C",
-          "text": "​ Lao thượng thận"
+          "text": "Lao thượng thận"
         },
         {
           "key": "D",
-          "text": "​ Viêm thượng thận tự miễn"
+          "text": "Viêm thượng thận tự miễn"
         }
       ],
       "answer": "C",
@@ -2982,19 +2982,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Suy thượng thận mạn"
+          "text": "Suy thượng thận mạn"
         },
         {
           "key": "B",
-          "text": "​ Suy thượng thận thứ phát"
+          "text": "Suy thượng thận thứ phát"
         },
         {
           "key": "C",
-          "text": "​ Bệnh Addison"
+          "text": "Bệnh Addison"
         },
         {
           "key": "D",
-          "text": "​ Bình thường"
+          "text": "Bình thường"
         }
       ],
       "answer": "D",
@@ -3019,19 +3019,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Loãng xương"
+          "text": "Loãng xương"
         },
         {
           "key": "B",
-          "text": "​ Viêm loét đại tràng"
+          "text": "Viêm loét đại tràng"
         },
         {
           "key": "C",
-          "text": "​ Viêm khớp dạng thấp"
+          "text": "Viêm khớp dạng thấp"
         },
         {
           "key": "D",
-          "text": "​ Đau thắt ngực khi gắng sức"
+          "text": "Đau thắt ngực khi gắng sức"
         }
       ],
       "answer": "A",
@@ -3052,23 +3052,23 @@
       "num": 22,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": ". Một BN nam 78 tuổi bị ĐTĐ type 2, đang điều trị với thuốc viên hạ đường huyết, BN nhập viện vì lơ mơ, thử đường huyết 30mg/dL (bình thường 70-110 mg/dL) Thuốc nào sau đây có khả năng gây ra tình trạng này cho BN?",
+      "stem": "Một BN nam 78 tuổi bị ĐTĐ type 2, đang điều trị với thuốc viên hạ đường huyết, BN nhập viện vì lơ mơ, thử đường huyết 30mg/dL (bình thường 70-110 mg/dL) Thuốc nào sau đây có khả năng gây ra tình trạng này cho BN?",
       "options": [
         {
           "key": "A",
-          "text": "​ Metformin"
+          "text": "Metformin"
         },
         {
           "key": "B",
-          "text": "​ Pioglitazone"
+          "text": "Pioglitazone"
         },
         {
           "key": "C",
-          "text": "​ Glimepiride"
+          "text": "Glimepiride"
         },
         {
           "key": "D",
-          "text": "​ Acarbose"
+          "text": "Acarbose"
         }
       ],
       "answer": "C",
@@ -3093,19 +3093,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Metformin"
+          "text": "Metformin"
         },
         {
           "key": "B",
-          "text": "​ Glimepiride"
+          "text": "Glimepiride"
         },
         {
           "key": "C",
-          "text": "​ Losartan"
+          "text": "Losartan"
         },
         {
           "key": "D",
-          "text": "​ Furosemide"
+          "text": "Furosemide"
         }
       ],
       "answer": "A",
@@ -3130,19 +3130,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Suy thượng thận thứ phát"
+          "text": "Suy thượng thận thứ phát"
         },
         {
           "key": "B",
-          "text": "​ Bệnh Addison"
+          "text": "Bệnh Addison"
         },
         {
           "key": "C",
-          "text": "​ Suy tuyến yên tự miễn"
+          "text": "Suy tuyến yên tự miễn"
         },
         {
           "key": "D",
-          "text": "​ Hội chứng Sheehan"
+          "text": "Hội chứng Sheehan"
         }
       ],
       "answer": "B",
@@ -3167,19 +3167,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Estradiol"
+          "text": "Estradiol"
         },
         {
           "key": "B",
-          "text": "​ Cortisol"
+          "text": "Cortisol"
         },
         {
           "key": "C",
-          "text": "​ Vasopressin"
+          "text": "Vasopressin"
         },
         {
           "key": "D",
-          "text": "​ Calcitriol"
+          "text": "Calcitriol"
         }
       ],
       "answer": "C",
@@ -3204,19 +3204,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ GnRH"
+          "text": "GnRH"
         },
         {
           "key": "B",
-          "text": "​ CRH"
+          "text": "CRH"
         },
         {
           "key": "C",
-          "text": "​ TRH"
+          "text": "TRH"
         },
         {
           "key": "D",
-          "text": "​ GHRH"
+          "text": "GHRH"
         }
       ],
       "answer": "B",
@@ -3241,19 +3241,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Thuốc ức chế DPP-4"
+          "text": "Thuốc ức chế DPP-4"
         },
         {
           "key": "B",
-          "text": "​ Thuốc đồng vận GLP-1"
+          "text": "Thuốc đồng vận GLP-1"
         },
         {
           "key": "C",
-          "text": "​ Thuốc ức chế alpha-glucosidase"
+          "text": "Thuốc ức chế alpha-glucosidase"
         },
         {
           "key": "D",
-          "text": "​ Thuốc ức chế SGLT-2"
+          "text": "Thuốc ức chế SGLT-2"
         }
       ],
       "answer": "B",
@@ -3278,19 +3278,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Có bản chất là các tế bào tuyến thật sự"
+          "text": "Có bản chất là các tế bào tuyến thật sự"
         },
         {
           "key": "B",
-          "text": "​ Dự trữ hormon do vùng hạ đồi tiết"
+          "text": "Dự trữ hormon do vùng hạ đồi tiết"
         },
         {
           "key": "C",
-          "text": "​ Tiết hormone vasopressin"
+          "text": "Tiết hormone vasopressin"
         },
         {
           "key": "D",
-          "text": "​ Không chịu sự điều hòa ngược từ tuyến thượng thận"
+          "text": "Không chịu sự điều hòa ngược từ tuyến thượng thận"
         }
       ],
       "answer": "A",
@@ -3315,19 +3315,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ U tuyến yên tiết ACTH"
+          "text": "U tuyến yên tiết ACTH"
         },
         {
           "key": "B",
-          "text": "​ U lạc chỗ tiết ACTH"
+          "text": "U lạc chỗ tiết ACTH"
         },
         {
           "key": "C",
-          "text": "​ Thuốc glucocorticoid"
+          "text": "Thuốc glucocorticoid"
         },
         {
           "key": "D",
-          "text": "​ U tiết CRH"
+          "text": "U tiết CRH"
         }
       ],
       "answer": "C",
@@ -3352,19 +3352,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Thụ thể liên kết enzyme tyrosine kinase"
+          "text": "Thụ thể liên kết enzyme tyrosine kinase"
         },
         {
           "key": "B",
-          "text": "​ Thụ thể liên kết protein G"
+          "text": "Thụ thể liên kết protein G"
         },
         {
           "key": "C",
-          "text": "​ Thụ thể liên kết kênh ion"
+          "text": "Thụ thể liên kết kênh ion"
         },
         {
           "key": "D",
-          "text": "​ Thụ thể nhân"
+          "text": "Thụ thể nhân"
         }
       ],
       "answer": "D",
@@ -3389,19 +3389,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Aldosterone"
+          "text": "Aldosterone"
         },
         {
           "key": "B",
-          "text": "​ Cortisol"
+          "text": "Cortisol"
         },
         {
           "key": "C",
-          "text": "​ CRH"
+          "text": "CRH"
         },
         {
           "key": "D",
-          "text": "​ ACTH"
+          "text": "ACTH"
         }
       ],
       "answer": "B",
@@ -3426,19 +3426,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tân tạo glucose"
+          "text": "Tân tạo glucose"
         },
         {
           "key": "B",
-          "text": "​ Điều hoà cảm giác thèm ăn"
+          "text": "Điều hoà cảm giác thèm ăn"
         },
         {
           "key": "C",
-          "text": "​ Ở người béo phì có nồng độ leptin cao"
+          "text": "Ở người béo phì có nồng độ leptin cao"
         },
         {
           "key": "D",
-          "text": "​ Hoạt động độc lập với insulin"
+          "text": "Hoạt động độc lập với insulin"
         }
       ],
       "answer": "B",
@@ -3463,19 +3463,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Insulin"
+          "text": "Insulin"
         },
         {
           "key": "B",
-          "text": "​ Cortisol"
+          "text": "Cortisol"
         },
         {
           "key": "C",
-          "text": "​ Thyroxine"
+          "text": "Thyroxine"
         },
         {
           "key": "D",
-          "text": "​ TSH"
+          "text": "TSH"
         }
       ],
       "answer": "A",
@@ -3500,19 +3500,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Gan"
+          "text": "Gan"
         },
         {
           "key": "B",
-          "text": "​ Thận"
+          "text": "Thận"
         },
         {
           "key": "C",
-          "text": "​ Cơ"
+          "text": "Cơ"
         },
         {
           "key": "D",
-          "text": "​ Mỡ"
+          "text": "Mỡ"
         }
       ],
       "answer": "A",
@@ -3537,19 +3537,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Mô gan"
+          "text": "Mô gan"
         },
         {
           "key": "B",
-          "text": "​ Mô não"
+          "text": "Mô não"
         },
         {
           "key": "C",
-          "text": "​ Mô cơ"
+          "text": "Mô cơ"
         },
         {
           "key": "D",
-          "text": "​ Mô mỡ"
+          "text": "Mô mỡ"
         }
       ],
       "answer": "C",
@@ -3574,19 +3574,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Metformin"
+          "text": "Metformin"
         },
         {
           "key": "B",
-          "text": "​ Pioglitazone"
+          "text": "Pioglitazone"
         },
         {
           "key": "C",
-          "text": "​ Dapagliflozin"
+          "text": "Dapagliflozin"
         },
         {
           "key": "D",
-          "text": "​ Glimepiride"
+          "text": "Glimepiride"
         }
       ],
       "answer": "C",
@@ -3611,19 +3611,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tăng nhận glucose vào tế bào"
+          "text": "Tăng nhận glucose vào tế bào"
         },
         {
           "key": "B",
-          "text": "​ Phức hợp thuốc-thụ thể tác động lên màng tế bào hoạt hoá dòng thác tín hiệu thứ 2"
+          "text": "Phức hợp thuốc-thụ thể tác động lên màng tế bào hoạt hoá dòng thác tín hiệu thứ 2"
         },
         {
           "key": "C",
-          "text": "​ Phức hợp thuốc-thụ thể trong con đường monomer hoá kích hoạt các yếu tố tiền viêm"
+          "text": "Phức hợp thuốc-thụ thể trong con đường monomer hoá kích hoạt các yếu tố tiền viêm"
         },
         {
           "key": "D",
-          "text": "​ Phức hợp thuốc-thụ thể trong con đường dimer hoá kích hoạt các yếu tố gen kháng viêm"
+          "text": "Phức hợp thuốc-thụ thể trong con đường dimer hoá kích hoạt các yếu tố gen kháng viêm"
         }
       ],
       "answer": "D",
@@ -3648,19 +3648,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Calci"
+          "text": "Calci"
         },
         {
           "key": "B",
-          "text": "​ Kali"
+          "text": "Kali"
         },
         {
           "key": "C",
-          "text": "​ Natri"
+          "text": "Natri"
         },
         {
           "key": "D",
-          "text": "​ Clo"
+          "text": "Clo"
         }
       ],
       "answer": "B",
@@ -3685,19 +3685,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Catecholamine"
+          "text": "Catecholamine"
         },
         {
           "key": "B",
-          "text": "​ Dopamine"
+          "text": "Dopamine"
         },
         {
           "key": "C",
-          "text": "​ Epinephrine"
+          "text": "Epinephrine"
         },
         {
           "key": "D",
-          "text": "​ Norepinephrine"
+          "text": "Norepinephrine"
         }
       ],
       "answer": "C",
@@ -3722,19 +3722,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ TB beta"
+          "text": "TB beta"
         },
         {
           "key": "B",
-          "text": "​ TB alpha"
+          "text": "TB alpha"
         },
         {
           "key": "C",
-          "text": "​ TB delta"
+          "text": "TB delta"
         },
         {
           "key": "D",
-          "text": "​ TB epsilon"
+          "text": "TB epsilon"
         }
       ],
       "answer": "A",
@@ -3759,19 +3759,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Metformin"
+          "text": "Metformin"
         },
         {
           "key": "B",
-          "text": "​ Pioglitazone"
+          "text": "Pioglitazone"
         },
         {
           "key": "C",
-          "text": "​ Glimepiride"
+          "text": "Glimepiride"
         },
         {
           "key": "D",
-          "text": "​ Acarbose"
+          "text": "Acarbose"
         }
       ],
       "answer": "A",
@@ -3796,19 +3796,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Hấp thu Ca ở ruột non và cầu thận"
+          "text": "Hấp thu Ca ở ruột non và cầu thận"
         },
         {
           "key": "B",
-          "text": "​ Hấp thu Ca ở ruột và mô xương"
+          "text": "Hấp thu Ca ở ruột và mô xương"
         },
         {
           "key": "C",
-          "text": "​ Hấp thu Ca ở ruột non và ống thận"
+          "text": "Hấp thu Ca ở ruột non và ống thận"
         },
         {
           "key": "D",
-          "text": "​ Hấp thu Ca ở ruột và mô cơ"
+          "text": "Hấp thu Ca ở ruột và mô cơ"
         }
       ],
       "answer": "C",
@@ -3833,19 +3833,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Nồng độ FSH huyết tương tăng cao"
+          "text": "Nồng độ FSH huyết tương tăng cao"
         },
         {
           "key": "B",
-          "text": "​ Nồng độ TSH huyết tương tăng cao"
+          "text": "Nồng độ TSH huyết tương tăng cao"
         },
         {
           "key": "C",
-          "text": "​ Tăng nồng độ Epiandrosterone trong máu"
+          "text": "Tăng nồng độ Epiandrosterone trong máu"
         },
         {
           "key": "D",
-          "text": "​ Tuyến yên giảm tiết LH"
+          "text": "Tuyến yên giảm tiết LH"
         }
       ],
       "answer": "A",
@@ -3870,19 +3870,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Estrogen giảm, FSH tăng"
+          "text": "Estrogen giảm, FSH tăng"
         },
         {
           "key": "B",
-          "text": "​ Estrogen giảm, FSH giảm"
+          "text": "Estrogen giảm, FSH giảm"
         },
         {
           "key": "C",
-          "text": "​ Estrogen không thay đổi, FSH giảm"
+          "text": "Estrogen không thay đổi, FSH giảm"
         },
         {
           "key": "D",
-          "text": "​ Estrogen tăng, LH giảm"
+          "text": "Estrogen tăng, LH giảm"
         }
       ],
       "answer": "B",
@@ -3907,19 +3907,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Chế độ ăn nhiều chất xơ"
+          "text": "Chế độ ăn nhiều chất xơ"
         },
         {
           "key": "B",
-          "text": "​ Giấc ngủ NREM"
+          "text": "Giấc ngủ NREM"
         },
         {
           "key": "C",
-          "text": "​ Chế độ ăn giàu lipid"
+          "text": "Chế độ ăn giàu lipid"
         },
         {
           "key": "D",
-          "text": "​ Chế độ ăn nhiều glucose"
+          "text": "Chế độ ăn nhiều glucose"
         }
       ],
       "answer": "B",
@@ -3944,19 +3944,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Cuống tuyến yên"
+          "text": "Cuống tuyến yên"
         },
         {
           "key": "B",
-          "text": "​ Thùy trước tuyến yên"
+          "text": "Thùy trước tuyến yên"
         },
         {
           "key": "C",
-          "text": "​ Giao thoa thị giác"
+          "text": "Giao thoa thị giác"
         },
         {
           "key": "D",
-          "text": "​ Thùy sau tuyến yên"
+          "text": "Thùy sau tuyến yên"
         }
       ],
       "answer": "C",
@@ -3981,19 +3981,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Động mạch cảnh chung"
+          "text": "Động mạch cảnh chung"
         },
         {
           "key": "B",
-          "text": "​ Cơ cổ dài"
+          "text": "Cơ cổ dài"
         },
         {
           "key": "C",
-          "text": "​ Khí quản"
+          "text": "Khí quản"
         },
         {
           "key": "D",
-          "text": "​ Thực quản"
+          "text": "Thực quản"
         }
       ],
       "answer": "A",
@@ -4018,19 +4018,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Mô mỡ"
+          "text": "Mô mỡ"
         },
         {
           "key": "B",
-          "text": "​ Mô cơ"
+          "text": "Mô cơ"
         },
         {
           "key": "C",
-          "text": "​ Mô xương"
+          "text": "Mô xương"
         },
         {
           "key": "D",
-          "text": "​ Mô gan"
+          "text": "Mô gan"
         }
       ],
       "answer": "C",
@@ -4055,19 +4055,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Thyroglobulin"
+          "text": "Thyroglobulin"
         },
         {
           "key": "B",
-          "text": "​ TBG"
+          "text": "TBG"
         },
         {
           "key": "C",
-          "text": "​ Iodine"
+          "text": "Iodine"
         },
         {
           "key": "D",
-          "text": "​ Thyroid peroxidase"
+          "text": "Thyroid peroxidase"
         }
       ],
       "answer": "A",
@@ -4092,19 +4092,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Cuống tuyến yên"
+          "text": "Cuống tuyến yên"
         },
         {
           "key": "B",
-          "text": "​ Thùy trước tuyến yên"
+          "text": "Thùy trước tuyến yên"
         },
         {
           "key": "C",
-          "text": "​ Giao thoa thị giác"
+          "text": "Giao thoa thị giác"
         },
         {
           "key": "D",
-          "text": "​ Thùy sau tuyến yên"
+          "text": "Thùy sau tuyến yên"
         }
       ],
       "answer": "A",
@@ -4129,19 +4129,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Nhiều đạm"
+          "text": "Nhiều đạm"
         },
         {
           "key": "B",
-          "text": "​ Nhiều glucose"
+          "text": "Nhiều glucose"
         },
         {
           "key": "C",
-          "text": "​ Nhiều chất xơ"
+          "text": "Nhiều chất xơ"
         },
         {
           "key": "D",
-          "text": "​ Nhiều muối"
+          "text": "Nhiều muối"
         }
       ],
       "answer": "B",
@@ -4166,19 +4166,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tăng tân tạo glucose"
+          "text": "Tăng tân tạo glucose"
         },
         {
           "key": "B",
-          "text": "​ Giảm nhạy với Catecholamine"
+          "text": "Giảm nhạy với Catecholamine"
         },
         {
           "key": "C",
-          "text": "​ Giảm ly giải mô mỡ"
+          "text": "Giảm ly giải mô mỡ"
         },
         {
           "key": "D",
-          "text": "​ Tăng tạo protein"
+          "text": "Tăng tạo protein"
         }
       ],
       "answer": "D",
@@ -4203,19 +4203,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Thụ thể nhân"
+          "text": "Thụ thể nhân"
         },
         {
           "key": "B",
-          "text": "​ Thụ thể liên kết ion"
+          "text": "Thụ thể liên kết ion"
         },
         {
           "key": "C",
-          "text": "​ Thụ thể liên kết protein G"
+          "text": "Thụ thể liên kết protein G"
         },
         {
           "key": "D",
-          "text": "​ Thụ thể serine kinase"
+          "text": "Thụ thể serine kinase"
         }
       ],
       "answer": "A",
@@ -4240,19 +4240,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Tủy thượng thận"
+          "text": "Tủy thượng thận"
         },
         {
           "key": "B",
-          "text": "​ Lớp cầu của vỏ thượng thận"
+          "text": "Lớp cầu của vỏ thượng thận"
         },
         {
           "key": "C",
-          "text": "​ Lớp bó của vỏ thượng thận"
+          "text": "Lớp bó của vỏ thượng thận"
         },
         {
           "key": "D",
-          "text": "​ Lớp lưới của vỏ thượng thận"
+          "text": "Lớp lưới của vỏ thượng thận"
         }
       ],
       "answer": "C",
@@ -4277,19 +4277,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Hạ đồi"
+          "text": "Hạ đồi"
         },
         {
           "key": "B",
-          "text": "​ Tuyến yên"
+          "text": "Tuyến yên"
         },
         {
           "key": "C",
-          "text": "​ Giáp"
+          "text": "Giáp"
         },
         {
           "key": "D",
-          "text": "​ Cận giáp"
+          "text": "Cận giáp"
         }
       ],
       "answer": "D",
@@ -4314,19 +4314,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Không thiếu cortisol"
+          "text": "Không thiếu cortisol"
         },
         {
           "key": "B",
-          "text": "​ Không thiếu aldosterone"
+          "text": "Không thiếu aldosterone"
         },
         {
           "key": "C",
-          "text": "​ Không thiếu androgen"
+          "text": "Không thiếu androgen"
         },
         {
           "key": "D",
-          "text": "​ Không thiếu ACTH"
+          "text": "Không thiếu ACTH"
         }
       ],
       "answer": "B",
@@ -4351,19 +4351,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Đo đường huyết mao mạch là đo lượng glucose trong tế bào hồng cầu"
+          "text": "Đo đường huyết mao mạch là đo lượng glucose trong tế bào hồng cầu"
         },
         {
           "key": "B",
-          "text": "​ Đo đường huyết mao mạch là đo lượng glucose trong huyết tương"
+          "text": "Đo đường huyết mao mạch là đo lượng glucose trong huyết tương"
         },
         {
           "key": "C",
-          "text": "​ Có giá trị chính xác hơn đường huyết tĩnh mạch"
+          "text": "Có giá trị chính xác hơn đường huyết tĩnh mạch"
         },
         {
           "key": "D",
-          "text": "​ Phụ thuộc vào hematocrit"
+          "text": "Phụ thuộc vào hematocrit"
         }
       ],
       "answer": "D",
@@ -4388,19 +4388,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Xoang hang"
+          "text": "Xoang hang"
         },
         {
           "key": "B",
-          "text": "​ Thùy trước tuyến yên"
+          "text": "Thùy trước tuyến yên"
         },
         {
           "key": "C",
-          "text": "​ Xoang bướm"
+          "text": "Xoang bướm"
         },
         {
           "key": "D",
-          "text": "​ Thùy sau tuyến yên"
+          "text": "Thùy sau tuyến yên"
         }
       ],
       "answer": "D",
@@ -4425,19 +4425,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Toan chuyển hóa"
+          "text": "Toan chuyển hóa"
         },
         {
           "key": "B",
-          "text": "​ Toan hô hấp"
+          "text": "Toan hô hấp"
         },
         {
           "key": "C",
-          "text": "​ Kiềm chuyển hóa"
+          "text": "Kiềm chuyển hóa"
         },
         {
           "key": "D",
-          "text": "​ Kiềm hô hấp"
+          "text": "Kiềm hô hấp"
         }
       ],
       "answer": "A",
@@ -4462,19 +4462,19 @@
       "options": [
         {
           "key": "A",
-          "text": "​ Calcitriol"
+          "text": "Calcitriol"
         },
         {
           "key": "B",
-          "text": "​ Calcitonin"
+          "text": "Calcitonin"
         },
         {
           "key": "C",
-          "text": "​ Oxytocin"
+          "text": "Oxytocin"
         },
         {
           "key": "D",
-          "text": "​ Insulin"
+          "text": "Insulin"
         }
       ],
       "answer": "A",
@@ -8972,23 +8972,23 @@
       "num": 2,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Khi nói vềvùng hạđồi, phát biểu nào sau đây đúng?",
+      "stem": "Khi nói về vùng hạ đồi, phát biểu nào sau đây đúng?",
       "options": [
         {
           "key": "A",
-          "text": "Được cấu tạo từcác tếbào biểu mô tuyến"
+          "text": "Được cấu tạo từ các tế bào biểu mô tuyến"
         },
         {
           "key": "B",
-          "text": "Nồng độcác hormone tiết ra vùng hạđồi không đo được trong máu ngoại vi"
+          "text": "Nồng độ các hormone tiết ra vùng hạ đồi không đo được trong máu ngoại vi"
         },
         {
           "key": "C",
-          "text": "Chịu sựđiều hòa ngược từtuyến cận giáp"
+          "text": "Chịu sự điều hòa ngược từ tuyến cận giáp"
         },
         {
           "key": "D",
-          "text": "Prolactin là hormon được bài tiết từvùng hạđồi"
+          "text": "Prolactin là hormon được bài tiết từ vùng hạ đồi"
         }
       ],
       "answer": "B",
@@ -9009,7 +9009,7 @@
       "num": 3,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hormonenàosauđâycủavùnghạđồicóvaitròkíchthíchtinhhoànbàitiếthormone testosterone?",
+      "stem": "Hormone nào sau đây của vùng hạ đồi có vai trò kích thích tinh hoàn bài tiết hormone testosterone?",
       "options": [
         {
           "key": "A",
@@ -9046,7 +9046,7 @@
       "num": 4,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nam 28 tuổi có tình trạng giảm nồng độtestosteron máu do tổn thương tinh hoàn, hormon nào sau đây vủa hạđồi tuyến yên sẽ thay đổi?",
+      "stem": "Bệnh nhân nam 28 tuổi có tình trạng giảm nồng độ testosteron máu do tổn thương tinh hoàn, hormon nào sau đây của vùng hạ đồi - tuyến yên sẽ thay đổi?",
       "options": [
         {
           "key": "A",
@@ -9083,7 +9083,7 @@
       "num": 5,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nam 34 tuổi được chẩn đoán bịsuy tinh hoàn do bệnh quai bịgây tổn thương. Rối loạn vềnội tiết nào sau đây phù hợp?",
+      "stem": "Bệnh nhân nam 34 tuổi được chẩn đoán bị suy tinh hoàn do bệnh quai bị gây tổn thương. Rối loạn về nội tiết nào sau đây phù hợp?",
       "options": [
         {
           "key": "A",
@@ -9091,7 +9091,7 @@
         },
         {
           "key": "B",
-          "text": "Nồng độFSH huyết tương giảm thấp"
+          "text": "Nồng độ FSH huyết tương giảm thấp"
         },
         {
           "key": "C",
@@ -9099,7 +9099,7 @@
         },
         {
           "key": "D",
-          "text": "Nồng độtestosteron huyết tương tăng cao"
+          "text": "Nồng độ testosteron huyết tương tăng cao"
         }
       ],
       "answer": "A",
@@ -9120,23 +9120,23 @@
       "num": 6,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "GH là hormon có vao trò kích thích sựphát triển của cơ thể, nhất là xương, da và cơ. Yếu tố nào có thểlàm tăng cường sựbài tiết GH?",
+      "stem": "GH là hormon có vai trò kích thích sự phát triển của cơ thể, nhất là xương, da và cơ. Yếu tố nào có thể làm tăng cường sự bài tiết GH?",
       "options": [
         {
           "key": "A",
-          "text": "Chếđộăn nhiều chất xơ"
+          "text": "Chế độ ăn nhiều chất xơ"
         },
         {
           "key": "B",
-          "text": "Giấc ngủNon-REM"
+          "text": "Giấc ngủ Non-REM"
         },
         {
           "key": "C",
-          "text": "Chếđộăn giàu lipid"
+          "text": "Chế độ ăn giàu lipid"
         },
         {
           "key": "D",
-          "text": "Chếđộăn nhiều glucose"
+          "text": "Chế độ ăn nhiều glucose"
         }
       ],
       "answer": "B",
@@ -9157,11 +9157,11 @@
       "num": 7,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Aldosterone có vai trò tăng huyết áp thông qua cơ chếnào?",
+      "stem": "Aldosterone có vai trò tăng huyết áp thông qua cơ chế nào?",
       "options": [
         {
           "key": "A",
-          "text": "Kích thích tăng biểu hiện kênh Na biểu mô ởống thận"
+          "text": "Kích thích tăng biểu hiện kênh Na biểu mô ở ống thận"
         },
         {
           "key": "B",
@@ -9194,11 +9194,11 @@
       "num": 8,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Calcitriol đóng vai trò quan trọng trong việc duy trì hằng định nồng độCa huyết tương. Điều nào đúng khi nói vềsựđiều hòa bài tiết hormon này trong cơ thể?",
+      "stem": "Calcitriol đóng vai trò quan trọng trong việc duy trì hằng định nồng độ Ca huyết tương. Điều nào đúng khi nói về sự điều hòa bài tiết hormon này trong cơ thể?",
       "options": [
         {
           "key": "A",
-          "text": "Giảm phosphate máu ức chếbài tiết calcitriol"
+          "text": "Giảm phosphate máu ức chế bài tiết calcitriol"
         },
         {
           "key": "B",
@@ -9206,7 +9206,7 @@
         },
         {
           "key": "C",
-          "text": "Estrogen đóng vai trò quan trọng trong sựđiều hoà calcitriol"
+          "text": "Estrogen đóng vai trò quan trọng trong sự điều hoà calcitriol"
         },
         {
           "key": "D",
@@ -9231,7 +9231,7 @@
       "num": 9,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "GH của tuyến yên kích thích sựphát triển của cơ thểthông qua 2 cơ chếtrực tiếp và gián tiếp thông qua IGF-1. Tác động gián tiếp xảy ra tại cơ quan nào?",
+      "stem": "GH của tuyến yên kích thích sự phát triển của cơ thể thông qua 2 cơ chế trực tiếp và gián tiếp thông qua IGF-1. Tác động gián tiếp xảy ra tại cơ quan nào?",
       "options": [
         {
           "key": "A",
@@ -9268,7 +9268,7 @@
       "num": 10,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hormone nào có thụthểthuộc nhóm tyrosine kinase?",
+      "stem": "Hormone nào có thụ thể thuộc nhóm tyrosine kinase?",
       "options": [
         {
           "key": "A",
@@ -9305,23 +9305,23 @@
       "num": 11,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hormon somatostatin do loại tếbào nào của tuyến tụy tiết ra?",
+      "stem": "Hormon somatostatin do loại tế bào nào của tuyến tụy tiết ra?",
       "options": [
         {
           "key": "A",
-          "text": "Tếbào delta"
+          "text": "Tế bào delta"
         },
         {
           "key": "B",
-          "text": "Tếbào epsilon"
+          "text": "Tế bào epsilon"
         },
         {
           "key": "C",
-          "text": "Tếbào alpha"
+          "text": "Tế bào alpha"
         },
         {
           "key": "D",
-          "text": "Tếbào beta"
+          "text": "Tế bào beta"
         }
       ],
       "answer": "A",
@@ -9342,7 +9342,7 @@
       "num": 12,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Somatostatin tiết ra từđảo tụy có vai trò gì trong cơ thể?",
+      "stem": "Somatostatin tiết ra từ đảo tụy có vai trò gì trong cơ thể?",
       "options": [
         {
           "key": "A",
@@ -9354,11 +9354,11 @@
         },
         {
           "key": "C",
-          "text": "Ức chếngược lên tuyến yên"
+          "text": "Ức chế ngược lên tuyến yên"
         },
         {
           "key": "D",
-          "text": "Ức chếbài tiết enzym tụy"
+          "text": "Ức chế bài tiết enzym tụy"
         }
       ],
       "answer": "D",
@@ -9379,7 +9379,7 @@
       "num": 13,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nữ đến khám vì hiện tượng tiết sữa dù không đang cho con bú. Bệnh nhân không sử dụng thuốc gì trong ba tháng gần đây. Bệnh nhân cần định lượng chất nào sau đây đểchẩn đoán?",
+      "stem": "Bệnh nhân nữ đến khám vì hiện tượng tiết sữa dù không đang cho con bú. Bệnh nhân không sử dụng thuốc gì trong ba tháng gần đây. Bệnh nhân cần định lượng chất nào sau đây để chẩn đoán?",
       "options": [
         {
           "key": "A",
@@ -9416,7 +9416,7 @@
       "num": 14,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nữ đến khám vì gần đây đi tiểu số lượng rất nhiều, 6 lít mỗi ngày. Bệnh nhân có cảm giác khát thường xuyên và phải uống nhiều nước. Xét nghiệm nước tiểu thấy tỉ trọng nước tiểu giảm, áp suất thẩm thấu nước tiểu rất thấp. Bệnh nhân có thểrối loạn hormon nào?",
+      "stem": "Bệnh nhân nữ đến khám vì gần đây đi tiểu số lượng rất nhiều, 6 lít mỗi ngày. Bệnh nhân có cảm giác khát thường xuyên và phải uống nhiều nước. Xét nghiệm nước tiểu thấy tỉ trọng nước tiểu giảm, áp suất thẩm thấu nước tiểu rất thấp. Bệnh nhân có thể rối loạn hormon nào?",
       "options": [
         {
           "key": "A",
@@ -9453,7 +9453,7 @@
       "num": 15,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Sựgia tăng hoặt chất nào trong cơ thểgây hội chứng Cushing?",
+      "stem": "Sự gia tăng hoạt chất nào trong cơ thể gây hội chứng Cushing?",
       "options": [
         {
           "key": "A",
@@ -9490,15 +9490,15 @@
       "num": 16,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Tác động của insulin trong chuyển hóa glucid trong cơ thểđược thểhiện như thếnào?",
+      "stem": "Tác động của insulin trong chuyển hóa glucid trong cơ thể được thể hiện như thế nào?",
       "options": [
         {
           "key": "A",
-          "text": "Làm giảm sựhấp thu glucose tại mô mỡ"
+          "text": "Làm giảm sự hấp thu glucose tại mô mỡ"
         },
         {
           "key": "B",
-          "text": "Làm tăng tiết enzym lipase từmô tụy"
+          "text": "Làm tăng tiết enzym lipase từ mô tụy"
         },
         {
           "key": "C",
@@ -9506,7 +9506,7 @@
         },
         {
           "key": "D",
-          "text": "Ức chếquá trình tân tạo glucose tại gan"
+          "text": "Ức chế quá trình tân tạo glucose tại gan"
         }
       ],
       "answer": "D",
@@ -9527,7 +9527,7 @@
       "num": 17,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Tuyến vỏ thượng thận tiết cortisol với nồng độcao nhất vào thời điểm nào trong ngày?",
+      "stem": "Tuyến vỏ thượng thận tiết cortisol với nồng độ cao nhất vào thời điểm nào trong ngày?",
       "options": [
         {
           "key": "A",
@@ -9564,7 +9564,7 @@
       "num": 18,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "CâunàosauđâymôtảđúngvềhormoneGH?(làhormonecủatuyếnyêntrước–tếbào somatotroph)",
+      "stem": "Câu nào sau đây mô tả đúng về hormone GH? (là hormone của tuyến yên trước – tế bào somatotroph)",
       "options": [
         {
           "key": "A",
@@ -9572,11 +9572,11 @@
         },
         {
           "key": "B",
-          "text": "Có tác dụng gián tiếp lên sựtăng trưởng của cơ thể"
+          "text": "Có tác dụng gián tiếp lên sự tăng trưởng của cơ thể"
         },
         {
           "key": "C",
-          "text": "Do vùng hạđồi bài tiết"
+          "text": "Do vùng hạ đồi bài tiết"
         },
         {
           "key": "D",
@@ -9601,7 +9601,7 @@
       "num": 19,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Khi nói vềđáp ứng của cortisol với hiện tượng viêm, tác dụng nào của cortisol là đúng?",
+      "stem": "Khi nói về đáp ứng của cortisol với hiện tượng viêm, tác dụng nào của cortisol là đúng?",
       "options": [
         {
           "key": "A",
@@ -9609,7 +9609,7 @@
         },
         {
           "key": "B",
-          "text": "Ức chếcác chất kháng viêm"
+          "text": "Ức chế các chất kháng viêm"
         },
         {
           "key": "C",
@@ -9638,7 +9638,7 @@
       "num": 20,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Trong các hormone liệt kê dưới đây, hormone nào có tác dụng ức chếtrực tiếp lên hoạt động của các hủy cốt bào?",
+      "stem": "Trong các hormone liệt kê dưới đây, hormone nào có tác dụng ức chế trực tiếp lên hoạt động của các hủy cốt bào?",
       "options": [
         {
           "key": "A",
@@ -9675,7 +9675,7 @@
       "num": 21,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Enzyme hormone sensitive lipase (HSL) ởtếbào mô mỡ có vai trò gì?",
+      "stem": "Enzyme hormone sensitive lipase (HSL) ở tế bào mô mỡ có vai trò gì?",
       "options": [
         {
           "key": "A",
@@ -9683,7 +9683,7 @@
         },
         {
           "key": "B",
-          "text": "Phóng thích acid béo tựdo vào trong huyết tương"
+          "text": "Phóng thích acid béo tự do vào trong huyết tương"
         },
         {
           "key": "C",
@@ -9691,7 +9691,7 @@
         },
         {
           "key": "D",
-          "text": "Glucagon và cortisol có tác dụng ức chếenzyme này"
+          "text": "Glucagon và cortisol có tác dụng ức chế enzyme này"
         }
       ],
       "answer": "B",
@@ -9712,7 +9712,7 @@
       "num": 22,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Thành phần nào được sản xuất ởtếbào biểu mô nang giáp?",
+      "stem": "Thành phần nào được sản xuất ở tế bào biểu mô nang giáp?",
       "options": [
         {
           "key": "A",
@@ -9749,7 +9749,7 @@
       "num": 23,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hormone được chếtiết chủyếu ởvùng tủy thượng thận là?",
+      "stem": "Hormone được chế tiết chủ yếu ở vùng tủy thượng thận là?",
       "options": [
         {
           "key": "A",
@@ -9786,15 +9786,15 @@
       "num": 24,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Phát biểu nào sau đây đúng vềhormone PTH?",
+      "stem": "Phát biểu nào sau đây đúng về hormone PTH?",
       "options": [
         {
           "key": "A",
-          "text": "Nồng độcanxi máu tăng kích thích tiết PTH"
+          "text": "Nồng độ canxi máu tăng kích thích tiết PTH"
         },
         {
           "key": "B",
-          "text": "Có tác dụng làm tăng nồng độphosphate máu"
+          "text": "Có tác dụng làm tăng nồng độ phosphate máu"
         },
         {
           "key": "C",
@@ -9802,7 +9802,7 @@
         },
         {
           "key": "D",
-          "text": "Được tiết ra từtếbào cận nang của tuyến giáp"
+          "text": "Được tiết ra từ tế bào cận nang của tuyến giáp"
         }
       ],
       "answer": "C",
@@ -9823,7 +9823,7 @@
       "num": 25,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Tình trạng đềkháng insulin kéo dài làm ảnh hưởng như thếnào đến nồng độcác chất?",
+      "stem": "Tình trạng đề kháng insulin kéo dài làm ảnh hưởng như thế nào đến nồng độ các chất?",
       "options": [
         {
           "key": "A",
@@ -9860,15 +9860,15 @@
       "num": 26,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Phát biểu nào sau đây đúng vềhormone glucagon?",
+      "stem": "Phát biểu nào sau đây đúng về hormone glucagon?",
       "options": [
         {
           "key": "A",
-          "text": "Được chếtiết từtếbào delta trong tuyến tụy"
+          "text": "Được chế tiết từ tế bào delta trong tuyến tụy"
         },
         {
           "key": "B",
-          "text": "Có tác dụng điều hòa ngược lên hạđồi - tuyến yên"
+          "text": "Có tác dụng điều hòa ngược lên hạ đồi - tuyến yên"
         },
         {
           "key": "C",
@@ -9876,7 +9876,7 @@
         },
         {
           "key": "D",
-          "text": "Có thụthểtác động trên tếbào đích là thụthểnằm trên màng tếbào"
+          "text": "Có thụ thể tác động trên tế bào đích là thụ thể nằm trên màng tế bào"
         }
       ],
       "answer": "D",
@@ -9897,7 +9897,7 @@
       "num": 27,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Mô cơ quan nào nhận được nhiều tác động nhiều nhất từinsulin khi insulin được tiết sau bữa ăn giàu carbohydrate?",
+      "stem": "Mô cơ quan nào nhận được nhiều tác động nhiều nhất từ insulin khi insulin được tiết sau bữa ăn giàu carbohydrate?",
       "options": [
         {
           "key": "A",
@@ -9913,7 +9913,7 @@
         },
         {
           "key": "D",
-          "text": "Mô não (việc vận chuyển glucose ởnão không phụthuộc insulin)"
+          "text": "Mô não (việc vận chuyển glucose ở não không phụ thuộc insulin)"
         }
       ],
       "answer": "B",
@@ -9934,7 +9934,7 @@
       "num": 28,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Insulin có tác dụng tăng vận chuyển glucose vào trong tếbào, đồng thời tăng sinh glucose ở gan. Ởgan, tác dụng tăng vận chuyển glucose của insulin thực hiện được là nhờ cơ chếnào?",
+      "stem": "Insulin có tác dụng tăng vận chuyển glucose vào trong tế bào, đồng thời tăng sinh glucose ở gan. Ở gan, tác dụng tăng vận chuyển glucose của insulin thực hiện được là nhờ cơ chế nào?",
       "options": [
         {
           "key": "A",
@@ -9942,15 +9942,15 @@
         },
         {
           "key": "B",
-          "text": "Kích hoạt enzyme phosphorylase ởtếbào gan"
+          "text": "Kích hoạt enzyme phosphorylase ở tế bào gan"
         },
         {
           "key": "C",
-          "text": "Kích hoạt enzyme glucokinase ởtếbào gan"
+          "text": "Kích hoạt enzyme glucokinase ở tế bào gan"
         },
         {
           "key": "D",
-          "text": "Kích hoạt các kênh SGLT-2 nằm trên bềmặt tếbào gan GLUT1: Não, hồng cầu GLUT2: Gan, tuyến tụy GLUT3: Thần kinh GLUT4: Cơ xương và mô mỡ GLUT5: Ruột non (fructose)"
+          "text": "Kích hoạt các kênh SGLT-2 nằm trên bề mặt tế bào gan GLUT1: Não, hồng cầu GLUT2: Gan, tuyến tụy GLUT3: Thần kinh GLUT4: Cơ xương và mô mỡ GLUT5: Ruột non (fructose)"
         }
       ],
       "answer": "C",
@@ -9971,11 +9971,11 @@
       "num": 29,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Sựkhác biệt chính giữa insulin ngoại sinh đưa vào cơ thểvà insulin nội sinh là gì?",
+      "stem": "Sự khác biệt chính giữa insulin ngoại sinh đưa vào cơ thể và insulin nội sinh là gì?",
       "options": [
         {
           "key": "A",
-          "text": "Cơ chếtác động trong việc đưa glucose vào trong tếbào"
+          "text": "Cơ chế tác động trong việc đưa glucose vào trong tế bào"
         },
         {
           "key": "B",
@@ -9987,7 +9987,7 @@
         },
         {
           "key": "D",
-          "text": "Tác động ởcơ"
+          "text": "Tác động ở cơ"
         }
       ],
       "answer": "C",
@@ -10008,7 +10008,7 @@
       "num": 30,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Kênh vận chuyển nào sẽ tăng biểu hiện trên niêm mạc ruột khi có sựtác động của calcitriol?",
+      "stem": "Kênh vận chuyển nào sẽ tăng biểu hiện trên niêm mạc ruột khi có sự tác động của calcitriol?",
       "options": [
         {
           "key": "A",
@@ -10045,23 +10045,23 @@
       "num": 31,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hoạt động của TSH gây nên sựthay đổi như thếnào tại các tếbào đích?",
+      "stem": "Hoạt động của TSH gây nên sự thay đổi như thế nào tại các tế bào đích?",
       "options": [
         {
           "key": "A",
-          "text": "Gắn lên thụthểhormon trong khu vực nội bào"
+          "text": "Gắn lên thụ thể hormon trong khu vực nội bào"
         },
         {
           "key": "B",
-          "text": "Làm mởcác kênh ion nằm trên màng tếbào"
+          "text": "Làm mở các kênh ion nằm trên màng tế bào"
         },
         {
           "key": "C",
-          "text": "Kích thích tếbào đích tạo ra chất truyền tin thứ 2"
+          "text": "Kích thích tế bào đích tạo ra chất truyền tin thứ 2"
         },
         {
           "key": "D",
-          "text": "Kích hoạt yếu tố dịch mã trong tếbào chất"
+          "text": "Kích hoạt yếu tố dịch mã trong tế bào chất"
         }
       ],
       "answer": "C",
@@ -10082,7 +10082,7 @@
       "num": 32,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Ởbệnh nhân đái tháo đường bịnhiễm ceton, bệnh nhân có hơi thởmùi ceton là do chất gì tạo nên mùi này?",
+      "stem": "Ở bệnh nhân đái tháo đường bị nhiễm ceton, bệnh nhân có hơi thở mùi ceton là do chất gì tạo nên mùi này?",
       "options": [
         {
           "key": "A",
@@ -10119,7 +10119,7 @@
       "num": 32,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một người nữ 28 tuổi điều trịlupus ban đỏ bằng glucocorticoid liều cao kéo dài. Hỏi rối loạn điện giải nào sẽ có khảnăng gặp nhiều nhất ởbệnh nhân này?",
+      "stem": "Một người nữ 28 tuổi điều trị lupus ban đỏ bằng glucocorticoid liều cao kéo dài. Hỏi rối loạn điện giải nào sẽ có khả năng gặp nhiều nhất ở bệnh nhân này?",
       "options": [
         {
           "key": "A",
@@ -10131,11 +10131,11 @@
         },
         {
           "key": "C",
-          "text": "Hạkali máu"
+          "text": "Hạ kali máu"
         },
         {
           "key": "D",
-          "text": "Hạcanxi máu"
+          "text": "Hạ canxi máu"
         }
       ],
       "answer": "C",
@@ -10156,19 +10156,19 @@
       "num": 33,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nam đến khám vì sụt cân kéo dài. Gần đây bệnh nhân khai thèm ăn nhiều, uống nhiều nhưng sụt 8kg trong 3 tháng, thểtrạng gầy. Xét nghiệm đường huyết cho thấy bệnh nhân bịđái tháo đường. Cơ chếgiải thích cho thểtrạng gầy ởbệnh nhân này là?",
+      "stem": "Bệnh nhân nam đến khám vì sụt cân kéo dài. Gần đây bệnh nhân khai thèm ăn nhiều, uống nhiều nhưng sụt 8kg trong 3 tháng, thể trạng gầy. Xét nghiệm đường huyết cho thấy bệnh nhân bị đái tháo đường. Cơ chế giải thích cho thể trạng gầy ở bệnh nhân này là?",
       "options": [
         {
           "key": "A",
-          "text": "Giảm tân sinh glucose ởmô gan"
+          "text": "Giảm tân sinh glucose ở mô gan"
         },
         {
           "key": "B",
-          "text": "Giảm dựtrữ mỡ và cơ"
+          "text": "Giảm dự trữ mỡ và cơ"
         },
         {
           "key": "C",
-          "text": "Tăng sử dụng glucose ởcác mô đích"
+          "text": "Tăng sử dụng glucose ở các mô đích"
         },
         {
           "key": "D",
@@ -10238,7 +10238,7 @@
         },
         {
           "key": "B",
-          "text": "Ức chếtuyến yên"
+          "text": "Ức chế tuyến yên"
         },
         {
           "key": "C",
@@ -10246,7 +10246,7 @@
         },
         {
           "key": "D",
-          "text": "Ức chếvỏ thượng thận"
+          "text": "Ức chế vỏ thượng thận"
         }
       ],
       "answer": "C",
@@ -10267,11 +10267,11 @@
       "num": 36,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào ?",
+      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào?",
       "options": [
         {
           "key": "A",
-          "text": "Hạhuyết áp"
+          "text": "Hạ huyết áp"
         },
         {
           "key": "B",
@@ -10283,7 +10283,7 @@
         },
         {
           "key": "D",
-          "text": "Hạđường huyết"
+          "text": "Hạ đường huyết"
         }
       ],
       "answer": "C",
@@ -10304,7 +10304,7 @@
       "num": 37,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân đến khám vì mệt mỏi, chán ăn, sụt cân, kèm sạm da. Xét nghiệm đường huyết cho thấyởmứcthấp.Hìnhảnhhọctuyếnthượngthậnchothấypháhủymôthượngthận.Hỏikhivỏ thượng thận bịphá hủy ÍT NHẤT bao nhiêu phần trăm thì khảnăng xuất hiện các triệu chứng trên lâm sàng của suy thượng thận sẽ biểu hiện rõ?",
+      "stem": "Bệnh nhân đến khám vì mệt mỏi, chán ăn, sụt cân, kèm sạm da. Xét nghiệm đường huyết cho thấy ở mức thấp. Hình ảnh học tuyến thượng thận cho thấy phá hủy mô thượng thận. Hỏi khi vỏ thượng thận bị phá hủy ÍT NHẤT bao nhiêu phần trăm thì khả năng xuất hiện các triệu chứng trên lâm sàng của suy thượng thận sẽ biểu hiện rõ?",
       "options": [
         {
           "key": "A",
@@ -10378,19 +10378,19 @@
       "num": 39,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân phẫu thuật cắt toàn bộtử cung, 2 phần phụcùng 2 buồng trứng sẽ gây nên hậu quảnội tiết nào sau đây?",
+      "stem": "Bệnh nhân phẫu thuật cắt toàn bộ tử cung, 2 phần phụ cùng 2 buồng trứng sẽ gây nên hậu quả nội tiết nào sau đây?",
       "options": [
         {
           "key": "A",
-          "text": "Nồng độFSH huyết tương tăng cao"
+          "text": "Nồng độ FSH huyết tương tăng cao"
         },
         {
           "key": "B",
-          "text": "Nồng độTSH huyết tương tăng cao"
+          "text": "Nồng độ TSH huyết tương tăng cao"
         },
         {
           "key": "C",
-          "text": "Tăng nồng độestradiol trong máu"
+          "text": "Tăng nồng độ estradiol trong máu"
         },
         {
           "key": "D",
@@ -10415,7 +10415,7 @@
       "num": 40,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nghi ngờ có suy thượng thận mạn, cần làm nghiệm pháp động nào đểchẩn đoán vềtình trạng rối loạn hormone?",
+      "stem": "Bệnh nhân nghi ngờ có suy thượng thận mạn, cần làm nghiệm pháp động nào để chẩn đoán về tình trạng rối loạn hormone?",
       "options": [
         {
           "key": "A",
@@ -10423,7 +10423,7 @@
         },
         {
           "key": "B",
-          "text": "Nghiệm pháp ức chếbằng Dexamethasone"
+          "text": "Nghiệm pháp ức chế bằng Dexamethasone"
         },
         {
           "key": "C",
@@ -10431,7 +10431,7 @@
         },
         {
           "key": "D",
-          "text": "Nghiệm pháp ức chếbằng ACTH"
+          "text": "Nghiệm pháp ức chế bằng ACTH"
         }
       ],
       "answer": "C",
@@ -10452,7 +10452,7 @@
       "num": 41,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Tình trạng đềkháng insulin trong đái tháo đường type 2 dẫn đến hệ quảgì?",
+      "stem": "Tình trạng đề kháng insulin trong đái tháo đường type 2 dẫn đến hệ quả gì?",
       "options": [
         {
           "key": "A",
@@ -10464,11 +10464,11 @@
         },
         {
           "key": "C",
-          "text": "Giảm sản xuất glucose ởgan"
+          "text": "Giảm sản xuất glucose ở gan"
         },
         {
           "key": "D",
-          "text": "Tăng sử dụng glucose ởmô cơ và mô mỡ"
+          "text": "Tăng sử dụng glucose ở mô cơ và mô mỡ"
         }
       ],
       "answer": "A",
@@ -10489,7 +10489,7 @@
       "num": 42,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Thực hiện nghiệm pháp kích thích bằng cosyntropin 250 μg. Kết quả, nồng độcortisol máu vào các thời điểm trước nghiệm pháp, sau nghiệm pháp, sau 30 phút và sau 60 phút lần lượt là 6 μg/dl, 17 μg/dl, 16 μg/dl. Xét nghiệm máu sau thực hiện nghiệm pháp cho thấy nồng độACTH tăng cao. Kết luận nào là phù hợp?",
+      "stem": "Thực hiện nghiệm pháp kích thích bằng cosyntropin 250 μg. Kết quả, nồng độ cortisol máu vào các thời điểm trước nghiệm pháp, sau nghiệm pháp, sau 30 phút và sau 60 phút lần lượt là 6 μg/dl, 17 μg/dl, 16 μg/dl. Xét nghiệm máu sau thực hiện nghiệm pháp cho thấy nồng độ ACTH tăng cao. Kết luận nào là phù hợp?",
       "options": [
         {
           "key": "A",
@@ -10526,7 +10526,7 @@
       "num": 43,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân nam 78 tuổi bịĐTĐ type 2, đang điều trịvới thuốc viên hạđường huyết, BN nhập viện vì lơ mơ, thử đường huyết 50mg/dL (bình thường 70-110 mg/dL) Thuốc nào sau đây có khả năng gây ra tình trạng này cho BN?",
+      "stem": "Một bệnh nhân nam 78 tuổi bị ĐTĐ type 2, đang điều trị với thuốc viên hạ đường huyết, BN nhập viện vì lơ mơ, thử đường huyết 50mg/dL (bình thường 70-110 mg/dL) Thuốc nào sau đây có khả năng gây ra tình trạng này cho BN?",
       "options": [
         {
           "key": "A",
@@ -10563,7 +10563,7 @@
       "num": 44,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Thuốc nào sau đây thuộc nhóm ức chếDPP-4?",
+      "stem": "Thuốc nào sau đây thuộc nhóm ức chế DPP-4?",
       "options": [
         {
           "key": "A",
@@ -10604,7 +10604,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Tựmiễn"
+          "text": "Tự miễn"
         },
         {
           "key": "B",
@@ -10637,23 +10637,23 @@
       "num": 46,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Phát biểu nào sau đây đúng vềsựphân bố các tếbào tuyến tụy trong tiểu đảo Langerhans?",
+      "stem": "Phát biểu nào sau đây đúng về sự phân bố các tế bào tuyến tụy trong tiểu đảo Langerhans?",
       "options": [
         {
           "key": "A",
-          "text": "Tếbào delta chiếm số lượng nhiều nhất"
+          "text": "Tế bào delta chiếm số lượng nhiều nhất"
         },
         {
           "key": "B",
-          "text": "Tếbào beta nằm ởphần lõi đảo tụy"
+          "text": "Tế bào beta nằm ở phần lõi đảo tụy"
         },
         {
           "key": "C",
-          "text": "Tếbào alpha và beta nằm xen kẽ với nhau"
+          "text": "Tế bào alpha và beta nằm xen kẽ với nhau"
         },
         {
           "key": "D",
-          "text": "Tếbào alpha và delta nằm song với nhau"
+          "text": "Tế bào alpha và delta nằm song với nhau"
         }
       ],
       "answer": "B",
@@ -10674,7 +10674,7 @@
       "num": 47,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nữ 28 tuổi bịđái tháo đường type 1, đường huyết 300mg/dl, tiểu nhiều và khát nước. Triệu chứng tiểu nhiều có thểliên quan với yếu tố hay vấn đềnào sau đây?",
+      "stem": "Bệnh nhân nữ 28 tuổi bị đái tháo đường type 1, đường huyết 300mg/dl, tiểu nhiều và khát nước. Triệu chứng tiểu nhiều có thể liên quan với yếu tố hay vấn đề nào sau đây?",
       "options": [
         {
           "key": "A",
@@ -10686,7 +10686,7 @@
         },
         {
           "key": "C",
-          "text": "Tăng thểtích dịch ngoại bào"
+          "text": "Tăng thể tích dịch ngoại bào"
         },
         {
           "key": "D",
@@ -10711,7 +10711,7 @@
       "num": 48,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân được phẫu thuật cắt tuyến yên 1 năm trước do tình trạng u tuyến yên. Hiện tại, bệnh nhân được chẩn đoán suy toàn bộtuyến yên. Ngoài bổ sung levothyroxine ra thì nên bổ sung thêm thuốc nào?",
+      "stem": "Một bệnh nhân được phẫu thuật cắt tuyến yên 1 năm trước do tình trạng u tuyến yên. Hiện tại, bệnh nhân được chẩn đoán suy toàn bộ tuyến yên. Ngoài bổ sung levothyroxine ra thì nên bổ sung thêm thuốc nào?",
       "options": [
         {
           "key": "A",
@@ -10748,7 +10748,7 @@
       "num": 49,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân 50 tuổi được chẩn đoán đái tháo đường type 2 và được sử dụng phối hợp nhiều thuốc, trong đó có một thuốc giúp làm giảm hấp thu glucose vào tếbào. Hỏi thuốc đó có thểlà?",
+      "stem": "Một bệnh nhân 50 tuổi được chẩn đoán đái tháo đường type 2 và được sử dụng phối hợp nhiều thuốc, trong đó có một thuốc giúp làm giảm hấp thu glucose vào tế bào. Hỏi thuốc đó có thể là?",
       "options": [
         {
           "key": "A",
@@ -10785,7 +10785,7 @@
       "num": 50,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Khi bệnh nhân sử dụng thuốc ức chếkênh đồng vận natri-glucose (SGLT-2), thểtích nước tiểu của bệnh nhân dựđoán sẽ như thếnào?",
+      "stem": "Khi bệnh nhân sử dụng thuốc ức chế kênh đồng vận natri-glucose (SGLT-2), thể tích nước tiểu của bệnh nhân dự đoán sẽ như thế nào?",
       "options": [
         {
           "key": "A",
@@ -10834,7 +10834,7 @@
         },
         {
           "key": "C",
-          "text": "Thởnhanh sâu"
+          "text": "Thở nhanh sâu"
         },
         {
           "key": "D",
@@ -10859,7 +10859,7 @@
       "num": 52,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân đái tháo đường type I, nhập viện vì nhiễm toan ceton. Bác sĩ chọn 1 loại insulin đểtruyền tĩnh mạch. Hỏi có thểchọn loại insulin nào?",
+      "stem": "Một bệnh nhân đái tháo đường type I, nhập viện vì nhiễm toan ceton. Bác sĩ chọn 1 loại insulin để truyền tĩnh mạch. Hỏi có thể chọn loại insulin nào?",
       "options": [
         {
           "key": "A",
@@ -10900,11 +10900,11 @@
       "options": [
         {
           "key": "A",
-          "text": "Làm tăng sinh khảdụng của thuốc"
+          "text": "Làm tăng sinh khả dụng của thuốc"
         },
         {
           "key": "B",
-          "text": "Tránh hạđường huyết"
+          "text": "Tránh hạ đường huyết"
         },
         {
           "key": "C",
@@ -10912,7 +10912,7 @@
         },
         {
           "key": "D",
-          "text": "Giảm sựthèm ăn, giảm nhập glucose vào cơ thể"
+          "text": "Giảm sự thèm ăn, giảm nhập glucose vào cơ thể"
         }
       ],
       "answer": "A",
@@ -10937,7 +10937,7 @@
       "options": [
         {
           "key": "A",
-          "text": "Sinh khảdụng gần 100%"
+          "text": "Sinh khả dụng gần 100%"
         },
         {
           "key": "B",
@@ -11007,7 +11007,7 @@
       "num": 56,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân được chẩn đoán lao tuyến thượng thận. Bệnh nhân có natri máu thấp và kali máu tăng. Các thay đổi trên điện giải đồnày thường là hậu quảcủa thiếu hụt hormone nào sau đây?",
+      "stem": "Bệnh nhân được chẩn đoán lao tuyến thượng thận. Bệnh nhân có natri máu thấp và kali máu tăng. Các thay đổi trên điện giải đồ này thường là hậu quả của thiếu hụt hormone nào sau đây?",
       "options": [
         {
           "key": "A",
@@ -11044,7 +11044,7 @@
       "num": 57,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một phụnữ 26 tuổi mang thai 8 tuần thì phát hiện cường giáp. Chức năng gan của bệnh nhân trong giới hạn bình thường. Điều trịkháng giáp bằng loại thuốc nào sẽ thích hợp với bệnh nhân này?",
+      "stem": "Một phụ nữ 26 tuổi mang thai 8 tuần thì phát hiện cường giáp. Chức năng gan của bệnh nhân trong giới hạn bình thường. Điều trị kháng giáp bằng loại thuốc nào sẽ thích hợp với bệnh nhân này?",
       "options": [
         {
           "key": "A",
@@ -11081,7 +11081,7 @@
       "num": 58,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Nghiệm pháp ức chếbằng dexamethasone 1mg có chỉ định trong chẩn đoán bệnh lý nào?",
+      "stem": "Nghiệm pháp ức chế bằng dexamethasone 1mg có chỉ định trong chẩn đoán bệnh lý nào?",
       "options": [
         {
           "key": "A",
@@ -11097,15 +11097,36 @@
         },
         {
           "key": "D",
-          "text": "Hội chứng Cushing nội sinh do khối u Câu 59 Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từmột khối u trong cơ thể. Hỏi khảnăng khối u nằm ởvịtrí nào là cao nhất?"
-        },
+          "text": "Hội chứng Cushing nội sinh do khối u"
+        }
+      ],
+      "answer": "D",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Nghiệm pháp ức chế liều thấp nhằm kiểm tra khả năng tự chủ tiết cortisol của tuyến vỏ thượng thận.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Nghiệm pháp ức chế bằng dexamethasone 1mg qua đêm (low-dose overnight dexamethasone suppression test).\n- Đối chiếu y lý: Nghiệm pháp dexamethasone 1mg được chỉ định để chẩn đoán xác định tình trạng tăng tiết cortisol tự chủ bệnh lý, tức hội chứng Cushing nội sinh. Ở người bình thường, 1mg dexamethasone sẽ ức chế vùng dưới đồi - tuyến yên tiết ACTH, đưa cortisol máu sáng hôm sau xuống dưới 1,8 µg/dL; ở bệnh nhân hội chứng Cushing nội sinh, nồng độ cortisol máu không bị ức chế.\n- Loại trừ phương án: A sai vì hội chứng Cushing ngoại sinh là do sử dụng glucocorticoid từ ngoài vào làm cortisol nội sinh vốn đã bị ức chế; B và C sai vì chẩn đoán suy thượng thận cần dùng nghiệm pháp kích thích (như nghiệm pháp Synacthen/ACTH) chứ không dùng nghiệm pháp ức chế.\n- Kết luận: Đáp án đúng là D.",
+      "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 11. Sinh lý bệnh hội chứng Cushing & Bài 13. Dược lý của nhóm thuốc glucocorticoid):\n1. Nghiệm pháp ức chế bằng dexamethasone 1 mg qua đêm (uống 1 mg dexamethasone lúc 23 giờ và đo nồng độ cortisol máu lúc 08 giờ sáng hôm sau) có chỉ định trong chẩn đoán xác định tăng tiết cortisol bệnh lý hay chẩn đoán xác định hội chứng Cushing nội sinh (ở bệnh nhân hội chứng Cushing, nồng độ cortisol máu sau nghiệm pháp không bị ức chế, duy trì ở mức > 1,8 µg/dL).\n2. Về vị trí khối u gây hội chứng Cushing nội sinh do tăng tiết ACTH:\n - Nguyên nhân thường gặp nhất của hội chứng Cushing nội sinh phụ thuộc ACTH là u tuyến yên tiết ACTH (bệnh Cushing, chiếm 68% các trường hợp nội sinh).\n - Trong trường hợp tăng tiết ACTH từ khối u lạc chỗ trong cơ thể: Thường gặp nhất là các khối u có nguồn gốc từ phế quản, trung thất, tủy thượng thận và tuyến tụy.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y20-70_Q59",
+      "exam_id": "Y20-70",
+      "cohort": "Y20",
+      "num": 59,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từ một khối u trong cơ thể. Hỏi khả năng khối u nằm ở vị trí nào là cao nhất?",
+      "options": [
         {
           "key": "A",
           "text": "Ung thư đại tràng"
         },
         {
           "key": "B",
-          "text": "Ung thư phếquản"
+          "text": "Ung thư phế quản"
         },
         {
           "key": "C",
@@ -11116,7 +11137,7 @@
           "text": "Ung thư gan"
         }
       ],
-      "answer": "D",
+      "answer": "B",
       "status": "ai_only",
       "legacy_key": null,
       "student_note": "",
@@ -11134,7 +11155,7 @@
       "num": 60,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "ĐểchẩnđoánhộichứngCushingnộisinh,ngườitadùngnghiệmphápứcchếbằng dexamethasone1mg,sauđóđonồngđộcortisolmáulúc8hsáng.Hỏinồngđộcortisolmáuvượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?",
+      "stem": "Để chẩn đoán hội chứng Cushing nội sinh, người ta dùng nghiệm pháp ức chế bằng dexamethasone 1mg, sau đó đo nồng độ cortisol máu lúc 8h sáng. Hỏi nồng độ cortisol máu vượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?",
       "options": [
         {
           "key": "A",
@@ -11171,23 +11192,23 @@
       "num": 61,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân đái tháo đường type 1 được kê toa sử dụng 2 loại insulin là insulin NPH và insulin regular. Hỏi cơ chếtác dụng nào dưới đây là đúng vềnhững loại insulin này?",
+      "stem": "Bệnh nhân đái tháo đường type 1 được kê toa sử dụng 2 loại insulin là insulin NPH và insulin regular. Hỏi cơ chế tác dụng nào dưới đây là đúng về những loại insulin này?",
       "options": [
         {
           "key": "A",
-          "text": "Regular có thời gian tác dụng ngắn, dùng đểhạđường huyết đói"
+          "text": "Regular có thời gian tác dụng ngắn, dùng để hạ đường huyết đói"
         },
         {
           "key": "B",
-          "text": "Regular có thời gian tác dụng ngắn, dùng đểhạđường huyết sau ăn"
+          "text": "Regular có thời gian tác dụng ngắn, dùng để hạ đường huyết sau ăn"
         },
         {
           "key": "C",
-          "text": "NPH có thời gian tác dụng ngắn, dùng đểhạđường huyết đói"
+          "text": "NPH có thời gian tác dụng ngắn, dùng để hạ đường huyết đói"
         },
         {
           "key": "D",
-          "text": "NPH có thời gian tác dụng ngắn, dùng đểhạđường huyết sau ăn"
+          "text": "NPH có thời gian tác dụng ngắn, dùng để hạ đường huyết sau ăn"
         }
       ],
       "answer": "B",
@@ -11208,23 +11229,23 @@
       "num": 62,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Glucagon do tếbào nào ởđảo tụy tiết ra?",
+      "stem": "Glucagon do tế bào nào ở đảo tụy tiết ra?",
       "options": [
         {
           "key": "A",
-          "text": "Tếbào alpha"
+          "text": "Tế bào alpha"
         },
         {
           "key": "B",
-          "text": "Tếbào beta"
+          "text": "Tế bào beta"
         },
         {
           "key": "C",
-          "text": "Tếbào delta"
+          "text": "Tế bào delta"
         },
         {
           "key": "D",
-          "text": "Tếbào PP"
+          "text": "Tế bào PP"
         }
       ],
       "answer": "A",
@@ -11245,7 +11266,7 @@
       "num": 63,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân nữ 33 tuổi hiện đang mang thai 2 tháng đến khám vì chán ăn vàng da và đau hạsườn phải 2 ngày qua. Bệnh nhân được chẩn đoán cường giáp 1 tháng trước và bắt đầu một liệu phápkhánggiápthíchhợp.Kếtquảxétnghiệmkhinhậpviệnchothấymenganalanine aminotransferase(ALT)410U/L(bìnhthường20-40U/L).Thuốckhánggiápnàosauđâynhiềukhả năng nhất gây ra bệnh rối loạn này trên bệnh nhân?",
+      "stem": "Một bệnh nhân nữ 33 tuổi hiện đang mang thai 2 tháng đến khám vì chán ăn vàng da và đau hạ sườn phải 2 ngày qua. Bệnh nhân được chẩn đoán cường giáp 1 tháng trước và bắt đầu một liệu pháp kháng giáp thích hợp. Kết quả xét nghiệm khi nhập viện cho thấy men gan alanine aminotransferase (ALT) 410 U/L(bình thường20-40 U/L).Thuốc kháng giáp nào sau đây nhiều khả năng nhất gây ra bệnh rối loạn này trên bệnh nhân?",
       "options": [
         {
           "key": "A",
@@ -11282,7 +11303,7 @@
       "num": 64,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân được chẩn đoán cường giáp và cho điều trịbằng methimazole. Tác động lên cấu trúc nào có thểgóp phần vào khảnăng điều trịcường giáp của methimazole?",
+      "stem": "Một bệnh nhân được chẩn đoán cường giáp và cho điều trị bằng methimazole. Tác động lên cấu trúc nào có thể góp phần vào khả năng điều trị cường giáp của methimazole?",
       "options": [
         {
           "key": "A",
@@ -11319,11 +11340,11 @@
       "num": 65,
       "group_id": 6,
       "group_name": "Dược lý",
-      "stem": "Phát biểu nào sau đây KHÔNG ĐÚNG khi nói vềảnh hưởng của glucocorticoid lên xương?",
+      "stem": "Phát biểu nào sau đây KHÔNG ĐÚNG khi nói về ảnh hưởng của glucocorticoid lên xương?",
       "options": [
         {
           "key": "A",
-          "text": "Ức chếhoạt động của hủy cốt bào"
+          "text": "Ức chế hoạt động của hủy cốt bào"
         },
         {
           "key": "B",
@@ -11331,11 +11352,11 @@
         },
         {
           "key": "C",
-          "text": "Ức chếtạo cốt bào"
+          "text": "Ức chế tạo cốt bào"
         },
         {
           "key": "D",
-          "text": "Ức chếtăng trưởng sụn tiếp hợp"
+          "text": "Ức chế tăng trưởng sụn tiếp hợp"
         }
       ],
       "answer": "A",
@@ -11356,7 +11377,7 @@
       "num": 66,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "BệnhnhânBđượcsiêuâmtuyếngiápkếtquảnhưsau:thùyphảicó1nhânkíchthước 12x18mm, trục ngang, vòng halo liên tục, có dấu đuôi sao chổi, vi vôi hóa. Dấu hiệu nào trong mô tả gợi ý nguy cơ nhân giáp ác tính?",
+      "stem": "Bệnh nhân B được siêu âm tuyến giáp kết quả như sau: thùy phải có 1 nhân kích thước 12x18mm, trục ngang, vòng halo liên tục, có dấu đuôi sao chổi, vi vôi hóa. Dấu hiệu nào trong mô tả gợi ý nguy cơ nhân giáp ác tính?",
       "options": [
         {
           "key": "A",
@@ -11393,7 +11414,7 @@
       "num": 67,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nữ 40 tuổi đi khám vì phù và tăng cân, tiêu bón. Bệnh nhân có tiền căn mổ u tuyến yên cách đây 1 năm. Bác sĩ nghi ngờ bệnh nhân bịsuy giáp trung ương. Kết quảxét nghiệm nào phù hợp với chẩn đoán này?",
+      "stem": "Bệnh nhân nữ 40 tuổi đi khám vì phù và tăng cân, tiêu bón. Bệnh nhân có tiền căn mổ u tuyến yên cách đây 1 năm. Bác sĩ nghi ngờ bệnh nhân bị suy giáp trung ương. Kết quả xét nghiệm nào phù hợp với chẩn đoán này?",
       "options": [
         {
           "key": "A",
@@ -11430,7 +11451,7 @@
       "num": 68,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Những bệnh nhân cường giáp thường hay cảm thấy hồi hộp đánh trống ngực, nguyên nhân là do nhịp tim nhanh. Cơ chếgây ra hiện tượng nhịp tim nhanh ởbệnh nhân cường giáp là?",
+      "stem": "Những bệnh nhân cường giáp thường hay cảm thấy hồi hộp đánh trống ngực, nguyên nhân là do nhịp tim nhanh. Cơ chế gây ra hiện tượng nhịp tim nhanh ở bệnh nhân cường giáp là?",
       "options": [
         {
           "key": "A",
@@ -11438,15 +11459,15 @@
         },
         {
           "key": "B",
-          "text": "Tăng hormone giáp làm tếbào cơ tim tăng tiếp nhận acid amin"
+          "text": "Tăng hormone giáp làm tế bào cơ tim tăng tiếp nhận acid amin"
         },
         {
           "key": "C",
-          "text": "Tăng hormone giáp làm tăng tổng hợp thụthểcatecholamine trên bềmặt tếbào cơ tim"
+          "text": "Tăng hormone giáp làm tăng tổng hợp thụ thể catecholamine trên bề mặt tế bào cơ tim"
         },
         {
           "key": "D",
-          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bềmặt tếbào cơ tim"
+          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bề mặt tế bào cơ tim"
         }
       ],
       "answer": "C",
@@ -11467,7 +11488,7 @@
       "num": 69,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân nữ 42 tuổi đến khám vì hay mệt mỏi, chán ăn, tăng cân, nhịp tim chậm và phù niêm trước xương chày. Khám vùng cổ cho thấy có vết sẹo mổ cắt tuyến giáp cách đây 3 năm. Hỏi định lượng nồng độTSH và fT4 trong cơ thểbệnh nhân này thay đổi như thếnào so với người bình thường?",
+      "stem": "Một bệnh nhân nữ 42 tuổi đến khám vì hay mệt mỏi, chán ăn, tăng cân, nhịp tim chậm và phù niêm trước xương chày. Khám vùng cổ cho thấy có vết sẹo mổ cắt tuyến giáp cách đây 3 năm. Hỏi định lượng nồng độ TSH và fT4 trong cơ thể bệnh nhân này thay đổi như thế nào so với người bình thường?",
       "options": [
         {
           "key": "A",
@@ -11504,7 +11525,7 @@
       "num": 70,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chếđiều hòa ngược nào dưới đây là phù hợp?",
+      "stem": "Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chế điều hòa ngược nào dưới đây là phù hợp?",
       "options": [
         {
           "key": "A",
@@ -11541,7 +11562,7 @@
       "num": 71,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Hormon giáp được sử dụng đểđiều trịcác trường hợp suy giáp trên lâm sàng. Khi điều trịvới hormon giáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
+      "stem": "Hormon giáp được sử dụng để điều trị các trường hợp suy giáp trên lâm sàng. Khi điều trị với hormon giáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
       "options": [
         {
           "key": "A",
@@ -11578,11 +11599,11 @@
       "num": 72,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân đến khám vì gần đây có cảm giác thèm ngọt, đo đường huyết tại nhà cho kết quả 150 mg/dl. Bệnh nhân được cho làm nghiệm pháp dung nạp bằng cách uống 75g glucose. Kết quảnhư sau: đường huyết đói trước khi uống glucose là 92 mg/dl, đường huyết sau 2h uống glucose là 210 mg/dl. Chẩn đoán phù hợp cho bệnh nhân này là?",
+      "stem": "Bệnh nhân đến khám vì gần đây có cảm giác thèm ngọt, đo đường huyết tại nhà cho kết quả 150 mg/dl. Bệnh nhân được cho làm nghiệm pháp dung nạp bằng cách uống 75g glucose. Kết quả như sau: đường huyết đói trước khi uống glucose là 92 mg/dl, đường huyết sau 2h uống glucose là 210 mg/dl. Chẩn đoán phù hợp cho bệnh nhân này là?",
       "options": [
         {
           "key": "A",
-          "text": "Kết quảbình thường"
+          "text": "Kết quả bình thường"
         },
         {
           "key": "B",
@@ -11615,7 +11636,7 @@
       "num": 73,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Trịsố nào sau đây phù hợp với tiêu chí chẩn đoán đái tháo đường?",
+      "stem": "Trị số nào sau đây phù hợp với tiêu chí chẩn đoán đái tháo đường?",
       "options": [
         {
           "key": "A",
@@ -11652,7 +11673,7 @@
       "num": 74,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Thayđổivềhoạtđộngnộitiếtsẽdiễnranhưthếnàokhimộtngườisửdụngquánhiều testosterone ngoại sinh?",
+      "stem": "Thay đổi về hoạt động nội tiết sẽ diễn ra như thế nào khi một người sử dụng quá nhiều testosterone ngoại sinh?",
       "options": [
         {
           "key": "A",
@@ -11664,7 +11685,7 @@
         },
         {
           "key": "C",
-          "text": "Hạđồi tăng chếtiết GnRH"
+          "text": "Hạ đồi tăng chế tiết GnRH"
         },
         {
           "key": "D",
@@ -11689,7 +11710,7 @@
       "num": 75,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân đến khám vì hồi hộp, đánh trống ngực, sụt cân, sợnóng. Xét nghiệm cho thấy nồng độT3, T4 cao bất thường và TSH cũng cao bất thường. Hỏi có thểdựđoán bất thường hoạt động nội tiết xảy ra ởcơ quan nào?",
+      "stem": "Một bệnh nhân đến khám vì hồi hộp, đánh trống ngực, sụt cân, sợ nóng. Xét nghiệm cho thấy nồng độ T3, T4 cao bất thường và TSH cũng cao bất thường. Hỏi có thể dự đoán bất thường hoạt động nội tiết xảy ra ở cơ quan nào?",
       "options": [
         {
           "key": "A",
@@ -11726,7 +11747,7 @@
       "num": 76,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Sau khi phẫu thuật tuyến giáp khoảng 1 tuần, bệnh nhân thường có cơn co cứng 2 bàn tay. Khám lâm sàng thấy hình ảnh ởphía dưới. Hỏi dấu hiệu đó là gì?",
+      "stem": "Sau khi phẫu thuật tuyến giáp khoảng 1 tuần, bệnh nhân thường có cơn co cứng 2 bàn tay. Khám lâm sàng thấy hình ảnh ở phía dưới. Hỏi dấu hiệu đó là gì?",
       "options": [
         {
           "key": "A",
@@ -11763,7 +11784,7 @@
       "num": 77,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Sau phẫu thuật cắt toàn bộtuyến giáp vì ung thư giáp, bệnh nhân được chỉ định dùng hormon tuyến giáp bổ sung. Lựa chọn thuốc điều trịsau đây là phù hợp nhất?",
+      "stem": "Sau phẫu thuật cắt toàn bộ tuyến giáp vì ung thư giáp, bệnh nhân được chỉ định dùng hormon tuyến giáp bổ sung. Lựa chọn thuốc điều trị sau đây là phù hợp nhất?",
       "options": [
         {
           "key": "A",
@@ -11800,7 +11821,7 @@
       "num": 78,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Sau phẫu thuật tuyến giáp bệnh nhân có thểgặp tai biến khàn tiếng vì lí do nào?",
+      "stem": "Sau phẫu thuật tuyến giáp bệnh nhân có thể gặp tai biến khàn tiếng vì lí do nào?",
       "options": [
         {
           "key": "A",
@@ -11874,7 +11895,7 @@
       "num": 80,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân đến khám vì thấy vùng cổ có khối u khoảng 2cm. Khám thấy nhân giáp thùy (P) kích thước khoảng 2x2cm, không đau, giới hạn rõ, không có hạch cổ. Kết quảsiêu âm tuyến giáp như hình trên. Chẩn đoán nghĩ đến nhiều nhất là?",
+      "stem": "Bệnh nhân đến khám vì thấy vùng cổ có khối u khoảng 2cm. Khám thấy nhân giáp thùy (P) kích thước khoảng 2x2cm, không đau, giới hạn rõ, không có hạch cổ. Kết quả siêu âm tuyến giáp như hình trên. Chẩn đoán nghĩ đến nhiều nhất là?",
       "options": [
         {
           "key": "A",
@@ -11911,7 +11932,7 @@
       "num": 81,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Một bệnh nhân được chẩn đoán suy thượng thận. Khám thấy bệnh nhân có sạm da. Hỏi bất thường nội tiết có thểcó ởbệnh nhân này là?",
+      "stem": "Một bệnh nhân được chẩn đoán suy thượng thận. Khám thấy bệnh nhân có sạm da. Hỏi bất thường nội tiết có thể có ở bệnh nhân này là?",
       "options": [
         {
           "key": "A",
@@ -11948,23 +11969,23 @@
       "num": 82,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Hormone TSH có tác dụng được là nhờ gắn lên thụthểnào trên màng tếbào đích?",
+      "stem": "Hormone TSH có tác dụng được là nhờ gắn lên thụ thể nào trên màng tế bào đích?",
       "options": [
         {
           "key": "A",
-          "text": "Thụthểnhân"
+          "text": "Thụ thể nhân"
         },
         {
           "key": "B",
-          "text": "Thụthểtyrosine kinase"
+          "text": "Thụ thể tyrosine kinase"
         },
         {
           "key": "C",
-          "text": "Thụthểkênh ion"
+          "text": "Thụ thể kênh ion"
         },
         {
           "key": "D",
-          "text": "Thụthểliên kết protein G"
+          "text": "Thụ thể liên kết protein G"
         }
       ],
       "answer": "D",
@@ -11985,7 +12006,7 @@
       "num": 83,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Một người sử dụng nhiều testosterone ngoại sinh. Hỏi đáp ứng của cơ thểngười này xảy ra như thếnào?",
+      "stem": "Một người sử dụng nhiều testosterone ngoại sinh. Hỏi đáp ứng của cơ thể người này xảy ra như thế nào?",
       "options": [
         {
           "key": "A",
@@ -11993,11 +12014,11 @@
         },
         {
           "key": "B",
-          "text": "Hạđồi tăng tiết GnRH"
+          "text": "Hạ đồi tăng tiết GnRH"
         },
         {
           "key": "C",
-          "text": "Giảm nồng độtestosterone trong tinh hoàn"
+          "text": "Giảm nồng độ testosterone trong tinh hoàn"
         },
         {
           "key": "D",
@@ -12063,15 +12084,15 @@
       "options": [
         {
           "key": "A",
-          "text": "Kích thích hạđồi tăng tiết CRH"
+          "text": "Kích thích hạ đồi tăng tiết CRH"
         },
         {
           "key": "B",
-          "text": "Ức chếlớp cầu bài tiết aldosterone"
+          "text": "Ức chế lớp cầu bài tiết aldosterone"
         },
         {
           "key": "C",
-          "text": "Giảm nồng độACTH trong máu"
+          "text": "Giảm nồng độ ACTH trong máu"
         },
         {
           "key": "D",
@@ -12096,7 +12117,7 @@
       "num": 86,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Mô cơ quan nào dưới đây đóng vai trò chính yếu trong khảnăng đệm glucose?",
+      "stem": "Mô cơ quan nào dưới đây đóng vai trò chính yếu trong khả năng đệm glucose?",
       "options": [
         {
           "key": "A",
@@ -12133,15 +12154,15 @@
       "num": 87,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân nghi ngờ có hội chứng Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào đểchẩn đoán tình trạng rối loạn hormon?",
+      "stem": "Bệnh nhân nghi ngờ có hội chứng Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào để chẩn đoán tình trạng rối loạn hormon?",
       "options": [
         {
           "key": "A",
-          "text": "Nghiệm pháp ức chếbằng dexamethasone"
+          "text": "Nghiệm pháp ức chế bằng dexamethasone"
         },
         {
           "key": "B",
-          "text": "Nghiệm pháp ức chếbằng ATCH"
+          "text": "Nghiệm pháp ức chế bằng ACTH"
         },
         {
           "key": "C",
@@ -12149,7 +12170,7 @@
         },
         {
           "key": "D",
-          "text": "Nghiệm pháp kích thích bằng ATCH"
+          "text": "Nghiệm pháp kích thích bằng ACTH"
         }
       ],
       "answer": "A",
@@ -12182,7 +12203,7 @@
         },
         {
           "key": "C",
-          "text": "Giao thoa thịgiác"
+          "text": "Giao thoa thị giác"
         },
         {
           "key": "D",
@@ -12219,7 +12240,7 @@
         },
         {
           "key": "C",
-          "text": "Giao thoa thịgiác"
+          "text": "Giao thoa thị giác"
         },
         {
           "key": "D",
@@ -12306,7 +12327,7 @@
       "student_note": "",
       "hint": "Quan sát khoảng chứa dịch não tủy hình ngôi sao/ngũ giác tăng tín hiệu nằm ngay phía trên hố yên trên hình ảnh MRI lát cắt ngang.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Phim MRI sọ não chuỗi xung T2 lát cắt ngang qua vùng đáy não, mũi tên vàng chỉ vào vùng bể chứa dịch brain/dịch não tủy (tăng tín hiệu sáng) hình ngôi sao nằm ở vị trí phía trên hố yên.\n- Đối chiếu y lý: Bể trên yên (suprasellar cistern) là một bể dịch não tủy quan trọng vùng đáy não có hình ngôi sao năm cánh hoặc sáu cánh, bao quanh giao thoa thị giác và cuống tuyến yên.\n- Loại trừ phương án:\n + A (Giao thoa thị giác): Là cấu trúc mô thần kinh dạng dải hình chữ X nằm bên trong bể trên yên, không phải là toàn bộ khoảng bể dịch được chỉ định.\n + B (Cuống tuyến yên): Là cấu trúc dạng dải nhỏ nối vùng hạ đồi với tuyến yên nằm ở trung tâm bể.\n + D (Dải thị): Là phần tiếp nối sau giao thoa thị chạy về phía sau tới thể gối ngoài.\n- Kết luận: Cấu trúc được chỉ bởi mũi tên vàng là Bể trên yên (Đáp án C).",
+      "explanation": "- Dữ kiện cốt lõi: Phim MRI sọ não chuỗi xung T2 lát cắt ngang qua vùng đáy não, mũi tên vàng chỉ vào vùng bể chứa dịch não tủy (tăng tín hiệu sáng) hình ngôi sao nằm ở vị trí phía trên hố yên.\n- Đối chiếu y lý: Bể trên yên (suprasellar cistern) là một bể dịch não tủy quan trọng vùng đáy não có hình ngôi sao năm cánh hoặc sáu cánh, bao quanh giao thoa thị giác và cuống tuyến yên.\n- Loại trừ phương án:\n + A (Giao thoa thị giác): Là cấu trúc mô thần kinh dạng dải hình chữ X nằm bên trong bể trên yên, không phải là toàn bộ khoảng bể dịch được chỉ định.\n + B (Cuống tuyến yên): Là cấu trúc dạng dải nhỏ nối vùng hạ đồi với tuyến yên nằm ở trung tâm bể.\n + D (Dải thị): Là phần tiếp nối sau giao thoa thị chạy về phía sau tới thể gối ngoài.\n- Kết luận: Cấu trúc được chỉ bởi mũi tên vàng là Bể trên yên (Đáp án C).",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": "assets/Q1_1_p1.png"
@@ -12503,7 +12524,7 @@
       "num": 7,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "BN nghi ngờ có HC Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào đểchẩn đoán về tình trạng rối loạn hormone?",
+      "stem": "BN nghi ngờ có HC Cushing nội sinh cường chức năng thượng thận, cần làm xét nghiệm nào để chẩn đoán về tình trạng rối loạn hormone?",
       "options": [
         {
           "key": "A",
@@ -12737,7 +12758,7 @@
         },
         {
           "key": "C",
-          "text": "Bình thường Nếu cortisol sau 30-60p trên 18 mg/dl thì phải thực hiện nghiệm pháp hạđường huyết bằng insulin để phân biệt đáp án B và C."
+          "text": "Bình thường Nếu cortisol sau 30-60p trên 18 mg/dl thì phải thực hiện nghiệm pháp hạ đường huyết bằng insulin để phân biệt đáp án B và C."
         },
         {
           "key": "D",
@@ -12849,6 +12870,10 @@
         {
           "key": "C",
           "text": "Hoạt hoá hệ RAA"
+        },
+        {
+          "key": "D",
+          "text": "Tăng bài tiết Na+ ở ống lượn xa"
         }
       ],
       "answer": "A",
@@ -12857,7 +12882,7 @@
       "student_note": "",
       "hint": "Nhớ lại cơ chế tác động của aldosterone lên biểu mô ống lượn xa và ống góp qua thụ thể nhân.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường aldosterone biểu hiện tăng huyết áp; cần xác định cơ chế phân tử/tế bào gây ra tình trạng này.\n- Đối chiếu y lý: Aldosterone khuếch tán vào tế bào biểu mô ống lượn xa và ống góp, gắn với thụ thể mineralocorticoid (MR) trong bào tương rồi chuyển vào nhân để kích hoạt phiên mã gen, làm tăng biểu hiện và tổng hợp các kênh natri biểu mô (ENaC) ở bờ lòng ống. Tăng kênh Na⁺ thúc đẩy tái hấp thu Na⁺ và nước vào máu, làm tăng thể tích nội mạch và gây tăng huyết áp.\n- Loại trừ phương án: Phương án B sai vì tăng huyết áp ở đây không bắt nguồn từ cường giao cảm. Phương án C sai vì cường aldosterone nguyên phát sẽ gây ức chế ngược hệ renin-angiotensin (RAA làm giảm renin), không phải hoạt hóa hệ RAA.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường aldosterone biểu hiện tăng huyết áp; cần xác định cơ chế phân tử/tế bào gây ra tình trạng này.\n- Đối chiếu y lý: Aldosterone khuếch tán vào tế bào biểu mô ống lượn xa và ống góp, gắn với thụ thể mineralocorticoid (MR) trong bào tương rồi chuyển vào nhân để kích hoạt phiên mã gen, làm tăng biểu hiện và tổng hợp các kênh natri biểu mô (ENaC) ở bờ lòng ống. Tăng kênh Na⁺ thúc đẩy tái hấp thu Na⁺ và nước vào máu, làm tăng thể tích nội mạch và gây tăng huyết áp.\n- Loại trừ phương án: Phương án B sai vì tăng huyết áp ở đây không bắt nguồn từ cường giao cảm. Phương án C sai vì cường aldosterone nguyên phát sẽ gây ức chế ngược hệ renin-angiotensin (RAA làm giảm renin), không phải hoạt hóa hệ RAA. Phương án D sai vì aldosterone làm tăng tái hấp thu (không phải tăng bài tiết) Na⁺ ở ống lượn xa và ống góp.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 4. Sinh lý hormone thượng thận - Mục 1.2.2 \"Các tác động của aldosterone tại mô đích\", Mục 1.2.3 / Hình 4.2 & CÂU HỎI TỰ LƯỢNG GIÁ Bài 4):\n1. Cơ chế tác động của Aldosterone tại ống thận:\n - Aldosterone từ máu khuếch tán qua màng tế bào biểu mô (ống lượn xa và ống góp), gắn với thụ thể tương ứng (MR) trong bào tương. Phức hợp hormone – thụ thể di chuyển vào nhân tế bào biểu mô, kích hoạt sự phiên mã của gen mã hóa kênh Na⁺ biểu mô (kích thích sự tổng hợp và đưa lên màng các protein bao gồm kênh Na⁺ trên bờ lòng ống, kênh K⁺ và bơm Na⁺-K⁺-ATPase trên bờ màng đáy).\n - Tăng biểu hiện các kênh Na⁺ giúp tái hấp thu chủ động ion Na⁺ từ dịch ống về lại máu, kéo theo sự di chuyển thụ động của nước, đồng thời bài tiết K⁺ và H⁺ ra nước tiểu.\n2. Cơ chế gây tăng huyết áp trong cường / tăng bài tiết aldosterone:\n - Sự gia tăng nồng độ và tác động của aldosterone làm tăng tái hấp thu Na⁺ và nước ở ống lượn xa và ống góp, dẫn đến làm tăng thể tích dịch ngoại bào và tăng thể tích máu, từ đó gây tăng huyết áp (tăng áp suất động mạch).",
       "note_ref": null,
       "image": null
@@ -13017,7 +13042,7 @@
       "num": 21,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Glucocagon có tác dụng tăng đường huyết đói, cơ chế của quá trình này là?",
+      "stem": "Glucagon có tác dụng tăng đường huyết đói, cơ chế của quá trình này là?",
       "options": [
         {
           "key": "A",
@@ -13030,6 +13055,10 @@
         {
           "key": "C",
           "text": "Tăng tổng hợp glycogen"
+        },
+        {
+          "key": "D",
+          "text": "Tăng vận chuyển glucose vào tế bào cơ"
         }
       ],
       "answer": "A",
@@ -13038,7 +13067,7 @@
       "student_note": "",
       "hint": "Glucagon huy động nguồn năng lượng bằng cách tạo glucose mới từ các tiền chất không phải carbohydrate.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Cơ chế tăng đường huyết đói của Glucagon.\n- Đối chiếu y lý: Khi đói, Glucagon kích thích tăng phân giải glycogen và đẩy mạnh quá trình tân tạo glucose (gluconeogenesis) tại gan từ amino acid, glycerol và lactate để duy trì nồng độ glucose máu.\n- Loại trừ phương án: Glucagon thúc đẩy dị hóa lipid (tăng giáng hóa lipid) và phân giải glycogen (giảm tổng hợp glycogen và lipid).\n- Kết luận: Cơ chế là tăng tân tạo glucose (Đáp án A).",
+      "explanation": "- Dữ kiện cốt lõi: Cơ chế tăng đường huyết đói của Glucagon.\n- Đối chiếu y lý: Khi đói, Glucagon kích thích tăng phân giải glycogen và đẩy mạnh quá trình tân tạo glucose (gluconeogenesis) tại gan từ amino acid, glycerol và lactate để duy trì nồng độ glucose máu.\n- Loại trừ phương án: Glucagon thúc đẩy dị hóa lipid (tăng giáng hóa lipid) và phân giải glycogen (giảm tổng hợp glycogen và lipid). Phương án D sai vì tăng vận chuyển glucose vào tế bào cơ là tác dụng của insulin, không phải của glucagon.\n- Kết luận: Cơ chế là tăng tân tạo glucose (Đáp án A).",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 6. Sinh lý hormone tụy nội tiết - Mục 3.1 & Mục 3.2):\n1. Tác dụng tăng phóng thích glucose máu của Glucagon tại mô gan:\n - Glucagon do các tế bào alpha đảo tụy bài tiết khi nồng độ glucose huyết giảm (dưới 70 mg/dL), có tác dụng thúc đẩy sự dị hóa, huy động glucose và acid béo từ nơi dự trữ.\n - Tại tế bào gan, glucagon gắn vào thụ thể màng liên kết protein G làm tăng tạo AMP vòng (cAMP), dẫn đến tăng phóng thích glucose vào máu thông qua 2 cơ chế:\n (1) Thoái biến glycogen dự trữ: cAMP kích thích enzyme protein kinase hoạt hóa phosphorylase xúc tác thủy phân glycogen thành G-6-P, rồi nhờ enzyme G-6-Pase ly giải thành glucose tự do đưa vào máu.\n (2) Tân tạo glucose (gluconeogenesis): cAMP hoạt hóa các enzyme tham gia chuỗi phản ứng tân tạo glucose từ các tiền chất không phải carbohydrate (như các acid amin, glycerol), nhất là enzyme PEPCK (phosphoenolpyruvate carboxykinase) giúp chuyển pyruvate thành phosphoenolpyruvate.\n2. Mối liên hệ với sự điều hòa:\n - Khi glucose huyết giảm dưới 70 mg/dL hoặc khi nồng độ acid amin (alanin, arginine) trong máu tăng, bài tiết glucagon tăng giúp đẩy mạnh quá trình tân tạo glucose tại gan.",
       "note_ref": null,
       "image": null
@@ -13494,15 +13523,32 @@
       "num": 34,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Mục đích của nghiệm pháp cosyntropin là gì? Khảo sát suy tuyến thượng thận nguyên phát qua hai hormone trong huyết tương là cortisol và ACTH",
-      "options": [],
+      "stem": "Mục đích của nghiệm pháp cosyntropin là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khảo sát suy tuyến thượng thận nguyên phát qua hai hormone trong huyết tương là cortisol và ACTH"
+        },
+        {
+          "key": "B",
+          "text": "Chẩn đoán hội chứng Cushing nội sinh qua nồng độ cortisol máu lúc 8 giờ sáng"
+        },
+        {
+          "key": "C",
+          "text": "Phân biệt u tuyến yên tiết ACTH với hội chứng ACTH lạc chỗ"
+        },
+        {
+          "key": "D",
+          "text": "Đánh giá chức năng tuyến giáp qua hai hormone trong huyết tương là TSH và T4"
+        }
+      ],
       "answer": "A",
       "status": "ai_only",
       "legacy_key": null,
       "student_note": "",
       "hint": "Nghiệm pháp kích thích bằng ACTH tổng hợp dùng để đánh giá khả năng dự trữ và sản xuất cortisol của vỏ tuyến thượng thận.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Nghiệm pháp Cosyntropin (tiêm ACTH tổng hợp).\n- Đối chiếu y lý: Nghiệm pháp cosyntropin được chỉ định nhằm khảo sát và xác định chẩn đoán suy tuyến thượng thận nguyên phát thông qua việc đo nồng độ cortisol và ACTH trong huyết tương trước và sau khi kích thích.\n- Loại trừ phương án: Đề bài đã đưa ra mục đích khảo sát chính xác của nghiệm pháp cosyntropin.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Nghiệm pháp Cosyntropin (tiêm ACTH tổng hợp).\n- Đối chiếu y lý: Nghiệm pháp cosyntropin được chỉ định nhằm khảo sát và xác định chẩn đoán suy tuyến thượng thận nguyên phát thông qua việc đo nồng độ cortisol và ACTH trong huyết tương trước và sau khi kích thích.\n- Loại trừ phương án: B sai vì chẩn đoán hội chứng Cushing dùng nghiệm pháp ức chế bằng dexamethasone; C sai vì việc phân biệt nguồn gốc tiết ACTH không phải mục đích của nghiệm pháp cosyntropin; D sai vì cosyntropin không dùng để đánh giá chức năng tuyến giáp.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 10. Sinh lý bệnh suy thượng thận mạn - Mục 5.1 & Mục 5.2):\n1. Mục đích và nguyên lý của nghiệm pháp kích thích bằng ACTH tổng hợp (cosyntropin):\n - Dùng để xác định chẩn đoán suy thượng thận nguyên phát bằng cách đánh giá khả năng đáp ứng của tuyến thượng thận (sự tiết cortisol) khi kích thích bằng cosyntropin ngoại sinh.\n2. Quy trình thực hiện:\n - 08 giờ 00 sáng, lấy máu để đo nồng độ cortisol huyết tương.\n - Tiêm bắp hoặc tĩnh mạch 250 µg cosyntropin.\n - Sau 30 và 60 phút, lấy máu lại để đo nồng độ cortisol huyết tương.\n3. Tiêu chuẩn đánh giá:\n - Ở người bình thường: Nồng độ cortisol huyết tương sau khi tiêm cosyntropin tăng cao hơn 18 µg/dL.\n - Bệnh nhân bệnh Addison (suy thượng thận nguyên phát): Nồng độ cortisol huyết tương lúc 08 giờ 00 thấp (kèm ACTH máu lúc sáng tăng rất cao) và nồng độ cortisol máu không tăng / không thay đổi sau khi tiêm cosyntropin.\n - Bệnh nhân suy thượng thận thứ phát: Nghiệm pháp kích thích bằng cosyntropin (250 µg) thường cho kết quả đáp ứng cortisol máu tăng như người bình thường, không giúp nhận ra suy tuyến yên – thượng thận (khi đó tiêu chuẩn vàng là nghiệm pháp hạ glucose huyết bằng insulin).",
       "note_ref": null,
       "image": null
@@ -13514,7 +13560,7 @@
       "num": 35,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Test synacthen là thực hiện tiêm chât nào sau đây?",
+      "stem": "Test synacthen là thực hiện tiêm chất nào sau đây?",
       "options": [
         {
           "key": "A",
@@ -13736,7 +13782,7 @@
       "num": 41,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Hormon giáp được sử dụng để điều trị các trường hợp suy giáp trên lâm sàng. khi điều trị với hormongiáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
+      "stem": "Hormon giáp được sử dụng để điều trị các trường hợp suy giáp trên lâm sàng. Khi điều trị với hormon giáp ngoại sinh thì nên sử dụng dạng nào an toàn và thích hợp nhất?",
       "options": [
         {
           "key": "A",
@@ -14078,6 +14124,14 @@
         {
           "key": "B",
           "text": "Hủy cốt bào"
+        },
+        {
+          "key": "C",
+          "text": "Tế bào sụn"
+        },
+        {
+          "key": "D",
+          "text": "Tế bào mỡ"
         }
       ],
       "answer": "A",
@@ -14086,7 +14140,7 @@
       "student_note": "",
       "hint": "Liệu pháp tiêm PTH ngắt quãng thúc đẩy quá trình tạo xương bằng cách kích thích trực tiếp loại tế bào tạo xương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: PTH sử dụng trong điều trị loãng xương tác động vào loại tế bào nào.\n- Đối chiếu y lý: Khi được dùng dưới dạng tiêm ngắt quãng (intermittent PTH), PTH gắn trực tiếp lên các thụ thể PTH1R trên Tạo cốt bào (osteoblast), kích thích sự tăng sinh và hoạt động của tạo cốt bào, thúc đẩy quá trình tân tạo xương.\n- Loại trừ phương án:\n + B sai: PTH chỉ kích thích hủy cốt bào một cách gián tiếp khi hiện diện liên tục kéo dài ở nồng độ cao (thông qua hệ thống RANKL/OPG do tạo cốt bào tiết ra), không phải là cơ chế đồng hóa chính trong điều trị loãng xương.\n- Kết luận: Chọn A. Tạo cốt bào.",
+      "explanation": "- Dữ kiện cốt lõi: PTH sử dụng trong điều trị loãng xương tác động vào loại tế bào nào.\n- Đối chiếu y lý: Khi được dùng dưới dạng tiêm ngắt quãng (intermittent PTH), PTH gắn trực tiếp lên các thụ thể PTH1R trên Tạo cốt bào (osteoblast), kích thích sự tăng sinh và hoạt động của tạo cốt bào, thúc đẩy quá trình tân tạo xương.\n- Loại trừ phương án:\n + B sai: PTH chỉ kích thích hủy cốt bào một cách gián tiếp khi hiện diện liên tục kéo dài ở nồng độ cao (thông qua hệ thống RANKL/OPG do tạo cốt bào tiết ra), không phải là cơ chế đồng hóa chính trong điều trị loãng xương.\n + C, D sai: Trong điều trị loãng xương, PTH tác động chủ yếu lên tế bào xương (tạo cốt bào), không phải tế bào sụn hay tế bào mỡ.\n- Kết luận: Chọn A. Tạo cốt bào.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 7. Điều hòa cân bằng calci và phosphate - Mục 2.1: Vai trò của hormone PTH):\n1. Tác động của PTH trong điều trị loãng xương:\n - Khi được phóng thích / tiêm ngắt quãng thành từng nhịp (intermittent PTH exposure), PTH có tác dụng đồng hóa trên khối lượng xương, thúc đẩy quá trình tạo xương bằng cách kích thích sự tăng sinh của các Tạo cốt bào (osteoblast).\n - Liệu pháp tiêm PTH ngắt quãng được ứng dụng như một chiến lược hiệu quả trong điều trị loãng xương.\n2. Vị trí thụ thể và cơ chế tác động của PTH:\n - Thụ thể của PTH (PTH1R) nằm trên các Tạo cốt bào.\n - Khi phóng thích ngắt quãng, PTH kích thích sự tăng sinh trực tiếp các Tạo cốt bào.\n - Khi phóng thích liên tục, PTH gắn lên thụ thể trên Tạo cốt bào làm tăng biểu hiện RANKL và ức chế OPG, từ đó gián tiếp thông qua sự tương tác RANKL-RANK thúc đẩy sự biệt hóa và tăng sinh của các Hủy cốt bào (osteoclast).",
       "note_ref": null,
       "image": null
@@ -14579,7 +14633,7 @@
       "num": 64,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từ một khối u trong cơ thể. Hỏi khả năng khối u nằm ở vịtrí nào là cao nhất?",
+      "stem": "Bệnh nhân được chẩn đoán hội chứng Cushing nội sinh do tăng tiết ACTH từ một khối u trong cơ thể. Hỏi khả năng khối u nằm ở vị trí nào là cao nhất?",
       "options": [
         {
           "key": "A",
@@ -14595,8 +14649,29 @@
         },
         {
           "key": "D",
-          "text": "Ung thư gan \"Câu 65: Để chẩn đoán hội chứng Cushing nội sinh, người ta dùng nghiệm pháp ức chế bằng dexamethasone 1mg, sau đó đo nồng độ cortisol máu lúc 8h sáng. Hỏi nồng độ cortisol máu vượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?\""
-        },
+          "text": "Ung thư gan"
+        }
+      ],
+      "answer": "B",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Khối u tiết ACTH lạc chỗ thường có nguồn gốc từ hệ hô hấp.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân mắc hội chứng Cushing nội sinh phụ thuộc ACTH do khối u ngoài tuyến yên (tiết ACTH lạc chỗ); cần xác định vị trí thường gặp nhất của khối u này.\n- Đối chiếu y lý: Trong hội chứng ACTH lạc chỗ (ectopic ACTH syndrome), các khối u có nguồn gốc từ lồng ngực/đường hô hấp, đặc biệt là ung thư phế quản (carcinoma tế bào nhỏ hoặc u carcinoid phế quản), chiếm tỷ lệ cao nhất (khoảng trên 50% các trường hợp tiết ACTH lạc chỗ).\n- Loại trừ phương án: Các khối u đường tiêu hóa như ung thư đại tràng, ung thư ruột non hay ung thư gan ít khi tiết ACTH ngoại vị hơn rất nhiều so với ung thư phế quản.\n- Kết luận: Vị trí khối u có khả năng cao nhất là ung thư phế quản, chọn đáp án B.",
+      "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 11. Sinh lý bệnh hội chứng Cushing - Mục 2.1 & Mục 4):\n1. Vị trí khối u tiết ACTH lạc chỗ trong hội chứng Cushing nội sinh phụ thuộc ACTH:\n - Khối u tiết ACTH lạc chỗ thường gặp nhất ở khối u có nguồn gốc từ phế quản (carcinoma phế quản / phổi), ngoài ra có thể từ trung thất, tủy thượng thận, tuyến tụy.\n2. Tiêu chuẩn / Ngưỡng chẩn đoán trong Nghiệm pháp ức chế bằng Dexamethasone 1 mg qua đêm:\n - Nghiệm pháp được thực hiện bằng cách cho bệnh nhân uống 1 mg dexamethasone lúc 23 giờ và lấy máu định lượng nồng độ cortisol máu lúc 08 giờ sáng hôm sau.\n - Ở người bình thường, nồng độ cortisol máu lúc 08 giờ sáng sau nghiệm pháp thường dưới 1,8 µg/dL.\n - Ở bệnh nhân có hội chứng Cushing (Cushing nội sinh), nồng độ cortisol máu không bị ức chế và vượt ngưỡng > 1,8 µg/dL.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q65",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 65,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Để chẩn đoán hội chứng Cushing nội sinh, người ta dùng nghiệm pháp ức chế bằng dexamethasone 1mg, sau đó đo nồng độ cortisol máu lúc 8h sáng. Hỏi nồng độ cortisol máu vượt ngưỡng bao nhiêu thì nghĩ đến hội chứng Cushing nội sinh?",
+      "options": [
         {
           "key": "A",
           "text": "> 0,8 μg/dl"
@@ -14648,8 +14723,29 @@
         },
         {
           "key": "D",
-          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bề mặt tế bào cơ tim \"Câu 67: Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chế điều hòa ngược nào dưới đây là phù hợp?\""
-        },
+          "text": "Tăng hormone giáp làm tăng biểu hiện của các kênh natri trên bề mặt tế bào cơ tim"
+        }
+      ],
+      "answer": "C",
+      "status": "ai_only",
+      "legacy_key": null,
+      "student_note": "",
+      "hint": "Hormone giáp làm tăng tính nhạy cảm của tế bào cơ tim với hệ thần kinh giao cảm thông qua các thụ thể bề mặt.",
+      "formula_work": null,
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân cường giáp có triệu chứng nhịp tim nhanh, hồi hộp, đánh trống ngực; cần giải thích cơ chế tác động của hormone tuyến giáp lên tim.\n- Đối chiếu y lý: Nồng độ hormone giáp (T3, T4) tăng cao thúc đẩy quá trình phiên mã và tổng hợp thụ thể catecholamine (đặc biệt là thụ thể beta-adrenergic) trên màng tế bào cơ tim. Sự gia tăng mật độ các thụ thể này khiến mô cơ tim nhạy cảm hơn với tác động của hệ giao cảm (epinephrine/norepinephrine), dẫn đến tăng nhịp tim và tăng co bóp cơ tim.\n- Loại trừ phương án: Mặc dù hormone giáp cũng điều hòa một số kênh ion và bơm SERCA2a, nhưng cơ chế kinh điển gây tăng nhịp tim nổi bật và nhạy cảm giao cảm là tăng tổng hợp các thụ thể catecholamine. Các cơ chế như tăng tiếp nhận acid amin hay tăng biểu hiện kênh natri đơn thuần không phải là nguyên nhân chính gây nhịp tim nhanh.\n- Kết luận: Cơ chế phù hợp nhất là tăng tổng hợp thụ thể catecholamine trên bề mặt tế bào cơ tim, chọn đáp án C.",
+      "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 5. Sinh lý hormone giáp - Mục 2.1 & Mục 3.2.3; Bài 10. Sinh lý bệnh suy thượng thận mạn - Mục 4.1.1):\n1. Cơ chế gây nhịp tim nhanh ở bệnh nhân cường giáp (Câu 66):\n - Hormone giáp làm tăng tổng hợp / tăng số lượng thụ thể alpha và beta của catecholamine trên hệ tim mạch (mô cơ tim).\n - Do đó, tim trở nên nhạy cảm hơn với catecholamine (adrenaline/noradrenaline), dẫn đến tăng sức co bóp cơ tim và tăng nhịp tim, gây ra cảm giác hồi hộp, đánh trống ngực.\n2. Cơ chế điều hòa ngược trong suy thượng thận nguyên phát do lao phá hủy 2 thượng thận (Câu 67):\n - Suy thượng thận nguyên phát (do lao) làm tuyến thượng thận bị phá hủy, dẫn tới giảm sản xuất và giảm nồng độ cortisol máu.\n - Theo cơ chế điều hòa ngược âm tính (negative feedback), nồng độ cortisol máu giảm thấp làm mất tác dụng ức chế lên hạ đồi và tuyến yên, khiến tuyến yên phản ứng bằng cách tăng tổng hợp và tăng tiết ACTH (Adrenocorticotropic hormone) vào máu.",
+      "note_ref": null,
+      "image": null
+    },
+    {
+      "id": "Y22-70_Q67",
+      "exam_id": "Y22-70",
+      "cohort": "Y22",
+      "num": 67,
+      "group_id": 7,
+      "group_name": "Lâm sàng (Câu dài)",
+      "stem": "Bệnh nhân nữ 45 tuổi được chẩn đoán suy chức năng thượng thận do lao phá hủy 2 thượng thận. Xét nghiệm máu thấy cortisol giảm thấp. Cơ chế điều hòa ngược nào dưới đây là phù hợp?",
+      "options": [
         {
           "key": "A",
           "text": "Tăng TRH"
@@ -14667,7 +14763,7 @@
           "text": "Giảm ACTH"
         }
       ],
-      "answer": "C",
+      "answer": "B",
       "status": "ai_only",
       "legacy_key": null,
       "student_note": "",
@@ -14809,6 +14905,10 @@
         {
           "key": "C",
           "text": "Tác dụng hiệp đồng với GH"
+        },
+        {
+          "key": "D",
+          "text": "Gắn trực tiếp vào thụ thể GH trên tế bào đích"
         }
       ],
       "answer": "B",
@@ -14817,7 +14917,7 @@
       "student_note": "",
       "hint": "IGFBP-3 là protein gắn chuyên biệt giúp bảo vệ và duy trì mức IGF-1 trong huyết tương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Vai trò của IGFBP-3 (Insulin-like growth factor-binding protein 3).\n- Đối chiếu y lý: Trong máu, đại đa số IGF-1 liên kết với protein vận chuyển IGFBP-3. Sự liên kết này giúp ngăn chặn sự phân hủy nhanh chóng của IGF-1, từ đó làm tăng thời gian bán hủy của IGF-1 trong tuần hoàn hệ thống.\n- Loại trừ phương án:\n + A: Tăng phát triển nguyên bào sụn là tác dụng trực tiếp của IGF-1 lên mô xương/sụn.\n + C: IGFBP-3 là protein gắn kết để điều hòa hoạt tính và thời gian tồn tại của IGF-1 chứ không phải yếu tố hiệp đồng trực tiếp với GH.\n- Kết luận: Đáp án đúng là B.",
+      "explanation": "- Dữ kiện cốt lõi: Vai trò của IGFBP-3 (Insulin-like growth factor-binding protein 3).\n- Đối chiếu y lý: Trong máu, đại đa số IGF-1 liên kết với protein vận chuyển IGFBP-3. Sự liên kết này giúp ngăn chặn sự phân hủy nhanh chóng của IGF-1, từ đó làm tăng thời gian bán hủy của IGF-1 trong tuần hoàn hệ thống.\n- Loại trừ phương án:\n + A: Tăng phát triển nguyên bào sụn là tác dụng trực tiếp của IGF-1 lên mô xương/sụn.\n + C: IGFBP-3 là protein gắn kết để điều hòa hoạt tính và thời gian tồn tại của IGF-1 chứ không phải yếu tố hiệp đồng trực tiếp với GH.\n + D: IGFBP-3 gắn với IGF-1 trong huyết tương chứ không gắn trực tiếp vào thụ thể GH trên tế bào đích.\n- Kết luận: Đáp án đúng là B.",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": null
@@ -14977,7 +15077,7 @@
       "num": 76,
       "group_id": 4,
       "group_name": "Sinh lý",
-      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào ?",
+      "stem": "Suy thượng thận mạn do sử dụng glucocorticoid kéo dài KHÔNG có biểu hiện lâm sàng nào?",
       "options": [
         {
           "key": "A",
@@ -15203,15 +15303,19 @@
       "options": [
         {
           "key": "A",
-          "text": "Chocalciferol vitD3 - là kết quả của việc tổng hợp dưới xúc tác của mặt trời / D2"
+          "text": "Cholecalciferol vitD3 - là kết quả của việc tổng hợp dưới xúc tác của mặt trời / D2"
         },
         {
           "key": "B",
-          "text": "Calcidiol chuyển hóa bước đầu tại gan từ vitD3 chuyển hóa và được tái hấp thu ở thận từ caicidiol"
+          "text": "Calcidiol chuyển hóa bước đầu tại gan từ vitD3 chuyển hóa và được tái hấp thu ở thận từ calcidiol"
         },
         {
           "key": "C",
           "text": "Calcitriol"
+        },
+        {
+          "key": "D",
+          "text": "Ergocalciferol vitD2 - có nguồn gốc từ thức ăn, chưa qua hydroxyl hóa"
         }
       ],
       "answer": "C",
@@ -15220,7 +15324,7 @@
       "student_note": "",
       "hint": "Dạng này được tạo ra sau phản ứng 1-alpha-hydroxyl hóa tại thận.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Vitamin D được tổng hợp hoặc tiếp nhận dưới dạng cholecalciferol, qua gan thành calcidiol và qua thận thành dạng hoạt động sinh học.\n- Đối chiếu y lý: Calcitriol (1,25-dihydroxyvitamin D) là dạng có hoạt tính sinh học mạnh nhất và là dạng hoạt động chính của vitamin D trong cơ thể.\n- Loại trừ phương án: A (Cholecalciferol là dạng tiền chất chưa qua hydroxyl hóa), B (Calcidiol/25-OH-D là dạng lưu hành dự trữ chính trong máu nhưng chưa phải dạng hoạt động chính).\n- Kết luận: Chọn đáp án C.",
+      "explanation": "- Dữ kiện cốt lõi: Vitamin D được tổng hợp hoặc tiếp nhận dưới dạng cholecalciferol, qua gan thành calcidiol và qua thận thành dạng hoạt động sinh học.\n- Đối chiếu y lý: Calcitriol (1,25-dihydroxyvitamin D) là dạng có hoạt tính sinh học mạnh nhất và là dạng hoạt động chính của vitamin D trong cơ thể.\n- Loại trừ phương án: A (Cholecalciferol là dạng tiền chất chưa qua hydroxyl hóa), B (Calcidiol/25-OH-D là dạng lưu hành dự trữ chính trong máu nhưng chưa phải dạng hoạt động chính). D (Ergocalciferol - vitamin D2 là dạng tiền chất đưa vào từ thức ăn, chưa có hoạt tính, cần được hydroxyl hóa ở gan và thận).\n- Kết luận: Chọn đáp án C.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 7. Điều hòa cân bằng calci và phosphate - Mục 2.2: Vai trò của hormone calcitriol):\n1. Quá trình tổng hợp và chuyển hóa Vitamin D:\n - Vitamin D3 (cholecalciferol) có thể được tổng hợp tại da từ 7-dehydrocholesterol dưới tác động của tia cực tím trong ánh sáng mặt trời, hoặc cung cấp qua thức ăn ở dạng D2 (ergocalciferol).\n - Tại gan, vitamin D trải qua phản ứng hydroxyl hóa (enzyme 25-hydroxylase) tạo thành 25-hydroxyvitamin D (calcidiol).\n - Calcidiol được lọc qua cầu thận, tái hấp thu lại tại ống lượn gần và chuyển hóa nhờ enzyme 1-alpha-hydroxylase (CYP27B1) thành 1,25-dihydroxyvitamin D (còn gọi là Calcitriol).\n2. Dạng hoạt động chính của Vitamin D:\n - 1,25-dihydroxyvitamin D (còn gọi là Calcitriol) là dạng hoạt động (dạng hoạt động 1,25-dihydroxyvitamin D) của vitamin D trong cơ thể, đóng vai trò làm tăng nồng độ calci huyết tương thông qua cơ chế tác động trên thụ thể nhân đặc hiệu tại các tế bào biểu mô của ruột non và ống thận.",
       "note_ref": null,
       "image": null
@@ -15269,11 +15373,23 @@
       "num": 84,
       "group_id": 7,
       "group_name": "Lâm sàng (Câu dài)",
-      "stem": "Bệnh nhân sử dụng prednisone để điều trị viêm khớp. Sau một thời gian thấy yếu cơ, cơ chế gây yếu cơ ở bệnh nhân này",
+      "stem": "Bệnh nhân sử dụng prednisone để điều trị viêm khớp. Sau một thời gian thấy yếu cơ, cơ chế gây yếu cơ ở bệnh nhân này là?",
       "options": [
         {
           "key": "A",
           "text": "Giảm hấp thu calci ở ruột"
+        },
+        {
+          "key": "B",
+          "text": "Tăng tổng hợp protein ở cơ"
+        },
+        {
+          "key": "C",
+          "text": "Tăng hấp thu calci ở ruột"
+        },
+        {
+          "key": "D",
+          "text": "Tăng nhạy cảm của cơ với insulin"
         }
       ],
       "answer": "A",
@@ -15282,7 +15398,7 @@
       "student_note": "",
       "hint": "Xem xét các rối loạn chuyển hóa khoáng chất và điện giải toàn thân do glucocorticoid tác động gián tiếp lên chức năng cơ xương.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân dùng prednisone dài ngày điều trị viêm khớp, sau đó xuất hiện triệu chứng yếu cơ.\n- Đối chiếu y lý: Glucocorticoid như prednisone đối kháng với vitamin D tại ruột làm giảm hấp thu calci, đồng thời tăng thải calci qua thận. Tình trạng này phối hợp với rối loạn chuyển hóa khoáng chất và điện giải góp phần vào suy giảm chức năng cơ học của hệ cơ xương khớp.\n- Loại trừ phương án: Trong danh sách phương án đưa ra, hiện tượng giảm hấp thu calci ở ruột là tác động chuyển hóa đặc trưng được ghi nhận của prednisone.\n- Kết luận: Chọn đáp án A.",
+      "explanation": "- Dữ kiện cốt lõi: Bệnh nhân dùng prednisone dài ngày điều trị viêm khớp, sau đó xuất hiện triệu chứng yếu cơ.\n- Đối chiếu y lý: Glucocorticoid như prednisone đối kháng với vitamin D tại ruột làm giảm hấp thu calci, đồng thời tăng thải calci qua thận. Tình trạng này phối hợp với rối loạn chuyển hóa khoáng chất và điện giải góp phần vào suy giảm chức năng cơ học của hệ cơ xương khớp.\n- Loại trừ phương án: B sai vì glucocorticoid làm giảm (không phải tăng) tổng hợp protein ở cơ; C sai vì glucocorticoid ức chế (không phải tăng) hấp thu calci ở ruột; D sai vì glucocorticoid gây đề kháng insulin ở cơ.\n- Kết luận: Chọn đáp án A.",
       "textbook_excerpt": "Theo sách Nội tiết học cơ bản (Bài 11. Sinh lý bệnh hội chứng Cushing - Mục 3.3 & Bài 13. Dược lý của nhóm thuốc glucocorticoid - Mục 2.3, Mục 4.2.2 & Mục 4.2.4):\n1. Loại thuốc Prednisone:\n - Prednisone là một thuốc glucocorticoid tổng hợp tác dụng trung bình được sử dụng điều trị trong các bệnh lý viêm như viêm khớp.\n2. Cơ chế gây yếu cơ / bệnh cơ do Glucocorticoid (Prednisone) / quá nhiều Cortisol:\n - Quá trình dị hóa protein quá mức, giảm tổng hợp protein và dị hóa/chống đồng hóa trên mô cơ, kèm theo đề kháng insulin ở cơ, dẫn đến giảm khối cơ, tiêu hao cơ và yếu cơ (đặc biệt là yếu cơ gốc chi).\n3. Tác động của Glucocorticoid đối với sự hấp thu Calci ở ruột:\n - Glucocorticoid làm giảm hấp thu Calci ở ruột (và tăng thải Calci qua đường niệu) do ức chế tác dụng của vitamin D và ức chế sự hydroxyl hóa vitamin D tại gan; tuy nhiên tác động này dẫn đến mất khối xương, thiếu xương, loãng xương và tăng nguy cơ gãy xương chứ không phải là cơ chế trực tiếp gây teo cơ/yếu cơ.",
       "note_ref": null,
       "image": null
@@ -15344,6 +15460,10 @@
         {
           "key": "C",
           "text": "Nang giáp trái kích thước 5x7mm"
+        },
+        {
+          "key": "D",
+          "text": "Nhân giáp đồng âm, bờ đều, kích thước 8x6mm"
         }
       ],
       "answer": "B",
@@ -15352,7 +15472,7 @@
       "student_note": "",
       "hint": "Nhân giáp đặc có phản âm kém (giảm âm) với kích thước ≥ 10mm thể hiện nguy cơ ác tính cao hơn hẳn so với tổn thương dạng nang đơn thuần.",
       "formula_work": null,
-      "explanation": "- Dữ kiện cốt lõi: Kết quả siêu âm bướu giáp mô tả các đặc tính hình thái; cần xác định dấu hiệu có giá trị nhất để chỉ định chọc hút tế bào bằng kim nhỏ (FNA).\n- Đối chiếu y lý: Theo khuyến cáo của Hiệp hội Giáp Hoa Kỳ (ATA) và hệ thống phân loại ACR TI-RADS, nang đơn thuần (pure cyst) hầu như là tổn thương lành tính (nguy cơ ác tính < 1%). Ngược lại, nhân giáp dạng đặc có phản âm kém (hypoechoic) là dấu hiệu nghi ngờ ác tính cao, khi kích thước ≥ 10mm (1cm) thì có chỉ định sinh thiết FNA rõ ràng nhất để tầm soát ung thư giáp.\n- Loại trừ phương án:\n + A. Nang giáp phải kích thước 15x20mm: Nang đơn thuần dù kích thước lớn chỉ cân nhắc chọc tháo dịch nếu gây chèn ép, nguy cơ ác tính rất thấp nên không phải dấu hiệu ưu tiên hàng đầu để sinh thiết FNA chẩn đoán ung thư.\n + C. Nang giáp trái kích thước 5x7mm: Tổn thương dạng nang kích thước nhỏ (< 10mm), lành tính, không có chỉ định FNA.\n- Kết luận: Phương án B là đáp án chính xác nhất.",
+      "explanation": "- Dữ kiện cốt lõi: Kết quả siêu âm bướu giáp mô tả các đặc tính hình thái; cần xác định dấu hiệu có giá trị nhất để chỉ định chọc hút tế bào bằng kim nhỏ (FNA).\n- Đối chiếu y lý: Theo khuyến cáo của Hiệp hội Giáp Hoa Kỳ (ATA) và hệ thống phân loại ACR TI-RADS, nang đơn thuần (pure cyst) hầu như là tổn thương lành tính (nguy cơ ác tính < 1%). Ngược lại, nhân giáp dạng đặc có phản âm kém (hypoechoic) là dấu hiệu nghi ngờ ác tính cao, khi kích thước ≥ 10mm (1cm) thì có chỉ định sinh thiết FNA rõ ràng nhất để tầm soát ung thư giáp.\n- Loại trừ phương án:\n + A. Nang giáp phải kích thước 15x20mm: Nang đơn thuần dù kích thước lớn chỉ cân nhắc chọc tháo dịch nếu gây chèn ép, nguy cơ ác tính rất thấp nên không phải dấu hiệu ưu tiên hàng đầu để sinh thiết FNA chẩn đoán ung thư.\n + C. Nang giáp trái kích thước 5x7mm: Tổn thương dạng nang kích thước nhỏ (< 10mm), lành tính, không có chỉ định FNA.\n + D. Nhân giáp đồng âm, bờ đều, kích thước 8x6mm: Nhân đồng âm, bờ đều, kích thước nhỏ (< 10mm) có nguy cơ ác tính thấp, chưa có chỉ định FNA.\n- Kết luận: Phương án B là đáp án chính xác nhất.",
       "textbook_excerpt": null,
       "note_ref": null,
       "image": "assets/Q86_84_p17.png"

@@ -81,7 +81,7 @@
           "cohort": "Y20",
           "title": "Y20-70",
           "default_time_sec": 3600,
-          "question_count": 90,
+          "question_count": 91,
           "group_counts": {
             "1": 0,
             "2": 0,
@@ -89,7 +89,7 @@
             "4": 44,
             "5": 0,
             "6": 3,
-            "7": 43,
+            "7": 44,
             "8": 0
           },
           "conflict_count": 0
@@ -99,7 +99,7 @@
           "cohort": "Y22",
           "title": "Y22-70",
           "default_time_sec": 3600,
-          "question_count": 86,
+          "question_count": 88,
           "group_counts": {
             "1": 0,
             "2": 0,
@@ -107,7 +107,7 @@
             "4": 37,
             "5": 0,
             "6": 0,
-            "7": 44,
+            "7": 46,
             "8": 5
           },
           "conflict_count": 3
