@@ -181,7 +181,7 @@ _TS.BS. Nguyễn Hoàng Vũ - PGS.TS.BS. Phạm Ngọc Chất_
 
 # MODULE TIÊU HÓA
 
-# 19. ĐẠI CƯƠNG HỆ TIÊU HÓA
+# ĐẠI CƯƠNG HỆ TIÊU HÓA
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -238,7 +238,7 @@ Ruột sau tạo thành 1/3 trái của đại tràng ngang, đại tràng xuố
 
 Phần lớn máu tĩnh mạch từ hệ tiêu hóa phần dưới cơ hoành sẽ theo tĩnh mạch cửa đổ vào gan trước khi vào tĩnh mạch chủ dưới để về tim.
 
-## 2.2. Thần kinh
+## Thần kinh
 
 Các hoạt động do cơ vân thực hiện như cử động của lưỡi, cử động nhai hoặc giai đoạn đầu của cử động nuốt được chi phối bởi các sợi vận động của các dây thần kinh sọ số V, VII, IX, X, XI, XII và các sợi thần kinh từ đám rối cổ.
 
@@ -252,7 +252,7 @@ Hệ giao cảm có tác dụng ngược lại, nghĩa là ức chế sự tiế
 
 Ngoài ra, ở thực quản, dạ dày, ruột còn có hệ thống thần kinh nội tại trong thành của chúng, đó là đám rối Meissner nằm ở lớp dưới niêm và đám rối Auerbach nằm giữa các lớp cơ trơn. Đám rối Meissner có vai trò chi phối lớp cơ niêm và sự bài tiết của các tuyến trong niêm mạc, đám rối Auerbach chi phối nhu động và các cử động của cơ trơn.
 
-# 3. PHÂN KHU VÙNG BỤNG VÀ VỊ TRÍ CÁC CƠ QUAN HỆ TIÊU HÓA
+# PHÂN KHU VÙNG BỤNG VÀ VỊ TRÍ CÁC CƠ QUAN HỆ TIÊU HÓA
 
 Để thuận tiện trong việc mô tả vị trí các cơ quan trong ổ bụng, vị trí các điểm đau khi thăm khám bệnh,... bụng được chia thành nhiều vùng nhỏ. Có hai cách phân chia vùng bụng phổ biến trong lâm sàng là chia thành bốn vùng và chia thành chín vùng.
 
@@ -302,7 +302,7 @@ CÂU HỎI TỰ LƯỢNG GIÁ
 4. Moore K.L., et al (2014). *Clinically Oriented Anatomy*, $7^{\text{th}}$ edition, Lippincott William and Willkins, Philadenphia.
 5. Saladin KS (2014). *Human Anatomy*, $4^{\text{th}}$ edition, McGraw Hill, New York.
 
-# 20. Ổ MIỆNG – THỰC QUẢN
+# Ổ MIỆNG – THỰC QUẢN
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -383,7 +383,7 @@ Cảm giác ở hai phần ba trước lưỡi có dây thần kinh lưỡi là 
 **Hình 20.2. Lưỡi nhìn từ trên**
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 5. RĂNG – LỢI
+## RĂNG – LỢI
 
  Lợi *(gingiva hay gum)*, còn gọi là nướu, che phủ các lỗ huyệt răng của xương hàm trên và xương hàm dưới. Lợi được cấu tạo bởi mô xơ và được phủ bởi niêm mạc liên tục với niêm mạc của tiền đình miệng, khẩu cái và sàn miệng.
 
@@ -401,7 +401,7 @@ Bên ngoài thân răng có lớp men răng (enamel) rất cứng và có màu t
 
 [Hình: Men răng, Ngà răng, Buồng thân răng, Chân răng, Thân răng, Nướu, Ống chân răng, Xương răng. Hình 20.3. Răng (Nguồn: Lewis R. Human Anatomy and Physiology)]
 
-# 6. TUYẾN NƯỚC BỌT
+# TUYẾN NƯỚC BỌT
 
 Có ba cặp tuyến nước bọt chính là: tuyến mang tai, tuyến dưới hàm, tuyến dưới lưỡi.
 
@@ -481,7 +481,7 @@ TÀI LIỆU THAM KHẢO
 4. Putz R, Pabst R (2008), *Sobotta Atlas of Human Anatomy*, $14^{\text{th}}$ edition, Elsevier, Munich.
 5. Saladin KS (2014). *Human Anatomy*, 4th edition, Nhà xuất bản McGraw Hill, New York.
 
-# 21. DẠ DÀY
+# DẠ DÀY
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -494,37 +494,37 @@ MỤC TIÊU BÀI GIẢNG
 
 Dạ dày (*stomach*) là đoạn phình to nhất của ống tiêu hóa, nối giữa thực quản và ruột non, nằm trong ổ bụng, sát phía sau vòm hoành trái và vùng thượng vị. Dạ dày là một tạng rỗng và có hình dạng thay đổi theo tư thế, tuổi, giới, theo lượng thức ăn có trong dạ dày,...
 
-## 1. HÌNH THỂ NGOÀI
+## HÌNH THỂ NGOÀI
 
 Dạ dày được mô tả là có hình chữ J, có hai mặt trước và sau, hai bờ cong và hai đầu. Từ trên xuống, dạ dày chia thành bốn vùng: vùng tâm vị, vùng đáy vị, vùng thân vị, phần hang môn vị. Hai bờ bên phải và bên trái của dạ dày là bờ cong nhỏ và bờ cong lớn.
 
-### 1.1. Vùng tâm vị
+### Vùng tâm vị
 
 Tâm vị (*cardia*) là một vùng rộng khoảng 3 cm liên tiếp với thực quản và thông với thực quản qua lỗ tâm vị (*cardiac orifice*). Lỗ tâm vị không có van thực sự nên đôi khi dịch và thức ăn từ dạ dày có thể đi ngược lên thực quản. Lỗ tâm vị nằm ngay sau sụn sườn 7 bên trái, trước thân đốt sống ngực 10 và lệch về bên trái so với đường giữa khoảng 2,5 cm.
 
-### 1.2. Đáy vị
+### Đáy vị
 
 Đáy vị (*fundus*) là phần ở phía trên và bên trái so với tâm vị, có hình chỏm cầu và ngăn với thực quản bởi một khuyết gọi là khuyết tâm vị (*cardiac notch*). Ở tư thế đứng, đáy vị là nơi chứa không khí nên trên phim chụp X-quang cho thấy hình ảnh “bóng hơi dạ dày”.
 
-### 1.3. Thân vị
+### Thân vị
 
 Thân vị (*body, corpus*) là phần lớn nhất của dạ dày, ở giữa đáy vị và hang vị, đi từ mặt phẳng ngang qua khuyết tâm vị đến mặt phẳng ngang qua khuyết góc (xem bên dưới).
 
-### 1.4. Phần môn vị
+### Phần môn vị
 
 Phần môn vị (*pyloric part*) tiếp theo thân vị, hẹp dần từ trên xuống, chia làm hai phần là hang môn vị (*pyloric antrum*) và phần còn lại hẹp hơn gọi là ống môn vị (*pyloric canal*). Ống môn vị đổ vào tá tràng qua lỗ môn vị (*pyloric orifice*). Lỗ môn vị nằm ở vị trí tương ứng với đốt sống thắt lưng 1 và ở bên phải đường giữa khoảng 1,25 cm. Cơ vòng ở môn vị dày lên tạo thành cơ thắt môn vị (pyloric sphincter) có chức năng điều hòa sự đưa thức ăn từ dạ dày qua lỗ môn vị.
 
-## 1.5. Bờ cong nhỏ
+## Bờ cong nhỏ
 
 Bờ cong nhỏ (lesser curvature) hơi lõm, tạo nên bên phải dạ dày. Điểm thấp nhất của bờ cong nhỏ là khuyết góc (angular incisure), ranh giới giữa thân vị và phần môn vị.
 
-## 1.6. Bờ cong lớn
+## Bờ cong lớn
 
 Bờ cong lớn (greater curvature) hơi lồi về bên trái và tạo nên bờ bên trái dạ dày. Bờ cong lớn dài hơn bờ cong nhỏ, bắt đầu từ khuyết tâm vị đến lỗ môn vị.
 
-# 2. LIÊN QUAN
+# LIÊN QUAN
 
-## 2.1. Liên quan trước
+## Liên quan trước
 
 Ở phía trước, dạ dày liên quan với thành ngực ở trên và thành bụng ở dưới.
 
@@ -532,7 +532,7 @@ Bờ cong lớn (greater curvature) hơi lồi về bên trái và tạo nên b�
 
 Ở thành bụng, dạ dày nằm ngay sau thành bụng trước, trong một tam giác giới hạn bởi bờ dưới gan, cung sườn trái và mặt trên đại tràng ngang.
 
-## 2.2. Liên quan sau
+## Liên quan sau
 
 Mặt sau phần đáy và tâm vị liên quan với trụ trái cơ hoành.
 
@@ -540,11 +540,11 @@ Phần thân vị tạo nên thành trước hậu cung mạc nối (xem bài Ph
 
 Phần hang môn vị nằm trước mạc treo đại tràng ngang và qua mạc treo này, dạ dày liên quan góc tá hồng tràng.
 
-## 2.3. Phía bờ cong nhỏ
+## Phía bờ cong nhỏ
 
 Bờ cong nhỏ dạ dày có mạc nối nhỏ bám vào. Phía sau mạc nối nhỏ là động mạch chủ bụng, động mạch thân tạng và đám rối tạng.
 
-## 2.4. Phía bờ cong lớn
+## Phía bờ cong lớn
 
 Bờ cong lớn đoạn đáy vị thì áp sát vòm hoành trái và liên quan với lách. Tiếp theo, bờ cong lớn liên quan với mạc nối vị lách và tiếp theo là mạc nối lớn (xem bài Phúc mạc).
 
@@ -564,7 +564,7 @@ Bờ cong lớn đoạn đáy vị thì áp sát vòm hoành trái và liên qua
 Hình 21.1. Mặt cắt đứng ngang qua dạ dày
 (Nguồn: Sobotta's Atlas Human Anatomy)
 
-## 3. CẤU TẠO VÀ HÌNH THỂ TRONG
+## CẤU TẠO VÀ HÌNH THỂ TRONG
 
 Giống như cấu tạo chung của ống tiêu hóa, thành dạ dày có bốn lớp, từ ngoài vào trong là lớp thanh mạc, lớp cơ, lớp dưới niêm mạc, lớp niêm mạc *(xem bài Đại cương hệ tiêu hóa)*.
 
@@ -574,9 +574,9 @@ Niêm mạc dạ dày xếp thành các nếp theo chiều dọc gọi là nếp
 
 Khi quan sát qua nội soi dạ dày, vùng chuyển tiếp giữa niêm mạc thực quản (có màu hồng nhạt) và niêm mạc dạ dày (có màu đỏ) gọi là đường “Z”.
 
-## 4. MẠCH VÀ THẦN KINH CỦA DẠ DÀY
+## MẠCH VÀ THẦN KINH CỦA DẠ DÀY
 
-### 4.1. Động mạch *(xem thêm bài Động mạch chủ trong Module Tim mạch)*.
+### Động mạch *(xem thêm bài Động mạch chủ trong Module Tim mạch)*.
 
 Dạ dày được cấp máu từ động mạch thân tạng (*celiac trunk*).
 
@@ -588,7 +588,7 @@ Ngoài ra, dạ dày còn được cấp máu từ các động mạch khác nh�
 
 Ở tâm vị còn có thể được cấp máu từ các động mạch hoành dưới (*inferior phrenic artery*) xuất phát từ động mạch chủ bụng ở mặt dưới cơ hoành.
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch của dạ dày đi song song động mạch và hầu hết đổ về tĩnh mạch cửa (*portal vein, hepatic portal vein*). Tĩnh mạch cửa hình thành do sự hợp lưu giữa tĩnh mạch lách (*splenic vein*) và tĩnh mạch mạc treo tràng trên (*right gastroepiploic artery*) (xem thêm Module Tim mạch).
 
@@ -616,19 +616,19 @@ Các tĩnh mạch của dạ dày đi song song động mạch và hầu hết �
 
 Các tĩnh mạch vị phải (*right gastric vein*) và tĩnh mạch vị trái (*left gastric vein*) cùng đổ về tĩnh mạch cửa. Trước khi đổ vào tĩnh mạch cửa, tĩnh mạch vị phải còn nhận thêm một tĩnh mạch có tên là tĩnh mạch trước môn vị (*prepyloric vein*) đi lên ở mặt trước môn vị. Tĩnh mạch trước môn vị khá dễ nhận ra và là một mốc để xác định môn vị trong phẫu thuật. Các tĩnh mạch vị ngắn (*short gastric veins*), tĩnh mạch vị mạc nối trái (*left gastroepiploic vein*) đổ về tĩnh mạch lách. Tĩnh mạch vị mạc nối phải (*right gastroepiploic vein*) đổ về tĩnh mạch mạc treo tràng trên.
 
-## 4.3. Bạch huyết
+## Bạch huyết
 
 Mạch bạch huyết ở dạ dày khá phong phú và thông nối với mạng lưới bạch huyết các tạng khác ở phần trên ổ bụng. Nơi nối giữa thực quản – dạ dày, mạch bạch huyết liên tục với mạch bạch huyết thực quản; vùng môn vị thì liên tục với mạch bạch huyết của tá tràng và tụy. Mạch bạch huyết đi dọc theo các động mạch dạ dày, dẫn lưu bạch huyết từ mặt trước và mặt sau dạ dày rồi đổ về chuỗi hạch dạ dày (*gastric lymph nodes*) ở bờ cong nhỏ và chuỗi hạch vị mạc nối (*gastro-omental lymph nodes*) ở bờ cong lớn. Từ đó, bạch huyết lại được dẫn về các hạch thân tạng (*celiac lymph node*).
 
-## 4.4. Thần kinh *(xem thêm bài trong Module Thần kinh)*
+## Thần kinh *(xem thêm bài trong Module Thần kinh)*
 
 Dạ dày được chi phối bởi thần kinh giao cảm và đối giao cảm.
 
-#### 4.4.1. Giao cảm
+#### Giao cảm
 
 Các sợi giao cảm dạ dày xuất phát từ tủy ngực 6 đến tủy ngực 9 và chi phối đến dạ dày thông qua các thần kinh tạng lớn và đám rối tạng. Thần kinh giao cảm ức chế sự tiết dịch dạ dày, ức chế sự co bóp của dạ dày nhưng làm tăng co thắt cơ vòng môn vị.
 
-#### 4.4.2. Đối giao cảm
+#### Đối giao cảm
 
 Thần kinh đối giao cảm chi phối dạ dày bắt nguồn từ thân thần kinh lang thang trước (*anterior vagal trunk*) và thân thần kinh lang thang sau (*posterior vagal trunk*).
 
@@ -692,7 +692,7 @@ Phì đại môn vị bẩm sinh hay hẹp môn vị phì đại bẩm sinh (*co
 5. Saladin KS (2014). *Human Anatomy*, 4th edition, Nhà xuất bản McGraw Hill, New York.
 6. Standring S (2015). *Gray's Anatomy*, 41st edition, Elsevier, London.
 
-# 22. RUỘT NON
+# RUỘT NON
 GS.TS.BS. Lê Văn Cường - TS.BS. Nguyễn Hoàng Vũ
 
 MỤC TIÊU BÀI GIẢNG
@@ -748,17 +748,17 @@ Mạch máu của các phần còn lại của tá tràng được mô tả tron
 
 # HỖNG TRÀNG VÀ HỒI TRÀNG
 
-## 1. KÍCH THƯỚC - VỊ TRÍ
+## KÍCH THƯỚC - VỊ TRÍ
 
-### 1.1. Chiều dài
+### Chiều dài
 
 Chiều dài ruột non thay đổi theo từng cá thể, theo giới, tình trạng trương lực cơ của thành ruột. Chiều dài của ruột non ở người sống khoảng 5 m. Tuy nhiên, chiều dài của ruột non sẽ dài hơn sau khi tử vong vì mất trương lực cơ.
 
-### 1.2. Đường kính
+### Đường kính
 
 Đường kính ruột non giảm dần từ trên xuống. Những khúc ruột đầu của hỗng tràng có đường kính trung bình khoảng 4 cm đến các khúc ruột cuối khoảng 2 cm. Do đó, những vật lạ như sỏi mật có thể đi qua hỗng tràng nhưng bị kẹt ở đoạn cuối hồi tràng.
 
-### 1.3. Vị trí
+### Vị trí
 
 Ruột non cuộn lại thành các quai ruột hình chữ U, còn gọi là khúc ruột, mỗi khúc dài 20-25 cm. Có 14-16 khúc, chia làm hai nhóm: một nhóm nằm ngang ở bên trái ổ bụng, một nhóm nằm thẳng ở bên phải ổ bụng, riêng 10-15 cm cuối cùng thì lại nằm ngang trước khi đổ vào manh tràng.
 
@@ -791,21 +791,21 @@ Trên bề mặt niêm mạc có rất nhiều nếp vòng (*circular fold*) cò
 
 Trên bề mặt niêm mạc kể cả trên mặt các nếp vòng có rất nhiều núm nhỏ gọi là nhung mao *(intestinal villi)*. Mỗi nhung mao cao $0,5-1\text{ mm}$, bên ngoài là lớp biểu mô ruột, bên trong là tổ chức liên kết có chứa mạch máu và mạch bạch huyết. Nhung mao lớn và có số lượng nhiều ở tá tràng và hỗng tràng, xuống tới hồi tràng sẽ nhỏ và ít dần. Mật độ của nhung mao khoảng 10-40 nhung mao trên $1\text{ mm}^2$. Nhung mao làm tăng bề mặt niêm mạc ruột lên gấp 8 lần. Cấu tạo chi tiết của niêm mạc ruột được mô tả trong *Mô học*.
 
-## 5. MẠC TREO RUỘT
+## MẠC TREO RUỘT
 
 Mạc treo ruột non *(mesentery)* là nếp phúc mạc nối các quai ruột non vào thành bụng sau, qua đó vừa để treo vừa để nuôi dưỡng ruột vì trong có chứa mạch máu.
 
-### 5.1. Rễ mạc treo
+### Rễ mạc treo
 
 Rễ mạc treo *(root of mesentery)* là đường dính của mạc treo vào thành bụng sau, đi từ góc tá hỗng tràng đến góc hồi manh tràng, dài khoảng $15\text{ cm}$. Nó đi chéo từ cạnh trái đốt sống thắt lưng 2, xuống dưới đi phía trước đốt thắt lưng 3, 4 rồi sang phải đến phía trước khớp cùng chậu ở hố chậu phải. Vì vậy, rễ mạc treo lần lượt đi qua phía trước phần ngang tá tràng, động mạch chủ bụng, tĩnh mạch chủ dưới, cơ thắt lưng phải, niệu quản phải và động mạch sinh dục phải.
 
 Mạc treo ruột non tạo nên một vách chếch xuống dưới và sang phải, chia tầng dưới mạc treo kết tràng ngang của ổ bụng thành hai khu: khu bên phải thông với hố chậu phải, khu bên trái thông với chậu hông bé.
 
-### 5.2. Bờ mạc treo
+### Bờ mạc treo
 
 Bờ mạc treo là nơi mạc treo gắn vào hỗng tràng, hồi tràng. Tại bờ mạc treo, hai lá phúc mạc tách xa nhau $7-10\text{ mm}$ để ôm lấy mặt ngoài của ruột. Chiều dài của bờ mạc treo bằng chiều dài ruột non nên mạc treo phải gấp thành nhiều nếp, mỗi nếp là một quai ruột. Chiều rộng của mạc treo là khoảng cách từ rễ đến bờ mạc treo, thường lớn nhất ở khoảng giữa ($12-15\text{ cm}$) và giảm dần ở hai đầu, tại đây rễ và bờ mạc treo gần nhau.
 
-### 5.3. Cấu tạo của mạc treo
+### Cấu tạo của mạc treo
 
 Mạc treo do hai lá phúc mạc áp sát vào nhau, ở giữa hai lá của mạc treo có:
 
@@ -815,26 +815,26 @@ Mạc treo do hai lá phúc mạc áp sát vào nhau, ở giữa hai lá của m
 
 - Tổ chức mỡ. Mỡ phân phối theo qui luật là lúc đầu có nhiều ở rễ mạc treo, càng xuống các đoạn dưới mỡ càng tiến gần đến bờ mạc treo của ruột.
 
-## 6. MẠCH MÁU
-### 6.1. Động mạch
+## MẠCH MÁU
+### Động mạch
 
 Ruột non được cấp máu bởi động mạch mạc treo tràng trên (*superior mesenteric artery*) (xem thêm bài trong module Tim mạch).
 
-#### 6.1.1. Nguyên ủy
+#### Nguyên ủy
 
 Động mạch mạc treo tràng trên xuất phát từ mặt trước động mạch chủ bụng, ngay dưới động mạch thân tạng, ngang mức đốt sống thắt lưng 1. Có khi động mạch mạc treo tràng trên chung thân với động mạch thân tạng tạo thành thân động mạch thân tạng-mạc treo, cũng có thể chung thân với động mạch lách tạo thành thân động mạch lách-mạc treo hay chung thân với cả động mạch lách và động mạch gan tạo thành thân động mạch gan-lách-mạc treo.
 
-#### 6.1.2. Đường đi
+#### Đường đi
 
 Từ nguyên ủy ở sau tụy và tĩnh mạch lách, động mạch mạc treo tràng trên bắt chéo trước tĩnh mạch thận trái, đi xuống mỏm móc của tụy và trước phần ngang tá tràng. Khi đi vào mạc treo, động mạch mạc treo tràng trên đi bắt chéo trước động mạch chủ bụng và tĩnh mạch chủ dưới, niệu quản phải và cơ thắt lưng chậu bên phải. Trong rễ mạc treo, động mạch bẻ đường cong qua phải đến phần cuối của hồi tràng. Động mạch mạc treo tràng trên ở bên trái và hơi phía sau tĩnh mạch mạc treo tràng trên trên suốt đường đi. Chiều dài của động mạch mạc treo tràng trên khoảng 20-25 cm.
 
 Động mạch mạc treo tràng trên xuống tận cùng ở vị trí cách góc hồi manh tràng khoảng 5 cm, tương ứng với gốc của túi thừa hồi tràng nếu có.
 
-#### 6.1.3. Liên quan
+#### Liên quan
 
 Đường đi của động mạch mạc treo tràng trên được chia làm bốn đoạn.
 
-##### 6.1.3.1. Đoạn sau tụy
+##### Đoạn sau tụy
 
 Đoạn này dài khoảng 4-5 cm, động mạch nằm giữa động mạch chủ bụng phía sau và tụy ở trước, chung quanh là một tứ giác tĩnh mạch, các cạnh của tứ giác không nằm trong cùng một bình diện.
 
@@ -844,7 +844,7 @@ Từ nguyên ủy ở sau tụy và tĩnh mạch lách, động mạch mạc tre
 
 Chung quanh động mạch là đám rối thần kinh và hạch bạch huyết.
 
-### 6.1.3.2. Đoạn trên và trước tá tràng
+### Đoạn trên và trước tá tràng
 
 Khi nâng kết tràng ngang lên thì thấy động mạch xuất hiện giữa các cấu trúc sau:
 
@@ -855,19 +855,19 @@ Khi nâng kết tràng ngang lên thì thấy động mạch xuất hiện giữ
 
 Tĩnh mạch thận trái và phần ngang tá tràng bị kẹp giữa động mạch chủ (phía sau) và động mạch mạc treo tràng trên (phía trước) nên có thể bị tắc tá tràng hoặc làm chậm dòng máu ở tĩnh mạch thận.
 
-### 6.1.3.3. Đoạn trong rễ mạc treo ruột
+### Đoạn trong rễ mạc treo ruột
 
 Động mạch đi giữa rễ mạc treo ruột, sau động mạch là khe giữa động mạch chủ bụng và tĩnh mạch chủ dưới, trước động mạch là các quai ruột non.
 
-### 6.1.3.4. Đoạn trong mạc treo
+### Đoạn trong mạc treo
 
 Động mạch đi vào giữa hai lá mạc treo ruột theo một đường cong lồi sang trái tách ra nhiều nhánh bên và tận cùng bằng một nhánh nối với nhánh hồi tràng của động mạch hồi kết tràng. Đoạn này rất di động.
 
-## 6.1.4. Nhánh bên
+## Nhánh bên
 
 Động mạch mạc treo tràng trên cho các nhánh tá tụy dưới, các nhánh ruột non, động mạch kết tràng giữa, động mạch kết tràng phải và động mạch hồi kết tràng. Động mạch mạc treo tràng trên có thể cho những nhánh khác thường như động mạch tụy lưng với tỉ lệ 21%, động mạch tụy dưới, động mạch gan phải với tỉ lệ 14%. Ngoài ra, động mạch có thể cho nhánh động mạch gan chung, động mạch kết tràng giữa phụ hoặc cá biệt có thể cho nhánh động mạch lách, động mạch vị tá tràng, động mạch vị mạc nối phải, có khi cho động mạch túi mật.
 
-### 6.1.4.1. Động mạch tá tụy dưới
+### Động mạch tá tụy dưới
 
 Động mạch tá tụy dưới (*inferior pancreaticoduodenal artery*) xuất phát từ động mạch mạc treo tràng trên, giữa tá tràng ở sau và tụy ở trước và trên. Ở đây, động mạch chia hai nhánh: động mạch tá tụy dưới trước và động mạch tá tụy dưới sau để nối với hai nhánh động mạch tá tụy trên trước và động mạch tá tụy trên sau từ động mạch vị tá tràng (xem bài Tụy).
 
@@ -875,7 +875,7 @@ Tĩnh mạch thận trái và phần ngang tá tràng bị kẹp giữa động 
 
 Động mạch tá tụy dưới sau đi bắt chéo phía sau đầu tụy và nối với động mạch tá tụy trên sau, cấp máu cho mặt sau đầu tụy và tá tràng.
 
-### 6.1.4.2. Các động mạch hỗng tràng và hồi tràng
+### Các động mạch hỗng tràng và hồi tràng
 
 Có khoảng 12-20 nhánh động mạch xuất phát từ bên trái động mạch mạc treo tràng trên đi song song với nhau đến ruột non. Có hai nhóm: nhóm trên vào các quai hỗng tràng gọi là các động mạch hỗng tràng, nhóm dưới vào các quai hồi tràng gọi là các động mạch hồi tràng.
 
@@ -887,7 +887,7 @@ Theo lý thuyết có thể dựa vào sự phân bố các cung mạch trong m�
 
 Số liệu Việt Nam: số lượng nhánh đến ruột non ở người Việt Nam thay đổi từ 8-10 nhánh, trung bình là 9 nhánh; đường kính lớn nhất của động mạch ruột non là 3,15 mm (Lê Văn Cường).
 
-### 6.1.4.3. Động mạch hồi kết tràng
+### Động mạch hồi kết tràng
 
 Động mạch hồi kết tràng (*iliocolic artery*) xuất phát từ bờ phải của động mạch mạc treo tràng trên, cách nguyên ủy của động mạch mạc treo tràng trên từ 5-9 cm, động mạch đi xuống sau phúc mạc thành bụng sau để đến manh tràng. Trên đường đi động mạch bắt chéo tĩnh mạch mạc treo tràng trên và đi bắc ngang trước cơ thắt lưng phải, bó mạch sinh dục và niệu quản bên phải. Khi đến manh tràng, động mạch chia làm năm nhánh:
 
@@ -919,11 +919,11 @@ Nối với động mạch mạc treo tràng dưới qua động mạch kết tr
 
 Đặc điểm của động mạch mạc treo tràng trên ở người Việt Nam: động mạch mạc treo tràng trên có nguyên ủy ở ngang mức 1/3 dưới đốt sống thắt lưng 1 và có đường kính là 6mm. Số nhánh bên của động mạch mạc treo tràng trên vào ruột non trung bình là 9 nhánh. 33,8% động mạch mạc treo tràng trên cho ba nhánh động mạch hồi kết tràng, kết tràng phải và kết tràng giữa đến kết tràng. 24% động mạch kết tràng phải và động mạch kết tràng giữa chung thân với nhau, 6,45% động mạch hồi kết tràng và động mạch kết tràng phải chung thân với nhau, 12,9% không cho nhánh kết tràng giữa. 11,29% động mạch mạc treo tràng trên cho thêm một nhánh kết tràng giữa phụ (ngoài nhánh kết tràng giữa đã có) và một trường hợp có động mạch kết tràng phải phụ. Đặc biệt, có hai trường hợp động mạch mạc treo tràng trên cho ra các nhánh làm nhiệm vụ thế động mạch thân tạng (trong trường hợp này động mạch thân tạng khiếm khuyết).
 
-## 6.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch giống như các động mạch. Tĩnh mạch mạc treo tràng trên lên đến phía sau thân tụy thì hợp với tĩnh mạch lách tạo thành tĩnh mạch cửa (*xem bài Gan*).
 
-## 7. BẠCH HUYẾT
+## BẠCH HUYẾT
 
 Các đường dẫn lưu bạch huyết ruột non có thể tóm tắt như sau:
 
@@ -931,7 +931,7 @@ Trong ruột: từ các mạch bạch huyết dẫn đến các mạch niêm m�
 
 Ngoài ruột: từ các mạch thẳng dẫn đến các hạch bạch huyết dọc theo các mạch máu mạc treo rồi đến các hạch bạch huyết dọc theo động mạch mạc treo tràng trên và động mạch thân tạng, sau đó đổ về các bể dưỡng trấp.
 
-## 8. THẦN KINH
+## THẦN KINH
 
 Thần kinh cung cấp cho ruột non có nguồn gốc từ hệ thần kinh tự chủ, gồm thần kinh giao cảm và đối giao cảm.
 
@@ -998,7 +998,7 @@ D. Động mạch kết tràng trái
 5. Skandalakis JE. et al. *Skandalakis' surgical anatomy the embryologic and anatomic basic of modern surgery*.
 6. Standring S (2016). *Gray's Anatomy*, $41^{\text{st}}$ edition, Elsevier, London.
 
-# 23. ĐẠI TRÀNG
+# ĐẠI TRÀNG
 
 TS.BS. Nguyễn Hoàng Vũ - PGS.TS.BS. Dương Văn Hải
 
@@ -1009,7 +1009,7 @@ MỤC TIÊU BÀI GIẢNG
 3. Mô tả tĩnh mạch của đại tràng.
 4. Giải thích cơ chế gây giãn tĩnh mạch trực tràng khi có tăng áp lực tĩnh mạch cửa.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Đại tràng (*large intestine*) còn gọi là ruột già, nhưng theo tiếng Latin thì có nghĩa là ruột dày (*intestinum crassum*), có chức năng chính là hấp thụ nước và dự trữ phân. Đại tràng gồm manh tràng, ruột thừa, kết tràng, trực tràng và ống hậu môn. Kết tràng (*colon*) gồm kết tràng lên, kết tràng ngang, kết tràng xuống và kết tràng chậu hông.
 
@@ -1017,7 +1017,7 @@ Về phôi thai, từ kết tràng lên đến đoạn 2/3 phải của kết tr
 
 Trên thực tế, từ "đại tràng" và "kết tràng" thường không được phân biệt rõ ràng, từ "đại tràng" lại được dùng phổ biến hơn. Do đó, kết tràng lên thường được gọi là đại tràng lên, kết tràng ngang cũng gọi là đại tràng ngang, động mạch hồi kết tràng cũng gọi là động mạch hồi đại tràng, hay kết tràng trái được gọi là đại tràng trái, kết tràng phải thường được gọi là đại tràng phải,...
 
-## 2. HÌNH THỂ NGOÀI
+## HÌNH THỂ NGOÀI
 
 Đại tràng dài khoảng 1,4-1,8 m, đường kính lớn nhất ở đoạn đầu, khoảng 7 cm và giảm dần đến đoạn cuối.
 
@@ -1046,9 +1046,9 @@ Ngoại trừ ruột thừa, trực tràng và ống hậu môn, đại tràng c
 - Hồi tràng
 - Ruột thừa
 
-## 3. CÁC PHẦN CỦA ĐẠI TRÀNG
+## CÁC PHẦN CỦA ĐẠI TRÀNG
 
-### 3.1. Manh tràng và ruột thừa
+### Manh tràng và ruột thừa
 
 Manh tràng (*cecum*) là phần đầu tiên của đại tràng, có dạng như một cái túi, dài khoảng 7,5 cm, nằm ở 1/4 dưới phải của ổ bụng. Manh tràng là tạng trong phúc mạc, không có mạc treo nhưng có thể di động.
 
@@ -1058,7 +1058,7 @@ Manh tràng được cấp máu từ động mạch hồi kết tràng (*ileocol
 
 Bạch huyết của manh tràng và ruột thừa dẫn về các hạch bạch huyết ở mạc treo ruột thừa và các hạch dọc theo động mạch hồi kết tràng. Bạch huyết từ các hạch này sẽ tiếp tục đổ về các hạch mạc treo tràng trên (*superior mesenteric lymph node*) nằm quanh động mạch mạc treo tràng trên.
 
-## 3.2. Kết tràng lên
+## Kết tràng lên
 
 Kết tràng lên (*ascending colon*) dài khoảng 8-15 cm, liên tục với manh tràng, ở bên phải ổ bụng, đi lên đến thùy phải gan thì quặt sang trái, tạo nên góc kết tràng phải (*right colic flexure*), còn gọi là kết tràng góc gan (*hepatic flexure*). Kết tràng góc gan nằm dưới mặt tạng của gan, khoảng xương sườn 9, 10.
 
@@ -1074,19 +1074,19 @@ Tĩnh mạch của kết tràng lên đổ về tĩnh mạch mạc treo tràng t
 
 Bạch huyết từ kết tràng lên được dẫn về các hạch bạch huyết kết tràng phải rồi về các hạch mạc treo tràng trên.
 
-## 3.3. Kết tràng ngang
+## Kết tràng ngang
 
 Kết tràng ngang (*transverse colon*) dài trung bình 50 cm, có khi đến 100 cm, là đoạn dài nhất và di động nhất, tiếp theo góc kết tràng phải, chạy ngang ổ bụng, đến lách và bẻ hướng xuống dưới tạo nên góc kết tràng trái (*left colic flexure*), còn gọi là kết tràng góc lách (*splenic flexure*). So với kết tràng góc gan, kết tràng góc lách ở vị trí cao hơn, góc nhọn hơn và ít di động hơn. Kết tràng góc lách nằm phía trước phần dưới thận trái và dính với cơ hoành qua dây chằng hoành - kết tràng (*phrenicocolic ligament*). Rễ mạc treo kết tràng ngang đi dọc bờ trước tụy và liên tục với phúc mạc thành bụng sau (*những tài liệu mô tả tụy chỉ có bờ trên và bờ dưới thì rễ mạc treo kết tràng ngang đi dọc bờ dưới tụy*). Kết tràng ngang và mạc treo kết tràng ngang (*transverse mesocolon*) thường võng xuống thấp, có thể xuống dưới mức của mào chậu.
 
 Kết tràng ngang được cấp máu bởi động mạch kết tràng giữa *(middle colic artery)* của động mạch mạc treo tràng trên và động mạch kết tràng trái từ động mạch mạc treo tràng dưới. Máu tĩnh mạch được đổ vào tĩnh mạch mạc treo tràng trên. Bạch huyết của kết tràng ngang dẫn về các hạch kết tràng giữa rồi về các hạch mạc treo tràng trên.
 
-## 3.4. Kết tràng xuống
+## Kết tràng xuống
 
 Kết tràng xuống *(descending colon)* dài khoảng 25-30 cm, đi từ kết tràng góc lách, dọc theo thành bụng bên trái đến kết tràng chậu hông, đi trước mặt trước và bờ ngoài thận trái.
 
 Mạc treo kết tràng xuống dính vào thành bụng sau tạo nên mạc dính kết tràng xuống. Ở trên, mạc dính kết tràng trái bám từ nguyên ủy của động mạch mạc treo tràng trên, ở dưới bám từ bên trái ụ nhô xương cùng và đi dọc bờ trong cơ thắt lưng trái. Như vậy, cũng như kết tràng lên, kết tràng xuống dính vào thành bụng sau nên cố định và cũng được xem là tạng sau phúc mạc thứ phát hay tạng bị thành hóa. Mặt ngoài kết tràng xuống hợp với thành bụng tạo nên rãnh thành - kết tràng trái hay rãnh cạnh kết tràng trái *(left paracolic gutter)*.
 
-## 3.5. Kết tràng chậu hông
+## Kết tràng chậu hông
 
 Kết tràng chậu hông, còn gọi là kết tràng xích-ma *(sigmoid colon)*, dài khoảng 40 cm, có hình chữ “S”, liên tục với kết tràng xuống tại hố chậu trái đến trực tràng tại vị trí trước đốt sống cùng 3. Nơi kết tràng chậu hông nối với trực tràng, cách hậu môn khoảng 15 cm cũng là nơi chấm dứt của các dải cơ dọc. Kết tràng chậu hông có chiều dài rất thay đổi.
 
@@ -1094,7 +1094,7 @@ Mạc treo kết tràng chậu hông *(sigmoid mesocolon)* khá dài, vì vậy 
 
 Kết tràng chậu hông và kết tràng xuống được cấp máu từ các nhánh của động mạch mạc treo tràng dưới *(inferior mesenteric artery)* là động mạch kết tràng trái *(left colic artery)* và các động mạch kết tràng xích-ma *(sigmoid colic artery)*. Máu tĩnh mạch từ kết tràng xuống và kết tràng chậu hông đổ về tĩnh mạch mạc treo tràng dưới. Bạch huyết từ các phần kết tràng này đổ về các hạch bạch huyết mạc treo tràng dưới *(inferior mesenteric lymph node)* quanh động mạch mạc treo tràng dưới.
 
-## 3.6. Trực tràng và ống hậu môn
+## Trực tràng và ống hậu môn
 
 Trực tràng *(rectum)* dài khoảng 12 – 15 cm, tiếp theo kết tràng chậu hông, nằm trước xương cùng và xương cụt. Khi nhìn theo chiều trước – sau thì trực tràng thẳng nhưng khi nhìn ngang thì trực tràng hơi cong theo hình dạng của xương cùng và xương cụt. Lúc đầu, trực tràng lõm ra trước và tạo nên góc cùng (*sacral flexure*) và đến chỗ nối với ống hậu môn thì lõm ra sau và tạo nên góc hậu môn trực tràng (*anorectal flexure*). Góc hậu môn trực tràng này có ý nghĩa góp phần trong việc trì hoãn sự tống phân.
 
@@ -1106,9 +1106,9 @@ Trực tràng *(rectum)* dài khoảng 12 – 15 cm, tiếp theo kết tràng ch
 
 Máu tĩnh mạch sẽ theo các tĩnh mạch tương ứng với động mạch. Tĩnh mạch trực tràng trên đổ về tĩnh mạch mạc treo tràng dưới rồi về tĩnh mạch lách để cuối cùng đổ vào tĩnh mạch cửa (hệ tĩnh mạch cửa). Các tĩnh mạch trực tràng giữa và dưới đổ về tĩnh mạch chậu trong, cuối cùng về tĩnh mạch chủ dưới (hệ tĩnh mạch chủ). Như vậy, tại trực tràng và ống hậu môn có sự thông nối giữa hai hệ tĩnh mạch (cửa và chủ). Khi áp lực tĩnh mạch cửa tăng lên có thể gây giãn các đám rối tĩnh mạch dưới niêm mạc ở vùng này và có thể dẫn đến vỡ tĩnh mạch, gây chảy máu.
 
-## 4. HÌNH THỂ TRONG
+## HÌNH THỂ TRONG
 
-### 4.1. Cấu tạo chung
+### Cấu tạo chung
 
 Về cấu tạo chung, đại tràng cũng như các đoạn khác của ống tiêu hóa *(xem bài Đại cương hệ tiêu hóa)*, gồm có bốn lớp là: lớp niêm mạc, lớp dưới niêm mạc, lớp cơ, lớp thanh mạc. Dưới lớp thanh mạc có một tổ chức liên kết rất mỏng và lỏng lẻo và có tài liệu kể thành lớp riêng gọi là tấm dưới thanh mạc nên thành của đại tràng được xem như có năm lớp. Cơ dọc ở đại tràng nói chung chủ yếu tập trung thành ba dải cơ dọc như mô tả ở trên.
 
@@ -1116,11 +1116,11 @@ Nhìn vào lòng đại tràng ta thấy có những nếp ngang nhô vào, gọ
 
 Các đoạn từ kết tràng lên đến kết tràng chậu hông có cấu tạo chung như trên.
 
-## 4.2. Hình thể trong của manh tràng
+## Hình thể trong của manh tràng
 
 Bên trong manh tràng có lỗ đổ của hồi tràng gọi là lỗ hồi – manh tràng *(ileocecal orifice)* có hình bầu dục hay là một khe ngang. Trên và dưới lỗ có hai lá của van hồi manh tràng *(ileocecal valve)*. Hai lá van có dạng hình môi và kéo dài ra ở hai đầu tạo nên hãm van hồi manh tràng *(frenulum of ileocecal valve)*. Ở mặt sau trong manh tràng, dưới lỗ hồi manh tràng có lỗ ruột thừa.
 
-## 4.3. Hình thể trong của trực tràng và ống hậu môn
+## Hình thể trong của trực tràng và ống hậu môn
 
 Lòng trực tràng có ba nếp ngang, gọi là nếp trực tràng trên *(superior rectal fold)*, nếp trực tràng giữa *(middle rectal fold)*, nếp trực tràng dưới *(inferior rectal fold)*. Nếp trên và nếp dưới ở bên trái, nếp giữa ở bên phải. Phần trực tràng giãn rộng nằm ngay phía trên cơ nâng hậu môn gọi là bóng trực tràng. Khi bóng trực tràng có phân sẽ bị kích thích và cho cảm giác mắc đi đại tiện.
 
@@ -1178,7 +1178,7 @@ D. Tĩnh mạch mạc treo tràng trên
 4. Putz R, Pabst R (2008), *Sobotta Atlas of Human Anatomy*, $14^{\text{th}}$ edition, Elsevier, Munich.
 5. Standring S (2016). *Gray's Anatomy*, $41^{\text{st}}$ edition, Elsevier, London.
 
-# 24. GAN MẬT VÀ HỆ TĨNH MẠCH CỬA
+# GAN MẬT VÀ HỆ TĨNH MẠCH CỬA
 
 GS.TS.BS. Lê Văn Cường – TS.BS. Nguyễn Hoàng Vũ
 
@@ -1193,23 +1193,23 @@ Gan *(liver)* là tạng to nhất cơ thể, nằm trong ổ bụng nhưng liê
 
 Gan ở tầng trên mạc treo kết tràng ngang, trong ô dưới hoành phải nhưng lấn sang ô thượng vị và ô dưới hoành trái. Mặt trên gan như đúc theo khuôn vòm hoành. Nếu đối chiếu lên thành ngực thì gan lên tận khoảng gian sườn IV trên đường trung đòn phải, bờ dưới chạy dọc bờ sườn phải.
 
-## 1. HÌNH THỂ NGOÀI
+## HÌNH THỂ NGOÀI
 
 Gan có hai mặt là mặt hoành *(diaphragmatic surface)* ở trên, mặt tạng *(visceral surface)* ở dưới và một bờ là bờ dưới.
 
-### 1.1. Mặt hoành
+### Mặt hoành
 
 Mặt hoành lồi và chia thành bốn phần: phần trên, phần trước, phần phải và phần sau. Một số tài liệu mô tả bốn phần của mặt hoành tương ứng thành bốn mặt riêng biệt.
 
-#### 1.1.1. Phần trên
+#### Phần trên
 
 Phần trên *(superior part)* của mặt hoành lồi, trơn láng, áp sát mặt dưới cơ hoành và qua cơ hoành liên quan với phổi, màng phổi, tim, màng tim. Ở khoảng giữa phần trên hơi lõm, tương ứng với vị trí của tim trên trung tâm gân cơ hoành.
 
-#### 1.1.2. Phần trước
+#### Phần trước
 
 Phần trước *(anterior part)* lồi, liên quan với cơ hoành và thành bụng trước.
 
-#### 1.1.3. Phần phải
+#### Phần phải
 
 Phần phải *(right part)* liên tục với phần trên và phần trước. Qua cơ hoành, phần phải liên quan với phổi và màng phổi phải, với các cung xương sườn từ VII đến XI phải.
 
@@ -1269,41 +1269,41 @@ Dây chằng tròn (*round ligament*) của gan là thừng sợi do sự thoái
 
 Dây chằng tĩnh mạch (*ligament venosum*) là do sự thoái hóa của ống tĩnh mạch. Lúc phôi thai ống tĩnh mạch là một ống nối từ hệ thống tĩnh mạch cửa và tĩnh mạch rốn đến tĩnh mạch chủ dưới.
 
-# 3. CẤU TRÚC CỦA GAN
+# CẤU TRÚC CỦA GAN
 
-## 3.1. Lớp thanh mạc
+## Lớp thanh mạc
 
 Lớp thanh mạc chính là phúc mạc tạng bao bọc bên ngoài bề mặt gan. Phúc mạc phủ gần hết bề mặt gan, trừ vùng trần, khoảng giữa hai lá của dây chằng liềm, khoảng cửa và hố túi mật.
 
-## 3.2. Bao xơ
+## Bao xơ
 
 Bao xơ là lớp mô xơ chắc nằm dưới lớp thanh mạc và dính sát mô gan. Bao xơ đi theo mạch máu và đường mật vào mô gan và chia nhánh đến các tiểu thùy, tạo ra bao xơ bao quanh bộ ba khoảng cửa (*portal triad*), bao bọc nhánh tĩnh mạch cửa, động mạch gan, ống mật.
 
-## 3.3. Mô gan
+## Mô gan
 
 Các tế bào gan, mạch máu và đường mật trong gan tạo nên tiểu thùy gan. Ở mỗi tiểu thùy có một tĩnh mạch trung tâm tiểu thùy (*central vein*). Tĩnh mạch trung tâm tiểu thùy đổ về tĩnh mạch gan. Ba hoặc bốn tiểu thùy hợp lại và vây quanh một khoảng gọi là khoang gian tiểu thùy. Ở mỗi khoang gian tiểu thùy có một bộ ba khoảng cửa gồm: nhánh tĩnh mạch cửa, nhánh động mạch gan, ống mật.
 
-# 4. PHÂN THÙY GAN
+# PHÂN THÙY GAN
 
 Tuy gan là một tạng thống nhất nhưng chứa những đơn vị tương đối độc lập về cấu trúc lẫn chức năng. Vì thế, tùy vào mục đích, gan có thể chia thành những đơn vị nhỏ hơn gọi là thùy, phân thùy, hạ phân thùy,... Hiện nay, có nhiều quan điểm về phân chia gan. Trong phạm vi bài này, chúng tôi nêu vài quan điểm có ý nghĩa ứng dụng và thường được đề cập.
 
-## 4.1. Phân thùy gan theo giải phẫu
+## Phân thùy gan theo giải phẫu
 
 Phân thùy gan theo giải phẫu là cách phân thùy dựa trên hình thể ngoài, được xem là cách phân thùy kinh điển nhất. Dựa vào hình thể ngoài, gan được chia thành bốn thùy là: thùy phải (*right lobe*), thùy trái (*left lobe*), thùy vuông (*quadrade lobe*) và thùy đuôi (*caudate lobe*). Các mốc để phân chia thùy gan là khe dây chằng liềm ở mặt hoành, hai rãnh dọc và rãnh ngang (cửa gan) ở mặt tạng.
 
-### 4.1.1. Thùy phải
+### Thùy phải
 
 Thùy phải là thùy lớn nhất, hiện diện ở mặt hoành lẫn mặt tạng của gan. Ở mặt hoành, thùy phải nằm ở bên phải khe dây chằng liềm, ở mặt tạng thì nằm về bên phải rãnh dọc phải.
 
-### 4.1.2. Thùy trái
+### Thùy trái
 
 Thùy trái nằm về bên trái khe dây chằng liềm ở mặt hoành và nằm bên trái rãnh dọc trái ở mặt tạng.
 
-### 4.1.3. Thùy vuông
+### Thùy vuông
 
 Thùy vuông chỉ thấy ở mặt tạng, giới hạn bởi hố túi mật ở bên phải, khe dây chằng tròn ở bên trái, cửa gan ở phía sau và bờ dưới gan ở phía trước.
 
-### 4.1.4. Thùy đuôi
+### Thùy đuôi
 
 Thùy đuôi cũng chỉ thấy ở mặt tạng, phía sau thùy vuông, giới hạn bởi tĩnh mạch chủ dưới ở bên phải, khe dây chằng tĩnh mạch ở bên trái, cửa gan ở phía trước.
 
@@ -1313,23 +1313,23 @@ Cách phân thùy gan theo phẫu thuật dựa trên sự phân bố của đư
 
 Trước tiên, gan sẽ được chia thành hai nửa là **gan phải** và **gan trái**. Mỗi nửa lại chia thành các phân thùy (*sector*) và phân thùy chia thành các hạ phân thùy (*segment*).
 
-### 4.2.1. Khe giữa gan
+### Khe giữa gan
 
 Khe giữa còn gọi là khe chính (*main fissure*). Ở cả mặt hoành và mặt tạng, khe giữa gan đi từ điểm giữa hố túi mật đến giữa tĩnh mạch chủ dưới. Khe giữa chứa tĩnh mạch gan giữa và chia gan thành hai nửa là **gan phải** và **gan trái**.
 
-### 4.2.2. Khe liên phân thùy trái
+### Khe liên phân thùy trái
 
 Khe liên phân thùy trái còn gọi là khe trái (*left fissure*). Ở mặt hoành, khe liên phân thùy trái đi theo dây chằng liềm và ở mặt tạng đi trùng với rãnh dọc trái. Khe trái chứa tĩnh mạch gan trái và chia gan trái thành phân thùy giữa và phân thùy bên. Phân thùy giữa còn gọi là phân thùy trong.
 
-### 4.2.3. Khe liên phân thùy phải
+### Khe liên phân thùy phải
 
 Khe liên phân thùy phải còn gọi là khe phải (*right fissure*) đi từ bờ phải tĩnh mạch chủ dưới, lần theo lá trên dây chằng vành rồi đi xuống bờ dưới gan cách đầu ngoài của bờ dưới khoảng ba khoát ngón tay. Khe phải chứa tĩnh mạch gan phải và chia gan phải thành phân thùy trước và phân thùy sau.
 
-### 4.2.4. Khe phụ giữa thùy trái
+### Khe phụ giữa thùy trái
 
 Ở mặt hoành, khe phụ giữa thùy trái đi từ bờ trái tĩnh mạch chủ dưới, ở mặt tạng đi từ đầu trái cửa gan. Ở cả hai mặt, khe đều đi đến bờ dưới và kết thúc ở điểm nối giữa 1/3 sau và 2/3 trước bờ dưới của gan trái. Khe phụ giữa thùy trái chia phân thùy bên thành hạ phân thùy II và hạ phân thùy III.
 
-### 4.2.5. Khe phụ giữa thùy phải
+### Khe phụ giữa thùy phải
 
 Khe phụ giữa thùy phải đi ngang qua giữa gan phải, chia phân thùy trước thành hạ phân thùy V và hạ phân thùy VIII, phân thùy sau thành hạ phân thùy VI và hạ phân thùy VII.
 
@@ -1370,24 +1370,24 @@ Gan phải gồm phân thùy trước và phân thùy sau. Phân thùy trước 
 **Hình 24.3.** Phân thùy gan theo phẫu thuật
 *(Nguồn: Moore Clinically Oriented Anatomy)*
 
-## 5. MẠCH MÁU CỦA GAN
-### 5.1. Động mạch
+## MẠCH MÁU CỦA GAN
+### Động mạch
 Cấp máu cho gan là động mạch gan riêng xuất phát từ động mạch gan chung, là nhánh của động mạch thân tạng. Động mạch gan riêng chạy quặt ngược lên trên trước tĩnh mạch cửa, lách giữa hai lá của mạc nối nhỏ rồi chia thành hai động mạch gan phải và động mạch gan trái đi vào gan.
 
-### 5.2. Tĩnh mạch cửa
+### Tĩnh mạch cửa
 Tĩnh mạch cửa (*portal vein*) hay tĩnh mạch cửa gan (*hepatic portal vein*) có nhiệm vụ đưa về gan các chất dinh dưỡng cũng như các chất độc ở ống tiêu hóa để gan chọn lọc lưu trữ, chế biến và điều hòa.
 
 Tĩnh mạch cửa được hợp bởi tĩnh mạch mạc treo tràng trên và tĩnh mạch lách tại vị trí phía trước tĩnh mạch chủ dưới, ngang đốt sống thắt lưng I. Riêng tĩnh mạch lách còn nhận thêm một nhánh lớn là tĩnh mạch mạc treo tràng dưới. Tĩnh mạch cửa đi trong bờ phải của mạc nối nhỏ, nằm sau động mạch gan và ống mật. Ngoài hai nhánh chính là tĩnh mạch lách và tĩnh mạch mạc treo tràng trên, tĩnh mạch cửa còn nhận tĩnh mạch vị trái (*left gastric vein*), tĩnh mạch tá tụy trên sau (*posterior superior pancreaticoduodenal vein*). Khi đến cửa gan, tĩnh mạch cửa chia hai ngành trái và phải để chạy vào gan trái và gan phải.
 
 Tĩnh mạch cửa thông nối hệ thống tĩnh mạch chủ bởi các vòng nối như vòng nối thực quản, vòng nối trực tràng, vòng nối quanh rốn, vòng nối qua phúc mạc nối các tĩnh mạch ruột với tĩnh mạch chủ dưới. Khi áp lực tĩnh mạch cửa tăng lên, máu chảy từ hệ tĩnh mạch cửa qua hệ tĩnh mạch chủ và làm giãn rồi vỡ các tĩnh mạch này và gây chảy máu.
 
-## 5.2. Tĩnh mạch gan
+## Tĩnh mạch gan
 
 Có ba tĩnh mạch lớn dẫn máu từ các thùy gan vào tĩnh mạch chủ dưới là tĩnh mạch gan phải (*right hepatich vein*), tĩnh mạch gan giữa (*middle hepatic vein*), tĩnh mạch gan trái (*left hepatic vein*).
 
 Máu từ các tĩnh mạch trung tâm tiểu thùy trong mô gan sẽ tập trung về các tĩnh mạch gan rồi các tĩnh mạch gan đổ về tĩnh mạch chủ dưới ngay phía dưới cơ hoành.
 
-# 6. ĐƯỜNG MẬT NGOÀI GAN
+# ĐƯỜNG MẬT NGOÀI GAN
 
 Đường dẫn mật ngoài gan gồm ống gan phải, ống gan trái, ống gan chung, ống mật chủ, ống túi mật và túi mật. Ống gan và ống mật chủ gọi là đường mật chính không cắt bỏ được, ống túi mật và túi mật là đường mật phụ có thể cắt bỏ được.
 
@@ -1465,7 +1465,7 @@ TÀI LIỆU THAM KHẢO
 7. Moore K.L. et al (2014). Clinically Oriented Anatomy, $7^{\text{th}}$ edition, Lippincott William and Willkins, Philadenphia.
 8. Standring S (2015). Gray's Anatomy, $41^{\text{st}}$ edition, Elsevier, London.
 
-# 25. TỤY
+# TỤY
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -1479,7 +1479,7 @@ MỤC TIÊU BÀI GIẢNG
 
 Tụy *(pancreas)* là một cơ quan vừa có vai trò là một tuyến ngoại tiết (tiết ra dịch tụy chứa các men tiêu hóa chất đường, đạm, mỡ), vừa có vai trò là một tuyến nội tiết (tiết các nội tiết tố giúp điều hòa đường huyết).
 
-## 1. VỊ TRÍ, KÍCH THƯỚC VÀ HÌNH THỂ NGOÀI
+## VỊ TRÍ, KÍCH THƯỚC VÀ HÌNH THỂ NGOÀI
 
 Tụy nằm trong ổ bụng, sau dạ dày, sát thành bụng sau, trước cột sống đoạn thắt lưng và đi từ phần xuống tá tràng đến rốn lách.
 
@@ -1498,7 +1498,7 @@ Tụy có hình dạng của một cái cán búa, dài khoảng 15 cm và gồm
 **Hình 25.1.** Các phần của tụy
 *(Nguồn: Skandalkis' Surgical Anatomy)*
 
-## 1.1. Đầu tụy
+## Đầu tụy
 
 Đầu tụy (*head*) dẹt theo chiều trước sau, nằm trong khung tá tràng. Phía dưới và về bên trái đầu tụy có một phần nhỏ gọi là **mỏm móc**, nằm kẹp giữa động mạch chủ bụng ở phía sau và bó mạch mạc treo tràng trên ở phía trước.
 
@@ -1506,11 +1506,11 @@ Tụy có hình dạng của một cái cán búa, dài khoảng 15 cm và gồm
 
 Ở mặt sau, phần lớn đầu tụy liên quan với tĩnh mạch chủ dưới. Mặt sau còn có tĩnh mạch thận phải và trụ phải của cơ hoành. Ống mật chủ đi trong một rãnh ở phía trên ngoài đầu tụy hoặc xẻ thành một ống vào mô tụy. Riêng mỏm móc thì nằm trước động mạch chủ bụng như đã nói ở trên.
 
-## 1.2. Cổ tụy
+## Cổ tụy
 
 Cổ tụy (*neck*) mỏng, nằm ngay trước bó mạch mạc treo tràng trên. Mặt trước cổ tụy có phúc mạc phủ, liên tục đến môn vị. Mặt sau cổ tụy còn liên quan với đoạn đầu tiên của tĩnh mạch cửa.
 
-## 1.3. Thân tụy
+## Thân tụy
 
 Thân tụy (*body*) liên tiếp với cổ tụy, lúc đầu hơi lõm phía sau do ôm lấy cột sống, sau đó, thân tụy lõm ở phía trước do ôm lấy mặt sau dạ dày.
 
@@ -1530,15 +1530,15 @@ Mặt dưới hẹp ở bên phải, rộng dần về bên trái. Phần bên t
 
 (Lưu ý: Có tài liệu mô tả thân tụy chỉ có mặt trước và mặt sau, hai bờ là bờ trên và bờ dưới).
 
-## 1.4. Đuôi tụy
+## Đuôi tụy
 
 Đuôi tụy (*tail*) tiếp nối theo thân tụy, hướng về phía rốn lách. Đuôi tụy có hình dạng và chiều dài rất thay đổi, trung bình dài khoảng 3 cm, có trường hợp đuôi tụy dài 7 cm nhưng cũng có trường hợp chỉ hơn 1 cm.
 
-## 2. ỐNG TIẾT CỦA TỤY
+## ỐNG TIẾT CỦA TỤY
 
 Dịch tụy đổ vào tá tràng bằng hai ống dẫn, ống tụy chính và ống tụy phụ.
 
-## 2.1. Ống tụy chính
+## Ống tụy chính
 
 Ống tụy chính (*main pancreatic duct*), còn gọi là ống Wirsung, bắt đầu từ đuôi tụy, chạy dọc theo thân tụy, qua đầu tụy và đổ vào nhú tá lớn. Đường kính ống tụy trung bình 3-4 mm và tăng dần từ đuôi tụy đến đầu tụy.
 
@@ -1559,19 +1559,19 @@ Cơ vòng bóng gan tụy (*hepatopancreatic sphincter*) hay cơ vòng Oddi, có
 4. Cơ vòng tụy
 *(Nguồn: Skandalkis' Surgical Anatomy, 200)*
 
-## 2.2. Ống tụy phụ
+## Ống tụy phụ
 
 Ống tụy phụ (*accessory pancreatic duct*) còn được gọi là ống Santorini, dẫn dịch tụy từ phần trên trước đầu tụy, đổ vào tá tràng ở nhú tá bé. Ống tụy phụ thường nối với ống tụy chính.
 
 Một số trường hợp, ống tụy phụ không phát triển, khi đó dịch tụy chỉ được dẫn bằng ống tụy chính.
 
-# 3. MẠCH VÀ THẦN KINH
+# MẠCH VÀ THẦN KINH
 
-## 3.1. Động mạch
+## Động mạch
 
 Tụy được cấp máu từ hai nguồn là động mạch thân tạng (*coeliac trunk artery*) và động mạch mạc treo tràng trên (*superior mesenteric artery*).
 
-### 3.1.1. Động mạch cho đầu tụy
+### Động mạch cho đầu tụy
 
 Đầu tụy và tá tràng cùng được cung cấp máu bởi hai cung động mạch, một cung ở mặt trước và một cung ở mặt sau đầu tụy.
 
@@ -1583,7 +1583,7 @@ Cung sau tương tự như cung trước, được hình thành bởi động m�
 
 Cung trước chạy gần tá tràng hơn so với cung sau.
 
-### 3.1.2. Động mạch của thân và đuôi tụy
+### Động mạch của thân và đuôi tụy
 
 Thân tụy và đuôi tụy được cung cấp máu bởi động mạch tụy lưng, động mạch tụy lớn, động mạch tụy ngang và động mạch đuôi tụy. Các động mạch này xuất phát từ động mạch lách hoặc động mạch mạc treo tràng trên.
 
@@ -1595,15 +1595,15 @@ Thân tụy và đuôi tụy được cung cấp máu bởi động mạch tụy
 
 Các động mạch đuôi tụy xuất phát từ đoạn cuối động mạch lách, hoặc từ động mạch vị mạc nối trái, chúng thường thông nối với động mạch tụy lớn. Các động mạch đuôi tụy cũng sẽ cung cấp máu cho mô lách phụ trong trường hợp có mô lách phụ.
 
-## 3.2. Tĩnh mạch
+## Tĩnh mạch
 
 Nói chung, tĩnh mạch đi song song với động mạch.
 
-### 3.2.1. Tĩnh mạch của đầu tụy
+### Tĩnh mạch của đầu tụy
 
 Các tĩnh mạch tá tụy cũng hình thành hai cung tĩnh mạch ở trước và sau đầu tụy. Tĩnh mạch tá tụy trên trước và tĩnh mạch tá tụy dưới trước đổ vào tĩnh mạch mạc treo tràng trên. Tĩnh mạch tá tụy trên sau đổ vào bờ phải tĩnh mạch cửa, còn tĩnh mạch tá tụy dưới sau cũng đổ vào tĩnh mạch mạc treo tràng trên.
 
-### 3.2.2. Tĩnh mạch thân và đuôi tụy
+### Tĩnh mạch thân và đuôi tụy
 
 Các tĩnh mạch thân và đuôi tụy sẽ đổ vào hai tĩnh mạch lớn chạy dọc theo thân tụy, là tĩnh mạch lách ở trên và tĩnh mạch tụy ngang ở dưới. Tĩnh mạch lách nhận các nhánh từ thân và đuôi tụy. Một số trường hợp, tĩnh mạch đuôi tụy đổ vào tĩnh mạch vị mạc nối trái. Tĩnh mạch tụy ngang có thể đổ vào tĩnh mạch mạc treo tràng trên, tĩnh mạch mạc treo tràng dưới hoặc tĩnh mạch lách.
 
@@ -1619,23 +1619,23 @@ Các tĩnh mạch thân và đuôi tụy sẽ đổ vào hai tĩnh mạch lớn 
 
 **3.3. Bạch huyết:** Dẫn lưu bạch huyết của tụy gồm các nhóm hạch xung quanh tụy.
 
-### 3.3.1. Nhóm trên
+### Nhóm trên
 
 Nhóm trên dẫn lưu bạch huyết từ trước và sau nửa trên tụy, hầu hết tập trung vào các hạch ở bờ trên tụy.
 
-### 3.3.2. Nhóm dưới
+### Nhóm dưới
 
 Nhóm dưới dẫn lưu bạch huyết từ nửa dưới của đầu và thân tụy, tập trung thành nhóm hạch ở bờ dưới đầu và thân tụy. Cũng có thể chúng hợp thành nhóm hạch cạnh động mạch mạc treo tràng trên hoặc bên trái động mạch chủ bụng.
 
-### 3.3.3. Nhóm trước
+### Nhóm trước
 
 Nhóm trước dẫn lưu bạch huyết mặt trước đầu tụy, tập trung vào nhóm hạch dưới môn vị và nhóm hạch tá tụy trước. Cũng có thể chúng đổ vào các hạch mạc treo ở rễ của mạc treo kết tràng ngang.
 
-### 3.3.4. Nhóm sau
+### Nhóm sau
 
 Nhóm sau dẫn lưu bạch huyết mặt sau đầu tụy, tập trung vào các hạch tá tụy sau, các hạch cạnh ống mật chủ, các hạch bên phải động mạch chủ bụng, một vài hạch ở gốc động mạch mạc treo tràng trên. Bạch huyết từ ống mật chủ và bóng gan-tụy cũng được dẫn lưu vào nhóm hạch tá tụy sau.
 
-### 3.3.5. Nhóm hạch lách
+### Nhóm hạch lách
 
 Nhóm hạch lách dẫn lưu bạch huyết đuôi tụy, tập trung thành các hạch ở rốn lách, ở dây chằng hoành-lách, các hạch ở trên và dưới đuôi tụy. Tuy nhiên, bạch huyết từ đuôi tụy cũng có thể đổ vào nhóm hạch trên và dưới thân tụy.
 
@@ -1643,15 +1643,15 @@ Nhóm hạch lách dẫn lưu bạch huyết đuôi tụy, tập trung thành c�
 
 Chi phối thần kinh cho tụy do các sợi giao cảm xuất phát từ đám rối tạng và các sợi đối giao cảm từ thần kinh lang thang.
 
-### 3.4.1. Thần kinh giao cảm
+### Thần kinh giao cảm
 
 Các sợi trước hạch xuất phát từ các thần kinh tạng (ngực) lớn và thần kinh tạng (ngực) bé. Các sợi này xuyên qua cơ hoành để đến các hạch tạng và các hạch mạc treo tràng trên. Từ các hạch này cho ra các sợi sau hạch đi theo các nhánh của động mạch thân tạng và động mạch mạc treo tràng trên để đến tụy. Có lẽ do sự thông nối giữa các nhánh cảm giác của tụy với các nhánh thần kinh cảm giác ở thành bụng sau cho bệnh nhân cảm giác đau lan ra sau lưng trong những cơn đau bụng do tụy.
 
-### 3.4.2. Thần kinh đối giao cảm
+### Thần kinh đối giao cảm
 
 Phân bố thần kinh đối giao cảm ở tụy do các nhánh tạng của thân thần kinh lang thang sau. Các sợi trước hạch xuất phát từ nhân vận động của thần kinh lang thang trên hành não. Các sợi trước hạch này đi vào các hạch tận cùng (*terminal ganglion*) bên trong tụy. Các sợi sau hạch tận hết ở các tế bào của tụy.
 
-## 4. TỤY NỘI TIẾT *(xem thêm bài giảng môn Mô học)*
+## TỤY NỘI TIẾT *(xem thêm bài giảng môn Mô học)*
 
 Tụy chứa các tế bào hạt (*acinar cell*) và các tiểu đảo tụy (cờm gọi là tiểu đảo Langerhans). Các tế bào hạt đóng vai trò ngoại tiết (tụy ngoại tiết) còn các tiểu đảo tụy đảm nhiệm vai trò nội tiết (tụy nội tiết).
 
@@ -1699,7 +1699,7 @@ Trong mô tụy, sự phân bố các tế bào nội tiết không giống nhau
 3. Skandalakis (2004). *Skandalakis' Surgical Anatomy*, Nhà xuất bản McGraw-Hill.
 4. Standring S (2016). *Gray's Anatomy*, 41st edition, Elsevier, London.
 
-# 26. PHÚC MẠC VÀ CÁC CẤU TRÚC NÂNG ĐỠ ỐNG TIÊU HÓA
+# PHÚC MẠC VÀ CÁC CẤU TRÚC NÂNG ĐỠ ỐNG TIÊU HÓA
 
 GS.TS.BS. Lê Văn Cường
 
@@ -1734,15 +1734,15 @@ Theo Bichat (1802), phúc mạc được ví như một túi kín bao phủ mặ
 **Hình 26.2.** Hình tượng phúc mạc theo Bichat
 (Nguồn: M. Latarjet, traite d'anatomie humaine, tome cinquieme, 1949)
 
-## 1.2. Một số khái niệm
+## Một số khái niệm
 
-### 1.2.1. Ổ bụng và ổ phúc mạc
+### Ổ bụng và ổ phúc mạc
 
 **Ổ bụng** *(abdominal cavity)* là một khoang kín ví như vỏ quả banh như trên, giới hạn ở xung quanh thành bụng, trên là cơ hoành, dưới là đáy chậu. Ổ bụng chứa tất cả các tạng và chứa phúc mạc.
 
 **Ổ phúc mạc** *(peritoneal cavity)* là một khoang kín (trừ ở phái nữ vì phái nữ có phều vòi của vòi tử cung thông với tử cung và âm đạo ra ngoài) nằm trong ổ bụng, được giới hạn bởi phúc mạc tạng và phúc mạc thành. Ổ phúc mạc là khoang ảo vì các thành của nó áp sát vào nhau không chứa đựng gì ở trong do các tạng nằm sát nhau và nằm sát với thành bụng.
 
-### 1.2.2. Lá phúc mạc: phúc mạc là một màng liên tục gồm hai phần:
+### Lá phúc mạc: phúc mạc là một màng liên tục gồm hai phần:
 
 **Phúc mạc thành** *(parital peritoneum)* là phần phúc mạc lót mặt trong thành bụng.
 
@@ -1804,19 +1804,19 @@ Lớp bề mặt được tạo bởi một lớp tế bào biểu mô gọi là
 
 Lớp trong hay tấm dưới thanh mạc là lớp mô sợi liên kết, lớp này có độ đàn hồi cao. Lớp mô sợi liên kết này rất dày ở phúc mạc thành còn ở phúc mạc tạng và mạc treo thì mỏng. Nhờ lớp sợi liên kết mà phúc mạc có độ chắc chắn và đàn hồi, giúp ta khâu nối các tạng có phúc mạc che phủ (tạng trong phúc mạc) rất dễ dàng so với tạng ngoài phúc mạc.
 
-## 2.2. Kích thước phúc mạc
+## Kích thước phúc mạc
 
 Tuy ổ phúc mạc nằm trong ổ bụng nhưng vì phúc mạc gấp thành nếp, tạo thành những mạc treo, mạc nối, mạc chằng, túi cùng,... nên diện tích phúc mạc rất lớn, tương đương với diện tích da của cơ thể.
 
-## 2.3. Mạch và thần kinh của phúc mạc
+## Mạch và thần kinh của phúc mạc
 
-### 2.3.1. Mạch máu
+### Mạch máu
 
 Phúc mạc không có mạch máu riêng biệt mà được nuôi bởi các nhánh thành bụng lân cận (phúc mạc thành) và mạch máu từ các tạng mà nó bao bọc (phúc mạc tạng).
 
 Phúc mạc cũng có hệ thống bạch mạch ở lớp dưới thanh mạc và trong thanh mạc như mạch máu, hệ thống bạch mạch này liên kết với hệ thống bạch huyết lân cận ở thành bụng hay ở các tạng.
 
-### 2.3.2. Thần kinh
+### Thần kinh
 
 Thần kinh cung cấp cho phúc mạc gồm có các nhánh từ thần kinh hoành, thần kinh gian sườn VII đến XII, các nhánh từ thần kinh thắt lưng. Đó là hệ thống thần kinh tự chủ và vận mạch.
 
@@ -1925,7 +1925,7 @@ Thành trái là mạc nối (dây chằng) vị - lách và mạc nối lách -
 
 Ở bờ trên, hai lá phúc mạc tụm vào nhau để dính vào cơ hoành và tạo nên dây chằng treo dạ dày.
 
-## 5.2. Đường vào mạc nối
+## Đường vào mạc nối
 
 Tùy theo mục đích của phẫu thuật, có nhiều đường để vào túi mạc nối.
 
@@ -1965,7 +1965,7 @@ Tùy theo mục đích của phẫu thuật, có nhiều đường để vào t�
 
 **Hình 26.5. Sơ đồ cắt ngang qua túi mạc nối**
 
-## 6. CHỨC NĂNG CỦA PHÚC MẠC
+## CHỨC NĂNG CỦA PHÚC MẠC
 
 Phúc mạc lót mặt trong ổ bụng và bao bọc các tạng để che chở các tạng và làm cho bề mặt các tạng vùng chắc thêm. Nhờ đặc tính trơn láng giúp cho các tạng di động dễ dàng trong ổ bụng, giảm thiểu sự ma sát.
 
@@ -1975,7 +1975,7 @@ Phúc mạc có khả năng hấp thụ rất nhanh nhờ có diện tích bề 
 
 Ngoài ra, phúc mạc còn là nơi dự trữ mỡ, rõ nhất là mạc nối lớn nên người ta còn gọi mạc nối lớn là mỡ chài.
 
-## 7. SINH LÝ CỦA PHÚC MẠC
+## SINH LÝ CỦA PHÚC MẠC
 
 Phúc mạc là một màng bán thấm hai chiều để điều hòa dịch trong ổ phúc mạc. Phúc mạc có khả năng thu thập và lấy đi vi trùng trong ổ phúc mạc, phúc mạc là phương tiện chuyển tế bào viêm từ vi mạch vào ổ phúc mạc.
 
@@ -2042,7 +2042,7 @@ D. Mạc nối lớn
 
 # MODULE SINH SẢN
 
-# 27. HỆ SINH DỤC NỮ
+# HỆ SINH DỤC NỮ
 
 ThS.BS. Nguyễn Phước Vĩnh
 
@@ -2056,7 +2056,7 @@ ThS.BS. Nguyễn Phước Vĩnh
 
 Hệ sinh dục nữ chia thành hai phần là đường sinh dục trên và đường sinh dục dưới. Đường sinh dục trên gồm buồng trứng, vòi tử cung, tử cung; đường sinh dục dưới gồm âm đạo và cơ quan sinh dục ngoài. Ngoài ra, tuyến vú ở nữ có chức năng tiết sữa để nuôi con sau sinh.
 
-## 1. BUỒNG TRỨNG
+## BUỒNG TRỨNG
 
 Ống nguyên thủy và ụ sinh dục phát triển từ trung bì vào tuần thứ 5 của thai kỳ. Những tế bào mầm nguyên thủy từ túi yolk sac ở nội bì, di chuyển đến ụ sinh dục để tạo thành những tuyến sinh dục. Trong khoảng tuần thứ 7, giới tính được xác định bởi nhiễm sắc thể XX hoặc XY. Đến tuần thứ 10, buồng trứng đã có hình dạng đại thể. Cần phải có hai nhiễm sắc thể X thì hai buồng trứng mới phát triển hoàn toàn, sự biệt hóa thành giới nữ không phụ thuộc vào hormone. Khoảng tuần thứ 12, buồng trứng sẽ nằm ở thành sau của thành chậu. Dây nối của buồng trứng tạo ra dây chằng buồng trứng và dây chằng tròn của tử cung.
 
@@ -2066,7 +2066,7 @@ Có hai buồng trứng: một bên phải và một bên trái, nằm áp vào 
 
 Bề mặt buồng trứng thường nhẵn nhụi cho tới lúc dậy thì, sau đó ngày càng sần sùi vì hằng tháng một trứng tiết ra từ một nang trứng vào vòi tử cung làm rách vỏ buồng trứng.
 
-### 1.1. Hình thể ngoài và liên quan
+### Hình thể ngoài và liên quan
 
 Buồng trứng có hình hạt đậu dẹt, 1 cm bề dày, 2 cm bề rộng, 3 cm bề cao và có hai mặt: trong và ngoài. Mặt trong lồi, tiếp xúc các tua của phễu vòi tử cung và các quai ruột. Mặt ngoài áp vào phúc mạc thành bên chậu hông trong hố lõm gọi là hố buồng trứng.
 
@@ -2076,7 +2076,7 @@ Buồng trứng có hai bờ là bờ tự do và bờ mạc treo buồng trứn
 
 Buồng trứng có hai đầu: đầu vòi và đầu tử cung. Đầu vòi tròn, hướng lên trên và là nơi bám của dây chằng treo buồng trứng. Đầu tử cung nhỏ hơn, quay xuống, hướng về tử cung và là nơi bám của dây chằng riêng buồng trứng.
 
-## 1.2. Phương tiện giữ buồng trứng và các dây chằng
+## Phương tiện giữ buồng trứng và các dây chằng
 
 Buồng trứng treo lơ lửng trong ổ phúc mạc nhờ một hệ thống dây chằng sau:
 
@@ -2086,7 +2086,7 @@ Buồng trứng treo lơ lửng trong ổ phúc mạc nhờ một hệ thống d
 
 Ngoài ra, còn có thể có một dây chằng rất ngắn là **dây chằng vòi-buồng trứng** bám từ đầu vòi buồng trứng tới mặt ngoài phễu vòi tử cung.
 
-## 1.3. Mạch và thần kinh
+## Mạch và thần kinh
 
 **Động mạch buồng trứng** (xem module Tim mạch) tách từ động mạch chủ bụng vùng thắt lưng đi trong dây chằng treo buồng trứng vào buồng trứng ở đầu vòi, ngoài ra còn có nhánh buồng trứng của động mạch tử cung.
 
@@ -2094,15 +2094,15 @@ Ngoài ra, còn có thể có một dây chằng rất ngắn là **dây chằng
 
 **Thần kinh** tách từ đám rối buồng trứng theo động mạch buồng trứng.
 
-# 2. VÒI TỬ CUNG
+# VÒI TỬ CUNG
 
 Vòi tử cung (*uterine tube*), còn gọi là vòi trứng hoặc vòi Fallope, là hai ống dài khoảng 10 cm chạy ngang từ buồng trứng tới góc bên tử cung, giữa hai lá của bờ tự do của dây chằng rộng.
 
-## 2.1. Hình thể ngoài
+## Hình thể ngoài
 
 Vòi tử cung chia thành bốn đoạn: phễu vòi, bóng vòi, eo vòi, phần tử cung.
 
-### 2.1.1. Phễu vòi (*infundibulum*)
+### Phễu vòi (*infundibulum*)
 
 Phễu vòi loe hình phễu có lỗ bụng vòi tử cung thông với ổ phúc mạc để nhận trứng ở buồng trứng rụng vào vòi. Xung quanh lỗ có khoảng 10 tua vòi (*fimbria*), tua dài nhất là tua buồng trứng dính vào đầu vòi của buồng trứng. Thời kỳ rụng trứng, nhờ nội tiết tố, tua này cương lên chuẩn bị hứng trứng vào vòi.
 
@@ -2128,7 +2128,7 @@ Vòi tử cung được bọc phía ngoài bởi lớp thanh mạc là phúc m�
 
 Bạch mạch và thần kinh giống như của buồng trứng.
 
-# 3. TỬ CUNG
+# TỬ CUNG
 
 Tử cung (*uterus*) là cơ quan chứa thai và đẩy thai ra ngoài lúc sinh. Tử cung nằm trong chậu hông ngay trên đường giữa, sau bàng quang, trước trực tràng, dưới các quai ruột non và kết tràng xích-ma, trên âm đạo. Kích thước trung bình tử cung là $2\text{ cm}$ bề dày (chiều trước sau), $4\text{ cm}$ chỗ rộng nhất, $6\text{ cm}$ bề cao. Tử cung có hình nón cụt hơi dẹt trước sau, đỉnh quay xuống dưới, có một thân, một cổ, phần thắt lại giữa thân và cổ là eo (*uterine isthmus*).
 
@@ -2142,9 +2142,9 @@ Ngả ra trước: trục của thân tử cung hợp với trục của chậu 
 
 Đây là tư thế bình thường nhằm làm trọng tâm tử cung rơi ra phía trước trục âm đạo để tử cung không bị sa xuống âm đạo.
 
-## 3.2. Hình thể ngoài và liên quan
+## Hình thể ngoài và liên quan
 
-### 3.2.1. Thân tử cung
+### Thân tử cung
 
 Thân tử cung có hai mặt là mặt bàng quang và mặt ruột, hai bờ, một đáy.
 
@@ -2158,25 +2158,25 @@ Hai bờ phải và trái dày và tròn có dây chằng rộng bám. Giữa ha
 
 Hai góc bên của thân tử cung liên tiếp với eo vòi tử cung là nơi bám của dây chằng tròn và dây chằng riêng buồng trứng.
 
-### 3.2.2. Cổ tử cung
+### Cổ tử cung
 
 Cổ tử cung có âm đạo bám vào chia thành hai phần, phần trên âm đạo và phần âm đạo. Âm đạo bám vòng quanh cổ tử cung theo một đường chếch xuống dưới và ra trước: ở sau bám vào khoảng giữa cổ tử cung, ở trước bám thấp hơn vào khoảng 1/3 dưới cổ tử cung.
 
-#### 3.2.2.1. Phần trên âm đạo
+#### Phần trên âm đạo
 
 Ở mặt trước, cổ tử cung dính vào mặt sau dưới bàng quang bởi một tổ chức tế bào lỏng lẻo dễ bóc tách. Ở mặt sau có phúc mạc phủ, qua túi cùng trực tràng - tử cung, cổ tử cung liên quan với trực tràng.
 
-#### 3.2.2.2. Phần âm đạo
+#### Phần âm đạo
 
 Phần âm đạo giống như một mõm cá mè thò vào trong buồng âm đạo. Ở đỉnh mõm có lỗ tử cung. Lỗ có hình tròn ở người chưa sinh con, bè ngang ở người đã sinh con. Lỗ được giới hạn bởi hai mép: mép trước và mép sau. Lỗ thông vào ống cổ tử cung. Ống này thông ở trong với buồng tử cung. Thành trước và sau ống, niêm mạc có một nếp dọc và các nếp ngang gọi là nếp lá cọ.
 
 Thành âm đạo quây xung quanh mõm cá mè tạo thành vòm âm đạo. Vòm âm đạo là một túi bịt vòng gồm bốn đoạn: túi bịt trước, túi bịt sau, hai túi bịt bên. Túi bịt sau sâu hơn cả và liên quan với túi cùng trực tràng – tử cung. Do đó, có thể thò ngón tay vào âm đạo tới túi bịt sau để thăm khám tình trạng túi cùng trực tràng – tử cung (chẳng hạn trong trường hợp có mủ hoặc máu đọng ở túi cùng thì bệnh nhân sẽ rất đau).
 
-## 3.3. Các dây chằng
+## Các dây chằng
 
 Tử cung được giữ tại chỗ nhờ một số dây chằng nối tử cung với các thành của chậu hông.
 
-### 3.3.1. Dây chằng rộng
+### Dây chằng rộng
 
 Dây chằng rộng là một nếp gồm hai lá phúc mạc liên tiếp với phúc mạc ở mặt bàng quang và mặt ruột của tử cung, bám từ bờ bên tử cung và vòi tử cung tới thành bên chậu hông. Dây chằng rộng có hai mặt và bốn bờ.
 
@@ -2194,17 +2194,17 @@ Mặt sau trên liên quan với ruột non và kết tràng xích-ma, có dây 
 
 Ở đáy dây chằng rộng có động mạch tử cung bắt chéo trước niệu quản. Chỗ bắt chéo cách cổ tử cung khoảng 1,5 cm. Phần dây chằng rộng ở trên đáy gọi là phần cánh gồm ba mạc treo: mạc treo tử cung ở trong dưới, mạc treo vòi tử cung ở trên, mạc treo buồng trứng ở sau. Giữa hai lá mạc treo vòi tử cung có vật trên buồng trứng là di tích của vật trung thận.
 
-### 3.3.2. Dây chằng tròn
+### Dây chằng tròn
 
 Dây chằng tròn là một sợi dây chằng mô liên kết dưới phúc mạc dài khoảng 15 cm, bám từ góc bên của đáy tử cung chạy ra trước đội lá trước dây chằng rộng lên rồi chui vào lỗ bẹn sâu đi trong ống bẹn ra lỗ bẹn nông rồi tỏa ra thành nhiều sợi nhỏ tận hết ở mô liên kết của gò mu và môi lớn âm hộ.
 
-### 3.3.3. Dây chằng tử cung – cùng
+### Dây chằng tử cung – cùng
 
 Dây chằng tử cung – cùng là một dải mô liên kết và cơ trơn bám từ mặt sau cổ tử cung ở gần bờ bên rồi tỏa ra sau và lên trên đi hai bên trực tràng đội phúc mạc lên thành nếp.
 
 trực tràng – tử cung. Nếp này là giới hạn bên của túi cùng trực tràng – tử cung. Sau cùng, dây chằng từ cung – cùng bám vào mặt trước xương cùng.
 
-### 3.3.4. Dây chằng ngang cổ tử cung
+### Dây chằng ngang cổ tử cung
 
 Dây chằng ngang tử cung còn gọi là dây chằng *Mackenrodt*, là dải mô xơ liên kết bám từ bờ bên cổ tử cung ngay trên phần bên vòm âm đạo rồi đi sang ngang thành bên chậu hông dưới đáy dây chằng rộng và trên hoành chậu hông.
 
@@ -2260,53 +2260,53 @@ Từ cung nhận máu từ động mạch tử cung, là nhánh của động m�
 Đoạn bờ bên tử cung: động mạch từ đáy dây chằng rộng tới sát cổ tử cung rồi quặt lên chạy sát bờ bên thân tử cung. Ở đoạn này, động mạch chạy xoắn ốc để có thể giãn ra khi tử cung to lên lúc chứa thai.
 Trên đường đi, động mạch tử cung cho các nhánh bên cho niệu quản, bàng quang, âm đạo, cổ tử cung, thân tử cung. Động mạch tử cung tận hết ở góc bên thân tử cung giữa chỗ bám của dây chằng tròn và dây chằng riêng buồng trứng bằng cách chia hai nhánh cùng: nhánh buồng trứng và nhánh vòi trứng. Hai nhánh này nối với hai nhánh tương ứng của động mạch buồng trứng.
 
-## 3.5.2. Tĩnh mạch
+## Tĩnh mạch
 
 Tĩnh mạch tử cung đổ vào đám rối tĩnh mạch dày đặc ở bờ bên tử cung. Các đám rối này sẽ nối với các đám rối buồng trứng rồi cùng đổ về các tĩnh mạch tử cung và sau cùng về tĩnh mạch chậu trong.
 
-## 3.5.3. Bạch mạch
+## Bạch mạch
 
 Bạch mạch ở cổ tử cung và thân tử cung thông nối nhau và đổ vào thân chung chạy dọc bên ngoài động mạch tử cung, cuối cùng đổ vào các hạch bạch huyết của các động mạch chậu hoặc động mạch chủ bụng.
 
-## 3.5.4. Thần kinh
+## Thần kinh
 
 Đám rối thần kinh tử cung âm đạo tách từ đám rối thần kinh hạ vị dưới đi trong dây chằng tử cung – cùng tới tử cung ở eo tử cung.
 
-# 4. ÂM ĐẠO
+# ÂM ĐẠO
 
 Âm đạo là một ống cơ mạc rất đàn hồi, dài trung bình 8 cm bám từ cổ tử cung tới tiền đình âm hộ, sau bàng quang, trước trực tràng, chếch ra trước và xuống dưới theo trục chậu hông nên trục âm đạo hợp với đường ngang một góc $70^0$ quay ra sau. Thành trước và thành sau âm đạo áp sát vào nhau và thành sau dài hơn thành trước 1 hoặc 2 cm.
 
-## 4.1. Liên quan
+## Liên quan
 
 Âm đạo có hai thành trước và sau, hai bờ bên, hai đầu trên và dưới.
 
-### 4.1.1. Thành trước
+### Thành trước
 
 Thành trước âm đạo liên quan ở trên với bàng quang và niệu quản và ở dưới với niệu đạo, giữa âm đạo và các cơ quan này ngăn cách bởi một vách mô liên kết. Có thể bị rò bàng quang âm đạo trong các trường hợp sinh khó bị rách thành trước âm đạo.
 
-### 4.1.2. Thành sau
+### Thành sau
 
 Thành sau liên quan từ trên xuống dưới với túi cùng trực tràng tử cung, mặt trước trực tràng, tới tận các lớp mạc đáy chậu. Phía trên lớp mạc cơ đáy chậu, khi âm đạo tiếp tục đi chếch ra trước thì ống hậu môn bẻ gập ra sau tạo khoảng tam giác âm đạo trực tràng, nơi có trung tâm gân đáy chậu. Âm đạo ngăn cách trực tràng bởi một vách mô liên kết xơ.
 
-### 4.1.3. Bờ bên
+### Bờ bên
 
 Đoạn 2/3 trên nằm trong chậu hông, liên quan niệu quản và các nhánh của mạch và thần kinh âm đạo và lớp mô liên kết trong khoang chậu hông dưới phúc mạc. Đoạn 1/3 dưới liên quan với lớp cân cơ đáy chậu, cụ thể là bờ trong cơ nâng hậu môn và lớp mạc cơ đáy chậu giữa.
 
-## 4.1.4. Đầu trên
+## Đầu trên
 
 Đầu trên âm đạo dính xung quanh cổ tử cung thành vòm âm đạo.
 
-## 4.1.5. Đầu dưới
+## Đầu dưới
 
 Đầu dưới âm đạo mở vào tiền đình âm hộ. Ở nữ chưa quan hệ tình dục, lỗ dưới âm đạo này được đậy bởi một nếp niêm mạc thủng ở giữa gọi là màng trinh. Lỗ dưới âm đạo có các thớ cơ hành hang bao quanh như một cơ thắt âm đạo.
 
-## 4.2. Hình thể trong
+## Hình thể trong
 
 Bên trong âm đạo có những nếp ngang do niêm mạc dày lên gọi là các gờ âm đạo. Mặt trước và mặt sau lại có một lồi dọc gọi là cột âm đạo. Cột trước thường phát triển hơn cột sau.
 
 Về cấu tạo, thành âm đạo gồm hai lớp, lớp cơ và lớp niêm mạch. Lớp cơ gồm tầng dọc ở ngoài và tầng vòng ở trong. Lớp niêm mạc thường không có tuyến. Các chất nhày ở âm đạo là do các tuyến của cổ tử cung tiết ra. Tấm dưới niêm có nhiều mạch máu như một tạng cương.
 
-## 4.3. Mạch và thần kinh
+## Mạch và thần kinh
 
 Động mạch cho âm đạo tách từ động mạch tử cung hoặc từ động mạch trực tràng giữa hoặc trực tiếp từ động mạch chậu trong.
 
@@ -2332,29 +2332,29 @@ Thần kinh: từ đám rối hạ vị.
 
 Bộ phận sinh dục ngoài gồm: âm hộ, âm vật và lỗ niệu đạo.
 
-## 5.1. Âm hộ
+## Âm hộ
 
 Âm hộ gồm: gò mu, môi lớn, môi bé và tiền đình âm hộ.
 
-### 5.1.1. Gò mu
+### Gò mu
 
 Gò mu là một mô nổi lên ở trước âm hộ liên tiếp phía dưới với môi lớn, phía trên với thành bụng và hai bên với nếp lần bẹn. Ở dưới lớp da vùng gò mu là lớp mỡ dày.
 
-### 5.1.2. Môi lớn
+### Môi lớn
 
 Môi lớn là hai nếp da lớn giới hạn hai bên âm hộ, dài 2 cm, rộng 8 cm, ngăn cách với da đùi bởi rãnh sinh dục đùi. Bờ trong tự do, giới hạn nên khe âm hộ. Hai môi lớn gặp nhau ở phía trước tạo mép môi trước có nhiều long mu che phủ và phía sau tạo mép môi sau cách hậu môn khoảng 3 cm.
 
 Về cấu tạo, môi lớn gồm da, lớp cơ trơn và một lớp mỡ dày có nhiều sợi chun đàn hồi. Dây chằng tròn qua ống bẹn sẽ bám vào đây. Thoát vị bẹn ở nữ có thể xảy ra ở đây nhưng rất hiếm gặp.
 
-### 5.1.3. Môi bé
+### Môi bé
 
 Môi bé là hai nếp niêm mạc nhỏ, dài 5 cm, rộng 0,5 cm, nằm sau môi lớn và ngăn cách bởi rãnh gian môi. Đầu trước tách ra thành nếp nhỏ bọc âm vật gọi là mũ âm vật. Đầu sau dính với bên đối diện thành một nếp khác gọi là hãm môi âm hộ.
 
-### 5.1.4. Tiền đình âm đạo
+### Tiền đình âm đạo
 
 Tiền đình âm đạo lõm, giới hạn hai bên bởi mặt trong môi bé, trước là âm vật, sau là hãm môi âm hộ. Đáy tiền đình có lỗ ngoài niệu đạo, lỗ âm đạo, hành tiền đình và các lỗ tiết của các tuyến tiền đình lớn (*tuyến Bartholin*) và các tuyến tiền đình bé. Bờ dưới niệu đạo là lỗ tiết của tuyến cạnh niệu đạo (*tuyến Skene*). Chúng tiết ra chất nhờn để giữ ẩm âm đạo cùng với tuyến tiền đình, tuyến cạnh niệu đạo ở nữ tương ứng ở nam là tuyến hành niệu đạo (*tuyến Cowper*).
 
-## 5.2. Âm vật
+## Âm vật
 
 Âm vật tương đương với dương vật ở nam nhưng nhỏ hơn nhiều. Âm vật là một tạng cương nằm ngay ở đầu trước khe âm hộ dưới khớp mu. Âm vật được cấu tạo bởi hai vật hang và cũng gồm hai trụ và một quy đầu âm vật. Ở phía dưới, quy đầu dính với môi bé bởi một nếp niêm mạc gọi là hãm âm vật.
 
@@ -2376,7 +2376,7 @@ Thần kinh của gò mu và môi lớn là các nhánh sinh dục của thần 
 
 Ở nữ, tuyến vú (*mammary gland*) được xem là cơ quan sinh dục thứ hai và là nguồn cung cấp dinh dưỡng cho trẻ sơ sinh và trẻ bú mẹ. Hình dạng và kích thước của vú phụ thuộc vào di truyền, chủng tộc, chế độ dinh dưỡng, tuổi và tình trạng kinh nguyệt. Vú có thể có nhiều hình dạng khác nhau: như hình bán cầu, hình nón, hình quả lê,... Vị trí của vú ở thành ngực trước, từ xương sườn thứ hai đến xương sườn thứ sáu, hai phần ba nằm ở cơ ngực lớn và một phần ba nằm ở cơ răng trước, từ xương ức đến đường nách giữa.
 
-## 6.1. Hình thể ngoài
+## Hình thể ngoài
 
 Ở trung tâm mặt trước có một lồi tròn gọi là nhú vú hay đầu vú, nằm ở khoảng gian sườn IV trên đường trung đòn. Hình dạng và độ nhô ra rất thay đổi từ hình trụ, hình bán cầu đến dạng phẳng và phụ thuộc vào sự phân phối thần kinh, hormone, sự phát triển của cơ thể,.... Đầu của núm vú có nhiều lỗ nhỏ là lỗ tiết của các ống tiết sữa.
 
@@ -2386,7 +2386,7 @@ Da của vú mềm mại được tăng cường bởi các thớ cơ trơn ở 
 
 Mô liên kết dưới da tạo thành các hố mỡ (hay bị áp-xe dưới da).
 
-## 6.2. Cấu tạo
+## Cấu tạo
 
 Mỗi vú có khoảng 15-20 thùy, là mô tuyến được bao quanh bởi mô mỡ, những thùy này được chia ra bởi các vách xơ. Các vách xơ đi từ lớp mô dưới da đến lớp sâu của mạc nông được gọi là dây chằng Cooper. Mỗi thùy có ống dẫn sữa đổ ra núm vú.
 
@@ -2394,7 +2394,7 @@ Các tuyến sữa là loại tuyến chùm tạo thành các tiểu thùy. Nhi�
 
 Giữa vú và mạc ngực lớn là khoang dưới vú, là lớp mô liên kết lỏng lẻo (hay bị áp-xe vú ở đây).
 
-## 6.3. Mạch và thần kinh
+## Mạch và thần kinh
 
 Vú được cấp máu bởi các nhánh của động mạch nách, động mạch ngực trong và các nhánh động mạch gian sườn. Động mạch nách cấp máu theo đường động mạch ngực trên, các nhánh ngực của động mạch cùng vai ngực, động mạch ngực ngoài (thông qua các nhánh chạy quanh và bên ngoài cơ ngực lớn để cấp máu cho phần lớn bên ngoài của vú) và các nhánh dưới vai. Động mạch ngực trong có các nhánh xuyên đến phần trước trong của vú. Nhánh xuyên thứ hai của các động mạch gian sườn từ thứ hai đến thứ tư là nhánh lớn nhất và cấp máu cho vùng phía trên của vú, núm vú, quầng vú và mô cạnh vú.
 
@@ -2462,7 +2462,7 @@ D. Đoạn phễu vòi.
 6. Johannes Sobotta (2015). *Atlas Human Anatomy*, Urban & Fischer Elselvier.
 7. Skandalakis JE, Colborn GL (2004). *Skandalakis' Surgical anatomy: the embryologic and anatomic basis of modern surgery*, $2^{\text{nd}}$ edition, McGraw-Hill, England.
 
-# 28. HỆ SINH DỤC NAM
+# HỆ SINH DỤC NAM
 ThS.BS. Nguyễn Phước Vĩnh
 
 MỤC TIÊU BÀI GIẢNG
@@ -2482,8 +2482,8 @@ Tinh hoàn tạo ra tinh trùng và hormon testosteron cho nam giới. Một h�
 **Hình 28.1.** Cơ quan sinh dục nam
 *(Nguồn: Netter FH. Interactive Atlas of Human Anatomy)*
 
-## 1. BÌU
-### 1.1. Cấu tạo
+## BÌU
+### Cấu tạo
 Biu (*scorum*) có chức năng nâng đỡ tinh hoàn, là một túi có cấu trúc lỏng lẻo chứa tinh hoàn bên trong và treo vào gốc của dương vật. Nhìn bên ngoài, bìu như một túi da nhăn nheo, có một gờ ở giữa, bên trong có một vách chia thành hai túi, mỗi túi chứa một tinh hoàn.
 
 Bìu có bảy lớp, từ ngoài vào trong:
@@ -2546,9 +2546,9 @@ Hình 28.2. Cấu tạo tinh hoàn
 
 (Nguồn: Marieb EB. Human Anatomy and Physiology)
 
-## 2.2. Mạch máu và thần kinh
+## Mạch máu và thần kinh
 
-### 2.2.1. Động mạch
+### Động mạch
 
 Tinh hoàn và mào tinh hoàn được cấp máu từ hai nguồn chính là động mạch tinh hoàn và nhánh động mạch cho túi tinh và ống phóng tinh.
 
@@ -2560,11 +2560,11 @@ Tinh hoàn và mào tinh hoàn được cấp máu từ hai nguồn chính là �
 
 Động mạch này thường là một nhánh của động mạch bàng quang trên (thuộc động mạch chậu trong), từ phía trên niệu quản ra phía sau niệu quản rồi chia thành hai nhánh là động mạch túi tinh và động mạch ống tinh.
 
-### 2.2.2. Tĩnh mạch
+### Tĩnh mạch
 
 Tĩnh mạch tinh hoàn và mào tinh hoàn tập trung hình thành đám rối tĩnh mạch hình dây leo (*pampiniformis plexus*) đi trong thừng tinh. Khi vào ổ bụng, đám rối này tập trung thành tĩnh mạch tinh hoàn. Tĩnh mạch tinh hoàn phải đổ về tĩnh mạch chủ dưới, tĩnh mạch tinh hoàn trái thường đổ về tĩnh mạch thận trái.
 
-### 2.2.3. Thần kinh
+### Thần kinh
 
 Gồm các sợi tách từ đám rối thận, đám rối liên mạc treo và đám rối hạ vị đến chi phối cho tinh hoàn và đường tinh.
 
@@ -2599,13 +2599,13 @@ Gồm các sợi tách từ đám rối thận, đám rối liên mạc treo và
 **Hình 28.4.** Tinh hoàn và mào tinh
 *(Nguồn: Sobotta’s Atlas Anatomy)*
 
-## 3. HỆ THỐNG ỐNG DẪN
+## HỆ THỐNG ỐNG DẪN
 
-### 3.1. Các ống của tinh hoàn và mào tinh hoàn
+### Các ống của tinh hoàn và mào tinh hoàn
 
 Từ các ống sinh tinh xoắn, qua ống sinh tinh thẳng, tinh trùng được đưa vào một mạng lưới các ống của tinh hoàn gọi là lưới tinh (*rete testis*), sau đó, tinh trùng đi vào các ống xuất của mào tinh, rồi đến một ống duy nhất là ống mào tinh.
 
-### 3.2. Ống dẫn tinh
+### Ống dẫn tinh
 
 Ống dẫn tinh (*vas deferens*) tiếp theo ống mào tinh, dài khoảng 30-45 cm, đi lên theo cạnh sau của mào tinh, qua ống bẹn và đi vào hố chậu, ở đó ống dẫn tinh bắt chéo với niệu quản và đi ra mặt sau bàng quang. Đường đi của ống có thể chia làm sáu đoạn: đoạn mào tinh, đoạn thừng tinh, đoạn ống bẹn, đoạn chậu hông, đoạn sau bàng quang và đoạn trong tuyến tiền liệt. Lúc đầu ống hơi xoắn, càng đi ra xa càng thẳng dần ra.
 
@@ -2625,9 +2625,9 @@ Từ các ống sinh tinh xoắn, qua ống sinh tinh thẳng, tinh trùng đư�
 
 Động mạch ống dẫn tinh là nhánh động mạch rốn, cấp máu cho ống dẫn tinh, túi tinh và ống phóng tinh.
 
-## 3.3. Thừng tinh
+## Thừng tinh
 
-### 3.3.1. Cấu tạo
+### Cấu tạo
 
 Thừng tinh (*spermatic cord*) là một ống chứa các thành phần từ bìu qua ống bẹn vào trong ổ bụng, bao gồm các thành phần sau:
 
@@ -2635,7 +2635,7 @@ Thừng tinh (*spermatic cord*) là một ống chứa các thành phần từ b
 - Cơ bù và mạc cơ bù: có nguồn gốc từ cơ chéo bụng trong.
 - Mạc tinh trong: có nguồn gốc từ mạc ngang, là bao xơ trong cùng của thừng tinh.
 
-### 3.3.2. Các thành phần chứa trong thừng tinh
+### Các thành phần chứa trong thừng tinh
 
 - Ống dẫn tinh, động mạch, tĩnh mạch và đám rối thần kinh của ống dẫn tinh.
 - Động mạch cơ bù.
@@ -2652,11 +2652,11 @@ Thừng tinh (*spermatic cord*) là một ống chứa các thành phần từ b
 **Hình 28.6.** Tinh hoàn và thừng tinh
 (Nguồn: Marieb EM. Human Anatomy and Physiology)
 
-## 4. CÁC TUYẾN SINH SẢN PHỤ THUỘC
+## CÁC TUYẾN SINH SẢN PHỤ THUỘC
 
 Ống mào tinh và các ống khác chứa tinh trùng, các tuyến sinh sản tiết ra tinh dịch đổ vào hệ thống ống dẫn.
 
-### 4.1. Túi tinh
+### Túi tinh
 
 Túi tinh *(seminal sevicle)* là hai túi tách ra ở phần cuối của ống tinh để dự trữ tinh dịch, túi có hình quả lê, dài 5 - 6 cm, rộng 1,5 cm, dày 0,5 cm. Mặt ngoài xù xì và nằm dọc theo bờ ngoài của ống tinh. Giữa hai túi tinh ở mặt sau bàng quang tạo thành một tam giác gian túi tinh, ở trong có tam giác gian ống tinh. Hai túi tinh và hai ống tinh liên quan ở phía trước với bàng quang và ở phía sau với trực tràng.
 
@@ -2686,13 +2686,13 @@ Chất tiết của tuyến tiền liệt đổ vào niệu đạo tiền liệt
 **Hình 28.8.** Dương vật
 *(Nguồn: Johanes Sobotta Atlas Human Anatomy)*
 
-## 4.3. Tuyến hành niệu đạo
+## Tuyến hành niệu đạo
 
 Tuyến hành niệu đạo *(periurethral gland)* còn gọi là tuyến Cowper, là hai tuyến nhỏ như hạt bắp nằm ở phía trong cơ ngang sâu, ở phía sau niệu đạo và cơ thắt vân niệu đạo.
 
 Mỗi tuyến có một ống tiết dịch, ống này chạy chếch ra trước và vào trong xuyên qua hành xốp để đổ vào mặt dưới của niệu đạo.
 
-## 5. DƯƠNG VẬT
+## DƯƠNG VẬT
 
 Dương vật là cơ quan giao hợp, trong có niệu đạo là đường dẫn tiểu và cũng là đường ra của tinh dịch.
 
@@ -2704,7 +2704,7 @@ Thân dương vật là phần di động, có hình trụ hơi dẹt. Khi dươ
 
 Quy đầu tiếp theo thân dương vật, được bọc nhiều hoặc ít trong một nếp nửa da nửa niêm mạc gọi là bao quy đầu. Ở mặt dưới, da quy đầu dày lên thành hãm bao quy đầu. Ở phía sau, phần tiếp giáp với thân có một gờ lồi lên chạy vòng quanh gọi là vành quy đầu. Vành quy đầu chạy chéo theo hướng chếch xuống dưới và ra trước nên mặt trên quy đầu dài hơn mặt dưới. Giữa vành quy đầu và thân dương vật gọi là cổ quy đầu. Ở đỉnh quy đầu có lỗ niệu đạo ngoài, còn gọi là lỗ sáo.
 
-## 5.1. Các lớp bọc dương vật
+## Các lớp bọc dương vật
 
 Các lớp bọc dương vật từ ngoài vào trong là:
 
@@ -2716,7 +2716,7 @@ Mạc sâu: còn có tên là mạc Buck, là lớp mô liên kết chắc, bọ
 
 Lớp cân dương vật bọc quanh vật hang và vật xốp. Lớp cân giữa hai vật hang và vật xốp gọi là vách dương vật (penis septum).
 
-## 5.2. Tạng cương
+## Tạng cương
 
 Tạng cương dương vật gồm hai vật hang và một vật xốp. Trên thiết đồ cắt ngang ta thấy vật hang và vật xốp có nhiều lỗ như tổ ong để chứa máu tràn vào khi cương.
 
@@ -2728,11 +2728,11 @@ Gốc dương vật là vị trí cố định, gồm hành của dương vật,
 
 Dương vật được cố định bởi hai dây chằng liên tục với các mạc của dương vật, dây chằng dạng đáy từ đường trắng giữa, dây chằng treo dương vật từ khớp mu.
 
-## 5.3. Mạch máu và thần kinh dương vật
+## Mạch máu và thần kinh dương vật
 
-### 5.3.1. Mạch máu
+### Mạch máu
 
-#### 5.3.1.1. Động mạch
+#### Động mạch
 
 Dương vật được cấp máu bởi động mạch sâu dương vật (profunda penis artery) và động mạch mu dương vật (dorsalis penis artery).
 
@@ -2740,7 +2740,7 @@ Dương vật được cấp máu bởi động mạch sâu dương vật (profu
 
 Động mạch mu dương vật cũng là một nhánh tận của động mạch thẹn trong, chạy ở mu dương vật và ở dưới lớp mạc dương vật sâu, giữa trụ dương vật và khớp mu, phân nhánh vào dây chằng treo dương vật để chạy dọc theo mặt lưng đến quy đầu dương vật.
 
-#### 5.3.1.2. Tĩnh mạch
+#### Tĩnh mạch
 
 Máu từ vật hang theo tĩnh mạch mu dương vật sâu (deep dorsal vein of penis) đổ vào đám rối tĩnh mạch tiền liệt trong vùng chậu.
 
@@ -2766,7 +2766,7 @@ Máu từ da dương vật theo tĩnh mạch mu dương vật nông (superficial
 Hình 28.10. Mạch máu dương vật
 (Nguồn. Skandalakis' Surgical anatomy)
 
-## 5.3.2. Thần kinh
+## Thần kinh
 
 Thần kinh cho dương vật xuất phát từ đoạn tủy S2-S4 qua thần kinh tạng chậu và thần kinh thẹn. Dương vật, đặc biệt là quy đầu, có rất nhiều đầu tận của các sợi thần kinh cảm giác. Thần kinh thẹn cho nhánh thần kinh mu dương vật (dorsalis penis nerve), chi phối cảm giác và giao cảm cho da và quy đầu dương vật. Các nhánh của thần kinh chậu bẹn (ilio-inguinal nerve) chi phối cảm giác da vùng rễ dương vật. Ngoài ra, có một số nhánh nhỏ từ thần kinh đáy chậu chi phối da mặt dưới dương vật. Các thần kinh thể hang (cavernous nerve), còn gọi là thần kinh sâu dương vật, từ đám rối chậu, chứa các sợi đối giao cảm chi phối cho tạng cương.
 
@@ -2815,7 +2815,7 @@ D. Ống phóng tinh.
 # MODULE
 CƠ XƯƠNG KHỚP
 
-# 29. XƯƠNG ĐẦU MẶT
+# XƯƠNG ĐẦU MẶT
 
 ThS.BS. Võ Thành Nghĩa
 
@@ -2888,7 +2888,7 @@ Mặt trên sàn sọ hay mặt trong sàn sọ chia thành ba vùng: hố sọ 
 
 # KHỐI XƯƠNG SỌ
 
-## 1. XƯƠNG TRÁN
+## XƯƠNG TRÁN
 
 Xương trán *(frontal bone)* nằm phía trước hộp sọ, tạo thành trần ổ mắt và thành trán. Xương có ba phần: phần trai trán *(squamous part)*, phần mũi *(nasal part)* và phần ổ mắt *(orbital part)*.
 
@@ -2907,11 +2907,11 @@ Xương trán *(frontal bone)* nằm phía trước hộp sọ, tạo thành tr�
 **Hình 29.3. Tổng quan về xương đầu mặt, nhìn bên**
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 1.1. Phần trai trán
+## Phần trai trán
 
 Phần trai trán chiếm phần lớn của xương trán, có hình dạng giống một chiếc vảy, nên còn được gọi là phần vảy của xương trán. Phần này có hai mặt là mặt trong và mặt ngoài.
 
-### 1.1.1. Mặt ngoài
+### Mặt ngoài
 
 Mặt ngoài có là ụ trán (*frontal tuber*), cung mày (*superciliary arch*) và bờ trên ổ mắt (*supraorbital margin*). Cung mày ở nam nhô ra nhiều hơn ở nữ. Ở chỗ nối 1/3 trong và 2/3 ngoài của bờ trên ổ mắt có lỗ trên ổ mắt (*supraorbital foramen*), có động mạch trên ổ mắt và nhánh ngoài thần kinh trên ổ mắt đi qua. Trường hợp lỗ trên ổ mắt khuyết bờ dưới gọi là khuyết trên ổ mắt (*supraorbital notch*). Phía trong của lỗ trên ổ mắt có một khuyết nhỏ, gọi là khuyết trán (*frontal notch*).
 
@@ -2919,7 +2919,7 @@ Phía bên của mặt ngoài xương trán là mặt thái dương (*temporal s
 
 Phía dưới, ngay dưới đường giữa là diện trên gốc mũi (*glabella*).
 
-### 1.1.2. Mặt trong
+### Mặt trong
 
 Mặt trong xương trán lõm, có rãnh xoang dọc trên, đi từ giữa bờ đỉnh và tận cùng phía dưới bởi lỗ tịt (*foramen caecum*). Lỗ tịt nằm giữa mào trán (*frontal crest*) và mào gà xương sàng. Mào trán là chỗ dính của phần trước liềm đại não. Mặt trong còn có những rãnh của động mạch màng não giữa đi qua.
 
@@ -2935,19 +2935,19 @@ Mặt trong xương trán lõm, có rãnh xoang dọc trên, đi từ giữa b�
 
 **Hình 29.4.** Tổng quan về xương đầu mặt, nhìn bên *(Nguồn: Sobotta’s Atlas of Human Anatomy)*
 
-## 1.2. Phần mũi
+## Phần mũi
 
 Phần mũi nhỏ, nằm giữa bờ trên ổ mắt ở hai bên. Phần này có khuyết mũi (*nasal notch*) để khớp với các xương mũi, mỏm trán của xương hàm trên và các xương lệ. Giữa khuyết mũi có một mảnh xương hướng ra trước và xuống dưới, nằm giữa mũi ở phía trước và mảnh thẳng đứng của xương sàng ở phía sau, gọi là gai mũi (*nasal spine*). Ở hai bên gai mũi là mặt có rãnh tạo thành trần ổ mũi.
 
-## 1.3. Phần ổ mắt
+## Phần ổ mắt
 
 Hầu hết các phần của xương trán là xương dày, gồm hai bè xương đặc và ở giữa là xương xốp. Ngược lại, phần ổ mắt của xương trán là mảnh xương mỏng, nằm ngang, tham gia tạo thành trần ổ mắt, ở giữa có khuyết sàng (*ethmoidal notch*). Phần ổ mắt có hai mặt là mặt ổ mắt và mặt não.
 
-### 1.3.1. Mặt ổ mắt
+### Mặt ổ mắt
 
 Mặt ổ mắt nhẵn, lõm, có một hố ở phía trước ngoài gọi là hố tuyến lệ (*lacrimal fossa*). Phía trước trong có hõm ròng rọc (*trochlear fovea*) là chỗ bám của cơ chéo trên. Phía trong, gần với khuyết sàng có rãnh sàng trước (*anterior ethmoidal groove*) và rãnh sàng sau (*posterior ethmoidal groove*). Hai rãnh này hợp với xương sàng tạo thành ống sàng trước (*anterior ethmoidal canal*) và ống sàng sau (*posterior ethmoidal canal*). Các ống này có động mạch và thần kinh tương ứng đi qua.
 
-### 1.3.2. Mặt não
+### Mặt não
 
 Mặt não của phần ổ mắt trơn láng, có các dấu ấn của thùy trán và các rãnh của động mạch màng não.
 
@@ -2966,13 +2966,13 @@ Mặt não của phần ổ mắt trơn láng, có các dấu ấn của thùy t
 
 Xương sàng (*ethmoid bone*) là khối xương nằm ở sàn sọ trước, góp phần tạo thành vách mũi, thành trong ổ mắt, thành ngoài và trần của ổ mũi. Xương gồm ba phần: mảnh sàng, mảnh thẳng đứng và mê đạo sàng.
 
-## 2.1. Mảnh sàng
+## Mảnh sàng
 
 Mảnh sàng (*cribriform plate*) là mảnh xương nằm ngang, khớp với khuyết sàng của xương trán và tạo thành phần lớn trần ổ mũi. Giữa mảnh sàng có một cấu trúc xương dày, trơn láng, hình tam giác được gọi là mào gà (*crista galli*). Mào gà là nơi bám của liềm đại não. Lỗ tịt ngăn cách giữa mào gà và mào trán.
 
 Hai bên mào gà là mảnh sàng, có nhiều lỗ sàng để thần kinh khứu giác đi qua.
 
-## 2.2. Mảnh thẳng đứng
+## Mảnh thẳng đứng
 
 Mảnh thẳng đứng (*perpendicular plate*) là mảng xương mỏng, nằm giữa và vuông góc với mảnh sàng, tạo thành phần trên của vách mũi.
 
@@ -2986,7 +2986,7 @@ Bờ dưới của mảnh sàng bám vào sụn vách mũi, phía trên liên t�
 
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 2.3. Mê đạo sàng
+## Mê đạo sàng
 
 Mê đạo sàng *(ethmoidal labyrinths)* là hai khối xương treo ở phía dưới mảnh sàng, chứa nhiều hốc nhỏ gọi là xoang sàng. Về giải phẫu, các xoang sàng được chia thành ba nhóm: trước, giữa và sau.
 
@@ -3045,15 +3045,15 @@ Mặt trong lõm, liên quan đến những cấu trúc nội sọ nên có các
 **Hình 29.8.** Thiết đồ cắt đứng dọc qua hộp sọ
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-### 3.3. Các bờ
+### Các bờ
 
 Bờ dọc giữa (*sagittal border*) dày nhất, khớp với xương đỉnh bên đối diện để tạo thành khớp dọc giữa. Bờ trai (*squamosal border*), còn gọi là bờ dưới, tiếp khớp với phần trai của xương thái dương. Bờ trán (*frontal border*) ở trước và khớp với xương trán bằng khớp vành. Bờ chẩm (*occipital border*) ở sau, khớp với xương chẩm, tham gia tạo thành khớp lăm-đa (*lambdoid suture*).
 
-### 3.4. Các góc
+### Các góc
 
 Góc trán (*frontal angle*) là góc vuông nằm ở trước và trên của xương đỉnh nên còn được gọi là góc trên trước. Góc bướm (*sphenoidal angle*) là góc nhọn nằm trước dưới của xương đỉnh, giữa xương trán và cánh lớn xương bướm, còn được gọi là góc trước dưới. Góc chẩm (*occipital angle*) là góc tù ở sau trên của xương đỉnh. Góc chũm (*mastoid angle*) là góc tù ở sau dưới của xương đỉnh, khớp với xương chẩm và phần chũm của xương thái dương.
 
-## 4. XƯƠNG THÁI DƯƠNG
+## XƯƠNG THÁI DƯƠNG
 
 Xương thái dương (*temporal bone*) có ba phần là: phần trai (*squamous*), phần đá chũm (*petromastoid*) và phần nhĩ (*tympanic parts*).
 
@@ -3066,27 +3066,27 @@ Xương thái dương (*temporal bone*) có ba phần là: phần trai (*squamou
 **Hình 29.9.** Cấu tạo cơ bản của xương thái dương ở trẻ sơ sinh
 *(Nguồn: Sobotta’s Atlas of Human Anatomy)*
 
-### 4.1. Phần trai
+### Phần trai
 
 Phần trai của xương thái dương còn gọi là phần vảy vì hình dạng phần này giống chiếc vảy. Đây là phần xương nằm phía trước trên, tham gia tạo nên thành bên của hộp sọ, tiếp khớp với xương đỉnh ở trên, xương bướm ở trước và với xương chẩm ở phía sau.
 
 Phần trai có hai mặt là *mặt thái dương* và *mặt não*; hai bờ: *bờ đỉnh* và *bờ bướm*.
 
-### 4.1.1. Mặt thái dương
+### Mặt thái dương
 
 Mặt thái dương nhẵn, hơi lồi, tham gia tạo thành hố thái dương (*temporal fossa*), là nơi cơ thái dương bám. Phía trên ống tai ngoài, có một rãnh thẳng đứng, đó là rãnh động mạch thái dương nông.
 
 Giữa phần đá và phần trai của xương thái dương là mỏm gò má, hố hàm và củ khớp. Phía sau củ khớp là mặt khớp để tiếp khớp với xương hàm dưới tạo thành khớp thái dương hàm dưới.
 
-### 4.1.2. Mặt não
+### Mặt não
 
 Mặt não của phần trai lõm, có các dấu ấn của thùy thái dương và các rãnh động mạch màng não giữa.
 
-### 4.1.3. Bờ đỉnh
+### Bờ đỉnh
 
 Bờ đỉnh của xương thái dương mỏng, nằm ở trên, tiếp khớp với xương đỉnh.
 
-### 4.1.4. Bờ bướm
+### Bờ bướm
 
 Bờ bướm của xương thái dương dày, khớp với cánh lớn của xương bướm. Phía sau phần trai có khuyết đỉnh để nối với phần đá xương thái dương.
 
@@ -3137,17 +3137,17 @@ Lỗ trâm chũm
 **Hình 29.12.** Mặt dưới xương thái dương
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 4.2. Phần đá chũm
+## Phần đá chũm
 
 Phần đá chũm chia thành hai phần nhỏ là phần chũm (*mastoid part*) và phần đá (*petrous part*).
 
-### 4.2.1. Phần chũm
+### Phần chũm
 
 Phần chũm là phần phía sau của xương thái dương, có mặt ngoài ghồ ghề, là nơi bám của bụng chẩm cơ chẩm trán. Vùng này có lỗ chũm (*mastoid foramen*), là nơi đi qua của các tĩnh mạch nối với xoang tĩnh mạch xích-ma.
 
 Mỏm chũm (*mastoid process*) có dạng hình nón, nhô ra ở mặt dưới. Phía trong mỏm chũm là khuyết chũm là nơi bám của cơ hai thân và có rãnh động mạch chẩm để động mạch chẩm đi qua. Mặt trong của phần chũm có rãnh xoang tĩnh mạch xích-ma (*sigmoid sulcus*).
 
-### 4.2.2. Phần đá
+### Phần đá
 
 Phần đá có dạng hình tháp hay hình chêm, nằm ở sàn sọ, giữa xương bướm và xương chẩm. Phần đá có một đỉnh, một đáy, ba mặt (mặt trước, sau và dưới) và hai bờ (bờ trên và bờ trước).
 
@@ -3164,7 +3164,7 @@ Mặt sau phần đá có lỗ ống tai trong thông với ống tai trong. L�
 
 Mặt dưới phần đá có mỏm trâm (*styloid process*). Sau mỏm trâm là lỗ trâm chũm (*stylomastoid foramen*), có thần kinh mặt đi ra. Ngoài ra, ở phần đá còn có hố tĩnh mạch cảnh (*jugular fossa*) và ống động mạch cảnh (*carotid canal*).
 
-## 4.3. Phần nhĩ
+## Phần nhĩ
 
 Phần nhĩ là mảnh xương hình tứ giác, nằm dưới phần trai và trước mỏm chũm.
 
@@ -3178,32 +3178,32 @@ Phần nhĩ có hai mặt và bốn bờ:
 - Bờ dưới kéo dài thành bao mỏm trâm (sheath of styloid process)
 - Bờ trong: ngắn, nằm ngang phía dưới và phía ngoài lỗ ống tai ngoài.
 
-# 5. XƯƠNG BƯỚM
+# XƯƠNG BƯỚM
 Xương bướm (sphenoid bone) có hình dạng giống con bướm, nằm ở sàn sọ, gồm có thân bướm, cánh bướm và mỏm chân bướm.
 
-## 5.1. Thân xương bướm
+## Thân xương bướm
 Thân xương bướm có hình hộp có sáu mặt. Bên trong có hai khoang khí gọi là xoang bướm (sphenoidal sinus), giữa hai xoang bướm ngăn cách nhau bởi một vách xương.
 
-### 5.1.1. Mặt trên
+### Mặt trên
 Mặt trên còn gọi là mặt não. Mặt này có ba phần:
 Phía trước có mào bướm (sphenoidal crest) khớp với mào gà xương sàng và mảnh sàng.
 Phía sau là rãnh giao thoa thị giác (sulcus chiasmaticus). Hai bên rãnh giao thoa thị giác là ống thần kinh thị giác (optic canal) để động mạch mắt và thần kinh thị giác đi qua.
 Ở giữa là hố tuyến yên (hypophysial fossa). Sau hố tuyến yên là yên bướm (sella turcica). Ở bốn góc có bốn mỏm: hai mỏm yên bướm giữa (middle clinoid process) và hai mỏm yên bướm sau (posterior clinoid process).
 
-### 5.1.2. Mặt dưới
+### Mặt dưới
 Mặt dưới của thân xương bướm là trần ổ mũi, có mỏ xương bướm (sphenoidal rostrum)
 
-### 5.1.3. Mặt trước
+### Mặt trước
 Mặt trước của xương bướm có mào bướm (sphenoidal crest) tiếp khớp với mảnh thẳng đứng xương sàng, tham gia tạo thành vách mũi. Hai bên mào bướm là lỗ xoang bướm.
 
-### 5.1.4. Mặt sau
+### Mặt sau
 Mặt sau của thân xương bướm tiếp khớp với xương chẩm, tham gia tạo thành sàn sọ.
 
-### 5.1.5. Mặt bên
+### Mặt bên
 
 Mặt bên của thân xương bướm tiếp khớp với cánh nhỏ xương bướm ở phía trước và cánh lớn của xương bướm ở phía sau. Giữa cánh lớn và cánh nhỏ là khe ổ mắt trên (*superior orbital fissure*). Mặt bên thân xương bướm còn có một rãnh cong có dạng hình chữ S, gọi là rãnh động mạch cảnh (*carotid sulcus*), có động mạch cảnh trong đi qua.
 
-### 5.2. Cánh lớn xương bướm
+### Cánh lớn xương bướm
 
 Cánh lớn xương bướm (*greater wings of the sphenoid*) bắt đầu từ mặt bên của thân xương bướm, cong hướng lên trên và ra ngoài, tham gia tạo thành phần trước của hố sọ giữa.
 
@@ -3213,11 +3213,11 @@ Mặt ngoài cánh lớn xương bướm lồi, chia thành hai phần nhỏ là
 
 Mặt ổ mắt (*orbital surface*) hình tứ giác, quay ra trước và vào trong, tham gia tạo nên phần sau của thành ngoài ổ mắt.
 
-### 5.3. Cánh nhỏ xương bướm
+### Cánh nhỏ xương bướm
 
 Cánh nhỏ xương bướm (*lesser wing*) hình tam giác, hướng ra ngoài, liên quan với thùy trán, tham gia tạo nên phần sau của trần ổ mắt và bờ trên của khe ổ mắt trên. Phía trong của cánh nhỏ là mỏm yên bướm trước (*anterior clinoid process*). Cánh nhỏ xương bướm hợp với thân xương bướm tạo thành ống thần kinh thị giác (*optic canal*)
 
-### 5.4. Mỏm chân bướm
+### Mỏm chân bướm
 
 Các mỏm chân bướm (*pterygoid processes*) là các mảnh xương hình chữ nhật, xuất phát từ chỗ nối của cánh lớn xương bướm với thân xương bướm, gồm có mảnh ngoài (*lateral plate*) và mảnh trong (*medial plate*), giới hạn ở giữa là hố chân bướm khẩu cái (*pterygopalatine fossa*). Hố chân bướm có lỗ ống chân bướm (*pterygoid canal*).
 
@@ -3274,7 +3274,7 @@ Mặt trong sọ của xương chẩm liên quan đến các cấu trúc nằm t
 
 Khối xương mặt gồm hai xương hàm trên, hai xương khẩu cái, hai xương gò má, hai xương xoăn mũi dưới, hai xương lệ, hai xương mũi, xương lá mía, xương hàm dưới và xương móng.
 
-## 1. XƯƠNG HÀM TRÊN
+## XƯƠNG HÀM TRÊN
 
 Xương hàm trên (*maxilla*) là xương lớn của khối xương mặt, tham gia tạo thành ổ mắt, ổ mũi, vòm miệng, hố dưới thái dương và hố chân bướm khẩu cái.
 
@@ -3292,7 +3292,7 @@ Xương gồm một thân và bốn mỏm.
 **Hình 29.16. Xương hàm trên**
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-### 1.1. Thân xương hàm trên
+### Thân xương hàm trên
 
 Thân xương hàm trên có hình tháp bốn mặt. Trong thân xương hàm trên có xoang hàm trên (*maxillary sinus*).
 
@@ -3304,19 +3304,19 @@ Mặt ổ mắt (*orbital surface*) trơn láng, hình tam giác, tham gia tạo
 
 Mặt mũi (*nasal surface*) có rãnh lệ (*lacrimal groove*), đi từ mắt xuống mũi. Phía trước và gần ngang với giữa rãnh lệ có mào xoăn. Phía sau rãnh lệ có lỗ đổ của xoang hàm trên. Mặt này có một diện xương ghồ ghề tiếp khớp với xương khẩu cái, ở giữa có một rãnh chạy từ trên xuống gọi là rãnh khẩu cái lớn.
 
-### 1.2. Mỏm gò má
+### Mỏm gò má
 
 Mỏm gò má (*zygomatic process*) hình tháp, ngăn cách mặt trước, mặt dưới thái dương và mặt ổ mắt. Mỏm gò má tiếp khớp với xương gò má.
 
-### 1.3. Mỏm trán
+### Mỏm trán
 
 Mỏm trán (*frontal process*) chạy hướng ra sau, lên trên, giữa xương mũi và xương lệ. Mặt ngoài mỏm trán có mào lệ trước (*anterior lacrimal crest*), phía trên có khuyết lệ. Ở mặt trong có mỏm sàng (*ethmoidal crest*).
 
-### 1.4. Mỏm huyệt răng
+### Mỏm huyệt răng
 
 Mỏm huyệt răng (*alveolar process*) dày, hình vòng cung, bè rộng ở phía sau. Mỏm này có những huyệt răng xếp thành cung huyệt răng (*alveolar arch*). Phía trước của mỏm huyệt răng có lỗ ống răng cửa (*incisive canal*).
 
-### 1.5. Mỏm khẩu cái
+### Mỏm khẩu cái
 
 Mỏm khẩu cái (*palatine process*) của xương hàm trên tiếp khớp với mỏm khẩu cái của xương bên đối diện để tạo thành vòm miệng. Phía trước mỏm khẩu cái có ống răng cửa, thông với lỗ ống răng cửa ở mỏm huyệt răng, cho thần kinh khẩu cái trước và thần kinh bướm khẩu cái đi qua.
 
@@ -3325,11 +3325,11 @@ Mỏm khẩu cái (*palatine process*) của xương hàm trên tiếp khớp v�
 Hình 29.17. Xương hàm trên và xương khẩu cái
 (Nguồn: Sobotta's Atlas Human Anatomy)
 
-## 2. XƯƠNG KHẨU CÁI
+## XƯƠNG KHẨU CÁI
 
 Xương khẩu cái (*palatine bone*) gồm hai xương hình chữ L, nằm ở phía sau ổ mũi, giữa xương hàm trên và mỏm chân bướm của xương bướm. Xương khẩu cái tham gia tạo thành trần và thành ngoài ổ mũi, sàn ổ mắt, trần ổ miệng, hố chân bướm khẩu cái và khe ổ mắt.
 
-## 2.1. Mảnh thẳng
+## Mảnh thẳng
 
 Mảng thẳng là mảnh xương mỏng, có hai mặt là mặt mũi và mặt hàm.
 
@@ -3337,7 +3337,7 @@ Mặt mũi tạo nên phần sau của thành ngoài ổ mũi. Mặt này có ha
 
 Mặt hàm tham gia tạo nên thành trong của hố chân bướm khẩu cái. Mặt này có rãnh khẩu cái lớn, hợp với rãnh khẩu cái lớn của xương hàm tạo thành ống khẩu cái lớn (*greater palatine canal*).
 
-## 2.2. Mảnh ngang
+## Mảnh ngang
 
 Mảnh ngang là mảnh xương hình tứ giác, gồm hai mặt:
 
@@ -3349,27 +3349,27 @@ Mảnh ngang là mảnh xương hình tứ giác, gồm hai mặt:
 **Hình 29.18. Khẩu cái cứng**
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 3. XƯƠNG GÒ MÁ
+## XƯƠNG GÒ MÁ
 
 Xương gò má (*zygomatic bone*) là hai xương nằm trước mặt, tạo nên phần nhô lên của gò má, sàn ổ mắt, thành ngoài ổ mắt, thành của hố thái dương, thành hố dưới thái dương và cung gò má. Xương gồm ba mặt và hai mỏm.
 
-### 3.1. Mặt ngoài
+### Mặt ngoài
 
 Mặt ngoài của xương gò má lồi, có một vài cơ bám da mặt bám vào. Ngay gần bờ ổ mắt có lỗ gò má thái dương (*zygomaticofacial foramen*) có bó mạch thần kinh gò má thái dương đi qua.
 
-### 3.2. Mặt thái dương
+### Mặt thái dương
 
 Mặt thái dương liên quan đến hố thái dương.
 
-### 3.3. Mặt ổ mắt
+### Mặt ổ mắt
 
 Mặt ổ mắt của xương gò má là thành ngoài của ổ mắt.
 
-### 3.4. Mỏm thái dương tiếp khớp với xương thái dương.
+### Mỏm thái dương tiếp khớp với xương thái dương.
 
-### 3.5. Mỏm trán dày, tiếp khớp với xương trán ở trên và cánh lớn xương bướm ở phía sau.
+### Mỏm trán dày, tiếp khớp với xương trán ở trên và cánh lớn xương bướm ở phía sau.
 
-## 4. XƯƠNG XOĂN MŨI DƯỚI
+## XƯƠNG XOĂN MŨI DƯỚI
 
 Xương xoăn mũi dưới (*inferior nasal conchae*) là mảnh xương đính vào thành ngoài của ổ mũi. Xương có hai mặt: mặt ngoài và mặt trong; hai đầu: đầu trước và đầu sau.
 
@@ -3379,7 +3379,7 @@ Bờ trên chia thành ba phần. Phần phía trước khớp với mào xoăn 
 
 Ở phía sau, xương xoăn mũi dưới có mỏm sàng (ethmoidal process) đi hướng lên trên để khớp với mỏm móc của xương sàng.
 
-## 5. XƯƠNG LỆ
+## XƯƠNG LỆ
 
 Xương lệ (lacrimal bone) là xương nhỏ nhất và dễ vỡ nhất của khối xương sọ mặt. Xương nằm phía trước của thành trong ổ mắt.
 
@@ -3391,7 +3391,7 @@ Mặt trong hợp với xoang sàng trước tạo thành một phần vách ph�
 
 Bờ trên xương lệ khớp với xương trán. Bờ dưới tạo nên thành trước rãnh lệ mũi. Bờ sau khớp với mảnh ổ mắt xương sàng. Bờ trước khớp với mỏm trán xương hàm trên.
 
-## 6. XƯƠNG MŨI
+## XƯƠNG MŨI
 
 Xương mũi (nasal bone) là hai xương nhỏ, nằm hai bên của mỏm trán xương hàm trên, khớp với nhau, tạo thành sống mũi (nasal bridge). Mỗi xương mũi có hai mặt: mặt ngoài và mặt trong; bốn bờ: bờ trên, bờ dưới, bờ ngoài và bờ trong.
 
@@ -3435,23 +3435,23 @@ Giữa mặt ngoài là lồi cằm (*mental protuberance*). Phía dưới là c
 **Hình 29.20. Mặt trong xương hàm dưới**
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 8.1.2. Mặt trong
+## Mặt trong
 
 Ở giữa mặt trong có bốn mấu con gọi là gai cằm *(mental spine)*. Đôi khi, các gai này hợp với nhau thành một lồi củ hoặc có thể không xuất hiện. Hai bên của mặt trong có đường hàm móng *(mylohyoid line)*. Trên đường hàm móng có hõm dưới lưỡi *(sublingual fossa)*.
 
 Ở dưới đường hàm móng, gần răng hàm thứ hai có hõm dưới hàm *(submandibular fossa)*.
 
-## 8.1.3. Các bờ
+## Các bờ
 
 Bờ trên có nhiều huyệt răng, xếp với nhau tạo thành cung huyệt răng.
 
 Bờ dưới có hố cơ hai thân *(diagastric fossa)*, chỗ ngành hàm tiếp nối với thân xương hàm dưới có một rãnh nhỏ để động mạch mặt đi qua.
 
-## 8.2. Ngành hàm
+## Ngành hàm
 
 Ngành hàm hình tứ giác, có hai mặt, bốn bờ và hai mỏm.
 
-## 8.2.1. Các mặt
+## Các mặt
 
 Mặt ngoài có nhiều gờ để cơ cắn bám vào.
 
@@ -3495,11 +3495,11 @@ Mặt khớp gồm hố hàm và củ khớp ở xương thái dương, lồi c�
 **Hình 29.22.** Khớp thái dương hàm dưới
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 10.2. Bao khớp
+## Bao khớp
 
 Phần dưới của khớp thái dương hàm được bao bọc bởi các sợi nối giữa lồi cầu xương hàm dưới và đĩa khớp. Phần trên được bao bởi các sợi nối giữa đĩa khớp và xương thái dương. Như vậy, có thể xem khớp thái dương hàm gồm hai khớp: khớp thái dương – đĩa khớp và khớp đĩa khớp – hàm dưới. Bao khớp giúp ổn định đĩa khớp, nhưng vẫn giúp cho đĩa khớp xoay xung quanh lồi cầu xương hàm dưới.
 
-## 10.3. Các dây chằng
+## Các dây chằng
 
 Các dây chằng của khớp thái dương hàm dưới bao gồm: dây chằng thái dương – hàm dưới, dây chằng bướm – hàm dưới và dây chằng trâm – hàm dưới.
 
@@ -3550,7 +3550,7 @@ TÀI LIỆU THAM KHẢO
 
 3. Putz R., Pabst R. (2008), Sobotta's Atlas of human anatomy, Elservier, München.
 
-# 30. CỘT SỐNG
+# CỘT SỐNG
 
 ThS.BS. Võ Thành Nghĩa
 
@@ -3602,7 +3602,7 @@ Thân đốt sống hình trụ, có hai mặt là mặt trên và mặt dưới
 **Hình 30.3.** Cấu tạo chung của một đốt sống – nhìn bên
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 1.2. Cung đốt sống
+## Cung đốt sống
 
 Cung đốt sống nằm phía sau thân đốt sống, có cấu tạo gồm hai cuống cung (*pedicle*) nối với thân và hai mảnh cung (*laminae*) liên tiếp với cuống cung. Cung đốt sống hợp với thân đốt sống tạo thành lỗ đốt sống.
 
@@ -3610,13 +3610,13 @@ Mỗi cuống cung đốt sống có bờ trên và bờ dưới đều lõm g�
 
 Trên lâm sàng, cuống cung đốt sống gọi là chân cung, mảnh cung đốt sống gọi là bản sống, lỗ gian đốt sống gọi là lỗ liên hợp.
 
-## 1.3. Các mỏm
+## Các mỏm
 
 Các mỏm dính liền với thân đốt sống.
 
-### 1.3.1. Mỏm gai (*spinal process*): từ giữa mặt sau của cung đốt sống, chạy ra sau và hướng xuống dưới.
+### Mỏm gai (*spinal process*): từ giữa mặt sau của cung đốt sống, chạy ra sau và hướng xuống dưới.
 
-### 1.3.2. Mỏm ngang (*spinal process*): từ chỗ nối giữa cuống cung đốt sống và mảnh cung đốt sống đi ngang ra phía ngoài.
+### Mỏm ngang (*spinal process*): từ chỗ nối giữa cuống cung đốt sống và mảnh cung đốt sống đi ngang ra phía ngoài.
 
 [Hình: Đốt sống đoạn ngực và thắt lưng]
 - Mỏm khớp trên
@@ -3731,7 +3731,7 @@ Ngoài ra, đốt sống cổ I, đốt sống cổ II, đốt sống cổ VII c
 
 Đốt sống cổ II còn gọi là đốt sống trục *(axis)*. Thân đốt sống cổ II có một mỏm nhô lên gọi là răng *(dens)*. Phía trước răng có diện khớp trước để khớp với hố răng của đốt sống đội. Phía sau răng có diện khớp sau để khớp với dây chằng ngang của đốt sống đội.
 
-## 4.3. Đặc điểm của đốt sống cổ VII
+## Đặc điểm của đốt sống cổ VII
 
 Đốt sống cổ VII còn gọi là đốt sống lồi (*vertebra prominens*) do có mỏm gai dài, không chẻ đôi, có thể sờ được ngay dưới da. Lỗ ngang rất nhỏ hoặc không có. Do nằm ở vùng ranh giới nên đốt sống cổ VII có những đặc điểm chuyển tiếp giữa cột sống cổ và cột sống ngực.
 
@@ -3769,7 +3769,7 @@ A: Nhìn từ trên; B: nhìn từ dưới
 A: Nhìn từ trước; B: nhìn từ sau
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 5. ĐẶC ĐIỂM ĐỐT SỐNG ĐOẠN NGỰC
+## ĐẶC ĐIỂM ĐỐT SỐNG ĐOẠN NGỰC
 
 Đoạn ngực gồm 12 đốt sống, khớp với xương sườn để tham gia tạo thành lồng ngực. Do đó, ở mặt bên mỗi thân đốt sống có 2 hố khớp để khớp với đầu xương sườn là hố sườn trên *(superior costal facet)* và hố sườn dưới *(inferior costal facet)*. Ngoài ra, mỏm ngang của các đốt sống ngực; ngoại trừ hai hay ba đốt sống ngực cuối cùng, có hố sườn ngang *(transverse costal facet)* để khớp với củ sườn.
 
@@ -3802,13 +3802,13 @@ Tóm lại, đặc điểm để nhận diện đốt sống ngực là mặt b�
 **Hình 30.12.** Khớp giữa đốt sống ngực và xương sườn
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 6. ĐẶC ĐIỂM ĐỐT SỐNG ĐOẠN THẮT LƯNG
+## ĐẶC ĐIỂM ĐỐT SỐNG ĐOẠN THẮT LƯNG
 
 Cột sống thắt lưng chống đỡ sức nặng của toàn cơ thể và chuyển động nhiều nên có những đặc điểm để thích nghi. Thân đốt sống lớn, rộng bề ngang. Lỗ đốt sống hình tam giác, rộng hơn đốt sống đoạn ngực, nhưng nhỏ hơn đốt sống đoạn cổ. Cuống cung ngắn, có đường kính lớn. Khuyết sống dưới sâu hơn khuyết sống trên. Mỏm ngang mỏng, có chiều dài tăng dần từ đốt sống thắt lưng thứ I đến đốt sống thắt lưng thứ III, sau đó ngắn dần. Chỗ mỏm ngang dính vào cung đốt sống có mỏm phụ. Mỏm gai hướng ngang ra sau. Mỏm khớp trên dẹt theo chiều ngang, mặt trong lõm, mặt ngoài có mỏm núm vú. Mỏm khớp dưới lồi hình trụ để thích ứng với diện khớp của mỏm khớp trên.
 
 Tóm lại, đặc điểm để nhận diện đốt sống thắt lưng là không có hố sườn và không có lỗ ngang.
 
-## 7. XƯƠNG CÙNG
+## XƯƠNG CÙNG
 
 Xương cùng là khối xương do 5 đốt sống cùng dính với nhau tạo thành. Xương có dạng hình tháp, có một đỉnh hướng xuống dưới, một nền hướng lên trên, hai phần bên, hai mặt trước và sau. Ống sống ở đoạn này gọi là ống cùng.
 
@@ -3828,7 +3828,7 @@ Phía trong của các lỗ cùng lưng là mào cùng trung gian (*intermediate
 
 **Ống cùng** (*sacral canal*) được tạo thành bởi các lỗ đốt sống cùng, chứa các nhánh của chùm đuôi ngựa. Ống cùng có thiết diện hình tam giác, thông với lỗ cùng chậu hông và cùng lưng bởi bốn cặp lỗ gian đốt sống.
 
-## 8. XƯƠNG CỤT
+## XƯƠNG CỤT
 
 Xương cụt (*coccyx*) được tạo nên bởi 4 đến 6 xương cụt; đây là khối xương nhỏ, hình tháp, với nền quay lên trên, đỉnh hướng xuống dưới, gồm 4 mặt: mặt trước hay mặt chậu hông, mặt sau hay lưng và hai mặt bên.
 
@@ -3898,7 +3898,7 @@ D. Bám giữa hai mỏm gai đốt sống
 2. Standring S (2015). *Gray's Anatomy*, 41st edition, Elsevier, London.
 3. Putz R., Pabst R. (2008), *Sobotta's Atlas of human anatomy*, Elsevier, München.
 
-# 31. CƠ VÙNG ĐẦU CỔ
+# CƠ VÙNG ĐẦU CỔ
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -3912,7 +3912,7 @@ Theo vị trí, xương tứ chi gọi là xương phụ, vì vậy các cơ ở
 
 Sự sắp xếp các nhóm cơ ở đầu và cổ cũng rất khó khăn vì có thể xếp theo vùng giải phẫu hoặc theo chức năng, động tác. Tuy nhiên, sự phân nhóm cơ theo vùng hay theo động tác cũng đều có tính tương đối vì vị trí bám của các cơ không có ranh giới hay từng vùng rõ ràng và các chức năng của cơ có thể có sự phối hợp, đan xen lẫn nhau. Trong bài này, các cơ vùng đầu cổ sẽ được sắp xếp theo chức năng. Ngoài ra, còn một số nhóm cơ được mô tả cùng cơ quan liên quan như các cơ ở hầu mô tả trong phần hầu, các cơ ở lưỡi mô tả cùng với lưỡi, các cơ vận động nhãn cầu mô tả trong bài mắt.
 
-## 1. CÁC CƠ BIỂU HIỆN NÉT MẶT
+## CÁC CƠ BIỂU HIỆN NÉT MẶT
 
 Các cơ biểu hiện nét mặt hay cơ mặt có nguyên ủy ở xương sọ (sọ mặt hoặc sọ não) và bám tận ở lớp bì của da và mạc nông ở quanh các lỗ tự nhiên như miệng, mắt, mũi nên gọi là cơ bám da mặt. Khi co sẽ gây ra cử động của da mặt và biểu hiện trạng thái nét mặt tương ứng. Các cơ bám da mặt được vận động bởi thần kinh mặt, ngoại trừ cơ nâng mi trên do thần kinh vận nhãn vận động. Nguyên ủy, bám tận, động tác của các cơ ở mặt được liệt kê ở Bảng 31.1.
 
@@ -3953,9 +3953,9 @@ Các cơ quanh miệng, chỉ có cơ vòng miệng là có vai trò làm ngậm
 | Cơ thái dương đỉnh *(temporoparietalis)* | | Mạc quanh tai ngoài | Mạc trên sọ | Căng da đầu |
 | **Cơ ở cổ: cơ bám da cổ** | | Mạc nông vùng ngực trên và vùng delta | Xương hàm dưới và da vùng má | Kéo môi dưới và hàm dưới xuống, làm căng da cổ. |
 
-## 2. NHÓM CƠ THAM GIA ĐỘNG TÁC NHAI VÀ NUỐT
+## NHÓM CƠ THAM GIA ĐỘNG TÁC NHAI VÀ NUỐT
 
-### 2.1. Các cơ nhai
+### Các cơ nhai
 
 Các cơ làm động tác nhai cử động xương hàm dưới ở khớp thái dương hàm, gồm cơ cắn, cơ thái dương, cơ chân bướm trong, cơ chân bướm ngoài. Cơ cắn là cơ mạnh nhất và quan trọng nhất trong các cơ nhai. Các cơ nhai được vận động bởi các nhánh của thần kinh hàm dưới, thuộc thần kinh sinh ba *(trigeminal nerve)*.
 
@@ -3970,7 +3970,7 @@ Nguyên ủy, bám tận và động tác của cơ nhai được tóm tắt tro
 | **Cơ chân bướm trong *(medial pterygoid)*** | Mảnh chân bướm ngoài | Mặt trong ngành hàm | Nâng hàm dưới và đóng hàm; góp phần đưa hàm dưới sang bên. |
 | **Cơ chân bướm ngoài *(lateral pterygoid)*** | Mảnh chân bướm ngoài và cánh lớn xương bướm | Phía trước cổ xương hàm dưới | Mở hàm dưới và đưa hàm dưới ra trước; góp phần đưa hàm dưới sang bên. |
 
-## 2.2. Các cơ trên móng và các cơ dưới móng
+## Các cơ trên móng và các cơ dưới móng
 
 Về tên gọi, các cơ trên móng *(suprahyoid)* và các cơ dưới móng *(infrahyoid)* dựa trên vị trí của chúng đối với xương móng. Về chức năng, gần đây, nhóm cơ trên móng và nhóm cơ dưới móng được xếp vào nhóm cơ tham gia động tác nhai và nuốt vì nó có các động tác như hạ xương hàm dưới, mở miệng hoặc tham gia cử động của lưỡi.
 
@@ -4032,15 +4032,15 @@ Nguyên ủy, bám tận, động tác, thần kinh của các cơ trên móng v
 **Hình 31.2.** Một số cơ trên móng và cơ dưới móng
 (Nguồn: Sobotta’s Atlas)
 
-# 3. CÁC CƠ CỬ ĐỘNG ĐẦU
+# CÁC CƠ CỬ ĐỘNG ĐẦU
 
 Các cơ cử động đầu có nguyên ủy ở cột sống, lồng ngực hoặc đai vai và bám tận ở các xương sọ. Động tác chung của các cơ này là tạo ra cử động của đầu như cúi đầu ra trước, nghiêng đầu sang bên, ngửa đầu ra sau, xoay đầu. Một cơ có thể tham gia nhiều động tác và một động tác của đầu có thể do sự phối hợp của nhiều cơ.
 
-## 3.1. Các cơ làm động tác gấp cổ
+## Các cơ làm động tác gấp cổ
 
 Cơ làm động tác gấp cổ gồm cơ ức đòn chũm (*sternalcleiodmastoid*) và ba cơ bậc thang (*scalenes*).
 
-### 3.1.1. Cơ ức đòn chũm
+### Cơ ức đòn chũm
 
 *Nguyên ủy:* phần nguyên ủy cơ ức đòn chũm có hai đầu, một đầu bám vào mặt trước cán ức và một đầu bám vào mặt trên của $1/3$ trong xương đòn.
 
@@ -4050,7 +4050,7 @@ Cơ làm động tác gấp cổ gồm cơ ức đòn chũm (*sternalcleiodmasto
 
 *Thần kinh:* thần kinh XI và thần kinh cổ II và cổ III.
 
-### 3.1.2. Các cơ bậc thang
+### Các cơ bậc thang
 
 Có ba cơ bậc thang là cơ bậc thang trước, cơ bậc thang giữa và cơ bậc thang sau.
 
@@ -4062,11 +4062,11 @@ Có ba cơ bậc thang là cơ bậc thang trước, cơ bậc thang giữa và 
 
 *Thần kinh:* nhánh trước các dây thần kinh gai sống cổ từ cổ 3 đến cổ 8.
 
-## 3.2. Cơ làm động tác duỗi cổ
+## Cơ làm động tác duỗi cổ
 
 Cơ làm động tác duỗi cổ (ngửa đầu) chủ yếu nằm ở vùng gáy vì vậy có tác dụng giữ thẳng đầu và làm động tác ngửa đầu.
 
-### 3.2.1. Cơ thang
+### Cơ thang
 
 Cơ thang (*trapezius*) là cơ nông nhất trong nhóm cơ duỗi cổ. Cơ dẹt có hình tam giác, trải dài từ phía sau cổ đến ngực trên.
 
@@ -4078,7 +4078,7 @@ Bám tận: gai vai, mỏm cùng vai và 1/3 ngoài xương đòn.
 
 Thần kinh: thần kinh XI và nhánh trước các thần kinh gai sống cổ 3, cổ 4.
 
-## 3.2.2. Cơ gối đầu và cơ gối cổ
+## Cơ gối đầu và cơ gối cổ
 
 Cơ gối đầu (*splenius capitis*) nằm lớp sâu hơn cơ thang và được liên tục phía dưới bởi cơ gối cổ (*splenius cervicis*).
 
@@ -4090,7 +4090,7 @@ Bám tận: mỏm chũm xương thái dương và xương chẩm ngay dưới đ
 
 Thần kinh: nhánh sau các dây thần kinh cổ giữa.
 
-## 3.2.3. Cơ bán gai đầu và cơ bán gai cổ
+## Cơ bán gai đầu và cơ bán gai cổ
 
 Cơ bán gai đầu (*semispinalis capitis*) và cơ bán gai cổ (*semispinals cervicis*) cũng ở lớp sâu và được liên tục xuống dưới bởi cơ bán gai ngực (được mô tả ở phần cơ thân mình).
 
@@ -4163,7 +4163,7 @@ Câu 1:
 - Mạc quanh tai ngoài
 - Mạc trên sọ
 
-# 32. CƠ THÂN MÌNH
+# CƠ THÂN MÌNH
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -4177,11 +4177,11 @@ MỤC TIÊU BÀI GIẢNG
 
 Cơ thân mình chia thành ba nhóm chính theo chức năng: nhóm cơ hô hấp, nhóm cơ nâng đỡ thành bụng và nhóm cơ cử động cột sống. Cơ hô hấp đã được mô tả trong module Hô hấp, bài này sẽ mô tả hai nhóm cơ còn lại.
 
-## 1. CƠ NÂNG ĐỠ THÀNH BỤNG
+## CƠ NÂNG ĐỠ THÀNH BỤNG
 
 Cơ nâng đỡ thành bụng gồm các cơ ở thành bụng trước bên và cơ cơ sàn chậu. Riêng nhóm cơ thành bụng sau được mô tả cùng với các cơ vùng lưng.
 
-### 1.1. Cơ thành bụng trước và bên
+### Cơ thành bụng trước và bên
 
 Không như thành ngực, thành bụng trước bên không có nhiều xương nhưng được bao kín bởi các lớp cơ dẹt đan chéo nhau. Ở thành bụng bên, các cơ xếp thành ba lớp, từ nông vào sâu là **cơ chéo bụng ngoài** (*external abdominal oblique*), **cơ chéo bụng trong** (*internal abdominal oblique*), **cơ ngang bụng** (*transverse abdominal*, hay *transversus abdominis*). Các sợi cơ chéo bụng ngoài chạy theo hướng xuống dưới và ra trước. Các sợi cơ chéo bụng trong thì chạy theo hướng thẳng góc với các sợi cơ chéo bụng ngoài, nghĩa là lên trên và ra trước. Các sợi cơ ngang bụng thì đi theo hướng ngang. Ở thành bụng trước, hai **cơ thẳng bụng** (*rectus abdominis*) đi từ xương ức đến xương mu. Mỗi cơ thẳng bụng thường có ba trễ cân ngang, chia cơ thành từng đoạn và thường được gọi là “múi cơ”.
 
@@ -4218,11 +4218,11 @@ Bao cơ thẳng bụng (*rectus sheath*) gồm hai lá bọc lấy mặt trướ
 **Hình 32.1. Các cơ thành bụng trước bên**
 *(Nguồn: Saladin, Human Anatomy)*
 
-## 1.2. Cơ thành bụng sau
+## Cơ thành bụng sau
 
 Thành bụng sau được nâng đỡ bởi cơ vuông thắt lưng (*quadratus lubodrum*), cơ chậu (*iliacus*), cơ thắt lưng lớn (*psoas major*). Cơ chậu và cơ thắt lưng lớn thường gọi chung là cơ thắt lưng chậu và có một gân chung bám vào mấu chuyển bé xương đùi. Cơ thắt lưng chậu có tác dụng cử động chi dưới nên có thể xếp vào nhóm cơ chi dưới.
 
-### 1.2.1. Cơ vuông thắt lưng
+### Cơ vuông thắt lưng
 
 *Nguyên ủy:* mép trong phần sau mào chậu.
 
@@ -4232,7 +4232,7 @@ Thành bụng sau được nâng đỡ bởi cơ vuông thắt lưng (*quadratus
 
 *Thần kinh:* nhánh trước thần kinh gai sống thắt lưng 2 đến thắt lưng 4.
 
-### 1.2.2. Cơ chậu
+### Cơ chậu
 
 *Nguyên ủy:* mào chậu, hố chậu, xương cùng, dây chằng cùng chậu.
 
@@ -4242,7 +4242,7 @@ Thành bụng sau được nâng đỡ bởi cơ vuông thắt lưng (*quadratus
 
 Thần kinh: thần kinh đùi.
 
-### 1.2.3. Cơ thắt lưng lớn
+### Cơ thắt lưng lớn
 
 Nguyên ủy: thân đốt sống và đĩa gian đốt sống từ ngực 12 đến thắt lưng 5 và mỏm ngang các đốt sống thắt lưng.
 
@@ -4252,7 +4252,7 @@ Bám tận: mấu chuyển bé xương đùi.
 
 Thần kinh: nhánh trước các thần kinh gai sống thắt lưng.
 
-## 1.3. Các cơ đáy chậu
+## Các cơ đáy chậu
 
 Đáy chậu (*perineum*) được xem là thành dưới ổ bụng, là một vùng có hình tứ giác, giới hạn phía trước là khớp mu, phía sau là xương cụt, hai bên là ụ ngồi.
 
@@ -4260,11 +4260,11 @@ Thần kinh: nhánh trước các thần kinh gai sống thắt lưng.
 
 Ngay trên đáy chậu là hoành chậu hông (*pelvic diaphragm*) tạo bởi cơ nâng hậu môn và cơ cụt. Hoành chậu và đáy chậu có các thành phần đi xuyên qua là ống hậu môn, niệu đạo, ở nữ có thêm âm đạo.
 
-### 1.3.1. Khoang đáy chậu nông
+### Khoang đáy chậu nông
 
 Khoang đáy chậu nông có ba (cặp) cơ là cơ ngồi hang (*ischiocavernosus*), cơ hành xốp (*bulbosponglosus*), cơ ngang đáy chậu nông (*superficial transverse perineal*).
 
-#### 1.3.1.1. Cơ ngồi hang
+#### Cơ ngồi hang
 
 Nguyên ủy: bám ở mặt trong ngành xương ngồi và ụ ngồi.
 
@@ -4274,7 +4274,7 @@ Chức năng: duy trì tình trạng cương của dương vật hoặc âm vậ
 
 Thần kinh: thần kinh thẹn.
 
-#### 1.3.1.2. Cơ hành xốp
+#### Cơ hành xốp
 
 Nguyên ủy: trung tâm gân đáy chậu và đường giữa (trung tâm gân đáy chậu sẽ được mô tả chi tiết bên dưới).
 
@@ -4294,11 +4294,11 @@ Chức năng: có thể có tác dụng cố định trung tâm gân đáy chậ
 
 Thần kinh: thần kinh thẹn.
 
-## 1.3.2. Khoang đáy chậu sâu
+## Khoang đáy chậu sâu
 
 Khoang đáy chậu sâu có hai (cặp) cơ là cơ ngang đáy chậu sâu (*deep transverse perineal*) và cơ thắt niệu đạo (*compressor urethrae*).
 
-### 1.3.2.1. Cơ ngang đáy chậu sâu
+### Cơ ngang đáy chậu sâu
 
 Nguyên ủy: mặt trong ngành xương ngồi.
 
@@ -4308,7 +4308,7 @@ Chức năng: giúp cố định trung tâm gân đáy chậu, nâng đỡ niệ
 
 Thần kinh: thần kinh thẹn.
 
-### 1.3.2.2. Cơ thắt niệu đạo
+### Cơ thắt niệu đạo
 
 Nguyên ủy: mặt trong ngành dưới xương mu. Từ đây, các sợi cơ chạy ra trước và ra sau niệu đạo.
 
@@ -4318,7 +4318,7 @@ Chức năng: giúp tống các giọt nước tiểu cuối cùng ra khỏi ni�
 
 Thần kinh: thần kinh thẹn.
 
-## 1.3.3. Tam giác hậu môn
+## Tam giác hậu môn
 
 Tam giác hậu môn có cơ thắt ngoài hậu môn (*external anal sphincter*) và dây chằng hậu môn cụt (*anococcygeal ligament*). Dây chằng hậu môn cụt bám vào xương cụt, là chỗ bám của cơ nâng hậu môn.
 
@@ -4331,11 +4331,11 @@ Bám tận: bao quanh ống hậu môn và lỗ hậu môn.
 Tác dụng: co thắt ống hậu môn, kiểm soát sự đi tiêu.
 Thần kinh: thần kinh thẹn, thần kinh gai sống cùng 2 – cùng 4.
 
-### 1.3.4. Hoành chậu hông
+### Hoành chậu hông
 
 Hoành chậu hông (*pelvic diaphragm*) là cấu trúc nằm sâu hơn (phía trên) các thành phần mô tả ở trên và được tạo bởi cơ nâng hậu môn (*levator ani*) và cơ cụt (*coccygeus*). Trên và dưới hoành chậu hông có mạc chậu trên và mạc chậu dưới.
 
-#### 1.3.4.1. Cơ nâng hậu môn
+#### Cơ nâng hậu môn
 
 Cơ nâng hậu môn gồm ba cơ là cơ mu trực tràng (*puborectalis*), cơ mu cụt (*pubococcygeus*) và cơ chậu cụt (*iliococcygeus*).
 
@@ -4347,7 +4347,7 @@ Cơ nâng hậu môn gồm ba cơ là cơ mu trực tràng (*puborectalis*), cơ
 
 **Thần kinh:** thần kinh thẹn, thần kinh gai sống cùng 2, cùng 3.
 
-#### 1.3.4.2. Cơ cụt
+#### Cơ cụt
 
 Cơ cụt còn gọi là cơ ngồi cụt (*ischiococcygeus*).
 
@@ -4359,7 +4359,7 @@ Cơ cụt còn gọi là cơ ngồi cụt (*ischiococcygeus*).
 
 **Thần kinh:** thần kinh gai sống cùng 3, cùng 4.
 
-### 1.3.5. Trung tâm gân đáy chậu
+### Trung tâm gân đáy chậu
 
 Trung tâm gân đáy chậu là một nút cơ và sợi nằm giữa ống hậu môn và tam giác niệu dục, là nơi bám của các cơ ngang đáy chậu nông, cơ ngang đáy chậu sâu và các mạc đáy chậu, mạc trên và dưới hoành chậu.
 
@@ -4377,7 +4377,7 @@ Thoát vị (*hernia*) là tình trạng một tạng trong ổ bụng đi qua c
 **Hình 32.3. Hoành chậu nhìn từ trên**
 *(Nguồn: Sobotta's Atlas)*
 
-## 2. CƠ CỬ ĐỘNG CỘT SỐNG
+## CƠ CỬ ĐỘNG CỘT SỐNG
 
 Các cơ cử động cột sống tập trung ở vùng lưng và làm nhiệm vụ duỗi, nghiêng và xoay cột sống. Ngoài ra, vùng lưng còn có nhiều cơ làm động tác cử động đầu cổ, vai và cánh tay. Tất cả các cơ vùng lưng được xếp thành hai lớp nông và sâu.
 
@@ -4385,23 +4385,23 @@ Lớp cơ nông chủ yếu là các cơ cử động vai và cánh tay và lạ
 
 Lớp cơ sâu gồm các cơ dựng sống (*erector spinae*), các cơ ngang gai (*transversospinalis*), cơ gian gai (*interspinalis*), cơ gian ngang (*intertransversaris*).
 
-### 2.1. Lớp cơ nông
+### Lớp cơ nông
 
-#### 2.1.1. Cơ răng sau trên (*serratus posterior superior*)
+#### Cơ răng sau trên (*serratus posterior superior*)
 - **Nguyên ủy**: mỏm gai các đốt sống từ cổ 6 đến ngực 2 và các dây chằng gian gai đoạn này.
 - **Bám tận**: mặt ngoài của bốn xương sườn trên.
 - **Chức năng**: nâng các xương sườn khi hít vào.
 - **Thần kinh**: bốn thần kinh gian sườn trên.
 
-#### 2.1.2. Cơ răng sau dưới (*serratus posterior inferior*)
+#### Cơ răng sau dưới (*serratus posterior inferior*)
 - **Nguyên ủy**: mỏm gai các đốt sống từ cổ 11 đến thắt lưng 3 và các dây chằng gian gai đoạn này.
 - **Bám tận**: mặt ngoài của bốn xương sườn cuối.
 - **Chức năng**: hạ các xương sườn khi hít vào.
 - **Thần kinh**: bốn thần kinh gian sườn cuối.
 
-### 2.2. Lớp cơ sâu
+### Lớp cơ sâu
 
-#### 2.2.1. Các cơ dựng sống
+#### Các cơ dựng sống
 Các cơ dựng sống đi dọc theo cột sống từ nền sọ đến xương cùng, là khối cơ khá dày và có thể sờ được dưới da ở hai bên cột sống vùng thắt lưng. Đoạn trên thắt lưng, các cơ này chia thành ba khối cơ chạy song song nhau, từ trong ra ngoài là cơ chậu sườn (*iliocostalis*), cơ dài (*longissimis*), cơ gai (*spinalis*). Tùy theo vùng, các cơ này có tên khác nhau như cơ chậu sườn cổ ở đoạn cổ, cơ chậu sườn ngực ở đoạn ngực, cơ chậu sườn thắt lưng ở đoạn thắt lưng. Cơ dài, cơ gai cũng có tên tương tự.
 
 - **Nguyên ủy**: các xương sườn từ thứ 3 đến 12, các đốt sống ngực và thắt lưng, mào cùng giữa và mào cùng trung gian của xương cùng.
@@ -4412,15 +4412,15 @@ Chức năng: duỗi cột sống, nghiêng cột sống. Cơ dài đầu còn c
 
 Thần kinh: nhánh sau thần kinh gai sống từ cổ đến thắt lưng.
 
-### 2.2.2. Cơ ngang gai
+### Cơ ngang gai
 
 Các cơ ngang gai bám từ mỏm ngang đến mỏm gai, chức năng là xoay cột sống và được vận động bởi nhánh sau của thần kinh gai sống từ cổ đến thắt lưng.
 
-### 2.2.3. Cơ gian gai
+### Cơ gian gai
 
 Cơ gian gai bám giữa các mỏm gai đốt sống, có chức năng duỗi cột sống và được vận động bởi nhánh sau của thần kinh gai sống từ cổ đến thắt lưng.
 
-### 2.2.4. Cơ gian ngang
+### Cơ gian ngang
 
 Cơ gian ngang bám giữa các mỏm ngang đốt sống, có chức năng nghiêng cột sống và được vận động bởi nhánh sau của thần kinh gai sống từ cổ đến thắt lưng.
 
@@ -4484,11 +4484,11 @@ D. Thần kinh mông dưới
 3. Saladin KS (2014). Human Anatomy 4th edition, Nhà xuất bản McGraw Hill, New York.
 4. Standring S (2015). Gray's Anatomy, 41st edition, Elsevier, London.
 
-## 1.2. Xương vai
+## Xương vai
 
 Xương vai *(scapula)* là một xương dẹt, hình tam giác nằm áp phía sau trên của lồng ngực. Xương có hai mặt (trước và sau), ba bờ (trên, ngoài, trong) và ba góc (trên, dưới, ngoài).
 
-### 1.2.1. Mặt trước
+### Mặt trước
 
 Mặt trước còn gọi là mặt sườn, lõm, có hố dưới vai *(subscapular fossa)*, trong hố có nhiều gờ chếch hình nan quạt giúp cho cơ dưới vai bám được chắc hơn.
 
@@ -4525,43 +4525,43 @@ Mặt trước còn gọi là mặt sườn, lõm, có hố dưới vai *(subsca
   - Đốt giữa
   - Đốt xa
 
-### 1.2.2. Mặt sau
+### Mặt sau
 
 Mặt sau còn gọi là mặt lưng, có gai vai (*scapularis spine*) chạy chếch lên trên và ra ngoài, chia mặt sau làm hai hố là hố dưới gai (*infraspinous fossa*) và hố trên gai (*supraspinous fossa*). Đầu ngoài của gai vai dẹt gọi là mỏm cùng vai (*acromion*), ở đó có diện khớp mỏm cùng vai để tiếp khớp với diện khớp mỏm cùng của xương đòn. Gai vai, mỏm cùng vai nằm rất nông, dễ dàng sờ thấy ngay dưới da.
 
-### 1.2.3. Bờ trên
+### Bờ trên
 
 Bờ trên có phần trong mỏng, phần ngoài dày, hai phần cách nhau bởi khuyết vai (*suprascapular notch*) hay còn gọi là khuyết quạ. Phía ngoài có mỏm quạ (*coracoid process*) nhô chếch lên trên rồi gập góc ra trước và ra ngoài.
 
-### 1.2.4. Bờ ngoài
+### Bờ ngoài
 
 Bờ ngoài mỏng ở phía dưới, dày ở phía trên, tạo thành một cột trụ để nâng đỡ mặt khớp ở góc ngoài.
 
-### 1.2.5. Bờ trong
+### Bờ trong
 
 Bờ trong mỏng và sắc, thẳng đứng ở 3/4 dưới nhưng chếch ra ngoài ở 1/4 trên, tạo nên một góc mở ra ngoài, góc này là nơi bắt đầu của gai vai.
 
-### 1.2.6. Góc trên: hơi vuông.
+### Góc trên: hơi vuông.
 
-### 1.2.7. Góc dưới: hơi tròn.
+### Góc dưới: hơi tròn.
 
-### 1.2.8. Góc ngoài
+### Góc ngoài
 
 Góc ngoài có một hõm khớp hình trái soan to ở đầu dưới, hơi lõm gọi là ổ chảo xương vai (*glenoid cavity of scapula*). Ổ chảo nối liền với thân xương bởi một chỗ thắt gọi là cổ xương vai (*neck of scapula*). Phía trên và dưới ổ chảo có củ trên ổ chảo (*supraglenoid tubercle*) và củ dưới ổ chảo (*infraglenoid tubercle*).
 
-## 1.3. Xương cánh tay
+## Xương cánh tay
 
 Xương cánh tay (*humerus*) là một xương dài, khớp với xương vai ở trên và hai xương cẳng tay ở dưới. Xương có một thân và hai đầu.
 
-### 1.3.1. Đầu trên
+### Đầu trên
 
 Đầu trên (*proximal end*) xương cánh tay gọi là chỏm có dạng 1/3 khối cầu. Ở xương tươi, chỏm được che phủ bởi sụn khớp. Phần xương ở mép sụn khớp là một chỗ thắt gồ ghề, gọi là cổ giải phẫu (*anatomical neck*). Phía ngoài chỏm và cổ giải phẫu có hai củ, củ bé (*lesser tubercle*) ở trong và củ lớn (*greater tubercle*) ở ngoài. Giữa hai củ là rãnh gian củ (*intertubercular sulcus*) chạy dài xuống mặt trước trong của thân xương. Đầu trên nối với thân xương bởi một chỗ hẹp gọi là cổ phẫu thuật (*surgical neck*), là vị trí thường xảy ra gãy khi có gãy đầu trên xương cánh tay.
 
-### 1.3.2. Thân xương
+### Thân xương
 
 Ở khoảng giữa mặt trước ngoài của thân xương có một chỗ gồ ghề hình chữ V gọi là lồi củ delta (*deltoid tuberosity*), là nơi bám của cơ delta. Mặt sau thân xương có một rãnh xoắn chếch xuống dưới và ra ngoài gọi là rãnh thần kinh quay (*radial groove*). Đi trong rãnh có dây thần kinh quay và động mạch cánh tay sâu. Vì vậy, khi gãy thân xương cánh tay có thể làm tổn thương thần kinh quay.
 
-### 1.3.3. Đầu dưới
+### Đầu dưới
 
 Đầu dưới (*distal end*) dẹt, hơi bè ngang. Phía ngoài có chỏm con (*capiculum*), phía trên chỏm con có hố quay (*radial fossa*). Phía trong có ròng rọc (*trochlea*), trên và trước ròng rọc hố vẹt (*coronoid fossa*), trên và mặt sau có hố mỏm khuỷu (*olecranon fossa*).
 
@@ -4680,11 +4680,11 @@ Nói chung, các cơ ở chi được sắp xếp thành từng nhóm, mỗi nh�
 
 Về chức năng, các cơ vùng vai – cánh tay được chia thành ba nhóm: cơ làm động tác cử động vai, cơ làm động tác cử động cánh tay, cơ làm động tác cử động khuỷu và cẳng tay.
 
-### 3.1. Cơ cử động đai vai
+### Cơ cử động đai vai
 
 Cơ làm động tác cử động đai vai có nguyên ủy từ các xương trục (là các xương ở thân – xem bài Đại cương hệ xương, tập 1) và bám tận ở xương đòn, xương vai. Các cơ này chia thành hai nhóm, nhóm trước và nhóm sau. Nhóm trước gồm cơ ngực bé (*pectoralis minor*), cơ dưới đòn và cơ răng trước (*serratus anterior*). Nhóm cơ sau gồm cơ thang (*trapezius*), cơ nâng vai (*levator scapulae*), cơ trám bé (*rhomboideus minor*), cơ trám lớn (*rhomboideus major*). Riêng cơ thang còn làm động tác cử động đầu và cổ.
 
-#### 3.1.1. Cơ ngực bé
+#### Cơ ngực bé
 
 **Nguyên ủy:** ở nguyên ủy, cơ ngực bé có ba đầu bám vào ba xương sườn 3, 4, 5.
 
@@ -4694,7 +4694,7 @@ Cơ làm động tác cử động đai vai có nguyên ủy từ các xương t
 
 **Thần kinh:** thần kinh ngực trong và thần kinh ngực ngoài.
 
-#### 3.1.2. Cơ dưới đòn
+#### Cơ dưới đòn
 
 **Nguyên ủy:** chỗ nối giữa xương sườn và sụn sườn 1.
 
@@ -4704,7 +4704,7 @@ Cơ làm động tác cử động đai vai có nguyên ủy từ các xương t
 
 **Thần kinh:** nhánh dưới đòn từ đám rối thần kinh cánh tay.
 
-#### 3.1.3. Cơ răng trước
+#### Cơ răng trước
 
 Cơ răng trước là một cơ dẹt và rộng, bám vào hầu hết các xương sườn, ôm lấy mặt ngoài lồng ngực và đến bám tận ở xương vai.
 
@@ -4768,7 +4768,7 @@ Bám tận: đáy rãnh gian củ xương cánh tay.
 
 Thần kinh: thần kinh ngực lưng (thoracodorsal nerve).
 
-### 3.2.3. Cơ delta (deltoid)
+### Cơ delta (deltoid)
 
 Cơ delta là một cơ to, dày, có hình tam giác, nằm phủ lên vai và mặt ngoài phần trên cánh tay. Đây là một trong những vị trí thường được sử dụng để tiêm thuốc. Cơ delta có ba bó riêng biệt là bó trước, bó ngoài, bó sau
 
@@ -4780,7 +4780,7 @@ Bám tận: lồi củ delta xương cánh tay.
 
 Thần kinh: thần kinh nách.
 
-### 3.2.4. Cơ tròn lớn (teres major)
+### Cơ tròn lớn (teres major)
 
 Nguyên ủy: góc dưới xương vai.
 
@@ -4790,7 +4790,7 @@ Bám tận: mép trong rãnh gian củ xương cánh tay.
 
 Thần kinh: thần kinh dưới vai.
 
-### 3.2.5. Cơ tròn bé (teres minor)
+### Cơ tròn bé (teres minor)
 
 Nguyên ủy: bờ ngoài và mặt sau xương vai.
 
@@ -4802,7 +4802,7 @@ Thần kinh: thần kinh nách.
 
 Khoảng giữa cơ tròn lớn và cơ tròn bé gọi là tam giác các cơ tròn.
 
-### 3.2.6. Cơ trên gai (supraspinatus)
+### Cơ trên gai (supraspinatus)
 
 Nguyên ủy: hố trên gai của xương vai.
 
@@ -4812,7 +4812,7 @@ Bám tận: củ lớn xương cánh tay.
 
 Thần kinh: thần kinh trên vai.
 
-### 3.2.7. Cơ dưới gai (infraspinatus)
+### Cơ dưới gai (infraspinatus)
 
 Nguyên ủy: hố dưới gai của xương vai.
 
@@ -4822,7 +4822,7 @@ Bám tận: củ lớn xương cánh tay.
 
 Thần kinh: thần kinh trên vai.
 
-### 3.2.8. Cơ dưới vai (subscapularis)
+### Cơ dưới vai (subscapularis)
 
 Nguyên ủy: hố dưới vai của xương vai.
 
@@ -4832,7 +4832,7 @@ Bám tận: củ bé xương cánh tay và mặt trước bao khớp vai.
 
 Thần kinh: thần kinh dưới vai.
 
-### 3.2.9. Cơ quạ cánh tay (coracobrachialis)
+### Cơ quạ cánh tay (coracobrachialis)
 
 Nguyên ủy: mỏm quạ xương vai.
 
@@ -4860,11 +4860,11 @@ Các cơ trên gai, cơ dưới gai, cơ tròn bé, cơ dưới vai gọi chung 
 **Hình 33.5.** Nhóm cơ xoay, nhìn từ ngoài
 *(Nguồn: Moore KL. Clinically Oriented Anatomy)*
 
-## 3.3. Cơ cử động khớp khuỷu và cẳng tay
+## Cơ cử động khớp khuỷu và cẳng tay
 
 Vùng cánh tay có ba cơ cử động khớp khuỷu và cẳng tay là cơ nhị đầu cánh tay, cơ cánh tay ở mặt trước, cơ tam đầu cánh tay ở mặt sau. Nhóm cơ mặt trước chủ yếu gấp khuỷu và cơ phía sau làm động tác duỗi khuỷu. Hai nhóm cơ này ngăn cách nhau bởi xương cánh tay và vách gian cơ trong, vách gian cơ ngoài.
 
-### 3.3.1. Cơ nhị đầu cánh tay *(biceps brachii)*
+### Cơ nhị đầu cánh tay *(biceps brachii)*
 
 Cơ nhị đầu cánh tay có hai đầu, đầu dài và đầu ngắn, nằm ở lớp nông mặt trước cánh tay. Bờ trong cơ này là mốc quan trọng để tìm bó mạch thần kinh, vì vậy được gọi là cơ tùy hành của động mạch cánh tay.
 
@@ -4898,27 +4898,27 @@ Cơ tròn lớn, cơ tròn bé cùng với xương cánh tay tạo nên một kh
 - Phía sau: vách gian cơ trong.
 Trong ống cánh tay có động mạch cánh tay, tĩnh mạch cánh tay, thần kinh giữa, thần kinh trụ. Khi đến khoảng giữa cánh tay, thần kinh trụ chọc qua vách gian cơ trong để đi ra sau. Trong ống cánh tay, thần kinh giữa ban đầu ở phía ngoài động mạch cánh tay, đến khoảng giữa cánh tay thì thần kinh giữa bắt chéo phía trước động mạch để vào phía trong động mạch.
 
-## 4. MẠCH VÀ THẦN KINH
+## MẠCH VÀ THẦN KINH
 
-### 4.1. Động mạch (xem lại Module Tim mạch – tập 1).
+### Động mạch (xem lại Module Tim mạch – tập 1).
 
 Vùng vai được cấp máu bởi các nhánh của động mạch dưới đòn, động mạch nách. Động mạch nách là động mạch dưới đòn đổi tên khi đi qua phía sau điểm giữa xương đòn. Động mạch nách khi đi xuống tới bờ dưới cơ tròn lớn thì đổi tên thành động mạch cánh tay cấp máu cho vùng cánh tay. Nguyên ủy, đường đi, liên quan, các nhánh bên của động mạch dưới đòn, động mạch nách, động mạch cánh tay đã được mô tả trong bài Mạch máu chi trên thuộc module Tim mạch. Dưới đây mô tả các nhánh bên của các động mạch này cấp máu cho vùng vai – cánh tay.
 
-### 4.1.1. Động mạch dưới đòn
+### Động mạch dưới đòn
 
 Động mạch dưới đòn cho hai nhánh bên cấp máu cho vùng vai là động mạch vai sau và động mạch trên vai.
 
-#### 4.1.1.1. Động mạch vai sau (dorsal scapular artery)
+#### Động mạch vai sau (dorsal scapular artery)
 
 Động mạch vai sau là nhánh của động mạch ngang cổ thuộc thân sườn cổ của động mạch dưới đòn. Động mạch đi qua trước cơ bậc thang giữa đến góc trên xương vai rồi dọc theo bờ trong xương vai xuống góc dưới xương vai. Động mạch cấp máu cho các cơ trám, cơ thang, cơ lưng rộng, da của vùng cơ thang qua các nhánh xuyên. Động mạch vai sau cho các nhánh nối với động mạch trên vai, động mạch dưới vai và các động mạch gian sườn sau.
 
-#### 4.1.1.2. Động mạch trên vai (suprascapular artery)
+#### Động mạch trên vai (suprascapular artery)
 
 Động mạch trên vai xuất phát từ thân giáp cổ của động mạch dưới đòn. Động mạch đi xuống dưới và ra ngoài, bắt chéo cơ bậc thang trước và thần kinh hoành đến bờ trên xương vai rồi vào mặt sau xương vai. Động mạch trên vai cấp máu cho cơ ức đòn chũm, cơ dưới đòn, cơ trên gai, cơ dưới gai và cho nhánh nối với động mạch mũ vai, động mạch ngực lưng và động mạch mũ cánh tay sau. Trên đường đi, động mạch trên vai cho một nhánh vào hố dưới vai cấp máu cho cơ dưới vai, khớp vai, xương vai và xương đòn. Ngoài ra, động mạch trên vai còn cho nhánh trên ức cấp máu cho da vùng ngực trên và nhánh cùng vai cấp máu cho da vùng vai.
 
-### 4.1.2. Động mạch nách (axillary artery)
+### Động mạch nách (axillary artery)
 
-#### 4.1.2.1. Động mạch ngực trên (superior thoracic artery)
+#### Động mạch ngực trên (superior thoracic artery)
 
 Động mạch ngực trên xuất phát từ đoạn đầu tiên của động mạch nách, gần bờ dưới của cơ dưới đòn, đi ra trước và vào trong, đi giữa cơ ngực bé và cơ ngực lớn, cấp máu cho các cơ này và cho nhánh nối với động mạch ngực trong.
 
@@ -4946,27 +4946,27 @@ Vùng vai được cấp máu bởi các nhánh của động mạch dưới đ�
 
 Động mạch mũ cánh tay sau, lớn hơn và cũng xuất phát gần vị trí với động mạch mũ cánh tay trước. Động mạch đi qua lỗ tứ giác cùng với thần kinh nách, vòng ra sau cổ phẫu thuật xương cánh tay và cấp máu cho cơ tròn lớn, cơ tròn bé, cơ delta, đầu dài cơ tam đầu cánh tay.
 
-### 4.1.3. Động mạch cánh tay (brachial artery)
+### Động mạch cánh tay (brachial artery)
 
 Động mạch cánh tay tiếp tục với động mạch nách từ bờ dưới cơ tròn lớn và khi đến hố khuỷu, tại vị trí ngang cổ xương quay thì chia thành động mạch quay và động mạch trụ. Ở cánh tay, động mạch cánh tay đi trong ống cánh tay, cùng với thần kinh giữa (và cả thần kinh trụ). Động mạch luôn đi cùng thần kinh giữa, lúc đầu thần kinh giữa đi phía ngoài động mạch nhưng đến khoảng giữa cánh tay thì thần kinh bắt chéo phía trước động mạch rồi vào phía trong động mạch. Động mạch cánh tay cho động mạch nuôi xương cánh tay, các nhánh cơ và ba nhánh lớn là động mạch cánh tay sâu ra vùng cánh tay sau, động mạch bên trụ trên, động mạch bên trụ dưới.
 
-#### 4.1.3.1. Động mạch cánh tay sâu (profunda brachii artery)
+#### Động mạch cánh tay sâu (profunda brachii artery)
 
 Động mạch cánh tay sâu xuất phát ở mặt sau trong của động mạch cánh tay, dưới bờ dưới cơ tròn lớn. Động mạch đi qua lỗ tam giác cánh tay tam đầu cùng thần kinh quay rồi đi trong rãnh thần kinh quay xương cánh tay và chia hai nhánh cùng là động mạch bên giữa và động mạch bên quay góp phần mạng mạch quanh khớp khuỷu (một số tài liệu cho rằng động mạch cánh tay sâu cho nhánh động mạch nuôi xương).
 
-#### 4.1.3.2. Động mạch bên trụ trên (superior ulnar collateral artery)
+#### Động mạch bên trụ trên (superior ulnar collateral artery)
 
 Động mạch bên trụ trên xuất phát ở trong động mạch cánh tay ở khoảng giữa cánh tay, đi cùng thần kinh trụ đến phía sau mỏm trên lồi cầu trong và nối với động mạch quặt ngược trụ sau, động mạch bên trụ dưới, góp phần hình thành mạng mạch quanh khớp khuỷu.
 
-#### 4.1.3.3. Động mạch bên trụ dưới (inferior ulnar collateral artery)
+#### Động mạch bên trụ dưới (inferior ulnar collateral artery)
 
 Động mạch bên trụ dưới xuất phát từ mặt trong động mạch cánh tay, trên nếp khuỷu khoảng 5 cm rồi đi xuống dưới và vào trong đến trước mỏm trên lồi cầu trong xương cánh tay, nối với động mạch quặt ngược trụ trước góp phần vào mạng mạch quanh khớp khuỷu.
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch sâu đi cùng động mạch và đổ về tĩnh mạch dưới đòn. Ngoài ra, ở cánh tay còn có hai tĩnh mạch nông là tĩnh mạch đầu và tĩnh mạch nền *(xem bài Mạch máu chi trên trong module Tim mạch)*.
 
-## 4.3. Thần kinh
+## Thần kinh
 
 Vai và cánh tay nói riêng và chi trên nói chung được chi phối bởi đám rối thần kinh cánh tay. Giải phẫu đám rối thần kinh cánh tay mô tả ở module Thần kinh, thần kinh cho từng cơ đã được trình bày ở phần cơ của bài này.
 
@@ -5127,7 +5127,7 @@ Vai và cánh tay nói riêng và chi trên nói chung được chi phối bởi
 4. Saladin KS (2014). Human Anatomy 4th edition, Nhà xuất bản McGraw Hill, New York.
 5. Standring S (2015). Gray's Anatomy, 41st edition, Elsevier, London.
 
-# 34. KHUỶU – CẲNG TAY
+# KHUỶU – CẲNG TAY
 
 TS.BS. Trang Mạnh Khôi
 
@@ -5142,27 +5142,27 @@ Khuỷu nối cẳng tay vào cánh tay, trên và dưới nếp khuỷu ba kho�
 
 Cẳng tay được giới hạn từ đường thẳng ngang dưới nếp gấp khuỷu ba khoát ngón tay đến nếp gấp xa nhất ở cổ tay. Cẳng tay chia làm hai vùng: vùng cẳng tay trước và vùng cẳng tay sau ngăn cách bởi xương quay, xương trụ và màng gian cốt.
 
-## 1. XƯƠNG KHỚP VÙNG KHUỶU – CẲNG TAY
+## XƯƠNG KHỚP VÙNG KHUỶU – CẲNG TAY
 
-### 1.1. Xương quay
+### Xương quay
 
 Xương quay (*radius*) là một trong hai xương của cẳng tay, nằm dọc phía ngoài cẳng tay, đoạn 1/5 trên thẳng, đoạn 4/5 dưới hơi cong.
 
 Xương quay là một xương dài gồm một thân và hai đầu.
 
-#### 1.1.1. Đầu trên
+#### Đầu trên
 
 Đầu trên có chỏm xương quay. Mặt trên chỏm quay lõm, khớp với chỏm con xương cánh tay. Một diện khớp vòng chỏm xương quay, gọi là vành quay sẽ tiếp khớp với khuyết quay xương trụ. Dưới chỏm quay hơi thắt lại gọi là cổ xương quay có hình ống, dài khoảng 10-12 mm. Dưới cổ xương quay có lồi củ quay (*radial tuberosity*), là nơi bám của cơ nhị đầu cánh tay. Từ phần trên lồi củ quay, trục xương thẳng đứng. Từ dưới lồi củ quay, thân xương hơi uốn cong.
 
 Giữa cổ xương và thân xương hợp thành một góc mở ra ngoài gọi là góc cổ thân. Nhờ góc này nên xương quay có thể quay quanh xương trụ làm cho bàn tay sấp ngửa được. Khi gãy, xương quay có thể bị gập góc hoặc hai đoạn gãy chồng lên nhau làm cho cử động sấp ngửa bị giảm hoặc mất.
 
-#### 1.1.2. Đầu dưới
+#### Đầu dưới
 
 Đầu dưới xương quay có khuyết trụ (*ulnar notch*) hình tam giác ở mặt trong để khớp với chỏm xương trụ. Mặt ngoài và mặt sau có nhiều rãnh cho gân các cơ duỗi đi xuống bàn tay. Mặt dưới là mặt khớp với các xương cổ tay, có diện khớp cổ tay (*carpal articular surface*). Ở ngoài có một mấu nhô xuống dưới gọi là mỏm trâm (*styloid process*) xương quay hay mỏm trâm quay. Mỏm trâm quay có thể sờ thấy dễ dàng dưới da.
 
 Xương quay có thể bị gãy ở chỏm, cổ, thân và thường gặp nhất là ở vị trí giữa đầu dưới và thân xương. Vì đầu dưới ở ngay dưới da nên khi gãy, di lệch nhìn thấy rất rõ ràng.
 
-### 1.1.3. Thân xương
+### Thân xương
 
 Thân xương có ba bờ là bờ trước, bờ sau và bờ trong. Bờ trong sắc, còn gọi là bờ gian cốt (*interosseous border*). Ba bờ giới hạn nên ba mặt là mặt trước, mặt sau và mặt ngoài. Mặt trước bắt đầu từ lồi củ quay xuống dưới rộng dần, khoảng giữa có lỗ nuôi xương.
 
@@ -5204,11 +5204,11 @@ Thân xương có ba bờ là bờ trước, bờ sau và bờ trong. Bờ trong
 
 **Hình 34.1.** Xương quay. a: nhìn từ trước; b: nhìn từ sau; c: nhìn từ trong *(Nguồn: Sobotta's Atlas of Anatomy)*
 
-## 1.2. Xương trụ
+## Xương trụ
 
 Xương trụ (*ulna*) là một xương dài, hơi uốn cong nằm dọc theo phía trong cẳng tay.
 
-### 1.2.1. Đầu trên
+### Đầu trên
 
 Đầu trên xương trụ to, có hai mỏm và hai mặt khớp.
 
@@ -5320,7 +5320,7 @@ Cẳng tay trước có tám cơ xếp thành ba lớp. *Lớp nông* có bốn 
 
 Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ gấp cổ tay trụ và nửa trong cơ gấp các ngón sâu do thần kinh trụ vận động.
 
-## 3.1.1. Cơ sấp tròn *(pronator teres)*
+## Cơ sấp tròn *(pronator teres)*
 
 **Nguyên ủy:** nguyên ủy cơ sấp tròn có hai đầu, đầu cánh tay bám vào mỏm trên lồi cầu trong xương cánh tay, đầu trụ bám vào mỏm vẹt xương trụ.
 
@@ -5328,7 +5328,7 @@ Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ
 
 **Động tác:** sấp bàn tay và gấp cẳng tay.
 
-## 3.1.2. Cơ gấp cổ tay quay *(flexor carpi radialis)*
+## Cơ gấp cổ tay quay *(flexor carpi radialis)*
 
 **Nguyên ủy:** mỏm trên lồi cầu trong xương cánh tay.
 
@@ -5336,7 +5336,7 @@ Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ
 
 **Động tác:** gấp và dạng cổ tay.
 
-## 3.1.3. Cơ gan tay dài *(palmaris longus)*
+## Cơ gan tay dài *(palmaris longus)*
 
 **Nguyên ủy:** mỏm trên lồi cầu trong xương cánh tay.
 
@@ -5344,7 +5344,7 @@ Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ
 
 **Động tác:** căng cân gan tay, gấp nhẹ cổ tay.
 
-## 3.1.4. Cơ gấp cổ tay trụ *(flexor carpi ulnaris)*
+## Cơ gấp cổ tay trụ *(flexor carpi ulnaris)*
 
 **Nguyên ủy:** nguyên ủy cơ gấp cổ tay trụ có hai đầu, đầu cánh tay bám vào mỏm trên lồi cầu trong xương cánh tay, đầu trụ bám vào mỏm khuỷu và bờ sau xương trụ.
 
@@ -5352,7 +5352,7 @@ Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ
 
 **Động tác:** gấp và khép cổ tay.
 
-## 3.1.5. Cơ gấp các ngón nông *(flexor digitorum superficialis)*
+## Cơ gấp các ngón nông *(flexor digitorum superficialis)*
 
 **Nguyên ủy:** cơ có hai đầu, đầu cánh tay - trụ bám ở mỏm trên lồi cầu trong xương cánh tay và mỏm vẹt xương trụ, đầu quay bám vào nửa trên bờ trước xương quay.
 
@@ -5360,17 +5360,17 @@ Các cơ vùng cẳng tay trước do thần kinh giữa vận động trừ cơ
 
 **Động tác:** gấp cổ tay và các khớp liên đốt gần các ngón 2, 3, 4, 5.
 
-### 3.1.6. Cơ gấp các ngón sâu (flexor digitorum profundus)
+### Cơ gấp các ngón sâu (flexor digitorum profundus)
 - Nguyên ủy: mặt trước và mặt trong xương trụ, màng gian cốt.
 - Bám tận: gân cơ gấp các ngón sâu xuyên qua gân thủng và đến bám vào xương đốt xa các ngón tay 2 đến ngón 5.
 - Động tác: gấp khớp gian đốt xa các ngón 2, 3, 4, 5 và gấp cổ tay.
 
-### 3.1.7. Cơ gấp ngón cái dài (flexor pollicis longus)
+### Cơ gấp ngón cái dài (flexor pollicis longus)
 - Nguyên ủy: giữa mặt trước xương quay.
 - Bám tận: xương đốt xa xương ngón tay I.
 - Động tác: gấp ngón cái.
 
-### 3.1.8. Cơ sấp vuông (pronator quadratus)
+### Cơ sấp vuông (pronator quadratus)
 - Nguyên ủy: 1/4 dưới mặt trước xương trụ.
 - Bám tận: 1/4 dưới mặt trước xương quay.
 - Động tác: sấp cẳng tay và bàn tay.
@@ -5435,7 +5435,7 @@ Các cơ vùng cẳng tay sau xếp thành hai lớp, lớp nông và lớp sâu
 
 Các cơ nhóm ngoài do thần kinh quay vận động, các cơ còn lại do nhánh sâu thần kinh quay vận động.
 
-### 3.2.1. Cơ cánh tay quay (brachioradialis)
+### Cơ cánh tay quay (brachioradialis)
 
 **Nguyên ủy:** 2/3 trên gờ của mỏm trên lồi cầu ngoài xương cánh tay, vách gian cơ ngoài cánh tay.
 
@@ -5443,7 +5443,7 @@ Các cơ nhóm ngoài do thần kinh quay vận động, các cơ còn lại do 
 
 **Động tác:** gấp cẳng tay, sấp cẳng tay nếu cẳng tay đang ngửa và ngửa cẳng tay nếu cẳng tay đang sấp.
 
-### 3.2.2. Cơ duỗi cổ tay quay dài (extensor carpi radialis longus)
+### Cơ duỗi cổ tay quay dài (extensor carpi radialis longus)
 
 **Nguyên ủy:** mỏm trên lồi cầu ngoài xương cánh tay, vách gian cơ ngoài cánh tay.
 
@@ -5451,7 +5451,7 @@ Các cơ nhóm ngoài do thần kinh quay vận động, các cơ còn lại do 
 
 **Động tác:** duỗi và dạng bàn tay, cố định cổ tay trong lúc gấp và duỗi các ngón tay.
 
-### 3.2.3. Cơ duỗi cổ tay quay ngắn (extensor carpi radialis brevis)
+### Cơ duỗi cổ tay quay ngắn (extensor carpi radialis brevis)
 
 **Nguyên ủy:** mỏm trên lồi cầu ngoài xương cánh tay.
 
@@ -5459,7 +5459,7 @@ Các cơ nhóm ngoài do thần kinh quay vận động, các cơ còn lại do 
 
 **Động tác:** duỗi và dạng cổ tay.
 
-### 3.2.4. Cơ duỗi các ngón (extensor digitorum)
+### Cơ duỗi các ngón (extensor digitorum)
 
 **Nguyên ủy:** mỏm trên lồi cầu ngoài xương cánh tay, mạc cẳng tay.
 
@@ -5467,7 +5467,7 @@ Các cơ nhóm ngoài do thần kinh quay vận động, các cơ còn lại do 
 
 **Động tác:** duỗi ngón tay và cổ tay.
 
-### 3.2.5. Cơ duỗi ngón út (extensor digiti minimi)
+### Cơ duỗi ngón út (extensor digiti minimi)
 
 **Nguyên ủy:** mỏm trên lồi cầu ngoài xương cánh tay, mạc cẳng tay.
 
@@ -5622,7 +5622,7 @@ Nhánh gan tay sâu (deep palmar branch of radial artery) cùng động mạch q
 
 Cuối cùng động mạch trụ tạo thành cung động mạch gan tay nông (superficial palmar arterial arch) ở bàn tay.
 
-### 4.1.2. Động mạch quay
+### Động mạch quay
 
 Từ chỗ xuất phát, động mạch quay đi hướng về phía ngoài cẳng tay. Phía trước và phía ngoài, động mạch quay bị che phủ bởi cơ cánh tay quay, cơ tùy hành của động mạch quay. Phía trong, ở 1/3 trên, động mạch liên hệ với cơ sấp tròn và ở 2/3 dưới là cơ gấp cổ tay quay. Ngay dưới sau động mạch là các cơ bọc mặt trước xương quay như cơ nhị đầu cánh tay, cơ sấp tròn, đầu quay cơ gấp các ngón nông, cơ gấp ngón cái dài. Ở 1/3 dưới, động mạch tựa vào mặt trước đầu dưới xương quay, ta có thể bắt mạch quay ở vị trí này. Sau đó, động mạch quay đi vòng ra phía sau để vào hõm lào rồi vào bàn tay. Hõm lào được giới hạn bởi phía trong là gân cơ duỗi ngón cái dài, phía ngoài là gân cơ dạng ngón cái dài và duỗi ngón cái ngắn.
 
@@ -5634,7 +5634,7 @@ Nhánh bên
 - Động mạch ngón cái chính (*princeps pollicis artery*).
 - Cuối cùng, động mạch quay nối với nhánh gan tay sâu của động mạch trụ để tạo thành cung động mạch gan tay sâu ở bàn tay.
 
-### 4.1.3. Mạng mạch quanh khớp khuỷu
+### Mạng mạch quanh khớp khuỷu
 
 Ở khuỷu có hai vòng nối động mạch quanh các mỏm trên lồi cầu xương cánh tay.
 
@@ -5642,21 +5642,21 @@ Vòng nối quanh mỏm trên lồi cầu trong tạo thành do sự thông nố
 
 Vòng nối quanh mỏm trên lồi cầu ngoài tạo thành do sự thông nối giữa các nhánh động mạch bên giữa, động mạch bên quay, động mạch gian cốt quặt ngược của động mạch gian cốt sau và động mạch quặt ngược quay.
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Ngoài các tĩnh mạch nông còn có các tĩnh mạch sâu đi cùng động mạch. Mỗi động mạch ở cẳng tay có hai tĩnh mạch sâu đi cùng.
 
-## 4.3. Thần kinh *(xem thêm module Thần kinh)*
+## Thần kinh *(xem thêm module Thần kinh)*
 
-### 4.3.1. Thần kinh trụ
+### Thần kinh trụ
 
 Thần kinh trụ đi từ phía sau mỏm trên lồi cầu trong đến phía ngoài xương đậu rồi đi phía trước mạc giữa gân gấp để vào bàn tay. Ở cẳng tay thần kinh trụ nằm trước cơ gấp các ngón sâu và sau cơ gấp cổ tay trụ. Thần kinh trụ đi phía trong động mạch trụ ở đoạn 2/3 dưới cẳng tay.
 
-## 4.3.2. Thần kinh giữa
+## Thần kinh giữa
 
 Thần kinh giữa đi từ giữa nếp gấp khuỷu đến giữa nếp gấp cổ tay theo trục giữa cẳng tay (vì vậy có tên là thần kinh giữa). Thần kinh đi sâu dưới cơ sấp tròn hoặc giữa hai đầu của cơ này, sâu hơn cơ sấp cổ tay quay, cơ gấp các ngón nông (trong bao cơ này) và cơ gan tay dài. Phía sau thần kinh giữa là các cơ phủ trước xương trụ: cơ cánh tay, cơ gấp các ngón sâu. Thần kinh giữa bắt chéo động mạch trụ ở 1/3 trên cẳng tay và đi kèm với động mạch giữa. Thần kinh giữa vận động tất cả các cơ vùng cẳng tay trước (trừ cơ sấp cổ tay trụ và nửa trong cơ gấp các ngón sâu thì được vận động bởi thần kinh trụ). Riêng nhánh vận động cho cơ sấp vuông gọi là dây thần kinh gian cốt trước (*anterior interosseous nerve*). Ở 1/3 dưới cẳng tay, thần kinh giữa đi cùng với bốn gân cơ gấp các ngón nông, thần kinh là thành phần nông nhất và ngoài nhất so với các gân này.
 
-## 4.3.3. Thần kinh quay
+## Thần kinh quay
 
 Thần kinh quay khi xuống khuỷu thì đi trong rãnh giữa cơ nhị đầu cánh tay ở trong và cơ cánh tay quay, cơ duỗi cổ tay quay ở ngoài. Thần kinh cho các nhánh vận động cho cơ cánh tay quay, cơ duỗi cổ tay quay dài, cơ duỗi cổ tay quay ngắn. Khi đến vị trí ngang mỏm trên lồi cầu ngoài, thần kinh quay chia hai nhánh, nhánh nông và nhánh sâu (gọi là thần kinh gian cốt sau).
 
@@ -5706,7 +5706,7 @@ D. Ở vị trí xuất phát, động mạch trụ nông hơn động mạch qu
 4. Saladin KS (2014). *Human Anatomy*, 4th edition, Nhà xuất bản McGraw Hill, New York.
 5. Standring S (2015). *Gray's Anatomy*, 41st edition, Elsevier, London.
 
-# 35. CỔ TAY – BÀN TAY
+# CỔ TAY – BÀN TAY
 **TS.BS. Trang Mạnh Khôi – TS.BS. Nguyễn Hoàng Vũ**
 
 MỤC TIÊU BÀI GIẢNG
@@ -5719,8 +5719,8 @@ MỤC TIÊU BÀI GIẢNG
 
 Bàn tay liên tục với cẳng tay qua cổ tay. Các xương cổ tay khớp với xương cẳng tay ở phía trên và xương bàn tay ở phía dưới cho phép bàn tay vận động một cách linh hoạt, thích nghi với các hoạt động đa dạng và khéo léo của con người.
 
-## 1. XƯƠNG KHỚP CỔ TAY VÀ BÀN TAY
-### 1.1. Xương cổ tay
+## XƯƠNG KHỚP CỔ TAY VÀ BÀN TAY
+### Xương cổ tay
 Khối xương cổ tay (*carpus*) có tám xương xếp thành hai hàng trên và dưới. Tính từ ngoài vào trong, hàng trên có bốn xương là xương thuyền (*scaphoid*), xương nguyệt (*lunate*), xương tháp (*triquetrum*), xương đậu (*pisiform*); hàng dưới có bốn xương là xương thang (*trapezium*), xương thê (*trapezoid*), xương cả (*capitate*), xương móc (*hamate*).
 
 Khi gấp bàn tay, các xương hàng trên liền với xương cẳng tay, các xương hàng dưới đi theo xương đốt bàn tay gấp vào xương hàng trên.
@@ -5729,7 +5729,7 @@ Nhìn chung mỗi xương có sáu mặt. Các mặt không tiếp khớp là m�
 
 Nhìn chung, các xương cổ tay có thể ví như một ổ bi nằm giữa hai xương cẳng tay và năm xương bàn tay giúp cử động cổ tay được mềm mại và linh hoạt. Các xương cổ tay thường ít gãy, nhưng khi gãy, vị trí thường gãy là eo xương thuyền.
 
-## 1.2. Các xương đốt bàn tay
+## Các xương đốt bàn tay
 
 Khối xương đốt bàn tay (*metacarpus*) gồm có năm xương được gọi theo số thứ tự từ ngoài vào trong là từ I đến V (một số tài liệu dùng số 1 đến 5).
 
@@ -5772,7 +5772,7 @@ Chỏm có hình chỏm cầu để khớp với nền đốt gần của xươn
 **Hình 35.1.** Các xương cổ tay và bàn tay
 *(Nguồn: Sobotta’s Atlas of Human Anatomy)*
 
-## 1.3. Các xương ngón tay
+## Các xương ngón tay
 
 Trừ ngón cái có hai đốt, các ngón còn lại mỗi ngón có ba xương đốt ngón (*phalynx*) là đốt gần, đốt giữa, đốt xa theo thứ tự đi từ xương đốt bàn tay xuống (thực tế thường gọi đơn giản là đốt 1, đốt 2, đốt 3). Mỗi đốt xương cũng có nền, thân và chỏm.
 
@@ -5784,11 +5784,11 @@ Trừ ngón cái có hai đốt, các ngón còn lại mỗi ngón có ba xươn
 
 Các đốt ngón, cũng như các xương bàn dễ gãy do ở ngay dưới da phía mu bàn tay là nơi dùng để che đỡ. Khi gãy, xương dễ bị gập góc, di lệch làm giảm hoặc mất cử động gấp, duỗi các ngón và có thể làm ngón tay chồng lên nhau khi bàn tay nắm lại.
 
-## 1.4. Khớp quay cổ tay
+## Khớp quay cổ tay
 
 Khớp quay cổ tay (*radiocarpal joint*) khớp giữa mặt dưới đầu dưới xương quay với các xương cổ tay. Khi chống bàn tay, trọng lượng cơ thể truyền qua xương quay xuống bàn tay.
 
-### 1.4.1. Mặt khớp
+### Mặt khớp
 
 Mặt dưới của đầu dưới xương quay là một hõm khớp hình tam giác, ở giữa có một gờ nhỏ chia hõm làm hai diện. Diện ngoài hình tam giác tiếp khớp với xương thuyền. Diện trong hình tứ giác tiếp khớp với xương nguyệt.
 
@@ -5823,7 +5823,7 @@ Các xương cổ tay gồm: xương thuyền, xương nguyệt, xương tháp t
 **Hình 35.2.** Thiết đồ đứng ngang qua cổ tay
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 1.4.2. Phương tiện nối khớp
+## Phương tiện nối khớp
 
 **Bao khớp** cổ tay dày ở trước, mỏng ở sau và rất chắc ở hai bên.
 
@@ -5839,21 +5839,21 @@ Các xương cổ tay gồm: xương thuyền, xương nguyệt, xương tháp t
 
 **Bao hoạt dịch** lót ở mặt trong bao khớp. Do mặt sau bao khớp mỏng, bao hoạt dịch có thể chui qua tạo nên các túi bịt hoạt dịch.
 
-### 1.4.3. Động tác
+### Động tác
 
 Khớp cổ tay quay chủ yếu làm động tác gấp và duỗi, với biên độ gấp khoảng $90^\circ$ và duỗi $60^\circ$, ngoài ra có thể khép $45^\circ$ và dạng $30^\circ$. Cổ tay gấp nhiều hơn duỗi và khép nhiều hơn dạng, Do đó, các xương cổ tay sát với nhau khi duỗi, dạng và lỏng lẻo khi gấp, khép.
 
 Ngoài khớp quay cổ tay, ở cổ tay còn có các khớp liên xương cổ tay (*intercarpal joints*) khớp giữa các xương cổ tay, khớp tháp-đậu khớp giữa xương tháp với xương đậu, khớp cổ tay-bàn tay (*carpometacarpal joints*), các khớp liên đốt bàn tay (*intermetacarpal joints*), các khớp bàn-ngón tay (*metacarpophalangeal joints*), các khớp liên đốt ngón tay (*interphalangeal joints*).
 
-## 2. DA VÀ TỔ CHỨC DƯỚI DA
+## DA VÀ TỔ CHỨC DƯỚI DA
 
-### 2.1. Da
+### Da
 
 Da ở mu tay mỏng, di động và thường có nhiều lông. Da ở mặt gan tay dày, không có lông, đầu ngón tay có vân tay đặc trưng cho từng người. Dưới da mặt gan tay có các đầu tận thần kinh cảm giác và nhiều tuyến mồ hôi nhưng không có tuyến bã.
 
 Ở mặt sau cổ tay có các nếp ngang, các nếp này sẽ rõ ràng hơn khi duỗi cổ tay. Ở mặt trước cổ tay thường có ba nếp ngang theo thứ tự từ trên xuống là nếp gần, nếp giữa, nếp xa. Nếp gần tương ứng với giới hạn của bao hoạt dịch, nếp giữa tương ứng với khớp quay-cổ tay và nếp xa tương ứng với bờ trên mạc giữ gân gấp. Mặt gan bàn tay có nhiều nếp (chỉ tay) trong đó có ba nếp chính là một nếp dọc và hai nếp ngang. Nếp dọc uốn cong ôm lấy mô cái và kết thúc gần nếp xa cổ tay. Hai nếp ngang đi ngang lòng bàn tay, nếp trên bắt đầu khoảng giữa lòng bàn tay, nối với nếp dọc và đi về mô út, nếp dưới bắt đầu ở gần khoảng giữa ngón 2 và ngón 3 đi vào cạnh trong bàn tay. Điểm bắt đầu, kết thúc hoặc hình dạng của các nếp này có thể khác nhau giữa các cá thể.
 
-### 2.2. Mạc nông
+### Mạc nông
 
 Ở gan tay, mạc nông dày ở giữa gọi là cân gan tay (*palmar aponeurosis*) và mỏng ở hai bên mô cái và mô út. Ở phía mô cái, mạc bám từ bờ ngoài xương đốt bàn I đến bờ trước xương đốt bàn III. Giữa ô mô cái và ô mô út là ô giữa có gân các cơ gấp.
 
@@ -5871,7 +5871,7 @@ Mạc giữ gân duỗi là một dải xơ sợi bắt ngang phía sau cổ tay
 
 Phía trước mỗi ngón tay, cân gan tay liên tục với bao xơ ngón tay. Bao xơ bám vào mặt trước của xương đốt ngón tay. Vì vậy, bao xơ đi qua ba khớp: khớp bàn ngón, khớp liên đốt gần, khớp liên đốt xa. Phía trước các khớp, bao xơ lỏng lẻo, tạo thành phần vòng bao xơ. Riêng phía trước các đốt gần và đốt giữa có các sợi đan chéo nhau rất chắc gọi là phần chéo bao xơ.
 
-## 2.3. Mạch máu
+## Mạch máu
 
 Da ở mặt trước cổ tay được cấp máu bởi các nhánh nông của động mạch quay, động mạch trụ. Da phía mô cái được cấp máu từ các nhánh xuyên của nhánh gan tay nông và động mạch ngón cái chính. Da mô út được cấp máu từ các nhánh xuyên của động mạch trụ. Phần còn lại da mặt gan tay được cấp máu từ các nhánh của động mạch gan ngón chung đi xuyên qua cân gan tay và các nhánh từ động mạch quay ngón trỏ, các động mạch gan ngón riêng.
 
@@ -5881,35 +5881,35 @@ Các tĩnh mạch mu ngón tay ở hai bên các ngón tay sẽ nối nhau hình
 
 Các tĩnh mạch gan ngón tay sẽ nối với tĩnh mạch mu ngón tay tương ứng bằng những nhánh tĩnh mạch đi xuyên qua khoảng giữa các chỏm xương bàn.
 
-## 2.4. Thần kinh
+## Thần kinh
 
 Mặt gan tay có nhánh bì của thần kinh giữa ở phía ngoài, của thần kinh trụ ở phía trong, của thần kinh quay và thần kinh cơ bì ở phía trên.
 
 Mu tay có các nhánh bì mu tay của thần kinh quay và thần kinh trụ.
 
-# 3. CƠ
+# CƠ
 
 Ở gan tay có các gân gấp từ cẳng tay và các cơ nội tại bàn tay, ở mu tay chỉ có các gân cơ duỗi từ cẳng tay. Các gân gấp và gân duỗi từ cẳng tay đã được mô tả ở bài *Khuỷu – Cẳng tay*.
 
 Các cơ nội tại bàn tay chia thành ba nhóm: nhóm cơ mô cái ở ngoài, nhóm cơ mô út ở trong, các cơ giun và cơ gian cốt ở giữa.
 
-## 3.1. Các cơ mô cái
+## Các cơ mô cái
 
-### 3.1.1. Cơ dạng ngón cái ngắn (abductor pollicis brevis)
+### Cơ dạng ngón cái ngắn (abductor pollicis brevis)
 
 - Nguyên ủy: mạc giữ gân gấp, củ xương thuyền, củ xương thang.
 - Bám tận: phía ngoài nền xương đốt gần ngón cái.
 - Động tác: dạng ngón cái và phần nào đối ngón cái.
 - Thần kinh: thần kinh giữa.
 
-### 3.1.2. Cơ gấp ngón cái ngắn (flexor pollicis brevis)
+### Cơ gấp ngón cái ngắn (flexor pollicis brevis)
 
 - Nguyên ủy: cơ gấp ngón cái ngắn có hai đầu: đầu nông bám vào củ xương thang, mạc giữ gân gấp; đầu sâu bám vào xương thê và xương cả.
 - Bám tận: đầu nông bám vào phía ngoài của nền xương đốt gần ngón cái; đầu sâu bám vào phía trong của nền xương đốt gần ngón cái.
 - Động tác: gấp đốt gần ngón cái.
 - Thần kinh: thần kinh giữa (đầu nông) và nhánh sâu thần kinh trụ (đầu sâu).
 
-### 3.1.3. Cơ đối ngón cái (opponens pollicis)
+### Cơ đối ngón cái (opponens pollicis)
 
 - Nguyên ủy: mạc giữ gân gấp, củ xương thang.
 - Bám tận: bờ ngoài của xương bàn I.
@@ -6004,7 +6004,7 @@ Có bốn cơ gian cốt mu tay nằm giữa các xương bàn và được đá
 
 *Thần kinh:* nhánh sâu thần kinh trụ.
 
-### 3.4.2. Cơ gian cốt gan tay (palmar interossei)
+### Cơ gian cốt gan tay (palmar interossei)
 
 Có ba cơ gian cốt gan tay được đánh số từ ngoài vào trong là 1, 2, 3.
 
@@ -6061,21 +6061,21 @@ Có ba cơ gian cốt gan tay được đánh số từ ngoài vào trong là 1,
 **Hình 35.6.** Các cơ gian cốt: A. Cơ gian cốt mu tay; B. Cơ gian cốt gan tay
 (Nguồn: Sobotta's Atlas of Human Anatomy)
 
-## 4. MẠCH VÀ THẦN KINH
+## MẠCH VÀ THẦN KINH
 
-### 4.1. Động mạch
+### Động mạch
 
 Mu tay được cấp máu bởi mạng mu cổ tay *(dorsal carpal anastomosis)* qua các động mạch mu bàn tay *(dorsal metacarpal artery)* và các động mạch mu ngón tay *(dorsal digital artery)*. Mạng mu cổ tay tạo bởi các nhánh mu cổ tay của động mạch quay và động mạch trụ.
 
 Gan tay cũng được cấp máu bởi động mạch trụ và động mạch quay. Hai động mạch này thông nối nhau rất phong phú ở cổ tay và hình thành cung động mạch gan tay nông và cung động mạch gan tay sâu ở gan tay.
 
-### 4.1.1. Cung động mạch gan tay nông
+### Cung động mạch gan tay nông
 
 Cung gan tay nông được tạo thành do sự tiếp nối của động mạch trụ với nhánh gan tay nông của động mạch quay. Động mạch trụ đi xuống bên ngoài xương đậu, cùng với thần kinh trụ, nằm sau cơ gan tay ngắn. Sau đó, động mạch đi hướng ra ngoài theo một đường vạch từ bờ ngoài xương đậu đến kẽ ngón 2 và ngón 3, đi giữa cân gan tay và các gân gấp rồi nối với nhánh gan tay nông của động mạch quay.
 
 Cung gan tay nông cho ba nhánh động mạch gan ngón chung *(common palmar digital artery)*, mỗi động mạch gan ngón chung cho hai nhánh động mạch gan ngón riêng *(proper palmar digital artery)* đi hai bên ngón tay và cấp máu cho ba ngón rưỡi trong. Riêng bờ ngoài ngón trỏ có động mạch quay ngón trỏ, là nhánh của động mạch quay.
 
-### 4.1.2. Cung động mạch gan tay sâu
+### Cung động mạch gan tay sâu
 
 Cung gan tay sâu tạo nên do sự nối tiếp của động mạch quay và nhánh gan tay sâu của động mạch trụ. Động mạch quay sau khi đi qua mặt sâu của các gân cơ dạng ngón cái dài, cơ duỗi ngón cái ngắn, cơ duỗi ngón cái dài ở cổ tay thì đi vào gan tay giữa hai xương đốt bàn I và II. Ở đây động mạch quay cho nhánh động mạch ngón cái chính *(princeps pollicis artery)* và động mạch quay ngón trỏ *(radialis indicis artery)* cấp máu cho một ngón rưỡi bên ngoài. Động mạch quay chui qua giữa hai đầu của cơ khép ngón cái ngắn, đi trước nền xương bàn II, III, IV và nối với nhánh gan tay sâu của động mạch trụ.
 
@@ -6083,7 +6083,7 @@ Cung gan tay sâu cho ba động mạch gan đốt bàn tay *(metacarpal palmar 
 
 Nên chú ý rằng các thần kinh và mạch máu gan ngón không tiếp xúc với các xương đốt ngón mà tiếp xúc với bao xơ ngón tay. Cho nên khi rạch dọc ngón tay trong phẫu thuật, nên rạch da sát với xương để tránh làm tổn thương mạch máu và thần kinh.
 
-### 4.2. Tĩnh mạch
+### Tĩnh mạch
 
 Các tĩnh mạch sâu đi cùng động mạch tương ứng và đổ về tĩnh mạch quay, tĩnh mạch trụ.
 
@@ -6153,7 +6153,7 @@ Thần kinh quay không vận động các cơ bàn tay mà chỉ làm nhiệm v
 2. Putz R, Pabst R (2008), *Sobotta Atlas of Human Anatomy*, $14^{\text{th}}$ edition, Elsevier, Munich.
 3. Standring S (2015). *Gray's Anatomy*, $41\text{st}$ edition, Elsevier, London.
 
-# 36. ĐAI HÔNG VÀ VÙNG MÔNG
+# ĐAI HÔNG VÀ VÙNG MÔNG
 TS.BS. Nguyễn Hoàng Vũ - ThS.BS. Nguyễn Trường Kỳ
 
 MỤC TIÊU BÀI GIẢNG
@@ -6166,11 +6166,11 @@ Cũng như chi trên, chi dưới có đai hông, hay đai chậu (*pelvic girdl
 
 Vùng mông gồm các phần mềm nằm phía sau ngoài xương chậu và đầu trên xương đùi. Là một vùng quan trọng có nhiều cơ, mạch máu và thần kinh từ chậu hông đi ra rồi đi xuống mặt sau đùi. Vùng mông được giới hạn ở trên là mào chậu, ở dưới là nếp lằn mông, ở trong là bờ ngoài xương cùng và xương cụt, ở ngoài là đường kẻ từ gai chậu trước trên đến bờ trước mấu chuyển lớn xương đùi.
 
-## 1. XƯƠNG KHỚP
+## XƯƠNG KHỚP
 
 Vùng mông có các xương của đai chậu và khớp hông. Xương cùng được mô tả trong bài *Cột sống*, khớp hông mô tả trong bài *Khớp hông và vùng đùi*.
 
-### 1.1. Xương hông (*hip bone*)
+### Xương hông (*hip bone*)
 
 Xương hông (theo tiếng Latin là *os coxae*) là một xương dẹt, được hợp thành bởi ba xương là **xương chậu** (*ilium*), **xương ngồi** (*ischium*) và **xương mu** (*pubis*). Lúc mới sinh, giữa các xương này khớp với nhau bằng loại khớp sụn có dạng chữ “Y” và các đường khớp này gặp nhau tại trung tâm ổ cối (*acetabulum*). Đến tuổi trưởng thành thì ba xương này hợp nhất thành xương hông và ổ cối là nơi có sự hiện diện của cả ba xương.
 
@@ -6178,31 +6178,31 @@ Một số tác giả gọi xương chậu (*ilium*) là xương cánh chậu. K
 
 Bài này mô tả xương chậu, xương ngồi, xương mu như ba xương riêng biệt.
 
-#### 1.1.1. Xương chậu
+#### Xương chậu
 
 Xương chậu là xương lớn nhất trong ba xương hình thành xương hông, chiếm phần phía trên ổ cối. Phần dưới xương chậu gọi là thân xương chậu, nhỏ hơn phần trên và tham gia tạo thành 2/5 trên của ổ cối. Phần trên xòe rộng, gọi là cánh chậu. Cánh chậu có hai mặt là mặt ngoài gọi là diện mông (*gluteal surface*), mặt trong trơn láng gọi là hố chậu (*iliac fossa*) và bốn bờ là bờ trên, bờ trước, bờ sau và bờ trong.
 
-### 1.1.1.1. Bờ trên
+### Bờ trên
 
 Bờ trên dày, gọi là mào chậu (*iliac crest*), có hai mép là mép ngoài và mép trong, bắt đầu từ gai chậu trước trên (*superior anterior iliac spine*) cong lồi lên trên, đi về phía sau và kết thúc ở gai chậu sau trên (*superior posterior iliac spine*). Gai chậu trước trên lồi rõ và có thể sờ được dưới da, ở đầu ngoài nếp lằn bẹn, là nơi bám của dây chằng bẹn. Gai chậu sau trên không sờ được dưới da nhưng có thể xác định được là chỗ lõm trên da, ngoài mỏm gai đốt sống cùng 2 khoảng 4 cm. Điểm cao nhất của mào chậu nằm lệch về phía sau điểm giữa, ngang mức với thân đốt sống thắt lưng 4 ở người trưởng thành và ngang đốt sống thắt lưng 5 ở trẻ dưới 10 tuổi.
 
-### 1.1.1.2. Bờ trước
+### Bờ trước
 
 Bờ trước từ gai chậu trước trên đi xuống ổ cối. Đoạn trên hơi lồi ra trước, ở đoạn dưới, phía trên ổ cối có gai chậu trước dưới (*inferior anterior iliac spine*).
 
-### 1.1.1.3. Bờ sau
+### Bờ sau
 
 Bờ sau lồi lõm không đều. Bắt đầu từ gai chậu sau trên đi hướng xuống đến gai chậu sau dưới (*superior posterior iliac spine*) rồi đi ra trước khoảng 3 cm, sau đó lại đi xuống dưới và ra sau để khớp với bờ sau xương ngồi. Do đó, từ phía dưới gai chậu sau dưới bờ sau lõm vào gọi là khuyết ngồi lớn (*greater sciatic notch*). Như vậy, khuyết ngồi lớn được tạo bởi cả xương chậu (ở đoạn trên và một phần đoạn dưới) và xương ngồi (ở đoạn dưới).
 
-### 1.1.1.4. Bờ trong
+### Bờ trong
 
 Bờ trong gọi là đường cung (*arcuate line*), chạy chéo ra trước và xuống dưới, đến ngành chậu mu và nối tiếp nối với xương mu.
 
-### 1.1.1.5. Mặt ngoài
+### Mặt ngoài
 
 Mặt ngoài cánh chậu gọi là mặt mông hay diện mông, có ba đường mông (*gluteal line*) là đường mông dưới, đường mông trước và đường mông sau. Giữa các đường mông là nơi bám của các cơ vùng mông.
 
-### 1.1.1.6. Mặt trong
+### Mặt trong
 
 Mặt trong cánh chậu gọi là hố chậu, hơi lõm và trơn láng, hướng lên trên và ra trước và tạo nên thành sau ngoài của chậu hông lớn. Hố chậu được giới hạn phía trên bởi mào chậu, phía trước bởi bờ trước, phía sau bởi bờ trong. Mật độ xương ở phần trên hố chậu khá mỏng, đặc biệt là ở phụ nữ tuổi mãn kinh.
 
@@ -6213,13 +6213,13 @@ Phía sau mặt trong có một diện khớp xù xì hình dạng như loa tai,
 **Hình 36.1.** Các xương tạo thành xương hông
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 1.1.2. Xương ngồi
+## Xương ngồi
 
 Xương ngồi tạo nên phần sau dưới của xương hông, gồm thân xương ngồi và ngành xương ngồi. Thân xương ngồi khớp với xương chậu và xương mu ở trên tại ổ cối (xương ngồi chiếm phần sau dưới ổ cối).
 
 Ngành xương ngồi liên tục với ngành dưới xương mu thành ngành ngồi mu (*ischiopubic ramus*), tạo nên bờ dưới trong của lỗ bịt (*obturator foramen*). Mặt trước dưới ngành xương ngồi thì gồ ghề, là nơi bám của các cơ mặt trong đùi. Bờ sau xương ngồi tham gia hình thành bờ dưới khuyết ngồi lớn như đã nói ở trên. Dưới khuyết ngồi lớn nhô ra một mỏm có hình tam giác gọi là gai ngồi (*ischial spine*) và dưới gai ngồi có khuyết ngồi bé (*lesser sciatic notch*). Dưới khuyết ngồi bé là ụ ngồi (*sciatic tuberosity*) có bề mặt xù xì, là nơi chịu sức nặng của cơ thể khi ngồi và là nơi bám của các cơ mặt sau đùi.
 
-## 1.1.3. Xương mu
+## Xương mu
 
 Xương mu tạo nên phần trước trong của xương hông và phần trước ổ cối, là nơi bám của các cơ mặt trong đùi. Xương mu gồm thân xương mu ở trong và hai ngành xương mu (ngành trên và ngành dưới) ở ngoài.
 
@@ -6229,17 +6229,17 @@ Ngành trên xương mu từ thân xương mu đi lên trên, ra ngoài và ra s
 
 Ngành dưới xương mu từ phần dưới ngoài thân xương mu đi xuống dưới, ra ngoài và liên tục với ngành xương ngồi ở bờ dưới lỗ bịt.
 
-### 1.1.4. Ổ cối (*acetabulum*)
+### Ổ cối (*acetabulum*)
 
 Ổ cối là một hõm hình chén nằm ở giữa mặt ngoài xương hông. Bờ ổ cối hơi nhô lên và chạy xung quanh ổ cối. Bờ ổ cối không liên tục mà có một khuyết ở dưới gọi là khuyết ổ cối (*acetabular notch*). Phần giữa đáy ổ cối kéo dài đến khuyết ổ cối thì hõm sâu và xù xì gọi là hố ổ cối, phần này gọi là phần không khớp vì không tiếp xúc với chỏm xương đùi. Phần còn lại xung quanh hố ổ cối thì trơn láng gọi là diện nguyệt (*lunate surface*), là phần khớp với chỏm xương đùi.
 
 Tất cả ba xương tạo thành xương hông đều tham gia hợp thành ổ cối. Xương mu chiếm $1/5$ trước trên, xương ngồi $2/5$ sau dưới, xương chậu chiếm phần còn lại ở phía trên.
 
-### 1.1.5. Lỗ bịt
+### Lỗ bịt
 
 Lỗ bịt là một lỗ hồng có hình bầu dục ở trước và dưới ổ cối, giữa xương mu và xương ngồi. Lỗ bịt được tạo ở trên bởi ngành trên xương mu, ở trong bởi thân và ngành dưới xương mu, ở dưới bởi ngành xương ngồi, ở ngoài bởi bờ trước thân xương ngồi. Lỗ bịt có màng bịt đậy, chỉ để một lỗ, gọi là ống bịt (*obturator canal*), do màng bịt hợp với rãnh bịt) ở phía trên ngoài cho mạch máu và thần kinh bịt đi qua. Mặt trong màng bịt có cơ bịt trong bám, mặt ngoài màng bịt có cơ bịt ngoài và một số sợi của dây chằng mu đùi bám *(xem thêm bài Đùi)*.
 
-## 1.2. Khớp mu (*pubic syphilis*)
+## Khớp mu (*pubic syphilis*)
 
 Khớp mu là loại khớp sụn khớp giữa hai xương mu. Khớp gồm một đĩa sụn gian xương mu (*interpubic disc*) nằm chen giữa hai thân xương mu ở mặt trong và các dây chằng. Dây chằng mu trên (*superior pubic ligament*) đi từ mặt trên xương mu đến đĩa sụn và kéo ra dài ra ngoài đến củ mu. Dây chằng mu dưới (*inferior pubic ligament*) là một cung sợi dày ở mặt dưới của khớp mu, làm cho góc giữa hai xương mu trở nên tròn hơn.
 
@@ -6324,11 +6324,11 @@ Thần kinh bì mông giữa tạo thành bởi ba nhánh thần kinh gai cùng 
 
 Thần kinh bì mông dưới phát sinh từ thần kinh bì đùi sau, phân nhánh vào da của 1/3 dưới vùng mông
 
-## 2.3. Mạc nông
+## Mạc nông
 
 Ở trên, mạc nông vùng mông dính vào mép ngoài mào chậu và mào xương cùng, phía trước được tăng cường bởi dải chậu chày. Mạc nông chia làm hai lá bọc lấy cơ mông lớn rồi bọc lấy cơ căng mạch đùi. Mạc nông vùng mông lấp đầy bởi mỡ, nhất là ở nữ.
 
-## 3. CƠ
+## CƠ
 
 Cơ của đai chậu gồm các cơ bám vào xương chậu, cột sống hoặc xương đùi, có tác dụng giữ tư thế khung chậu, gấp duỗi khớp háng, xoay trong, xoay ngoài, khép đùi. Một số cơ đã được mô tả trong nhóm cơ thân mình như cơ chậu, cơ thắt lưng,... Các cơ khép đùi sẽ mô tả trong bài Đùi. Bài này mô tả các cơ vùng mông, là những cơ làm động tác duỗi, dạng, xoay ngoài đùi.
 
@@ -6338,9 +6338,9 @@ Nhóm cơ chậu – mấu chuyển: cơ căng mạc đùi, cơ mông lớn, cơ
 
 Nhóm cơ ụ ngồi – xương mu – mấu chuyển: cơ sinh đôi trên, cơ sinh đôi dưới, bịt trong, cơ bịt ngoài, cơ vuông đùi. Động tác của các cơ này là xoay ngoài, xoay trong đùi nhưng chức năng chính của chúng là giữ vững tư thế của khớp hông hơn là cử động.
 
-### 3.1. Nhóm cơ chậu – mấu chuyển
+### Nhóm cơ chậu – mấu chuyển
 
-#### 3.1.1. Cơ căng mạc đùi (tensor faciate latae)
+#### Cơ căng mạc đùi (tensor faciate latae)
 
 *Nguyên ủy:* bám vào mép ngoài mào chậu một đoạn khoảng 5 cm phía trước và gai chậu trước trên.
 
@@ -6350,7 +6350,7 @@ Nhóm cơ ụ ngồi – xương mu – mấu chuyển: cơ sinh đôi trên, c�
 
 *Thần kinh:* thần kinh mông trên.
 
-#### 3.1.2. Cơ mông lớn (gluteus maximus)
+#### Cơ mông lớn (gluteus maximus)
 
 Cơ mông lớn là cơ nông nhất, lớn nhất vùng mông, có hình tứ giác, phủ gần hết vùng mông.
 
@@ -6362,7 +6362,7 @@ Bám tận: bám vào dải chậu chày, lồi củ cơ mông của xương đ�
 
 Thần kinh: thần kinh mông dưới.
 
-### 3.1.3. Cơ mông nhỡ (gluteus medius)
+### Cơ mông nhỡ (gluteus medius)
 
 Nguyên ủy: đoạn 3/4 trước của mào chậu, mặt ngoài cánh chậu khoảng giữa đường mông sau và đường mông trước.
 
@@ -6372,7 +6372,7 @@ Bám tận: mấu chuyển lớn xương đùi.
 
 Thần kinh: thần kinh mông trên.
 
-### 3.1.4. Cơ mông bé (gluteus minimus)
+### Cơ mông bé (gluteus minimus)
 
 Nguyên ủy: mặt ngoài cánh chậu, giữa đường mông trước và đường mông dưới.
 
@@ -6382,7 +6382,7 @@ Bám tận: mấu chuyển lớn xương đùi.
 
 Thần kinh: thần kinh mông trên.
 
-### 3.1.5. Cơ hình lê (piriformis)
+### Cơ hình lê (piriformis)
 
 Cơ hình lê nằm khoảng giữa vùng mông, cùng lớp với cơ mông nhỡ. Cơ có ý nghĩa là dùng làm mốc để tìm bó mạch thần kinh vùng mông. Mạch và thần kinh vùng mông chia thành hai nhóm, một nhóm xuất hiện ở bờ trên cơ hình lê và một nhóm ở bờ dưới cơ hình lê.
 
@@ -6394,9 +6394,9 @@ Bám tận: đi qua khuyết ngồi lớn rồi đến bám vào mấu chuyển 
 
 Thần kinh: thần kinh cơ hình lê (từ thần kinh gai sống cùng 1 – cùng 2).
 
-## 3.2. Nhóm cơ ụ ngồi – xương mu – mấu chuyển
+## Nhóm cơ ụ ngồi – xương mu – mấu chuyển
 
-### 3.2.1. Cơ bịt ngoài (obturator externus)
+### Cơ bịt ngoài (obturator externus)
 
 Nguyên ủy: mặt ngoài màng bịt, ngành xương mu và ngành xương ngồi.
 
@@ -6442,7 +6442,7 @@ Bám tận: mấu chuyển lớn xương đùi.
 
 Thần kinh: cơ sinh đôi trên được chi phối bởi nhánh cơ bịt trong, cơ sinh đôi dưới được chi phối bởi nhánh thần kinh cơ vuông đùi của thần kinh mông dưới.
 
-## 3.2.4. Cơ vuông đùi (quadratus femoris)
+## Cơ vuông đùi (quadratus femoris)
 
 Cơ vuông đùi dẹt, có hình tứ giác, nằm giữa cơ sinh đôi dưới và bờ trên cơ khép lớn.
 
@@ -6454,13 +6454,13 @@ Bám tận: mào gian mấu xương đùi.
 
 Thần kinh: nhánh thần kinh cơ vuông đùi.
 
-# 4. MẠCH VÀ THẦN KINH
+# MẠCH VÀ THẦN KINH
 
-## 4.1. Động mạch *(xem thêm module Tim mạch)*
+## Động mạch *(xem thêm module Tim mạch)*
 
 Các cơ vùng mông được cấp máu bởi động mạch mông trên và động mạch mông dưới, động mạch mũ đùi ngoài, động mạch thẹn trong, động mạch bịt các nhánh xuyên của động mạch đùi sâu... Bài này mô tả động mạch mông trên và động mạch mông dưới, các động mạch còn lại liên quan với vùng đùi và được mô tả trong bài *Khớp hông và vùng đùi*.
 
-### 4.1.1. Động mạch mông trên (superior gluteal artery)
+### Động mạch mông trên (superior gluteal artery)
 
 Động mạch mông trên là nhánh lớn nhất của thân sau động mạch chậu trong. Từ chậu hông, động mạch qua khuyết ngồi lớn ra vùng mông xuất hiện ở phía trên cơ hình lê, chạy áp sát vào xương rồi chia thành hai nhánh nông và sâu. Trong chậu, động mạch mông trên cấp máu cho cơ hình lê, cơ bịt trong và cho xương chậu.
 
@@ -6544,7 +6544,7 @@ D. Cơ hình lê.
 3. Putz R, Pabst R (1997) Sobotta Atlas of Human Anatomy, $14^\text{th}$ edition, Nhà xuất bản Elsevier, Muchen.
 4. Standring S (2015). Gray's Anatomy, The Anatomy Basis of Clinical Practic, $41^\text{st}$ edition, Churchill Livingstone, New York.
 
-# 37. KHỚP HÔNG VÀ VÙNG ĐÙI
+# KHỚP HÔNG VÀ VÙNG ĐÙI
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -6562,13 +6562,13 @@ Vùng đùi được giới hạn phía trên bởi nếp lần bẹn ở trư�
 
 Vùng đùi gồm các thành phần là xương đùi và khớp hông, da và các mạc dưới da, cơ, mạch máu và thần kinh. Các cơ ở đùi được bao bọc trong một lớp mạc sâu và ngăn thành các nhóm bởi các vách gian cơ xuất phát từ chính lớp mạc sâu này. Động mạch đùi và nhánh chính của nó là động mạch đùi sâu đi ở vùng trước, thần kinh ngồi đi liên tục từ mông xuống vùng đùi sau. Thần kinh đùi cũng đi ở vùng đùi trước và thường phân nhánh ngay khi đi qua dây chằng bẹn. Thần kinh bịt đi ở mặt trong phần trên đùi và cho các nhánh đi trước và sau cơ khép ngắn.
 
-## 1. XƯƠNG ĐÙI (femur)
+## XƯƠNG ĐÙI (femur)
 
-### 1.1. Hình thể ngoài
+### Hình thể ngoài
 
 Xương đùi là xương dài nhất và nặng nhất cơ thể, có một thân và hai đầu.
 
-#### 1.1.1. Đầu trên
+#### Đầu trên
 
 Đầu trên xương đùi gồm chỏm đùi *(head)*, cổ xương đùi *(neck)*, mấu chuyển lớn *(greater trochanter)* và mấu chuyển bé *(lesser trochanter)*, giữa hai mấu chuyển có đường gian mấu *(intertrochanteric line)* ở trước và mào gian mấu *(intertrochanteric crest)* ở sau. Ngoài ra, còn có lồi củ cơ mông *(gluteal tuberosity)*, là nơi bám của cơ mông lớn.
 
@@ -6609,7 +6609,7 @@ Giữa hai hệ thống này có một chỗ yếu ở cổ, nơi dễ xảy ra 
 
 **Hình 37.1.** Góc nghiêng cổ xương đùi, cấu trúc đặc biệt của cổ xương đùi *(Theo Maisonnet J. et Coudane R.; Brizon J. et Castaing J.)*
 
-### 1.1.2. Thân xương đùi (corpus femoris)
+### Thân xương đùi (corpus femoris)
 
 Thân xương đùi được bao xung quanh bởi các cơ vùng đùi và chúng ta không thể sờ được thân xương đùi dưới da.
 
@@ -6619,7 +6619,7 @@ Mặt trước, giữa bờ trong và bờ ngoài, rộng, trơn láng và hơi 
 
 Bờ sau thân xương dày và rất rõ, được gọi là đường ráp (*linea aspera*). Đường ráp có hai mép, mép ngoài (*lateral lip*) và mép trong (*medial lip*), giữa hai mép có những lỗ cho động mạch nuôi xương. Đầu trên đường ráp, mép ngoài chạy về hướng mấu chuyển to và chấm dứt ở lồi củ cơ mông, mép trong xoắn quanh mấu chuyển bé. Đầu trên còn có một gờ chạy từ đường ráp đến mấu chuyển bé, gọi là đường lược (*linea pectinea*). Như vậy, ở đầu trên thân xương, mép trong đường ráp liên tục với đường lược và mép ngoài liên tục với lồi củ cơ mông. Ở $1/3$ dưới thân xương, hai mép tách ra thành hai đường gọi là đường trên lồi cầu ngoài (*lateral supracondylar line*) và đường trên lồi cầu trong (*medial suprcondilar line*) chạy về phía hai lồi cầu tương ứng. Đường trên lồi cầu ngoài và đường trên lồi cầu trong giới hạn nên một tam giác phía sau 1/3 dưới thân xương gọi là **diện khoeo** (*popliteal surface*).
 
-### 1.1.3. Đầu dưới
+### Đầu dưới
 
 Đầu dưới xương đùi có hai lồi cầu, lồi cầu trong (*medial condyle*) và lồi cầu ngoài (*lateral condyle*). Phía trước, hai lồi cầu liên tục với nhau bởi diện bánh chè. Phía sau, giữa hai lồi cầu là hố gian lồi cầu (*intercondylar fossa*). Hố gian lồi cầu cách diện khoeo phía trên bởi đường gian lồi cầu (*intercondylar line*).
 
@@ -6653,7 +6653,7 @@ Lồi cầu ngoài lớn hơn lồi cầu trong. Mặt ngoài có mỏm trên l�
 
 Hố gian lồi cầu ngăn cách giữa hai lồi cầu ở phía sau. Hố gian lồi cầu được giới hạn phía trước bởi bờ dưới diện bánh chè và phía sau bởi đường gian lồi cầu.
 
-## 1.2. Động mạch cho xương đùi
+## Động mạch cho xương đùi
 
 Đầu trên xương đùi được cấp máu bởi một vòng động mạch quanh cổ xương đùi, ngay phía ngoài đường bám của bao khớp hông. Vòng động mạch này được hình thành chủ yếu bởi các nhánh của động mạch mũ đùi trong và động mạch mũ đùi ngoài, một phần từ động mạch mông trên và động mạch mông dưới. Từ vòng động mạch này, các nhánh cổ lên đi xuyên qua bao khớp để lên cổ xương đùi, trở thành vòng động mạch và tạo các vòng nối trong bao khớp. Các mạch máu này rất dễ bị tổn thương khi gãy cổ xương đùi, dẫn đến hoại tử chỏm xương đùi, nhất là trong trường hợp gãy trong bao khớp. Ngoài ra, còn có một nhánh động mạch đi theo dây chằng chỏm đùi, nhánh động mạch này thường xuất phát từ động mạch bịt hoặc động mạch mũ đùi trong.
 
@@ -6702,15 +6702,15 @@ Dây chằng chậu đùi (*iliofemoral ligament*) ở mặt trên và trước 
 
 Dây chừng mu đùi (*pubofemoral ligament*) ở mặt trước dưới bao khớp, đi từ mào bịt, hướng ra ngoài và xuống dưới, lẫn vào các sợi của bao khớp. Dây chằng này ngăn sự dạng quá mức khớp hông.
 
-### 2.4.3. Dây chằng ngồi đùi
+### Dây chằng ngồi đùi
 
 Dây chằng ngồi đùi *(ischiofemoral ligament)* ở mặt sau bao khớp, đi từ xương ngồi đến nền của mấu chuyển lớn, là dây chừng yếu nhất trong ba dây chằng ngoài bao khớp. Ở lớp sâu, mặt sau, các sợi dày lên bao quanh mặt sau cổ xương đùi gọi là dây chằng vòng.
 
-### 2.4.4. Dây chằng chỏm đùi
+### Dây chằng chỏm đùi
 
 Dây chằng chỏm đùi bám từ hõm chỏm đùi đến khuyết ổ cối và dây chằng ngang ổ cối. Là dây chằng yếu và ít quan trọng trong việc giữ khớp gối nhưng trong dây chằng này thường chứa một động mạch đến nuôi chỏm đùi.
 
-## 2.5. Động tác khớp hông
+## Động tác khớp hông
 
 Khớp hông có biên độ cử động rộng, chỉ sau khớp vai, nó có thể gập, duỗi, dạng, khép, xoay trong, xoay ngoài và quay vòng.
 
@@ -6718,9 +6718,9 @@ Biên độ gấp duỗi của khớp hông liên quan đến động tác của
 
 Ở tư thế duỗi, khớp hông có thể dạng đến $60^0$ và khi gấp thì có thể dạng được thêm. Trái lại, biên độ khép khớp hông khoảng $30^0$. Khớp hông xoay ngoài đến $45^0$ và xoay trong đến $30^0$.
 
-# 3. DA VÀ TỔ CHỨC DƯỚI DA VÙNG ĐÙI
+# DA VÀ TỔ CHỨC DƯỚI DA VÙNG ĐÙI
 
-## 3.1. Da
+## Da
 
 Cũng như vùng mông, da ở vùng đùi sau dày hơn vùng đùi trước do thường chịu sức nặng của cơ thể trong tư thế ngồi. Trái lại, da vùng đùi trước trong mỏng và trở nên lỏng lẻo ở người lớn tuổi.
 
@@ -6728,13 +6728,13 @@ Da vùng đùi được cấp máu từ các nhánh của động mạch đùi, 
 
 Cảm giác da vùng mặt trước đùi được chi phối bởi các thần kinh sinh dục đùi, thần kinh chậu bẹn, thần kinh đùi, thần kinh bịt, thần khi bì đùi ngoài. Mặt sau đùi do các thần kinh mông dưới, thần kinh đùi, thần kinh bì đùi sau, thần kinh bì đùi ngoài chi phối.
 
-## 3.2. Mạc dưới da
+## Mạc dưới da
 
-### 3.2.1. Mạc nông
+### Mạc nông
 
 Mạc nông (*superficial fascia*) ở đùi là lớp mô liên kết lỏng lẻo chứa ít mô mỡ. Gần dây chằng bẹn, mạc nông mỏng và có những lỗ nhỏ mà qua đó ta có thể nhìn thấy các mạch máu và các nhánh thần kinh nông. Ở vùng bẹn, mạc nông dày lên và có hai lá, lá nông và lá sâu bọc lấy các hạch bạch huyết, tĩnh mạch hiển lớn và các mạch máu lớp nông. Tĩnh mạch hiển lớn, các nhánh nông của động mạch đùi và động mạch mũ chậu nông chọc qua lá sâu mạc nông làm cho mạc này có nhiều lỗ và được gọi là mạc sàng (*cribriform fascia*).
 
-### 3.2.2. Mạc sâu
+### Mạc sâu
 
 Mạc sâu (*deep fascia*) ở đùi gọi là mạc đùi (*fascia lata*), liên tục với mạc sâu ở vùng mông, vùng bụng, là lớp mô sợi dày và chắc chắn, bao bọc lớp cơ. Ở phần trên và mặt ngoài đùi, mạc đùi hơi dày hơn mặt sau và mặt trong. Khi xuống đến vùng gối, mạc đùi càng dày thêm và được tăng cường bởi cân của cơ nhị đầu đùi ở phía ngoài, cơ may ở phía trong và cơ tứ đầu đùi ở trước. Ở trên, phía sau, mạc đùi bám vào mặt sau xương cùng và các đốt sống cụt, phía ngoài bám vào mép ngoài mào chậu, phía trước bám vào dây chằng bẹn và ngành trên xương mu, phía trong bám vào ngành dưới xương mu, ngành xương ngồi, ụ ngồi và dây chằng cùng – ụ ngồi. Từ mào chậu, mạc đùi phủ lên cơ mông nhỡ và khi đến bờ trên cơ mông lớn thì tách thành hai lá đi trước và sau cơ này, khi đi qua bờ dưới cơ thì hai lá nhập trở lại thành một, xuống mặt sau đùi và liên tục với mạc sâu cẳng chân. Phía trước, mạc đùi phủ lên lớp cơ ở đùi, đến mặt trước gối và liên tục với bao khớp gối.
 
@@ -6742,11 +6742,11 @@ Vì mạc đùi khá dày nên khi có tình trạng bệnh lý ở vùng đùi 
 
 Các thành phần sau đây được hình thành từ mạc sâu.
 
-#### 3.2.2.1. Dải chậu chày
+#### Dải chậu chày
 
 Phần trên mặt ngoài đùi, mạc đùi dày lên hình thành một dải cân chắc khỏe, gọi là **dải chậu chày** (*iliotibial tract*). Đầu trên, dải chậu chày tách thành hai lá, lá nông bám vào mào chậu, lá sâu đi sâu vào lớp cơ và hòa lẫn vào bao khớp hông. Đầu dưới, dải chậu chày bám vào mặt trước ngoài của lồi cầu ngoài xương chày.
 
-#### 3.2.2.2. Các vách gian cơ
+#### Các vách gian cơ
 
 Mặt trong của mạc sâu tách ra hình thành hai vách gian cơ (*intermuscular septum*), vách gian cơ trong (*medial intermuscular septum*) và vách gian cơ ngoài (*lateral intermuscular septum*), cả hai đều bám dọc theo đường ráp xương đùi. Vách gian cơ ngoài dày và chắc, đi từ gân cơ mông lớn đến lồi cầu ngoài xương chày, nằm giữa cơ rộng ngoài ở phía trước và đầu ngắn cơ nhị đầu đùi ở phía sau và là nơi bám cho hai cơ này. Vách gian cơ trong mỏng và yếu hơn, nằm giữa cơ rộng trong ở phía trước và các cơ khép, cơ lược phía sau. Các vách gian cơ co giãn rất hạn chế, vì vậy, khi có hiện tượng làm tăng thể tích bên trong khoang (như sưng phù cơ do chấn thương, chảy máu, nhiễm trùng,...) sẽ làm tăng áp suất bên trong khoang. Nếu không được xử trí kịp thời, hiện tượng này sẽ gây chèn ép mạch máu, thần kinh. Đó là hiện tượng chèn ép khoang.
 
@@ -6797,9 +6797,9 @@ Sự chi phối thần kinh cho các cơ đùi nói chung theo nguyên tắc “
 
 Cơ vùng đùi được cấp máu bởi động mạch đùi sâu (nhánh của động mạch đùi), động mạch bịt và động mạch mông dưới.
 
-## 4.1. Nhóm cơ trước
+## Nhóm cơ trước
 
-### 4.1.1. Cơ may
+### Cơ may
 
 Cơ may (*sartorius*) là cơ dài nhất của cơ thể.
 
@@ -6827,25 +6827,25 @@ Một phần phía trên gân này hòa lẫn với bao khớp gối, phần cò
 
 Tam giác đùi (*femoral triangle*) là một khoảng lõm hình tam giác có đỉnh quay xuống dưới, ở mặt trước trong phần trên đùi, ngay dưới dây chằng bẹn. Tam giác đùi được giới hạn ở ngoài bởi bờ trong cơ may, ở trong bởi bờ trong cơ khép dài, ở trên (gọi là đáy tam giác) là dây chằng bẹn, ở dưới (gọi là đỉnh), là nơi cơ may bắt chéo cơ khép dài. Sàn của tam giác đùi là cơ chậu và cơ thắt lưng lớn ở ngoài, cơ lược và cơ khép dài ở trong. Trần của tam giác được phủ bởi mạc đùi. Động mạch đùi đi từ khoảng giữa phần sàn đến đỉnh tam giác, là thành phần nằm sâu nhất trong tam giác đùi. Thần kinh đùi nằm phía ngoài động mạch đùi và nằm ngoài bao đùi, chia thành nhiều nhánh ngay khi chui vào tam giác đùi. Trong tam giác đùi còn chứa mô mỡ và các hạch bạch huyết.
 
-### 4.1.2. Cơ tứ đầu đùi
+### Cơ tứ đầu đùi
 
 Cơ tứ đầu đùi (*quadriceps femoris*) là cơ duỗi cẳng chân, nó chiếm gần hết mặt trước và hai bên đùi. Cơ tứ đầu đùi gồm bốn cơ hợp thành là cơ thẳng đùi, cơ rộng ngoài, cơ rộng giữa và cơ rộng trong. Tất cả đều được vận động bởi thần kinh đùi.
 
-#### 4.1.2.1. Cơ thẳng đùi
+#### Cơ thẳng đùi
 
 *Nguyên ủy – bám tận:* cơ thẳng đùi (*rectus femoris*) có hình thoi. Các sợi cơ lớp nông xếp theo dạng lông chim, các sợi lớp sâu xếp theo dạng song song. Nguyên ủy của cơ thẳng đùi gồm hai phần, một phần bám vào gai chậu trước dưới bằng một gân thẳng, phần còn lại bám vào vành ổ cối và bao khớp hông bằng gân dẹt và mỏng hơn. Hai gân này nhập lại thành một và đi thẳng xuống mặt trước đùi, từ đó xuất phát các sợi cơ. Đầu dưới của cơ bám vào nền của xương bánh chè bằng một gân dẹt và khá dày, tạo thành phần giữa lớp nông của gân cơ tứ đầu đùi.
 
-#### 4.1.2.2. Cơ rộng trong
+#### Cơ rộng trong
 
 *Nguyên ủy – bám tận:* cơ rộng trong (*vastus medialis*) bám vào đường gian mấu, mép trong đường ráp, vách gian cơ trong, đi thẳng xuống dưới rồi tạo thành gân cơ bám vào bờ trong xương bánh chè và góp phần tạo gân chung của cơ tứ đầu đùi. Một phần của gân cơ này tăng cường cho bao khớp gối và bám vào phía dưới lồi cầu trong xương chày.
 
-#### 4.1.2.3. Cơ rộng ngoài
+#### Cơ rộng ngoài
 
 Cơ rộng ngoài (*musculus vastus lateralis*) là phần lớn nhất của cơ tứ đầu đùi.
 
 **Nguyên ủy – bám tận**: bằng một gân rộng, cơ rộng ngoài bám từ đường gian mấu, bờ trước và bờ dưới mấu chuyển lớn, mép ngoài của lồi củ cơ mông, mép ngoài của nửa trên đường ráp. Cơ đi xuống dưới và hình thành một gân dẹt ở đầu dưới bám vào nền và bờ ngoài xương bánh chè và một phần hòa vào gân chung của cơ tứ đầu đùi. Một phần gân cơ rộng ngoài góp phần tạo thành bao khớp gối, rồi xuống bám vào lồi cầu ngoài xương chày và hòa lẫn với dải chậu chày.
 
-## 4.1.2.4. Cơ rộng giữa
+## Cơ rộng giữa
 
 **Nguyên ủy – bám tận**: cơ rộng giữa (*vastus intermedius*) bám từ mặt ngoài và mặt trước của 2/3 trên thân xương đùi, phần dưới vách gian cơ ngoài. Đầu dưới tạo nên phần sâu gân cơ tứ đầu đùi bám vào bờ ngoài xương bánh chè và lồi cầu ngoài xương chày.
 
@@ -6855,7 +6855,7 @@ Cơ tứ đầu đùi làm động tác duỗi gối.
 
 Riêng cơ thẳng đùi gấp đùi vào chậu hông; khi đùi giữ yên, nó gấp chậu hông vào đùi. Cơ thẳng đùi cũng có thể gấp khớp hông và duỗi khớp gối cùng lúc.
 
-## 4.2. Nhóm cơ trong
+## Nhóm cơ trong
 
 Nhóm cơ ở khoang trong gồm cơ thon, cơ lược, cơ khép dài, cơ khép ngắn và cơ khép lớn. Tất cả các cơ này đều đi qua khớp hông và chúng được gọi chung là nhóm cơ khép đùi, mặc dù chức năng của chúng không phải chỉ làm động tác khép đùi.
 
@@ -6869,7 +6869,7 @@ Cơ thon (*gracilis*) mỏng và dẹt, nằm nông nhất trong các cơ nhóm 
 
 **Động tác**: khép đùi, gấp và xoay trong cẳng chân. Khi bàn chân giữ yên, cơ thon xoay đùi và chậu hông ra ngoài và giữ thăng bằng cho cơ thể trong lúc bước đi.
 
-## 4.2.2. Cơ khép dài
+## Cơ khép dài
 
 Cơ khép dài (*adductor longus*) có hình quạt, nằm trước nhất trong các cơ khép và cùng mặt phẳng với cơ lược.
 
@@ -6879,7 +6879,7 @@ bám vào 1/3 giữa đường ráp xương đùi, và có thể hòa vào gân 
 
 *Thần kinh:* cơ khép dài được vận động bởi nhánh trước thần kinh bịt.
 
-## 4.2.3. Cơ khép ngắn
+## Cơ khép ngắn
 
 Cơ khép ngắn (*adductor brevis*) nằm sau cơ lược và cơ khép dài.
 
@@ -6887,7 +6887,7 @@ Cơ khép ngắn (*adductor brevis*) nằm sau cơ lược và cơ khép dài.
 
 *Thần kinh:* cơ khép ngắn được vận động bởi thần kinh bịt.
 
-## 4.2.4. Cơ khép lớn
+## Cơ khép lớn
 
 *Nguyên ủy – bám tận:* cơ khép lớn (*musculus adductor magnus*) có hình tam giác, bám từ ngành dưới xương mu, nơi tiếp giáp với ngành xương ngồi đến mặt dưới ngoài của ụ ngồi. Cơ khép lớn có ba phần: phần ngang, ngắn, từ ngành xương mu chạy theo hướng ngang đến bám lên bờ trong lồi củ cơ mông của xương đùi, phía trong cơ mông lớn; phần bám từ ngành xương ngồi thì xòe ra như cánh quạt, chạy xuống dưới và ra ngoài rồi trở thành dải gân bám vào đường ráp và đường trên lồi cầu trong (cạnh trong của diện khoeo xương đùi); phần trong, gồm những bó chạy theo hướng gần như thẳng đứng, từ ụ ngồi xuống đến 1/3 dưới đùi thì trở thành vòng gân cơ đến bám vào củ cơ khép ở phía trên lồi cầu trong xương đùi.
 
@@ -6921,13 +6921,13 @@ Thần kinh: cơ lược được vận động bởi thần kinh đùi và th�
 
 Trong ống cơ khép có động mạch và tĩnh mạch đùi, động mạch gối xuống, các nhánh cơ của động mạch đùi, thần kinh hiển, thần kinh cho cơ rộng trong. Động mạch đùi đi từ ống cơ khép vào hố khoeo qua một lỗ giới hạn bởi vòng gân cơ khép lớn và thân xương đùi.
 
-## 4.3. Nhóm cơ sau
+## Nhóm cơ sau
 
 Nhóm cơ vùng đùi sau gồm cơ nhị đầu đùi, cơ bán gân và cơ bán màng. Đầu dưới các cơ này tạo thành bờ trên trong và trên ngoài của hố khoeo, thường được gọi chung là gân khoeo. Chúng đi qua khớp háng và khớp gối, kết hợp động tác duỗi khớp háng với gấp khớp gối.
 
 Các cơ vùng đùi sau được cấp máu bởi các nhánh động mạch xuyên của động mạch đùi sâu, quan trọng nhất là từ nhánh xuyên đầu tiên. Nhánh động mạch này tạo vòng nối với động mạch mông dưới và động mạch mũ đùi trong, còn nhánh động mạch xuyên thứ ba thì nối với động mạch gối trên trong tại đầu ngắn cơ nhị đầu đùi. Các vòng nối này sẽ tạo nên chuỗi tuần hoàn bàng hệ khi tắc động mạch đùi.
 
-### 4.3.1. Cơ bán gân
+### Cơ bán gân
 
 Nguyên ủy – bám tận: cơ bán gân (*semitendinosus*) bám vào ụ ngồi, bằng một gân chung với đầu dài cơ nhị đầu đùi. Bụng cơ có hình thoi, đi xuống và đến khoảng giữa đùi thì trở thành gân cơ, đi ở sau cơ bán màng. Gân cơ bán gân tiếp tục đi xuống, vòng qua lồi cầu trong xương chày, đi qua dây chằng bên trong của khớp gối rồi bám vào mặt trong của mặt trong xương chày, phía sau nơi bám của cơ may và sau dưới gân cơ thon. Tại nơi bám tận, nó kết hợp với gân cơ thon rồi tỏa ra vào mạc sâu cẳng chân, đến đầu trong cơ bụng chân. Có thể có tình trạng giao cắt nhau giữa gân cơ bán gân, đầu trong cơ bụng chân, cơ nhị đầu đùi, gây khó bóc tách gân cơ trong phẫu thuật.
 
@@ -6938,13 +6938,13 @@ Nguyên ủy – bám tận: cơ bán gân (*semitendinosus*) bám vào ụ ng�
 **Hình 37.6.** Nhóm cơ đùi sau
 *(Nguồn: Sobotta Atlas of Human Anatomy)*
 
-## 4.3.2. Cơ bán màng
+## Cơ bán màng
 
 *Nguyên ủy – bám tận:* cơ bán màng (*semimembranosus*) dài và dẹt, bám vào ụ ngồi, ngay phía dưới và trước cơ bán gân, một số sợi hòa lẫn với gân cơ bán gân và gân cơ nhị đầu đùi. Gân cơ dẹt rộng dần ra và đi xuống, trước cơ bán gân và đầu dài cơ nhị đầu đùi và xuống bám vào mặt sau lồi cầu trong xương chày.
 
 *Thần kinh:* cơ bán màng do thần kinh chày (của thần kinh ngồi) vận động.
 
-## 4.3.3. Cơ nhị đầu đùi
+## Cơ nhị đầu đùi
 
 Cơ nhị đầu đùi (*biceps femoris*) nằm ở nửa ngoài mặt sau đùi.
 
@@ -7001,7 +7001,7 @@ Phía sau động mạch đùi là cơ khép dài và cơ khép lớn.
 
 Cơ rộng trong và thần kinh cơ rộng trong nằm phía trước ngoài động mạch; tĩnh mạch đùi ở phía sau nhưng ở đoạn dưới thì ra phía ngoài động mạch.
 
-## 5.1.1.2. Các nhánh của động mạch đùi
+## Các nhánh của động mạch đùi
 
 ### Động mạch thượng vị nông (superficial epigastric artery)
 
@@ -7040,9 +7040,9 @@ Cơ rộng trong và thần kinh cơ rộng trong nằm phía trước ngoài đ
 - Động mạch đùi
 - Cơ khép dài
 
-## 5.1.2. Động mạch đùi sâu
+## Động mạch đùi sâu
 
-### 5.1.2.1. Nguyên ủy, đường đi
+### Nguyên ủy, đường đi
 
 Động mạch đùi sâu (*profunda femoris artery*) là nhánh lớn xuất phát từ mặt ngoài động mạch đùi, khoảng 3,5 cm dưới dây chằng bẹn. Lúc đầu, động mạch đùi sâu ở phía ngoài nhưng sau đó quặt ra sau động mạch đùi và tĩnh mạch đùi để đi vào phía trong.
 
@@ -7084,7 +7084,7 @@ Các động mạch xuyên đi xuyên qua gân cơ khép lớn để đi ra mặ
 
 Có rất nhiều các nhánh cơ xuất phát từ động mạch đùi sâu. Một số nhánh tận hết trong các cơ khép, một số xuyên qua cơ khép lớn để ra sau cung cấp máu cho các vùng đùi sau và nối với động mạch mũ đùi trong, các nhánh cơ của động mạch khoeo. Vì vậy, động mạch đùi sâu là động mạch chính cung cấp máu cho các cơ ở đùi.
 
-## 5.1.3. Động mạch gối xuống
+## Động mạch gối xuống
 
 Động mạch gối xuống (*descending genicular artery*) xuất phát gần vòng gân cơ khép lớn, đi trong cơ rộng trong, trước gân cơ khép lớn, xuống mặt trong của gối. Ngay khi xuất phát, động mạch gối xuống cho nhánh động mạch hiển. Nhánh hiển xuyên qua thành trước ống cơ khép, cùng thần kinh hiển đến mặt trong của gối. Động mạch gối xuống cho các nhánh cơ cung cấp máu cho cơ rộng trong, cơ khép lớn và cho nhánh khớp gối tạo thành vòng nối quanh khớp.
 
@@ -7111,9 +7111,9 @@ Khi động mạch đùi bị tắc ở đoạn đầu, phía trên nơi xuất 
 - Nhánh mũ chậu sâu của động mạch chậu ngoài, nhánh mũ đùi ngoài của động mạch đùi sâu nối với nhánh mũ chậu nông của động mạch đùi.
 - Nhánh mông dưới của động mạch chậu trong nối với các nhánh xuyên của động mạch đùi sâu.
 
-## 5.2. Tĩnh mạch
+## Tĩnh mạch
 
-### 5.2.1. Tĩnh mạch đùi
+### Tĩnh mạch đùi
 
 Tĩnh mạch đùi *(femoral vein)* đi cùng động mạch đùi, bắt đầu từ vòng gân cơ khép, tiếp nối với tĩnh mạch khoeo, đến sau dây chằng bẹn và trở thành tĩnh mạch chậu ngoài.
 
@@ -7125,11 +7125,11 @@ Tĩnh mạch thượng vị nông, tĩnh mạch mũ chậu nông, tĩnh mạch t
 
 Thông thường, trong tĩnh mạch đùi có 4-5 van tĩnh mạch; trong đó có hai van cố định là van tại chỗ đổ vào của tĩnh mạch đùi sâu và van gần dây chằng bẹn.
 
-## 5.2.2. Tĩnh mạch đùi sâu
+## Tĩnh mạch đùi sâu
 
 Tĩnh mạch đùi sâu (*profunda femoris vein*) nằm phía trước động mạch đùi sâu và nhận các nhánh tĩnh mạch tương ứng đi cùng động mạch. Nó thông nối với tĩnh mạch mông dưới và tĩnh mạch khoeo. Đôi khi tĩnh mạch mũ đùi trong và tĩnh mạch mũ đùi ngoài cũng đổ vào tĩnh mạch đùi sâu. Tĩnh mạch đùi sâu cũng có van tĩnh mạch nằm tại vị trí trước khi đổ vào tĩnh mạch đùi.
 
-## 5.2.3. Tĩnh mạch hiển lớn
+## Tĩnh mạch hiển lớn
 
 Tĩnh mạch hiển lớn (*great saphenous vein*) là tĩnh mạch dài nhất cơ thể, liên tục với các tĩnh mạch ở cạnh trong bàn chân và đổ vào tĩnh mạch đùi, dưới dây chằng bẹn. Nó đi trước mắt cá trong, lên trên và hơi ra sau đến 1/3 dưới mặt trong rồi bờ trong xương chày, đến bờ trong khớp gối và mặt trong đùi, chui qua lỗ tĩnh mạch hiển đổ vào tĩnh mạch đùi. Tâm của lỗ tĩnh mạch hiển nằm phía dưới ngoài củ mu, cách củ mu khoảng 2,5-3,5 cm và tĩnh mạch hiển lớn nằm trên đường nối từ củ mu đến củ cơ khép xương đùi. Tuy nhiên, vị trí và kích thước lỗ tĩnh mạch hiển rất thay đổi.
 
@@ -7165,7 +7165,7 @@ Thần kinh chi phối cho vùng đùi xuất phát từ đám rối thần kinh
 
 Thần kinh bì đùi ngoài (lateral cutaneous femoral nerve) được hình thành từ nhánh trước của thần kinh thắt lưng 2 và 3. Nó xuất hiện ở bờ ngoài cơ thắt lưng lớn và đi về gai chậu trước trên. Bên phải, thần kinh đi phía sau ngoài manh tràng; bên trái, thần kinh đi sau đoạn dưới của kết tràng xuống. Cả hai đều đi qua sau dây chằng bẹn, phía trong gai chậu trước trên khoảng 1 cm, trước hoặc xuyên qua cơ may, để xuống đùi và chia thành nhánh trước và nhánh sau. Nhánh trước đi xuống dưới gai chậu trước trên khoảng 10 cm thì đi ra nông và chi phối cho da vùng mặt trước ngoài đùi đến vùng gối. Nó cho các nhánh nối với các nhánh bì của thần kinh đùi và các nhánh trên bánh chè của thần kinh hiển tạo thành đám rối quanh bánh chè. Nhánh sau chọc ra mạc đùi (ở vị trí hơi cao hơn nhánh trước) để chi phối da của mặt ngoài đùi từ mấu chuyển lớn đến khoảng giữa đùi. Ngoài ra, nó cũng chi phối cho da vùng mông.
 
-## 6.2. Thần kinh đùi
+## Thần kinh đùi
 
 Thần kinh đùi (femoral nerve) là nhánh lớn nhất của đám rối thần kinh thắt lưng, được hình thành từ nhánh sau của các dây thần kinh thắt lưng 2, 3 và 4. Nó xuất hiện ở bờ ngoài cơ thắt lưng lớn rồi đi giữa cơ thắt lưng và cơ chậu, sâu trong mạc chậu. Sau khi đi qua điểm giữa sau dây chằng bẹn thì thần kinh đùi chia thành hai nhóm, nhóm nông (nhóm trước) và nhóm sâu (nhóm sau). Động mạch mũ đùi ngoài thường chen giữa hai nhóm của thần kinh đùi.
 
@@ -7212,7 +7212,7 @@ Dấu hiệu của tổn thương thần kinh đùi là teo và yếu cơ tứ �
 - Cơ khoeo
 - Cơ bụng chân
 
-## 6.3. Thần kinh bịt
+## Thần kinh bịt
 
 Thần kinh bịt (obturator nerve) được hình thành từ nhánh trước của thần kinh thắt lưng 2, 3 và 4. Thần kinh đi trong cơ thắt lưng lớn và xuất hiện ở bờ trong cơ này tại eo chậu, đi qua phía sau bó mạch chậu chung, phía ngoài bó mạch chậu trong. Nó đi xuống dưới và ra trước, dọc theo thành bên chậu hông bé và cơ bịt trong, phía trước trên động mạch bịt, đi qua rãnh bịt đến vùng đùi.
 
@@ -7344,7 +7344,7 @@ TÀI LIỆU THAM KHẢO
 3. Putz R, Pabst R (1997) Sobott’s Atlas of Human Anatomy, 14th edition, Nhà xuất bản Elsevier, Muchen.
 4. Standring S (2015). Gray’s Anatomy, The Anatomy Basis of Clinical Practic, 41st edition, Churchill Livingstone, New York.
 
-# 38. GỐI
+# GỐI
 TS.BS. Nguyễn Hoàng Vũ
 
 MỤC TIÊU BÀI GIẢNG
@@ -7355,8 +7355,8 @@ MỤC TIÊU BÀI GIẢNG
 
 Gối nối vùng đùi ở trên và vùng cẳng chân ở dưới. Giới hạn trên của gối là đường vòng cách bờ trên xương bánh chè khoảng ba khoát ngón tay, giới hạn dưới là đường vòng qua lồi củ chày.
 
-## 1. XƯƠNG KHỚP VÙNG GỐI
-### 1.1. Xương vùng gối
+## XƯƠNG KHỚP VÙNG GỐI
+### Xương vùng gối
 Vùng gối có các xương là: xương bánh chè, đầu dưới xương đùi, đầu trên xương chày, đầu trên xương mác. Giải phẫu đầu dưới xương đùi được mô tả trong bài Đùi, đầu trên xương chày và xương mác được mô tả trong bài Cẳng chân. Phần này chỉ mô tả xương bánh chè.
 
 **Xương bánh chè**
@@ -7366,10 +7366,10 @@ Hai mặt là mặt trước và mặt sau. Mặt trước lồi và xù xì, c�
 
 Ba bờ là bờ trên, bờ trong, bờ ngoài. Bờ trên khá dày nên có tác giả gọi là nền. Bờ trong và bờ ngoài hơi lồi, tương ứng là nơi bám của gân cơ rộng trong và gân cơ rộng ngoài.
 
-### 1.2. Khớp gối
+### Khớp gối
 Khớp gối (*knee joint*) là loại khớp hoạt dịch (xem lại bài Đại cương về khớp, tập 1), nằm rất nông và có cấu tạo khá phức tạp, gồm hai khớp là khớp chày đùi (*femorotibial articulation, tibiofemoral joint*) và khớp bánh chè – đùi (*femoropatellar articulation, patellofimoral joint*).
 
-### 1.2.1. Mặt khớp
+### Mặt khớp
 
 *1.2.1.1. Diện khớp xương bánh chè:* mặt sau xương bánh chè (đã mô tả ở trên).
 
@@ -7385,15 +7385,15 @@ Sụn chêm trong (*medial meniscus*) có hình chữ “C”, phần sau rộng
 
 Sụn chêm ngoài nhỏ hơn sụn chêm trong, hình gần tròn và di động hơn so với sụn chêm trong. Sụn chêm ngoài nối với dây chằng chéo sau và lồi cầu trong xương đùi bởi một dải cân nhỏ gọi là dây chằng đùi sụn chêm sau (*posterior meniscofemoral ligament*). Ngoài ra, một phần gân cơ khoeo cũng bám vào phần sau của sụn chêm ngoài.
 
-### 1.2.2. Bao khớp
+### Bao khớp
 
 Bao khớp (*joint capsule*) là lớp bao sợi (*fibrous capsule*) mỏng. Về phía xương đùi, bao khớp bám vòng phía trên hai lồi cầu và hố gian lồi cầu. Về phía xương chày, bao khớp bám ngay phía dưới bờ của diện khớp trên xương chày (xem mô tả xương chày). Ở phía trước, bao khớp bám vào các bờ của xương bánh chè và được tăng cường bởi gân cơ tứ đầu đùi và gân bánh chè. Ở hai bên, bao khớp bám vào sụn chêm.
 
-### 1.2.3. Bao hoạt dịch
+### Bao hoạt dịch
 
 Bao hoạt dịch hay màng hoạt dịch (*synovial mambrane*) lót mặt trong bao khớp. Màng hoạt dịch bám vào chu vi sụn khớp của xương đùi, xương chày, mặt sau xương bánh chè và bờ sụn chêm. Như vậy, phần sụn khớp không có màng hoạt dịch. Ở trên, màng hoạt dịch bám lên rất cao, 5 cm hoặc hơn nữa phía trên xương bánh chè và tạo nên túi hoạt dịch trên bánh chè (*suprapatellar bursa*) nằm sau cơ rộng giữa.
 
-### 1.2.4. Dây chằng
+### Dây chằng
 
 Khớp gối có hệ thống dây chằng khá phức tạp, gồm các dây chằng ngoài bao khớp và các dây chằng trong bao khớp.
 
@@ -7510,21 +7510,21 @@ Thần kinh chày đi xuống ngay trước giữa mạc khoeo. Tĩnh mạch và
 Hình 38.3. Thiết đồ cắt ngang vùng khoeo
 (Theo Brizon J. và Castaing J.)
 
-# 4. MẠCH VÀ THẦN KINH
+# MẠCH VÀ THẦN KINH
 
-## 4.1. Động mạch
+## Động mạch
 
 Quanh xương bánh chè, các lồi cầu xương đùi và xương chày có một hệ thống vòng nối động mạch rất phức tạp. Mạng mạch nông nằm dưới da quanh xương bánh chè, đến lớp mỡ và dây chằng bánh chè. Mạng mạch sâu nằm trên xương đùi, xương chày, quanh các mặt khớp, cung cấp máu cho xương và tủy xương, bao khớp, màng hoạt dịch, các dây chằng chéo của khớp gối. Các động mạch tham gia hình thành mạng mạch khớp gối là động mạch gối trên, động mạch gối giữa, động mạch gối dưới (của động mạch khoeo) động mạch gối xuống (của động mạch đùi), nhánh xuống của động mạch mũ đùi ngoài, động mạch mũ mác, động mạch quặt ngược chày trước, động mạch quặt ngược chày sau.
 
-### 4.1.1. Nguyên ủy, đường đi động mạch khoeo
+### Nguyên ủy, đường đi động mạch khoeo
 
 Động mạch đùi sau khi đi qua vòng gân cơ khép lớn thì đổi tên thành động mạch khoeo (popliteal artery). Từ vòng gân cơ khép, động mạch đi xuống dưới và ra ngoài đến hố gian lồi cầu xương đùi, khi đến bờ dưới cơ khoeo thì chia thành động mạch chày trước và động mạch chày sau.
 
-### 4.1.2. Liên quan
+### Liên quan
 
 Phía trước, từ trên xuống, động mạch khoeo liên quan với lớp mỡ phía sau diện khoeo xương đùi, bao khớp, mạc cơ khoeo. Phía sau động mạch là cơ bán màng, cơ bụng chân, cơ gan chân. Phía ngoài và hơi ra sau là tĩnh mạch khoeo rồi đến thần kinh chày (tĩnh mạch nằm rất sát động mạch). Phía ngoài động mạch còn có cơ nhị đầu đùi, lồi cầu ngoài xương đùi, cơ gan chân, đầu ngoài cơ bụng chân. Phía trong động mạch có đầu trong cơ bụng chân và lồi cầu trong xương đùi.
 
-### 4.1.3. Phân nhánh
+### Phân nhánh
 
 - *Các động mạch gối trên (superior genicular arteries)*
 
@@ -7557,23 +7557,23 @@ Hai động mạch gối dưới xuất phát từ động mạch khoeo, trướ
 
 Ngoài ra, động mạch khoeo còn cho các nhánh cơ cấp máu cho các cơ phần dưới đùi, các cơ vùng khoeo và cẳng chân.
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch đi cùng động mạch đổ về tĩnh mạch khoeo hoặc động mạch đùi.
 
-### 4.2.1. Tĩnh mạch khoeo
+### Tĩnh mạch khoeo
 
 Tĩnh mạch khoeo (popliteal vein) đi lên, xuyên qua mạc khoeo đến vòng gân cơ khép và thành tĩnh mạch đùi. Ngoài các tĩnh mạch cùng tên với động mạch, tĩnh mạch khoeo còn nhận tĩnh mạch hiển bé. Trong tĩnh mạch khoeo thường có khoảng 4 – 5 van tĩnh mạch.
 
-### 4.2.2. Tĩnh mạch hiển lớn (xem bài Đùi)
+### Tĩnh mạch hiển lớn (xem bài Đùi)
 
-### 4.2.3. Tĩnh mạch hiển bé
+### Tĩnh mạch hiển bé
 
 Tĩnh mạch hiển bé (small saphenous vein) liên tục với tĩnh mạch bờ ngoài mu chân phía sau mắt cá ngoài. Ở 1/3 dưới cẳng chân, tĩnh mạch đi phía ngoài gân gót, giữa lớp mạc nông và mạc sâu. Tĩnh mạch đi lên trên và dần vào trong, đến giữa cẳng chân thì chọc qua mạc sâu rồi đi giữa mạc này và cơ bụng chân, tiếp tục đi giữa hai đầu cơ bụng chân lên đổ vào tĩnh mạch khoeo. Vị trí đổ vào tĩnh mạch khoeo thường khoảng 3-7,5 cm trên khớp gối.
 
 Tĩnh mạch hiển bé thông nối với các tĩnh mạch sâu ở mu chân, nhận các tĩnh mạch nông ở cẳng chân và thông nối với tĩnh mạch hiển lớn. Trong tĩnh mạch hiển bé có khoảng 7 – 13 van tĩnh mạch.
 
-## 4.3. Bạch huyết
+## Bạch huyết
 
 Hầu hết các mạch bạch huyết đi cùng các động mạch gối, một số mạch bạch huyết từ khớp gối đổ trực tiếp vào các hạch nằm giữa động mạch khoeo và mặt sau bao khớp. Sau đó, bạch huyết tập trung về nhóm hạch khoeo.
 
@@ -7622,7 +7622,7 @@ TÀI LIỆU THAM KHẢO
 7. Putz R, Pabst R (1997) Sobotta Atlas of Human Anatomy, 14th edition, Nhà xuất bản Elsevier, Muchen.
 8. Standring S (2008). Gray’s Anatomy, The Anatomy Basis of Clinical Practic, 40th edition, Churchill Livingstone, New York.
 
-# 39. CẲNG CHÂN
+# CẲNG CHÂN
 TS.BS. Nguyễn Hoàng Vũ
 
 MỤC TIÊU BÀI GIẢNG
@@ -7634,20 +7634,20 @@ MỤC TIÊU BÀI GIẢNG
 
 Cẳng chân được giới hạn ở trên bằng đường ngang qua dưới lồi củ chày và ở dưới là đường ngang qua hai mắt cá.
 
-# 1. XƯƠNG KHỚP CẲNG CHÂN
+# XƯƠNG KHỚP CẲNG CHÂN
 Ở cẳng chân có hai xương là xương chày và xương mác, hai xương này khớp với nhau ở đầu trên và đầu dưới. Ngoài ra, giữa hai xương còn có màng gian cốt.
 
-## 1.1. Xương chày
+## Xương chày
 Xương chày (tibia) chịu sức nặng của cơ thể truyền từ xương đùi xuống, là một xương dài, có một thân và hai đầu.
 
-### 1.1.1. Đầu trên
+### Đầu trên
 Đầu trên (superior end, proximal end) xương chày loe rộng ra thành hai lồi cầu, lồi cầu trong (medial condyle) và lồi cầu ngoài (lateral condyle). Phía sau dưới của lồi cầu ngoài có diện khớp mác (fibular articular facet) khớp với đầu trên xương mác.
 
 Mặt trên hai lồi cầu có diện khớp trên (superior articular surface, tibial plateau) tiếp khớp với đầu dưới xương đùi. Diện khớp trên chia thành hai diện khớp nhỏ hơn, diện khớp trong và diện khớp ngoài. Diện khớp trong lõm hơn và dài hơn diện khớp ngoài. Hai diện khớp này cách nhau bởi gò gian lồi cầu (intercondylar eminence), vùng gian lồi cầu trước (anterior intercondylar area), vùng gian lồi cầu sau (posterior intercondylar area). Gò gian lồi cầu được tạo bởi củ gian lồi cầu trong (medial intercondylar tubercle) và củ gian lồi cầu ngoài (lateral intercondylar tubercle).
 
 Dưới và trước hai lồi cầu nhô ra lồi củ chày (tibia tuberosity) có hình tam giác mà đỉnh quay xuống dưới, là nơi bám của dây chằng bánh chè. Lồi củ chày có thể dễ dàng sờ được ngay dưới da, cách đỉnh xương bánh chè khoảng 5 cm.
 
-### 1.1.2. Thân xương
+### Thân xương
 
 Trên mặt cắt ngang, thân xương chày có ba mặt là mặt trong, mặt ngoài, mặt sau và ba bờ là: bờ trước, bờ ngoài, bờ trong.
 
@@ -7655,23 +7655,23 @@ Mặt trong phẳng và nằm ngay dưới da. Mặt ngoài thì hơi lõm. Đo�
 
 Bờ trước sắc và nằm ngay dưới da, đầu trên liên tục lên trên với lồi củ chày. Bờ ngoài gọi là bờ gian cốt (interosseous border) có màng gian cốt bám vào. Về phía dưới, bờ gian cốt ôm lấy một khoảng hình tam giác gọi là khuyết mác (fibular notch). Bờ trong của xương chày không được rõ ràng lắm.
 
-### 1.1.3. Đầu dưới
+### Đầu dưới
 
 Đầu dưới (inferior end, distal end) nhỏ hơn đầu trên. Phần trong đầu dưới xuống thấp tạo nên mắt cá trong (medial malleolus). Mặt ngoài của mắt cá trong có diện khớp mắt cá để khớp với diện mắt cá trong của ròng rọc sên (xem bài Cổ chân và bàn chân). Mặt dưới của đầu dưới xương chày cũng có diện khớp dưới để khớp với diện khớp trên của ròng rọc sên (xem bài Cổ chân và bàn chân). Mặt ngoài của đầu dưới có một diện khớp hình tam giác gọi là khuyết mác (fibular notch) để khớp với đầu dưới xương mác.
 
-## 1.2. Xương mác
+## Xương mác
 
 Xương mác (fibular) là một xương dài, nằm phía ngoài và hơi về phía sau xương chày. Xương mác đóng vai trò chủ yếu là nơi bám của các cơ cẳng chân và góp phần tạo nên sự vững chắc của khớp cổ chân.
 
-### 1.2.1. Đầu trên
+### Đầu trên
 
 Đầu trên xương mác gọi là chỏm mác, nằm ngang mức với phần dưới lồi củ chày và có đỉnh chỏm mác ở trên cùng. Chỏm mác khớp với diện khớp mác xương chày. Dưới chỏm mác thắt lại tạo thành cổ xương mác.
 
-### 1.2.2. Thân xương
+### Thân xương
 
 Thân xương mác hơi bị xoắn, có ba mặt là mặt trong, mặt sau, mặt ngoài và ba bờ là bờ trước, bờ trong, bờ sau. Bờ trong còn gọi là bờ gian cốt. Xương mác chỉ có thể sờ được ở 1/4 dưới thân xương và đầu dưới.
 
-### 1.2.3. Đầu dưới
+### Đầu dưới
 
 Đầu dưới xương mác kéo dài xuống dưới và nhô ra ngoài tạo nên mắt cá ngoài (lateral malleolus). Mắt cá ngoài lồi hơn, sau hơn và thấp hơn mắt cá trong khoảng 1 cm.
 
@@ -7688,21 +7688,21 @@ Thân xương mác hơi bị xoắn, có ba mặt là mặt trong, mặt sau, m�
 **Hình 39.1. Xương cẳng chân**
 (Nguồn: Sobotta's Atlas of Human Anatomy)
 
-### 1.3. Khớp giữa xương chày và xương mác
+### Khớp giữa xương chày và xương mác
 
-#### 1.3.1. Khớp chày mác trên
+#### Khớp chày mác trên
 
 Khớp chày mác trên (superior tibiofibular joint) là khớp phẳng, thuộc loại khớp hoạt dịch, khớp giữa diện khớp mác (fibular articular facet) của xương chày và diện khớp chỏm mác (fibular head articular facet) của xương mác. Cả hai diện khớp đều có sụn phủ.
 
 Bao khớp bám theo chu vi diện khớp, dày lên về phía trước và sau tạo nên dây chằng chỏm mác trước và dây chằng chỏm mác sau.
 
-#### 1.3.2. Khớp chày mác dưới
+#### Khớp chày mác dưới
 
 Khớp chày mác dưới (inferior tibiofibular joint) là loại khớp sợi, khớp giữa mặt trong đầu dưới xương mác với khuyết mác của xương chày.
 
 Khớp chày mác dưới không có bao khớp, hai diện khớp liên kết với nhau bởi các dây chằng chày mác trước (anterior tibiofibular ligament), dây chằng chày mác sau (posterior tibiofibular ligament) và dây chằng gian cốt (interosseous ligament). Dây chằng gian cốt chắc khỏe hơn hai dây chằng còn lại.
 
-#### 1.3.3. Màng gian cốt
+#### Màng gian cốt
 
 Màng gian cốt (interosseous mambrane) nối giữa bờ gian cốt của xương chày và xương mác, nằm giữa hai khu cơ trước và sau của cẳng chân. Màng gian cốt mỏng ở trung tâm, dày ở phần gần bờ gian cốt của hai xương và liên tục xuống dưới với dây chằng gian cốt.
 
@@ -7768,7 +7768,7 @@ Hình 39.2. Các khoang ở cẳng chân
 
 Khoang trước ở phía trước màng gian cốt, giữa mặt ngoài xương chày và mặt trong xương mác. Các cơ khoang trước còn gọi là nhóm cơ duỗi có chức năng duỗi bàn chân (thường gọi là gấp mặt lưng bàn chân), nghiêng trong, nghiêng ngoài bàn chân và duỗi các ngón chân. Khoang trước có bốn cơ là cơ chày trước (tibialis anterior), cơ duỗi ngón chân cái dài (extensor hallicus longus), cơ duỗi các ngón chân dài (extensor digitorum longus) và cơ mác ba (fibularis tertius). Các cơ này khi đi xuống cổ chân được giữ bởi mạc giữ gân duỗi trên và dưới (xem bài Cổ chân và bàn chân) và được vận động bởi thần kinh mác sâu.
 
-### 3.1.1. Cơ chày trước
+### Cơ chày trước
 Cơ chày trước nằm nông nhất và phía trong nhất trong các cơ vùng cẳng chân trước.
 
 *Nguyên ủy:* Bám vào xương chày ở lồi cầu ngoài và 2/3 trên mặt ngoài thân xương, màng gian cốt, mạc nông cẳng chân.
@@ -7779,7 +7779,7 @@ Cơ chày trước nằm nông nhất và phía trong nhất trong các cơ vùn
 
 *Thần kinh:* thần kinh mác sâu (rễ L4, L5).
 
-### 3.1.2. Cơ duỗi ngón chân cái dài
+### Cơ duỗi ngón chân cái dài
 Cơ duỗi ngón chân cái dài là một cơ mỏng, nằm sâu giữa cơ chày trước và cơ duỗi các ngón chân dài.
 
 *Nguyên ủy:* bám vào xương mác ở 1/3 giữa mặt trong, màng gian cốt.
@@ -7790,7 +7790,7 @@ Cơ duỗi ngón chân cái dài là một cơ mỏng, nằm sâu giữa cơ ch�
 
 *Thần kinh:* thần kinh mác sâu (rễ L5).
 
-### 3.1.3. Cơ duỗi các ngón chân dài
+### Cơ duỗi các ngón chân dài
 *Nguyên ủy:* bám vào xương chày ở lồi cầu ngoài, xương mác ở mặt trong 3/4 trên, màng gian cốt, vách gian cơ trong, mạc nông.
 
 *Bám tận:* cơ trở thành gân cơ từ trên cổ chân, hình thành bốn gân cơ đến bốn ngón chân ngoài (2, 3, 4, 5). Khi tới khớp gian đốt gần ngón chân, mỗi gân chia làm ba trẽ, trẽ giữa bám vào nền xương đốt giữa, hai trẽ bên bám vào nền xương đốt xa.
@@ -7799,7 +7799,7 @@ Cơ duỗi ngón chân cái dài là một cơ mỏng, nằm sâu giữa cơ ch�
 
 *Thần kinh:* thần kinh mác sâu (rễ L5, S1).
 
-### 3.1.4. Cơ mác ba
+### Cơ mác ba
 Cơ mác ba có khi có, có khi không có và có thể được xem là phần ngoài cùng của cơ duỗi các ngón chân dài.
 
 Nguyên ủy: xương mác ở mặt trong 1/3 dưới, màng gian cốt, vách gian cơ trước.
@@ -7810,7 +7810,7 @@ Bám tận: cơ đi dọc theo cạnh ngoài cơ duỗi các ngón dài và bám
 
 Thần kinh: thần kinh mác sâu (rễ L5, S1).
 
-## 3.2. Cơ khoang ngoài
+## Cơ khoang ngoài
 
 Khoang ngoài được giới hạn bởi mặt trước xương mác, vách gian cơ trước và vách gian cơ sau. Cơ khoang ngoài gọi là nhóm cơ mác, gồm hai cơ là **cơ mác dài** (*fibularis longus*) và **cơ mác ngắn** (*fibularis brevis*), có chức năng là nghiêng bàn chân.
 
@@ -7828,7 +7828,7 @@ Khoang ngoài được giới hạn bởi mặt trước xương mác, vách gia
 **Hình 39.3. Cơ vùng cẳng chân trước**
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-### 3.2.1. Cơ mác dài
+### Cơ mác dài
 
 Nguyên ủy: cơ mác dài có hai đầu: đầu trước bám vào chỏm xương mác và vách gian cơ trước, đầu sau bám vào mặt ngoài xương mác và vách gian cơ sau.
 
@@ -7838,7 +7838,7 @@ Bám tận: gân cơ mác dài đi sau mắt cá ngoài, dưới mạc mác trê
 
 Thần kinh: thần kinh mác nông (rễ L5, S1).
 
-### 3.2.2. Cơ mác ngắn
+### Cơ mác ngắn
 
 Cơ mác ngắn nhỏ và ngắn hơn cơ mác dài và nằm dưới cơ mác dài
 
@@ -7850,7 +7850,7 @@ Bám tận: gân cơ mác ngắn đi dưới (sâu hơn) mạc mác trên và m�
 
 Thần kinh: thần kinh mác nông (rễ L5, S1).
 
-### 3.3. Cơ khoang sau
+### Cơ khoang sau
 
 Khoang cơ sau là khoang lớn nhất trong ba khoang cẳng chân. Khoang cơ sau chia thành hai lớp nông và sâu bởi mạc sâu, còn gọi là vách gian cơ ngang (*tranverse intermuscular septum*). Động mạch chày sau, động mạch mác và thần kinh chày đi ở lớp sâu của khoang sau.
 
@@ -7858,7 +7858,7 @@ Lớp nông gồm cơ tam đầu cẳng chân (*triceps surae*) và cơ gan châ
 
 Lớp sâu gồm cơ khoeo (*popliteus*), cơ gấp các ngón dài (*flexor digitorum longus*), cơ gấp ngón cái dài (*flexor hallucis longus*), cơ chày sau (*tibialis posterior*).
 
-### 3.3.1. Cơ bụng chân
+### Cơ bụng chân
 
 Nguyên ủy: đầu ngoài bám vào lồi cầu ngoài và phần quanh lồi cầu ngoài xương đùi. Đầu trong bám vào lồi cầu trong và phần quanh lồi cầu trong xương đùi.
 
@@ -7866,7 +7866,7 @@ Bám tận: các thớ cơ tụm lại thành gân cơ bụng chân rồi hợp 
 
 Thần kinh: thần kinh chày (rễ S1, S2).
 
-### 3.3.2. Cơ dép
+### Cơ dép
 
 Nguyên ủy: chỏm mác và 1/3 trên mặt sau xương mác, đường cơ dép xương chày, cung gân cơ dép. Cung gân cơ dép là cung gân căng từ xương mác đến xương chày.
 
@@ -7878,7 +7878,7 @@ Cơ bụng chân và cơ dép hợp thành cơ tam đầu cẳng chân. Kích th
 
 Động tác: động tác chung của cơ tam đầu cẳng chân là gấp bàn chân nên rất quan trọng trong động tác đi, đứng, chạy, nhảy.
 
-### 3.3.3. Cơ gan chân
+### Cơ gan chân
 
 Cơ gan chân là cơ rất thay đổi, có khi rất mảnh hoặc không có. Cơ bám vào mép dưới ngoài đường ráp rồi nhanh chóng biến thành một gân cơ rất mảnh đi dọc cạnh trong gân gót bám vào mặt sau xương gót.
 
@@ -7886,7 +7886,7 @@ Cơ gan chân là cơ rất thay đổi, có khi rất mảnh hoặc không có.
 
 Thần kinh: thần kinh chày, thường từ nhánh của cơ bụng chân ngoài.
 
-### 3.3.4. Cơ khoeo
+### Cơ khoeo
 
 Cơ khoeo là một cơ dẹt, góp phần tạo nên sàn hố khoeo.
 
@@ -7912,7 +7912,7 @@ Thần kinh: thần kinh chày (rễ L4, L5, S1).
 **Hình 39.4.** Các cơ vùng cẳng chân sau
 *(Nguồn: Sobotta’s Atlas of Human Anatomy)*
 
-### 3.3.5. Cơ gấp ngón cái dài
+### Cơ gấp ngón cái dài
 
 *Nguyên ủy:* 2/3 dưới mặt sau xương mác, màng gian cốt, vách gian cơ sau.
 
@@ -7922,7 +7922,7 @@ Thần kinh: thần kinh chày (rễ L4, L5, S1).
 
 *Thần kinh:* thần kinh chày (rễ L5, S1, S2, chủ yếu là S1).
 
-### 3.3.6. Cơ gấp các ngón chân dài
+### Cơ gấp các ngón chân dài
 
 Nguyên ủy: bám vào mép dưới đường cơ dép, nửa trong của 1/3 giữa mặt sau xương chày.
 
@@ -7932,7 +7932,7 @@ Nguyên ủy: bám vào mép dưới đường cơ dép, nửa trong của 1/3 g
 
 Thần kinh: thần kinh chày (rễ L5, S1, S2).
 
-### 3.3.7. Cơ chày sau
+### Cơ chày sau
 
 Nguyên ủy: bám vào xương chày ở 1/3 giữa mặt sau thân xương, vào xương mác ở mặt sau thân xương và bám vào màng gian cốt.
 
@@ -7942,15 +7942,15 @@ Nguyên ủy: bám vào xương chày ở 1/3 giữa mặt sau thân xương, v�
 
 Thần kinh: thần kinh chày (rễ L4, L5).
 
-## 4. MẠCH MÁU *(xem lại các bài module Tim mạch)*
+## MẠCH MÁU *(xem lại các bài module Tim mạch)*
 
 Cẳng chân được cấp máu bởi động mạch chày trước (*anterior tibial artery*), động mạch chày sau (*posterior tibial artery*), cả hai đều là nhánh của động mạch khoeo. Động mạch chày sau còn cho nhánh động mạch mác (*fibular artery*).
 
 Tĩnh mạch đi cùng động mạch và đổ về tĩnh mạch kkhoeo.
 
-### 4.1. Động mạch chày trước
+### Động mạch chày trước
 
-#### 4.1.1. Nguyên ủy, đường đi, liên quan
+#### Nguyên ủy, đường đi, liên quan
 
 Động mạch chày trước bắt đầu từ bờ dưới cơ khoeo. Ban đầu, động mạch ở khoang sau, đi giữa hai đầu của cơ chày sau, qua bờ trên màng gian cốt hoặc xuyên qua một lỗ ở màng gian cốt để ra trước ở mặt trong cổ xương mác. Cần lưu ý tránh làm tổn thương động mạch ở vị trí này trong phẫu thuật xương chày. Động mạch tiếp tục đi xuống cổ chân đến điểm giữa hai mắt cá thì đổi tên thành động mạch mu chân.
 
@@ -7993,9 +7993,9 @@ Hai tĩnh mạch chày trước (*anterior tibial vein*) đi cùng động mạc
 
 Ngoài các động mạch kể trên, động mạch chày trước còn cho các nhánh cơ cung cấp máu cho các cơ duỗi, các nhánh xuyên ra da, các nhánh xuyên qua màng gian cốt để nối với động mạch chày sau và động mạch mác.
 
-## 4.2. Động mạch chày sau
+## Động mạch chày sau
 
-### 4.2.1. Nguyên ủy, đường đi, liên quan
+### Nguyên ủy, đường đi, liên quan
 
 Động mạch chày sau cũng là một trong hai nhánh tận của động mạch khoeo, bắt đầu từ bờ dưới cơ khoeo, giữa xương chày và xương mác.
 
@@ -8005,25 +8005,25 @@ Khi đến cổ chân, động mạch chày sau đi phía sau mắt cá ngoài, 
 
 Đi cùng động mạch chày sau có hai tĩnh mạch và thần kinh chày. Thần kinh chày ban đầu ở phía trong động mạch nhưng ngay sau đó đi phía sau ngoài động mạch.
 
-### 4.2.2. Phân nhánh
+### Phân nhánh
 
 4.2.2.1. Động mạch mũ mác (circumflex fibular artery)
 
 Xuất phát gần nguyên uỷ động mạch chày sau, động mạch mũ mác vòng quanh phía ngoài cổ xương mác và nối với nhánh gối dưới ngoài của động mạch khoeo và động mạch quặt ngược chày trước. Đôi khi động mạch mũ mác xuất phát từ động mạch chày trước.
 
-## 4.2.2.2. Động mạch nuôi xương chày
+## Động mạch nuôi xương chày
 
 Động mạch nuôi xương chày xuất phát ở mặt sau của động mạch chày sau. Sau khi cho vài nhánh cơ, động mạch nuôi xương đi vào xương chày ở ngay dưới đường cơ dép.
 
-## 4.2.2.3. Các nhánh xuyên
+## Các nhánh xuyên
 
 Có khoảng năm nhánh xuyên xuất hiện giữa cơ gấp các ngón chân dài và cơ dép rồi xuyên qua mạc sâu cẳng chân và cho các nhánh cấp máu cho da.
 
-## 4.2.2.4. Các nhánh mắt cá trong (medial malleolar branch)
+## Các nhánh mắt cá trong (medial malleolar branch)
 
 Các nhánh mắt cá trong đi quanh mắt cá trong, góp phần hình thành mạng mạch quanh mắt cá, cấp máu cho da vùng này.
 
-## 4.2.2.5. Các nhánh gót trong (medial calcaneal branch)
+## Các nhánh gót trong (medial calcaneal branch)
 
 Các nhánh gót trong xuất phát gần chỗ chia đôi của động mạch chày sau. Các nhánh này xuyên qua mạc giữ gân gấp, cung cấp máu cho da phía sau gân gót và da vùng gót, da cạnh trong bàn chân và cho các nhánh nối với các nhánh mắt cá trong, các nhánh gót của động mạch mác.
 
@@ -8033,9 +8033,9 @@ Hai tĩnh mạch chày sau (*posterior tibial vein*) đi cùng động mạch v�
 
 Ta có thể bắt được mạch của động mạch chày sau ở vị trí giữa mặt sau mắt cá trong và bờ trong gân gót. Lưu ý là tại vị trí này, động mạch nằm dưới (sâu hơn) mạc giữ gân gấp nên khi bắt mạch cần để bàn chân hơi nghiêng trong để không làm căng mạc này và giúp ta bắt mạch dễ hơn.
 
-## 4.3. Động mạch mác
+## Động mạch mác
 
-### 4.3.1. Nguyên ủy, đường đi, liên quan
+### Nguyên ủy, đường đi, liên quan
 
 Động mạch mác là nhánh lớn nhất của động mạch chày sau, xuất phát dưới cơ khoeo khoảng 2,5 cm, ngang cung gân cơ dép. Đôi khi động mạch mác xuất phát từ động mạch chày trước hoặc từ động mạch khoeo.
 
@@ -8046,17 +8046,17 @@ Ta có thể bắt được mạch của động mạch chày sau ở vị trí 
 **Hình 39.6. Động mạch chày sau**
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 4.3.2. Phân nhánh
+## Phân nhánh
 
-### 4.3.2.1. Các nhánh cơ
+### Các nhánh cơ
 
 Động mạch mác cho các nhánh ngắn đến cơ chày sau, cơ gấp ngón cái dài và các cơ mác.
 
-### 4.3.2.2. Động mạch nuôi xương mác
+### Động mạch nuôi xương mác
 
 Động mạch nuôi xương mác xuất phát cách nguyên ủy động mạch mác khoảng 7 cm và đi vào thân xương mác ở vị trí cách chỏm mác khoảng 14-19 cm.
 
-### 4.3.2.3. Các nhánh xuyên
+### Các nhánh xuyên
 
 Các nhánh xuyên chọc qua màng gian cốt ở phía trên mắt cá ngoài khoảng 5 cm để ra khoang trước cẳng chân và nối với động mạch mắt cá trước ngoài. Động mạch tiếp tục đi xuống cấp máu cho các xương cổ chân và đến mu bàn chân nối với động mạch cung.
 
@@ -8066,25 +8066,25 @@ Các nhánh xuyên chọc qua màng gian cốt ở phía trên mắt cá ngoài 
 
 Hai tĩnh mạch mác (fibular vein) đi cùng động mạch và đổ về tĩnh mạch chày sau.
 
-# 5. THẦN KINH
+# THẦN KINH
 
-## 5.1. Thần kinh mác chung
+## Thần kinh mác chung
 
 Thần kinh mác chung (common fibular nerve, common peroneal nerve) là một trong hai thành phần của thần kinh ngồi, hình thành từ nhánh trước các thần kinh thắt lưng 4, 5 và cùng 1, 2. Bắt đầu từ góc trên trám khoeo, thần kinh đi sát bờ trong cơ nhị đầu đùi, dọc theo cạnh trên ngoài của trám khoeo. Sau khi rời hố khoeo, thần kinh đi phía sau chỏm xương mác rồi vòng quanh cổ xương mác và chia thành thần kinh mác sâu và thần kinh mác nông.
 
 Tại vị trí quanh cổ xương mác, thần kinh mác chung nằm rất nông nên dễ bị tổn thương khi có chấn thương vùng gối hoặc gãy cổ xương mác. Khi thần kinh mác chung bị tổn thương sẽ gây liệt các cơ khoang trước và khoang ngoài, bệnh nhân không duỗi được cổ chân (không gấp được mặt lưng bàn chân), không đứng được trên gót chân, dấu hiệu này gọi là "bàn chân rớt" (footdrop).
 
-### 5.1.1. Thần kinh mác sâu
+### Thần kinh mác sâu
 
 Thần kinh mác sâu (deep fibular nerve, deep peroneal nerve) là một trong hai nhánh tận của thần kinh mác chung, bắt đầu từ vị trí giữa cổ xương mác và cơ mác dài. Sau khi đi vào khoang trước, thần kinh đi cùng động mạch chày trước, lúc đầu đi giữa cơ chày trước và cơ duỗi các ngón dài rồi đi giữa cơ chày trước và cơ duỗi ngón cái dài, tiếp tục xuống cổ chân và chia thành hai nhánh tận là nhánh trong và nhánh ngoài (xem bài Cổ chân và bàn chân). Thần kinh mác sâu vận động các cơ khoang trước và các cơ mu chân, cảm giác da kẽ ngón 1 và ngón 2.
 
 Những lúc vận động quá mức và kéo dài các cơ khoang trước cẳng chân (như trượt tuyết, chạy bộ, khiêu vũ), các cơ có thể bị chấn thương, sưng phù sẽ gây tăng áp lực trong khoang trước, chèn ép thần kinh mác sâu sẽ gây đau vùng cẳng chân trước. Thần kinh mác sâu cũng có thể bị chèn ép tại vị trí dưới mạc giữ gân duỗi trong trường hợp tương tự và sẽ gây đau đến kẽ ngón 1 và 2.
 
-### 5.1.2. Thần kinh mác nông
+### Thần kinh mác nông
 
 Thần kinh mác nông (superficial fibular nerve, superficial peroneal nerve) là một trong hai nhánh tận của thần kinh mác chung. Lúc đầu thần kinh đi sâu hơn cơ mác dài rồi đi dần ra trước, giữa cơ mác dài và cơ duỗi các ngón chân dài. Thần kinh cho các nhánh vận động cho các cơ khoang ngoài và các nhánh cảm giác da phần trước cẳng chân trước và hầu hết da vùng mu chân. Ở cẳng chân, thần kinh mác nông không đi cùng động mạch nào cả.
 
-## 5.1.3. Thần kinh chày
+## Thần kinh chày
 
 Thần kinh chày là một trong hai thành phần của thần kinh ngồi, lớn hơn thần kinh mác chung, hình thành từ nhánh trước các thần kinh gai sống thắt lưng 4, 5 và cùng 1, 2, 3. Bắt đầu từ góc trên trám khoeo, thần kinh đi thẳng xuống, giữa hai đầu của cơ bụng chân rồi đi vào cung gân cơ dép. Khi xuống cổ chân, thần kinh đi giữa gân cơ gấp ngón cái dài và gân cơ gấp các ngón chân dài và sau đó chia thành thần kinh gan chân ngoài và thần kinh gan chân trong tại vị trí sau dưới mắt cá trong.
 
@@ -8143,7 +8143,7 @@ Khi có hiện tượng sưng phù, chảy máu trong một khoang có thể là
 3. Putz R, Pabst R (1997) Sobotta Atlas of Human Anatomy, $14^\text{th}$ edition, Nhà xuất bản Elsevier, Muchen.
 4. Standring S (2015). Gray's Anatomy, The Anatomy Basis of Clinical Practic, $41^\text{st}$ edition, Churchill Livingstone, New York.
 
-# 40. CỔ CHÂN VÀ BÀN CHÂN
+# CỔ CHÂN VÀ BÀN CHÂN
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -8158,21 +8158,21 @@ TS.BS. Nguyễn Hoàng Vũ
 
 Bàn chân giúp con người thích nghi với tư thế đứng thẳng và di chuyển bằng hai chân. Bàn chân có cấu trúc phức tạp, bắt đầu từ dưới hai mắt cá đến đầu mút các ngón chân, gồm gan chân và mu chân.
 
-## 1. XƯƠNG CỔ CHÂN VÀ BÀN CHÂN
+## XƯƠNG CỔ CHÂN VÀ BÀN CHÂN
 
 Xương cổ chân chiếm nửa sau [không rõ của bàn chân], có vai trò nâng đỡ và chịu sức nặng cơ thể. Có bảy xương cổ chân là xương sên, xương gót, xương ghe, xương hộp và ba xương chêm. Các xương cổ chân cũng xếp thành hai hàng như ổ cổ tay. Hàng sau có xương sên và xương gót. Hàng trước, từ trong ra ngoài là xương chêm trong, xương chêm giữa, xương chêm ngoài và xương hộp. Xương ghe nằm giữa hai hàng này, sau các xương chêm và trước xương sên. Các xương ở cổ chân tập hợp và sắp xếp tạo nên vòm ngang bàn chân. Ngoài ra, khối xương cổ chân cùng với các xương bàn tạo nên vòm dọc bàn chân. Vì vậy, sức nặng của cơ thể không truyền trực tiếp từ xương chày xuống cổ chân (hoặc ngược lại) mà phân bổ theo vòm của bàn chân.
 
-### 1.1. Xương sên
+### Xương sên
 
 Xương sên (*talus*) là xương lớn thứ hai ở cổ chân (sau xương gót). Phía trên, xương sên đỡ lấy xương chày, dưới là xương gót, hai bên khớp với mắt cá trong và mắt cá ngoài, trước khớp với xương ghe. Xương sên không có cơ bám và gồm ba phần là đầu, cổ và thân.
 
-#### 1.1.1. Đầu xương sên
+#### Đầu xương sên
 
 Đầu xương sên còn gọi là chỏm xương sên, quay ra trước, hơi xuống dưới và vào trong. Mặt trước của đầu xương sên có một diện khớp lồi hình bầu dục, gọi là diện khớp ghe (*navicular articular surface*) khớp với mặt sau xương ghe. Phía dưới và phía trong có diện khớp gót giữa (*middle calcaneal articular facet*) lồi theo chiều trước sau, nằm ngay trước rãnh sên. Giữa diện khớp ghe và diện khớp gót giữa có một diện khớp nhỏ là diện khớp gót trước *(anterior calcaneal articular facet)*.
 
 Ta có thể sờ được mặt sau ngoài của đầu xương sên dưới các gân cơ duỗi và cách mắt cá trong khoảng 3 cm về phía dưới.
 
-## 1.1.2. Cổ xương sên
+## Cổ xương sên
 
 Phần thắt lại phía sau đầu xương sên tạo thành cổ xương sên. Mặt dưới cổ sên có rãnh sên *(sulcus tali)* chạy theo hướng ra trước và ra ngoài.
 
@@ -8181,7 +8181,7 @@ Phần thắt lại phía sau đầu xương sên tạo thành cổ xương sên
 **Hình 40.1.** Các xương cổ chân và bàn chân
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 1.1.3. Thân xương sên
+## Thân xương sên
 
 Thân xương sên có hình khối sáu mặt.
 
@@ -8213,7 +8213,7 @@ Mặt sau nhỏ, có mỏm sau (*posterior proces*) xương sên và có một r
   - Nơi bám của phần chày sên trước (dây chằng bên trong)
   - Nơi bám của phần chày sên sau (dây chằng bên trong)
 
-## 1.2. Xương gót
+## Xương gót
 
 Xương gót (*calcaneus*) là xương to nhất và khỏe nhất trong các xương ở bàn chân. Xương có hình khối sáu mặt, hẹp theo chiều ngang và liên tục ra sau thành củ gót (*calcaneal tuberosity*). Củ gót nhô xuống dưới hình thành gót chân.
 
@@ -8246,19 +8246,19 @@ Mặt trước có diện khớp hộp hình yên ngựa, khớp với xương h
 - Diện khớp sên trước (B)
 - Mỏm chân đế sên (B)
 
-### 1.3. Xương ghe
+### Xương ghe
 
 Xương ghe (*navicula*) có hình trứng, dẹt theo chiều trước sau, nằm giữa xương sên ở phía sau và ba xương chêm ở phía trước. Mặt sau rộng và lõm, hình bầu dục, khớp với chỏm xương sên. Mặt trong có lồi củ xương ghe (*navicular tuberosity*) nhỏ vào trong và xuống phía gan bàn chân, là nơi bám tận của gân cơ chày sau. Mặt trước lồi, có ba diện khớp để khớp với ba xương chêm. Mặt trên lồi và gồ ghề. Mặt dưới cũng gồ ghề, là nơi bám của dây chằng ghe gót. Mặt ngoài có khi có một diện khớp nhỏ khớp với xương hộp. Ta có thể sờ được lồi củ xương ghe ngay dưới da và đôi khi nó tách rời với xương ghe.
 
-### 1.4. Xương chêm trong
+### Xương chêm trong
 
 Xương chêm trong (*medial cuneiform*) có mặt sau lõm, khớp với diện khớp trong ở mặt trước xương ghe. Mặt trước có diện khớp hơi lồi, khớp với nền xương bàn I. Mặt trong hơi gồ ghề và có rãnh gân cơ chày trước, phía dưới rãnh là nơi bám của gân này. Mặt ngoài hơi lõm, có diện khớp hình chữ L ngược dọc theo bờ trên và bờ sau, khớp với xương chêm giữa và một phần nhỏ ở phía trước thì khớp với xương bàn II. Mặt dưới gồ ghề là nơi bám của gân cơ mác dài, gân cơ chày trước và một phần gân cơ chày sau. Mặt trên hẹp và nằm ngay dưới da.
 
-### 1.5. Xương chêm giữa
+### Xương chêm giữa
 
 Xương chêm giữa (*intermediate cuneiform*) có mặt trên rộng và mặt dưới nhỏ dần. Mặt sau lõm, có hình tam giác và khớp với diện khớp giữa của mặt trước xương ghe. Mặt trước nhỏ hơn mặt sau và khớp với nền xương bàn II. Mặt trong dẹt và khớp với xương chêm trong. Mặt ngoài khớp với xương chêm ngoài. Mặt trên rộng hơn mặt dưới và là nơi bám của các dây chằng khớp cổ chân và bàn chân. Riêng mặt dưới còn có một phần gân cơ chày sau bám.
 
-### 1.6. Xương chêm ngoài
+### Xương chêm ngoài
 
 Xương chêm ngoài (*lateral cuneiform*) có mặt sau lõm và có hình tam giác, khớp với diện khớp ngoài của mặt trước xương ghe. Mặt trước cũng có hình tam giác và khớp với nền xương bàn III. Mặt trong có diện khớp ở bờ sau khớp với xương chêm giữa và một diện khớp hẹp hơn ở bờ trước khớp với cạnh ngoài của nền xương bàn II. Mặt ngoài có một diện khớp rộng nằm ở góc sau trên, khớp với xương hộp và một diện khớp nhỏ ở góc trước trên tiếp xúc với cạnh trong của nền xương bàn IV. Mặt trên gồ ghề, mặt dưới thu nhỏ lại thành một bờ, là nơi bám của một phần gân cơ chày sau và một phần của cơ gấp ngón cái ngắn.
 
@@ -8266,11 +8266,11 @@ Ba xương chêm có hình chêm, nằm phía trong xương hộp, giữa xươn
 
 [Hình: Mặt sau / Mặt sau / Hình 40.4. Xương ghe phải, nhìn trên. (Theo Brizon J. và Castaing J.) / Hình 40.5. Xương hộp phải, nhìn trên. (Theo Brizon J. và Castaing J.)]
 
-## 1.7. Xương hộp
+## Xương hộp
 
 Xương hộp (*cuboid*) nằm ở cạnh ngoài bàn chân, thẳng hàng với xương gót và xương bàn IV, xương bàn V. Mặt sau hình vuông, có một diện khớp hình yên ngựa, khớp với xương gót. Góc dưới trong của mặt sau kéo dài ra sau và nằm dưới một gờ nhô ra từ xương gót, vì thế xương hộp không bị trật lên trên và ra sau. Mặt trước nhỏ hơn mặt sau và có hai diện khớp khớp với nền xương bàn IV và V. Mặt trên gồ ghề. Mặt dưới có một chỏm nhô lên gọi là củ xương hộp (*tuberosity*), là nơi bám của dây chằng gan chân dài. Phía trước mỏm này là rãnh gân cơ mác dài (*groove for fibularis longus tendon*). Phía sau củ xương hộp thì gồ ghề, là nơi bám của dây chằng gót hộp, một phần gân cơ chày sau và một phần của cơ gấp ngón cái ngắn. Mặt trong có diện khớp hình bầu dục, khớp với xương chêm ngoài và phía sau còn có diện khớp khớp với xương ghe. Mặt ngoài nhỏ và hẹp nhất trong các mặt của xương hộp.
 
-## 1.8. Xương đốt bàn chân
+## Xương đốt bàn chân
 
 Có năm xương đốt bàn chân (*metatarsal*) theo thứ tự từ trong ra ngoài là: xương đốt bàn I, xương đốt bàn II, xương đốt bàn III, xương đốt bàn IV và xương đốt bàn V. Thông thường, các xương này gọi là xương bàn. Mỗi xương bàn có hai đầu, đầu gần gọi là nền (*base*), khớp với xương cổ chân, đầu xa gọi là chỏm (*head*), khớp với xương đốt ngón chân. Giữa hai đầu là thân xương (*shaft*), nhỏ dần từ nền ra chỏm, hơi cong lồi về phía mặt mu chân.
 
@@ -8286,28 +8286,28 @@ Xương bàn IV ngắn hơn xương bàn III, đặc biệt là nền có diện
 
 Xương bàn V ngắn hơn xương bàn II, III, IV nhưng dài hơn xương bàn I. Điểm đặc biệt của xương bàn V là ở nền nhô ra thành củ *(tuberosity)* xương bàn V, là nơi bám của gân cơ mác ngắn và cơ gấp ngón út ngắn.
 
-## 1.9. Xương đốt ngón chân
+## Xương đốt ngón chân
 
 Có tất cả 14 xương đốt ngón chân. Trừ ngón cái có hai đốt xương, các ngón còn lại mỗi ngón có ba đốt và được gọi là đốt gần, đốt giữa, đốt xa.
 
 Xương đốt gần *(proximal phalanx)* hẹp ở khoảng giữa và lớn dần về hai đầu. Xương đốt giữa *(intermediate phalanx)* tương đối kém phát triển. Xương đốt xa *(distal phalanx)* có phần nền bè rộng và đầu xa lồi ra thành lồi củ đốt xa *(tuberosiy)*.
 
-## 2. CÁC KHỚP Ở CỔ CHÂN VÀ BÀN CHÂN
+## CÁC KHỚP Ở CỔ CHÂN VÀ BÀN CHÂN
 
-### 2.1. Khớp cổ chân
+### Khớp cổ chân
 
 Khớp cổ chân hay khớp sên-cẳng chân *(talocrural articulation)* khớp giữa diện khớp dưới và diện khớp mắt cá trong xương chày, diện khớp mắt cá ngoài xương mác với ròng rọc sên.
 
-### 2.1.1. Bao khớp
+### Bao khớp
 
 Bao khớp mỏng, bao quanh khớp.
 
 - Ở phía trên: về phía trước, bao khớp bám từ bờ trước mắt cá trong đến bờ trước đầu dưới xương chày rồi đến dây chằng chày mác trước và bờ trước mắt cá ngoài. Về phía sau, bao khớp rất mỏng, bám từ mắt cá ngoài đến bờ sau đầu dưới xương chày rồi đến dây chằng chày mác sau.
 - Phía dưới: ở trước, bao khớp bám vào cổ xương sên. Từ đây, bao khớp đi vào phía trong và hòa lẫn với dây chằng sên ghe, đi ra phía ngoài bám vào xương ghe tại vị trí phía dưới và trước góc giữa diện khớp trên và diện khớp mắt cá ngoài, rồi nối với dây chằng mác sên trước.
 
-### 2.1.2. Dây chằng
+### Dây chằng
 
-#### 2.1.2.1. Dây chằng bên trong
+#### Dây chằng bên trong
 
 Dây chằng bên trong *(medial ligament)* còn gọi là dây chằng delta *(deltoid ligament)*. Ở trên, dây chằng bám từ mắt cá trong, bờ trước bao khớp. Từ các chỗ bám, dây chằng xòe ra thành hình tam giác, gồm các phần sau:
 
@@ -8319,7 +8319,7 @@ Phần chày ghe (*tibonavicular part*): các sợi từ mặt trước mắt c�
 
 Phần chày sên trước (*anterior tibiotalar part*): các sợi từ bờ trước mắt cá trong đến bám vào bờ trước diện mắt cá trong xương sên.
 
-### 2.1.2.2. Dây chằng bên ngoài
+### Dây chằng bên ngoài
 
 Mặt ngoài khớp cổ chân có các dây chằng bên ngoài (*lateral ligament*), gồm:
 
@@ -8331,11 +8331,11 @@ Dây chằng mác sên sau (*posterior talofibular ligament*) dày và chắc, m
 
 Hoạt động của khớp cổ chân chủ yếu là một trục gấp – duỗi. Trong trường hợp duỗi (lâm sàng thường gọi là gấp mặt lưng) tối đa, khớp cổ chân có thể có cử động theo trục ngang. Khi gấp (gấp mặt lòng), xương sên bị giữ chặt giữa hai mắt cá và khớp cổ chân không thể có cử động theo trục ngang.
 
-## 2.2. Khớp dưới sên
+## Khớp dưới sên
 
 Khớp dưới sên (*subtalar joint*) còn gọi là khớp gót-sên, khớp giữa diện khớp sên sau của xương gót và diện khớp gót sau của xương sên. Bao khớp mỏng, bám theo các bờ của hai diện khớp. Dây chằng sên gót trong (*medial talocalcaneal ligament*) bám từ củ trong xương sên, ngay sau đầu trong xoang cổ chân, đi chéo xuống dưới và ra trước đến phía sau mỏm chân đế sên và tạo nên đáy của rãnh gân cơ gấp ngón cái dài. Dây chằng sên gót ngoài (*lateral talocalcaneal ligament*) bắt đầu từ một rãnh ngay phía trước dưới diện mắt cá ngoài của xương sên đến phía dưới bờ của diện khớp sên sau xương gót. Các sợi của dây chằng sên gót ngoài nằm sâu hơn và gần như song song với các sợi của dây chằng mác gót và tăng cường cho dây chằng này.
 
-## 2.3. Khớp gót-sên-ghe
+## Khớp gót-sên-ghe
 
 Khớp gót-sên-ghe (*talocalcaneonavicular joint*) khớp giữa diện khớp sên trước, diện khớp sên giữa của xương gót với diện khớp trước, diện khớp gót giữa của xương sên, giữa đầu xương sên với mặt sau xương ghe. Bao khớp bám quanh chu vi các mặt khớp và nối các các xương với nhau. Các dây chằng gồm dây chằng sên-gót gian cốt, dây chằng gót ghe gan chân, dây chằng chữ Y, dây chằng sên ghe, dây chằng gót ghe.
 
@@ -8347,7 +8347,7 @@ Khớp gót-sên-ghe (*talocalcaneonavicular joint*) khớp giữa diện khớp
 
 - Dây chằng sên ghe (*ligamentum talonaviculare*) bám từ mặt trên và mặt ngoài cổ xương sên đến mặt trên xương ghe.
 
-## 2.4. Khớp gót-hộp
+## Khớp gót-hộp
 
 Khớp gót-hộp (*calcaneocuboidea articulation*) khớp giữa diện khớp hộp của xương gót với diện khớp tương ứng của mặt sau xương hộp. Bao khớp bám theo chu vi mặt khớp và được tăng cường bởi các dây chằng như dây chằng gót hộp (của dây chằng chữ Y), dây chằng gan chân dài, dây chằng gót hộp gan chân.
 
@@ -8357,7 +8357,7 @@ Khớp gót-hộp (*calcaneocuboidea articulation*) khớp giữa diện khớp 
 
 - Dây chằng gót hộp gan chân (*ligamentum calcaneocuboideum plantare*) đi từ một mỏm tròn gần đầu trước mặt dưới xương gót, đi ra trước và vào trong, sâu hơn dây chằng gan chân dài và bám vào mặt dưới xương hộp.
 
-## 2.5. Khớp chêm-ghe
+## Khớp chêm-ghe
 
 Khớp chêm-ghe (*cuneonavicular articulation*) khớp giữa mặt trước xương ghe với mặt sau của ba xương chêm.
 
@@ -8366,7 +8366,7 @@ Khớp chêm-ghe (*cuneonavicular articulation*) khớp giữa mặt trước x�
 - Các dây chằng chêm ghe gan chân (*ligamenta cuneonavicularia plantaria*) tương tự như dây chằng chêm ghe mu chân nhưng đi ở mặt gan chân.
 - Các dây chằng gian chêm mu chân (*ligamenta intercuneiformia dorsalia*) nối giữa ba xương chêm và dây chằng chêm-hộp (*ligamentum cuneocuboideum dorsale*) nối xương chêm ngoài với xương hộp.
 
-## 2.6. Khớp cổ-bàn chân (*articulationes tarsometatarseae*)
+## Khớp cổ-bàn chân (*articulationes tarsometatarseae*)
 
 Khớp cổ-bàn chân còn gọi là khớp Lisfranc khớp giữa các xương cổ chân và các xương bàn chân.
 
@@ -8378,13 +8378,13 @@ Khớp ngoài, mặt trước xương hộp khớp với nền xương bàn IV v
 
 Các bao khớp được tăng cường bởi các dây chằng ở mu chân, gan chân và các dây chằng gian cốt.
 
-## 2.7. Các khớp đốt bàn - ngón chân (*articulationes metatarsophalangeae*)
+## Các khớp đốt bàn - ngón chân (*articulationes metatarsophalangeae*)
 
 Các khớp đốt bàn - ngón chân khớp giữa chỏm các xương bàn với nền các đốt gần của các ngón tương ứng bởi bao khớp và được tăng cường bằng các dây chằng bên ở mặt gan chân và dây chằng ngang sâu đốt bàn chân.
 
 Khớp đốt bàn ngón chân của ngón 1 khác với các ngón khác là ở mặt dưới của chỏm xương bàn I có hai rãnh ở hai bên đường giữa, bên trong có xương vừng. Xương vừng được giữ bởi dây chằng gan chân và dây chằng này cũng góp phần tạo nên rãnh gân cơ gấp ngón cái dài.
 
-## 2.8. Các khớp liên đốt ngón chân (*articulationes interphalangeae pedis*)
+## Các khớp liên đốt ngón chân (*articulationes interphalangeae pedis*)
 
 Các khớp liên đốt ngón chân là các khớp nhỏ, khớp giữa các đốt ngón chân. Bao khớp bám từ chỏm các xương đốt ngón đến bờ của các gân cơ duỗi; phía gan chân bao khớp dày hơn và hai bên thì nối với các dây chằng bên.
 
@@ -8435,31 +8435,31 @@ Vòm ngang bàn chân được tạo bởi xương ghe, xương hộp, ba xươn
 
 Các vòm bàn chân tăng cường sức mạnh và sự đàn hồi của bàn chân; phần lõm của vòm có tác dụng bảo vệ các cơ, mạch máu, thần kinh ở bàn chân, giảm tác động của lực đè ép giữa trọng lượng cơ thể và mặt đất.
 
-# 3. DA VÀ TỔ CHỨC DƯỚI DA
+# DA VÀ TỔ CHỨC DƯỚI DA
 
-## 3.1. Da
+## Da
 
 Da gan chân dày và dính chặt với tổ chức dưới da và cũng có các nếp vân da đặc trưng ở từng người. Lớp mỡ dưới da rất dày, đặc biệt là ở gót chân, tạo nên lớp đệm ở gan bàn chân, giúp bảo vệ các tổ chức trong sâu.
 
 Da và tổ chức dưới da mu chân mỏng và dễ di động. Các gân cơ từ cẳng chân xuống bàn chân sẽ đi dưới các mạc của cổ chân và bàn chân, là phần dày lên của lớp mạc sâu. Các mạc này gồm mạc giữ gân duỗi trên, mạc giữ gân duỗi dưới, mạc mác trên, mạc mác dưới, mạc giữ gân gấp.
 
-## 3.2. Các mạc ở cổ chân
+## Các mạc ở cổ chân
 
-### 3.2.1. Mạc giữ gân duỗi trên (superior retinaculum extensor)
+### Mạc giữ gân duỗi trên (superior retinaculum extensor)
 
 Mạc giữa gân duỗi trên bám từ mặt trước của đầu dưới xương chày đến mặt trước đầu dưới xương mác, băng ngang phía trước gân cơ chày trước, gân cơ duỗi ngón cái dài, gân cơ duỗi các ngón chân dài và gân cơ mác ba. Đoạn gân cơ chày trước nằm phía sau mạc giữ gân duỗi trên được bọc trong một bao gân. Động mạch chày trước và thần kinh mác sâu đi xuống phía sau, thần kinh mác nông đi xuống phía trước mạc này.
 
-### 3.2.2. Mạc giữ gân duỗi dưới (inferior retinaculum extensor)
+### Mạc giữ gân duỗi dưới (inferior retinaculum extensor)
 
 Mạc giữ gân duỗi dưới có dạng chữ Y nằm phía trước khớp cổ chân. Phía ngoài, mạc này bám vào mặt trước xương gót bằng một dải (dải ngoài) và đi vào trong, phủ phía trước bao gân duỗi các ngón dài rồi chia thành hai dải, dải trên và dải dưới. Dải trên tách thành hai lớp, lớp sâu và lớp nông. Lớp sâu đi phía sau gân cơ duỗi ngón cái dài và gân cơ chày trước nhưng trước động mạch chày trước và thần kinh mác sâu, sau đó bám vào mắt cá trong. Lớp nông đi trước gân cơ chày trước rồi nhập với lớp sâu. Dải dưới đi vào trong và xuống dưới, phía trước gân cơ chày trước, gân cơ duỗi ngón cái dài, động mạch mu chân và các nhánh của thần kinh mác sâu, sau đó hòa lẫn với cân gan chân.
 
-### 3.2.3. Mạc mác trên (superior fibular retinaculum) và Mạc mác dưới (inferior fibular retinaculum)
+### Mạc mác trên (superior fibular retinaculum) và Mạc mác dưới (inferior fibular retinaculum)
 
 Mạc mác trên bám từ sau mắt cá ngoài đến mạc sâu cẳng chân và mặt sau xương gót. Mạc mác dưới liên tục từ mạc gân duỗi dưới đến bám vào mặt ngoài xương gót.
 
 Mạc mác trên và mạc mác dưới giữ gân cơ mác dài và gân cơ mác ngắn khi các gân này đi qua cổ chân.
 
-### 3.2.4. Mạc giữ gân gấp (flexor retinaculum)
+### Mạc giữ gân gấp (flexor retinaculum)
 
 Mạc mác dưới còn gọi là dây chằng vòng trong cổ chân, từ đỉnh mắt cá trong, đi xuống dưới và ra sau đến bám vào mỏm trong xương gót và cân gan chân. Mạc này cùng với xương chày và xương gót tạo thành một ống cổ chân, qua đó có các gân cơ, bó mạch chày sau, thần kinh chày đi qua. Các thành phần này, theo thứ tự từ trong ra ngoài là gân cơ chày sau và gân cơ gấp các ngón chân dài, bó mạch chày sau, thần kinh chày và gân cơ gấp ngón cái dài.
 
@@ -8472,7 +8472,7 @@ Mạc mác dưới còn gọi là dây chằng vòng trong cổ chân, từ đ�
 **Hình 40.9. Các mạc sâu ở cổ chân và bàn chân**
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-## 3.3. Cân gan chân *(plantar aponeurosis)*
+## Cân gan chân *(plantar aponeurosis)*
 
 Cân gan chân gồm các sợi liên kết tập hợp chủ yếu theo hướng dọc, chia làm ba phần: phần giữa, phần trong, phần ngoài.
 
@@ -8496,7 +8496,7 @@ Các sợi ngang
 1: phần giữa; 2: phần trong; 3: phần ngoài
 (Theo Monod CL. và Duhamel B.)]
 
-## 3.4. Mạch máu
+## Mạch máu
 
 Da mu bàn chân được cấp máu bởi các nhánh của động mạch mu chân (*dorsal pedis artery*), liên tục của động mạch chày trước (*anterior tibial artery*) từ dưới mạc giữ gân duỗi.
 
@@ -8506,9 +8506,9 @@ Lớp nông gan chân được cấp máu bởi các nhánh xuyên từ động 
 
 Các tĩnh mạch ở gan chân hình thành mạng tĩnh mạch trong da và dưới da, tập trung về tĩnh mạch bờ trong và bờ ngoài bàn chân rồi đổ về các tĩnh mạch mu chân, tĩnh mạch hiển lớn, tĩnh mạch hiển bé.
 
-## 3.5. Thần kinh nông
+## Thần kinh nông
 
-### 3.5.1. Mu chân
+### Mu chân
 
 Thần kinh bì mu chân trong *(medial dorsal cutaneous nerve)* của thần kinh mác nông *(superficial fibular nerve)* chi phối cảm giác da nửa trong mu chân và hai ngón rưỡi trong.
 
@@ -8520,13 +8520,13 @@ Thần kinh hiển *(saphenous nerve)* cảm giác da cạnh trong mu chân.
 
 Thần kinh mác sâu *(deep fibular nerve)* cảm giác da vùng da giữa ngón 1 và 2.
 
-### 3.5.2. Mặt gan chân
+### Mặt gan chân
 
 Cảm giác da gan chân được chi phối bởi thần kinh gan chân trong *(medial plantar nerve)*, thần kinh gan chân ngoài *(lateral plantar nerve)*. Thần kinh gan chân trong còn chi phối mặt gan chân của ngón 1, ngón 2, ngón 3 và nửa trong ngón 4. Thần kinh gan chân ngoài chi phối cho phần còn lại của ngón 4 và toàn bộ ngón 5. Gót chân được chi phối bởi các nhánh gót trong *(medial cancaneal branch)*, các nhánh gót ngoài *(lateral cancaneal branch)*. Tất cả các thần kinh này là nhánh của thần kinh chày.
 
-## 4. CƠ
+## CƠ
 
-### 4.1. Cơ ở mu chân
+### Cơ ở mu chân
 
 Mu chân có các gân cơ từ mặt trước cẳng chân đi xuống như gân cơ chày trước, gân cơ duỗi các ngón chân dài, gân cơ duỗi ngón chân cái dài.
 
@@ -8542,7 +8542,7 @@ Thần kinh: các nhánh ngoài của thần kinh mác sâu.
 
 Động tác: bó trong (cơ duỗi ngón cái ngắn) duỗi đốt bàn ngón chân của ngón cái, ba bó ngoài duỗi các khớp liên đốt của ngón 2, ngón 3 và ngón 4..
 
-## 4.2. Cơ mặt gan chân
+## Cơ mặt gan chân
 
 Hai vách gian cơ và cân gan chân chia các cơ ở gan bàn chân thành ba nhóm là nhóm trong, nhóm giữa và nhóm ngoài. Tuy nhiên, các cơ này sắp xếp thành bốn lớp khá rõ nên chúng được mô tả theo từng lớp.
 
@@ -8554,7 +8554,7 @@ Lớp thứ ba gồm cơ gấp ngón cái ngắn, cơ khép ngón cái, cơ gấ
 
 Lớp thư tư là lớp cơ gian cốt gồm cơ gian cốt gan chân, cơ gian cốt mu chân. Ngoài ra, lớp này còn có gân cơ chày sau và gân cơ mác dài.
 
-### 4.2.1. Cơ dạng ngón cái (*abductor hallucis muscle*): là cơ lớn nhất và nông nhất trong các cơ lớp nông.
+### Cơ dạng ngón cái (*abductor hallucis muscle*): là cơ lớn nhất và nông nhất trong các cơ lớp nông.
 
 Nguyên ủy-bám tận: cơ dạng ngón cái bám từ mỏm trong củ xương gót, băng qua gân cơ gấp các ngón chân dài, đi dọc theo bờ trong cơ gấp các ngón chân ngắn và vách gian cơ trong, cùng với gân cơ gấp ngón cái ngắn đến bám vào cạnh trong nền xương đốt gần ngón cái.
 
@@ -8562,7 +8562,7 @@ Thần kinh: thần kinh gan chân trong.
 
 Động tác: dạng ngón cái, góp phần tạo nên vòm dọc bàn chân.
 
-### 4.2.2. Cơ gấp các ngón chân ngắn (*flexor digitorum brevis muscle*)
+### Cơ gấp các ngón chân ngắn (*flexor digitorum brevis muscle*)
 
 Nguyên ủy-bám tận: cân cơ gấp các ngón chân ngắn bám từ mỏm trong củ xương gót, phần giữa cân gan chân. Cơ đi ra trước rồi chia thành bốn dải gân, khi đến nền các đốt gần xương ngón, mỗi dải gân tách thành hai trễ để gân gấp các ngón chân dài xuyên qua. Sau đó, các gân cơ gấp các ngón ngắn bám vào hai bên đốt giữa xương ngón chân, từ ngón II đến ngón V.
 
@@ -8570,7 +8570,7 @@ Nguyên ủy-bám tận: cân cơ gấp các ngón chân ngắn bám từ mỏm 
 
 *Động tác:* gấp đốt gần các ngón chân, từ ngón 2 đến ngón 5.
 
-### 4.2.3. Cơ dạng ngón út (abductor digiti minimi muscle)
+### Cơ dạng ngón út (abductor digiti minimi muscle)
 
 *Nguyên ủy-bám tận:* bám từ hai mỏm của củ xương gót, cân gan chân và vách gian cơ ngoài, đi ra trước, bám vào cạnh ngoài nền xương đốt gần ngón 5.
 
@@ -8578,7 +8578,7 @@ Nguyên ủy-bám tận: cân cơ gấp các ngón chân ngắn bám từ mỏm 
 
 *Động tác:* dạng ngón 5, gấp khớp bàn đốt ngón 5.
 
-### 4.2.4. Cơ vuông gan chân (quadratus plantae)
+### Cơ vuông gan chân (quadratus plantae)
 
 Cơ vuông gan chân còn gọi là cơ gấp phụ các ngón chân (*flexor digitorum accessorius*).
 
@@ -8588,7 +8588,7 @@ Cơ vuông gan chân còn gọi là cơ gấp phụ các ngón chân (*flexor di
 
 *Động tác:* chỉnh hướng gấp của cơ gấp các ngón chân dài và góp phần tạo nên vòm dọc bàn chân.
 
-### 4.2.5. Các cơ giun (lumbrical muscles)
+### Các cơ giun (lumbrical muscles)
 
 *Nguyên ủy-bám tận:* có bốn cơ giun được đánh số từ 1 đến 4 tính từ trong ra ngoài. Mỗi cơ giun bám vào góc giữa hai gân kề cận của cơ gấp các ngón chân dài, ngoại trừ cơ giun 1 chỉ bám vào bờ trong của gân gấp ngón II. Gân cơ bám tận vào đốt gần các xương ngón, từ ngón II đến ngón V.
 
@@ -8617,7 +8617,7 @@ Cơ vuông gan chân còn gọi là cơ gấp phụ các ngón chân (*flexor di
 
 **Động tác:** khép ngón cái và phần nào gấp đốt gần ngón cái.
 
-### 4.2.8. Cơ gấp ngón út ngắn (flexor digiti minimi brevis muscle)
+### Cơ gấp ngón út ngắn (flexor digiti minimi brevis muscle)
 
 *Nguyên ủy-bám tận:* cơ gấp ngón út ngắn bám từ nền xương bàn V và bao gân cơ mác dài. Gân cơ đến bám tận vào mặt ngoài nền đốt gần ngón 5.
 
@@ -8634,7 +8634,7 @@ Cơ vuông gan chân còn gọi là cơ gấp phụ các ngón chân (*flexor di
 **Hình 40.12.** Các cơ lớp thứ hai gan chân
 *(Theo Monod CL. và Duhamel B)*
 
-### 4.2.9. Các cơ gian cốt mu chân (dorsal interossei muscles)
+### Các cơ gian cốt mu chân (dorsal interossei muscles)
 
 *Nguyên ủy-bám tận:* có bốn cơ gian cốt mu chân, mỗi cơ có hai đầu bám từ cạnh của hai xương bàn kế tiếp nhau. Gân của mỗi cơ gian cốt thứ nhất đến bám tận vào cạnh trong nền của đốt gần ngón 2. Gân của cơ gian cốt thứ 2, 3, 4 lần lượt đến bám tận vào cạnh ngoài nền đốt gần ngón 2, 3, 4.
 
@@ -8664,13 +8664,13 @@ Gan bàn chân có bốn khoang:
 
 Khi áp lực trong khoang tăng (ví dụ trong gãy xương, viêm nhiễm,...) có thể gây ra tình trạng chèn ép mạch máu thần kinh, gây hoại tử mô mềm bên trong khoang.
 
-# 5. MẠCH MÁU
+# MẠCH MÁU
 
-## 5.1. Động mạch
+## Động mạch
 
-### 5.1.1. Động mạch mu chân
+### Động mạch mu chân
 
-#### 5.1.1.1. Nguyên ủy-đường đi
+#### Nguyên ủy-đường đi
 
 Sau khi đi qua mạc giữ gân duỗi dưới, động mạch chày trước đổi tên thành động mạch mu chân. Động mạch mu chân đi đến khoảng giữa xương bàn I và II thì chia thành động mạch mu bàn chân thứ nhất và động mạch cung.
 
@@ -8698,13 +8698,13 @@ Các động mạch cổ chân: khi động mạch mu chân đi qua trước xư
 
 Động mạch gan chân trong (*medial plantar artery*) bắt đầu từ giữa mỏm trong củ gót và mỏm ngoài củ gót, đi ra trước dọc theo cạnh trong bàn chân, đi song song và phía trong thần kinh gan chân trong. Ban đầu, động mạch đi sâu hơn cơ dạng ngón cái, rồi đi giữa cơ này và cơ gấp các ngón chân ngắn, dọc theo cạnh trong ngón cái.
 
-### 5.1.3. Động mạch gan chân ngoài
+### Động mạch gan chân ngoài
 
 Động mạch gan chân ngoài (*lateral platar artery*) lớn hơn động mạch gan chân trong. Từ chỗ xuất phát (giống như động mạch gan chân trong), đi hướng ra trước và ra ngoài, bên ngoài thần kinh gan chân ngoài. Khi đến nền xương bàn V, động mạch uốn cong vào trong (đi cùng với nhánh sâu thần kinh gan chân ngoài) tạo thành cung gan chân. Lúc đầu động mạch đi giữa xương gót và cơ dạng ngón cái, rồi đi giữa cơ gấp các ngón chân ngắn và cơ vuông gan chân. Khi đến nền xương bàn V, động mạch đi giữa cơ gấp các ngón ngắn và cơ dạng ngón út, dưới lớp cân gan chân.
 
 Động mạch gan chân ngoài cho các nhánh cơ, các nhánh nông, các nhánh nối. Các nhánh nông đi ra dọc theo các vách gian cơ cung cấp máu cho da và mô dưới da phần ngoài gan chân. Các nhánh nối đến cạnh ngoài bàn chân, nối với nhánh cổ chân ngoài, các động mạch cung của động mạch mu chân. Đôi khi có một nhánh động mạch, gọi là nhánh gót, đi xuyên qua cơ dạng ngón cái ra cung cấp máu cho da vùng gót.
 
-### 5.1.4. Cung gan chân (*plantar arch*)
+### Cung gan chân (*plantar arch*)
 
 Cung gan chân đi từ nền xương bàn V đến khoảng giữa xương bàn I và II. Cung gan chân cong lồi ra trước, nằm nông hơn các cơ gian cốt nhưng sâu hơn đầu chéo cơ khép ngón cái.
 
@@ -8717,15 +8717,15 @@ Các động mạch ở gan bàn chân và động mạch mu chân thông nối 
 Hình 40.13. Động mạch và thần kinh gan chân
 (Theo Mondod CL. và Duhamel B.)
 
-## 5.2. Tĩnh mạch
+## Tĩnh mạch
 
 Ở mu chân, các tĩnh mạch mu ngón chân nhận các nhánh từ gan ngón chân tại các kẽ ngón và hình thành mạng tĩnh mạch mu bàn chân. Các tĩnh mạch mu bàn chân nối ngang nhau tại các nền xương bàn thành cung tĩnh mạch mu chân (*dorsal venous arch*). Cung tĩnh mạch này còn nhận các nhánh từ tĩnh mạch sâu và cuối cùng đổ về tĩnh mạch hiển lớn và tĩnh mạch hiển bé.
 
 Ở mặt gan chân, máu tĩnh mạch bắt đầu từ mặt gan của các ngón chân, chúng nối với các tĩnh mạch mu ngón chân và hình thành tĩnh mạch gan bàn chân. Các tĩnh mạch này đi giữa các xương bàn, nối với các tĩnh mạch ở mu chân bằng các nhánh tĩnh mạch xuyên, rồi hình thành cung tĩnh mạch gan chân đi cùng cung động mạch gan chân. Từ cung tĩnh mạch này cho tĩnh mạch gan chân trong và tĩnh mạch gan chân ngoài, đi cùng động mạch tương ứng, thông nối với tĩnh mạch hiển lớn, tĩnh mạch hiển bé và hình thành tĩnh mạch chày sau đi ở trong sâu, phía sau mắt cá trong.
 
-## 6. THẦN KINH
+## THẦN KINH
 
-### 6.1. Thần kinh mác sâu
+### Thần kinh mác sâu
 
 Thần kinh mác sâu (*deep fibular nerve*) khi đi qua cổ chân thì chia thành hai nhánh tận: nhánh ngoài và nhánh trong.
 
@@ -8733,7 +8733,7 @@ Nhánh ngoài (*lateral branch*) đi dưới cơ duỗi các ngón ngắn và v�
 
 Nhánh trong (*medial branch*) đi bên ngoài động mạch mu chân và nối với thần kinh mác nông tại kẽ ngón giữa ngón 1 và ngón 2, chi phối cảm giác cho kẽ ngón, cạnh ngoài ngón I và cạnh trong ngón 2.
 
-### 6.2. Thần kinh gan chân trong
+### Thần kinh gan chân trong
 
 Thần kinh gan chân trong (*medial plantar nerve*) là nhánh của thần kinh chày, đi phía ngoài động mạch gan chân trong. Từ chỗ xuất phát, dưới mạc giữ gân gấp, thần kinh đi sâu dưới cơ dạng ngón cái rồi ra giữa cơ này và cơ gấp các ngón chân ngắn. Thần kinh gan chân trong cho các nhánh:
 
@@ -8745,7 +8745,7 @@ Các nhánh bì xuyên qua cân gan chân giữa cơ dạng ngón cái và cơ g
 
 Các nhánh cơ cho cơ dạng ngón cái, cơ gấp các ngón chân ngắn, cơ gấp ngón cái ngắn và cơ giun 1. Nhánh cho cơ dạng ngón cái và cơ gấp các ngón chân ngắn xuất phát gần nguyên ủy của thần kinh và đi vào mặt sâu của cơ. Nhánh cho cơ gấp ngón cái ngắn xuất phát từ thần kinh gan ngón riêng (của ngón cái), nhánh cho cơ giun xuất phát từ thần kinh ngón chung thứ nhất.
 
-## 6.3. Thần kinh gan chân ngoài
+## Thần kinh gan chân ngoài
 
 Thần kinh gan chân ngoài (*lateral plantar nerve*) là nhánh của thần kinh chày. Từ chỗ xuất phát, nó đi ra ngoài và ra trước, phía trong động mạch gan chân ngoài, đến lồi củ xương bàn V. Tiếp theo, thần kinh đi giữa cơ gấp các ngón chân ngắn và cơ vuông gan chân, cho nhánh đến cơ vuông gan chân, cơ dạng ngón út và các nhánh nông ra da phần ngoài gan chân. Khi đến giữa cơ gấp ngón út ngắn và cơ dạng ngón út thì chia thành nhánh nông và nhánh sâu.
 
@@ -8847,7 +8847,7 @@ D. Thần kinh mác sâu
 
 # MODULE THẦN KINH
 
-# 41. ĐẠI CƯƠNG HỆ THẦN KINH
+# ĐẠI CƯƠNG HỆ THẦN KINH
 TS.BS. Nguyễn Hoàng Vũ
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -8860,29 +8860,29 @@ Hệ thần kinh *(nervous system)* là hệ cơ quan có cấu tạo cao cấp 
 
 Về giải phẫu, hệ thần kinh gồm hai phần chính là **hệ thần kinh trung ương** *(central nervous system)* và **hệ thần kinh ngoại biên** *(peripheral nervous system)*. Hệ thần kinh tự chủ *(autonomic nervous system)*, các cơ quan cảm giác như vị giác, khứu giác, thị giác, thính giác và thăng bằng cũng thuộc hệ thần kinh. Ngoài ra, ở thành của các cơ quan thuộc ống tiêu hóa còn có hệ thần kinh ruột *(enteric nervous system)* gồm các tế bào thần kinh nội tại giúp duy trì hoạt động của ống tiêu hóa.
 
-## 1. HỆ THẦN KINH TRUNG ƯƠNG
+## HỆ THẦN KINH TRUNG ƯƠNG
 Hệ thần kinh trung ương gồm não bộ và tủy sống.
 
-### 1.1. Não bộ
+### Não bộ
 Não *(brain)* được bảo vệ trong hộp sọ, gồm đoan não tức là hai bán cầu đại não, gian não gồm đồi thị, vùng hạ đồi và tuyến yên; trung não gồm cuống não và các lồi não; cầu não; tiểu não; hành não. Phần trung não, cầu não và hành não hợp thành thân não. Như vậy, tóm lại não bộ gồm thân não, tiểu não và đại não.
 
-### 1.2. Tủy sống
+### Tủy sống
 Tủy sống *(spinal cord)*, còn gọi là tủy gai, nằm trong ống sống, liên tục lên trên với hành não.
 
-## 2. HỆ THẦN KINH NGOẠI BIÊN
+## HỆ THẦN KINH NGOẠI BIÊN
 Hệ thần kinh ngoại biên là tất cả các cấu trúc thần kinh bên ngoài não và tủy, gồm các dây thần kinh *(nerve)* và các hạch thần kinh *(ganglion)*. Dây thần kinh là một bó các sợi thần kinh và được bao bọc bởi mô liên kết. Hạch thần kinh là chỗ phình ra của sợi thần kinh, nơi tập trung của thân các tế bào thần kinh.
 
 Về chức năng, hệ thần kinh ngoại biên chia thành hai phần là **cảm giác** (*sensory*) và **vận động** (*motor*). Thần kinh cảm giác có chức năng dẫn truyền tín hiệu từ các thụ thể (*receptor*) đến thần kinh trung ương. Thần kinh cảm giác lại chia thành cảm giác thân thể (*somatic sensory*) dẫn truyền cảm giác nhận từ da, cơ, xương, khớp và cảm giác tạng (*visceral sensory*) dẫn truyền cảm giác từ các cơ quan trong ngực và bụng như tim, phổi, dạ dày, bàng quang,...
 
 Về giải phẫu, thần kinh ngoại biên gồm các dây thần kinh gai sống (*spinal nerve*) và các dây thần kinh sọ (*cranial nerve*).
 
-## 2.1. Thần kinh gai sống
+## Thần kinh gai sống
 
 Thần kinh gai sống chi phối cảm giác và vận động tứ chi và thân mình. Có tất cả 31 đôi dây thần kinh gai sống, gồm 8 đôi dây cổ, 12 đôi dây ngực, 5 đôi dây thắt lưng, 5 đôi dây cùng và một đôi dây cụt. Mỗi dây thần kinh gai sống đều gồm cả các sợi cảm giác và vận động. Mỗi dây thần kinh gai sống được hợp thành từ hai rễ là rễ bụng (*ventral root*) và rễ lưng (*dorsal root*). Rễ bụng còn gọi là rễ trước và rễ lưng còn gọi là rễ sau. Mỗi rễ do các rễ con (*rootlet*) xuất phát từ tủy sống hợp thành. Trong rễ lưng chứa các sợi thần kinh ly tâm còn trong rễ bụng chứa các sợi thần kinh hướng tâm.
 
 Sau khi hình thành, các dây thần kinh gai sống thoát ra khỏi ống sống qua các lỗ gian đốt sống tương ứng. Sau đó, mỗi dây thần kinh chia thành hai nhánh là nhánh trước (*anterior ramus*) và nhánh sau (*posterior ramus*), nhánh trước lớn hơn nhánh sau. Nhánh trước thần kinh gai sống ở đoạn cổ và thắt lưng, đoạn cùng sẽ tạo thành các đám rối thần kinh như đám rối thần kinh cánh tay, đám rối thần kinh cổ, đám rối thần kinh thắt lưng, đám rối thần kinh cùng.
 
-## 2.2. Thần kinh sọ
+## Thần kinh sọ
 
 Thần kinh sọ (*cranial nerve*) là những bó sợi có chức năng cảm giác hoặc vận động hoặc phối hợp vừa cảm giác vừa vận động. Sở dĩ chúng có tên là “thần kinh sọ” vì chúng đi qua các lỗ, các khe của nền sọ.
 
@@ -8897,15 +8897,15 @@ Các sợi dẫn truyền cảm giác đặc biệt dẫn truyền các cảm gi
 
 Có 12 đôi dây thần kinh sọ được đánh số bằng số La mã từ I đến XII nhưng tên gọi của chúng thì thường được đặt theo chức năng *(xem bài các dây thần kinh sọ)*. Không như thần kinh gai sống, chỉ có một số thần kinh sọ mới bao gồm cả hai chức năng vận động và cảm giác, còn lại là những dây thần kinh cảm giác hoặc vận động đơn thuần.
 
-## 3. HỆ THẦN KINH TỰ CHỦ
+## HỆ THẦN KINH TỰ CHỦ
 
 Thần kinh tự chủ *(autonomic nervous system)*, còn có nhiều tên gọi khác như thần kinh tự trị, thần kinh thực vật, có vai trò điều hòa hoạt động của cơ tim, cơ trơn và sự chế tiết của các tuyến trong cơ thể. Hệ thần kinh tự chủ gồm hai phần là giao cảm *(sympathetic)*, đối giao cảm *(parasympathetic)*. Gần đây, người ta còn xếp hệ thần kinh ruột (như đã mô tả ở trên) vào hệ thần kinh tự chủ. Thần kinh giao cảm và đối giao cảm có tác động đối lập nhau nhưng lại thống nhất với nhau. Ví dụ, giao cảm làm co mạch ở đa (do đó làm tăng lượng máu cung cấp cho cơ, tim và não), làm tăng nhịp tim, tăng huyết áp, tăng co thắt cơ vòng, giảm nhu động ruột và làm tăng tiêu hao năng lượng dự trữ của cơ thể do tăng các hoạt động. Trái lại, đối giao cảm làm giảm nhịp tim, tăng nhu động ruột, tăng dự trữ năng lượng cho cơ thể.
 
-### 3.1. Phần giao cảm
+### Phần giao cảm
 
 Thân thần kinh giao cảm gồm hai chuỗi hạch nằm hai bên cột sống, từ dưới nền sọ đến xương cụt. Các hạch này nối với các thần kinh gai sống bằng các nhánh thông trắng *(white rami communicante)* và các nhánh thông xám *(grey rami communicante)*. Các sợi trước hạch *(preganglionic axon)* nối với thân giao cảm bằng nhánh thông trắng, các sợi sau hạch *(postganglionic axon)* nối với thân giao cảm qua nhánh thông xám. Ở cổ, thân giao cảm nằm sau bao cảnh, trước mỏm ngang các đốt sống cổ. Ở ngực, thân giao cảm nằm ở trước các đầu xương sườn, ở bụng thì nằm trước ngoài các thân đốt sống thắt lưng. Ở vùng chậu, thân giao cảm ở phía trước xương cùng, trong các lỗ cùng trước. Ở đoạn cụt, hai thân giao cảm sẽ nhập thành một và tận cùng bằng một hạch ở trước giữa xương cụt. Thông thường có 4 hạch giao cảm cổ, 10 đến 12 hạch ngực, 4 hạch thắt lưng và 4 đến 5 hạch vùng xương cùng.
 
-### 3.2. Phần đối giao cảm
+### Phần đối giao cảm
 
 Thân của tế bào thần kinh đối giao cảm nằm ở thân não và ở nhân trung gian của đoạn tủy cùng 2 đến cùng 4, các sợi thần kinh đối giao cảm đi theo một số dây thần kinh sọ và các dây thần kinh gai sống cùng. Các sợi trước hạch sẽ đến các hạch tận cùng *(terminal ganglion)* ở gần các tạng và các sợi sau hạch đi từ hạch tận cùng đến tạng mà nó chi phối. Các dây thần kinh sọ có các sợi trước hạch đối giao cảm đi cùng là thần kinh vận nhãn (thần kinh sọ số III), thần kinh mặt (VII), thần kinh hạ thiệt (IX), thần kinh lang thang (X).
 
@@ -8958,7 +8958,7 @@ D. Thần kinh lang thang
 4. Saladin KS (2014). *Human Anatomy* $4^{\text{th}}$ edition, Nhà xuất bản MacGraw Hill, New York.
 5. Standring S (2015). *Gray's Anatomy*, $41^{\text{st}}$ edition, Elsevier, London.
 
-# 42. TỦY GAI
+# TỦY GAI
 
 GS.TS.BS. Lê Văn Cường
 
@@ -8970,7 +8970,7 @@ MỤC TIÊU BÀI GIẢNG
 
 Tủy gai phát sinh từ lớp ngoại bì của phôi, nguyên thủy là một ống nằm dọc ở lưng. Ống tủy gai dần dần tách khỏi lớp ngoại bì và chui vào sâu, ở sau các cung đốt sống, sau đó nằm lọt trong ống sống.
 
-## 1. HÌNH THỂ NGOÀI CỦA TỦY GAI
+## HÌNH THỂ NGOÀI CỦA TỦY GAI
 
 Tủy gai có dạng một cột trụ dẹt màu trắng xám, nặng khoảng 26-28 g, dài 45 cm ở nam và 42-43 cm ở nữ, chiếm 2/3 trên của ống sống và chia làm bốn phần:
 
@@ -8988,7 +8988,7 @@ Mỗi nửa của tủy gai được chia thành ba thừng: thừng trước, t
 
 Giới hạn giữa thừng sau và thừng bên là rãnh bên sau, nơi đây có các sợi rễ lưng thần kinh gai sống đi vào tủy. Ở phần tủy cổ và ngực trên, thừng sau còn có rãnh trung gian sau chia thừng sau thành hai bó, đó là bó thon ở trong và bó chêm ở ngoài. Giới hạn giữa thừng trước và thừng bên có rãnh bên trước, nơi đây có các sợi rễ bụng của dây thần kinh gai sống từ sừng trước tủy gai đi ra.
 
-## 2. HÌNH THỂ TRONG CỦA TỦY GAI
+## HÌNH THỂ TRONG CỦA TỦY GAI
 
 Cấu tạo của tủy gai gồm ba phần: ống trung tâm, chất xám và chất trắng.
 
@@ -9002,7 +9002,7 @@ Cấu tạo của tủy gai gồm ba phần: ống trung tâm, chất xám và c
 - Thần kinh cụt
 - Chùm đuôi ngựa
 
-## 2.1. Ống trung tâm
+## Ống trung tâm
 
 Ống trung tâm là một ống nhỏ nằm giữa và chạy dọc suốt chiều dài của tủy gai. Ở trên ống thông với não thất IV, ở dưới phình ra tạo thành tủy thất tận cùng nằm trong phần dưới của nón tủy, sau đó ống thu hẹp lại và tận hết ở đầu trên của dây tận cùng.
 
@@ -9025,7 +9025,7 @@ Cấu tạo của tủy gai gồm ba phần: ống trung tâm, chất xám và c
 
 **Hình 42.2.** Thiết đồ cắt ngang tủy gai đoạn tủy cổ
 
-## 2.2. Chất xám
+## Chất xám
 
 Chất xám của tủy chủ yếu là do các nhân của thân các tế bào thần kinh hợp lại nằm trong các sừng. Chất xám của tủy gai gồm ba cột: cột trước, cột bên và cột sau. Trên thiết đồ cắt ngang, các cột này có hình chữ H. Nét ngang giữa là chất trung gian trung tâm, hai đầu là chất trung gian bên. Nét dọc gồm có ba sừng: sừng trước, sừng bên và sừng sau.
 
@@ -9054,7 +9054,7 @@ Các bó của chất trắng được tóm tắt ở Bảng 42.1.
 | **Bên** | Bó tháp bên<br>Bó đỏ gai<br>Bó mái gai<br>Bó lưới gai<br>Bó gai tiểu não trước<br>Bó gai tiểu não sau<br>Bó gai đồi thị bên<br>Bó lưng bên | Vận động có ý thức<br>Thuộc hệ vận động ngoại tháp<br>Cảm giác sâu vô ý thức<br>Cảm giác thống nhiệt<br>Gồm các sợi cảm giác nông tạo nên hai bó gai đồi thị |
 | **Sau** | Bó thon<br>Bó chêm | Cảm giác sâu có ý thức |
 
-## 3. LIÊN QUAN GIỮA VỊ TRÍ CỦA MỎM GAI VỚI CÁC ĐOẠN TỦY VÀ DÂY THẦN KINH GAI SỐNG
+## LIÊN QUAN GIỮA VỊ TRÍ CỦA MỎM GAI VỚI CÁC ĐOẠN TỦY VÀ DÂY THẦN KINH GAI SỐNG
 
 Như đã nói ở trên, tủy ngắn hơn ống sống nên từng đốt tủy không tương ứng với từng đốt sống. Mỗi đốt sống là ứng với đoạn tủy ở thấp hơn.
 
@@ -9095,9 +9095,9 @@ Biết được sự liên quan của các đoạn tủy với mỏm gai của �
 
 **Hình 42.3.** Hình thể trong của tủy gai
 
-## 4. MẠCH MÁU TỦY GAI
+## MẠCH MÁU TỦY GAI
 
-### 4.1. Động mạch
+### Động mạch
 
 Tủy gai được cấp máu từ động mạch đốt sống, động mạch cổ lên, động mạch cổ sâu, động mạch gian sườn, động mạch thắt lưng, động mạch cùng ngoài. Từ các nhánh động mạch này hình thành ba động mạch đi dọc theo chiều dài tủy gai là động mạch gai trước (*anterior spinal artery*) và hai động mạch gai sau (*posterior spinal artery*).
 
@@ -9107,7 +9107,7 @@ Tủy gai được cấp máu từ động mạch đốt sống, động mạch 
 
 Ngoài ra, từng đoạn của tủy gai có các động mạch rễ xuất phát từ động mạch đốt sống, động mạch cổ sâu, động mạch gian sườn, động mạch thắt lưng đi vào ống sống qua các lỗ gian đốt sống. Các động mạch rễ cho các nhánh động mạch rễ trước, động mạch rễ sau để cấp máu cho các rễ dây thần kinh gai sống và cho các nhánh nối với động mạch gai trước và động mạch gai sau hình thành đám rối trên bề mặt tủy gai.
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Nói chung, tĩnh mạch gai đi cùng động mạch, đó là tĩnh mạch gai trước và tĩnh mạch gai sau. Các tĩnh mạch này cho rất nhiều nhánh thông nối nhau và nối với đám rối tĩnh mạch ngoài màng cứng ở khoang ngoài màng cứng của tủy. Tĩnh mạch ngoài màng cứng đi lên, qua lỗ lớn xương chẩm nối với các xoang tĩnh mạch màng cứng bên trong sọ. Đám rối tĩnh mạch ngoài màng cứng cũng thông nối với đám rối tĩnh mạch ở mặt ngoài cột sống.
 
@@ -9161,7 +9161,7 @@ D. Không có tĩnh mạch đi cùng
 4. Pansky B, House EL (1971). *Review of Gross Anatomy*, $2^{\text{nd}}$ edition, the Macmillan company.
 5. Testut L, Latarjet A (1949). *Traité d'Anatomie humaine*. Tome troisième. G.Doin&Cie.
 
-# 43. NÃO BỘ
+# NÃO BỘ
 
 GS.TS.BS. Lê Văn Cường
 
@@ -9172,11 +9172,11 @@ MỤC TIÊU BÀI GIẢNG
 3. Mô tả hệ thống não thất.
 4. Mô tả các vùng chức năng vỏ não.
 
-## 1. TRÁM NÃO
+## TRÁM NÃO
 
 Trám não (*rhombencephalon*) gồm có hai phần là tủy não (*myelencephalon*) tạo nên hành não và não sau (*metencephalon*) tạo nên cầu não, tiểu não. Trong quá trình phát triển, thành lưng bị toạc rộng thành hình trám tạo thành não thất IV. Như vậy, trám não bao gồm hành não, cầu não, tiểu não và não thất IV.
 
-### 1.1. Hành não
+### Hành não
 
 Hành não là phần dưới cùng của não bộ nằm tựa lên lỗ lớn và phần nền của xương chẩm, cao khoảng 25-30 mm, chỗ rộng nhất 20 mm, dày trước sau 12,5 mm và nặng 6-7 g.
 
@@ -9261,19 +9261,19 @@ Chất xám hành não gồm trần trám não ở nền não thất IV, nhân t
 
 **Bó dọc trong và bó dọc lưng** nằm gần đường giữa thuộc hệ thống liên hợp trong thân não.
 
-## 1.2. Cầu não
+## Cầu não
 
-### 1.2.1. Hình thể ngoài
+### Hình thể ngoài
 
 Cầu não là phần não nhô ra trước nối liền cuống đại não ở trên và ngăn cách bởi rãnh cầu cuống và hành não ở dưới được ngăn cách bởi rãnh hành cầu.
 
 Mặt trước tựa trên phần nền xương chẩm và lưng yên xương bướm, cao khoảng 25-30 mm, có nhiều rãnh ngang băng qua hai ổ hai bên và một rãnh dọc ở giữa gọi là rãnh nền. Đi trong rãnh nền có động mạch nền. Hai mặt bên thu hẹp dần, phân cách với mặt trước bởi rễ dây thần kinh sinh ba. Mặt sau bị che lấp bởi tiểu não và nối với tiểu não bằng ba cặp cuống tiểu não: cuống tiểu não trên, giữa và dưới.
 
-### 1.2.2. Hình thể trong
+### Hình thể trong
 
 Trên thiết đồ ngang qua cầu não, cầu não gồm hai phần là lưng cầu và bụng cầu.
 
-#### 1.2.2.1. Phần lưng cầu
+#### Phần lưng cầu
 
 **Chất xám:** gồm các nhân là nhân thần kinh vận nhãn ngoài, các nhân thần kinh sinh ba, nhân thần kinh mặt, các nhân tiền đình ốc tai, nhân bụng và nhân lưng thể thang.
 
@@ -9283,15 +9283,15 @@ Trên thiết đồ ngang qua cầu não, cầu não gồm hai phần là lưng 
 
 Phần bụng cầu gồm có bó tháp nằm xen kẽ với các nhân cầu từ đó sẽ cho ra những sợi cầu ngang đi vào cuống tiểu não giữa bên đối diện.
 
-# 1.3. Tiểu não
+# Tiểu não
 
 Tiểu não nằm trong hố sọ sau, ở trên được đậy bởi lều tiểu não ngăn cách với thùy chẩm của đại não, ở dưới và sau tựa lên xương chẩm và ở trước dính vào mặt sau thân não bởi ba đôi cuống tiểu não. Tiểu não cao 5 cm, ngang 10 cm và dày 6 cm, nặng khoảng 140-150 g.
 
-## 1.3.1. Hình thể ngoài
+## Hình thể ngoài
 
 Tiểu não gồm thùy nhộng ở giữa và hai bán cầu tiểu não ở hai bên. Tiểu não có các khe ngang, khe chính, khe phụ và khe sau bên chia tiểu não thành nhiều hồi hay tiểu thùy là tiểu thùy trung tâm, tiểu thùy vuông, tiểu thùy đơn, tiểu thùy bán nguyệt trên, tiểu thùy bán nguyệt dưới, tiểu thùy hai thân, hạnh nhân tiểu não và nhung não.
 
-## 1.3.2. Hình thể trong
+## Hình thể trong
 
 **Chất trắng:** ở bên trong gọi là thể tủy tỏa ra các lá trắng đi vào vỏ tiểu não giống như các cành cây nên gọi là cây sống tiểu não.
 
@@ -9301,11 +9301,11 @@ Tiểu não gồm thùy nhộng ở giữa và hai bán cầu tiểu não ở ha
 
 **Các nhân xám tiểu não:** nằm chìm trong chất trắng *(thể tủy)* gồm có các nhân răng, nhân mái, nhân cầu và nhân nút.
 
-# 1.4. Não thất IV
+# Não thất IV
 
 Não thất IV là một khoang hình thoi nằm giữa hành, cầu não ở phía trước và tiểu não ở phía sau.
 
-## 1.4.1. Nền não thất IV
+## Nền não thất IV
 
 Nền não thất IV hay hố trám là mặt sau của hành não và cầu não, gồm có:
 
@@ -9314,7 +9314,7 @@ Nền não thất IV hay hố trám là mặt sau của hành não và cầu nã
 
 Từ dưới lên có các cấu trúc: tam giác thần kinh hạ thiệt, vân tủy não thất IV, lồi mặt, gò trong, tam giác thần kinh lang thang, hố trên liên quan thần kinh số V và trên ngoài là vùng tiền đình.
 
-## 1.4.2. Mái não thất IV
+## Mái não thất IV
 
 Mái được đậy bởi hai mảnh chất trắng mỏng hình tam giác như hai mái nhà, mái trên là màn tủy trên, mái dưới là màn tủy dưới. Hai cạnh bên của màn tủy trên liên tục với hai cuống tiểu não trên. Dọc theo chỗ gắn của hai cạnh bên màn tủy dưới vào hành não có hai dải chất trắng gọi là sàn não thất. Hai dải chất trắng này gặp nhau ở rãnh giữa tạo thành chốt não. Có ba lỗ mở để thông thương dịch não tủy trong hệ thống não thất với khoang dưới nhện. Đó là lỗ giữa nằm ở giữa và hai lỗ bên ở hai ngách bên não thất. Ở trên não thất IV thông với não thất III bởi cống não (ở góc trên) còn ở dưới thông với ống trung tâm (ở góc dưới).
 
@@ -9469,7 +9469,7 @@ Như vậy, các nhân chuyên biệt của đồi thị là trạm dừng chân
 
 Hình 43.6. Mặt trên gian não
 
-## 3.1.2. Vùng trên đồi
+## Vùng trên đồi
 
 Vùng trên đồi chiếm phần trên trong của gian não gồm có thể tùng và tam giác cuống tùng.
 
@@ -9477,19 +9477,19 @@ Thể tùng hay tuyến tùng là tuyến nội tiết nằm ngay trên lồi n�
 
 Tam giác cuống gồm có đỉnh ở trước và hai bên là cuống thể tùng, trong cuống có chứa các nhân cuống tùng trong và ngoài.
 
-### 3.1.3. Vùng sau đồi
+### Vùng sau đồi
 
 Vùng sau đồi gồm bốn thể gối nằm ở mặt sau dưới của đồi chẩm. Hai thể gối ngoài nối liền với lồi não trên bởi cánh tay lồi não trên có chức năng là trung khu nhìn dưới vỏ. Hai thể gối trong nối với cánh tay lồi não dưới là trung khu nghe dưới vỏ.
 
-### 3.1.4. Vùng dưới đồi
+### Vùng dưới đồi
 
 Vùng dưới đồi là thành sau ngoài của đồi não, phía trong có vùng hạ đồi. Chất trắng tạo thành quai bèo, quai cuống đi xuống cầu nhạt qua cuống đồi thị dưới để đến đồi thị. Còn chất xám chủ yếu là vùng bất định và nhân dưới đồi, là một trong những trạm dừng của đường vận động ngoài tháp dưới vỏ có tác dụng trong cử động đong đưa lúc di chuyển.
 
-## 3.2. Vùng hạ đồi
+## Vùng hạ đồi
 
 Vùng hạ đồi là vùng trước nhất của gian não tạo thành sàn và thành bụng bên của não thất III, chỉ lớn khoảng bằng móng tay cái nhưng rất quan trọng.
 
-### 3.2.1. Hình thể ngoài
+### Hình thể ngoài
 
 Vùng hạ đồi ở mặt dưới đồi thị, chiếm một vùng từ hai thể vú đến cực trước của giao thị, bao gồm thể vú, củ xám, phễu và tuyến yên, dải thị, giao thị và lá tận cùng.
 
@@ -9506,7 +9506,7 @@ Vùng hạ đồi ở mặt dưới đồi thị, chiếm một vùng từ hai t
 
 Hình 43.7. Mặt dưới vùng hạ đồi
 
-### 3.2.2. Hình thể trong
+### Hình thể trong
 
 **Chất trắng:** được tạo bởi bó đến và bó đi của vùng hạ đồi.
 
@@ -9522,7 +9522,7 @@ Vùng hạ đồi ngoài có các nhân củ.
 
 Tóm lại, vùng hạ đồi là trung tâm thần kinh chi phối mọi hoạt động của hệ thần kinh tự chủ. Trong đó, có chức năng điều hòa thân nhiệt, điều hòa lượng ăn vào, thăng bằng lượng nước của cơ thể, điều hòa nội tiết tuyến yên.
 
-## 3.3. Não thất III
+## Não thất III
 
 Não thất ba là một khe hẹp chứa dịch não tủy, nằm đứng dọc chính giữa gian não, có kích thước: dài 2,4-4 cm, rộng 0,5-1 cm và cao 2,5-3 cm, thông với não thất bên ở trên bởi lỗ gian não thất và não thất bốn ở dưới thông qua cống não. Não thất III có dạng hình tháp bốn cạnh mà mái ở trên và đỉnh ở dưới.
 
@@ -9536,17 +9536,17 @@ Thành sau dưới từ trên xuống và ra trước gồm có thể tùng, l�
 
 Đỉnh của não thất ba ứng với ngách phễu, cuống tuyến yên và tuyến yên.
 
-# 4. ĐOAN NÃO
+# ĐOAN NÃO
 
 Đoan não gồm hai bán cầu đại não. Đoan não nằm trong tầng trước và tầng giữa của hộp sọ. Ở người Việt Nam, đoan não có chiều dài trước sau là 17-18 cm, đường kính ngang là 12,6 cm và chiều cao là 10,6 cm. Trọng lượng của đoan não kể cả thân não là 1.173 mg và thể tích là 1.150 mL (theo Lê Văn Cường và Phan Văn Sử).
 
-## 4.1. Hình thể ngoài bán cầu đại não
+## Hình thể ngoài bán cầu đại não
 
 Khe não dọc phân đôi chính giữa đoan não ra làm hai bán cầu đại não phải và trái, phần sâu khe này dừng lại ở thể chai. Ở dưới đoan não trùm lên đồi thị, trung não và tiểu não.
 
 Mỗi bán cầu đại não có ba mặt: mặt trên ngoài, mặt trong và mặt dưới. Các mặt này ngăn cách nhau bởi ba bờ là bờ trên, bờ dưới và bờ trong. Các mặt được chia ra thành nhiều thùy não, thùy lại được chia thành nhiều tiểu thùy hoặc hồi não bởi các rãnh não.
 
-### 4.1.1. Mặt trên ngoài
+### Mặt trên ngoài
 
 Mặt trên ngoài lồi, có hai rãnh cố định là rãnh trung tâm, còn gọi là rãnh Rolando ở trên và rãnh bên, còn gọi là rãnh Sylvius ở dưới. Ở mặt này cũng có một rãnh ít cố định ở phía sau là rãnh đỉnh chẩm ngoài.
 
@@ -9589,7 +9589,7 @@ Thùy chẩm có đầu sau là cực chẩm. Có rãnh chẩm ngang chia mặt 
 
 **Thùy đảo** các hồi của thùy đảo sắp xếp thành hình tam giác mà đỉnh ở trước dưới, nơi đây gọi là thềm thùy đảo. Có hai rãnh là rãnh trung tâm đảo chia ở phía trước là các hồi đảo ngắn và phía sau là một hồi đảo dài. Rãnh thứ hai là rãnh vòng đảo chạy vòng quanh các hồi.
 
-## 4.1.2. Mặt trong
+## Mặt trong
 
 Mặt trong não gồm có rãnh thể chai chạy sát bờ trên thể chai; rãnh đai chạy trên và song song rãnh thể chai; rãnh dưới đỉnh nối tiếp đầu sau rãnh đai; rãnh đỉnh chẩm, rãnh cựa, rãnh hải mã, rãnh bên phụ.
 
@@ -9628,7 +9628,7 @@ Mặt trong não gồm có rãnh thể chai chạy sát bờ trên thể chai; r
 - Thể vú
 - Rãnh mũi
 
-### 4.1.3. Mặt dưới
+### Mặt dưới
 
 Mặt dưới não gồm có hai phần ngăn cách bởi phần đầu của rãnh bên.
 
@@ -9671,11 +9671,11 @@ Mặt dưới não gồm có hai phần ngăn cách bởi phần đầu của r�
 
 **Hình 43.10. Mặt dưới bán cầu đại não**
 
-## 4.2. Các mép gian bán cầu đại não
+## Các mép gian bán cầu đại não
 
 Mép gian bán cầu là các phần nối liền hai bán cầu đại não với nhau.
 
-### 4.2.1. Thể chai
+### Thể chai
 
 Thể chai là phần chất trắng dài 8 cm, rộng 1 cm ở phía trước và 2 cm ở sau, dày 1 cm, gồm có bốn phần: mỏ, gối, thân và lồi thể chai. Ở đầu trước là gối và sau là lồi thể chai các sợi uốn cong thành hình chữ U để tạo hai kẹp là kẹp nhỏ ở trước và kẹp lớn ở sau.
 
@@ -9705,11 +9705,11 @@ Vách trong suốt gồm hai lá và một ổ nằm trên mặt phẳng dọc g
 
 **Hình 43.11.** Vòm não
 
-## 4.3. Hình thể trong bán cầu đại não
+## Hình thể trong bán cầu đại não
 
 Cấu tạo bên trong của bán cầu gồm có hai phần chính là chất trắng và chất xám. Ngoài ra, bên trong mỗi bán cầu đại não còn có não thất bên. Chất trắng tạo nên bởi các sợi thần kinh, còn chất xám được tạo nên bởi sự tập trung của thân tế bào thần kinh.
 
-### 4.3.1. Chất trắng
+### Chất trắng
 
 Chất trắng nằm xen kẽ ở giữa vỏ đại não, não thất bên và các nhân nền. Cấu tạo của chất trắng gồm có ba loại bó.
 
@@ -9750,11 +9750,11 @@ Chất trắng chia thành ba phần, từ trong ra ngoài là: bao trong, bao n
 
 **Hình 43.12.** Thiết đồ ngang của bán cầu đại não
 
-## 4.3.2. Chất xám
+## Chất xám
 
 Chất xám tập trung ở hai nơi, đó là các nhân nền và vỏ đại não.
 
-### 4.3.2.1. Các nhân nền: gồm có thể vân, nhân trước tường và thể hạnh nhân.
+### Các nhân nền: gồm có thể vân, nhân trước tường và thể hạnh nhân.
 
 **Thể vân:** gồm có nhân đuôi và nhân bèo. *Nhân đuôi* là khối chất xám cong hình móng ngựa có đầu, thân và đuôi, đuôi nhân bèo tận hết ở thể hạnh nhân. *Nhân bèo* có hình tam giác được chia làm hai khối bởi lá tủy ngoài. Khối ngoài lớn là bèo sẫm và khối trong nhỏ là cầu nhạt.
 
@@ -9796,7 +9796,7 @@ Vùng vỏ vận động chính ở hồi trước trung tâm, vùng vận độ
 
 Hai trung khu điều khiển tiếng nói và chữ viết nằm ở hồi trán dưới và giữa bên trái (bán cầu đại não ưu thế ở người thuận tay phải).
 
-## 4.4. Não thất bên
+## Não thất bên
 
 Mỗi bán cầu đại não có một não thất bên thông với não thất ba bởi lỗ gian não thất.
 
@@ -9857,7 +9857,7 @@ Lỗ gian não thất là một lỗ hổng lót bởi tế bào nội tủy có
 3. Pansky B, House EL (1971). *Review of Gross Anatomy*, $2^{\text{nd}}$ edition, The Macmillan company.
 4. Testut L, Latarjet A (1949). *Traité d'Anatomie humaine*. Tome troisième. G.Doin & Cie.
 
-# 44. MÀNG NÃO TỦY
+# MÀNG NÃO TỦY
 
 ThS.BS. Võ Thành Nghĩa
 
@@ -9945,7 +9945,7 @@ Các động mạch đốt sống, động mạch gian sườn, thắt lưng và
 
 **Hình 44.3.** Sơ đồ chi phối cảm giác màng cứng ở não *(Nguồn: Gray’s anatomy)*
 
-## 2. MÀNG NHỆN
+## MÀNG NHỆN
 
 Màng nhện (*arachnoid mater*) mỏng và trong suốt, gồm hai lá áp sát vào nhau, tạo nên một khoang ảo, gọi là khoang nhện. Giữa màng nhện và màng mềm là khoang dưới nhện. Khoang dưới nhện chứa dịch não tủy, có những nơi giãn rộng gọi là bể dưới nhện (*subarachnoid cisterns*). Khoang dưới nhện thông với hệ thống não thất qua các lỗ giữa và lỗ bên ở mái não thất IV và liên kết với xoang tĩnh mạch màng cứng bằng các hạt màng nhện (*arachnoid granulation*). Hạt màng nhện có chức năng tiêu thoát dịch não tủy.
 
@@ -9958,7 +9958,7 @@ Màng nhện (*arachnoid mater*) mỏng và trong suốt, gồm hai lá áp sát
 **Hình 44.4.** Não thất, khoang dưới nhện và sự lưu thông dịch não tủy
 *(Nguồn: Sobotta’s Atlas Human Anatomy)*
 
-## 3. MÀNG MỀM
+## MÀNG MỀM
 
 Màng mềm (*pia mater*) được cấu tạo bằng mô liên kết lỏng lẻo, len lỏi vào các rãnh trên vỏ não, chứa nhiều vi mạch để nuôi dưỡng não bộ và tủy gai nên được gọi là màng nuôi.
 
@@ -9968,15 +9968,15 @@ Màng mềm (*pia mater*) được cấu tạo bằng mô liên kết lỏng l�
 
 Ở tủy gai, mỗi bên màng mềm tách ra một trẽ, gọi là dây chằng răng (*denticulate ligament*). Dây chằng răng là một tấm mô sợi phẳng, nằm giữa rễ bụng và rễ lưng thần kinh gai sống, nối mặt ngoài của màng mềm với màng cứng ở hai bên. Do đó, dây chằng răng chia túi màng cứng thành hai phần: trước và sau, thông với nhau qua cung răng.
 
-## 4. DỊCH NÃO TỦY
+## DỊCH NÃO TỦY
 
-### 4.1. Nguồn gốc – tính chất
+### Nguồn gốc – tính chất
 
 Dịch não tủy (*cerebrospinal fluid*) chứa trong các não thất và khoang dưới nhện, được tiết bởi các đám rối màng mạch trong các não thất bên, não thất ba và não thất tư. Dịch não tủy trong suốt, không màu, chứa một lượng nhỏ đạm, đường và các chất điện giải.
 
 Thể tích dịch não tủy ở người lớn thay đổi từ 140 mL đến 270 mL. Thể tích của các não thất khoảng 25 mL. Dịch não tủy được sản xuất với tốc độ khoảng 0,2-0,7 mL/phút, tức khoảng 600-700 mL/ngày. Như vậy, dịch não tủy được làm mới khoảng 4 lần/ngày.
 
-## 4.2. Sự lưu thông dịch não tủy
+## Sự lưu thông dịch não tủy
 
 Từ đám rối màng mạch não thất bên, dịch não tủy qua lỗ gian não thất tới não thất III và qua cống não tới não thất IV. Từ não thất IV, dịch não tủy theo lỗ giữa và hai lỗ bên ở mái não thất IV để vào bể dưới nhện tiểu – hành não. Từ bể dưới nhện tiểu hành não, dịch não tủy xuống đến bể dưới nhện ở quanh tủy gai. Cuối cùng, dịch não tủy thoát qua các hạt màng nhện để đổ vào các xoang tĩnh mạch.
 
@@ -10019,7 +10019,7 @@ Từ đám rối màng mạch não thất bên, dịch não tủy qua lỗ gian 
 3. Putz R., Pabst R. (2008), Sobotta's Atlas of human anatomy, Elservier, München.
 4. Standring S (2015). Gray's Anatomy, The Anatomy Basis of Clinical Practic, 41st edition, Churchill Livingstone, New York.
 
-# 45. MẠCH MÁU NÃO
+# MẠCH MÁU NÃO
 
 ThS.BS. Võ Thành Nghĩa
 
@@ -10030,7 +10030,7 @@ MỤC TIÊU BÀI GIẢNG
 4. Mô tả vòng động mạch não.
 5. Mô tả các xoang tĩnh mạch màng cứng.
 
-## 1. ĐỘNG MẠCH
+## ĐỘNG MẠCH
 
 Não bộ được cấp máu bởi hai động mạch cảnh trong (*internal carotid artery*) và hai động mạch đốt sống (*vertebral artery*). Hai động mạch đốt sống đến mặt trước cầu não thì hợp với nhau thành động mạch nền (*basalar artery*) đi trong rãnh nền.
 
@@ -10050,7 +10050,7 @@ Não bộ được cấp máu bởi hai động mạch cảnh trong (*internal c
 **Hình 45.1.** Các động mạch cấp máu cho não
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 1.1. Động mạch cảnh trong
+## Động mạch cảnh trong
 
 Động mạch cảnh trong xuất phát từ động mạch cảnh chung ở ngang bờ trên sụn giáp, tương ứng với đốt sống cổ thứ tư *(xem thêm module Tim mạch)*. Ở cổ, động mạch đi trong bao cảnh cùng với tĩnh mạch cảnh trong và thần kinh lang thang. Về đường đi, liên quan của động mạch cảnh trong ở đoạn này đã được mô tả ở module Tim mạch. Ở đây mô tả động mạch cảnh trong phần đi vào hộp sọ để cấp máu cho não.
 
@@ -10058,17 +10058,17 @@ Não bộ được cấp máu bởi hai động mạch cảnh trong (*internal c
 
 Động mạch cảnh trong khi tới nền sọ thì đi vào lỗ động mạch cảnh rồi đi trong ống cảnh *(carotid canal)* thuộc phần đá xương thái dương để vào hộp sọ. Về giải phẫu, đường đi của động mạch cảnh trong từ sau khi đi qua lỗ động mạch cảnh được chia thành ba đoạn nhỏ là đoạn trong xương đá, đoạn trong xoang tĩnh mạch và đoạn trong sọ.
 
-### 1.1.1. Đoạn trong xương đá *(petrous part)*
+### Đoạn trong xương đá *(petrous part)*
 
 Sau khi vào ống cảnh, động mạch đi hướng ra trước và vào trong rồi lại hướng lên trên và vào trong, đi lướt qua mặt trên lỗ rách. Ở đây, động mạch nằm phía trước ốc tai và hòm nhĩ, cách hòm nhĩ và vòi tai bằng một vách xương mỏng. Đoạn này động mạch cho nhánh cảnh nhĩ đi vào hòm nhĩ và động mạch chân bướm đi vào ống chân bướm, nối với động mạch khẩu cái lên.
 
-### 1.1.2. Đoạn trong xoang hang *(cavernous part)*
+### Đoạn trong xoang hang *(cavernous part)*
 
 Động mạch rời ống cảnh ở phía trên lỗ rách để vào hố sọ. Trong hố sọ, động mạch cảnh nằm trong xoang hang dọc theo rãnh động mạch cảnh *(carotid groove)* ở hai bên thân xương bướm và đi về mỏm yên trước. Trong xoang hang, động mạch cảnh trong liên quan phía ngoài với thần kinh sọ số III, IV và V. Thần kinh sinh ba nằm sát thành ngoài động mạch, vì vậy có thể bị tổn thương trong phình động mạch cảnh trong đoạn xoang hang.
 
 Đoạn này động mạch cho một số nhánh cấp máu cho thành xoang hang, cho hạch thần kinh sinh ba, nhánh đá dưới, nhánh màng não, nhánh cho tuyến yên.
 
-### 1.1.3. Đoạn trong sọ *(intracranial part)*
+### Đoạn trong sọ *(intracranial part)*
 
 Sau khi xuyên qua màng cứng, động mạch uốn ra sau và lên trên, đi phía dưới thần kinh thị giác, đến đầu trong rãnh bên của não thì chia thành hai nhánh tận là động mạch não trước và động mạch não giữa.
 
@@ -10120,7 +10120,7 @@ Về lâm sàng, động mạch cảnh trong chia thành bảy đoạn: đoạn 
 **Hình 45.4.** Thiết đồ đứng ngang xoang hang cho thấy liên quan của động mạch cảnh đoạn xoang hang
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 1.2. Động mạch đốt sống và động mạch nền
+## Động mạch đốt sống và động mạch nền
 
 Động mạch đốt sống xuất phát từ động mạch dưới đòn, đi qua các lỗ ngang của sáu đốt sống cổ trên (cổ 6 đến cổ 1) rồi qua lỗ lớn xương chẩm để vào trong hộp sọ. Động mạch chọc qua màng cứng và màng nhện, đến đầu dưới rãnh nền cầu não thì hợp thành động mạch nền. Động mạch đốt sống và động mạch nền (thường gọi chung là hệ động mạch đốt sống thân nền (*vertebrobasilar arterial system*)) chủ yếu cho các nhánh cho hành não, tiểu não, cầu não và hình thành nửa sau vòng động mạch não.
 
@@ -10137,15 +10137,15 @@ Ngoài ra, động mạch nền còn cấp máu cho phần trung não.
 
 Cuối cùng động mạch nền cho hai nhánh tận là động mạch não sau.
 
-## 1.3. Động mạch của gian não và bán cầu đại não
+## Động mạch của gian não và bán cầu đại não
 
 Các động mạch cấp máu cho gian não và bán cầu đại não được chia thành hai nhóm chính: động mạch vỏ não và động mạch trung ương. Ngoài ra, còn có các động mạch mạch mạc tạo thành các đám rối mạch mạc.
 
-### 1.3.1. Các động mạch vỏ não
+### Các động mạch vỏ não
 
 Các động mạch vỏ não xuất phát từ ba động mạch: động mạch não trước, động mạch não giữa và động mạch não sau.
 
-#### 1.3.1.1. Động mạch não trước
+#### Động mạch não trước
 
 [Hình: Động mạch não trước]
 - Động mạch quanh chai
@@ -10174,7 +10174,7 @@ Về mặt ứng dụng, động mạch não trước được chia thành ba đ
 
 Đoạn A3: từ sau chỗ cho nhánh động mạch viền chai. Đoạn này còn được gọi là đoạn quanh chai.
 
-### 1.3.1.2. Động mạch não giữa
+### Động mạch não giữa
 
 Động mạch não giữa (*middle cerebral artery*) là nhánh tận lớn nhất của động mạch cảnh trong, còn gọi là động mạch sylvius. Từ chỗ xuất phát, động mạch đi lên trên và ra ngoài để vào rãnh bên của bán cầu đại não. Ở đây, động mạch chia hai nhánh, nhánh cho thùy đảo và nhánh cho mặt ngoài não.
 
@@ -10192,7 +10192,7 @@ Về mặt ứng dụng, động mạch não giữa được chia thành bốn �
 - Đoạn M3: khi động mạch ra khỏi rãnh bên, đoạn này còn được gọi là đoạn thùy nắp.
 - Đoạn M4: là đoạn vỏ não.
 
-### 1.3.1.3. Động mạch não sau
+### Động mạch não sau
 
 Động mạch não sau (*posterior cerebral artery*) là nhánh tận của động mạch nền. Động mạch não sau cấp máu cho mặt dưới của thùy thái dương, mặt trong và mặt ngoài của thùy chẩm bằng các nhánh sau:
 
@@ -10213,7 +10213,7 @@ Về mặt ứng dụng, động mạch não sau được chia thành ba đoạn
 **Hình 45.6.** Sơ đồ các vùng cấp máu của não. A: Mặt ngoài; B: Mặt trong
 *(Nguồn: Sobotta's Atlas Human Anatomy)*
 
-## 1.3.2. Các động mạch trung ương
+## Các động mạch trung ương
 
 Các động mạch trung ương cấp máu cho các nhân nền của não như nhân đuôi, nhân bèo, nhân trước tường, cho gian não và thành dưới của não thất III. Các nhánh trung ương *(central branch)* này xuất phát từ động mạch não trước, động mạch não giữa hoặc động mạch não sau.
 
@@ -10231,11 +10231,11 @@ Các nhánh trung ương của động mạch não sau cấp máu cho các cấu
 **Hình 45.7. Động mạch não giữa và các nhánh trung ương**
 *(Nguồn: Netter's Atlas Human Anatomy)*
 
-## 1.3.3. Các động mạch mạch mạc
+## Các động mạch mạch mạc
 
 Các động mạch mạch mạc cấp máu cho tấm mạch mạc của các não thất. Có hai động mạch mạch mạc: động mạch mạch mạc trước (*anterior choroidea artery*) tách từ động mạch cảnh trong và nhánh mạch mạc (*choroidea branch*) tách từ động mạch não sau.
 
-## 1.4. Vòng động mạch não
+## Vòng động mạch não
 
 Vòng động mạch não (*circulus arteriosus cerebri*) còn được gọi là đa giác Willis, giúp thông nối giữa động mạch cảnh trong và động mạch đốt sống. Dạng bình thường của vòng động mạch não được trình bày ở hình bên dưới.
 
@@ -10253,11 +10253,11 @@ Vòng động mạch não có thể khiếm khuyết một hoặc nhiều thành
 **Hình 45.8. Sơ đồ vòng động mạch não**
 *(Nguồn: Netter's Atlas Human Anatomy)*
 
-## 2. TĨNH MẠCH NÃO
+## TĨNH MẠCH NÃO
 
 Các tĩnh mạch của não không có van và không đi kèm với động mạch tương ứng mà tạo thành một mạng lưới chạy trong màng mềm rồi đi qua khoang dưới nhện để đổ vào các xoang tĩnh mạch màng cứng.
 
-### 2.1. Các xoang tĩnh mạch màng cứng
+### Các xoang tĩnh mạch màng cứng
 
 Các xoang tĩnh mạch màng cứng là các khoang chứa máu tĩnh mạch được giới hạn bởi lớp ngoài cốt mạc xương sọ và màng cứng của não.
 
@@ -10303,11 +10303,11 @@ Nhóm sau trên: gồm xoang dọc trên, xoang thẳng, xoang dọc dưới, xo
 
 Nhóm trước dưới: gồm xoang bướm đỉnh, xoang đá trên, xoang đá dưới, các tĩnh mạch mắt. Nhóm xoang này đổ vào xoang tĩnh mạch hang.
 
-## 2.2. Các tĩnh mạch não
+## Các tĩnh mạch não
 
 Giống như động mạch não, các tĩnh mạch não được chia thành hai nhóm: các tĩnh mạch vỏ não và các tĩnh mạch trung ương.
 
-### 2.2.1. Các tĩnh mạch vỏ não
+### Các tĩnh mạch vỏ não
 
 Các tĩnh mạch vỏ não thường nằm trong các rãnh vỏ não, đôi khi chúng đi ngang các hồi não. Các tĩnh mạch này đi hướng lên trên và vào trong để đổ vào xoang tĩnh mạch dọc trên. Tĩnh mạch vỏ não được chia thành ba nhóm: trên, giữa và dưới.
 
@@ -10321,7 +10321,7 @@ Tĩnh mạch nối dưới, còn gọi là tĩnh mạch *Labbé*, đi ngang qua 
 
 Các tĩnh mạch não dưới dẫn lưu mặt dưới và phần dưới mặt ngoài bán cầu đại não.
 
-### 2.2.2. Các tĩnh mạch trung ương
+### Các tĩnh mạch trung ương
 
 Các tĩnh mạch trung ương nhận máu từ phần sâu của não đổ về tĩnh mạch não lớn. Tĩnh mạch não lớn do hai tĩnh mạch não trong từ khe não ngang ở ngay mức lồi chai. Tĩnh mạch não trong lại nhận tĩnh mạch mạch mạc, tĩnh mạch thị vân và tĩnh mạch nền. Ngoài ra, tĩnh mạch não lớn còn nhận thêm các tĩnh mạch tiểu não trên và tiểu não dưới.
 
@@ -10380,7 +10380,7 @@ D. Xoang ngang
 4. Anne GO (1999). *Diagnostic cerebral Angiography, $2^{\text{nd}}$ edition*, Lippincott Williams & Wilkins.
 5. Netter FH (1995). *Atlas Human Anatomy* (bản tiếng Việt), Nhà xuất bản Y học TPHCM.
 
-# 46. CÁC DÂY THẦN KINH GAI SỐNG
+# CÁC DÂY THẦN KINH GAI SỐNG
 
 GS.TS.BS. Lê Văn Cường
 
@@ -10394,17 +10394,17 @@ Các thần kinh gai (*spinal nerve*) gồm hai rễ là rễ trước hay rễ 
 
 Có 31 đôi dây thần kinh gai sống, gồm 8 đôi dây thần kinh cổ (viết tắt là C), 12 đôi dây thần kinh ngực (N hoặc T), 5 đôi dây thần kinh thắt lưng (viết tắt là L), 5 đôi dây thần kinh cùng (viết tắt: S) và 1 đôi dây thần kinh cụt.
 
-## 1. CÁC DÂY THẦN KINH CỔ
+## CÁC DÂY THẦN KINH CỔ
 
 Có 8 đôi dây thần kinh cổ, trong đó nhánh trước của 4 đôi dây thần kinh cổ đầu tiên tạo nên đám rối cổ. Nhánh trước của các đôi dây thần kinh cổ từ cổ 5 (có tài liệu cho rằng từ cổ 4) đến ngực 1 tạo thành đám rối cánh tay.
 
-### 1.1. Đám rối thần kinh cổ
+### Đám rối thần kinh cổ
 
 Đám rối cổ (*cervical plexus*) tạo nên bởi các nhánh trước của bốn thần kinh cổ đầu tiên, nằm giữa cơ nâng vai và cơ bậc thang giữa ở phía sau, tĩnh mạch cảnh trong và cơ ức đòn chũm ở phía trước. Các thần kinh này cho các nhánh trên và dưới nối nhau tạo thành ba quai nối I, II và III.
 
 Đám rối thần kinh cổ cho ba loại nhánh là các nhánh vận động, các nhánh cảm giác và các nhánh nối.
 
-#### 1.1.1. Các nhánh vận động
+#### Các nhánh vận động
 
 Các nhánh vận động là các nhánh thần kinh cổ sâu cho các cơ thẳng đầu bên, ba cơ liên mỏm ngang đầu tiên, cơ thẳng đầu trước, cơ dài đầu, cơ dài cổ, cơ bậc thang giữa và sau, cơ nâng vai, cơ trám và dây thần kinh hoành.
 
@@ -10412,7 +10412,7 @@ Các nhánh vận động là các nhánh thần kinh cổ sâu cho các cơ th�
 
 **Thần kinh hoành phụ**: từ rễ C5 (đôi khi xuất phát từ thần kinh cơ dưới đòn). Có vài trường hợp, rễ này có thể theo một đường đi riêng trong ngực trước khi nối với thần kinh hoành và được gọi là thần kinh hoành phụ.
 
-## 1.1.2. Các nhánh cảm giác
+## Các nhánh cảm giác
 
 Các nhánh cảm giác tạo thành đám rối cổ nông gồm bốn nhánh.
 
@@ -10424,7 +10424,7 @@ Các nhánh cảm giác tạo thành đám rối cổ nông gồm bốn nhánh.
 
 **Thần kinh trên đòn** từ nhánh trước C4 chia nhiều nhánh hướng xuống dưới gồm nhánh trên đòn trong, thần kinh trên đòn giữa, thần kinh trên đòn ngoài cho da vùng gai vai.
 
-## 1.1.3. Các nhánh nối
+## Các nhánh nối
 
 Ngoài các nhánh nối với thần kinh mặt, đám rối thần kinh cổ còn nối với thần kinh giao cảm, thần kinh phụ và thần kinh hạ thiệt.
 
@@ -10484,7 +10484,7 @@ Nhãn:
 **Hình 46.2. Đám rối thần kinh cánh tay**
 *(Nguồn: Pusky B., House E.L.)*
 
-## 1.2.3. Các ngành cùng
+## Các ngành cùng
 
 Bó ngoài tách ra hai nhánh cùng là dây thần kinh cơ bì và rễ ngoài thần kinh giữa.
 
@@ -10492,11 +10492,11 @@ Bó trong tách ra bốn nhánh là rễ trong thần kinh giữa, dây thần k
 
 Bó sau tách ra hai nhánh là dây thần kinh nách và dây thần kinh quay.
 
-### 1.2.3.1. Thần kinh cơ bì (musculocutaneous nerve)
+### Thần kinh cơ bì (musculocutaneous nerve)
 
 Thần kinh cơ bì đi xuyên qua cơ quạ cánh tay xuống vận động cho cơ quạ cánh tay, cơ nhị đầu và cơ cánh tay trước, sau đó xuống cảm giác vùng ngoài của cẳng tay.
 
-### 1.2.3.2. Thần kinh giữa (median nerve)
+### Thần kinh giữa (median nerve)
 
 Thần kinh giữa được tạo bởi rễ ngoài từ bó ngoài và rễ trong từ bó trong, đi trong trong ống cánh tay, xuống rãnh nhị đầu trong rồi đi xuống giữa cẳng tay (nên gọi là thần kinh giữa), xuống cổ tay đi trong ống cổ tay để đến bàn tay. Thần kinh giữa vận động cho phần lớn cơ cẳng tay trước, đa số cơ mô cái và hai cơ giun ngoài, thần kinh giữa cảm giác cho ba ngón rưỡi phía trước ngoài bàn tay. Khi liệt thần kinh giữa làm bàn tay ngửa gọi là bàn tay khỉ.
 
@@ -10556,7 +10556,7 @@ Thần kinh nách xuất phát từ bó sau, đi qua lỗ tứ giác đến vậ
 **Hình 46.4.** Thần kinh nách và thần kinh quay
 *(Nguồn: Pusky B., House E.L.)*
 
-### 1.2.3.5. Thần kinh trụ (ulnar nerve)
+### Thần kinh trụ (ulnar nerve)
 
 Thần kinh trụ xuất phát từ bó trong, xuống cánh tay đi trong ống cánh tay rồi xuyên qua vách gian cơ trong để ra vùng cánh tay sau đi trong rãnh thần kinh trụ xuống phần trong cẳng tay cùng động mạch trụ và được cơ gấp cổ tay trụ che phía trước. Ở cẳng tay, thần kinh trụ vận động cho cơ gấp cổ tay trụ và nửa trong cơ gấp các ngón sâu. Ở bàn tay, thần kinh trụ chi phối cho cơ gan tay ngắn, cơ gấp ngón út ngắn, cơ dạng ngón út, cơ đối ngón út, cơ giun 3 và 4, đầu sâu cơ gấp ngón cái ngắn, cơ khép ngón cái và tất cả các cơ gian cốt. Về cảm giác, nhánh nông thần kinh trụ phân phối cảm giác cho một ngón rưỡi bên trong của bàn tay (mặt gan và mặt mu tay).
 
@@ -10575,17 +10575,17 @@ Thần kinh trụ xuất phát từ bó trong, xuống cánh tay đi trong ống
 **Hình 46.5.** Thần kinh trụ
 *(Nguồn: Pusky B., House E.L.)*
 
-## 2. THẦN KINH GAI SỐNG NGỰC
+## THẦN KINH GAI SỐNG NGỰC
 
 Thần kinh gai sống ngực cho 12 đôi dây thần kinh gian sườn sẽ đi trong rãnh sườn ở bờ dưới các xương sườn để đến vận động cho các cơ gian sườn, sau đó ra ngoài và xuống dưới để cảm giác cho thành ngực và thành bụng trước bên.
 
 Về chi phối cảm giác cho thân mình có thể tóm tắt trong hai hình bên dưới.
 
-## 3. ĐÁM RỐI THẦN KINH THẮT LƯNG - CÙNG
+## ĐÁM RỐI THẦN KINH THẮT LƯNG - CÙNG
 
 Đám rối được cấu tạo bởi các rễ thần kinh từ thần kinh ngực 12 đến rễ thần kinh cụt, để tiện mô tả, ta chia thành đám rối thần kinh thắt lưng và đám rối thần kinh cùng.
 
-### 3.1. Đám rối thần kinh thắt lưng
+### Đám rối thần kinh thắt lưng
 
 Đám rối thắt lưng được cấu tạo bởi nhánh trước thần kinh ngực 12, thắt lưng 1, 2, 3 và 4 và cho các thần kinh vận động, cảm giác dưới đây.
 
@@ -10602,7 +10602,7 @@ Về chi phối cảm giác cho thân mình có thể tóm tắt trong hai hình
 
 **3.1.4. Thần kinh bì đùi ngoài** (*lateral femoral cutaneous nerve*): xuất phát từ thần kinh thắt lưng 2 chạy xuống ra nông vùng mặt trước ngoài của đùi để cảm giác cho vùng này.
 
-### 3.1.5. Thần kinh đùi (femoral nerve)
+### Thần kinh đùi (femoral nerve)
 
 Thần kinh đùi là nhánh lớn nhất của đám rối thần kinh thắt lưng, được tạo bởi các thần kinh thắt lưng 1, 2, 3 và thắt lưng 4, đi trong rãnh cơ thắt lưng và cơ chậu và có nhánh vận động cho hai cơ này, xuống dưới tam giác đùi ở phía ngoài động mạch đùi. Thần kinh đùi cho ba loại nhánh:
 
@@ -10612,21 +10612,21 @@ Các nhánh bì gồm hai nhánh là nhánh bì đùi trước giữa còn gọi
 
 Thần kinh hiển là nhánh thần kinh cảm giác đi xuống qua ống cơ khép, cho nhánh vào khớp gối, xuống cẳng chân cùng tĩnh mạch hiển lớn để cảm giác da phía trong cẳng chân và bàn chân.
 
-### 3.1.6. Thần kinh sinh dục đùi: xuất phát từ thần kinh L2, có hai nhánh, một nhánh đến vùng trên và trong của đùi, nhánh còn lại qua ống bẹn đến cơ quan sinh dục ngoài.
+### Thần kinh sinh dục đùi: xuất phát từ thần kinh L2, có hai nhánh, một nhánh đến vùng trên và trong của đùi, nhánh còn lại qua ống bẹn đến cơ quan sinh dục ngoài.
 
-### 3.1.7. Thần kinh bịt (obturator nerve)
+### Thần kinh bịt (obturator nerve)
 
 Thần kinh bịt hợp bởi các nhánh trước thần kinh thắt lưng 2, 3, 4. Thần kinh bịt đi ở bờ trong cơ thắt lưng rồi đi vào rãnh bịt cùng với động mạch bịt. Sau đó, thần kinh bịt chia làm hai nhánh, nhánh trước và nhánh sau kẹp lấy bờ trên cơ khép ngắn. Thần kinh bịt vận động cơ bịt ngoài, ba cơ khép, cơ thon và cảm giác mặt trong đùi.
 
-## 3.2. Đám rối thần kinh cùng
+## Đám rối thần kinh cùng
 
 Đám rối cùng tạo bởi các rễ trước thần kinh thắt lưng 4, 5, các thần kinh cùng 1, 2, 3, 4. Các nhánh của đám rối thần kinh cùng gồm có:
 
-### 3.2.1. Thần kinh mông trên (superior gluteal nerve)
+### Thần kinh mông trên (superior gluteal nerve)
 
 Thần kinh mông trên tạo bởi thần kinh thắt lưng 4, 5 và thần kinh cùng 1, thần kinh chui qua khuyết ngồi lớn đi trên cơ hình lê, đến vận động cho ba cơ là cơ mông nhỡ, cơ mông bé và cơ căng mạc đùi.
 
-### 3.2.2. Thần kinh mông dưới (inferior gluteal nerve)
+### Thần kinh mông dưới (inferior gluteal nerve)
 
 Thần kinh mông dưới được tạo bởi thần kinh thắt lưng 5, thần kinh cùng 1 và 2. Thần kinh đi qua khuyết ngồi lớn đi ra nông dưới cơ hình lê để đến vận động cơ mông lớn, cơ bịt trong, cơ sinh đôi và cơ vuông đùi.
 
@@ -10678,15 +10678,15 @@ Thần kinh mông dưới được tạo bởi thần kinh thắt lưng 5, thầ
 **Hình 46.8. Đám rối thần kinh thắt lưng**
 *(Nguồn: Pusky B., House E.L.)*
 
-### 3.2.3. Thần kinh bì đùi sau (posterior femoral cutaneous)
+### Thần kinh bì đùi sau (posterior femoral cutaneous)
 
 Thần kinh bì đùi sau xuất phát từ thần kinh cùng 1, 2 và 3 đi từ chậu hông ra vùng mông ở bờ dưới cơ hình lê và tiếp tục đi xuống vùng đùi sau nằm trên đầu dài cơ nhị đầu, sau đó chia các nhánh là nhánh bì mông dưới vòng bờ dưới cơ mông lớn để cảm giác vùng này, các nhánh đáy chậu để cảm giác cho cơ quan sinh dục ngoài.
 
-### 3.2.4. Thần kinh ngồi (sciatic nerve)
+### Thần kinh ngồi (sciatic nerve)
 
 Thần kinh ngồi còn gọi là thần kinh tọa, là thần kinh lớn nhất trong cơ thể, chi phối cảm giác và vận động phần lớn chi dưới. Thần kinh ngồi đi ra vùng mông ở bờ dưới cơ hình lê, xuống vùng đùi sau và vào kheo, thần kinh tách ra thần kinh chày và thần kinh mác chung. Hai thần kinh này được bọc trong một bao chung. Đôi khi hai thần kinh chia rất sớm ở vùng mông.
 
-#### 3.2.4.1. Thần kinh mác chung (common fibular nerve)
+#### Thần kinh mác chung (common fibular nerve)
 
 Thần kinh mác chung xuất phát từ nhánh trước thần kinh thắt lưng 4, 5, cùng 1 và cùng 2. Thần kinh mác chung đi dọc bờ trong cơ nhị đầu đùi xuống đến đầu trên xương mác, vòng quanh cổ xương mác, đi dưới cơ mác dài đến vùng cẳng chân trước và chia hai nhánh thần kinh mác sâu và thần kinh mác nông.
 
@@ -10694,7 +10694,7 @@ Thần kinh mác chung xuất phát từ nhánh trước thần kinh thắt lưn
 
 **Thần kinh mác nông (superficial fibular nerve)** đi giữa cơ duỗi các ngón chân dài và các cơ mác rồi đi ra nông để cảm giác khu cẳng chân trước và mu chân. Thần kinh có các nhánh cơ vận động cơ mác dài và cơ mác ngắn.
 
-#### 3.2.4.2. Thần kinh chày (tibial nerve)
+#### Thần kinh chày (tibial nerve)
 
 Thần kinh chày xuất phát từ nhánh trước thần kinh thắt lưng 4, 5 và cùng 1, 2, 3. Thần kinh đi xuống hố kheo, sau cơ kheo, sau đó đi giữa hai lớp cơ vùng cẳng chân sau.
 
@@ -10726,11 +10726,11 @@ Thần kinh chày cho các nhánh cơ chi phối cơ vùng cẳng chân sau, th�
 **Hình 46.9.** Thần kinh đùi và thần kinh bịt
 *(Nguồn: Pusky B., House E.L.)*
 
-### 3.2.5. Thần kinh thẹn (pudendal nerve)
+### Thần kinh thẹn (pudendal nerve)
 
 Thần kinh thẹn xuất phát từ ngành trước thần kinh cùng 2, 3, 4 đi ra khỏi chậu hông ở khuyết ngồi lớn, bờ dưới cơ hình lê, sau đó chạy trở vào chậu hông qua khuyết ngồi bé rồi cùng động mạch thẹn đi trong ống thẹn đến vùng đáy chậu và cơ quan sinh dục ngoài.
 
-## 3.3. Đám rối thần kinh cụt
+## Đám rối thần kinh cụt
 
 Đám rối thần kinh cụt được tạo nên bởi thần kinh cùng 5 và thần kinh cụt 1, cho các nhánh thần kinh hậu môn cụt.
 
@@ -10847,7 +10847,7 @@ TÀI LIỆU THAM KHẢO
 3. Pansky B, House EL (1971). *Review of Gross Anatomy*, $2^{\text{nd}}$ edition, The Macmillan company.
 4. Testut L, Latarjet A (1949). *Traité d’Anatomie humaine*, Tome troisième. G.Doin&Cie.
 
-# 47. CÁC DÂY THẦN KINH SỌ
+# CÁC DÂY THẦN KINH SỌ
 
 GS.TS.BS. Lê Văn Cường
 
@@ -10857,7 +10857,7 @@ MỤC TIÊU BÀI GIẢNG
 2. Nêu chức năng của các dây thần kinh sọ.
 3. Giải thích các triệu chứng xảy ra khi tổn thương thần kinh sọ.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Có 12 đôi dây thần kinh sọ được đánh số La Mã từ I đến XII là và đa số tên gọi của chúng đi cùng với chức năng của chúng.
 
@@ -10885,11 +10885,11 @@ Dây sọ thần kinh số XI: thần kinh phụ.
 
 Dây sọ thần kinh số XII: thần kinh hạ thiệt.
 
-### 1.1. Nguyên ủy thật
+### Nguyên ủy thật
 
 Nguyên ủy thật là nơi xuất phát ra dây thần kinh, là các nhân xám trung ương nếu là dây thần kinh vận động và một hạch ngoại biên nếu là dây thần kinh cảm giác.
 
-### 1.2. Nguyên ủy hư
+### Nguyên ủy hư
 
 Nguyên ủy hư là nơi dây thần kinh chui vào hay thoát ra ở mặt ngoài của não, là vị trí mà ta thấy được dây thần kinh bên ngoài não.
 
@@ -11084,7 +11084,7 @@ Từ hạch cho ra các nhánh ổ mắt; thần kinh ống chân bướm; các 
 **Hình 47.8.** Hạch sinh ba và nhánh thần kinh hàm trên  
 *(Nguồn: Testut L, Latarjet A)*
 
-### 4.1.3. Thần kinh hàm dưới *(mandibular nerve)*
+### Thần kinh hàm dưới *(mandibular nerve)*
 
 Thần kinh hàm dưới là dây hỗn hợp. Rễ vận động chạy luồn mặt dưới của hạch sinh ba rồi chui qua lỗ bầu dục cùng nhánh lớn nhất của hạch để ra khỏi sọ. Tại đây, hai phần này sẽ nối với nhau thành một thân chung.
 
@@ -11100,7 +11100,7 @@ Từ hạch cho ra các nhánh thần kinh đá nhỏ, thần kinh căng màng k
 
 Hạch dưới hàm nằm cạnh tuyến dưới hàm, trên đường đi của thần kinh lưỡi, là trạm trung gian của đường bài tiết nước bọt của tuyến dưới hàm và tuyến dưới lưỡi. Từ hạch tách ra hai loại nhánh: các nhánh nối với thần kinh lưỡi và các nhánh tuyến.
 
-## 4.2. Thần kinh mặt *(facial nerve)*
+## Thần kinh mặt *(facial nerve)*
 
 Thần kinh mặt được tạo bởi hai rễ: rễ vận động là thần kinh mặt và rễ cảm giác là thần kinh trung gian.
 
@@ -11187,7 +11187,7 @@ Thuộc thần kinh trung gian
 **Hình 47.10.** Thần kinh mặt và các nhánh
 (Nguồn: Testut L, Latarjet A)
 
-## 4.3. Thần kinh thiệt hầu (glossopharyngeal nerve)
+## Thần kinh thiệt hầu (glossopharyngeal nerve)
 
 ### Nguyên ủy thật
 *Phần vận động:* 1/3 trên nhân hoài nghi, nhân lưng thần kinh thiệt hầu, nhân nước bọt dưới.
@@ -11206,7 +11206,7 @@ Các nhánh tận: cho các nhánh lưỡi đến 1/3 sau lưỡi.
 
 Các sợi tự chủ: chia làm hai đường: đường bài tiết nước bọt tuyến mang tai thuộc hệ đối giao cảm và đường cảm giác vị giác 1/3 sau lưỡi.
 
-## 4.4. Thần kinh lang thang (*vagus nerve*)
+## Thần kinh lang thang (*vagus nerve*)
 
 **Nguyên ủy thật**
 
@@ -11408,7 +11408,7 @@ Các nhánh tận đến vận động các cơ lưỡi.
 
 # MODULE NỘI TIẾT
 
-# 48. TUYẾN THƯỢNG THẬN
+# TUYẾN THƯỢNG THẬN
 ThS.BS. Nguyễn Phước Vĩnh
 
 MỤC TIÊU BÀI GIẢNG
@@ -11416,19 +11416,19 @@ MỤC TIÊU BÀI GIẢNG
 2. Phân biệt tủy thượng thận, vỏ thượng thận.
 3. Mô tả mạch máu của tuyến thượng thận.
 
-## 1. VỊ TRÍ
+## VỊ TRÍ
 Tuyến thượng thận (*suprarenal gland*) gồm hai tuyến nhỏ màu vàng nhạt, dẹt theo chiều trước sau, nằm áp lên mặt trước trong cực trên mỗi thận. Tuyến thượng thận được bao quanh bởi mỡ quanh thận nhưng nằm ngoài mạc thận.
 
 [Hình: Tuyến thượng thận phải, Tuyến thượng thận trái]
 **Hình 48.1.** Thận và tuyến thượng thận
 *(Nguồn: Sobotta Atlas of Human Anatomy)*
 
-## 2. HÌNH THỂ NGOÀI VÀ KÍCH THƯỚC
+## HÌNH THỂ NGOÀI VÀ KÍCH THƯỚC
 Tuyến thượng thận có hình gần giống một tam giác, có ba mặt là mặt trước, mặt sau, mặt thận và hai bờ là bờ trên và bờ trong. Đầu của tuyến ở gần cuống thận, đuôi thì ôm lấy cực trên của thận. Tuyến cao 3-5 cm, rộng 2-3 cm, dày khoảng 1 cm và nặng khoảng 3-5 g (trong đó phần tủy thượng thận chiếm 1/10 tổng trọng lượng tuyến). Thực tế, kích thước tuyến khá thay đổi theo các thời kỳ phát triển của cơ thể. Khi mới sinh, kích thước thượng thận bằng khoảng 1/3 kích thước thận, còn ở người lớn chỉ bằng khoảng 1/30. Vì vậy, ở người lớn, tuyến chỉ lớn hơn lúc mới sinh một ít. Sự thay đổi về tỉ lệ đó không chỉ do sự phát triển của thận mà còn vì tuyến thượng thận sau khi sinh đã bắt đầu giảm kích thước. Đến cuối tháng thứ hai trọng lượng chỉ bằng khoảng 1/2 lúc mới sinh. Đến nửa sau của năm thứ hai tuyến mới lại tăng kích thước và dần dần lấy lại trọng lượng lúc mới sinh vào tuổi dậy thì hoặc trước đó một ít. Sau đó, nó chỉ tăng rất nhẹ ở tuổi trưởng thành.
 
-## 3. LIÊN QUAN
+## LIÊN QUAN
 
-### 3.1. Tuyến thượng thận phải
+### Tuyến thượng thận phải
 
 Tuyến thượng thận phải nằm sau tĩnh mạch chủ dưới và thùy phải gan, trước cơ hoành và cực trên thận phải. Phần đáy của tuyến úp lên phần trên bờ trong thận hơn là cực trên của thận phải.
 
@@ -11442,7 +11442,7 @@ Bờ trong mỏng, liên quan với tĩnh mạch chủ dưới và hạch bụng
 
 Bờ trên áp vào vùng trần của gan và liên quan với động mạch hoành dưới phải. Ở đây, động mạch chạy lên trên, ra ngoài ở trước trụ phải cơ hoành.
 
-### 3.2. Tuyến thượng thận trái
+### Tuyến thượng thận trái
 
 Tuyến thượng thận trái có hình bán nguyệt, mặt lõm úp vào bờ trong cực trên thận trái.
 
@@ -11456,17 +11456,17 @@ Bờ trong lồi, liên quan với hạch bụng trái nằm ở dưới và tro
 
 Bờ trên là một đường cong liên tiếp với bờ trong, liên quan ở trên với các động mạch hoành dưới trái và động mạch vị trái.
 
-## 4. CẤU TRÚC CỦA TUYẾN THƯỢNG THẬN
+## CẤU TRÚC CỦA TUYẾN THƯỢNG THẬN
 
 Cắt ngang tuyến và nhìn bằng mắt thường ta thấy tuyến bao gồm phần ngoài là vỏ, màu vàng tạo nên khối chính của tuyến, phần trong mỏng là tuỷ, màu đỏ xám hoặc xám tùy theo lượng máu chứa bên trong. Phần vỏ chiếm 80-90% thể tích và phần tủy chiếm 10-20% thể tích. Thực ra đây là hai tuyến nội tiết khác nhau về nguồn gốc phát triển và chức năng.
 
-### 4.1. Tủy thượng thận
+### Tủy thượng thận
 
 Phần tủy được bọc kín trong vỏ trừ ở rốn tuyến. Tuyến được bọc trong một bao collagen dày, từ đó có những bè ăn sâu vào trong vỏ ở độ sâu thay đổi. Bao chứa đựng đám rối động mạch phong phú phân nhánh vào trong tuyến. Tủy thượng thận nằm ở trung tâm của tuyến, phát triển từ cùng những tế bào sinh ra hệ thần kinh giao cảm, được coi như một cơ quan hậu hạch giao cảm, vì chỉ nhận các sợi chi phối thần kinh trước hạch sản xuất và bài tiết catecholamine (sẽ chuyển thành epinephrin và norepinephrin) được xem là hai hạch giao cảm lớn mà nơron mất sợi trục và trở thành tế bào bài tiết.
 
 Chức năng tủy thượng thận liên quan đến hoạt động hệ giao cảm, sự kích thích giao cảm cũng gây bài tiết hormon tủy thượng thận và các hormon này lại có tác dụng giống tác dụng của hệ thần kinh giao cảm.
 
-### 4.2. Vỏ thượng thận
+### Vỏ thượng thận
 
 Vỏ thượng thận tiết các nội tiết tố loại steroid có chức năng duy trì nước - điện giải trong cơ thể và liên quan đến chuyển hóa carbohydrat, đóng vai trò quan trọng trong các phản ứng bình thường của cơ thể với stress.
 
@@ -11476,9 +11476,9 @@ Vỏ thượng thận gồm ba lớp riêng biệt:
 - Lớp bó ở giữa sản xuất glucocorticoid (cortisol).
 - Lớp lưới trong cùng tiết androgen.
 
-## 5. MẠCH VÀ THẦN KINH
+## MẠCH VÀ THẦN KINH
 
-### 5.1. Động mạch
+### Động mạch
 
 Tuyến thượng thận được cấp mạch rất phong phú. So với kích thước tuyến lượng máu tương đối nhiều hơn các cơ quan khác trong cơ thể (trừ tuyến giáp). Có ba loại động mạch thượng thận cấp máu cho tuyến.
 
@@ -11492,15 +11492,15 @@ Ba động mạch trên cho nhiều nhánh vào tuyến. Động mạch thượn
 
 Thường có một vòng mạch quanh thận-thượng thận, tạo nên bởi sự tiếp nối giữa các nhánh bên của các động mạch thượng thận ở trên với các động mạch thận, gian sườn, thắt lưng và các động mạch khác ở dưới.
 
-## 5.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch thượng thận nhỏ tương ứng với các động mạch đi theo các nhánh động mạch tuyến. Trong đó, tĩnh mạch trung tâm lớn nhất thoát ra từ rốn tuyến, có đường kính khoảng 5 mm. Ở bên trái tĩnh mạch trung tâm thường hợp với tĩnh mạch hoành dưới để đổ vào tĩnh mạch thận. Còn ở bên phải nó thường đổ trực tiếp vào tĩnh mạch chủ dưới (hoặc đôi khi vào một tĩnh mạch gan phải phụ giữa, trước khi tĩnh mạch này đổ vào tĩnh mạch chủ dưới). Các tĩnh mạch hoành, tĩnh mạch thượng thận và tĩnh mạch sinh dục tạo ra vòng tĩnh mạch quanh thận.
 
-## 5.3. Bạch huyết
+## Bạch huyết
 
 Các bạch huyết của tuyến xuất phát từ đám rối dưới bao xơ và trong tủy thượng thận, chúng đi theo các mạch của tuyến, chủ yếu theo tĩnh mạch thượng thận và tận hết ở các hạch trên của chuỗi thắt lưng (hạch bên động mạch chủ).
 
-## 5.4. Thần kinh
+## Thần kinh
 
 Thần kinh cho tuyến thượng thận là các nhánh thần kinh nhỏ đi từ đám rối bụng và từ dây thần kinh tạng lớn. Đó là các sợi giao cảm tiền hạch từ dây tạng lớn và tận hết ở các tế bào chế tiết của tủy thượng thận, chỉ có một thần kinh vận mạch cung cấp cho vỏ thượng thận.
 
@@ -11549,7 +11549,7 @@ D. Thùy trái gan
 4. Marieb EM (2014). *Human Anatomy and Physiology*, The Belljamin/Cummings Publishing Company, Inc.
 5. Standring S (2015). *Gray's Anatomy*, 41st edition, Elsevier, London.
 
-# 49. TUYẾN GIÁP
+# TUYẾN GIÁP
 
 ThS.BS. Phan Ngọc Toàn
 
@@ -11559,13 +11559,13 @@ MỤC TIÊU BÀI GIẢNG
 2. Mô tả mạch máu, thần kinh tuyến giáp.
 3. Giải thích vì sao giọng nói có thể bị ảnh hưởng sau phẫu thuật tuyến giáp.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Tuyến giáp (*thyroid gland*) là tuyến nội tiết lớn nhất trong cơ thể, nằm trước cổ, áp sát vào các vòng sụn khí quản, mặt ngoài sụn giáp và mảnh sụn nhẫn. Tuyến giáp có hai thùy phải và trái, trải dài từ vòng sụn khí quản thứ 5 lên hai bên sụn giáp. Hai thùy nối nhau bởi eo tuyến giáp, thường ở ngang mức sụn khí quản thứ 2 và 3.
 
 Mỗi thùy bên tuyến giáp dài 5-8 cm, rộng 2-4 cm, dày 1,25 cm. Tuyến giáp bình thường cân nặng 40-42 g. Tuyến giáp phụ nữ lúc hành kinh, giai đoạn có thai hoặc thời gian cho con bú thường lớn hơn. Đôi khi có một phần tuyến giáp hình tam giác kéo dài từ bờ trên eo tuyến giáp lên trên, lệch sang trái, gọi là thùy tháp.
 
-## 2. LIÊN QUAN
+## LIÊN QUAN
 
 Liên quan vùng trước eo tuyến giáp từ nông vào sâu là da, các mạc cổ và các cơ dưới móng, vòng sụn khí quản nằm ngay sau eo tuyến giáp.
 
@@ -11575,15 +11575,15 @@ Phía trước ngoài tuyến giáp là cơ ức giáp, cơ vai móng và cơ �
 
 Phía sau ngoài tuyến giáp là bao cảnh và các thành phần của nó, thần kinh thanh quản quặt ngược và các tuyến cận giáp.
 
-## 3. PHƯƠNG TIỆN CỐ ĐỊNH
+## PHƯƠNG TIỆN CỐ ĐỊNH
 
 Tuyến giáp được bao bọc bởi bao sợi xơ, gắn vào mạc tạng bằng một lớp lỏng lẻo, rất dễ bóc tách, có mạch máu và thần kinh đi bên trong. Đặc điểm này được ứng dụng trong phẫu thuật tuyến giáp. Tuyến giáp di động khi nuốt là do cơ khít hầu dưới bám vào sụn giáp và sụn nhẫn, vì vậy khi nuốt cơ này co sẽ kéo sụn giáp và sụn nhẫn di chuyển lên trên và tuyến giáp di động theo.
 
 Ngoài ra, tuyến giáp còn được cố định vào các sụn kế cận bằng các dây chằng. Dây chằng giữa đi từ mặt trước sụn giáp đến mặt sau eo tuyến giáp. Dây chằng bên đi từ mặt trong mỗi thùy giáp đến khí quản và sụn nhẫn. Tuyến giáp được bao bọc bởi mạc trước khí quản mà mạc này dính vào sụn thanh quản nên tuyến giáp sẽ di động khi thanh quản di động. Đặc điểm tuyến giáp cùng di động với thanh quản, khí quản hoặc khi nuốt giúp chẩn đoán phân biệt bướu giáp với các bướu khác ở vùng cổ.
 
-## 4. MẠCH MÁU VÀ THẦN KINH
+## MẠCH MÁU VÀ THẦN KINH
 
-### 4.1. Động mạch (xem thêm module Tim mạch)
+### Động mạch (xem thêm module Tim mạch)
 
 Tuyến giáp được cấp máu bởi động mạch giáp trên (superior thyroid artery) và động mạch giáp dưới (inferior thyroid artery).
 
@@ -11593,15 +11593,15 @@ Tuyến giáp được cấp máu bởi động mạch giáp trên (superior thy
 
 Ngoài ra, có thể có động mạch giáp dưới cùng từ thân động mạch tay đầu hoặc từ cung động mạch chủ đi lên phía trước khí quản vào eo tuyến giáp.
 
-### 4.2. Tĩnh mạch
+### Tĩnh mạch
 
 Các tĩnh mạch của tuyến giáp tạo nên một đám rối ở mặt trước ngoài mỗi thùy, từ đó hình thành ba tĩnh mạch tuyến giáp là tĩnh mạch giáp trên, tĩnh mạch giáp giữa và tĩnh mạch giáp dưới. Tĩnh mạch giáp trên và tĩnh mạch giáp giữa đổ vào tĩnh mạch cảnh trong, tĩnh mạch giáp dưới đổ về tĩnh mạch tay đầu hoặc tĩnh mạch cảnh trong. Đôi khi có thêm tĩnh mạch giáp dưới cùng và đổ vào tĩnh mạch tay đầu trái.
 
-### 4.3. Bạch huyết
+### Bạch huyết
 
 Phần lớn bạch huyết tuyến giáp đổ vào các hạch bạch huyết cổ sâu trên và dưới.
 
-### 4.4. Thần kinh (xem thêm module Thần kinh)
+### Thần kinh (xem thêm module Thần kinh)
 
 Tuyến giáp nhận các nhánh thần kinh từ hạch giao cảm cổ trên, giữa và dưới. Các thần kinh này có tác dụng vận mạch chứ không điều khiển sự bài tiết của tuyến. Sự bài tiết của tuyến giáp được điều khiển bởi tuyến yên.
 
@@ -11623,7 +11623,7 @@ Tuyến giáp nhận các nhánh thần kinh từ hạch giao cảm cổ trên, 
 **Hình 49.1.** Tuyến giáp và mạch máu tuyến giáp
 *(Nguồn: Sobotta's Atlas of Human Anatomy)*
 
-# 50. TUYẾN CẬN GIÁP
+# TUYẾN CẬN GIÁP
 
 ThS.BS. Phan Ngọc Toàn
 
@@ -11672,7 +11672,7 @@ Các tuyến cận giáp được cấp máu chủ yếu bởi động mạch gi
 
 # MODULE GIÁC QUAN
 
-# 51. MẮT
+# MẮT
 
 TS.BS. Nguyễn Hoàng Vũ
 
@@ -11683,9 +11683,9 @@ MỤC TIÊU BÀI GIẢNG
 
 Mắt (*eye*) là cơ quan đảm nhiệm chức năng thị giác, gồm nhãn cầu (*eyeball*), thần kinh thị giác (*optic nerve*) và các cơ quan mắt phụ (*accessory visual structure*). Nhãn cầu và các cơ quan mắt phụ nằm trong ổ mắt (*orbit*).
 
-## 1. Ổ MẮT VÀ CÁC KHE, LỖ CỦA Ổ MẮT
+## Ổ MẮT VÀ CÁC KHE, LỖ CỦA Ổ MẮT
 
-### 1.1. Các thành ổ mắt
+### Các thành ổ mắt
 
 Ổ mắt là hai hốc xương trên mặt có hình tháp tứ giác có đáy ở phía trước ngoài và đỉnh phía sau trong.
 
@@ -11735,19 +11735,19 @@ Giác mạc là phần trong suốt, không có mạch máu, chiếm 7% diện t
 
 Củng mạc chiếm 93% phần diện tích lớp ngoài nhãn cầu, tiếp nối với giác mạc phía trước. Tại chỗ liên tiếp giữa củng mạc và giác mạc có rãnh củng mạc, trong rãnh củng mạc có xoang tĩnh mạch củng mạc. Phía trước củng mạc có kết mạc phủ, phía sau củng mạc liên tục với bao thần kinh thị giác.
 
-### 2.1.2. Lớp mạch *(vascular tunic)*
+### Lớp mạch *(vascular tunic)*
 
 Lớp mạch gồm màng mạch, thể mi và mống mắt liên tục với nhau từ sau ra trước.
 
-### 2.1.2.1. Màng mạch *(choroid)*
+### Màng mạch *(choroid)*
 
 Màng mạch chiếm 2/3 sau bề mặt lớp mạch, là một màng mỏng, giàu mạch máu, có hắc tố làm thành phòng tối cho nhãn cầu.
 
-### 2.1.2.2. Thể mi *(ciliary body)*
+### Thể mi *(ciliary body)*
 
 Thể mi nằm phía sau chỗ tiếp giáp giữa giác mạc và củng mạc, có thể được xem là phần dày lên của màng mạch, nối liền màng mạch và mống mắt, gồm có cơ thể mi *(ciliary muscle)* và mỏm mi *(ciliary process)*. Thể mi có vai trò giữ chặt thấu kính nhờ vào dây chằng treo thấu kính và điều tiết cho thể thấu kính nhờ cơ thể mi. Cơ thể mi là loại cơ trơn và được chi phối bởi thần kinh mi ngắn từ hạch mi. Mỏm mi gồm khoảng 70-80 gờ, phân bố theo vòng tròn phía sau mống mắt.
 
-### 2.1.2.3. Mống mắt *(iris)*
+### Mống mắt *(iris)*
 
 Mống mắt hay lòng đen của mắt, là một lớp sắc tố hình vành khăn nằm theo mặt phẳng trán, phía trước thể thấu kính và sau giác mạc. Mống mắt tạo một góc với giác mạc gọi là góc giác mạc – mống mắt. Bờ trung tâm gọi là bờ con ngươi giới hạn một lỗ tròn gọi là con ngươi hay đồng tử *(pupil)*, bờ ngoại biên gọi là bờ thể mi liên tục với thể mi và giác mạc. Đường kính của mống mắt khoảng 12 mm và dày khoảng 0,5 mm. Trong mống mắt có hai loại cơ trơn là cơ co đồng tử và cơ giãn đồng tử.
 
@@ -11755,7 +11755,7 @@ Mống mắt có hai mặt, mặt trước và mặt sau. Khoảng giữa giác 
 
 Các cơ của mống mắt (cơ co đồng tử và cơ giãn đồng tử) được chi phối bởi thần kinh mi ngắn *(short ciliary nerve)* và thần kinh mi dài *(long ciliary nerve)*. Thần kinh mi ngắn chứa các sợi đối giao cảm xuất phát từ hạch mi và chi phối cho cơ co đồng tử. Thần kinh mi dài chứa các sợi giao cảm, xuất phát từ các hạch giao cảm cổ trên và chi phối cho cơ giãn đồng tử.
 
-### 2.1.3. Võng mạc *(retina)*
+### Võng mạc *(retina)*
 
 Võng mạc lót trong cùng lớp vỏ nhãn cầu nghĩa là mặt trong của lớp mạch và có ba vùng: võng mạc thị giác, võng mạc thể mi, võng mạc mống mắt.
 
@@ -11773,19 +11773,19 @@ Vết võng mạc (*macular of the retina*) còn gọi là điểm vàng, là m�
 
 Lớp thần kinh của võng mạc được nuôi dưỡng bởi màng mạch, phần còn lại của võng mạc được cấp máu bởi động mạch trung tâm võng mạc (*central retina artery*), một nhánh của động mạch mắt. Động mạch trung tâm võng mạc theo thần kinh thị giác đi vào nhãn cầu tại hố đĩa và chia thành nhánh trên và nhánh dưới. Hai nhánh này không thông nối nhau và cũng không có sự thông nối với động mạch khác, vì vậy khi tắc động mạch này sẽ ảnh hưởng đến thị lực và có thể gây mù.
 
-## 2.2. Các môi trường trong suốt của nhãn cầu
+## Các môi trường trong suốt của nhãn cầu
 
 Trên đường đi vào võng mạc, ánh sáng đi qua môi trường trong suốt và có tính khúc xạ (*refractive media*) là giác mạc, thủy dịch, thấu kính, thủy tinh thể. Nghĩa là tia sáng sẽ thay đổi hướng sau khi đi qua môi trường này. Giác mạc (đã mô tả ở trên) là môi trường có tính khúc xạ nhiều nhất.
 
-### 2.2.1. Thủy dịch (*aqueous humor*)
+### Thủy dịch (*aqueous humor*)
 
 Thủy dịch là một chất lỏng chứa trong tiền phòng và hậu phòng, có thành phần giống huyết tương nhưng không có protein. Thủy dịch được tiết ra bởi mỏm mi vào hậu phòng, qua đồng tử ra tiền phòng rồi vào góc giác mạc mống mắt và vào xoang tĩnh mạch củng mạc. Thủy dịch có chức năng dinh dưỡng cho giác mạc và thấu kính và lượng thủy dịch tiết ra luôn luôn bằng với lượng hấp thu. Do đó, áp lực trong nhãn cầu không thay đổi do thủy dịch.
 
-### 2.2.2. Thấu kính (*lens*)
+### Thấu kính (*lens*)
 
 Thấu kính có hình đĩa hai mặt lồi (mặt sau lồi nhiều hơn mặt trước), trong suốt, nằm phía sau mống mắt và được bọc trong bao thấu kính. Điểm trung tâm của mặt trước và mặt sau thấu kính gọi là cực trước và cực sau, đường nối giữa hai cực gọi là trục thấu kính. Bao thấu kính có tính đàn hồi và được cố định vào mỏm mi bởi dây chằng treo thấu kính. Hình dạng của thấu kính thay đổi thông qua sự hoạt động của cơ thể mi. Khi cơ thể mi co lại thì thấu kính sẽ lồi hơn và ngược lại, khi cơ thể mi dãn thì thấu kính giảm lồi. Sự thay đổi hình dạng thấu kính có vai trò trong quá trình điều tiết của mắt.
 
-### 2.2.3. Thủy tinh thể (vitreous body)
+### Thủy tinh thể (vitreous body)
 
 Thủy tinh thể lắp đầy ở 4/5 sau nhãn cầu, gồm một màng thủy tinh thể (*vitreous membrane*) chứa một khối dịch trong suốt như lòng trắng trứng gọi là dịch kính. Phía sau, thủy tinh thể tiếp xúc với võng mạc, phía trước tiếp giáp với thể mi và thấu kính. Vì vậy, ở mặt trước thủy tinh thể có vùng lõm vào tương ứng với mặt lồi của thấu kính. Trong thủy tinh thể có ống thủy tinh đi từ đĩa thị đến thấu kính. Ngoài nhiệm vụ dẫn truyền ánh sáng, thủy tinh thể còn có vai trò cố định võng mạc và thấu kính.
 
@@ -11806,29 +11806,29 @@ Thủy tinh thể lắp đầy ở 4/5 sau nhãn cầu, gồm một màng thủy
 
 **Hình 51.1.** Hình cắt ngang nhãn cầu trái và nhìn từ trên *(Nguồn: Gray Anatomy)*
 
-## 3. CÁC CƠ QUAN MẮT PHỤ
+## CÁC CƠ QUAN MẮT PHỤ
 
 Các cơ quan mắt phụ gồm mạc ổ mắt, mi mắt, bộ lệ, các cơ vận động nhãn cầu.
 
-### 3.1. Mạc ổ mắt
+### Mạc ổ mắt
 
-#### 3.1.1. Ngoại cốt ổ mắt (periorbita)
+#### Ngoại cốt ổ mắt (periorbita)
 
 Ngoại cốt ổ mắt là lớp mạc lót mặt ngoài của các xương tham gia tạo thành ổ mắt. Mạc ổ mắt liên tục với màng cứng não qua khe ổ mắt trên và lỗ thị giác, liên tục với mạc của các xương sọ qua bờ ổ mắt và khe ổ mắt dưới. Ngoại cốt ổ mắt cũng liên tục với vách ổ mắt, bao cơ vận động nhãn cầu và mạc nhãn cầu.
 
-### 3.1.2. Vách ổ mắt (orbit septum)
+### Vách ổ mắt (orbit septum)
 
 Vách ổ mắt là một màng sợi nối từ sụn mi mắt đến các bờ ổ mắt và liên tục với ngoại cốt ổ mắt. Vách ổ mắt có vai trò ngăn chặn sự viêm nhiễm lan từ ổ mắt và tạo nên phần lớn mạc sâu của cơ vòng mắt.
 
-### 3.1.3. Bao nhãn cầu
+### Bao nhãn cầu
 
 Bao nhãn cầu là lớp mạc mỏng bao bọc quanh nhãn cầu, ngăn cách nhãn cầu với mô xung quanh. Bao nhãn cầu cũng liên tục với ngoại cốt ổ mắt.
 
-### 3.1.4. Mạc cơ
+### Mạc cơ
 
 Mạc cơ là lớp mạc bao các cơ vận động nhãn cầu và liên tục với ngoại cốt ổ mắt.
 
-## 3.2. Mi mắt (eyelid)
+## Mi mắt (eyelid)
 
 Mi mắt có chức năng bảo vệ giác mạc và nhãn cầu tránh những chấn thương hoặc những kích ứng do bụi bặm.
 
@@ -11853,7 +11853,7 @@ Trên bờ mi mắt có lông mi (*eyelash, cilia*). Ở góc trong của mắt 
 
 **Tuyến mi** (*palpebral gland*): trong sụn mi có các tuyến mi chủ yếu tập trung ở mi trên nhiều hơn mi dưới. Các tuyến mi vuông góc với bờ mi và đổ vào những lỗ nhỏ ở bờ tự do của mi. Chất tiết của tuyến mi có tính nhờn giúp giữ cho mắt không bị khô. Khi các tuyến này bị tắc sẽ gây ra tình trạng gọi là lẹo (*hordeolum*) hoặc chắp (*chalazion*).
 
-## 3.3. Kết mạc (*conjunctiva*)
+## Kết mạc (*conjunctiva*)
 
 Kết mạc là một lớp niêm mạc trong suốt, bắt đầu từ bờ mi, lót hết mặt trong của mi rồi quặt lại lót mặt trước củng mạc của nhãn cầu đến rìa của giác mạc. Như vậy, kết mạc không hiện diện ở trước giác mạc. Chỗ liên tiếp giữa phần kết mạc mặt trong mi mắt trên và mặt trước nhãn cầu gọi là vòm (*fornix*) kết mạc trên. Tương tự vòm kết mạc dưới là chỗ liên tiếp giữa kết mạc mi dưới và kết mạc nhãn cầu.
 
@@ -11866,7 +11866,7 @@ Kết mạc là một lớp niêm mạc trong suốt, bắt đầu từ bờ mi,
 
 Bộ lệ gồm tuyến lệ, tiểu quản lệ, túi lệ, ống lệ mũi.
 
-### 3.4.1. Tuyến lệ (lacrimal gland)
+### Tuyến lệ (lacrimal gland)
 
 Tuyến lệ tiết ra một loại dịch có tính kháng khuẩn, chứa thành phần điện giải như huyết tương và vài loại protein. Dịch do tuyến lệ tiết ra tham gia tạo thành nước mắt, có vai trò bảo vệ, làm ẩm và bôi trơn bề mặt nhãn cầu, cung cấp oxy và chất dinh dưỡng cho giác mạc.
 
@@ -11874,15 +11874,15 @@ Tuyến lệ có hình bầu dục, kích thước khoảng $1 \times 1,5 \times
 
 Tuyến lệ có khoảng 10 – 12 ống tiết đổ vào vòm kết mạc trên, từ đó tập trung đến điểm lệ (lacrimal puncta).
 
-### 3.4.2. Tiểu quản lệ (lacrimal canaliculus)
+### Tiểu quản lệ (lacrimal canaliculus)
 
 Tiểu quản lệ bắt đầu từ điểm lệ ở mi trên và mi dưới. Mỗi mi mắt có một tiểu quản lệ dài khoảng 10 mm và có một chỗ phình ra của tiểu quản lệ gọi là bóng tiểu quản lệ. Hai tiểu quản lệ thường hợp nhau thành một đoạn chung trước khi đổ vào túi lệ.
 
-### 3.4.3. Túi lệ (lacrimal sac)
+### Túi lệ (lacrimal sac)
 
 Túi lệ nằm phía sau dây chằng mi trong, trong một hố của xương lệ ở thành trong của ổ mắt, giữa mào lệ trước của xương hàm trên và mào lệ sau của xương lệ. Túi lệ liên tục xuống dưới với ống lệ mũi.
 
-### 3.4.4. Ống lệ mũi (nasolamicral duct)
+### Ống lệ mũi (nasolamicral duct)
 
 Ống lệ mũi bắt đầu từ đầu dưới túi lệ, dài khoảng 18-20 mm, đi xuống dưới và đổ vào một lỗ ở ngách mũi dưới. Ngay phía trên lỗ đổ của ống lệ mũi có một nếp niêm mạc gọi là nếp lệ (lacrimal fold) có vai trò như một cái van không hoàn toàn. Ống lệ đi hướng xuống dưới, ra sau và hơi ra ngoài trong một cái ống tạo bởi các xương hàm trên, xương lệ và xương xoăn mũi dưới. Nơi hẹp nhất của ống lệ mũi là đoạn giữa ống.
 
@@ -11893,11 +11893,11 @@ Mỗi ngày, một bên mắt tiết ra khoảng 7 $\mu\text{L}$ (microlit) nư�
 **Hình 51.3. Bộ lệ**
 *(Nguồn: Gray's Anatomy)*
 
-## 3.5. Các cơ của mắt
+## Các cơ của mắt
 
 Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu: cơ thẳng trên, cơ thẳng dưới, cơ thẳng trong, cơ thẳng ngoài, cơ chéo trên, cơ chéo dưới. Các cơ thẳng có nguyên ủy bám vào **vòng gân chung**. Vòng gân chung vòng quanh các bờ trên, trong và bờ dưới lỗ ống thị giác rồi liên tục ra ngoài khe ổ mắt trên và bám vào cánh lớn xương bướm.
 
-### 3.5.1. Cơ thẳng trên *(superior rectus)*
+### Cơ thẳng trên *(superior rectus)*
 
 *Nguyên ủy, đường đi, bám tận:* cơ thẳng trên lớn hơn các cơ thẳng còn lại, bám vào phần trên vòng gân chung, trên và ngoài ống thị giác. Một số sợi bám vào bao dây thần kinh thị giác. Cơ đi thẳng ra trước và hơi ra ngoài, đến bám vào phần trên củng mạc, cách rìa giác mạc khoảng 8 mm. Đường bám tận trên củng mạc không thẳng mà hơi chéo, bờ trong hơi ra trước so với bờ ngoài.
 
@@ -11905,7 +11905,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* nhánh trên thần kinh vận nhãn. Thần kinh đi vào mặt dưới của cơ.
 
-### 3.5.2. Cơ thẳng dưới *(inferior rectus)*
+### Cơ thẳng dưới *(inferior rectus)*
 
 *Nguyên ủy, đường đi, bám tận:* cơ thẳng dưới bám vào phần dưới vòng gân chung, dưới ống thị giác. Cơ đi ra trước và hơi ra ngoài, đến bám vào phần dưới củng mạc, cách rìa giác mạc khoảng 6,5 mm.
 
@@ -11913,7 +11913,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* nhánh dưới thần kinh vận nhãn. Thần kinh đi vào mặt trên của cơ.
 
-### 3.5.3. Cơ thẳng trong *(medial rectus)*
+### Cơ thẳng trong *(medial rectus)*
 
 *Nguyên ủy, đường đi, bám tận:* cơ thẳng trong là cơ ngắn nhất nhưng là cơ mạnh nhất trong các cơ thẳng. Nguyên ủy của cơ thẳng trong là phần trong vòng gân chung và một số sợi bám vào bao dây thần kinh thị giác. Cơ thẳng trong đi ra trước dọc theo thành trong của mắt, phía dưới cơ chéo trên rồi đến bám vào mặt trong củng mạc, cách rìa giác mạc khoảng 5,5 mm.
 
@@ -11921,7 +11921,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* nhánh dưới thần kinh vận nhãn. Thần kinh đi vào mặt ngoài của cơ.
 
-### 3.5.4. Cơ thẳng ngoài (lateral rectus)
+### Cơ thẳng ngoài (lateral rectus)
 
 *Nguyên ủy, đường đi, bám tận:* bám vào phần ngoài gân chung và một số sợi từ cánh lớn xương bướm, cơ đi ra trước, dọc theo thành ngoài ổ mắt rồi bám vào mặt ngoài củng mạc cách rìa giác mạc khoảng 7 mm.
 
@@ -11929,7 +11929,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* thần kinh vận nhãn ngoài. Thần kinh đi vào mặt trong của cơ.
 
-### 3.5.5. Cơ chéo trên (superior oblique)
+### Cơ chéo trên (superior oblique)
 
 *Nguyên ủy, đường đi, bám tận:* cơ chéo trên bám vào thân xương bướm, phía trên trong ống thị giác. Cơ đi ra trước, giữa thành trên và thành trong ổ mắt, phía trên cơ thẳng trong và chuyển thành gân. Gân cơ đi qua một vòng sụn gọi là ròng rọc (*trochlea*) ở phía trên trong nền ổ mắt sau đó đi theo hướng ra sau, ra ngoài và xuống dưới đến bám vào phần sau ngoài củng mạc, giữa cơ thẳng trên và cơ thẳng ngoài.
 
@@ -11937,7 +11937,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* thần kinh ròng rọc. Thần kinh đi vào mặt trên của cơ.
 
-### 3.5.6. Cơ chéo dưới (inferior oblique)
+### Cơ chéo dưới (inferior oblique)
 
 *Nguyên ủy, đường đi, bám tận:* cơ chéo dưới là cơ mỏng và nhỏ nằm gần bờ trước của thành dưới ổ mắt. Nguyên ủy của cơ bám từ mặt ổ mắt xương hàm trên đến hố lệ mũi, cơ đi lên trên, ra sau và ra ngoài, ban đầu nằm giữa cơ thẳng dưới và thành dưới ổ mắt rồi đi giữa nhãn cầu và cơ thẳng ngoài. Cơ bám tận vào phần ngoài củng mạc, phía sau xích đạo nhãn cầu.
 
@@ -11945,7 +11945,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 
 *Thần kinh:* nhánh dưới thần kinh vận nhãn. Thần kinh đi vào mặt ổ mắt của cơ.
 
-### 3.5.7. Cơ nâng mi trên (levator palpebrae superioris)
+### Cơ nâng mi trên (levator palpebrae superioris)
 
 *Nguyên ủy, đường đi và bám tận:* cơ nâng mi trên mỏng, có hình tam giác, đi từ mặt dưới cánh nhỏ xương bướm, ở trên và trước ống thị giác. Từ đó, cơ trải rộng dần và đi ra trước và trên nhãn cầu rồi tận hết bằng một gân cơ. Một số sợi của gân cơ bám vào mặt trước sụn mi trên, một số sợi đi xuyên qua cơ vòng mắt để bám vào da mi trên.
 
@@ -11992,7 +11992,7 @@ Cơ của mắt gồm cơ nâng mi trên và các cơ vận động nhãn cầu:
 3. Moore K.L., et al (2014). *Clinically Oriented Anatomy* $7^{\text{th}}$ edition, Lippincott William and Willkins, Philadenphia.
 4. Standring S (2015). *Gray's Anatomy*, $41^{\text{st}}$ edition, Elsevier, London.
 
-# 52. TAI
+# TAI
 TS.BS. Nguyễn Hoàng Vũ – PGS.TS.BS. Phạm Ngọc Chất(*)
 
 **MỤC TIÊU BÀI GIẢNG**
@@ -12004,12 +12004,12 @@ TS.BS. Nguyễn Hoàng Vũ – PGS.TS.BS. Phạm Ngọc Chất(*)
 
 Tai là cơ quan đảm nhiệm chức năng nghe và thăng bằng, gồm tai ngoài, tai giữa và tai trong. Tai ngoài và tai giữa ngăn cách nhau bởi màng nhĩ. Nhiệm vụ chính của tai ngoài và tai giữa là dẫn truyền âm thanh, nhiệm vụ của tai trong là nghe và thăng bằng. Tai giữa thông với hầu qua vòi tai.
 
-## 1. TAI NGOÀI
+## TAI NGOÀI
 Tai ngoài (*external ear*) gồm loa tai, có vai trò thu âm thanh và ống tai ngoài dẫn truyền âm thanh đến màng nhĩ.
 
-### 1.1. Loa tai (*pinna, auricle*)
+### Loa tai (*pinna, auricle*)
 
-#### 1.1.1. Hình thể ngoài
+#### Hình thể ngoài
 Loa tai, còn gọi là vành tai, có hai mặt, mặt ngoài và mặt trong.
 
 Mặt ngoài lồi lõm không đều, phần giữa lõm gọi là **xoắn tai** (*concha*), nơi có lỗ tai ngoài liên tục với ống tai ngoài (thực tế, phần xoắn tai như mô tả ở trên thường được gọi là loa tai).
@@ -12020,17 +12020,17 @@ Mặt trong loa tai còn gọi là mặt sọ, hướng vào xương sọ và c�
 
 (*) Phó chủ nhiệm BM Tai Mũi Họng
 
-### 1.1.2. Cấu tạo
+### Cấu tạo
 
 Loa tai được cấu tạo bởi da, sụn loa tai, dây chằng và cơ.
 
 Da loa tai dính chặt vào mặt ngoài loa tai hơn mặt trong. Sụn loa tai là một tấm sụn đơn lồi lõm tạo nên khung cho loa tai và liên tục với sụn ống tai ngoài. Xung quanh và trong loa tai có các dây chằng và cơ nhưng nói chung các dây chằng và cơ ở loa tai kém phát triển.
 
-### 1.1.3. Mạch và thần kinh
+### Mạch và thần kinh
 
 Loa tai được cấp máu bởi động mạch tai sau và động mạch thái dương nông, là các nhánh của động mạch cảnh ngoài. Thần kinh chi phối da loa tai là thần kinh tai lớn và thần kinh tai thái dương. Thần kinh tai lớn chi phối mặt sọ loa tai, dái tai. Thần kinh tai thái dương chi phối cảm giác da vùng xoắn tai và lỗ tai ngoài.
 
-## 1.2. Ống tai ngoài *(external ear canal, external acoustic meatus)*
+## Ống tai ngoài *(external ear canal, external acoustic meatus)*
 
 Ống tai ngoài nằm trong phần nhĩ xương thái dương, bắt đầu từ lỗ tai ngoài đến màng nhĩ. Phía trước ống tai ngoài liên quan với khớp thái dương hàm, phía sau là mỏm chũm, phía dưới liên quan với tuyến mang tai và phía trên liên quan với nền sọ. Do màng nhĩ nằm chếch xuống dưới và vào trong nên thành trên sau ống tai ngoài (dài khoảng 25 mm) ngắn hơn thành dưới trước (dài khoảng 31 mm). $1/3$ ngoài của ống tai ngoài cấu tạo bởi sụn và phủ bởi da liên tục với da loa tai, $2/3$ trong cấu tạo bởi xương và phủ bởi da liên tục với da mặt ngoài màng nhĩ. Mô dưới da đoạn sụn có nhiều tuyến bã nhờn tiết ra chất bã nhờn tạo thành ráy tai.
 
@@ -12064,17 +12064,17 @@ Cảm giác ống tai ngoài được chi phối bởi thần kinh ống tai ngo
 - Óc tai
 - Ống tai ngoài
 
-## 2. TAI GIỮA
+## TAI GIỮA
 
 Tai giữa *(middle ear)* gồm hòm nhĩ *(tympanic cavity)* và bên trong hòm nhĩ có chuỗi xương con, cơ căng màng nhĩ, thần kinh đá nhĩ. Hòm nhĩ thông với hầu qua vòi nhĩ.
 
-### 2.1. Hòm nhĩ *(tympanic membrane, eardrum)*
+### Hòm nhĩ *(tympanic membrane, eardrum)*
 
 Hòm nhĩ nằm trong phần đá xương thái dương, gồm hai phần là hòm nhĩ thực sự và ngách thượng nhĩ *(epitympanic recess)*. Hòm nhĩ thực sự là phần nằm ngay phía trong màng nhĩ, ngách thượng nhĩ là một khoan ở trên màng nhĩ. Ở phía trước dưới, hòm nhĩ thông với hầu qua vòi nhĩ giúp cân bằng áp suất giữa tai giữa với bên ngoài. Ở phía sau, hòm nhĩ liên quan với hang chũm *(mastoid antrium)*. Hòm nhĩ được lót bởi lớp niêm mạc liên tục với niêm mạc vòi nhĩ và niêm mạc xoang chũm.
 
-#### 2.1.1. Các thành của hòm nhĩ: hòm nhĩ như một hình hộp có sáu thành.
+#### Các thành của hòm nhĩ: hòm nhĩ như một hình hộp có sáu thành.
 
-##### 2.1.1.1. Thành trên
+##### Thành trên
 
 Thành trên còn gọi là trần hòm nhĩ *(tegmen tympani)* là một mảnh xương mỏng ngăn cách hòm nhĩ với màng cứng não ở nền hố sọ giữa.
 
@@ -12112,11 +12112,11 @@ Vì thành sau hòm nhĩ thông với hang chũm nên khi viêm tai giữa, mủ
 
 Ở thành sau hòm nhĩ còn có gò tháp, hay lồi tháp (*pyramidal eminence*) có hình nón ở phía dưới ống thông hang, bên trong gò tháp có gân cơ bàn đạp.
 
-### 2.1.1.6. Thành trước
+### Thành trước
 
 Thành trước hay thành động mạch cảnh vì liên quan với động mạch cảnh trong. Ở phía trên có lỗ của vòi tai và ống chứa cơ căng màng nhĩ. Vì thành này liên quan với động mạch cảnh trong qua một vách xương mỏng nên khi viêm tai giữa có thể gây đau tai theo mạch đập.
 
-## 2.2. Màng nhĩ
+## Màng nhĩ
 
 Màng nhĩ là một màng mỏng bán trong suốt (*semitransparent*) có màu xám lóng lánh, hình bầu dục nằm ở đầu trong ống tai ngoài, ngăn cách ống tai ngoài với hòm nhĩ của tai giữa. Màng nhĩ có hình bầu dục với đường kính theo chiều thẳng đứng là 9-10 mm, hơi lớn hơn đường kính ngang là 8-9 mm.
 
@@ -12126,7 +12126,7 @@ Màng nhĩ được cấp máu bởi động mạch tai sâu và động mạch 
 
 Mặt ngoài màng nhĩ được chi phối bởi **thần kinh tai thái dương** (*auriculotemporal nerve*) của thần kinh hàm dưới, một phần nhỏ bởi nhánh tai (*auricular branch*) của thần kinh lang thang. Mặt trong màng nhĩ chi phối bởi **thần kinh nhĩ** (*tympanic nerve*) của thần kinh thiệt hầu.
 
-## 2.3. Các xương con của tai (*auditory oscicle*)
+## Các xương con của tai (*auditory oscicle*)
 
 Các xương con hình thành chuỗi xương trong hòm nhĩ, đi từ màng nhĩ đến cửa sổ tiền đình, gồm ba xương: xương búa, xương đe, xương bàn đạp.
 
@@ -12134,7 +12134,7 @@ Xương búa khớp với xương đe bởi khớp búa đe, xương đe khớp 
 
 Xương búa được cố định vào hòm nhĩ bởi dây chằng búa trên, dây chằng búa trước, dây chằng búa ngoài. Xương đe được cố định vào hòm nhĩ bởi dây chằng đe trên và dây chằng đe sau.
 
-### 2.3.1. Xương búa (malleus)
+### Xương búa (malleus)
 
 Xương búa có hình dạng như một cái búa, gồm các phần sau:
 
@@ -12143,27 +12143,27 @@ Xương búa có hình dạng như một cái búa, gồm các phần sau:
 - Mỏm trước (hay mấu trước) dài, có dây chằng búa trước bám.
 - Mỏm ngoài (mấu ngoài hay mấu nhỏ) ngắn, có dây chằng búa ngoài bám.
 
-### 2.3.2. Xương đe (incus)
+### Xương đe (incus)
 
 Xương đe khớp xương búa và xương bàn đạp, gồm một thân và hai trụ. Thân xương đe nằm ở ngách thượng nhĩ và tiếp khớp với chỏm búa. Trụ dài (hay mấu dài) nằm song song với cán búa, tận cùng bằng mỏm đậu (lenticular process), nơi tiếp khớp với xương bàn đạp. Trụ ngắn (mấu ngắn) có dây chằng đe sau nối với thành sau hòm nhĩ.
 
-### 2.3.3. Xương bàn đạp (stapes)
+### Xương bàn đạp (stapes)
 
 Xương bàn đạp là xương nhỏ nhất, có một chỏm, hai trụ và một nền (hay đế).
 
 Chỏm xương bàn đạp ở phía ngoài, tiếp khớp với mỏm đậu xương đe. Nền đậy lên cửa sổ tiền đình. Hai trụ của xương bàn đạp là trụ trước và trụ sau nối giữa chỏm và nền. Phần tiếp nối giữa chỏm và hai trụ gọi là cổ xương bàn đạp.
 
-## 2.4. Các cơ của tai giữa
+## Các cơ của tai giữa
 
-### 2.4.1. Cơ căng màng nhĩ (tensor tympani)
+### Cơ căng màng nhĩ (tensor tympani)
 
 Cơ căng màng nhĩ là một cơ ngắn, đi từ phía trên phần sụn vòi tai đến bám vào cán xương búa. Khi cơ co, cán búa bị kéo vào trong. Do đó, làm căng màng nhĩ. Cơ chịu sự chi phối của thần kinh hàm dưới.
 
-### 2.4.2. Cơ bàn đạp (stapedius)
+### Cơ bàn đạp (stapedius)
 
 Cơ bàn đạp là một cơ rất nhỏ, đi từ gò tháp đến bám vào cổ xương bàn đạp. Khi cơ bàn đạp co sẽ làm giảm di động xương bàn đạp và làm màng nhĩ giảm căng. Cơ bàn đạp do thần kinh mặt chi phối.
 
-## 2.5. Vòi tai (auditory tube hay pharyngotympanic tube)
+## Vòi tai (auditory tube hay pharyngotympanic tube)
 
 Vòi tai hay vòi nhĩ đi từ một lỗ gọi là lỗ nhĩ vòi tai ở thành trước hòm nhĩ đến lỗ hầu của vòi tai nằm ở phần mũi của hầu (tị hầu). Vòi tai đi chếch xuống dưới vào trong và ra trước và có hai đoạn. Đoạn 1/3 ngoài (phía hòm nhĩ) có cấu tạo bằng xương và đoạn 2/3 trong (phía hầu) có cấu tạo bằng sụn. Bên trong vòi tai được lót bởi niêm mạc liên tục với niêm mạc của hòm nhĩ ở đoạn ngoài và bởi niêm mạc hầu ở đoạn trong. Trong lớp niêm mạc đoạn sụn chứa nhiều tuyến hạnh nhân vòi.
 
@@ -12173,25 +12173,25 @@ Vòi tai được cấp máu bởi động mạch hầu lên (của động mạ
 
 Thần kinh của vòi tai là đám rối nhĩ (*tympanic plexus*) của thần kinh thiệt hầu.
 
-## 3. TAI TRONG
+## TAI TRONG
 
 Tai trong (*internal ear*) nằm trong phần đá xương thái dương, chứa cơ quan tiền đình ốc tai (*vestibulocochlear organ*) liên quan với sự tiếp nhận âm thanh và duy trì cảm giác thăng bằng. Cơ quan tiền đình ốc tai là hệ thống mê đạo màng nằm trong lòng mê đạo xương.
 
-### 3.1. Mê đạo xương (*bony labyrinth*)
+### Mê đạo xương (*bony labyrinth*)
 
 Mê đạo xương là hệ thống các khoang gồm: tiền đình, các ống bán khuyên, ốc tai nằm trong phần đá xương thái dương và chứa mê đạo màng.
 
-#### 3.1.1. Tiền đình (*vestibule*)
+#### Tiền đình (*vestibule*)
 
 Tiền đình là phần trung tâm của mê đạo xương, nằm phía trong hòm nhĩ, sau ốc tai và trước các ống bán khuyên. Tiền đình xương có hình bầu dục, chứa xoang nang và cầu nang của mê đạo màng. Thành ngoài tiền đình liên quan với thành trong hòm nhĩ, có cửa sổ tiền đình, thành trong có lỗ thông với cống tiền đình.
 
-#### 3.1.2. Các ống bán khuyên xương (*bony semicular canal*)
+#### Các ống bán khuyên xương (*bony semicular canal*)
 
 Các ống bán khuyên xương là những ống cong hình chữ U. Có ba ống bán khuyên là ống trước, ống sau và ống ngoài. Ống bán khuyên trước nằm trên mặt phẳng thẳng đứng và vuông góc với trục xương đá. Ống bán khuyên sau thẳng đứng và song song với trục xương đá. Ống bán khuyên ngoài nằm trên mặt phẳng ngang.
 
 Mỗi ống bán khuyên có hai trụ, trụ có bóng xương phình ra gọi là trụ bóng, trụ không có bóng xương gọi là trụ đơn, cả hai trụ đều mở vào tiền đình. Trụ đơn của ống bán khuyên trước hợp với trụ đơn của ống bán khuyên sau thành trụ xương chung trước khi đổ vào tiền đình.
 
-#### 3.1.3. Ốc tai (*cochlea*)
+#### Ốc tai (*cochlea*)
 
 Ốc tai có hình con ốc nằm phía trước tiền đình, có nền ốc tai và đỉnh ốc tai. Nền ốc tai đẩy vào thành trong hòm nhĩ tạo thành ụ nhô. Ốc tai gồm trụ ốc tai (*modiolus*), ống xoắn (*spiral canal*) và mảnh xoắn xương.
 
@@ -12201,23 +12201,23 @@ Trụ ốc tai là một trục xương xốp đi từ nền tới đỉnh ốc 
 
 Mảnh xoắn xương là một mảnh xương mỏng nhô ra từ trụ ốc tai và quấn quanh trụ theo đường xoắn như gờ của một đinh vít. Như vậy, mảnh xoắn xương có một bờ dính vào trụ ốc tai và một bờ tự do nhô lơ lửng vào lòng ống xoắn ốc và chia lòng ống thành hai tầng: tầng tiền đình ở trên và tầng nhĩ ở dưới.
 
-## 3.2. Mê đạo màng *(membranous labyrinth)*
+## Mê đạo màng *(membranous labyrinth)*
 
 Mê đạo màng là một hệ thống các ống và khoang chứa nội dịch *(endolymph)*. Mê đạo màng gồm các ống bán khuyên, soan nang, cầu nang, ống ốc tai.
 
-### 3.2.1. Các ống bán khuyên màng *(membranous semicircular duct)*
+### Các ống bán khuyên màng *(membranous semicircular duct)*
 
 Tương tự như ống bán khuyên xương, có ba ống bán khuyên màng nằm trong ống bán khuyên xương tương ứng. Đường kính ống bán khuyên màng chỉ bằng 1/4 ống bán khuyên xương.
 
 Mỗi ống bán khuyên có hai trụ là trụ màng bóng và trụ màng đơn. Trụ màng bóng tận cùng bằng bóng màng rồi đổ vào soan nang. Trong bóng màng có mào bóng là nơi tận cùng của các đầu dây thần kinh tiền đình. Trụ màng đơn cũng đổ vào soan nang. Trụ màng đơn của ống bán khuyên trước hợp với trụ đơn của ống bán khuyên sau thành trụ màng chung trước khi đổ vào soan nang.
 
-### 3.2.2. Soan nang *(utricle)* và cầu nang *(saccule)*
+### Soan nang *(utricle)* và cầu nang *(saccule)*
 
 Soan nang nhận năm lỗ của các ống bán khuyên màng rồi nối với cầu nang bằng ống soan cầu *(utriculosaccular duct)*. Cầu nang nối với ống ốc tai bằng ống nối *(ductus reuniens)*.
 
 Trong soan nang có vết soan nang *(utricle maculae)*, trong cầu nang có vết cầu nang *(saccule maculae)* là nơi tận cùng của các nhánh thần kinh tiền đình. Từ soan nang có ống nội dịch *(endolymphatic duct)* đi trong cống tiền đình *(vestibular aqueduct)*. Ông nội dịch tận cùng bằng túi nội dịch *(endolymphatic sac)*. Túi nội dịch nằm dưới màng cứng của mặt sau phần đá xương thái dương. Túi nội dịch chứa lượng nội dịch thừa tạo bởi mao mạch trong mê đạo màng.
 
-### 3.2.3. Ống ốc tai *(cochlea duct)*
+### Ống ốc tai *(cochlea duct)*
 
 Ống ốc tai là ống bít một đầu, xoắn hai vòng rưỡi và nằm trong ốc tai xương, dọc theo thành ngoài của ốc tai xương và bờ tự do của mảnh xoắn xương. Trên thiết đồ cắt ngang, ống ốc tai có hình tam giác có ba thành là thành dưới, thành ngoài và thành trên.
 
@@ -12242,15 +12242,15 @@ Thành trên gọi là thành tiền đình hay màng tiền đình ốc tai, đ
 **Hình 52.3. Mê đạo màng**
 *(Nguồn: Sobotta's Atlas)*
 
-## 3.3. Dịch của tai trong
+## Dịch của tai trong
 
 Dịch của tai trong tạo ra môi trường chuyên biệt cho các tế bào thính giác, phân chia cho cả hai tiến trình cơ-thủy học (*hydromechanical*) và cơ điện học (*electrochemical*). Có hai loại dịch trong tai trong: nội dịch trong mê đạo màng và ngoại dịch nằm giữa mê đạo màng và mê đạo xương.
 
-### 3.3.1. Ngoại dịch
+### Ngoại dịch
 
 Ngoại dịch được sản xuất ra nhiều và có đặc điểm nồng độ natri cao hơn gần gấp 30 lần nồng độ kali. Ngoại dịch giống như dịch gian bào. Có hai giả thuyết liên quan đến nguồn gốc ngoại dịch: (1) do huyết thanh thẩm thấu mao mạch của dây chằng xoắn (*spiral ligament*); (2) là dịch não tủy, dịch đi vào ốc tai qua ống ốc tai (*cochlear aqueduct*).
 
-### 3.3.2. Nội dịch
+### Nội dịch
 
 Nội dịch thì ngược lại, có nồng độ kali cao hơn rất nhiều so với nồng độ natri. Như vậy, nội dịch giống với dịch nội bào hơn. Nội dịch được sản xuất từ các vân mạch (*stria vascularis*).
 
@@ -12264,9 +12264,9 @@ Phía dưới hệ thống này là một mạng lưới giàu mạch máu; đ�
 
 Tiền đình màng nhận máu cung cấp từ động mạch tiền đình (*labyrinthine artery*), động mạch thân nền (*basilar artery*) cấp máu cho động mạch tiền đình hoặc là trực tiếp hay thường gặp hơn là gián tiếp qua nhánh của động mạch tiểu não dưới trước (*anterior inferior cerebellar artery*). Phần tiền đình của động mạch tiền đình phân chia nhánh trước và sau, mỗi nhánh cấp máu cho những phần khác nhau của tiền đình. Động mạch tiền đình sau (*posterior vestibular artery*) là nhánh tiến đến-ốc tai (*vestibulocochlear artery*), phần tiền đình dễ bị thiếu máu vì động mạch tiền đình không có những nhánh nối với những nhánh chính của những động mạch khác. Chỉ cần thiếu máu 15 giây có thể gây ra tổn thương cho những thụ thể giác quan và tổn thương có thể không hồi phục do thiếu máu kéo dài. Nhưng hiện tượng này chỉ làm phá hủy một vùng trong tiền đình mà không ảnh hưởng đến những vùng khác vì những nhánh của động mạch đi tự do trong tiền đình.
 
-## 3.4. Cơ chế nghe và nghe kém
+## Cơ chế nghe và nghe kém
 
-### 3.4.1. Cơ chế nghe
+### Cơ chế nghe
 
 Cơ chế nghe là một trong những hoạt động chức năng rất phức tạp của cơ thể. Trước tiên, vành tai thu nhận năng lượng sóng âm thanh lan truyền trong không khí *(dạng sóng)*, gom lại và đưa về xoắn tai. Từ đây, sóng âm vào ống tai ngoài đến va đập vào màng nhĩ, làm màng nhĩ rung động *(dạng sóng chuyển thành dạng cơ học)*. Rung động của màng nhĩ sẽ truyền vào cán xương búa, qua xương đe đến xương bàn đạp làm rung động cửa sổ tiền đình. Sau đó, năng lượng cơ học làm chuyển động ngoại dịch trong ốc tai *(dạng cơ học chuyển thành dạng thủy học)*, chuyển động của ngoại dịch lan truyền qua màng ngăn giữa nội dịch và ngoại dịch, làm nội dịch chuyển động theo. Khi nội dịch chuyển động, sẽ kích thích gây ra hiện tượng khử cực ở các tế bào lông, tạo ra xung động điện *(dạng thủy học chuyển thành dạng điện học)*, rồi theo thần kinh số VIII về vỏ não. Tại vỏ não, xung động điện được xử lý như thế nào để nghe được là vấn đề vẫn còn đang nghiên cứu.
 
@@ -12276,7 +12276,7 @@ Với những âm thanh lớn, năng lượng sóng âm va đập mạnh vào m�
 
 Như vậy, để nghe được âm thanh, năng lượng sóng âm phải chuyển đổi thành nhiều dạng khác nhau và phải ổn định được năng lượng trong quá trình truyền đi. Nếu vì bất kỳ lý do gì, năng lượng sóng âm bị giảm trong quá trình tiếp nhận, chuyển đổi hay không ổn định năng lượng dẫn truyền hoặc cả hai, sức nghe sẽ giảm đi, còn gọi là nghe kém.
 
-### 3.4.2. Nghe kém do tổn thương cấu trúc giải phẫu của tai
+### Nghe kém do tổn thương cấu trúc giải phẫu của tai
 
 Nghe kém thường được phân chia thành ba nhóm:
 

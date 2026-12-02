@@ -351,8 +351,8 @@ PGS.TS.BS. Lâm Vĩnh Niên
 3. Trình bày được cơ chế kiểm soát đói và no.
 4. Trình bày được khuyến nghị về nhu cầu dinh dưỡng.
 
-## 1. ĐẠI CƯƠNG
-### 1.1. Khái niệm về dinh dưỡng
+## ĐẠI CƯƠNG
+### Khái niệm về dinh dưỡng
 Dinh dưỡng là ngành khoa học liên kết giữa thực phẩm với sức khoẻ và bệnh tật.
 
 Dinh dưỡng bao gồm các quá trình cơ thể con người ăn vào, tiêu hóa, hấp thu, vận chuyển, chuyển hóa và bài tiết các chất của thực phẩm (**Bảng 1.1**).
@@ -368,7 +368,7 @@ Dinh dưỡng bao gồm các quá trình cơ thể con người ăn vào, tiêu 
 - Thiếu trong chế độ ăn: dẫn đến suy giảm chức năng sinh học nào đó (ví dụ: sản xuất tế bào máu)
 - Bổ sung chất dinh dưỡng bị thiếu vào chế độ ăn trước khi xảy ra tổn thương vĩnh viễn: phục hồi chức năng sinh học.
 
-### 1.2. Chế độ ăn và sức khoẻ
+### Chế độ ăn và sức khoẻ
 Dinh dưỡng là một yếu tố lối sống ảnh hưởng quan trọng đến trạng thái sức khoẻ tối ưu.
 
 Chế độ ăn kém, lối sống tĩnh tại bao gồm các yếu tố nguy cơ cho bệnh mạn tính (bệnh tim mạch, THA, ĐTĐ, một số ung thư...). Các nguyên nhân này và các rối loạn liên quan chiếm 2/3 tử vong ở Bắc Mỹ.
@@ -383,7 +383,7 @@ Các vấn đề thường gặp trong dinh dưỡng:
 
 (4) Béo phì là nguyên nhân hàng thứ 2 gây tử vong có thể ngăn ngừa được ở Bắc Mỹ (sau hút thuốc lá).
 
-## 2. PHÂN LOẠI CHẤT DINH DƯỠNG
+## PHÂN LOẠI CHẤT DINH DƯỠNG
 
 Có 6 loại chất dinh dưỡng là (1) carbohydrate, (2) lipid, (3) protein, (4) vitamin, (5) khoáng chất, và (6) nước.
 
@@ -404,7 +404,7 @@ Bảng 1.2. Phân loại chất dinh dưỡng
 | | Một số khoáng chất | Một số khoáng chất |
 | | Nước | Nước |
 
-## 2.1. Carbohydrate
+## Carbohydrate
 
 Chứa các nguyên tố: carbon, hydro, và oxy. Là nguồn năng lượng chính của cơ thể, chứa 4 kcal/g.
 
@@ -414,15 +414,15 @@ Chứa các nguyên tố: carbon, hydro, và oxy. Là nguồn năng lượng ch�
 
 - Đường phức tạp (polysaccharide) như tinh bột có hàng trăm đơn vị glucose. Tiêu hoá: Carbohyrate phức tạp bị phá vỡ thành phân tử đơn (glucose...), hấp thu qua niêm mạc ruột vào dòng máu. Chất xơ: không tiêu hóa được nên tạo khối cho phân (ruột già).
 
-## 2.2. Lipid Gồm C, H; ít O hơn carbohydrate, năng lượng 9 kcal/g.
+## Lipid Gồm C, H; ít O hơn carbohydrate, năng lượng 9 kcal/g.
 
 - Tính tan: lipid tan trong dung môi hữu cơ (ether, benzen), không tan trong nước. Cấu trúc phần lớn là triglyceride, và cholesterol. Vai trò: là nguồn năng lượng quan trọng (acid béo); dự trữ năng lượng. Vật lý: tại nhiệt độ phòng, mỡ (chất béo động vật) thường dạng rắn, dầu (chất béo thực vật) thường ở dạng lỏng.
 
-## 2.3. Protein Gồm C, O, H và N.
+## Protein Gồm C, O, H và N.
 
 - Vai trò: là vật chất cấu trúc chính của cơ thể. Ví dụ phần chính của xương, cơ, và thành phần quan trọng trong máu, tế bào, enzym, yếu tố miễn dịch. Năng lượng: 4 kcal/g; hầu như không dùng để đáp ứng nhu cầu năng lượng hằng ngày. Có khoảng 20 acid amin trong thực phẩm. Trong đó có 9 acid amin thiết yếu; 1 acid amin thiết yếu khác đối với trẻ nhỏ. Người Bắc Mỹ tiêu thụ 1,5-2 lần nhu cầu protein. Nhìn chung không gây hại ở người không bệnh tim mạch, thận, đái tháo đường, tiền sử gia đình ung thư đại tràng, sỏi thận. Phần dư thừa dùng cho năng lượng, tạo carbohydrate, dự trữ mỡ.
 
-## 2.4. Vitamin Có cấu trúc hóa học khác nhau; chứa C, H, N, O, P, S.
+## Vitamin Có cấu trúc hóa học khác nhau; chứa C, H, N, O, P, S.
 
 - Vai trò: chức năng chính của các vitamin là giúp các phản ứng hóa học xảy ra. Không chứa năng lượng, nhưng giúp chuyển hóa năng lượng.
 
@@ -430,7 +430,7 @@ Tổng cộng 13 vitamin, chia 2 nhóm: (1) nhóm tan trong dầu, gồm vitamin
 
 Đặc điểm: Nấu ăn dễ phá huỷ vitamin tan trong nước hơn vitamin tan trong dầu. Vitamin tan trong nước dễ thải trừ khỏi cơ thể hơn vitamin tan trong dầu, nên các vitamin tan trong dầu (như vitamin A) dễ tích tụ gây ngộ độc.
 
-## 2.5. Chất khoáng
+## Chất khoáng
 
 Các chất vô cơ, đơn giản, ở dạng nhóm 1 hoặc nhiều nguyên tử giống nhau. Không sinh năng lượng.
 
@@ -444,7 +444,7 @@ Bao gồm ít nhất 16 chất khoáng cần thiết từ chế độ ăn, chia 
 
 Điện giải là chất khoáng có điện tích khi tan trong nước (Na, K, Cl).
 
-## 2.6. Nước
+## Nước
 
 Đôi khi bị bỏ sót là chất dinh dưỡng.
 
@@ -478,7 +478,7 @@ Các hợp chất khác có hoạt tính sinh học cũng có thể tham gia và
 | Fructooligosaccharide | Hành, chuối, cam (lượng nhỏ) |
 | Resveratrol | Nho, đậu phộng, vang đỏ |
 
-## 3. NĂNG LƯỢNG
+## NĂNG LƯỢNG
 
 Mục đích của năng lượng là hoạt động chức năng tự chủ và hoạt động thể chất chủ ý của cơ thể.
 
@@ -494,26 +494,26 @@ Alcohol cũng là 1 nguồn năng lượng (7 kcal/g). Đây không là chất d
 
 Năng lượng từ liên kết hóa học trong thực phẩm được chuyển thành các dạng năng lượng khác nhằm: (1) xây dựng chất mới, (2) thực hiện cử động cơ, (3) thúc đẩy dẫn truyền thần kinh, và (4) duy trì cân bằng ion trong tế bào.
 
-## 4. ĐỘNG LỰC DẪN ĐẾN ĂN VÀ LỰA CHỌN THỰC PHẨM
+## ĐỘNG LỰC DẪN ĐẾN ĂN VÀ LỰA CHỌN THỰC PHẨM
 Có 2 động lực chủ yếu là đói và thèm ăn.
 - Đói là động lực sinh học thể chất chính, được kiểm soát bởi cơ chế nội tại cơ thể. Thức ăn được tiêu hóa, hấp thu/dạ dày, ruột non, tạo tín hiệu đến gan, não, gây giảm ăn vào.
 - Thèm ăn là động lực tâm lý chính, bị ảnh hưởng bởi cơ chế lựa chọn thực phẩm bên ngoài (nhìn, ngửi...).
 
 Cảm giác no khi 1 hoặc cả 2 động lực được thoả mãn, gây ngưng ăn. Thể hiện tính phức tạp của việc ăn uống, đặc biệt về tính cách dân tộc, thay đổi xã hội, dẫn đến khác biệt giữa người này với người khác.
 
-### 4.1. Vùng dưới đồi
+### Vùng dưới đồi
 Bao gồm 2 trung tâm là trung tâm ăn và trung tâm no (“kéo co”).
 Được kích thích bởi lượng đại chất dinh dưỡng có trong thức ăn.
 Các yếu tố như hóa chất, phẫu thuật, ung thư gây phá huỷ các trung tâm này ảnh hưởng đến cảm giác no và đói. Không hoạt hóa trung tâm no gây béo phì. Không hoạt hóa trung tâm ăn gây sụt cân.
 
 Quá trình điều hòa được kiểm soát phức tạp bởi mạng lưới thần kinh mang thông tin về tình trạng dinh dưỡng. Chịu kiểm soát của vỏ não.
 
-### 4.2. Kích thước bữa ăn
+### Kích thước bữa ăn
 Dạ dày căng dãn khi ăn và ruột hấp thu chất dinh dưỡng, làm giảm mong muốn ăn, gây cảm giác no.
 
 Bữa ăn thường kết thúc trước khi có đủ chất dinh dưỡng cho chuyển hóa, dự trữ. Bữa ăn cồng kềnh (nhiều xơ, nước) gây cảm giác no nhiều hơn bữa ăn đậm đặc.
 
-### 4.3. Hormone
+### Hormone
 Tăng cảm giác đói: do endorphin, ghrelin, và neuropeptide Y.
 
 Gây cảm giác no: do leptin (tác dụng kết hợp với insulin), serotonin, và cholecystokinin (CCK).
@@ -526,7 +526,7 @@ Leptin (được phát hiện năm 1995) và ghrelin (được phát hiện năm
 
 Trong bệnh béo phì, leptin cao kéo dài, làm cho trung tâm no không nhạy với leptin; ghrelin thấp làm cho trung tâm đói nhạy với ghrelin (nên không giảm đói).
 
-## 4.4. Sự thèm ăn
+## Sự thèm ăn
 
 Các yếu tố bên ngoài như môi trường, tâm lý, tập quán xã hội có thể ảnh hưởng sự thèm ăn.
 
@@ -540,7 +540,7 @@ Các yếu tố bên trong cơ thể cũng ảnh hưởng đến sự thèm ăn:
 
 - Stress, trầm cảm (tìm sự thoải mái).
 
-# 5. CÁC KHUYẾN NGHỊ DINH DƯỠNG
+# CÁC KHUYẾN NGHỊ DINH DƯỠNG
 
 Lượng tiêu thụ tham khảo (Dietary Reference Intake, DRI) gồm:
 
@@ -552,7 +552,7 @@ Lượng tiêu thụ tham khảo (Dietary Reference Intake, DRI) gồm:
 
 - Lượng ăn vào tối đa chấp nhận được (Tolerable Upper Intake Level hay Upper Level, UL).
 
-## 5.1. Nhu cầu dinh dưỡng khuyến nghị (Recommeded Dietary Allowance, RDA)
+## Nhu cầu dinh dưỡng khuyến nghị (Recommeded Dietary Allowance, RDA)
 
 Định nghĩa: RDA là lượng chất dinh dưỡng khuyến cáo dựa trên nhu cầu của gần như tất cả mọi người (khoảng 97%) ở nhóm tuổi và giới cụ thể.
 
@@ -592,7 +592,7 @@ Là tiêu chuẩn được dùng trên nhãn thực phẩm. Áp dụng cho cả 
 
 Đã thiết lập được DV đối với vitamin, khoáng chất, protein, các thành phần dinh dưỡng khác. Cho phép so sánh lượng đưa vào từ một loại thực phẩm so với lượng mong muốn (hoặc tối đa).
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Dinh dưỡng là ngành khoa học liên kết giữa thực phẩm với sức khoẻ và bệnh tật. Dinh dưỡng được xem là một yếu tố lối sống ảnh hưởng đến trạng thái sức khoẻ tối ưu. Có 6 nhóm chất dinh dưỡng, gồm carbohydrate, lipid, protein, vitamin, chất khoáng và nước. Có nhiều tác động ảnh hưởng đến việc lựa chọn thức ăn, thể hiện tính phức tạp của việc ăn uống.
 
@@ -739,12 +739,12 @@ PGS.TS.BS. Lâm Vĩnh Niên
 2. Phân tích được nhu cầu và vai trò của lipid trong chế độ dinh dưỡng.
 3. Phân tích được nhu cầu và vai trò của protein trong chế độ dinh dưỡng.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 Đại chất dinh dưỡng là các chất dinh dưỡng cần cho cơ thể con người với lượng lớn (còn gọi là chất dinh dưỡng đại lượng) và sinh năng lượng. Các đại chất dinh dưỡng cũng là các đại phân tử, gồm carbohydrate, lipid và protein.
 
-## 2. CARBOHYDRATE (CHẤT BỘT ĐƯỜNG)
+## CARBOHYDRATE (CHẤT BỘT ĐƯỜNG)
 
-### 2.1. Đặc điểm chung
+### Đặc điểm chung
 Là nguồn năng lượng cho một số tế bào, đặc biệt là tế bào não, hệ thần kinh, hồng cầu, cơ.
 
 Cung cấp 4 kcal/g, nguồn nhiên liệu sẵn sàng cho tế bào, ở dạng glucose máu, glycogen trong gan, cơ.
@@ -757,7 +757,7 @@ Lưỡi nhận diện tính ngọt ("an toàn").
 
 Một số dạng tốt hơn các dạng khác: ngũ cốc nguyên hạt tốt hơn carbohydrate đã chế biến, tinh chế.
 
-### 2.2. Phân loại
+### Phân loại
 Carbohydrate đơn giản: bao gồm monosaccharide như glucose, fructose, galactose, và disaccharide như sucrose, maltose, lactose.
 
 Carbohydrate phức tạp (polysaccharide) bao gồm: (1) tinh bột: amylose, amylopectin; (2) chất xơ: tan (pectin...), không tan (cellulose...), và (3) glycogen trong gan và cơ.
@@ -780,7 +780,7 @@ Cấu tạo các carbohydrate
 
 **Hình 2.1.** Sơ đồ cấu tạo các carbohydrate
 
-## 2.3. Nguồn carbohydrate trong thực phẩm
+## Nguồn carbohydrate trong thực phẩm
 
 Thực phẩm chứa năng lượng từ carbohydrate. Đậm độ năng lượng thay đổi tùy nhóm thức ăn.
 
@@ -793,7 +793,7 @@ Tỉ lệ năng lượng từ carbohydrate quan trọng hơn tổng lượng car
 Tinh bột góp phần lớn lượng carbohydrate trong bữa ăn.
 Thức ăn có nguồn gốc thực vật (legume, củ, ngũ cốc [lúa mì, lúa mạch đen, bắp, yến mạch, đại mạch, lúa gạo]) là nguồn tinh bột chính và đồng thời cung cấp nhiều vi chất dinh dưỡng.
 
-## 2.4. Chất xơ
+## Chất xơ
 
 ### Định nghĩa
 Có trong nhiều loại thực phẩm cung cấp tinh bột. Do đó, chế độ ăn giàu ngũ cốc, legume, củ cũng cung cấp lượng đáng kể chất xơ. Có hai loại chất xơ tan và không tan.
@@ -835,7 +835,7 @@ Do đó, chế độ ăn giàu xơ được xem là một phần của chiến l
 | Không lên men/Không tan<br><br>Không carbohydrate<br>Carbohydrate | Lignin<br><br>Cellulose, hemicellulose | Tăng khối phân<br><br>Tăng khối phân<br><br>Giảm thời gian di chuyển qua ruột | Nguyên hạt, vỏ cám<br><br>Tất cả thực vật, sản phẩm lúa mì<br>Lúa mì, lúa mạch, lúa gạo, rau |
 | Nhầy/Tan<br>Carbohydrate | Pectin, gum, chất nhầy, một số hemicellulose | Chậm làm trống dạ dày; chậm hấp thu glucose; có thể giảm cholesterol máu | Cam quýt, táo, chuối, yến mạch, carot, đại mạch, đậu, chất làm dày bổ sung vào thực phẩm |
 
-## 2.5. Chất làm ngọt
+## Chất làm ngọt
 
 Phân loại: có 2 loại chất làm ngọt.
 
@@ -846,17 +846,17 @@ Vị và độ ngọt của sucrose được dùng làm chuẩn cho các chất 
 
 Nguồn gốc: có thể từ tự nhiên từ mía đường, củ cải đường, hoặc từ công nghiệp.
 
-## 2.5.1. Chất làm ngọt dinh dưỡng
+## Chất làm ngọt dinh dưỡng
 Gồm đường và alcohol đường.
 
-### 2.5.1.1. Đường
+### Đường
 Có ở nhiều sản phẩm thực phẩm. Gồm: monosaccharide (glucose, fructose, galactose) và disaccharide (sucrose, lactose, maltose).
 
 Xi rô bắp giàu fructose: chứa khoảng 55% fructose, được dùng rất phổ biến trong công nghiệp thực phẩm. Ngọt tương đương sucrose, rẻ hơn sucrose nhiều, không tạo tinh thể, tính đông lạnh tốt hơn.
 
 Các loại đường khác: đường nâu, đường turbinado (đường thô), mật ong, xi rô maple.
 
-### 2.5.1.2. Alcohol đường
+### Alcohol đường
 Ít được sử dụng. Hai loại thường dùng: sorbitol, xylitol.
 
 Có rất ít năng lượng, có thể dùng ở bệnh nhân đái tháo đường, kiểm soát cân nặng. Năng lượng khoảng 2,6 kcal/g; tính vào tổng năng lượng sản phẩm.
@@ -867,7 +867,7 @@ Quy định các sản phẩm có khả năng ăn vào 50 g cần ghi nhãn "S�
 
 Không bị vi khuẩn miệng chuyển hóa thành acid nên không gây sâu răng.
 
-## 2.5.2. Chất làm ngọt thay thế
+## Chất làm ngọt thay thế
 Còn gọi chất làm ngọt nhân tạo. Bao gồm: saccharin, cyclamate, aspartame, sucralose, neotame, và acesulfame-K (**Bảng 2.2**).
 
 Cyclamate bị cấm dùng ở Hoa Kỳ vào 1970 (mặc dù chưa có bằng chứng kết luận gây vấn đề sức khoẻ khi dùng phù hợp); được dùng ở Canada là chất làm ngọt trong thuốc và bàn ăn.
@@ -890,9 +890,9 @@ Tính an toàn được quy định bởi mức thu nhập chấp nhận đượ
 | Sucralose | 600 | 0 | 5 mg/kg | Tất cả các loại thực phẩm, bền ở nhiệt độ cao |
 | Stevia | 200-300 | 0 | 12 mg/kg | Nhiều mục đích, an toàn trong đái tháo đường |
 
-## 2.6. Nhu cầu carbohydrate
+## Nhu cầu carbohydrate
 
-### 2.6.1. Nhu cầu chung
+### Nhu cầu chung
 
 Còn khác nhau trong tài liệu khoa học và báo chí.
 
@@ -902,7 +902,7 @@ Theo Food and Nutrition Board (Hoa Kỳ) nhu cầu carbohydrate là 45-65% tổn
 
 Nên lấy từ trái cây, rau, ngũ cốc và bánh mì nguyên hạt, đậu hơn là hạt đã tinh chế, khoai tây, đường.
 
-## 2.6.2. Nhu cầu chất xơ
+## Nhu cầu chất xơ
 
 AI là 25 g ở nữ; 38 g ở nam. 50 tuổi: 21 g và 30 g. Nhu cầu này dựa trên khả năng giảm nguy cơ bệnh tim mạch (và đái tháo đường).
 
@@ -912,9 +912,9 @@ Bắc Mỹ: trung bình 13 g ở nữ, 17 g ở nam, chế độ ăn nguyên h�
 
 Khuyến cáo: Phối hợp ngũ cốc nguyên hạt, trái cây, rau, đậu để đạt lượng chất xơ.
 
-## 2.7. Các vấn đề sức khoẻ liên quan ăn carbohydrate
+## Các vấn đề sức khoẻ liên quan ăn carbohydrate
 
-### 2.7.1. Chế độ ăn quá nhiều chất xơ
+### Chế độ ăn quá nhiều chất xơ
 
 Thí dụ: đến 60g/ngày.
 
@@ -924,9 +924,9 @@ Biến chứng: (1) nặng gây tắc nghẽn ruột, có thể cần phẫu thu
 
 Ở trẻ em, ăn quá nhiều chất xơ gây giảm tổng năng lượng nhập do nhanh chóng làm đầy dạ dày trước khi ăn đủ đáp ứng nhu cầu năng lượng.
 
-### 2.7.2. Vấn đề với chế độ ăn đường cao
+### Vấn đề với chế độ ăn đường cao
 
-#### 2.7.2.1. Năng lượng rỗng
+#### Năng lượng rỗng
 
 Ăn quá nhiều đường khiến không còn chỗ cho các thức ăn đậm đặc về dinh dưỡng (trái cây, rau), khiến chất lượng bữa ăn giảm.
 
@@ -941,7 +941,7 @@ Một số vấn đề:
 Theo Food and Nutrition Board, đường thêm vào (trong lúc chế biến) quy định tối đa chỉ 25% tổng năng lượng. Theo WHO, lượng đường thêm vào tối đa 10% tổng năng lượng. Các nước Bắc Mỹ quy định trung bình 82 g đường thêm vào (16% năng lượng).
 - Lưu ý 10% năng lượng $\approx 50\text{ g}$ (12 mcf) đường (dựa trên chế độ 2000 kcal).
 
-## 2.7.2.2. Sâu răng
+## Sâu răng
 Đường, tinh bột được lên men trong miệng gây tăng nguy cơ sâu răng.
 Nguyên nhân:
 - Vi khuẩn miệng chuyển hóa đường, carbohydrate khác tạo môi trường acid dẫn đến tổn thương men răng, các cấu trúc bên dưới.
@@ -960,13 +960,13 @@ Phòng ngừa:
 - Phô mai, đậu phộng, chewing gum không đường (gây giảm acid ở răng)
 - Súc miệng sau bữa ăn, snack.
 
-# 3. LIPID (CHẤT BÉO)
+# LIPID (CHẤT BÉO)
 Lipid là nhóm đa dạng các chất, có đặc điểm chung là không tan trong nước.
 
-## 3.1. Phân loại
+## Phân loại
 Bao gồm acid béo, triglyceride, phospholipid, và sterol.
 
-### 3.1.1. Acid béo
+### Acid béo
 Là mạch dài carbon gắn hydro, một đầu (đầu alpha) là gốc acid, đầu còn lại (đầu omega) là gốc methyl.
 
 Chất béo trong thức ăn thường gồm loại acid béo khác nhau (trong triglyceride), tạo mùi và vị đặc trưng.
@@ -999,13 +999,13 @@ Ngoài ra, acid alpha-linolenic, acid linoleic cũng là các acid béo cần th
 
 **Hình 2.4. Đồng phân cis và trans của acid béo**
 
-### 3.1.2. Triglyceride
+### Triglyceride
 
 Chất béo trong thực phẩm hầu hết ở dạng triglyceride. Chất béo trong cấu trúc cơ thể cũng phần lớn là triglyceride. Phần lớn acid béo nằm trong protein (một số gắn protein trong dòng máu).
 
 Tiêu hóa tại ruột non: Hai acid béo bìa mạch glycerol tách ra tạo thành hỗn hợp acid béo và monoglyceride. Sau đó chúng được hấp thu vào tế bào niêm mạc ruột, rồi tái tạo triglyceride.
 
-### 3.1.3. Phospholipid và sterol
+### Phospholipid và sterol
 
 #### Phospholipid
 
@@ -1027,13 +1027,13 @@ Cơ thể tạo được tất cả cholesterol cần.
 
 **Hình 2.5.** Công thức cấu tạo của triglyceride, phospholipid (lecithin) và cholesterol
 
-## 3.2. Chất béo trong thực phẩm
+## Chất béo trong thực phẩm
 
-### 3.2.1. Chất béo đậm đặc năng lượng
+### Chất béo đậm đặc năng lượng
 
 Nguồn gốc: dầu ăn, dầu salad, chất phết (bơ, margarine, mayonnaise), với 100% năng lượng là chất béo.
 
-### 3.2.2. Thực phẩm nguyên giàu béo
+### Thực phẩm nguyên giàu béo
 
 Có tỷ lệ năng lượng từ chất béo:
 - 80%: nut, bologna, quả bơ, thịt lợn muối xông khói,
@@ -1044,7 +1044,7 @@ Có tỷ lệ năng lượng từ chất béo:
 - 15%: bánh mì,
 - Gần như 0%: bỏng ngô, đường, sữa tách béo.
 
-### 3.2.3. Chất béo ẩn
+### Chất béo ẩn
 
 Nguồn gốc: sữa nguyên, bánh ngọt, bánh quy, bánh quy giòn, phô mai, xúc xích, khoai tây chiên, kem.
 
@@ -1054,13 +1054,13 @@ Cần đọc thông tin dinh dưỡng để tìm chất béo ẩn. Chất béo b
 - Trứng, lòng đỏ trứng,
 - Dầu thực vật hoặc shortening được hydro hóa một phần.
 
-### 3.2.4. Thực phẩm giảm béo
+### Thực phẩm giảm béo
 
 Cần sử dụng thực phẩm giảm béo một cách khéo léo.
 
 Lượng chất béo từ 0% đến 75% so với lượng ban đầu; tuy nhiên tổng năng lượng có thể không giảm đáng kể so với dạng thông thường do thêm các chất khác (như đường) để bảo đảm hương vị, kết cấu. Do đó, cần đọc nhãn thành phần dinh dưỡng.
 
-## 3.3. Chất béo tạo cảm giác no, hương vị, kết cấu
+## Chất béo tạo cảm giác no, hương vị, kết cấu
 
 Chất béo thường được xem tạo cảm giác no nhiều nhất trong số các đại chất dinh dưỡng. Tuy nhiên, nghiên cứu cho thấy protein và carbohydrate cho cảm giác no nhiều nhất (gram theo gram). Bữa ăn giàu béo cũng tạo cảm giác no, chủ yếu do lượng calorie.
 
@@ -1102,9 +1102,9 @@ Hướng dẫn dinh dưỡng 2005 cho người Mỹ: 20-35% tổng năng lượn
 AHA (Hội tim Hoa Kỳ): để giảm nguy cơ tim mạch, $\le 7\%$ tổng năng lượng từ acid béo bão hòa, $\le 1\%$ từ trans fat (do tăng LDL); cholesterol $\le 300$ mg/ngày.
 Chế độ ăn của người Mỹ: 33% năng lượng từ chất béo, #13% từ chất béo bão hòa, 180-320 mg cholesterol.
 
-## 4. PROTEIN (CHẤT ĐẠM)
-### 4.1. Phân loại acid amin và protein
-#### 4.1.1. Phân loại acid amin
+## PROTEIN (CHẤT ĐẠM)
+### Phân loại acid amin và protein
+#### Phân loại acid amin
 
 Bảng 2.3. Phân loại acid amin
 
@@ -1128,7 +1128,7 @@ Nhu cầu acid amin cần thiết:
 - Người lớn: 11% tổng protein (chế độ ăn thông thường: 50% protein là acid amin cần thiết).
 - Trẻ nhỏ, mầm non: 40% tổng protein; trẻ lớn hơn: 20%.
 
-#### 4.1.2. Phân loại protein
+#### Phân loại protein
 Protein chất lượng cao (đầy đủ): chứa đủ lượng 9 acid amin cần thiết; nguồn: protein động vật (trừ gelatin).
 
 Protein chất lượng thấp (không đầy đủ): thiếu hoặc có lượng thấp một hoặc nhiều acid amin cần thiết, như các protein thực vật (trừ đậu nành).
@@ -1175,7 +1175,7 @@ Cân bằng dương (protein nhập > protein tiêu thụ): cơ thể đang tăn
 
 Cân bằng âm (protein nhập < protein tiêu thụ): bệnh cấp tính khiến giảm thèm ăn.
 
-## 4.6. Nhu cầu protein
+## Nhu cầu protein
 
 RDA để duy trì cân bằng protein ở người lớn: 0,8 g/kg cân nặng lành mạnh. Nhu cầu đạm của cơ thể tăng ở giai đoạn tăng trưởng (mang thai, trẻ nhỏ). Phần dự trữ mỡ thừa không góp phần đáng kể vào việc thay đổi nhu cầu protein.
 
@@ -1185,7 +1185,7 @@ Cơ thể không dự trữ protein dư thừa. Khi acid amin dư thừa gây gi
 
 Stress tinh thần, lao động chân tay, hoạt động thể thao giải trí: không cần tăng RDA protein. Vận động viên tập luyện nặng: có thể > RDA, tuy nhiên điều này còn tranh cãi. Food and Nutrition Board không ủng hộ. Một số chuyên gia cho phép tăng đến $1,7\text{ g/kg}$.
 
-## 4.7. Hệ quả của ăn nhiều protein
+## Hệ quả của ăn nhiều protein
 
 Protein thường từ nguồn động vật. Chế độ ăn giàu sản phẩm động vật dẫn đến: (1) giảm các chất có nguồn gốc thực vật: chất xơ, vitamin (folate...), khoáng chất (magiê...), hóa chất thực vật, và (2) giàu chất béo bão hòa, cholesterol. Điều này dẫn đến thất bại với các khuyến cáo về giảm nguy cơ bệnh tim mạch.
 
@@ -1342,7 +1342,7 @@ Ngoài việc điều trị bệnh do thiếu, một số dùng liều cao (mega
 
 Vitamin tổng hợp và vitamin tự nhiên (phân lập từ thực phẩm) là cùng chất, tương đương nhau về hiệu quả. Ngoại lệ là vitamin E ở dạng tự nhiên mạnh hơn nhiều so với dạng tổng hợp, acid folic tổng hợp mạnh gấp 1,7 lần so với dạng tự nhiên.
 
-## 2.2. Dự trữ vitamin
+## Dự trữ vitamin
 
 Các vitamin tan trong mỡ (trừ vitamin K) không được bài tiết nhanh khỏi cơ thể.
 
@@ -1352,7 +1352,7 @@ Do dự trữ hạn chế, các vitamin cần được cung cấp trong bữa ă
 
 Thiếu thoáng qua tạm thời ngay cả các vitamin tan trong nước cũng không gây hại. Triệu chứng thiếu xuất hiện sau 10 ngày không thu nhập thiamin, sau 20-40 ngày không thu nhập vitamin C.
 
-## 2.3. Độc tính của vitamin
+## Độc tính của vitamin
 
 Vitamin tan trong mỡ không được bài tiết nhanh nên có thể tích luỹ, gây độc. Về lý thuyết, ăn vào quá nhiều vitamin nào đều có thể gây ngộ độc.
 
@@ -1361,7 +1361,7 @@ Vitamin tan trong mỡ không được bài tiết nhanh nên có thể tích lu
 
 Các viên bổ sung “One-A-Day” thường chứa < 2 lần nhu cầu hàng ngày (Daily Value), nên gần như không gây độc ở nam và phụ nữ không mang thai.
 
-## 2.4. Bảo quản vitamin trong thực phẩm
+## Bảo quản vitamin trong thực phẩm
 
 Có thể mất một lượng đáng kể vitamin từ lúc thu hoạch trái cây, rau đến lúc ăn. Vitamin tan trong nước—cụ thể thiamin, vitamin C và folate—có thể bị phá huỷ do lưu trữ không đúng, nấu quá kỹ. Ăn càng sớm sau thu hoạch, nguy cơ mất càng ít.
 
@@ -1369,7 +1369,7 @@ Các yếu tố gây phá huỷ vitamin: nhiệt, ánh sáng, tiếp xúc không
 
 **Giữ đông** là cách bảo quản tốt nhất nếu không ăn trong vài ngày.
 
-## 2.5. Vitamin tan trong mỡ
+## Vitamin tan trong mỡ
 
 Gồm các vitamin A, D, E và K.
 
@@ -1383,7 +1383,7 @@ Hay gặp thiếu vitamin K do dự trữ ít hơn các vitamin tan trong mỡ k
 
 Điều trị rối loạn hấp thu mỡ: cần bổ sung vitamin tan trong chất béo. Sử dụng dầu khoáng (mineral oil, tác dụng nhuận trường) trong bữa ăn dẫn đến không được hấp thu ở ruột, gây mất vitamin tan trong mỡ (thải theo dầu khoáng trong phân).
 
-### 2.5.1. Vitamin A
+### Vitamin A
 
 Gồm preformed vitamin A và provitamin A (tiền vitamin A).
 
@@ -1407,7 +1407,7 @@ Triệu chứng ngộ độc: dị tật bào thai, rụng lông tóc, thay đ�
 
 Ngưỡng trên (UL): là 3000 $\mu\text{g}$ dạng preformed vitamin A (10.000 IU), dựa trên nguy cơ dị tật lúc sinh và ngộ độc gan.
 
-### 2.5.2. Vitamin D
+### Vitamin D
 
 Chức năng chính:
 
@@ -1420,7 +1420,7 @@ Triệu chứng thiếu: còi xương, nhuyễn xương ở người lớn.
 Triệu chứng ngộ độc: chậm tăng trưởng, tổn thương thận, lắng đọng calci ở mô mềm.
 Ngưỡng trên (UL): là 50 µg (2000 IU) dựa trên nguy cơ tăng calci máu.
 
-## 2.5.3. Vitamin E
+## Vitamin E
 Chức năng chính: chống oxi hóa ngăn ngừa thoái hóa vitamin A và acid béo không bão hòa.
 RDA hoặc lượng ăn vào đủ: 15 mg $\alpha$-tocopherol, 22 IU dạng tự nhiên, 33 IU dạng tổng hợp.
 Nguồn thức ăn: dầu thực vật, sản phẩm làm từ dầu thực vật, một số rau xanh, một số trái cây, quả khô (nut), hạt khô (seed), ngũ cốc ăn sáng có bổ sung.
@@ -1428,7 +1428,7 @@ Triệu chứng thiếu: tán huyết, thoái hóa dây thần kinh.
 Triệu chứng ngộ độc: yếu cơ, nhức đầu, buồn nôn, ức chế chuyển hóa vitamin K.
 Ngưỡng trên (UL): là 1000 mg (1100 IU dạng tổng hợp, 1500 IU dạng tự nhiên) dựa trên nguy cơ xuất huyết.
 
-## 2.5.4. Vitamin K
+## Vitamin K
 Chức năng chính:
 - Hoạt hóa các yếu tố đông máu
 - Hoạt hóa các protein liên quan chuyển hóa xương.
@@ -1437,7 +1437,7 @@ Nguồn thức ăn: rau lá xanh, gan, một số dầu thực vật.
 Triệu chứng thiếu: xuất huyết, gãy xương.
 Triệu chứng ngộ độc: chưa xác định ngưỡng trên.
 
-## 2.6. Vitamin tan trong nước
+## Vitamin tan trong nước
 Do tan trong nước nên phần lớn bị mất qua quá trình chế biến, chuẩn bị thức ăn. Hạn chế mất: xào nhanh, chưng hấp, microwave.
 Được đào thải dễ dàng qua nước tiểu, phân, được dự trữ rất ít.
 Bao gồm:
@@ -1446,28 +1446,28 @@ Bao gồm:
 - Choline là chất dinh dưỡng có liên quan, hiện chưa được xếp là vitamin.
 - Vitamin C.
 
-## 2.6.1. Thiamin (vitamin B1)
+## Thiamin (vitamin B1)
 - **Chức năng chính:** coenzyme trong chuyển hóa carbohydrate, chức năng về dây thần kinh.
 - **RDA hoặc lượng ăn vào đủ:** 1,1-1,2 mg.
 - **Nguồn thức ăn:** hạt hướng dương, thịt heo, ngũ cốc nguyên hạt hoặc có bổ sung, đậu (đậu đũa và hạt đậu, bean và pea).
 - **Triệu chứng thiếu:** bệnh tê phù (beriberi) với dị cảm thần kinh, phối hợp vận động kém, phù, rối loạn tim, yếu cơ.
 - **Triệu chứng ngộ độc:** không.
 
-## 2.6.2. Riboflavin (vitamin B2)
+## Riboflavin (vitamin B2)
 - **Chức năng chính:** coenzyme trong chuyển hóa carbohydrate.
 - **RDA hoặc lượng ăn vào đủ:** 1,1-1,3 mg.
 - **Nguồn thức ăn:** sữa, nấm, cải bó xôi, gan, ngũ cốc có bổ sung.
 - **Triệu chứng thiếu:** viêm miệng, lưỡi, nứt khoé miệng, rối loạn về mắt.
 - **Triệu chứng ngộ độc:** không.
 
-## 2.6.3. Niacin (vitamin B3, vitamin PP)
+## Niacin (vitamin B3, vitamin PP)
 - **Chức năng chính:** coenzyme trong chuyển hóa carbohydrate, tổng hợp chất béo, thoái hóa chất béo.
 - **RDA hoặc lượng ăn vào đủ:** 14-16 mg (tương đương niacin).
 - **Nguồn thức ăn:** nấm, vỏ cám, cá ngừ, cá hồi, thịt gà, thịt bò, gan, đậu phộng, ngũ cốc có bổ sung.
 - **Triệu chứng thiếu:** Bệnh pellagra với: tiêu chảy, viêm da, sa sút trí tuệ, tử vong (4D: Diarrhea, Dermatitis, Dementia, Death).
 - **Triệu chứng ngộ độc:** Ngưỡng trên (UL) là 35 mg từ nguồn bổ sung, dựa trên triệu chứng đỏ bừng da.
 
-## 2.6.4. Acid pantothenic (vitamin B5)
+## Acid pantothenic (vitamin B5)
 - **Chức năng chính:** coenzyme trong chuyển hóa năng lượng, tổng hợp chất béo, thoái hóa chất béo.
 
 RDA hoặc lượng ăn vào đủ: 5 mg.
@@ -1475,21 +1475,21 @@ Nguồn thức ăn: nấm, gan, bông cải xanh, trứng.
 Triệu chứng thiếu: không có triệu chứng hoặc bệnh thiếu tự nhiên.
 Triệu chứng ngộ độc: không.
 
-## 2.6.5. Biotin (vitamin B7)
+## Biotin (vitamin B7)
 Chức năng chính: coenzyme trong sản xuất glucose, trong tổng hợp chất béo.
 RDA hoặc lượng ăn vào đủ: 30 µg.
 Nguồn thức ăn: phô mai, lòng đỏ trứng, cải súp lơ, bơ đậu phộng, gan.
 Triệu chứng thiếu: viêm da, đau lưỡi, thiếu máu, trầm cảm.
 Triệu chứng ngộ độc: không rõ.
 
-## 2.6.6. Pyridoxin (vitamin B6)
+## Pyridoxin (vitamin B6)
 Chức năng chính: coenzyme trong chuyển hóa protein, tổng hợp chất dẫn truyền thần kinh, tổng hợp hemoglobin.
 RDA hoặc lượng ăn vào đủ: 1,3-1,7 mg.
 Nguồn thức ăn: thực phẩm protein động vật, cải bó xôi, bông cải xanh, chuối, cá hồi, hạt hướng dương.
 Triệu chứng thiếu: nhức đầu, thiếu máu, co giật, buồn nôn, nôn, bong da, đau lưỡi.
 Triệu chứng ngộ độc: ngưỡng trên (UL) là 100 mg dựa trên tổn thương thần kinh.
 
-## 2.6.7. Acid folic (vitamin B9)
+## Acid folic (vitamin B9)
 Chức năng chính: coenzyme trong tổng hợp AND, và nhiều chức năng khác.
 RDA hoặc lượng ăn vào đủ: 400 µg.
 Nguồn thức ăn: rau lá xanh, cam, thịt nội tạng, hạt mầm, hạt hướng dương.
@@ -1497,7 +1497,7 @@ Triệu chứng thiếu: thiếu máu đại bào, viêm lưỡi, tiêu chảy, 
 Triệu chứng ngộ độc: gần như không có khả năng xảy ra.
 Ngưỡng trên (UL) ở người lớn là 1000 µg đối với acid folic tổng hợp (ngoại trừ folate thực phẩm), dựa trên che lấp triệu chứng thiếu vitamin B12.
 
-## 2.6.8. Cobalamin (vitamin B12)
+## Cobalamin (vitamin B12)
 Chức năng chính: coenzyme trong chuyển hóa folate, chức năng thần kinh, và nhiều chức năng khác.
 
 RDA hoặc lượng ăn vào đủ: 2,4 µg. Người cao tuổi, người ăn chay nên dùng thực phẩm có bổ sung hoặc viên bổ sung.
@@ -1508,7 +1508,7 @@ Triệu chứng thiếu: thiếu máu đại bào, chức năng dây thần kinh
 
 Triệu chứng ngộ độc: không.
 
-## 2.6.9. Acid ascorbic (vitamin C)
+## Acid ascorbic (vitamin C)
 
 Chức năng chính: tổng hợp mô liên kết, hormone, chất dẫn truyền thần kinh, hoạt tính chống oxy hóa.
 
@@ -1520,9 +1520,9 @@ Triệu chứng thiếu: bệnh hoại huyết (scurvy) với chậm lành vết
 
 Triệu chứng ngộ độc: ngưỡng trên (UL) là 2 g, dựa trên xuất hiện tiêu chảy.
 
-# 3. CHẤT KHOÁNG
+# CHẤT KHOÁNG
 
-## 3.1. Đại cương về chất khoáng
+## Đại cương về chất khoáng
 
 Vai trò chuyển hóa và lượng chất khoáng trong cơ thể khác nhau đáng kể. Một số chất khoáng có vai trò xúc tác hoặc đồng yếu tố (cofactor) giúp các protein như enzyme thực hiện chức năng.
 
@@ -1543,7 +1543,7 @@ Phân loại dựa theo nhu cầu hằng ngày:
 
 **Hình 3.1.** Lượng chất khoáng bên trong cơ thể
 
-## 3.2. Tính sinh khả dụng
+## Tính sinh khả dụng
 Là mức độ một chất dinh dưỡng được hấp thu từ nguồn thức ăn và có sẵn cho cơ thể. Phụ thuộc nhiều yếu tố.
 
 Lượng chất khoáng ghi trong bảng thành phần thực phẩm chỉ là khởi điểm để ước tính. Ví dụ như rau bina: giàu calci nhưng chỉ 5% được hấp thu do có nồng độ cao acid oxalic dẫn đến gắn nhiều calci. Chỉ 25% calci trong thực phẩm được hấp thu ở người lớn.
@@ -1552,7 +1552,7 @@ Lượng chất khoáng ghi trong bảng thành phần thực phẩm chỉ là k
 
 Người ăn chay cần lưu ý đến lượng chất khoáng ít trong một số thực phẩm thực vật.
 
-## 3.3. Ngộ độc chất khoáng
+## Ngộ độc chất khoáng
 **Nguồn thức ăn:** hầu như không xảy ra ngộ độc.
 
 Dùng thuốc quá nhiều chất khoáng, đặc biệt chất khoáng vi lượng như sắt, đồng dễ gây ngộ độc. Một số chất khoáng vi lượng có khoảng cách hẹp giữa đủ và quá nhiều. Sử dụng chất khoáng trong các viên bổ sung gây tăng nguy cơ ngộ độc. Do đó bổ sung chất khoáng vượt quá nhu cầu (trên 100% DV) cần được thực hiện dưới sự giám sát của thầy thuốc.
@@ -1561,7 +1561,7 @@ Dùng thuốc quá nhiều chất khoáng, đặc biệt chất khoáng vi lư�
 
 3.4. Đặc điểm của một số chất khoáng
 
-### 3.4.1. Natri
+### Natri
 - Chức năng chính: ion dương chính ở dịch ngoại bào, hỗ trợ dẫn truyền tín hiệu thần kinh, cân bằng nước.
 - RDA hoặc lượng ăn vào đủ: 19-50 tuổi: 1500 mg; 51-70 tuổi: 1300 mg; >70 tuổi: 1200 mg.
 - Nguồn thức ăn: muối ăn, thực phẩm chế biến sẵn, gia vị, nước sốt, nước chấm, súp.
@@ -1569,14 +1569,14 @@ Dùng thuốc quá nhiều chất khoáng, đặc biệt chất khoáng vi lư�
 - Triệu chứng ngộ độc: góp phần gây tăng huyết áp ở người mẫn cảm, tăng mất calci trong nước tiểu.
 - Ngưỡng trên (UL) là 2300 mg.
 
-### 3.4.2. Kali
+### Kali
 - Chức năng chính: ion dương chính dịch nội bào, hỗ trợ dẫn truyền xung động thần kinh, cân bằng nước.
 - RDA hoặc lượng ăn vào đủ: 4700 mg.
 - Nguồn thức ăn: rau bina, bí ngô, chuối, nước cam, sữa, thịt, legume, ngũ cốc nguyên hạt.
 - Triệu chứng thiếu: rối loạn nhịp tim, giảm khẩu vị, vọp bẻ cơ.
 - Triệu chứng ngộ độc: chậm nhịp tim, như gặp ở bệnh nhân suy thận.
 
-### 3.4.3. Chloride
+### Chloride
 - Chức năng chính: ion âm chính ở dịch ngoại bào, tham gia tạo acid ở dạ dày, hỗ trợ dẫn truyền xung động thần kinh, cân bằng nước.
 - RDA hoặc lượng ăn vào đủ: 2300 mg.
 - Nguồn thức ăn: muối ăn, một số rau, thực phẩm chế biến sẵn.
@@ -1584,7 +1584,7 @@ Dùng thuốc quá nhiều chất khoáng, đặc biệt chất khoáng vi lư�
 - Triệu chứng ngộ độc: liên quan với tăng huyết áp ở người mẫn cảm khi phối hợp với natri.
 - Ngưỡng trên (UL) là 3600 mg.
 
-### 3.4.4. Calci
+### Calci
 - Chức năng chính: cấu trúc xương và răng, đông máu, hỗ trợ dẫn truyền xung động thần kinh, co cơ, các chức năng tế bào khác.
 - RDA hoặc lượng ăn vào đủ: 9-18 tuổi: 1300 mg, >18 tuổi: 1000-1200 mg.
 
@@ -1593,7 +1593,7 @@ Triệu chứng thiếu: tăng nguy cơ loãng xương.
 Triệu chứng ngộ độc: có thể gây sỏi thận và các vấn đề khác ở người mẫn cảm.
 Ngưỡng trên (UL) là 2500 mg.
 
-## 3.4.5. Phospho
+## Phospho
 Chức năng chính: ion chính của dịch nội bào, sức mạnh xương và răng, có trong các hợp chất chuyển hóa khác nhau, cân bằng acid/base.
 RDA hoặc lượng ăn vào đủ: 9-18 tuổi: 1250 mg, >18 tuổi: 700 mg.
 Nguồn thức ăn: sản phẩm từ sữa, thức ăn chế biến sẵn, cá, nước ngọt, các loại bánh nướng, thịt.
@@ -1601,7 +1601,7 @@ Triệu chứng thiếu: duy trì xương kém.
 Triệu chứng ngộ độc: tổn thương xương ở người suy thận, khoáng hóa xương kém nếu nồng độ calci thấp.
 Ngưỡng trên (UL) là 3-4 g.
 
-## 3.4.6. Magiê
+## Magiê
 Chức năng chính: tạo xương, hỗ trợ chức năng enzyme, hỗ trợ chức năng dây thần kinh và tim mạch.
 RDA hoặc lượng ăn vào đủ: nam: 400-420 mg, nữ: 310-320 mg.
 Nguồn thức ăn: vỏ cám lúa mì, rau xanh, quả khô (nut), chocolate, legume.
@@ -1609,14 +1609,14 @@ Triệu chứng thiếu: yếu, đau cơ, chức năng tim kém.
 Triệu chứng ngộ độc: tiêu chảy và yếu ở người suy thận.
 Ngưỡng trên (UL) là 350 mg, chỉ đối với nguồn không thực phẩm (viên bổ sung).
 
-## 3.4.7. Lưu huỳnh
+## Lưu huỳnh
 Chức năng chính: một phần của vitamin và acid amin.
 RDA hoặc lượng ăn vào đủ: không.
 Nguồn thức ăn: thực phẩm protein.
 Triệu chứng thiếu: chưa thấy.
 Triệu chứng ngộ độc: không có khả năng.
 
-## 3.4.8. Sắt
+## Sắt
 Chức năng chính: thành phần của hemoglobin và các hợp chất quan trọng khác, chức năng miễn dịch, phát triển nhận thức.
 RDA hoặc lượng ăn vào đủ: nam: 8 mg, phụ nữ tiền mãn kinh: 18 mg.
 
@@ -1628,7 +1628,7 @@ Triệu chứng ngộ độc: tổn thương gan và tim (trường hợp quá m
 
 Ngưỡng trên (UL) là 45 mg.
 
-## 3.4.9. Kẽm
+## Kẽm
 
 Chức năng chính: cần cho gần 200 enzyme, tăng trưởng, miễn dịch, chuyển hóa rượu, phát triển giới tính, sinh sản, chống oxy hóa.
 
@@ -1642,7 +1642,7 @@ Triệu chứng ngộ độc: giảm hấp thu đồng, tiêu chảy, vọp bẻ
 
 Ngưỡng trên (UL) là 40 mg.
 
-## 3.4.10. Selen
+## Selen
 
 Chức năng chính: một phần của hệ thống chống oxy hóa.
 
@@ -1656,7 +1656,7 @@ Triệu chứng ngộ độc: buồn nôn, nôn, rụng lông tóc, yếu, bện
 
 Ngưỡng trên (UL) là 400 µg.
 
-## 3.4.11. Iode
+## Iode
 
 Chức năng chính: thành phần của hormone giáp.
 
@@ -1670,7 +1670,7 @@ Triệu chứng ngộ độc: ức chế chức năng tuyến giáp.
 
 Ngưỡng trên (UL) là 1,1 mg.
 
-### 3.4.12. Đồng
+### Đồng
 - Chức năng chính: hỗ trợ chuyển hóa sắt, làm việc với nhiều enzyme chống oxy hóa, tham gia với các enzyme chuyển hóa protein và tổng hợp hormone.
 - RDA hoặc lượng ăn vào đủ: 900 µg.
 - Nguồn thức ăn: gan, cocoa, đậu (bean), quả khô (nut), ngũ cốc nguyên hạt.
@@ -1678,7 +1678,7 @@ Ngưỡng trên (UL) là 1,1 mg.
 - Triệu chứng ngộ độc: nôn, rối loạn hệ thần kinh.
 - Ngưỡng trên (UL) là 8-10 mg.
 
-### 3.4.13. Fluor
+### Fluor
 - Chức năng chính: tăng sức đề kháng của men răng đối với sâu răng.
 - RDA hoặc lượng ăn vào đủ: nam: 3,8 mg, nữ: 3,1 mg.
 - Nguồn thức ăn: nước fluor hóa, kem đánh răng, trà, rong biển.
@@ -1686,14 +1686,14 @@ Ngưỡng trên (UL) là 1,1 mg.
 - Triệu chứng ngộ độc: khó chịu ở dạ dày, vết ố răng trong quá trình phát triển, đau xương.
 - Ngưỡng trên (UL) là 10 mg đối với người lớn.
 
-### 3.4.14. Chrome
+### Chrome
 - Chức năng chính: tăng cường tác động của insulin.
 - RDA hoặc lượng ăn vào đủ: 25-35 µg.
 - Nguồn thức ăn: lòng đỏ trứng, ngũ cốc nguyên hạt, thịt heo, quả khô (nut), nấm, bia.
 - Triệu chứng thiếu: tăng glucose máu sau ăn.
 - Triệu chứng ngộ độc: gây bởi ô nhiễm công nghiệp, không do dư thừa trong chế độ ăn; do đó không thiết lập ngưỡng trên (UL).
 
-### 3.4.15. Mangan
+### Mangan
 - Chức năng chính: cofactor cho một số enzyme như trong chuyển hóa carbohydrate, làm việc với một số enzyme chống oxy hóa.
 - RDA hoặc lượng ăn vào đủ: 1,8-2,3 mg.
 - Nguồn thức ăn: quả khô (nut), yến mạch, đậu (bean), trà.
@@ -1708,7 +1708,7 @@ Ngưỡng trên (UL) là 1,1 mg.
 - Triệu chứng thiếu: không gặp ở người khoẻ mạnh.
 - Triệu chứng ngộ độc: chậm tăng trưởng ở động vật thí nghiệm.
 
-## 3. TÓM TẮT CHUNG
+## TÓM TẮT CHUNG
 
 Vitamin và chất khoáng là các chất dinh dưỡng cần cho cơ thể với lượng rất nhỏ, tuy nhiên, chúng lại có tác động quan trọng đến sức khoẻ và thiếu bất kỳ vi chất dinh dưỡng nào cũng có thể gây các bệnh nghiêm trọng, thậm chí ảnh hưởng đến sự sống. Các vi chất dinh dưỡng thực hiện hàng loạt chức năng trong cơ thể, như tham gia trong enzyme, hormone và các chất khác cần cho sự phát triển và tăng trưởng.
 
@@ -1823,15 +1823,15 @@ PGS.TS.BS. Lâm Vĩnh Niên
 2. Phân tích được các yếu tố gây tiêu hao năng lượng.
 3. Trình bày được các phương pháp xác định nhu cầu năng lượng.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 Cân bằng năng lượng phản ánh trạng thái năng lượng nhập (ở dạng thức ăn, thức uống) tương ứng với năng lượng tiêu hao (chủ yếu qua chuyển hóa cơ bản và hoạt động thể lực).
 
 [Hình: Protein, Carbohydrate, Fat, Alcohol, Intake, Basal metabolism, Thermic effect of food (TEF), Physical activity, Thermogenesis, Output]
 **Hình 4.1.** Các yếu tố tham gia cân bằng năng lượng
 
-## 2. CÁC YẾU TỐ GÂY TIÊU HAO NĂNG LƯỢNG
+## CÁC YẾU TỐ GÂY TIÊU HAO NĂNG LƯỢNG
 
-### 2.1. Chuyển hóa cơ bản
+### Chuyển hóa cơ bản
 Tốc độ chuyển hóa cơ bản (basal metabolic rate, BMR) là lượng calorie tối thiểu được tiêu thụ ở trạng thái đói (trong $\ge$ 12 giờ) để giữ cơ thể nghỉ ngơi, thức trong môi trường ấm áp, yên tĩnh. Trung bình chuyển hóa cơ bản ở nam khoảng 1 kcal/kg/giờ; ở nữ khoảng 0,9 kcal/kg/giờ.
 
 Tốc độ chuyển hóa lúc nghỉ (resting metabolic rate, RMR hay resting energy expenditure, REE) là lượng calorie cơ thể sử dụng khi không ăn trong 4 giờ và đang nghỉ ngơi (15-30 phút), thức trong môi trường ấm áp, yên tĩnh. Tốc độ này cao hơn BMR khoảng 6% do các tiêu chuẩn ít nghiêm ngặt hơn.
@@ -1859,7 +1859,7 @@ Người cao tuổi thường gặp giảm khối nạc, dẫn đến chuyển h
 | Tim | 7% | 100 |
 | Khác | 19% | 265 |
 
-## 2.2. Hoạt động thể lực
+## Hoạt động thể lực
 Làm tăng tiêu hao năng lượng 25-40% trên mức cơ bản.
 Mức độ khác nhau giữa mỗi người:
 - Đi thang bộ > đi thang máy, đi bộ > đi xe đến cửa hàng, đứng trên xe bus > ngồi,
@@ -1891,7 +1891,7 @@ Trẻ nhỏ: 5% cân nặng cơ thể, quan trọng trong điều hòa nhiệt.
 Động vật ngủ đông cũng dùng mỡ nâu để tạo nhiệt trong mùa đông dài.
 Người lớn có rất ít mô mỡ nâu, vai trò chưa rõ.
 
-# 3. XÁC ĐỊNH NHU CẦU NĂNG LƯỢNG
+# XÁC ĐỊNH NHU CẦU NĂNG LƯỢNG
 Gồm có các phương pháp:
 - Đo năng lượng trực tiếp và gián tiếp,
 - Ước tính nhu cầu năng lượng.
@@ -1905,7 +1905,7 @@ Có ý nghĩa do hầu như mọi năng lượng được cơ thể sử dụng 
 
 Ít khi được dùng do tốn kém, phức tạp.
 
-## 3.2. Đo năng lượng gián tiếp
+## Đo năng lượng gián tiếp
 
 Đo lượng oxy một người tiêu thụ thay vì đo lượng nhiệt tạo thành.
 
@@ -1913,7 +1913,7 @@ Có mối liên hệ dự báo giữa việc cơ thể sử dụng năng lượn
 
 Được sử dụng phổ biến vì có thể mang theo xe đẩy đến giường bệnh, mang trên lưng khi chơi tennis, chạy bộ; và có dụng cụ xách tay được.
 
-## 3.3. Ước tính nhu cầu năng lượng
+## Ước tính nhu cầu năng lượng
 
 Food and Nutrition Board công bố một số công thức ước tính nhu cầu năng lượng, gọi là nhu cầu năng lượng ước tính (Estimated Energy Requirements, EER).
 
@@ -2086,7 +2086,7 @@ PGS.TS.BS. Bùi Quang Vinh
 2. Trình bày được nhu cầu dinh dưỡng trong thai kỳ.
 3. Trình bày được nhu cầu dinh dưỡng của mẹ khi cho con bú.
 
-## 1. DINH DƯỠNG LÚC THỤ THAI
+## DINH DƯỠNG LÚC THỤ THAI
 Tình trạng dinh dưỡng vào thời điểm thụ thai rất quan trọng đến sự phát triển của bào thai. Sự phát triển của trứng trong cơ thể mẹ quan trọng trong 14 ngày trước thụ thai, phụ thuộc nhiều yếu tố: mức hormone sinh dục, iodine và hoạt động của tuyến giáp, các ion magne, kẽm gắn hormone vào vị trí cảm thụ, và acid folic cần cho sự phát triển của trứng.
 
 Trong 8 tuần đầu sau thụ thai chưa có nhau thai phục vụ cho dinh dưỡng. Tình trạng dinh dưỡng của mẹ sẽ ảnh hưởng đến khả năng nâng đỡ thai kỳ để có kết cục tốt. Mẹ suy dinh dưỡng có nguy cơ sinh con nhẹ cân.
@@ -2109,11 +2109,11 @@ Phụ nữ không được uống rượu trong khi định có thai hoặc đã
 
 Kho dự trữ dinh dưỡng đầy đủ tối cần để giữ vững cho phôi làm tổ và tạo thành cơ quan trong những tuần đầu tiên thai kỳ vì nhau hoạt động như người giữ cổng dinh dưỡng (nutritional gatekeeper) không hoạt động đầy đủ cho tới tháng thứ 3 của thai kỳ.
 
-## 2. DINH DƯỠNG TRONG KHI MANG THAI
+## DINH DƯỠNG TRONG KHI MANG THAI
 
 Trong thai kỳ có nhiều cơ chế thích ứng để cơ thể mẹ gia tăng hiệu quả cung cấp dinh dưỡng cho cả mẹ và thai.
 
-### 2.1. Nhu cầu năng lượng và tăng cân
+### Nhu cầu năng lượng và tăng cân
 
 Tăng cân có thể thay đổi tùy thuộc BMI trước thai kỳ của mẹ.
 
@@ -2152,7 +2152,7 @@ Nói chung, theo dõi tăng cân tốt hơn đo lường chính xác nhu cầu n
 
 \* Theo website của Viện Dinh Dưỡng VN.
 
-## 2.2. Nhu cầu sắt
+## Nhu cầu sắt
 
 Sự gia tăng thể tích máu cần thêm sắt.
 
@@ -2163,7 +2163,7 @@ Sắt có thể được cung cấp từ:
 - Viên bổ sung sắt.
 - Lượng nhập tiết chế.
 
-## 2.3. Nhu cầu calci và vitamin D
+## Nhu cầu calci và vitamin D
 
 Nhu cầu calci tăng trong quý 3 thai kỳ.
 
@@ -2177,7 +2177,7 @@ Trong thai kỳ ở tuổi vị thành niên, lượng nhập từ những ngu�
 
 Calci cũng quan trọng trong duy trì huyết áp bình thường trong thai kỳ.
 
-## 2.4. Các dưỡng chất khác
+## Các dưỡng chất khác
 
 - **Acid béo không bão hòa chuỗi dài** long-chain PUFA: cần cho phát triển não và võng mạc. Nhu cầu tăng nếu tăng ăn cá có dầu. Một số chất béo được tổng hợp từ acid linoleic $\alpha$, có thể tìm thấy trong dầu (đậu nành, hạt nho, hạt walnut), rau xanh, và thịt từ động vật nuôi cỏ.
 - Nhu cầu **protein** và **vitamin B** (ngoại trừ folic) tăng tỷ lệ với nhu cầu năng lượng.
@@ -2186,7 +2186,7 @@ Calci cũng quan trọng trong duy trì huyết áp bình thường trong thai k
 
 Theo Viện Dinh Dưỡng, ở phụ nữ có thai vào 6 tháng cuối, nhu cầu hàng ngày cần có calci 1000 mg, sắt 30 mg, và tăng cường **vitamin nhóm B, C**.
 
-## 2.5. Những nhóm nguy cơ
+## Những nhóm nguy cơ
 
 | Bảng 5.3. Những dân số có thể có nguy cơ không đủ nhu cầu dưỡng chất trong thai kỳ. | | |
 | :--- | :--- | :--- |
@@ -2197,7 +2197,7 @@ Theo Viện Dinh Dưỡng, ở phụ nữ có thai vào 6 tháng cuối, nhu c�
 | Ăn chay | Nguy cơ lượng nhập dưỡng chất thấp. | Đảm bảo chế độ ăn cân bằng – đa dạng để cung cấp nhiều vi chất. PUFA chuỗi dài, vit B12, sắt, kẽm, calci, vit D có thể là vấn đề. |
 | Lượng nhập thấp | Dự trữ kém lúc bắt đầu thai kỳ, lượng nhập vi chất thấp, tăng cân kém, nguy cơ cao con sinh nhẹ cân. | Lời khuyên về nguồn rẻ các thức ăn giàu dưỡng chất như ngũ cốc sáng được bổ sung, bánh mỳ nguyên hạt, rau trái cây, đậu đỗ hộp, lượng nhỏ thịt và cá hộp. |
 
-## 2.6. Hậu quả của thiếu dinh dưỡng thai kỳ trên con
+## Hậu quả của thiếu dinh dưỡng thai kỳ trên con
 
 ### Cơ chế
 
@@ -2213,7 +2213,7 @@ Các bệnh lý chính là cao huyết áp, tăng đề kháng với insulin gâ
 
 Việc phòng ngừa bằng bổ sung trong thai kỳ có thể kém hiệu quả vì các yếu tố quyết định tăng trưởng đã hình thành từ rất sớm. Do đó khuyên nên chuẩn bị dinh dưỡng trước khi có thai, ăn uống lành mạnh suốt thai kỳ, và theo dõi cân nặng - lối sống đối với trẻ em suy dinh dưỡng.
 
-## 3. DINH DƯỠNG THỜI KỲ CHO BÚ
+## DINH DƯỠNG THỜI KỲ CHO BÚ
 
 ### Quá trình sinh lý
 
@@ -2367,8 +2367,8 @@ PGS.TS.BS. Bùi Quang Vinh
 3. Trình bày nguyên tắc của chế độ ăn uống lành mạnh.
 4. Trình bày các nhóm thức ăn chính và phân biệt được thức ăn xấu hay tốt.
 
-## 1. XÁC ĐỊNH NHU CẦU DINH DƯỠNG
-### 1.1. Nhu cầu dưỡng chất
+## XÁC ĐỊNH NHU CẦU DINH DƯỠNG
+### Nhu cầu dưỡng chất
 Nghiên cứu về nhu cầu dinh dưỡng cung cấp thông tin, dẫn đến việc hình thành các giá trị tham khảo lượng nhập tiết chế (DRI, Dietary Reference Intakes) và các mục tiêu tiết chế dựa trên dưỡng chất (nutrient-based dietary goals) cho những nhóm cộng đồng.
 
 Tuy nhiên, mọi người nói chung không thể ăn thức ăn với ý thức như đang ăn dưỡng chất. Do đó cần hình thành những hướng dẫn tiết chế dựa trên thức ăn (food-based dietary guidelines).
@@ -2377,7 +2377,7 @@ Nhu cầu tiết chế được xác định cho từng dưỡng chất (nutrien
 
 Nhu cầu 1 dưỡng chất được định nghĩa là lượng dưỡng chất đặc hiệu mà một cá thể đòi hỏi để phòng ngừa các dấu hiệu lâm sàng của thiếu dưỡng chất này.
 
-### 1.2. Khó khăn trong xác định nhu cầu
+### Khó khăn trong xác định nhu cầu
 Tuy nhiên có nhiều khó khăn như: (1) mức thiếu nhẹ có thể có hại cho sức khỏe mà chưa có triệu chứng lâm sàng, (2) có dưỡng chất cần số lượng lớn hơn mức tối thiểu mới có lợi cho cơ thể, và (3) một số dưỡng chất không có tình trạng thiếu hụt rõ ràng, như chất béo và carbohydrate (đặc biệt thành phần không tinh bột).
 
 Thông tin về nhu cầu từng dưỡng chất được xác định từ nhiều cách:
@@ -2423,7 +2423,7 @@ UL là lượng nhập dưỡng chất lớn nhất mà không có tác dụng p
 
 **Hình 6.1. Cơ sở của các giá trị tiết chế tham khảo**
 
-## 3. KHUYẾN CÁO VỀ ĐẠI CHẤT
+## KHUYẾN CÁO VỀ ĐẠI CHẤT
 
 Đại chất là những dưỡng chất sinh năng lượng như chất bột, béo, và đạm.
 
@@ -2445,13 +2445,13 @@ Theo Viện Dinh Dưỡng đối với người trưởng thành, khuyến cáo 
 
 Nguồn: Nelson’s textbook of Pediatrics, 21st ed (2020).
 
-## 4. ĐỊNH NGHĨA CHẾ ĐỘ ĂN LÀNH MẠNH
+## ĐỊNH NGHĨA CHẾ ĐỘ ĂN LÀNH MẠNH
 
 Chế độ ăn lành mạnh cần tuân thủ hai yêu cầu chính là ăn đầy đủ và ăn cân bằng.
 
 Ngoài ra, các nguyên tắc khác cũng có ích như chế độ ăn có thể kiểm soát calorie, giàu dưỡng chất, vừa phải, và đa dạng. Cần lưu ý nguyên tắc là các thức ăn đều phải đảm bảo an toàn vệ sinh.
 
-### 4.1. Nguyên tắc ăn đầy đủ
+### Nguyên tắc ăn đầy đủ
 
 Một chế độ ăn uống đầy đủ có các nguyên tắc:
 
@@ -2465,13 +2465,13 @@ Một chế độ ăn uống đầy đủ có các nguyên tắc:
 
 Trong thực tế, rất khó khăn cho hầu hết mọi người đánh giá chế độ ăn của họ nếu không có thông tin về dưỡng chất của các thức ăn. Do đó những hướng dẫn tiết chế dựa trên thức ăn thường được sử dụng hơn.
 
-## 4.2. Nguyên tắc ăn cân bằng
+## Nguyên tắc ăn cân bằng
 
 Chế độ ăn cân bằng là chế độ ăn bao gồm số lượng phù hợp của các nhóm thức ăn trong tương quan với nhau.
 
 Nhóm thức ăn là những thức ăn có thành phần dinh dưỡng tương tự nhau.
 
-## 4.3. Chú ý
+## Chú ý
 
 Giá trị dưỡng chất trong mỗi thức ăn được đo lường bằng mật độ dưỡng chất (nutrient density) trong thức ăn, tính bằng lượng dưỡng chất/lượng calorie của thức ăn. Giá trị càng cao thì thức ăn này càng giàu dưỡng chất.
 
@@ -2489,9 +2489,9 @@ Nếu chế độ ăn không cân bằng, cần thay đổi các thức ăn tiê
 
 Mục tiêu chính là ăn hỗn hợp thức ăn, càng đa dạng càng tốt. Nên thay thế các thức ăn trong cùng nhóm với nhau. Không nên có thức ăn nào bị loại trừ, và không có thức ăn nào là chủ yếu. Một số thức ăn nên dùng nhiều như rau và trái cây; một số khác nên dùng thỉnh thoảng.
 
-# 5. CÁC NHÓM THỨC ĂN
+# CÁC NHÓM THỨC ĂN
 
-## 5.1. Các nhóm thức ăn
+## Các nhóm thức ăn
 Mô hình thức ăn bao gồm những nhóm thức ăn. Mô hình mâm hiện nay được USDA sử dụng. Nói chung có các nhóm thức ăn chính sau đây.
 - Tinh bột: cơm, bánh mỳ, khoai. Cung cấp carbohydrat, chất xơ, vitamin B, calci, sắt.
 - Rau quả: giàu vitamin C, E, acid folic, carotenoid, kali, magne, muối khoáng vi lượng và chất xơ. Năng lượng ít.
@@ -2501,7 +2501,7 @@ Mô hình thức ăn bao gồm những nhóm thức ăn. Mô hình mâm hiện n
 
 Tỷ lệ các nhóm thức ăn theo khuyến cáo của Anh Quốc: 1/3 cho tinh bột và rau quả, 1/3 cho thịt cá và chất thay thế; còn lại cho sữa (15%) và chất béo; đường thêm vào nên rất hạn chế (8%).
 
-## 5.2. Thức ăn tốt và thức ăn xấu
+## Thức ăn tốt và thức ăn xấu
 
 **Bảng 6.2.** Phân loại thức ăn tốt và xấu
 
@@ -2518,7 +2518,7 @@ Tỷ lệ các nhóm thức ăn theo khuyến cáo của Anh Quốc: 1/3 cho tin
 
 **Nguồn:** Lisa Hark (2005). Nutrition for life: Elements for healthy diet.
 
-## 5.2. Phân loại thức ăn theo đèn đường
+## Phân loại thức ăn theo đèn đường
 Bao gồm 3 nhóm thức ăn theo màu đèn đường ưu tiên.
 > - Xanh: rau, quả, chât bột
 > - Vàng: đạm, béo
@@ -2526,8 +2526,8 @@ Bao gồm 3 nhóm thức ăn theo màu đèn đường ưu tiên.
 
 Phân loại này được sử dụng khi điều trị trẻ thừa cân – béo phì. Khi đó cần tránh các thức ăn nhóm đỏ, hạn chế các thức ăn nhóm vàng, ưu tiên dùng thức ăn nhóm xanh.
 
-# 6. HƯỚNG DẪN TIẾT CHẾ DỰA TRÊN THỨC ĂN
-## 6.1. Hướng dẫn ăn uống lành mạnh
+# HƯỚNG DẪN TIẾT CHẾ DỰA TRÊN THỨC ĂN
+## Hướng dẫn ăn uống lành mạnh
 - Ăn nhiều trái cây và rau.
 - Ăn nhiều cá – bao gồm một phần cá có dầu (oily fish) mỗi tuần.
 - Cắt giảm chất béo bão hòa và đường đơn.
@@ -2560,7 +2560,7 @@ Có 10 lời khuyên dinh dưỡng hợp lý, bao gồm:
 
 10. Tăng cường hoạt động thể lực, duy trì cân nặng hợp lý, không hút thuốc lá, hạn chế uống rượu bia, nước có ga và ăn, uống đồ ngọt.
 
-## 7. KẾT LUẬN
+## KẾT LUẬN
 
 Nhu cầu dinh dưỡng của người trưởng thành trung bình 2400 kcal/ngày cho nam và 2000 kcal/ngày cho nữ, với tỷ lệ theo năng lượng của đạm:béo:đường là 10-15:20-25:60-65%. Các nguyên tắc ăn uống lành mạnh là ăn đầy đủ, ăn cân bằng và ăn an toàn. Thức ăn được chia làm các nhóm chính, hiện nay hay dùng mô hình thức ăn tháp dinh dưỡng với các tầng: (1) ăn đủ gồm ngũ cốc, rau, trái cây, (2) ăn vừa đủ gồm chất đạm, và (3) ăn hạn chế gồm các chất béo, đường, muối. Cần chọn thức ăn đủ cả các nhóm thực phẩm.
 
@@ -2686,7 +2686,7 @@ Thay đổi sinh lý trong quá trình già xảy ra tại các thời điểm b
 | Thay đổi ống tiêu hóa, bao gồm chế tiết hormon, men, acid, giảm nhu động. | Đầy bụng kéo dài do chậm nhu động và tăng mức nội tiết tố CCK, giảm thèm ăn.<br>Giảm tiết acid dạ dày ảnh hưởng tái hấp thu dưỡng chất.<br>Nhu động chậm dẫn đến táo bón, ảnh hưởng thèm ăn, khuynh hướng dùng thuốc xổ, có thể giảm hấp thu dưỡng chất. |
 | Giảm hiệu quả hệ thống miễn dịch, giảm sản xuất lympho T, có thể bị ức chế do bệnh mạn tính. | Lượng nhập đủ các dưỡng chất cần thiết cho duy trì hệ thống miễn dịch.<br>Tình trạng miễn dịch kém tăng nguy cơ nhiễm trùng với hậu quả là lượng nhập thức ăn kém. |
 
-## 2.2. Cơ chế sống còn
+## Cơ chế sống còn
 
 Sự sống còn được quy cho những hệ thống suy trì và sửa chữa tốt trong cơ thể để đối phó với những thay đổi khi chúng xảy ra và giới hạn những tổn thương dẫn đến già và bệnh tật.
 
@@ -2696,7 +2696,7 @@ là gluthation, coenzyme Q10, acid lipoic, các flavonoid, phenol, phytoestrogen
 
 - Tránh những yếu tố gây tổn thương rất quan trọng. Ví dụ: rượu, thuốc lá, thuốc, nhập nhiều muối, đường, và béo. Cũng cần tránh các chất ô nhiễm trong môi trường như thuốc trừ sâu, phụ gia, chất bảo quản.
 
-## 2.3. Teo cơ (sarcopenia)
+## Teo cơ (sarcopenia)
 
 Sự hình thành và tiến triển của teo cơ là sự mất khối cơ, sức mạnh, và chức năng có liên quan với tuổi già.
 
@@ -2704,7 +2704,7 @@ Gây ra giảm di chuyển, ảnh hưởng chất lượng sống và khả năn
 
 Gần đây, xuất hiện hiện tượng béo phì teo cơ (sarcopenic obesity). Đây là sự xảy ra đồng thời giảm khối cơ nạc trên người già béo phì. Nguyên nhân do tăng cân quá gây giảm hoạt động thể chất dẫn đến mất cơ.
 
-## 2.4. Sức khỏe xương kém
+## Sức khỏe xương kém
 
 Người cao tuổi dễ bị loãng xương gây gãy xương khi gặp tai nạn. Gãy xương thường gặp ở nữ hơn ở nam.
 
@@ -2714,7 +2714,7 @@ Vận tốc tích lũy chất khoáng xương cao nhất trong giai đoạn vị
 
 Để đạt PBM cao cần cung cấp dinh dưỡng tăng cường vận động từ tuổi trẻ.
 
-## 2.5. Các bệnh thường gặp
+## Các bệnh thường gặp
 
 Hơn 45% người >65 tuổi có bệnh tật hoặc tàn tật.
 
@@ -2722,9 +2722,9 @@ Các bệnh thường gặp bao gồm: viêm khớp, cao huyết áp, bệnh tim
 
 Bệnh tật ở người già có yếu tố nguy cơ là rối loạn của các hệ cơ quan, thường gặp: (1) hệ thần kinh: tâm thần, trầm cảm; (2) hệ thống cảm giác: giảm vị giác, khứu giác, thính giác, thị giác; (3) tiêu hóa: miệng, dạ dày, ruột, tụy; và (4) vận động: loãng xương, teo cơ.
 
-# 3. ĐÁNH GIÁ TÌNH TRẠNG DINH DƯỠNG Ở NGƯỜI GIÀ
+# ĐÁNH GIÁ TÌNH TRẠNG DINH DƯỠNG Ở NGƯỜI GIÀ
 
-## 3.1. Phương pháp đánh giá
+## Phương pháp đánh giá
 
 Dân số người cao tuổi đa dạng về khoảng tuổi, tình trạng thể chất và tâm thần. Do đó khó thiết lập các tiêu chuẩn bình thường để có thể so sánh và đánh giá tình trạng dinh dưỡng. Do đó nên chấp nhận phối hợp nhiều công cụ sàng lọc, bao gồm:
 
@@ -2733,7 +2733,7 @@ Dân số người cao tuổi đa dạng về khoảng tuổi, tình trạng th�
 - Lượng nhập thức ăn, đo lường nhân trắc.
 - Các đo lường sinh hóa.
 
-## 3.2. Các yếu tố ảnh hưởng dinh dưỡng
+## Các yếu tố ảnh hưởng dinh dưỡng
 
 **Bệnh lý:** liên quan đến bệnh tật hoặc điều trị
 
@@ -2764,9 +2764,9 @@ Bảng 7.3. Mười yếu tố nguy cơ gây thiếu dinh dưỡng ở người 
 9. Thay đổi cân nặng đột ngột
 10. Ít ăn rau – trái cây
 
-## 4. NHU CẦU DINH DƯỠNG Ở NGƯỜI CAO TUỔI
+## NHU CẦU DINH DƯỠNG Ở NGƯỜI CAO TUỔI
 
-### 4.1. Nhu cầu dưỡng chất
+### Nhu cầu dưỡng chất
 
 Do sự đa dạng trong nhóm tuổi này, thông tin về các nhu cầu dinh dưỡng vẫn còn là suy đoán và thường ngoại suy từ dữ liệu dựa trên người trẻ.
 
@@ -2783,7 +2783,7 @@ Nhiều cơ sở y tế chia 2 nhóm tuổi: 51-70 và >70 tuổi.
 
 **Nhu cầu nước:** rất quan trọng ở người cao tuổi. Người cao tuổi có khuynh hướng uống nước ít vì nhiều lý do, nên dễ mất nước và gây ảnh hưởng xấu trên nhiều hệ cơ quan.
 
-### 4.2. Thiếu dưỡng chất ở người cao tuổi
+### Thiếu dưỡng chất ở người cao tuổi
 
 Một số dưỡng chất có thể thiếu và lượng nhập thấp dưới mức khuyến cáo (**Bảng 7.4**).
 
@@ -2799,9 +2799,9 @@ Một số dưỡng chất có thể thiếu và lượng nhập thấp dưới 
 | Kali | Lượng nhập quả và rau ít, kèm với răng giả | Tình trạng thấp, liên quan nhập muối nhiều, góp phần gây cao huyết áp.<br>Sức cơ kém |
 | Kẽm | Lượng nhập thức ăn kém, đặc biệt ít thịt | Hoạt động miễn dịch bị ức chế, dễ nhiễm trùng, chậm lành vết thương<br>Giảm chính xác vị giác |
 
-## 4. KHUYẾN CÁO DINH DƯỠNG Ở NGƯỜI CAO TUỔI
+## KHUYẾN CÁO DINH DƯỠNG Ở NGƯỜI CAO TUỔI
 
-### 4.1. Khuyến cáo về dinh dưỡng
+### Khuyến cáo về dinh dưỡng
 
 Do người cao tuổi có nhu cầu năng lượng nhập thấp nhưng nhu cầu vitamin và vi khoáng tương đương hoặc cao hơn bình thường, cần thức ăn giàu năng lượng.
 
@@ -2809,12 +2809,12 @@ Cũng cần tiêu thụ carbohydrate phức tạp để đảm bảo đầy đ�
 
 Nước đầy đủ rất quan trọng do cân bằng dịch đúng đắn là chủ yếu cho duy trì những chức năng sinh lý. Khả năng giữ nước của cơ thể giảm do thay đổi thành phần cơ thể khi già, đặc biệt là giảm khối cơ nạc. Người cao tuổi dễ mất nước do lo lắng về tiểu không kiểm soát, giảm cảm giác khát, và suy giảm chức năng dẫn đến không thể uống đủ dịch.
 
-## 4.2. Khuyến cáo về lối sống
+## Khuyến cáo về lối sống
 - Hoạt động thể chất: để duy trì nhu cầu năng lượng và thèm ăn, đảm bảo lượng nhập thức ăn đầy đủ. Điều này duy trì khối cơ, nâng đỡ cho cuộc sống độc lập, hoạt động hàng ngày, và khả năng tự ăn uống.
 - Tương tác xã hội: điều này khuyến khích ăn và duy trì hứng thú đối với thức ăn.
 - Chọn đa dạng thức ăn: bao gồm mọi nhóm thức ăn với số lượng phù hợp.
 
-## 4.3. Lời khuyên cho người về hưu
+## Lời khuyên cho người về hưu
 - Thỏa mãn với thức ăn
 - Tuân thủ hướng dẫn ăn uống khỏe mạnh, đặc biệt các khuyến cáo giàu chất xơ, hạn chế chất béo, muối, và đường.
 - Các bữa phụ (snack) quan trọng.
@@ -2826,7 +2826,7 @@ Nước đầy đủ rất quan trọng do cân bằng dịch đúng đắn là 
 - Giữ hoạt động thể chất.
 - Nhớ rằng thức ăn cung cấp sức ấm và năng lượng sống.
 
-# 5. CHĂM SÓC NGƯỜI CAO TUỔI TRONG CỘNG ĐỒNG
+# CHĂM SÓC NGƯỜI CAO TUỔI TRONG CỘNG ĐỒNG
 Cung cấp chăm sóc cho người cao tuổi có nguy cơ suy dinh dưỡng, bao gồm:
 - Bữa ăn cộng đồng: đưa đến nhà người cao tuổi hoặc cung cấp ở những câu lạc bộ trưa, nơi trú ngụ.
 - Nhà cư ngụ hoặc nhà già: cung cấp chỗ ở và chăm sóc cho những người cao tuổi yếu đuối và bị tổn thương. Những người này có thể có những vấn đề lâm sàng khác, góp phần suy dinh dưỡng.
@@ -2949,17 +2949,17 @@ Nguồn:
 3. Mô tả khuyến cáo về hoạt động cho người trưởng thành.
 4. Mô tả khuyến cáo về hoạt động thể chất cho trẻ em và người lớn tuổi.
 
-## 1. ĐỊNH NGHĨA HOẠT ĐỘNG THỂ CHẤT
+## ĐỊNH NGHĨA HOẠT ĐỘNG THỂ CHẤT
 
-### 1.1. Hoạt động thể chất (physical activity) được định nghĩa như chuyển động thân thể được tạo ra bởi sự co cơ xương và tăng tiêu hao năng lượng nhiều (US Department of Health and Human Services 1996).
+### Hoạt động thể chất (physical activity) được định nghĩa như chuyển động thân thể được tạo ra bởi sự co cơ xương và tăng tiêu hao năng lượng nhiều (US Department of Health and Human Services 1996).
 
 Ngược lại, **bất động thể chất (physical inactivity)** là tình trạng trong đó cử động cơ thể là tối thiểu và tiêu hao năng lượng xấp xỉ suất chuyển hóa nghỉ ngơi.
 
-### 1.2. Thể dục (exercise) là một nhóm nhỏ của hoạt động thể chất thời gian giải trí và được định nghĩa như “hoạt động thể chất trong đó những cử động được hoạch định, cấu trúc và lặp lại được thực hiện nhằm cải thiện hay duy trì một hoặc nhiều thành tố của sự xứng hợp thể chất (physical fitness).
+### Thể dục (exercise) là một nhóm nhỏ của hoạt động thể chất thời gian giải trí và được định nghĩa như “hoạt động thể chất trong đó những cử động được hoạch định, cấu trúc và lặp lại được thực hiện nhằm cải thiện hay duy trì một hoặc nhiều thành tố của sự xứng hợp thể chất (physical fitness).
 
-### 1.3. Xứng hợp thể chất (physical fitness) được định nghĩa là tập hợp các thuộc tính mà người ta có hoặc đạt được và liên quan đến khả năng thực hiện hoạt động thể chất.
+### Xứng hợp thể chất (physical fitness) được định nghĩa là tập hợp các thuộc tính mà người ta có hoặc đạt được và liên quan đến khả năng thực hiện hoạt động thể chất.
 
-### 1.4. Hoạt động thể chất theo WHO 2010
+### Hoạt động thể chất theo WHO 2010
 - Ở người lớn: hoạt động thể chất bao gồm hoạt động thể chất thời gian giải trí (leisure-time), di chuyển (đi bộ, xe đạp), nghề nghiệp (công việc), việc nhà, chơi đùa, trò chơi (game), thể thao hoặc tập thể dục có hoạch định, trong hoàn cảnh những hoạt động thường ngày, gia đình, và cộng đồng.
 - Ở trẻ em (<18 tuổi): vận động thể chất bao gồm vui chơi, game, thể thao, di chuyển, thể thao (recreation), giáo dục thể chất, thể dục được hoạch định trong hoàn cảnh những hoạt động thường ngày, gia đình, và cộng đồng.
 
@@ -2986,7 +2986,7 @@ Hoạt động thể chất đều đặn có thể dẫn đến những ích l�
 - Bảng câu hỏi vận động: tính năng lượng tiêu hao do vận động MET mỗi ngày.
 - Test nói chuyện (talk test).
 
-## 3.2. Các mức hoạt động thể chất
+## Các mức hoạt động thể chất
 
 Theo CDC, hoạt động thể chất đơn giản được phân làm 3 mức độ: nhẹ, trung bình, và mạnh.
 
@@ -3008,9 +3008,9 @@ Khi vận động nhịp tim tăng đáng kể, thở rất mạnh và nhanh, n�
 
 Ví dụ: chạy bộ, bơi lội, thể thao tranh đua, nhảy dây.
 
-## 4. SINH LÝ CHO HOẠT ĐỘNG THỂ CHẤT
+## SINH LÝ CHO HOẠT ĐỘNG THỂ CHẤT
 
-### 4.1. Các loại hoạt động co cơ
+### Các loại hoạt động co cơ
 
 #### Hành động co cơ đẳng trường (isometric, static muscle actions)
 
@@ -3044,7 +3044,7 @@ Hoạt động co cơ đẳng động có đặc điểm vận tốc co hằng �
 
 Hành động co có thể hướng trong hoặc hướng ngoài và đòi hỏi có thiết bị được điều chỉnh để tạo kháng lực tối đa tại mỗi góc trong giới hạn cử động. Vận động viên dùng những thiết bị đẳng động để thực hiện những động tác tập giống như vận tốc thật khi thi đấu thể thao.
 
-## 4.2. Các loại sợi cơ
+## Các loại sợi cơ
 
 Cơ xương là một nhóm mô hỗn hợp từ những sợi cơ có đặc điểm cơ học, sinh lý, sinh hóa khác nhau. Nói chung cơ xương của người có 3 nhóm sợi là I, IIa, và IIx (**Bảng 8.1**).
 
@@ -3130,7 +3130,7 @@ $\text{VO}_2\text{ max}$ ở người trẻ khỏe mạnh là $38\text{ mL/kg/ph
 
 Hoạt động thể chất aerobic làm tăng xứng hợp (fitness) đã được chứng minh làm giảm tử vong do mọi nguyên nhân.
 
-## 4.4. Đáp ứng của hệ tim mạch
+## Đáp ứng của hệ tim mạch
 Các yếu tố quyết định tiêu thụ oxy theo phương trình Fick:
 $$\text{VO}_2 = \text{CO x }(\text{CaO}_2 - \text{CVO}_2)$$
 
@@ -3162,7 +3162,7 @@ Hoạt động chỉ ở tay làm cao huyết áp 10% hơn hoạt động chỉ 
 
 Hoạt động co cơ tĩnh (static) gây huyết áp cao hơn hoạt động co cơ động (dynamic) do tăng cung lượng tim và co cơ mạch máu tại chỗ làm tăng kháng lực ngoại biên (huyết áp = CO x kháng lực ngoại biên).
 
-## 4.5. Giới hạn tiêu thụ oxy trong tập luyện
+## Giới hạn tiêu thụ oxy trong tập luyện
 
 - Không hoạt động lâu ngày: giảm vận chuyển oxy (SV hoặc nhịp tim), sử dụng oxy ($CaO_2$ hoặc $CVO_2$), dẫn đến giảm $VO_2$ max và kết quả luyện tập.
 - Bệnh tim như hẹp động mạch chủ, suy tim.
@@ -3170,7 +3170,7 @@ Hoạt động co cơ tĩnh (static) gây huyết áp cao hơn hoạt động co
 - Bệnh lý ảnh hưởng giao nhận oxy như suyễn.
 - Bệnh cơ làm giảm khả năng cơ co và rút oxy.
 
-## 4.6. Các yếu tố ảnh hưởng hiệu quả tập luyện hiếu khí
+## Các yếu tố ảnh hưởng hiệu quả tập luyện hiếu khí
 
 ### Tình trạng kiềm toan của cơ
 
@@ -3245,7 +3245,7 @@ Cung lượng tim lúc nghỉ và hoạt động dưới tối đa không thay �
 
 Tác động tăng $VO_2$ max phụ thuộc tuổi. Ở người già thích ứng phụ thuộc thay đổi khuynh độ a-$VO_2$ hơn là cung lượng tim.
 
-## 5. VẬN ĐỘNG VÀ DINH DƯỠNG
+## VẬN ĐỘNG VÀ DINH DƯỠNG
 Vận động làm tăng tiêu thụ năng lượng. Từ đó gia tăng nhu cầu năng lượng, nhu cầu thu nhập dưỡng chất tạo năng lượng, và nhu cầu dịch để duy trì nhiệt độ khi cơ co sinh nhiệt.
 
 Vận động sinh nhiều gốc tự do trong quá trình oxy hóa. Do đó nhu cầu chất chống oxy hóa gia tăng. Hệ thống chống oxy hóa nội sinh bao gồm các men catalase, superoxide dismutase, glutathione, và peroxidase. Hệ thống này được cung cấp và nâng đỡ từ các thức ăn có khả năng chống oxy hóa do chứa nhiều vitamin, vi khoáng có vai trò như các đồng chất hóa học từ thực vật (phytochemical cofactors). Do đó, vận động nhiều cần kết hợp với chế độ ăn cân bằng dinh dưỡng.
@@ -3254,9 +3254,9 @@ Vận động làm thay đổi cấu trúc cơ thể. Cơ thể sẽ tăng thể
 
 Vận động đều đặn là tiền đề cho lối sống lành mạnh.
 
-## 6. NHU CẦU NĂNG LƯỢNG TRONG VẬN ĐỘNG
+## NHU CẦU NĂNG LƯỢNG TRONG VẬN ĐỘNG
 
-### 6.1. Nhu cầu năng lượng
+### Nhu cầu năng lượng
 
 Tùy thuộc vào cường độ vận động (Bảng 8.3). Nếu vận động cường độ mạnh kéo dài mà thu nhập thức ăn với năng lượng giới hạn, các protein bị phá hủy không phục hồi được, sẽ gây stress sinh lý và giảm hoạt động miễn dịch của cơ thể.
 
@@ -3270,7 +3270,7 @@ Tùy thuộc vào cường độ vận động (Bảng 8.3). Nếu vận động
 
 \* Nguồn Lisa Hark (2005). Nutrition for life.
 
-### 6.2. Cung cấp năng lượng trong vận động
+### Cung cấp năng lượng trong vận động
 
 **Trong thời gian tập luyện**
 
@@ -3291,13 +3291,13 @@ Cơ cần phục hồi glycogen. Cần cung cấp thức ăn chứa carbohydrate
 | :--- | :--- | :--- |
 | Bánh mỳ, gạo<br>Cereal ăn sáng<br>Nho khô, chuối<br>Khoai tây, bắp<br>Đường glucose, saccharose, mật ong<br>Nước giải khát ngọt<br>Maltose dextrin 20% | Táo, đào, mận<br>Đậu đỗ<br>Sữa, yao-ua, kem<br>Đường fructose<br>Súp cà chua | Nui<br>Cháo<br>Bánh quy<br>Cam, nho |
 
-## 6.3. Nhu cầu đạm cho vận động
+## Nhu cầu đạm cho vận động
 
 Nhu cầu đạm tăng nhẹ, # 1,5 (giới hạn từ 1,2 đến 1,7) g đạm/kg, khoảng 10% tổng năng lượng. Đạm không cần quá nhiều, có thể ảnh hưởng xấu đến thu nhập carbohydrate, dẫn đến không đủ glycogen cho co cơ, ảnh hưởng xấu đến luyện tập.
 
 Cơ tăng thể tích do vận động, không phải do ăn nhiều đạm. Nhiều người ăn chay vẫn là vận động viên tốt.
 
-## 6.4. Chất bổ sung
+## Chất bổ sung
 
 Điều tra có khoảng 90% vận động viên dùng thuốc bổ sung. Tuy nhiên vận động viên chuyên nghiệp thường không dùng thuốc bổ sung đặc biệt nào. Ít có nghiên cứu, nhưng thuốc bổ sung có thể cần khi chế độ ăn kém.
 
@@ -3307,7 +3307,7 @@ Vi khoáng: nên bổ sung calci ở người trẻ, gầy, vô kinh tình trạ
 
 Creatinin phosphate là nguồn năng lượng ở cơ trong vận động nặng. Nguồn creatin phosphate từ ngoại sinh trong thức ăn như thịt, sản phẩm động vật, và nội sinh từ acid amin glycine và alanin do cơ thể tổng hợp. Viên bổ sung có thể tăng thể tích cơ.
 
-## 6.5. Nước
+## Nước
 
 Nước rất quan trọng để phục hồi và đảm bảo nồng độ các chất trong huyết tương. Cần uống nước thêm trong vòng 1 giờ sau vận động. Nước uống có thể kèm đường giúp phục hồi dự trữ glycogen trong cơ. Nước uống nên kèm điện giải để phòng biến chứng mất muối natri trong mồ hôi gây mệt.
 
@@ -3315,7 +3315,7 @@ Tuy nhiên nồng độ điện giải trong huyết tương thường cao nên 
 
 Uống dư nước quá cũng gây: (1) đầy bụng, đau bụng, giảm hoạt động, và (2) giảm natri máu gây nhức đầu, nôn ói, ngưng tim, tử vong.
 
-## 6.6. Dinh dưỡng cho vận động viên
+## Dinh dưỡng cho vận động viên
 
 Mục đích của dinh dưỡng cho vận động viên là:
 - Tuân theo nguyên tắc ăn uống lành mạnh,
@@ -3323,15 +3323,15 @@ Mục đích của dinh dưỡng cho vận động viên là:
 - Đảm bảo đủ nước trong mọi lúc,
 - Xác định sớm nguy cơ thiếu dưỡng chất và điều chỉnh đúng.
 
-# 7. KHUYẾN CÁO CHO HOẠT ĐỘNG THỂ CHẤT
+# KHUYẾN CÁO CHO HOẠT ĐỘNG THỂ CHẤT
 
-## 7.1. Theo khuyến cáo của CDC cho người Mỹ 2008
+## Theo khuyến cáo của CDC cho người Mỹ 2008
 
 Tất cả người lớn cần ít nhất 2 giờ 30 phút (150 phút # 30 phút x 5 ngày) mỗi tuần cho hoạt động hiếu khí trung bình
 
 Kèm hoạt động làm mạnh cơ trên tất cả các nhóm cơ chính trong 2 ngày/tuần.
 
-## 7.2. Theo WHO 2010
+## Theo WHO 2010
 
 ### Trẻ em 5-17 tuổi
 
@@ -3598,7 +3598,7 @@ Bảng 9.4. Mô hình niềm tin sức khỏe
 | Hiệu quả của kết cục | Bệnh nhân có đánh giá cao tác động của những thay đổi tiết chế và lối sống không?<br>VD: Giải thích rằng những người tập thể dục đều đặn có khả năng giảm cân và trở về bình thường hơn. |
 | Chi phí và lợi ích | Bệnh nhân có xem rằng kết cục xứng đáng với công sức bỏ ra không?<br>VD: Điều này là thách đố khó nhất khi đề cập với bất cứ cá nhân nào. Bất cứ thay đổi nào cũng khó khăn và một số thay đổi khó khăn hơn những thay đổi khác. |
 
-## 4.4. Mô hình lý thuyết nhận thức - hành vi (cognitive-behavioral theory)
+## Mô hình lý thuyết nhận thức - hành vi (cognitive-behavioral theory)
 
 Lý thuyết nhận thức hành vi dựa trên giả định là tất cả các hành vi được học và liên quan trực tiếp đến những yếu tố bên trong (ví dụ suy nghĩ, suy luận) và bên ngoài (ví dụ kích thích môi trường và phản hồi) vốn có liên quan đến hành vi đang là vấn đề.
 
@@ -3614,15 +3614,15 @@ Bảng 9.5. Những chiến lược hành vi hữu ích để nâng đỡ sự t
 | Đặt mục tiêu | Cộng tác hoạt động<br>Xác định mục tiêu thân chủ muốn đạt tới để trả giá cho cố gắng<br>Thảo luận những điều thuận lợi và khó khăn của mục tiêu<br>Ghi nhận và theo dõi sự tiến triển đối với mục tiêu ngắn hạn và dài hạn<br>Có thể cần cung cấp thông tin hoặc sự hình thành kỹ năng. |
 | Giải quyết vấn đề | Xác định vấn đề<br>Những giải pháp khi động não<br>Cân nhắc thuận lợi và khó khăn của giải pháp tiềm năng<br>Các chọn lựa của bệnh nhân/chiến lược triển khai<br>Các kết cục đánh giá/chiến lược điều chỉnh. |
 
-## 5. MÔ HÌNH THAM VẤN 5 A
+## MÔ HÌNH THAM VẤN 5 A
 
-### 5.1. Mô hình 5 A
+### Mô hình 5 A
 
 Tích hợp các mô hình lý thuyết vào một can thiệp hành vi có tiếp xúc tối thiểu. Đây là một phương pháp có chứng cứ để dẫn dắt những can thiệp tiếp xúc tối thiểu nhắm vào thay đổi hành vi. Mô hình này đã được chứng minh có kết quả tốt trong thay đổi hành vi hút thuốc lá và được mở rộng trong các can thiệp thay đổi hành vi khác. Cách tiếp cận này của bác sĩ tham vấn dinh dưỡng cho phép những người khác cộng tác để phát triển những công cụ và vật liệu nâng đỡ cho quá trình.
 
 Đối với các bệnh nhân chưa sẵn sàng thực hiện những thay đổi hành vi, mục đích của can thiệp là tăng cường sự sẵn sàng và động cơ.
 
-### 5.2. Nội dung mô hình 5 A (Bảng 9.6)
+### Nội dung mô hình 5 A (Bảng 9.6)
 
 (1). Assess (đánh giá): hỏi về hoặc đánh giá chế độ ăn, tiền căn tiết chế, và sự sẵn sàng thay đổi.
 
@@ -3644,9 +3644,9 @@ Bảng 9.6. Các câu hỏi 5A cho can thiệp chống hút thuốc lá
 | 4. Assiss | Tôi có thể làm thế nào giúp đỡ bạn trong thực hiện quyết định này? |
 | 5. Arrange | Bạn có thể trở lại khi nào? |
 
-## 6. CÁC NGUYÊN TẮC THAM VẤN HIỆU QUẢ
+## CÁC NGUYÊN TẮC THAM VẤN HIỆU QUẢ
 
-### 6.1. Điều kiện tham vấn
+### Điều kiện tham vấn
 Không gian: nơi tư vấn mà khách hàng cảm thấy thoải mái và riêng tư.
 
 Người tư vấn có trình độ và hiểu rõ khách hàng.
@@ -3657,7 +3657,7 @@ Sử dụng hiệu quả các công cụ như tập tranh vẽ (flipchart), th�
 
 Cần chọn lọc thông tin phù hợp. Người tham vấn cần biết thông tin nào là phù hợp, chỉ đưa ra một số thông tin mỗi lần tham vấn, biết ưu tiên tùy theo nhu cầu của khách hàng, và biết cách đưa thông tin trong thời gian ngắn của buổi tư vấn.
 
-### 6.2. Nguyên tắc đạo đức trong tham vấn
+### Nguyên tắc đạo đức trong tham vấn
 (1). Cung cấp thông tin chính xác.
 
 (2). Giữ bí mật thông tin của khách hàng. Ngoại lệ là khi cần thiết để điều trị và phục hồi sức khỏe.
@@ -3806,25 +3806,25 @@ PGS.TS.BS. Bùi Quang Vinh
 3. Trình bày những phương pháp đánh giá dinh dưỡng bằng lâm sàng.
 4. Trình bày những phương pháp đánh giá dinh dưỡng bằng xét nghiệm.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Không có một phương pháp duy nhất lâm sàng hoặc cận lâm sàng nào cho phép đánh giá tình trạng dinh dưỡng sâu sắc và đầy đủ.
 
-## 2. HỎI BỆNH SỬ
-### 2.1. Bệnh lý nội ngoại khoa, mạn tính
+## HỎI BỆNH SỬ
+### Bệnh lý nội ngoại khoa, mạn tính
 - Bệnh có phản ứng viêm nặng: sepsis, suy hô hấp ARDS, SIRS, bỏng, đại phẫu, đa chấn thương, chấn thương đầu kín.
 - Bệnh có phản ứng viêm nhẹ-vừa: bệnh tim mạch, suy tim, viêm tụy mạn, viêm đa khớp dạng thấp, ung thư, tiểu đường, béo phì tiêu cơ (sarcopenic obesity), tai biến mạch máu não, suy cơ quan.
 - Bệnh kèm đói không hay rất ít viêm: chán ăn thần kinh, trầm cảm nặng.
 
-### 2.2. Triệu chứng toàn thân
+### Triệu chứng toàn thân
 Sốt hoặc giảm thân nhiệt: đáp ứng viêm toàn thân.
 Tim nhanh.
 Chán ăn: là biểu hiện khác của đáp ứng viêm hoặc tác dụng phụ của thuốc, của điều trị.
 
-### 2.3. Triệu chứng tiêu hóa
+### Triệu chứng tiêu hóa
 Khó ăn: răng giả, khó nuốt gây giảm thu nhập thức ăn. Ói, buồn nôn, đau bụng, chướng bụng, tiêu chảy, táo bón, xuất huyết tiêu hóa do bệnh lý tiêu hóa.
 Rối loạn ăn: hình ăn thân thể méo mó, thể dục cưỡng bức, vô kinh, ói, mất răng, sâu răng, dùng thuốc xổ, lợi tiểu, gây ói.
 
-### 2.4. Thuốc sử dụng
+### Thuốc sử dụng
 Nhiều thuốc có thể làm tăng cân hoặc giảm cân.
 
 2.5. Thực hành tiết chế
@@ -3833,9 +3833,9 @@ Các chế độ ăn giảm cân, ăn chay, thực dưỡng, ăn nhạt. Dùng t
 2.6. Các yếu tố ảnh hưởng dinh dưỡng
 Gồm rất nhiều yếu tố như môi trường sống, tình trạng chức năng, phụ thuộc, người chăm sóc, mang răng giả, nghiện rượu hoặc thuốc, sức khỏe tâm thần (trầm cảm, mất trí), và lối sống.
 
-# 3. ĐÁNH GIÁ BẰNG PHƯƠNG PHÁP NHÂN TRẮC (ANTHROPOMETRY)
+# ĐÁNH GIÁ BẰNG PHƯƠNG PHÁP NHÂN TRẮC (ANTHROPOMETRY)
 
-## 3.1. Đo lường nhân trắc toàn thể
+## Đo lường nhân trắc toàn thể
 Cân và cao là những đo lường đơn giản thường được sử dụng nhất trong đánh giá dinh dưỡng.
 
 ### Chiều cao
@@ -3901,7 +3901,7 @@ Trong một số dân số, ngưỡng nguy cơ sức khỏe có thể cao hơn �
 | - Độ 2 | $35 - 39,9$ |
 | - Độ 3 | >40 |
 
-## 3.2. Đo lường nhân trắc bộ phận
+## Đo lường nhân trắc bộ phận
 
 Đo lường chu vi có thể dùng để đánh giá phân bố mỡ cơ thể. Mỡ cơ thể có thể được phân bố theo những tỷ lệ khác nhau giữa những vùng trong bụng, mô dưới da, và trong cơ.
 
@@ -3925,7 +3925,7 @@ Các đo lường chu vi có giá trị giới hạn nếu cơ cánh tay có kh�
 **Vòng đầu (Head circumference, HC)**
 Thường dùng để đánh giá tăng trưởng ở trẻ nhỏ và bất thường phát triển não.
 
-## 3.3. Đo thành phần cơ thể
+## Đo thành phần cơ thể
 Cơ thể người được cấu tạo từ 3 thành phần chính:
 - Khối mỡ
 - Khối nạc
@@ -3963,9 +3963,9 @@ Mặc dù được sử dụng rộng rãi, kỹ thuật này dễ bị sai số
 
 Ước lượng lượng nước cơ thể từ nồng độ của chất đồng vị phóng xạ được tiêm vào cơ thể.
 
-# 4. ĐÁNH GIÁ TIẾT CHẾ (DIETARY ASSESSMENT)
+# ĐÁNH GIÁ TIẾT CHẾ (DIETARY ASSESSMENT)
 
-## 4.1. Đánh giá tiêu thụ thức ăn ở mức độ cá nhân
+## Đánh giá tiêu thụ thức ăn ở mức độ cá nhân
 
 Đo lường lượng nhập thức ăn cá nhân là phương tiện thường nhất dùng trong dịch tễ học dinh dưỡng. Báo cáo thấp (under-reporting, thiếu hóa) có thể xảy ra trong mọi phương pháp khi đối tượng không báo cáo đầy đủ lượng nhập thức ăn hay thay đổi thói quen ăn uống.
 
@@ -3973,7 +3973,7 @@ Bao gồm gợi nhớ 24 giờ, ghi chép thức ăn, và ghi chép khối lư�
 
 Các phương pháp đánh giá tiết chế khác bao gồm tiền căn tiết chế (dietary history), bảng câu hỏi tần số thức ăn (food frequency questionnaire). Các phương pháp này cung cấp thông tin về kiểu thức ăn (food pattern) và có thể cung cấp sự thấu hiểu đối với lượng nhập thức ăn tổng thể.
 
-### 4.1.1. Gợi nhớ 24 giờ (24-h recall)
+### Gợi nhớ 24 giờ (24-h recall)
 
 Cung cấp thông tin về tất cả các thức ăn và thức uống của 1 cá nhân trong ngày hôm qua.
 
@@ -3987,7 +3987,7 @@ Lợi ích: gánh nặng đối với người được hỏi tối thiểu, dun
 
 Giới hạn: sai lầm do người trả lời có trí nhớ kém, khó xác định nhớ lại 24 giờ điển hình cho tiêu thụ thức ăn hàng ngày, và báo cáo thấp hơn thực tế.
 
-### 4.1.2. Ghi chép thức ăn (food record)
+### Ghi chép thức ăn (food record)
 
 Là phương pháp đánh giá đòi hỏi người đáp ứng ghi chép tất cả thức ăn và thức uống vào thời điểm tiêu thụ. Ghi chép nên mô tả chi tiết mỗi mục thức ăn, bao gồm tên nhãn, phương pháp nấu ăn, trọng lượng hoặc thể tích.
 
@@ -3995,7 +3995,7 @@ Là phương pháp đánh giá đòi hỏi người đáp ứng ghi chép tất 
 
 Giới hạn: suất độ trả lời thấp, thay đổi thói quen ăn uống khi thực hành ghi chép để giảm công sức trong khi hoàn thành việc ghi chép, không chính xác khi ăn ngoài nhà.
 
-### 4.1.3. Ghi chép thức ăn được cân (weighted food record)
+### Ghi chép thức ăn được cân (weighted food record)
 
 Cá nhân được yêu cầu cân tất cả thức ăn và thức uống và cung cấp bảng mô tả thức ăn, tên nhãn, cách chế biến. Để đảm bảo ghi chép như thường lệ, cần ghi cả những ngày cuối tuần.
 
@@ -4003,7 +4003,7 @@ Cá nhân được yêu cầu cân tất cả thức ăn và thức uống và c
 
 **Giới hạn:** Cá nhân thay đổi thói quen ăn uống để tham dự nghiên cứu dễ hơn, hoặc để gây ấn tượng với người nghiên cứu, người tham gia phải có trình độ. Kém dung nạp.
 
-### 4.1.4. Bảng tần số thức ăn (food frequency quesionnaire, FFQ)
+### Bảng tần số thức ăn (food frequency quesionnaire, FFQ)
 
 FFQ được thiết kế để đo lường tần số thức ăn hoặc nhóm thức ăn được tiêu thụ trong một thời khoảng chuyên biệt. Đây là phương pháp thường dùng nhất trong dịch tễ học dinh dưỡng và đặc biệt thích hợp trong những nghiên cứu số lượng lớn để đánh giá mối liên quan giữa thói quen dinh dưỡng và nguy cơ bệnh.
 
@@ -4037,16 +4037,16 @@ Có 3 loại FFQ:
 - Tăng phương sai variance, dẫn đến sai lầm ngẫu nhiên (random error), giảm độ chính xác của ước lượng. Hạn chế random error bằng cách tăng số quan sát.
 - Phụ thuộc bảng thành phần thức ăn đáng tin cho sự tính toán.
 
-## 5. ĐÁNH GIÁ LÂM SÀNG
+## ĐÁNH GIÁ LÂM SÀNG
 
-### 5.1. Khám lâm sàng
+### Khám lâm sàng
 Chú trọng vào da - lông - tóc - móng, mắt, miệng, chi, bụng cơ xương và mô mỡ.
 Tìm dấu hiệu teo cơ: cơ thái dương, mô ngón cái, mô ngón út, các cơ liên xương ở lòng bàn tay. Cơ xương ở chi ít nhậy cảm trong đánh giá suy dinh dưỡng.
 Dự trữ mỡ dưới da ở các nếp da.
 Các dấu hiệu thiếu vitamin như vitamin C và vitamin PP.
 Thiếu phối hợp các dưỡng chất.
 
-### 5.2. Sụt cân
+### Sụt cân
 Mức độ sụt cân theo tỷ lệ cân nặng ban đầu. Nói chung sụt cân có ý nghĩa nếu hơn 5% trong thời gian ngắn, 10% trong thời gian dài.
 Quan sát dễ dàng ở cơ thái dương và cổ.
 
@@ -4062,7 +4062,7 @@ Quan sát dễ dàng ở cơ thái dương và cổ.
 
 (Theo Lisa Hark, 2014)
 
-## 5.3. Thiếu vi chất
+## Thiếu vi chất
 
 **Bảng 9.4.** Các dấu hiệu khám lâm sàng liên quan thiếu vi chất và dinh dưỡng
 
@@ -4080,9 +4080,9 @@ Quan sát dễ dàng ở cơ thái dương và cổ.
 
 Theo Harisson’s Principle of Internal Medicine, 2018.
 
-## 6. ĐÁNH GIÁ XÉT NGHIỆM
+## ĐÁNH GIÁ XÉT NGHIỆM
 
-### 6.1. Xét nghiệm liên quan tình trạng protein
+### Xét nghiệm liên quan tình trạng protein
 Trên lâm sàng, tình trạng protein kém có thể do mất đạm trong phân và nước tiểu, do mất máu nặng, hoặc lượng nhập đạm thấp. Đo lường các protein huyết thanh sau có giá trị.
 
 **Albumin huyết thanh**
@@ -4101,7 +4101,7 @@ Trên lâm sàng, tình trạng protein kém có thể do mất đạm trong ph�
 - Tăng giả tạo trong bệnh thận.
 - Giảm giả tạo trong bệnh gan.
 
-### 6.2. Các xét nghiệm liên quan dinh dưỡng
+### Các xét nghiệm liên quan dinh dưỡng
 - Phản ứng viêm: CRP, số lượng bạch cầu.
 - Đáp ứng miễn dịch: số lượng lympho máu, IDR.
 - Đại chất: đạm, đường máu, lipid máu.
@@ -4134,7 +4134,7 @@ Trên lâm sàng, tình trạng protein kém có thể do mất đạm trong ph�
 | Nitrogen nước tiểu 24 giờ (UUN) | Quyết định thăng bằng nitrogen, chứng tỏ mức độ dị hóa và sự đầy đủ của đạm thay thế.<br>Thăng bằng nitrogen = đạm nhập/6,25 – (UUN+4) |
 | Chỉ số creatinin – chiều cao CHI (Creatinin-height index) | CHI = creatinin nước tiểu 24 giờ/creatinin niệu lý tưởng cho chiều cao và giới tương ứng. Phản ánh mất cơ. |
 
-## 7. KẾT LUẬN
+## KẾT LUẬN
 
 Đánh giá dinh dưỡng bệnh nhân là khâu rất quan trọng, cần được thực hiện trước mọi xử trí và điều trị. Mục đích là phát hiện nguy cơ và phân loại các mức độ rối loạn dinh dưỡng để có xử trí và phòng ngừa kịp thời. Có 4 phương pháp đánh giá chính là phương pháp nhân trắc, tiết chế, lâm sàng, và xét nghiệm. Phương pháp nhân trắc có giá trị xác định rõ ràng nhưng thường trễ. Phương pháp tiết chế và xét nghiệm có thể phát hiện thay đổi sớm hơn. Phương pháp lâm sàng thường chỉ phát hiện rối loạn dinh dưỡng ở giai đoạn cuối. Thực tế cần kết hợp cả 4 phương pháp mới đánh giá dinh dưỡng bệnh nhân đầy đủ.
 
@@ -4288,7 +4288,7 @@ $\text{TEE} = \text{BEE} \times \text{hệ số hoạt động} \times \text{h�
   * 20%-30% diện tích bề mặt cơ thể = 2-2,2
   * >30% diện tích bề mặt cơ thể = 2,2
 
-## 2.2. Tính nhanh theo cân nặng
+## Tính nhanh theo cân nặng
 - 25 kcal/kg/ngày đối với bệnh nhân nằm viện có stress nhẹ,
 - đến 35 kcal/kg/ngày đối với bệnh nhân stress vừa,
 - đến 45 kcal/kg/ngày đối với bệnh nhân hậu phẫu,
@@ -4298,8 +4298,8 @@ Nhu cầu năng lượng đối với trẻ sơ sinh, trẻ em và trẻ vị th
 - 80-100 kcal/kg/ngày đối với trẻ em.
 - 35-60 kcal/kg/ngày đối với trẻ vị thành niên.
 
-# 3. NHU CẦU CÁC CHẤT DINH DƯỠNG
-## 3.1. Nhu cầu protein
+# NHU CẦU CÁC CHẤT DINH DƯỠNG
+## Nhu cầu protein
 Đối với người lớn:
 - 0,8 g/kg/ngày đối với bệnh nhân không stress;
 - 0,8-1 g/kg/ngày đối với bệnh nhân stress nhẹ;
@@ -4443,7 +4443,7 @@ PGS.TS.BS. Bùi Quang Vinh
 5. Trình bày các triệu chứng xét nghiệm.
 6. Trình bày nguyên tắc xử trí và phòng ngừa.
 
-## 1. ĐỊNH NGHĨA SUY DINH DƯỠNG
+## ĐỊNH NGHĨA SUY DINH DƯỠNG
 
 Rối loạn dinh dưỡng (malnutrition) bao gồm 2 rối loạn: thiếu dinh dưỡng (undernutrition) và thừa dinh dưỡng (overnutrition).
 
@@ -4455,7 +4455,7 @@ Bệnh thường xảy ra do nhiều yếu tố đóng góp. Kết quả chung l
 
 Trong đa số trường hợp, khi lượng nhập năng lượng giảm cơ thể sẽ có đáp ứng sinh lý thích nghi để giảm tối thiểu tiêu hao năng lượng và tăng khả năng sống còn.
 
-## 2. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Suy dinh dưỡng có thể do những nguyên nhân nguyên phát hoặc thứ phát (Harrisson).
 
@@ -4508,7 +4508,7 @@ Do đó, những thích nghi này cho phép tiết kiệm đầu ra năng lượ
 
 Tại những nước kém phát triển trên thế giới, thiếu năng lượng trường diễn là hình ảnh thường xảy ra những sự thích ứng cho phép cơ thể sống sót nhưng thường phải trả giá bằng sức khỏe lâu dài.
 
-## 3.2. Thiếu năng lượng do stress vì bệnh tật hay chấn thương
+## Thiếu năng lượng do stress vì bệnh tật hay chấn thương
 
 Sự xảy ra đồng thời đáp ứng chuyển hóa đối với bệnh tật hoặc chấn thương kèm với thiếu năng lượng có thể làm kịch phát cân bằng năng lượng âm tính do nhiều lý do:
 
@@ -4553,7 +4553,7 @@ Suy dinh dưỡng nặng PEM có 2 thể chính là marasmus và kwashiorkor (B�
 
 \*\* Tóc dễ rụng: kéo 1 bó tóc trên đỉnh đầu với ngón cái và ngón trỏ. Bất thường nếu có trung bình 3 sợi tóc rụng và không đau.
 
-## 4. HẬU QUẢ CỦA SUY DINH DƯỠNG
+## HẬU QUẢ CỦA SUY DINH DƯỠNG
 
 Suy dinh dưỡng có thể có cả biến chứng cấp lẫn kéo dài.
 
@@ -4566,13 +4566,13 @@ Suy dinh dưỡng có thể có cả biến chứng cấp lẫn kéo dài.
 - Tăng phát triển các bệnh mạn tính,
 Hậu quả kéo dài đến đời con cái: Kết cục thai kỳ kém, sinh nhẹ cân.
 
-# 5. LÂM SÀNG
+# LÂM SÀNG
 
 Thiếu dinh dưỡng được phản ánh qua chậm tăng trưởng ở trẻ em và thay đổi cân nặng ở người lớn.
 
 Suy dinh dưỡng ở người già ít được báo cáo, nhưng được cho rằng phổ biến.
 
-## 5.1. Thiếu đại chất
+## Thiếu đại chất
 
 Suy dinh dưỡng protein năng lượng (PEM, protein energy malnutrition) là dạng suy dinh dưỡng nặng, có thể biểu hiện trong 3 thể marasmus (teo như khỉ), Kwashiorkor (phù suy dinh dưỡng), và hỗn hợp.
 
@@ -4583,7 +4583,7 @@ Bảng 12.2. Đặc điểm lâm sàng các thể suy dinh dưỡng
 | Thể kwashiorkor | Phù ảnh hưởng mặt, chi, và bụng.<br>Gan cũng to.<br>Bứt rứt, li bì và chán ăn.<br>Da thường bị nứt và loét, màu lông tóc thay đổi.<br>Được quy trách do lượng nhập protein thấp, kèm theo quá nhiều gốc tự do gây tổn thương đến gan, với thiếu các chất chống oxy hóa. |
 | Thể hỗn hợp | Teo cơ nặng kèm theo phù.<br>Tiên lượng xấu. |
 
-## 5.2. Thiếu vi chất
+## Thiếu vi chất
 
 Thiếu sắt, kẽm, vitamin A và iod ảnh hưởng nhiều nhất đối với dân chúng trên thế giới.
 
@@ -4720,12 +4720,12 @@ TS.BS. Trần Quang Nam
 5. Nêu được lợi ích của giảm cân trong béo phì.
 6. Kể được các biện pháp điều trị và phòng ngừa béo phì.
 
-## 1. ĐỊNH NGHĨA VÀ DỊCH TỄ
+## ĐỊNH NGHĨA VÀ DỊCH TỄ
 
-### 1.1. Định nghĩa
+### Định nghĩa
 Béo phì là tình trạng tích tụ mỡ thừa hoặc bất thường, có thể ảnh hưởng xấu đến sức khỏe. Hiện nay chỉ số khối cơ thể (Body mass index: BMI) được dùng để đánh giá gián tiếp khối mỡ trong cơ thể, là thước đo mức độ thừa cân và béo phì trong dân số thuận tiện trong thực hành hiện nay. Chỉ số BMI tính bằng cách lấy cân nặng (tính bằng kilograms) chia cho chiều cao ($m^2$).
 
-### 1.2. Phân độ thừa cân béo phì
+### Phân độ thừa cân béo phì
 
 #### Người lớn
 Phân loại BMI có sự khác nhau giữa các chủng tộc (**Bảng 13.1**).
@@ -4777,7 +4777,7 @@ Bảng 13.3. Nguy cơ bệnh đồng mắc của bệnh béo phì theo BMI và v
 | Béo phì độ I | $\ge$25 và <30 | Trung bình | Nặng |
 | Béo phì độ II | $\ge$ 30 | Nặng | Rất nặng |
 
-## 1.3. Tần suất béo phì
+## Tần suất béo phì
 
 Trên toàn thế giới, năm 2005 ước tính có 937 triệu người lớn bị quá cân và 396 triệu người lớn bị béo phì.
 
@@ -4794,11 +4794,11 @@ Giải thích đơn giản là do sự thay đổi lối sống theo hướng í
 (2) Thay đổi hành vi trong môi trường làm việc, trong nhà, môi trường sống xung quanh;
 (3) Yếu tố cá nhân như di truyền, kinh tế xã hội, văn hóa và tâm lý.
 
-## 2. SINH LÝ BỆNH CỦA BÉO PHÌ
+## SINH LÝ BỆNH CỦA BÉO PHÌ
 
 Béo phì là bệnh mạn tính gây ra do sự gia tăng năng lượng dự trữ dưới dạng mỡ khi bệnh nhân có mức năng lượng ăn vào nhiều hơn năng lượng tiêu thụ. Nguyên nhân béo phì bao gồm sự tương tác của nhiều yếu tố môi trường và khuynh hướng di truyền.
 
-### 2.1. Yếu tố di truyền của béo phì
+### Yếu tố di truyền của béo phì
 
 Cùng môi trường nhưng mỗi cá thể bị ảnh hưởng khác nhau. Yếu tố di truyền đóng vai trò 60-70% trong sự biến động BMI của dân số. Đa số các gen gây béo phì chưa được xác định rõ. Có một số biến thể gen thường gặp liên quan béo phì (Bảng 13.4).
 
@@ -4826,7 +4826,7 @@ Một số rối loạn di truyền hiếm gặp gồm các khiếm khuyết đ�
 
 Hiện nay chưa khuyến cáo thử gen vì chưa có ứng dụng trong điều trị.
 
-## 2.2. Sự điều chỉnh mức năng lượng nhập
+## Sự điều chỉnh mức năng lượng nhập
 
 Các tín hiệu trước khi ăn, tín hiệu sau khi hấp thụ thức ăn từ đường tiêu hóa và những thay đổi nồng độ chất dinh dưỡng trong huyết tương sẽ có tác động phản hồi để điều chỉnh mức năng lượng đưa vào cơ thể.
 
@@ -4856,7 +4856,7 @@ Vùng dưới đồi tích hợp các tín hiệu khác nhau để điều chỉ
 
 - Các neuron có proopiomelanocortin (POMC) liên quan với chán ăn và được kích hoạt bởi leptin. Trong các neuron này, POMC dưới tác dụng của men protease đặc hiệu là proconvertase-1 và proconvertase-2 chuyển thành peptide thần kinh $\alpha$-MSH ($\alpha$-melanocyte stimulating hormone) có tác dụng gây chán ăn.
 
-## 2.3. Yếu tố môi trường
+## Yếu tố môi trường
 
 Ăn quá nhiều năng lượng và lối sống ít vận động luôn được xem là nguyên nhân làm tăng tần suất béo phì. Các yếu tố quan trọng ảnh hưởng tới mức năng lượng nhập vào cơ thể bao gồm:
 
@@ -4878,15 +4878,15 @@ Các thuốc có thể gây tăng cân: corticosteroids, lithium, thuốc chốn
 
 Các nguyên nhân hiếm gặp: u tế bào beta tiết insulin, hội chứng Cushing, suy giáp.
 
-## 2.4. Các bệnh rối loạn ăn uống
+## Các bệnh rối loạn ăn uống
 
 **Chứng cuồng ăn**: bệnh nhân ăn nhanh chóng một lượng lớn thực phẩm với tình trạng mất kiểm soát trong lúc ăn và sau đó cảm thấy buồn. Bệnh nhân có những rối loạn tâm lý kèm theo.
 
 **Hội chứng ăn đêm**: sáng bệnh nhân thấy chán ăn, ăn nhiều vào buổi tối, và kèm chứng mất ngủ, và ăn thêm bữa vào giữa đêm.
 
-# 3. BIẾN CHỨNG CỦA BÉO PHÌ
+# BIẾN CHỨNG CỦA BÉO PHÌ
 
-## 3.1. Cơ chế biến chứng của béo phì
+## Cơ chế biến chứng của béo phì
 
 Béo phì gây ra ảnh hưởng về bệnh lý, tâm lý và hành vi. Các biến chứng liên quan với tích tụ mỡ trong béo phì bao gồm:
 
@@ -4914,11 +4914,11 @@ Béo phì là bệnh lý có tình trạng viêm mạn tính mức độ nhẹ, 
 
 Nguồn: Kanaya AM and Vaisse C (2017). Chapter 20: Obesity. In Gardner DG and Shoback D, Basic and clinical Endocrinology (10th ed): Mc Graw Hill Education.
 
-## 3.2. Biến chứng chuyển hóa của béo phì
+## Biến chứng chuyển hóa của béo phì
 
 Bệnh nhân béo phì thường kèm theo hội chứng chuyển hóa, còn gọi là hội chứng đề kháng insulin. Tình trạng đề kháng insulin làm cho tế bào beta tụy phải tăng tiết insulin để duy trì cân bằng chuyển hóa. Ở những người có cơ địa thuận lợi về di truyền, sự đáp ứng này gây gánh nặng lên tế bào beta tụy dẫn đến suy yếu chức năng tế bào beta và gây ra đái tháo đường típ 2.
 
-## 3.3. Rối loạn lipid máu
+## Rối loạn lipid máu
 
 Béo phì có rối loạn lipid đặc trưng gồm tăng VLDL-cholesterol (very low density lipoprotein cholesterol), triglyceride, cholesterol toàn phần, giảm HDL-cholesterol (high density lipoprotein cholesterol) và tăng LDL (low density lipoprotein). Thay đổi lipid máu liên hệ chặt chẽ với tình trạng đề kháng insulin. Tình trạng rối loạn lipid do béo phì có tính gây xơ vữa động mạch và đóng vai trò quan trọng gây ra các bệnh lý tim mạch xơ vữa trên bệnh nhân béo phì (hình 13.2).
 
@@ -4943,7 +4943,7 @@ Nguồn: Mary E. Barasi (2007). Nutrition at a Glance. Blackwell Publishing Ltd.
 
 (1) Đề kháng insulin gây ra ly giải mô mỡ, phóng thích một lượng lớn axít béo không ester hóa (Non-esterified fatty acid: NEFA) vào tuần hoàn tĩnh mạch cửa và về gan. (2) NEFA kích thích tổng hợp triacylglycerol (TAG) và phóng thích VLDL vào máu. (3) VLDL trao đổi TAG với HDL (high density lipoprotein) và nhận cholesterol ester và tạo ra HDL nhỏ đậm đặc (4) HDL giàu TAG được phân tách bởi hepatic lipase (5) dẫn đến giảm HDL trong máu. (6) LDL giàu TAG cũng mất một phần TAG trong gan dưới tác dụng của hepatic lipase, và trở nên đậm đặc hơn do tăng thành phần lipoprotein. LDL kích thước nhỏ, đậm đặc có vai trò quan trọng trong hình thành mảng xơ vữa động mạch làm tăng nguy cơ bệnh tim mạch xơ vữa. (7) Hoạt tính của lipoprotein lipase trong mô mỡ phụ thuộc insulin, do đó khi có đề kháng insulin thì sự thanh thải của chylomicron và VLDL cũng giảm.
 
-## 3.4. Hội chứng chuyển hóa
+## Hội chứng chuyển hóa
 
 Năm 1923, Kylin mô tả lần đầu tiên khái niệm hội chứng chuyển hóa bao gồm một loạt các rối loạn tăng huyết áp, tăng đường huyết, gout. Sau đó Reaven và cộng sự định nghĩa lại là hội chứng đề kháng insulin bao gồm tập hợp các tình trạng: rối loạn dung nạp glucose, tăng triglyceride, HDL-cholesterol thấp và tăng huyết áp.
 
@@ -4957,7 +4957,7 @@ Theo Liên đoàn Đái tháo đường Thế giới (International Diabetes Fed
 - Giảm HDL-cholesterol: nam $< 40\text{ mg/dL}$ ($1,03\text{ mmol/L}$); nữ $< 50\text{ mg/dL}$ ($1,29\text{ mmol/L}$)
 - Tăng huyết áp: huyết áp $\ge 130/85\text{ mmHg}$.
 
-## 3.5. Biến chứng tim mạch
+## Biến chứng tim mạch
 
 Mỡ tạng và mỡ ở gan liên hệ với tăng nguy cơ bệnh lý tim mạch do một số cơ chế như do quá trình viêm, huyết khối, tăng đường huyết, rối loạn lipid máu sinh xơ vữa và các cytokine từ mô mỡ. Béo phì là yếu tố nguy cơ quan trọng của tăng huyết áp, suy tim, và bệnh mạch vành, bệnh động mạch ngoại biên và rung nhĩ.
 
@@ -4965,7 +4965,7 @@ Những rối loạn huyết động của béo phì bao gồm tăng thể tích
 
 Béo phì có thể dẫn đến bệnh gút, huyết khối tĩnh mạch sâu, tắc mạch phổi.
 
-## 3.6. Biến chứng phổi
+## Biến chứng phổi
 
 Béo phì làm giảm thông khí phế nang, tăng thể tích máu lên phổi, và có những ảnh hưởng cơ học lên hệ thống hô hấp.
 
@@ -4973,21 +4973,21 @@ Tình trạng ngưng thở khi ngủ là do quá nhiều mỡ ở cổ chèn ép
 
 Béo phì cũng có thể gây ra hội chứng giảm thông khí do béo phì (hội chứng Pickwick). Rối loạn thở dẫn đến tăng $CO_2$ máu, giảm độ nhạy cảm đối với $CO_2$ trong việc kích thích hô hấp, thiếu hụt oxy máu.
 
-## 3.7. Biến chứng tiêu hóa
+## Biến chứng tiêu hóa
 
 Béo phì thường có kèm theo bệnh gan nhiễm mỡ không do rượu (NAFLD: Nonalcoholic fatty liver disease). Mỡ tích tụ ở tế bào gan, kèm có các tế bào viêm và xơ hóa. Tỉ lệ NAFLD trên béo phì khoảng 50% đến 80%. Nguy cơ của NAFLD gồm béo phì, lớn tuổi, mỡ tạng, rối loạn lipid máu, và tăng huyết áp.
 
 Những biến chứng khác gồm bệnh trào ngược dạ dày thực quản và thoát vị khe thực quản. Cả 2 bệnh này đều có thể gây loét trợt niêm mạc ở phần dưới thực quản và dẫn đến nguy cơ cao bị bệnh Barrett thực quản.
 
-## 3.8. Biến chứng sinh sản và phụ khoa
+## Biến chứng sinh sản và phụ khoa
 
 Béo phì liên quan với vô sinh ở nam và nữ. Ở nữ, hội chứng buồng trứng đa nang (PCOS: polycystic ovarian syndrome) là nguyên nhân chính của vô sinh trên bệnh nhân béo phì. Phụ nữ bị PCOS có rối loạn rụng trứng và tăng androgen máu. Trên nam giới, béo phì làm giảm số lượng và vận động của tinh trùng do những thay đổi hormone và những rối loạn chuyển hóa liên quan béo phì. Ngoài ra còn có tình trạng rối loạn cương do cơ chế gây viêm và giảm testosterone.
 
-## 3.9. Ung thư
+## Ung thư
 
 Béo phì liên quan với một số ung thư như ung thư vú, nội mạc tử cung, đại tràng, tuyến tiền liệt, tế bào thận. Có thể cơ chế của ung thư vú và nội mạc tử cung liên quan đến nồng độ estrogen cao và tăng androgen buồng trứng dẫn đến tăng nồng độ testosterone và nồng độ thấp LH (luteinizing hormone). Sự liên quan giữa béo phì và ung thư đại tràng ở nam giới mạnh hơn ở nữ giới.
 
-## 3.10. Những biến chứng khác của béo phì
+## Những biến chứng khác của béo phì
 
 - Cơ khớp: thoái hóa khớp bị tì đè, đau lưng gây mất chức năng.
 - Giãn tĩnh mạch chân.
@@ -4995,19 +4995,19 @@ Béo phì liên quan với một số ung thư như ung thư vú, nội mạc t�
 
 4. ĐIỀU TRỊ BÉO PHÌ
 
-## 4.1. Tầm soát và phòng ngừa biến chứng
+## Tầm soát và phòng ngừa biến chứng
 
 Để tầm soát thừa cân, béo phì có thể đo chiều cao, cân nặng tính ra BMI và đo chu vi vòng eo. Nếu bệnh nhân được đánh giá thừa cân, béo phì cần được khảo sát các yếu tố nguy cơ khác như tăng huyết áp, rối loạn đường huyết, rối loạn lipid máu.
 
 Giảm cân có những ích lợi sau: cải thiện huyết áp, giảm rối loạn đường huyết, giảm nguy cơ mắc đái tháo đường típ 2, cải thiện đề kháng insulin, giảm rối loạn lipid máu và giảm tử vong.
 
-## 4.2. Điều trị giảm cân
+## Điều trị giảm cân
 
 Khi khẩu phần năng lượng nhập vượt quá năng lượng được tiêu thụ gọi là cân bằng năng lượng dương. Để giảm cân, cần phải tạo ra 1 cân bằng năng lượng âm, nghĩa là giảm năng lượng nhập và tăng tiêu thụ năng lượng hoặc cùng lúc cả hai.
 
 Điều trị bao gồm các biện pháp: thay đổi hành vi lối sống, dùng thuốc và phẫu thuật. Nói chung, can thiệp thay đổi lối sống (chế độ ăn, thể dục) và điều trị bằng thuốc có hiệu quả giảm cân mức độ vừa. Khi béo phì mức độ nặng, điều trị phẫu thuật giảm cân có thể xem xét chỉ định và có hiệu quả giảm cân nhiều, tuy nhiên sau đó cần theo dõi và điều trị các biến chứng liên quan đến phẫu thuật.
 
-### 4.2.1. Thay đổi hành vi, chế độ ăn và thể dục
+### Thay đổi hành vi, chế độ ăn và thể dục
 
 Thói quen có hiệu quả nhất để giảm cân dài hạn bao gồm: vận động thể dục cường độ cao (khoảng 1 giờ/ngày), tự theo dõi cân nặng, ăn chế độ calo thấp, ít béo, ăn sáng đều đặn và duy trì kiểu ăn uống không thay đổi trong tuần.
 
@@ -5020,7 +5020,7 @@ Khuyến cáo về thời gian vận động thể lực như sau:
 
 Cần kết hợp cùng lúc can thiệp chế độ ăn và chế độ vận động thể lực để có hiệu quả tốt nhất điều trị và duy trì giảm cân.
 
-### 4.2.2. Điều trị bằng thuốc
+### Điều trị bằng thuốc
 
 Hầu hết các thuốc có tác dụng làm ức chế trên trung tâm làm giảm cảm giác thèm ăn. Chỉ có thuốc orlistat ức chế lipase làm ngăn cản tiêu hóa và hấp thu mỡ trong thức ăn.
 
@@ -5041,7 +5041,7 @@ Liraglutide là chất đồng vận thụ thể glucagon-like peptide-1 (GLP-1)
 
 | Liraglutide | Đồng vận thụ thể GLP-1 | 0,6 mg tiêm dưới da/ngày, tới liều tối đa 3 mg/ngày. | -6,2% tới -8,0% so với -0,2% tới -2,6% khi dùng placebo | Buồn nôn, nôn, tiêu chảy, táo bón, hạ đường huyết, nhiễm trùng đường hô hấp trên |
 
-## 4.2.3. Phẫu thuật béo phì
+## Phẫu thuật béo phì
 
 Xem xét chỉ định phẫu thuật béo phì khi $\text{BMI} \ge 40\text{ kg/m}^2$ hoặc $\text{BMI}$ từ $35 - 40\text{ kg/m}^2$ có kèm biến chứng của béo phì. Hiệu quả của phẫu thuật béo phì làm giảm cân đáng kể và duy trì giảm cân. Trên bệnh nhân đái tháo đường típ 2 phẫu thuật giảm cân có thể làm lui bệnh hoặc làm cải thiện các rối loạn đường huyết, rối loạn lipid máu, tăng huyết áp, những bệnh đồng mắc do tăng cân.
 
@@ -5053,11 +5053,11 @@ Biến chứng dài hạn của phẫu thuật béo phì bao gồm:
 - Giảm hấp thu gây thiếu sắt và các vitamin tan trong mỡ. Cần bổ sung các chất này và có kế hoạch theo dõi mật độ xương.
 - Tăng trầm cảm sau phẫu thuật. Do đó cần đánh giá và hỗ trợ tâm lý trước và sau khi phẫu thuật.
 
-# 5. PHÒNG NGỪA
+# PHÒNG NGỪA
 
 Ngăn ngừa từ khi quá cân không cho thành béo phì sẽ dễ hơn là điều trị bệnh nhân đã béo phì. Có nhiều yếu tố sinh bệnh béo phì do đó cần tác động vào nhiều khía cạnh khác nhau.
 
-## 5.1. Phòng ngừa quá cân, béo phì ở từng cá thể
+## Phòng ngừa quá cân, béo phì ở từng cá thể
 
 - Giảm tổng khẩu phần năng lượng cho phù hợp với năng lượng tiêu thụ.
 - Ăn bữa phụ hợp lý và chọn thức ăn uống có lợi cho sức khoẻ.
@@ -5065,14 +5065,14 @@ Ngăn ngừa từ khi quá cân không cho thành béo phì sẽ dễ hơn là �
 
 Hướng dẫn để hiểu rõ nguy cơ bệnh lý do béo phì.
 
-## 5.2. Phòng ngừa quá cân, béo phì trong cộng đồng
+## Phòng ngừa quá cân, béo phì trong cộng đồng
 - Có chính sách qui định cho việc dán nhãn thực phẩm có lợi cho sức khoẻ.
 - Nhà sản xuất thức ăn làm phần ăn nhỏ hơn.
 - Hạn chế quảng cáo thức ăn vặt, đặc biệt cho trẻ em.
 - Khuyến khích đi bộ, đạp xe, thể thao.
 - Qui định theo dõi cân nặng trẻ em, khuyến cáo kiểm soát cân nặng.
 
-# 6. KẾT LUẬN
+# KẾT LUẬN
 Béo phì là bệnh lý mạn tính có cơ chế phức tạp tương tác giữa các yếu tố nguy cơ của cá thể và tác động của môi trường. Cần đánh giá đầy đủ các nguy cơ biến chứng của béo phì. Điều trị béo phì cần can thiệp đa yếu tố. Biện pháp thay đổi lối sống về chế độ ăn và vận động thể lực có hiệu quả nhưng khó đạt mục tiêu và duy trì dài hạn. Điều trị dùng thuốc kết hợp với thay đổi lối sống để cải thiện hiệu quả giảm cân. Thuốc đồng vận thụ thể GLP-1 là nhóm thuốc mới cho thấy có hiệu quả tốt giảm cân. Phẫu thuật béo phì giảm cân đáng kể ở bệnh nhân béo phì nặng, nhưng cần kiểm soát biến chứng của phẫu thuật để đảm bảo an toàn dài hạn.
 
 ## TÀI LIỆU THAM KHẢO

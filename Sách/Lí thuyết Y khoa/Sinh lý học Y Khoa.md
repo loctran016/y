@@ -197,21 +197,21 @@ Bài 54. Đặc điểm hoạt động thần kinh cao cấp ở người – C�
 
 Nghiên cứu sinh lý học của máu là nghiên cứu chức năng của máu, các cơ chế hoạt động và điều hòa những chức năng đó. Những xét nghiệm về máu thường được dùng để đánh giá tình trạng sức khỏe và chẩn đoán bệnh. Dựa trên chức năng các thành phần trong máu, người thầy thuốc sẽ lựa chọn những xét nghiệm phù hợp với những mục đích phòng và chữa bệnh.
 
-## 1. CHỨC NĂNG CHUNG CỦA MÁU
+## CHỨC NĂNG CHUNG CỦA MÁU
 
-### 1.1. Chức năng vận chuyển khí, chất dinh dưỡng và các sản phẩm đào thải
+### Chức năng vận chuyển khí, chất dinh dưỡng và các sản phẩm đào thải
 
 Huyết cầu tố (hemoglobin) của hồng cầu và các chất kiềm của huyết tương chuyên chở $O_2$ và $CO_2$ trao đổi giữa phế nang và các tổ chức tế bào, thực hiện chức năng hô hấp. Máu vận chuyển các chất như glucose, các acid amin (amino acid), các acid béo (fatty acid), các vitamin,... đến cung cấp cho các tổ chức tế bào, thực hiện chức năng dinh dưỡng. Máu lưu thông khắp cơ thể lấy những chất cặn bã của chuyển hóa tế bào đưa đến các cơ quan bài xuất như thận, phổi, tuyến mồ hôi,... thực hiện chức năng đào thải.
 
-## 1.2. Chức năng bảo vệ cơ thể
+## Chức năng bảo vệ cơ thể
 
 Các loại bạch cầu của máu có khả năng thực bào, khử độc, tiêu diệt vi khuẩn. Trong máu có hệ miễn dịch lympho bào gồm lympho B và lympho T, các kháng thể, kháng độc tố, protein huyết tương có vai trò trong quá trình cầm máu,... tham gia vào cơ chế bảo vệ cơ thể.
 
-## 1.3. Chức năng thống nhất và điều hòa hoạt động cơ thể
+## Chức năng thống nhất và điều hòa hoạt động cơ thể
 
 Máu mang các hormon (hormone), các loại khí $O_2$ và $CO_2$, các chất điện giải khác nhau như $Ca^{++}$, $K^+$, $Na^+$,... để điều hòa hoạt động các nhóm tế bào, các cơ quan khác nhau trong cơ thể nhằm đảm bảo sự hoạt động đồng bộ của các cơ quan trong cơ thể. Máu còn có khả năng điều hòa nhiệt độ cơ thể một cách nhanh chóng làm cho các phần khác nhau trong cơ thể luôn có cùng một nhiệt độ tương đương như nhau. Máu góp phần duy trì sự hằng định của pH và áp lực thẩm thấu của dịch ngoại bào.
 
-# 2. TÍNH CHẤT CỦA MÁU
+# TÍNH CHẤT CỦA MÁU
 
 Máu là một loại mô liên kết đặc biệt gồm chất cơ bản là chất lỏng (huyết tương) và phần tế bào (huyết cầu). Máu động mạch có màu đỏ tươi (đủ oxy), máu tĩnh mạch có màu đỏ sẫm. Nên lưu ý máu động mạch phổi là máu tĩnh mạch và máu trong tĩnh mạch phổi là máu động mạch của vòng đại tuần hoàn. Tỉ trọng toàn phần của máu là $1,050 - 1,060$. Tỉ trọng máu ở nam có cao hơn máu nữ một ít. Tỉ trọng của huyết tương là $1,030$; tỉ trọng của huyết cầu là $1,100$. Tỉ trọng phụ thuộc vào nồng độ protein, huyết cầu và nồng độ các chất trong huyết tương. Tỉ trọng của máu so với nước là $3,8/1 - 4,5/1$, độ nhớt của huyết tương là $1,6/1 - 1,7/1$. Độ nhớt của máu phụ thuộc vào nồng độ protein và số lượng huyết cầu. Khi số lượng huyết cầu tăng hoặc khi nồng độ protein huyết tương tăng sẽ làm tăng độ nhớt của máu, sẽ khiến cho tim phải làm việc nhiều hơn để duy trì sự lưu thông của máu. Vì vậy, nếu tình trạng này kéo dài sẽ gây suy tim và tăng huyết áp. Áp suất thẩm thấu của máu bằng $7,5\text{ atm}$ (atmosphere), trong đó phần lớn là do muối $NaCl$, còn phần rất nhỏ là do các protein hòa tan, quyết định sự phân phối nước trong cơ thể. Độ pH của máu $= 7,39$; như vậy, máu có phản ứng kiềm yếu. pH của máu nghiêng về phía acid khi bị ngạt, bị sốc và nghiêng sang kiềm khi thở nhanh,...
 
@@ -231,7 +231,7 @@ Khối lượng máu trong cơ thể chiếm $7 - 9\%$ tổng trọng lượng c
 
 Huyết tương là một hỗn dịch có màu vàng nhạt với 91% là nước, 7% là protein và các thành phần khác như chất điện giải, chất dinh dưỡng, các khí hòa tan, sản phẩm bài tiết, hormon và các men chiếm 2%. Thể tích và thành phần của các chất có trong huyết tương được duy trì tương đối hằng định. Huyết tương tham gia vào nhiều chức năng quan trọng của máu do thành phần cấu tạo của nó.
 
-## 1. CÁC CHẤT ĐIỆN GIẢI CỦA HUYẾT TƯƠNG
+## CÁC CHẤT ĐIỆN GIẢI CỦA HUYẾT TƯƠNG
 
 Tổng lượng các chất điện giải chiếm 0,75% huyết tương, tồn tại dưới dạng các ion, gồm:
 
@@ -255,9 +255,9 @@ Các chất điện giải của huyết tương cung cấp nguyên liệu cần
 
 Điện giải đồ này sẽ thay đổi trong các trường hợp sốc, nôn ói nhiều, tiêu chảy,...
 
-## 2. CÁC CHẤT HỮU CƠ CỦA HUYẾT TƯƠNG
+## CÁC CHẤT HỮU CƠ CỦA HUYẾT TƯƠNG
 
-### 2.1. Protein huyết tương: $8,2\text{ g/100 mL}$
+### Protein huyết tương: $8,2\text{ g/100 mL}$
 
 Không như các protein có trong các loại mô liên kết lỏng lẻo khác, thành phần protein trong huyết tương tồn tại dưới dạng hòa tan. Protein huyết tương chiếm $7 - 8\%$ gồm có: albumin (chiếm $38\%$), globulin ($38\%$) và fibrinogen ($4\%$). Bằng phương pháp điện di protein, người ta phân chia các protein huyết tương thành bốn phân suất lớn: albumin, globulin $\alpha$, $\beta$, $\gamma$ (**Hình 1.1**). Mỗi phân suất gồm nhiều loại protein khác nhau hợp thành, do đó các chức năng của protein huyết tương rất phong phú.
 
@@ -265,25 +265,25 @@ Không như các protein có trong các loại mô liên kết lỏng lẻo khá
 
 **Hình 1.1.** Sơ đồ điện di và mẫu điện di huyết tương của người bình thường cho thấy thành phần của protein huyết tương (theo Vũ Đình Vinh. *Hướng dẫn sử dụng các xét nghiệm sinh hóa*. NXB Y học Hà Nội, 2001, trang 40)
 
-### 2.1.1. Chức năng tạo áp suất keo của máu
+### Chức năng tạo áp suất keo của máu
 
 Albumin và muối natri clorua góp phần tạo nên áp suất thẩm thấu của máu. Khả năng của albumin tạo nên áp suất thẩm thấu (áp suất keo) là nhờ các phân tử protein có khả năng giữ một lớp nước xung quanh, do đó giữ được nước lại trong mạch máu. Trong $7,5\text{ atm}$ áp suất của huyết tương, chỉ có $1/30\text{ atm}$ ($\sim 28\text{ mmHg}$) là do protein (chủ yếu là albumin). Tuy áp suất keo nhỏ, nhưng rất quan trọng, vì nó ảnh hưởng lớn tới sự trao đổi nước giữa hai bên thành mao mạch, giữ cân bằng nước giữa máu và dịch kẽ tế bào. Albumin được gan tổng hợp từ các acid amin tự do nhờ máu mang tới. Vì vậy, trong các bệnh làm giảm chức năng gan hay bệnh suy dinh dưỡng nặng, albumin trong máu giảm làm áp suất keo giảm, nước trong mạch thoát ra đọng trong các khoảng gian bào, gây nên hiện tượng phù.
 
-### 2.1.2. Chức năng vận chuyển
+### Chức năng vận chuyển
 
 Nhiều loại protein huyết tương là những chất chuyên chở các chất khác trong hệ tuần hoàn, phản ứng như một cơ chất (substrate) để tác dụng với chất khác. Albumin chuyên chở các acid béo tự do, cholesterol, $\text{Ca}^{++}$, $\text{Mg}^{++}$,... Nhiều loại protein thuộc các phân suất $\alpha$-globulin,
 
 $\beta$-globulin chuyên chở triglycerid, phospholipid, các hormon steroid của các tuyến sinh dục và thượng thận. Ceruloplasmin (phân suất của globulin) chuyên chở Cu. Transferrin, một loại protein khác thuộc phân suất globulin chuyên chở Fe.
 
-### 2.1.3. Chức năng bảo vệ cơ thể
+### Chức năng bảo vệ cơ thể
 
 Các gamma-globulin có vai trò quan trọng trong chức năng tự bảo vệ cơ thể, nó là những kháng thể có tác dụng trung hòa các kháng nguyên, tạo khả năng miễn dịch cho cơ thể. Đó là những globulin miễn dịch Ig (immunoglobulin) gồm năm loại: IgG, IgA, IgM, IgD, IgE. Nồng độ Ig trong huyết tương tăng chứng tỏ cơ thể đang phản ứng lại các kháng nguyên và giảm trong các bệnh chức năng của các lympho giảm sút như trong các bệnh bạch cầu dòng hạt, bệnh thiếu lympho bẩm sinh,...
 
-### 2.1.4. Chức năng gây đông máu
+### Chức năng gây đông máu
 
 Các yếu tố gây đông máu: I, II, V, VII, IX, X của huyết tương đều là protein. Tất cả những yếu tố đó đều thuộc globulin và do gan sản xuất. Sự hoạt hóa của các yếu tố gây đông máu làm biến đổi fibrinogen thành fibrin (sợi huyết) tham gia hình thành cục máu đông. Huyết thanh (serum) là huyết tương đã được loại bỏ các yếu tố đông máu, đặc biệt là fibrinogen.
 
-### 2.1.5. Các protein huyết tương khác
+### Các protein huyết tương khác
 
 Trong huyết tương còn có một số chất khác. Các chất urê, creatin, creatinin,... là những sản phẩm bài tiết của các tế bào, là những nitơ phi protein. Các acid amin tự do là những nguyên liệu cần thiết cho các hoạt động tạo hình và sinh năng lượng của tế bào. Một số enzyme có bản chất protein như GOT, GPT,... là những thành phần nội bào cũng có nồng độ nhất định trong huyết tương, sẽ tăng trong những bệnh viêm gan do virus, tắc mạch vành,...
 
@@ -291,11 +291,11 @@ Với những chức năng quan trọng nêu trên, số lượng mỗi loại p
 
 Ở người Việt Nam trưởng thành, bình thường protein huyết tương là $8,2\text{ g}/100\text{ mL}$, trong đó, albumin khoảng $57\%$, globulin $\alpha \sim 12\%$, globulin $\beta \sim 12\%$ và globulin $\gamma \sim 19\%$.
 
-## 2.2. Lipid huyết tương
+## Lipid huyết tương
 
 Lipid huyết tương không có ở dạng tự do; ngoài một lượng nhỏ acid béo tự do, diglycerid, triglycerid, cholesterol thì lipid của huyết tương kết hợp với các protein thành hợp chất hòa tan lipoprotein. Các lipid của huyết tương tham gia vào những chức năng quan trọng sau:
 
-### 2.2.1. Chức năng vận chuyển
+### Chức năng vận chuyển
 
 - **Chylomicron** là phân suất nặng nhất trong các lipoprotein huyết tương, trọng lượng phân tử lên đến 5.000 triệu, đường kính khoảng $0,1\text{ }\mu\text{m}$; thành phần chủ yếu là triglycerid. Chylomicron được vận chuyển vào cơ thể qua hệ bạch huyết.
 - **$\alpha$-lipoprotein (HDL: high-density lipoprotein)**: là phân suất nhẹ nhất, có đường kính nhỏ nhất trong các lipoprotein huyết tương, thành phần chủ yếu là protein chứa đựng hầu như toàn bộ phospholipid của huyết tương, vận chuyển lipid cholesterol dư thừa từ các tổ chức về gan. Người ta gọi HDL là chất dọn dẹp vữa xơ động mạch hay “chất mỡ có ích”. HDL chia hai loại: loại hoạt động và loại không hoạt động. Chỉ có loại hoạt động mới có tác dụng dự
@@ -308,14 +308,14 @@ phòng bệnh tim mạch, chống viêm. Trong các bệnh mạn tính có thể
 
 - **$\beta$-lipoprotein** (**LDL: low-density lipo protein**) là lipoprotein có tỉ trọng thấp, do chuyển hóa từ VLDL và IDL, có nhiệm vụ vận chuyển cholesterol đến các tổ chức. LDL là thành phần có liên quan trực tiếp đến cơ chế hình thành mảng xơ vữa động mạch và là phân suất được chú ý nhiều vì liên quan nhiều đến các bệnh tim mạch. LDL là phương tiện vận chuyển chủ yếu của cholesterol huyết tương và có thể vận chuyển caroten.
 
-### 2.2.2. Chức năng dinh dưỡng
+### Chức năng dinh dưỡng
 - Acid béo tự do trong huyết tương là nguyên liệu để tổng hợp lipid các loại.
 - Thể ceton là nguồn năng lượng cho tất cả các loại tế bào (trừ tế bào thần kinh) vào lúc ngoài hấp thu hay nhịn đói.
 - Cholesterol huyết tương là nguyên liệu để tổng hợp nhiều chất quan trọng như hormon của các tuyến thượng thận và sinh dục, thành phần của mật. Cholesterol là vật liệu nền cho các tế bào, là một trong các thành phần chủ yếu của các màng tế bào đặc biệt là màng tế bào não. Cholesterol tham gia vào sự hấp thu các vitamin. Tuy nhiên, khi lượng cholesterol quá cao sẽ lắng đọng ở thành mạch máu gây xơ vữa động mạch.
 
 Vì có những chức năng quan trọng trên, nên hàm lượng lipid toàn phần của huyết tương cũng như tỉ lệ giữa các thành phần được điều hòa chặt chẽ. Trong máu ngoại vi của người Việt Nam trưởng thành bình thường, lipid toàn phần có hàm lượng $\sim 776 \pm 45\text{ mg/100 mL}$, hàm lượng này thay đổi theo tuổi, giới, chế độ dinh dưỡng, khí hậu. Ví dụ: lipid tăng lên sau bữa ăn nhiều mỡ, trong giai đoạn đầu nhịn đói hoặc khi có thai.
 
-## 2.3. Carbohydrate huyết tương
+## Carbohydrate huyết tương
 Hầu hết carbohydrate huyết tương ở dưới dạng glucose tự do, hoặc những chất chuyển hóa của nó (lactate) và một số protein chứa đựng đường. Đó là nguồn năng lượng và nguyên liệu để tổng hợp nhiều chất quan trọng của các tế bào, đặc biệt là các tế bào não và tim. Do đó, chức năng chủ yếu của carbohydrate huyết tương là dinh dưỡng.
 
 Điều hòa nồng độ glucose trong huyết tương là một trong những cơ chế điển hình điều hòa giữ tính hằng định nội môi. Nồng độ glucose trong máu người Việt Nam trưởng thành bình thường đo vào buổi sáng sớm, chưa ăn, nghỉ ngơi, là $90 \pm 13\text{ mg/100 mL}$. Khi ăn nhiều đường ($50\text{ g}$ đường) thì nồng độ này chỉ tăng trong khoảng $1 - 2$ giờ rồi trở lại bình thường. Còn khi nhịn đói thì nó giảm sút không đáng kể nhờ những cơ chế điều hòa.
@@ -328,7 +328,7 @@ trong máu với Hb của hồng cầu. $\text{HbA}_{1\text{c}}$ tồn tại tro
 
 - Ngoài ra, trong máu còn có acid lactic có nồng độ từ $0,10 - 0,20\text{ g/L}$ lúc nghỉ ngơi, lúc vận động cơ mạnh thì lượng acid lactic có thể tăng rất cao tới $10 - 20$ lần so với lúc bình thường.
 
-## 2.4. Vitamin huyết tương
+## Vitamin huyết tương
 Trong huyết tương có hầu hết các vitamin. Vitamin huyết tương là nguồn cung cấp cho tế bào. Hàm lượng các vitamin trong máu thay đổi tùy theo chế độ dinh dưỡng.
 
 ## CÂU HỎI TỰ LƯỢNG GIÁ
@@ -416,9 +416,9 @@ PGS.TS.BS. Mai Phương Thảo
 
 Hồng cầu (red blood cell, erythrocyte) chiếm khoảng 95% tổng số tế bào máu. Bạch cầu (white blood cell, leukocyte) và tiểu cầu (platelet, thrombocyte) chiếm 5% thể tích thành phần huyết cầu. Số lượng của hồng cầu nhiều hơn bạch cầu khoảng 700 lần và cao hơn tiểu cầu là 17 lần.
 
-## 1. HÌNH THỂ, THÀNH PHẦN CẤU TẠO VÀ SỐ LƯỢNG HỒNG CẦU
+## HÌNH THỂ, THÀNH PHẦN CẤU TẠO VÀ SỐ LƯỢNG HỒNG CẦU
 
-### 1.1. Hình thể
+### Hình thể
 Hồng cầu (red blood cell, erythrocyte) chiếm khoảng 95% tổng số tế bào máu, là những tế bào không nhân, hình đĩa, lõm hai mặt (**Hình 2.1**). Đường kính của hồng cầu từ $7 - 8\ \mu\text{m}$. Chiều dày tế bào ở trung tâm là $1\ \mu\text{m}$ và ở ngoại vi là $2 - 3\ \mu\text{m}$. Cấu trúc hình đĩa lõm hai mặt thích hợp với khả năng vận chuyển khí của hồng cầu vì:
 
 - Làm tăng diện tích tiếp xúc của hồng cầu lên 30% so với hồng cầu hình cầu. Tổng diện tích tiếp xúc của hồng cầu trong cơ thể là $3.000\ \text{m}^2$.
@@ -433,7 +433,7 @@ Trong một số bệnh, hồng cầu có hình thể bất thường (hồng c�
 
 Hình 2.1. Hình dạng hồng cầu
 
-## 1.2. Thành phần cấu tạo
+## Thành phần cấu tạo
 
 Hồng cầu có màng bán thấm bao quanh. Màng hồng cầu không cho chất keo thấm qua (protein, lipid); đối với các ion muối khoảng, tính thấm của màng cũng không đồng đều: các ion $\text{H}^+$, $\text{OH}^-$, $\text{HCO}_3^-$ và một số anion hữu cơ thấm qua dễ dàng, các ion $\text{K}^+$, $\text{Na}^+$, $\text{Ca}^{++}$ thấm qua rất ít và chậm hoặc không qua được ($\text{Mg}^{++}$).
 
@@ -456,7 +456,7 @@ Thành phần hồng cầu:
 
 Màng hồng cầu gồm ba lớp: lớp ngoài, lớp lipid, lớp trong cùng.
 
-### 1.2.1. Lớp ngoài** là glycoprotein, glycolipid và acid sialic, có nhiều lỗ nhỏ (khoảng 100.000 lỗ), đường kính mỗi lỗ $\sim 3 - 4$ Amstrong. Trong trường hợp số lỗ tăng (bệnh lý hồng cầu lưỡi liềm), hoạt động trao đổi chất tăng, làm mất nhiều năng lượng nên hồng cầu dễ bị bể. Màng hồng cầu đưa ra ngoài các phân tử acid sialic tích điện âm, vì vậy, các hồng cầu không dính vào nhau. Trong một số trường hợp bệnh lý về cấu tạo màng hoặc do dùng một số thuốc có khả năng kết hợp với acid sialic, làm mất điện tích âm của một số hồng cầu, nên hồng cầu dính vào nhau làm thay đổi tốc độ lắng máu.
+### Lớp ngoài** là glycoprotein, glycolipid và acid sialic, có nhiều lỗ nhỏ (khoảng 100.000 lỗ), đường kính mỗi lỗ $\sim 3 - 4$ Amstrong. Trong trường hợp số lỗ tăng (bệnh lý hồng cầu lưỡi liềm), hoạt động trao đổi chất tăng, làm mất nhiều năng lượng nên hồng cầu dễ bị bể. Màng hồng cầu đưa ra ngoài các phân tử acid sialic tích điện âm, vì vậy, các hồng cầu không dính vào nhau. Trong một số trường hợp bệnh lý về cấu tạo màng hoặc do dùng một số thuốc có khả năng kết hợp với acid sialic, làm mất điện tích âm của một số hồng cầu, nên hồng cầu dính vào nhau làm thay đổi tốc độ lắng máu.
 
 Tốc độ lắng máu ($\text{mm}$) tuổi từ $17 - 45$:
 - Nam:
@@ -489,12 +489,12 @@ Số lượng hồng cầu thay đổi trong các trường hợp bệnh lý:
 
 - Số lượng hồng cầu giảm trong các bệnh thiếu máu, xuất huyết,...
 
-## 2. CHỨC NĂNG HỒNG CẦU
+## CHỨC NĂNG HỒNG CẦU
 
-### 2.1. Chức năng hô hấp
+### Chức năng hô hấp
 Chức năng hô hấp là chức năng chính của hồng cầu. Chức năng này được thực hiện nhờ huyết cầu tố (hemoglobin) chứa trong hồng cầu.
 
-### 2.1.1. Số lượng hemoglobin trong hồng cầu
+### Số lượng hemoglobin trong hồng cầu
 Tỉ lệ phần trăm tính theo trọng lượng của các thành phần của hemoglobin như sau:
 
 **Sơ đồ: Thành phần của hemoglobin**
@@ -508,7 +508,7 @@ Nồng độ hemoglobin bình thường trung bình từ 13 – 16 g/100 mL máu
 
 Mỗi hồng cầu có khoảng 34,6 – 35 microgam hemoglobin. Hemoglobin được màng hồng cầu bảo vệ. Trong những trường hợp bệnh lý (nọc độc rắn, bệnh bẩm sinh,...) sức bền màng hồng cầu giảm, hồng cầu bị bể trong mạch máu, hemoglobin giải phóng vào huyết tương, không còn bảo đảm được chức năng vận chuyển khí.
 
-### 2.1.2. Sự thành lập hemoglobin
+### Sự thành lập hemoglobin
 Nhờ chất đồng vị phóng xạ người ta đã biết được sự thành lập hemoglobin. Sự tổng hợp Hb bắt đầu từ giai đoạn tiền nguyên hồng cầu, tiếp tục cho đến tận cùng giai đoạn hồng cầu lưới: succinyl-CoA kết hợp với glycin để thành lập hợp chất pyrol (pyrrole). Sau đó, 4 phân tử pyrol sẽ kết hợp lại thành một protoporphyrin. Một trong những hợp chất protoporphyrin được đặt tên là protoporphyrin IX được kết hợp với sắt để tạo thành phân tử hem (heme) (Hình 2.2). Cuối cùng bốn phân tử hem kết hợp với một phân tử globin để tạo thành hemoglobin; ứng dụng chế tạo máu nhân tạo. Trong sự thành lập hemoglobin ngoài các chất cần thiết như các acid amin, sắt, còn có một số chất phụ khác như chất đồng, pyridoxin ($B_6$) hoặc cobalt, nickel,... làm vai trò chất xúc tác.
 
 1) 2 Succinyl-CoA + 2 glycin $\rightarrow$ pyrol
@@ -527,8 +527,8 @@ Hemoglobin là một protein màu có phân tử lượng 68000, có khả năng
 
 **Hình 2.3.** Cấu trúc của hemoglobin
 
-## 2.1.3. Chức năng hô hấp của hemoglobin
-### 2.1.3.1. Hemoglobin vận chuyển oxy từ phổi đến mô
+## Chức năng hô hấp của hemoglobin
+### Hemoglobin vận chuyển oxy từ phổi đến mô
 Hb gắn với $O_2$ tạo thành oxyhemoglobin ($HbO_2$). Hb gắn oxy có màu đỏ tươi, trong khi Hb không gắn với oxy có màu đỏ sẫm hơn. Oxy được gắn với $Fe^{++}$ trong thành phần phần hem. Hb chịu trách nhiệm chuyên chở khoảng 98,5% tổng lượng oxy trong máu. Khoảng 1,5% oxy ở trong huyết tương dưới dạng hòa tan.
 
 Một phân tử Hb có thể gắn với bốn phân tử $O_2$. Sự gắn với một phân tử $O_2$ đầu tiên vào Hb làm tăng ái lực của Hb với phân tử $O_2$ tiếp theo.
@@ -546,7 +546,7 @@ Trong trường hợp máu tiếp xúc với nhiều loại thuốc khác nhau v
 
 Các yếu tố ảnh hưởng lên ái lực của $\text{Hb}$ và $\text{O}_2$: (1) nhiệt độ tăng làm $\text{Hb}$ giảm ái lực đối với $\text{O}_2$, $\text{Hb}$ giao $\text{O}_2$ cho mô dễ dàng hơn; (2) pH giảm làm $\text{Hb}$ giảm ái lực đối với $\text{O}_2$ (ví dụ khi $\text{CO}_2$ trong mô tăng); (3) chất 2,3-DPG (2,3-diphospho glycerate) có nhiều trong hồng cầu làm tăng sự nhả $\text{O}_2$ từ $\text{HbO}_2$ (2,3-DPG hồng cầu tăng khi lên vùng cao, $\text{O}_2$ giao cho mô; 2,3-DPG cũng tăng khi hoạt động); (4) hợp chất phosphate thải ra lúc hoạt động làm giảm ái lực với $\text{O}_2$ và (5) phân áp $\text{CO}_2$ tăng làm tăng phân ly $\text{HbO}_2$.
 
-## 2.1.3.2. Hemoglobin vận chuyển carbon dioxid ($\text{CO}_2$)
+## Hemoglobin vận chuyển carbon dioxid ($\text{CO}_2$)
 
 Một phần nhỏ, khoảng $20\%$, $\text{CO}_2$ trong máu được kết hợp với $\text{Hb}$ để tạo thành carbaminohemoglobin. $\text{CO}_2$ kết hợp vào $\text{Hb}$ qua các nhóm amin ($\text{NH}_2$) của globin. Đây là phản ứng thuận nghịch còn gọi là phản ứng carbamin.
 
@@ -559,15 +559,15 @@ $$\text{CO}_2 + \text{H}_2\text{O} \ \rightleftharpoons \ \text{H}^+ + \text{HCO
 
 Hai mươi ba phần trăm lượng $\text{CO}_2$ trong máu được vận chuyển dưới dạng kết hợp với $\text{Hb}$ hoặc các protein khác có trong máu, $7\% \text{CO}_2$ còn lại tồn tại dưới dạng hòa tan trong huyết tương.
 
-### 2.1.3.3. Hemoglobin kết hợp với CO (oxid cacbon hay cacbon monoxid)
+### Hemoglobin kết hợp với CO (oxid cacbon hay cacbon monoxid)
 
 CO là một chất khí được tạo ra do sự đốt cháy không hoàn toàn của các hợp chất hydrocarbon. CO gắn với sắt trong phân tử Hb để tạo thành carboxyhemoglobin với ái lực cao gấp 210 lần so với phản ứng gắn với O$_2$ (Hb + CO $\rightarrow$ HbCO bền vững), làm cho phần tử Hb không còn khả năng kết hợp với O$_2$ nữa. HbCO là một hợp chất rất bền vững và không vận chuyển được oxy, gây tình trạng ngộ độc, đau đầu, mất ý thức và có thể dẫn đến tử vong nếu tiếp xúc với CO lâu. Một lượng lớn oxy có thể làm phân ly HbCO, vì vậy muốn trị ngộ độc CO, bệnh nhân cần được tách khỏi nguồn CO và được cho thở oxy 100%.
 
-### 2.1.4. Các loại hemoglobin
+### Các loại hemoglobin
 
 Ở người bình thường có hai loại hemoglobin là HbA (Adult) ở người trưởng thành và HbF (Fetus) ở bào thai. Trong HbA globin gồm 2 chuỗi $\alpha$ và $\beta$ ($\alpha2 \beta2$). Trong HbF phần globin gồm hai chuỗi $\alpha$ và $\gamma$ ($\alpha2 \gamma2$). Bình thường sau khi đứa trẻ ra đời HbF được thay thế HbA. Thứ tự của các acid amin trong chuỗi polypeptit của phần globin của hemoglobin đã được xác định trong gen (chuỗi $\alpha$ do gen HBA1 và HBA2 trên NST số 16; chuỗi $\beta$ do gen HBB trên NST 11). Khi những gen này bị biến di, sẽ xảy ra sản xuất các Hb khác như HbS, HbC, HbE, HbD, HbG, HbJ,... Có những loại phân tử Hb bất thường không gây ra các triệu hợp bệnh lý. Ví dụ: bệnh thiếu máu do các thay đổi cấu trúc của Hb, làm hình dạng hồng cầu thành hình lưỡi liềm, dễ bể khi đi qua mao mạch, gây thiếu máu.
 
-### 2.1.5. Sự thoái biến hemoglobin
+### Sự thoái biến hemoglobin
 
 Đời sống trung bình của hồng cầu trong máu ngoại vi khoảng 120 ngày ở nam và 110 ngày ở nữ. Các tế bào hồng cầu ở trong máu tuần hoàn không có nhân, nhưng có chứa những chất men cần thiết cho sự dị hóa glucose, những chất khác và sự sử dụng oxy. Hệ thống chuyển hóa này ở hồng cầu càng già càng trở nên ít hoạt động hơn. Màng hồng cầu khi già trở nên cứng độn, dễ bể và các tế bào khi khối bị toàn hoàn. Khi các hồng cầu già bị phá vỡ trong hệ thống võng nội mô (reticulo-endothelial system), Hb được tách ra thành globin và hem. Globin được chuyển hóa như các protein khác trong cơ thể, còn phần hem được phân hủy như sau: đầu tiên, Fe được tách ra và được giải phóng vào huyết tương, transferrin sẽ vận chuyển Fe đến tủy xương để tạo hồng cầu mới, hoặc đến gan và các tổ chức khác để dự trữ dưới dạng ferritin. Phần còn lại của hem biến thành bilirubin. Bilirubin vào máu và được đưa đến gan. Tại gan, bilirubin kết hợp với acid glycuronic và được bài xuất vào hệ thống ống mật rồi vào ruột thành urobilinogen. Đa số urobilinogen
 
@@ -590,7 +590,7 @@ Hình 2.4. Sự thoái biến hemoglobin được đào thải theo phân dướ
 
 Bilirubin rất độc đối với hệ thần kinh. Khi bị tích lũy trong cơ thể nó có thể làm tổn thương ng các tế bào thần kinh. Tăng bilirubin trong máu gây vàng da, niêm mạc và mắt. Tăng bilirubin trong máu hay gặp ở trẻ sơ sinh do một số hồng cầu bị vỡ giải phóng bilirubin trong khi gan của trẻ sơ sinh chưa đủ khả năng bài xuất bilirubin thông qua phản ứng kết hợp với acid glucuromic. Tuy nhiên, bilirubin là một sắc tố nhạy cảm với ánh sáng và bị phân hủy khi tiếp xúc với ánh sáng có bước sóng gần tia cực tím. Vì vậy, cho trẻ bị vàng da sơ sinh tiếp xúc với bước sóng thích hợp trong lồng kính, bilirubin được giữ ở nồng độ thấp cho đến khi gan của đứa trẻ đủ khả năng bài xuất bilirubin.
 
-## 2.2. Chức năng miễn dịch hồng cầu
+## Chức năng miễn dịch hồng cầu
 
 - Giữ lấy các phức hợp kháng nguyên – kháng thể – bổ thể tạo thuận lợi cho quá trình thực bào. Các điểm tiếp nhận ở mặt ngoài của hồng cầu cho thấy các phức hợp miễn dịch có khả năng bám vào hồng cầu nhiều gấp 500 – 1.000 lần so với bám vào bạch cầu.
 
@@ -598,7 +598,7 @@ Bilirubin rất độc đối với hệ thần kinh. Khi bị tích lũy trong 
 
 - Các kháng nguyên của màng hồng cầu đặc trưng của các nhóm máu.
 
-## 2.3. Chức năng điều hòa cân bằng toan – kiềm của cơ thể
+## Chức năng điều hòa cân bằng toan – kiềm của cơ thể
 
 Hb trong hồng cầu là một hệ thống đệm quan trọng. Nhân imidazol của histidin trong globin có một sự cân bằng giữa dạng acid và dạng kiềm nên pH ít thay đổi (Hình 2.5). Tác dụng đệm của Hb chiếm 70% tác dụng đệm của máu toàn phần.
 
@@ -608,23 +608,23 @@ $$N \ \ \_\_\_\_\_ \_ C = C \_ \dots \_ NH_2 \ \ N \ \ \_\_\_\_\_ \_ C = C \_ \d
 
 Hình 2.5. Dạng acid và dạng kiềm của nhân imidazol của histidine
 
-## 2.4. Chức năng tạo áp suất keo: những thành phần cấu tạo của hồng cầu phần lớn là protein, nên góp phần tạo áp suất keo của máu.
+## Chức năng tạo áp suất keo: những thành phần cấu tạo của hồng cầu phần lớn là protein, nên góp phần tạo áp suất keo của máu.
 
-# 3. SỰ ĐIỀU HÒA SẢN XUẤT HỒNG CẦU (Erythropoiesis)
+# SỰ ĐIỀU HÒA SẢN XUẤT HỒNG CẦU (Erythropoiesis)
 
-## 3.1. Nơi sản sinh hồng cầu
+## Nơi sản sinh hồng cầu
 
 Hồng cầu được sinh sản ngay từ trong bào thai, nhưng từ lúc còn trong bào thai tới lúc cơ thể trưởng thành, hồng cầu được sản xuất ở những cơ quan khác nhau. Trong những tuần đầu của phôi, hồng cầu được sinh ra từ nội mô mạch máu trong các tiểu đảo Wolff và Pander. Đó là những hồng cầu to, gọi là nguyên hồng cầu. Từ tháng thứ ba trở đi gan, lách, tuyến ức và hạch lympho sinh ra hồng cầu có nhân. Từ tháng thứ năm trở đi cho tới khi thai lọt lòng, phát triển, trưởng thành,... tủy xương là nơi duy nhất sản sinh ra hồng cầu. Ở trẻ em dưới 5 tuổi, tủy của tất cả các xương đều có khả năng sinh hồng cầu. Sau đó, tủy của xương dài dần dần mỡ hóa gọi là tủy vàng, không sinh hồng cầu nữa. Sau 20 tuổi, chỉ có tủy các xương dẹp như xương ức, xương sườn, xương sống, xương sọ, xương chậu,... là nơi sản sinh hồng cầu. Sự sản sinh hồng cầu của những tủy xương này cũng giảm dần khi tuổi tăng lên. Vì vậy, ở những người cao tuổi thường thiếu máu nhẹ. Trong một số bệnh về máu, hồng cầu có thể được tạo ra ở bên ngoài tủy xương như ở gan và lách.
 
-## 3.2. Sự sản sinh hồng cầu
+## Sự sản sinh hồng cầu
 
 Trong điều kiện sinh lý, khoảng 2,5 triệu hồng cầu bị phá hủy mỗi giây. Tuy nhiên, tủy xương sản xuất từ 0,5 – 1% hồng cầu để thay thế 1% hồng cầu chết mỗi ngày trong máu ngoại vi và trong lách. Khi có nhu cầu (bệnh tán huyết nặng), tủy xương có thể tăng sản xuất gấp 6 – 8 lần so với bình thường. Các tế bào gốc (stem cells) tạo nên các tiền nguyên hồng cầu (proerythroblasts). Hồng cầu trưởng thành là kết quả của hàng loạt quá trình phân chia tế bào. Hồng cầu non là những tế bào có nhân, dần dần các nhân đông đặc và teo lại. Đến giai đoạn nguyên hồng cầu ưa acid, nhân tế bào lệch về một phía rồi bị đẩy ra ngoài, trở thành hồng cầu lưới với mạng lưới nội bào bắt màu kiềm. Hồng cầu lưới xuyên mạch ra máu ngoại vi, sau 24 giờ mạng lưới biến mất, hồng cầu lưới trở thành hồng cầu trưởng thành. Tỉ lệ hồng cầu lưới trong máu ngoại vi khoảng $0,7 – 0,9\%$ tổng số hồng cầu (nam: $1,2 \pm 0,4\%$; nữ: $1,7 \pm 0,7\%$). Sự tổng hợp hemoglobin bắt đầu từ giai đoạn nguyên hồng cầu ưa kiềm và ngày càng tăng dần. Đến đoạn nguyên hồng cầu ưa acid, nồng độ hemoglobin trong hồng cầu đạt mức bão hòa ($34\%$).
 
-## 3.3. Các chất cần thiết cho sự thành lập hồng cầu
+## Các chất cần thiết cho sự thành lập hồng cầu
 
 Trong quá trình tạo hồng cầu và Hb rất cần một số chất như acid amin, sắt, đồng, vitamin $\text{B}_2$, vitamin $\text{B}_{12}$ và acid folic. Thiếu một trong những chất này có thể gây thiếu máu.
 
-### 3.3.1. Vitamin $\text{B}_{12}$
+### Vitamin $\text{B}_{12}$
 
 $\text{B}_{12}$ cần thiết để biến đổi ribonucleotit (ribonucleotide) thành deoxyribonucleotit (deoxyribonucleo-tide), một trong những giai đoạn quan trọng trong sự tạo thành ADN. Do đó, thiếu $\text{B}_{12}$ sẽ ngăn chặn sự phân chia tế bào và sự trưởng thành của nhân. Đối với sự sản xuất hồng cầu, thiếu $\text{B}_{12}$ sẽ gây ức chế sự sản xuất hồng cầu. Các tế bào nguyên hồng cầu (erythroblast) của tủy xương trở nên lớn hơn bình thường, được gọi là hồng cầu non lớn (megaloblast) và hồng cầu trưởng thành có kích thước lớn được đặt tên là đại hồng cầu (macrophyte), hình quả trứng lớn không đồng đều. Các đại hồng cầu sau khi vào tuần hoàn không thực hiện được chức năng chuyên chở oxy do chúng dễ bị bể, gây thiếu máu ác tính (gọi là **thiếu máu hồng cầu khổng lồ**). Trong bệnh thiếu máu ác tính, không phải do thiếu $\text{B}_{12}$ trong thức ăn mà do cơ thể không hấp thu được $\text{B}_{12}$ vì dạ dày thiếu sự bài tiết yếu tố nội tại (là chất tiết ra từ phần đáy và thân dạ dày, bản chất là mucopolysaccharide hoặc mucopolypeptid). Yếu tố nội tại (intrinsic factor, IF) sẽ kết hợp với $\text{B}_{12}$ để tạo thành một hợp chất thích ứng trong cơ chế hấp thu ở ruột (**Hình 2.6**). Cơ chế đó được thực hiện như sau. Đầu tiên, yếu tố nội tại kết hợp một cách chặt chẽ với $\text{B}_{12}$. Trong sự liên kết này B12 sẽ được hấp thu chủ động ở tế bào niêm mạc $1/3$ cuối của ruột non, đồng thời giúp vitamin B12 được bảo vệ khỏi sự phá hủy của các men tiêu hóa dạ dày ruột. Tiếp đến, cũng trong dạng kết hợp này $\text{B}_{12}$ và yếu tố nội tại dính vào màng của tế bào niêm mạc ruột. Cuối cùng, $\text{B}_{12}$ và yếu tố nội tại được chuyển vào trong tế bào trong các túi đơn bào và khoảng 4 giờ sau đó các $\text{B}_{12}$ tự do được phóng thích vào máu.
 
@@ -634,10 +634,10 @@ Vitamin $\text{B}_{12}$ hấp thu chủ động ở hồi tràng sẽ được d
 
 **Hình 2.6.** Vitamin B12 và yếu tố nội tại trong quá trình sản xuất hồng cầu
 
-### 3.3.2. Acid folic
+### Acid folic
 Acid folic là một vitamin tan trong nước, có nhiều trong rau cải xanh, hoa quả, óc, gan, thịt. Tuy nhiên, dễ bị phá hủy do quá trình chế biến; hằng ngày cơ thể cần $50 - 100\text{ }\mu\text{g}$ chất này. Acid folic cần thiết cho sự trưởng thành các hồng cầu do tăng sự methyl hóa quá trình thành lập ADN. Sự hấp thu acid folic diễn ra ở ruột, nhưng chủ yếu là ở hồng tràng dưới dạng monoglutamate. Thiếu acid folic có thể do cung cấp thiếu (suy dinh dưỡng, không ăn các loại rau xanh, nghiện rượu) hoặc do tăng nhu cầu (đa thai, thiếu máu tán huyết, ung thư) hay do dùng các thuốc ức chế miễn dịch.
 
-### 3.3.3. Chất sắt
+### Chất sắt
 Sắt là một chất quan trọng không chỉ cần thiết cho sự thành lập hemoglobin mà còn cần cho nhiều yếu tố thiết yếu khác trong cơ thể (như myoglobin, cytochromes, peroxidase, catalase,...). Tổng lượng sắt trong cơ thể trung bình có từ $4 - 5\text{ gram}$, trong đó $65\%$ là ở dạng hemoglobin, $4\%$ ở dạng myoglobin. Sắt được hấp thu bằng cơ chế chủ động. Sắt được hấp thu dưới dạng $\text{Fe}^{2+}$ (ferrous ion) hơn là ở dạng $\text{Fe}^{3+}$ (ferric ion). Do đó, để trị bệnh thiếu máu do thiếu $\text{Fe}$, người ta thường dùng thuốc viên dưới dạng $\text{Fe}^{2+}$.
 
 Sự chuyên chở và dự trữ chất sắt trong cơ thể theo cơ chế sau: khi chất sắt được hấp thu từ ruột, nó nhanh chóng kết hợp với $\beta$-globulin (apotransferrin) để tạo thành transferrin. Dưới dạng này, sắt kết hợp một cách lỏng lẻo với phân tử globulin nên dễ dàng được phóng thích khi các mô của cơ thể cần. Chất sắt dư thừa trong máu sẽ được dự trữ trong hầu hết các tế bào của cơ thể, đặc biệt là trong tế bào gan. $60\%$ số sắt dư sẽ được dự trữ ở gan và ít hơn ở các tế bào lưới nội mô trong tủy xương. Tại bào tương của các tế bào dự trữ sắt, sắt kết hợp chủ yếu với apoferritin để tạo thành ferritin. Một lượng nhỏ sắt được dự trữ dưới một dạng không hòa tan là hemosiderin. Khi lượng sắt trong huyết tương giảm thấp, sắt từ ferritin được chuyên chở đến những phần cơ thể cần thiết. Transferrin giao sắt trực tiếp đến ti thể của nguyên hồng cầu – nơi sản xuất heme, nên thiếu sắt sẽ gây thiếu máu nhược sắc (hypochromic anenmia – hồng cầu có ít hemoglobin hơn bình thường). Nhu cầu sắt mỗi ngày khoảng 0,6 mg. Ở phụ nữ do mất máu kinh nguyệt nên nhu cầu chất sắt cao hơn, khoảng 1,3 mg/ngày (**Hình 2.7**).
@@ -652,13 +652,13 @@ Ngoài ra, cholin và thymidin cần thiết để tạo thành chất nền và
 
 [Hình: Hình 2.7. Erythropoietin điều hòa quá trình sản xuất hồng cầu]
 
-## 4. BẢO QUẢN HỒNG CẦU ĐỂ TRUYỀN MÁU
+## BẢO QUẢN HỒNG CẦU ĐỂ TRUYỀN MÁU
 
 Muốn dự trữ máu để truyền, người ta chú ý bảo quản hồng cầu - thành phần chủ yếu nhằm bảo đảm hô hấp cho người nhận máu. Ngoài chất chống đông máu (Na citrat), người ta còn cho thêm vào máu một lượng muối khoáng, glucose và một chất diệt khuẩn. Máu được bảo quản ở nhiệt độ từ $4 - 6\ ^\circ\text{C}$. Máu dự trữ có thể sử dụng trong một tháng nhưng tốt nhất trong thời gian 2 tuần đầu. Máu để lâu sẽ có sự biến đổi: glucose được huyết cầu tiêu thụ sản sinh ra acid lactic, chất này tích lũy lại làm cho pH của máu chuyển dần sang pH acid và ion $\text{K}^+$ trong hồng cầu thoát ra ngoài huyết tương, hồng cầu bị bể không sử dụng được.
 
 **5. CÁC RỐI LOẠN LÂM SÀNG DÒNG HỒNG CẦU**
 
-## 5.1. Thiếu máu (anemia)
+## Thiếu máu (anemia)
 
 Thiếu máu là sự giảm khả năng vận chuyển oxy của máu do giảm số lượng hồng cầu hoặc giảm số lượng Hb trong máu hoặc giảm cả hai. Theo Tổ chức Y tế Thế giới (WHO), người bị thiếu máu khi có lượng Hb giảm dưới các trị số sau: ở người nam < 13 g/100 mL máu, ở người nữ không mang thai, trẻ 12 – 14 tuổi: < 12 g/100 mL máu và trẻ sơ sinh: < 10,5 g/100 mL máu. Do khả năng vận chuyển oxy máu giảm, bệnh nhân dễ bị mệt mỏi, thở nhanh và khó thực hiện công việc trí óc. Mệt mỏi về thể chất và trí tuệ là hình ảnh điển hình của người thiếu máu.
 
@@ -793,9 +793,9 @@ PGS.TS.BS. Mai Phương Thảo
 
 Bạch cầu là những tế bào hình cầu, có nhân, được tạo thành trong tủy xương và không chứa hemoglobin. Khi các thành phần của máu được phân tách, bạch cầu và tiểu cầu tạo nên một lớp dịch nhày, mỏng, có màu trắng, nằm giữa huyết tương và hồng cầu. Bạch cầu có kích thước lớn hơn hồng cầu và có nhân. Mặc dù bạch cầu là một thành phần của máu, máu chỉ có vai trò đơn thuần như một công cụ vận chuyển bạch cầu đi đến các mô khác nhau để tham gia bảo vệ cơ thể chống lại các vật xâm lấn và loại bỏ các tế bào chết hay mảnh vỡ tế bào bằng quá trình thực bào. Mỗi loại bạch cầu có một tên gọi khác nhau tùy thuộc vào đặc điểm của chúng khi được nhuộm và quan sát dưới kính hiển vi.
 
-## 1. SỐ LƯỢNG VÀ CÔNG THỨC BẠCH CẦU
+## SỐ LƯỢNG VÀ CÔNG THỨC BẠCH CẦU
 
-### 1.1. Số lượng bạch cầu
+### Số lượng bạch cầu
 
 Số lượng bạch cầu trong máu ngoại vi khoảng $4 - 11\text{ G/L}$ (Giga/lít) ($\times 10^9$ tế bào/lít). Số lượng bạch cầu ở người trưởng thành bình thường khoảng $7.000 - 9.000/\text{mm}^3$ máu ở nam và $6.000 - 8.000/\text{mm}^3$ ở nữ. Ở trẻ em và phụ nữ có thai, số lượng bạch cầu cao hơn.
 
@@ -803,11 +803,11 @@ Thay đổi sinh lý của số lượng bạch cầu: số lượng bạch cầ
 
 Thay đổi bệnh lý của số lượng bạch cầu: khi số lượng bạch cầu tăng trên $11\text{ G/L}$ gọi là tăng bạch cầu, giảm dưới $4\text{ G/L}$ gọi là giảm bạch cầu. Số lượng bạch cầu tăng trong các bệnh nhiễm khuẩn cấp tính hoặc nhiễm virus, đặc biệt tăng cao trong bệnh bạch huyết cấp hoặc mạn tính, các bệnh rối loạn chuyển hóa hoặc rối loạn hormon, dị ứng và một số bệnh ác tính. Số lượng bạch cầu giảm trong trường hợp bị nhiễm độc, nhiễm xạ, trong bệnh suy tủy.
 
-### 1.2. Công thức bạch cầu
+### Công thức bạch cầu
 
 Có nhiều loại công thức bạch cầu khác nhau, tùy theo mục đích thăm dò nghiên cứu, người ta có thể dùng những tiêu chuẩn khác nhau để phân loại công thức bạch cầu. Sau đây là hai loại công thức bạch cầu thường được sử dụng.
 
-#### 1.2.1. Công thức thông thường: là tỉ lệ phần trăm trung bình giữa các loại bạch cầu trong máu. Công thức này giúp ta tìm hướng xác định nguyên nhân bệnh. Không có sự khác biệt công thức
+#### Công thức thông thường: là tỉ lệ phần trăm trung bình giữa các loại bạch cầu trong máu. Công thức này giúp ta tìm hướng xác định nguyên nhân bệnh. Không có sự khác biệt công thức
 
 bạch cầu giữa nam và nữ. Sự thay đổi công thức bạch cầu cho ta nhiều ý nghĩa quan trọng. Ở người Việt Nam trưởng thành bình thường có công thức bạch cầu như sau:
 - Bạch cầu đa nhân trung tính (neutrophil): $60 - 66\%$ $(57,4 \pm 8,4\%)$
@@ -823,7 +823,7 @@ bạch cầu giữa nam và nữ. Sự thay đổi công thức bạch cầu cho
 
 Ngoài sự thay đổi về tỉ lệ các loại bạch cầu, người ta còn nhận thấy có sự thay đổi về hình thái các bạch cầu (xuất hiện các tế bào bất thường), gồm: bất thường về vị trí, bất thường về hình dạng (trong nhiễm khuẩn có bạch cầu đơn nhân hình dạng khác thường).
 
-## 1.2.2. Công thức Arneth
+## Công thức Arneth
 Arneth nghiên cứu bạch cầu đa nhân trung tính nhận thấy rằng bạch cầu càng già nhân càng chia nhiều múi. Vì vậy, công thức này giúp người ta thăm dò tốc độ sinh sản và phá hủy của bạch cầu. Công thức Arneth ở người Việt Nam trưởng thành bình thường là:
 - Nhân có 1 múi: $2 - 4,5\%$
 - Nhân có 2 múi: $21 - 29\%$
@@ -831,17 +831,17 @@ Arneth nghiên cứu bạch cầu đa nhân trung tính nhận thấy rằng b�
 - Nhân có 4 múi: $21 - 26\%$
 - Nhân có 5 múi: $3 - 10\%$
 
-# 2. ĐẶC TÍNH CỦA BẠCH CẦU
-## 2.1. Tính xuyên mạch
+# ĐẶC TÍNH CỦA BẠCH CẦU
+## Tính xuyên mạch
 Bạch cầu có thể chui xuyên qua những khe hở giữa các tế bào nội mô của mao mạch để vào các tổ chức quanh mao mạch, mặc dù những lỗ nhỏ đó có kích thước nhỏ hơn bạch cầu nhiều lần. Bạch cầu xuyên mạch để đến những nơi hấp dẫn chúng, chủ yếu là các ổ viêm.
 
-## 2.2. Tính chuyển động bằng chân giả (ameboid movement)
+## Tính chuyển động bằng chân giả (ameboid movement)
 Mỗi khi có kích thích tại một nơi nào đó trong cơ thể (kích thích hóa học...) bạch cầu chuyển động bằng cách thò các tua bào tương, gọi là chân giả bò đến tập trung tại địa điểm bị kích thích. Bạch cầu có thể chuyển động với vận tốc trên $40\mu\text{m/phút}$ (tức là mỗi phút di chuyển đoạn đường gấp 3 lần chiều dài của bạch cầu).
 
-## 2.3. Tính hóa ứng động (chemotaxis)
+## Tính hóa ứng động (chemotaxis)
 Một số chất khác nhau do mô tiết ra có khả năng làm bạch cầu di chuyển tới gần hay tránh xa khỏi chất đó. Hiện tượng này gọi là hóa ứng động (chemotaxis). Những sản phẩm hủy hoại trong mô viêm, đặc biệt polysacarit (polysaccharide) của mô, các sản phẩm bổ thể (complement) có thể làm bạch cầu đa nhân trung tính di chuyển tới chỗ viêm. Một số độc tố của vi khuẩn cũng có thể gây hóa ứng động, trong đó một số độc tố gây hóa ứng động dương tính, tức là lôi cuốn các bạch cầu về phía độc tố, ngược lại một số độc tố khác gây hóa ứng động âm tính, tức là đẩy bạch cầu ra khỏi nguồn độc tố.
 
-## 2.4. Tính thực bào (phagocytosis)
+## Tính thực bào (phagocytosis)
 
 Những nơi viêm là nơi tập trung nhiều bạch cầu, tại đó bạch cầu thò chân giả bắt giữ các vi khuẩn và mảnh tế bào chết. Khi các vật lạ đó lọt vào bào tương của bạch cầu như một túi thực bào, các men của bạch cầu sẽ tiêu hóa chúng. Sự thực bào là chức năng quan trọng nhất của bạch cầu đa nhân trung tính và đại thực bào. Sự bắt giữ vi khuẩn của tế bào thực bào tùy thuộc một số yếu tố sau:
 
@@ -853,23 +853,23 @@ Các đại thực bào (macrophage) có nguồn gốc từ các bạch cầu đ
 
 Ngoài men thủy phân của lysosome, tế bào thực bào còn chứa các tác nhân có tác dụng giết vi khuẩn trước khi bị thực bào. Ví dụ: bạch cầu đa nhân trung tính chứa peroxyt hydro (hydrogen peroxide), chất này sau khi thấm vào túi thực bào có tác dụng giết chết vi khuẩn bằng cách oxyt hóa những chất hữu cơ của vi khuẩn.
 
-# 3. CHỨC NĂNG BẠCH CẦU
+# CHỨC NĂNG BẠCH CẦU
 
-## 3.1. Chức năng của bạch cầu đa nhân trung tính
+## Chức năng của bạch cầu đa nhân trung tính
 
 Chức năng chính của bạch cầu đa nhân trung tính là thực bào. Nó tạo ra hàng rào bảo vệ đầu tiên chống lại sự xâm nhập của các vi khuẩn sinh mủ.
 
-### 3.1.1. Chức năng của bạch cầu đa nhân trung tính trong trường hợp bình thường
+### Chức năng của bạch cầu đa nhân trung tính trong trường hợp bình thường
 
 Số lượng bạch cầu trung tính có thể tăng gấp $3 - 4$ lần so với bình thường sau khi tập thể thao, vận động nhiều, làm việc nặng hoặc chích norepinephrine. Hiện tượng này được giải thích như sau: khi máu chảy bình thường, các bạch cầu dính vào thành mao mạch và sống ở đó. Khi vận động mạnh hoặc kích thích tuần hoàn bằng norepinephrine, làm tăng lưu lượng máu qua mao mạch, máu chảy nhanh sẽ lôi cuốn các bạch cầu. Khoảng 60 phút sau khi có sự tăng bạch cầu đa nhân trung tính sinh lý kể trên, số lượng bạch cầu trở lại bình thường vì bạch cầu lại bám vào các thành mao mạch.
 
-### 3.1.2. Chức năng của bạch cầu đa nhân trung tính trong trường hợp viêm
+### Chức năng của bạch cầu đa nhân trung tính trong trường hợp viêm
 Trong vòng một vài giờ sau khi mô bị tổn thương, các bạch cầu đa nhân trung tính di chuyển về vùng bị tổn thương.
 
 - Một loại globulin được gọi là “yếu tố gia tăng bạch cầu” được phóng thích từ các mô bị tổn thương. Yếu tố này khuếch tán nhanh chóng vào máu và đến tủy xương. Tại tủy xương nó phát huy hai tác dụng: (1) kích thích tủy xương phóng thích các tế bào đa nhân ra khỏi nơi dự trữ trong tủy xương vào máu, mà đặc biệt là bạch cầu đa nhân trung tính và (2) làm tăng tốc độ sản xuất các bạch cầu đa nhân ở tủy xương.
 - Một số lượng lớn các đại thực bào được huy động, tập trung tới vùng bị tổn thương bằng cử động amíp, để chống đỡ với vi khuẩn. Những tế bào này là hàng rào chống đỡ đầu tiên của cơ thể trong vòng giờ đầu, nhưng với số lượng không nhiều. Trong những giờ sau, bạch cầu đa nhân trung tính giữ vai trò chính từ 6 – 12 giờ. Đồng thời trong thời gian này, một lượng lớn bạch cầu đơn nhân từ máu vào mô, thay đổi đặc tính của chúng: bắt đầu phình to trong vài giờ đầu, gia tăng chuyển động amíp về hướng mô bị tổn thương. Cuối cùng, một nguồn lớn thực bào từ bạch cầu đơn nhân xâm nhập vào vùng bị tổn thương vào giờ thứ 10 – 12. Như vậy, giai đoạn sau của hiện tượng viêm, các bạch cầu đa nhân trung tính không còn hiệu quả thực bào như các đại thực bào nữa. Bạch cầu đa nhân trung tính và các đại thực bào sau khi ăn vi khuẩn, mô hủy hoại chúng bị nhiễm độc và chết dần dần tạo thành mủ ở nơi vi khuẩn xâm nhập.
 
-## 3.2. Chức năng bạch cầu ưa acid
+## Chức năng bạch cầu ưa acid
 - Khử độc các protein lạ trước khi chúng có thể gây tác hại cho cơ thể. Do đó, số lượng bạch cầu ưa acid tăng trong dị ứng.
   + Khi tiêm các protein lạ vào cơ thể thì số lượng bạch cầu ưa acid tăng cao.
   + Bạch cầu ưa acid thường tập trung nhiều ở niêm mạc đường tiêu hóa và ở trong tổ chức phổi, nơi mà các protein lạ thường xâm nhập vào cơ thể.
@@ -878,7 +878,7 @@ Trong vòng một vài giờ sau khi mô bị tổn thương, các bạch cầu 
 - Bạch cầu ưa acid tăng cao trong phản ứng dị ứng, phản ứng miễn dịch và tự miễn dịch, trong quá trình phân hủy protein của cơ thể.
 - Bạch cầu ưa acid đặc biệt tăng cao trong máu ở các trường hợp cơ thể bị nhiễm các loại ký sinh trùng như giun đũa, giun móc, bệnh sán heo (Trichinella) do ăn thịt heo có sán nấu không chín,... Trong trường hợp này, số lượng bạch cầu ưa acid có thể tăng tới $25 - 50\%$.
 
-## 3.3. Chức năng bạch cầu ưa kiềm
+## Chức năng bạch cầu ưa kiềm
 Bạch cầu ưa kiềm không có khả năng di chuyển và thực bào, nhưng có chức năng sau:
 - Bạch cầu ưa kiềm chứa một số chất như: heparin, histamin và một lượng nhỏ serotonin, bradykinin. Bạch cầu ưa kiềm giải phóng heparin vào máu để phòng ngừa quá trình đông máu trong lòng mạch.
 - Bạch cầu ưa kiềm còn có vai trò quan trọng trong một số phản ứng dị ứng, vì globulin miễn dịch gây ra phản ứng dị ứng là IgE có khuynh hướng gắn trên màng bạch cầu ưa kiềm.
@@ -1105,7 +1105,7 @@ PGS.TS.BS. Mai Phương Thảo
 3. Phân tích được cơ chế cầm máu duy trì.
 4. Trình bày được sự điều hòa đông máu.
 
-## 1. CẤU TRÚC – HÌNH DÁNG VÀ SỐ LƯỢNG TIỂU CẦU
+## CẤU TRÚC – HÌNH DÁNG VÀ SỐ LƯỢNG TIỂU CẦU
 
 Tiểu cầu có nguồn gốc từ các tế bào nhân khổng lồ (megakaryocytes) của tủy xương. Khi tế bào này vỡ ra, các mảnh vỡ sẽ được giải phóng vào máu, gọi là tiểu cầu, nên tiểu cầu là những mảnh tế bào nhỏ có hình dáng không nhất định (tròn, bầu dục, hình sao,...), không có nhân, đường kính từ $2 - 4\text{ }\mu\text{m}$ và thể tích khoảng $5 - 7\text{ }\text{mm}^3$. Tiểu cầu tích điện âm rất mạnh.
 
@@ -1119,7 +1119,7 @@ Số lượng tiểu cầu ở người Việt Nam trưởng thành bình thư�
 
 Suy giảm tiểu cầu về số lượng và chất lượng sẽ gây ra bệnh sinh chảy máu.
 
-## 2. ĐẶC TÍNH VÀ CHỨC NĂNG CỦA TIỂU CẦU
+## ĐẶC TÍNH VÀ CHỨC NĂNG CỦA TIỂU CẦU
 
 Số lượng tiểu cầu được phân bố $2/3$ trong tuần hoàn và $1/3$ trong lách. Bình thường tiểu cầu trôi tự do theo dòng máu. Khi mạch máu bị tổn thương làm sợi collagen của lớp biểu mô lộ ra, tiểu cầu sẽ kết dính vào collagen nhờ một chất trung gian đặc biệt là chất Willebrand. Những người thiếu chất này bẩm sinh sẽ không cầm máu được do tiểu cầu không kết dính. Khi có vết thương chảy máu, tiểu cầu tụ lại ở mép vết thương, kết dính vào nhau và giải phóng ADP, adrenalin, serotonin,... gây co mạch và đóng vết thương để cầm máu.
 
@@ -1130,13 +1130,13 @@ Số lượng tiểu cầu được phân bố $2/3$ trong tuần hoàn và $1/3
 
 Đời sống của tiểu cầu kéo dài từ $8-12$ ngày. Nếu không bị tiêu thụ trong quá trình đông máu, tiểu cầu sẽ bị các đại thực bào tiêu hóa và phá hủy ở gan và lách. Bình thường mỗi ngày có khoảng $75.000$ tiểu cầu mới được thành lập, như vậy các tiểu cầu trong máu sẽ được đổi mới hoàn toàn trong vòng 4 ngày. Lách cũng là một cơ quan dự trữ tiểu cầu. Trong một số trường hợp bị stress như chảy máu, bỏng, sự kích thích giao cảm làm lách giải phóng một lượng lớn tiểu cầu dự trữ vào máu.
 
-## 3. CƠ CHẾ CẦM MÁU
+## CƠ CHẾ CẦM MÁU
 
 Khi một mạch máu bị tổn thương, máu chảy ra ngoài hoặc thoát ra các mô xung quanh và làm ảnh hưởng đến chức năng sinh lý của các mô này. Cơ thể có khả năng dung nạp khi mất một lượng máu ít, nhưng mất máu nhiều quá có thể gây ra tử vong. Tuy nhiên, nhờ có các cơ chế cầm máu mà khi mạch máu bị tổn thương sẽ giúp làm giảm thiểu lượng máu mất. Cầm máu là một quá trình gồm nhiều phản ứng sinh học có ý nghĩa tự vệ, giúp máu ngừng chảy sau khi thành mạch bị tổn thương.
 
-### 3.1. Giai đoạn cầm máu tức thời
+### Giai đoạn cầm máu tức thời
 
-### 3.1.1. Sự co thắt mạch máu (Vascular spasm)
+### Sự co thắt mạch máu (Vascular spasm)
 
 Ngay sau khi mạch máu bị tổn thương (cắt đứt, vỡ, dập nát,...) thì thành mạch sẽ co thắt lại, sự co thắt này kéo dài và mạnh ở các động mạch lớn và tĩnh mạch lớn. Sự co thắt này có thể làm đóng các mạch máu nhỏ hoàn toàn và ngăn không cho thất thoát qua vị trí tổn thương. Sự co thắt mạch máu xảy ra do kết quả của phản xạ thần kinh và do sự co thắt cơ tại chỗ (Hình 4.1).
 
@@ -1157,7 +1157,7 @@ Phản xạ thần kinh xuất hiện do những luồng xung động thần kin
 
 Sự co thắt cơ trơn mạch máu tại chỗ là do nơi mạch máu bị tổn thương xuất hiện điện thế hoạt động và lan truyền dọc theo thành mạch gây co thắt mạch máu. Sự co thắt mạch máu tại chỗ kéo dài từ 20 đến 30 phút. Trong khoảng thời gian này, các tiểu cầu kết dính lại và sự cầm máu có thể xảy ra ở các mạch máu nhỏ bị tổn thương. Càng nhiều mạch máu bị tổn thương thì mức độ co thắt càng lớn, cho nên khi mạch máu bị cắt đứt, sự chảy máu thường nhiều hơn khi mạch máu bị thương do dập nát. Sự co thắt mạch máu có tác dụng làm cho hai mặt mộ đối diện dính lại để giảm bớt số lượng máu chảy ra. Điều kiện để co mạch tốt là thành mạch phải vững chắc và có khả năng đàn hồi tốt, khi thiếu một trong hai điều kiện này sẽ gây chảy máu bất thường trên lâm sàng (ví dụ: bệnh thiếu vitamin C làm thành mạch không vững chắc; bệnh Rendu-Osler: mạch máu mất sợi cơ đàn hồi do không co được). Ngoài ra, các yếu tố thể dịch như serotonin, adrenalin, noradrenalin, thromboxanes do tiểu cầu tiết ra hoặc endolethin là một loại peptid do tế bào nội mô mạc máu phóng thích,... giúp mạch máu co thắt mạnh hơn.
 
-### 3.1.2. Sự thành lập nút chặn tiểu cầu (platelet plug formation)
+### Sự thành lập nút chặn tiểu cầu (platelet plug formation)
 
 Khi mạch máu bị tổn thương làm nội mô bị rách, để lộ ra lớp mô liên kết có nhiều phân tử collagen. Tiểu cầu bám dính vào các phân tử collagen nhờ yếu tố von Willebrand – một loại protein do tế bào nội mô mạch máu sản xuất và tiết ra. Yếu tố von Willebrand tạo nên các cầu nối giữa tiểu cầu và các phân tử collagen. Sau khi tiểu cầu kết dính với collagen sẽ biến dạng và phóng thích những hạt nhỏ bài tiết nhiều chất khác nhau, đặc biệt là ADP (adenozin diphosphate) và thromboxane. Chất ADP và thromboxane làm gia tăng tính bám dính của các tiểu cầu, làm cho các tiểu cầu khác di chuyển ngang qua nơi mạch máu bị tổn thương dính chùm vào nhau, tạo thành nút chặn tiểu cầu theo cơ chế tự duy trì. Khi đã được hoạt hóa, các tiểu cầu trình diện các thụ thể fibrinogen (fibrinogen receptor) bề mặt, tạo điều kiện cho fibrinogen gắn kết vào. Fibrinogen làm cầu nối giữa các thụ thể fibrinogen trên bề mặt của nhiều tiểu cầu, hình thành nên nút chặn.
 
@@ -1165,11 +1165,11 @@ Hiện tượng tạo thành nút chặn tiểu cầu là một trong những c�
 
 Các xét nghiệm cơ bản để khảo sát giai đoạn cầm máu tức thời là thời gian chảy máu (TS: temps de saignement), đếm tiểu cầu, dấu hiệu dây thắt, co cục máu.
 
-## 3.2. Giai đoạn cầm máu duy trì
+## Giai đoạn cầm máu duy trì
 
 Sự co thắt mạch máu và thành lập nút chặn tiểu cầu không đủ để làm khép các vết rách lớn hoặc vết thương cắt đứt mạch máu. Khi mạch máu bị tổn thương trầm trọng, quá trình đông máu (blood clotting, coagulation) giúp hình thành cục máu (clot). Cục máu đông bản chất là một mạng lưới sợi huyết (fibrin) “bọc” hồng cầu, tiểu cầu và dịch lại.
 
-### 3.2.1. Đông máu
+### Đông máu
 
 Đông máu là hiện tượng thay đổi lý hóa của máu từ trạng thái lỏng sang trạng thái “gel”, biểu hiện bằng sự tạo thành cục máu. Sự chuyển trạng thái này xảy ra bởi một quá trình biến đổi các protein trong máu và tự xúc tác.
 
@@ -1233,7 +1233,7 @@ Khi thành mạch bị tổn thương cục máu đông được hình thành đ
 
 Hình 4.3. Sơ đồ gây đông máu bất thường trong mạch
 
-### 3.2.1.3. Một số xét nghiệm cơ bản về đông máu
+### Một số xét nghiệm cơ bản về đông máu
 
 - Thời gian máu đông ($\text{TC} = 5 - 10$ phút)
 - Thời gian Quick ($\text{TQ} = 12 - 15$ giây)
@@ -1271,13 +1271,13 @@ Hình 4.4. Sơ đồ đông máu
 
 Sự khác nhau quan trọng giữa con đường nội sinh và ngoại sinh là: con đường ngoại sinh một khi được khởi động thì có tính chất bùng nổ, tốc độ của phản ứng đông máu chỉ bị giới hạn bởi lượng thromboplastin của mô do các mô tổn thương giải phóng và bởi số lượng các yếu tố XII, VII, V trong máu. Với những chấn thương nặng của các mô, đông máu xảy ra chỉ trong vòng 15 giây trong khi đường nội sinh xảy ra với tốc độ chậm hơn rất nhiều, thường cần thời gian 1 đến 6 phút mới gây ra đông máu.
 
-## 3.2.2. Giai đoạn sau đông máu
+## Giai đoạn sau đông máu
 
-### 3.2.2.1. Sự co cục máu
+### Sự co cục máu
 
 Sau khi máu đông một thời gian ($3-4$ giờ), dưới tác dụng của men retractozym, các sợi huyết co lại, huyết thanh thoát ra, do đó thể tích cục máu đông giảm dần. Huyết thanh là huyết tương đã lấy hết các yếu tố đông máu nên không đông được. Khi cục máu co lại, các bờ của thành mạch bị tổn thương được kéo sát lại với nhau, ngăn chặn sự chảy máu. Sự co cục máu đông còn được hoạt hóa bởi thrombin và ion calci. Số lượng và chất lượng tiểu cầu, lượng fibrinogen ảnh hưởng đến tốc độ và khả năng co cục máu. Các xét nghiệm cơ bản trong giai đoạn này gồm: số lượng và chất lượng tiểu cầu, co cục máu, lượng fibrinogen.
 
-### 3.2.2.2. Sự tan cục máu đông
+### Sự tan cục máu đông
 
 Sau khi cục máu co một thời gian ($24 - 48$ giờ) cục máu sẽ tan dần. Đó là hiện tượng phân ly fibrin dưới tác dụng của plasmin, mà tiền chất của nó là plasminogen. Hiện tượng tan cục máu đông có tác dụng dọn sạch các cục máu đông nhỏ li ti trong lòng mạch máu, do đó ngăn ngừa sự hình thành khối huyết gây tắc mạch. Plasminogen có thể chuyển thành plasmin hoạt động nhờ những yếu tố được trình bày trong **Hình 4.5**. Sau khi sợi huyết tiêu hoàn toàn thì thành mạch trở lại lành mạnh, máu lưu thông bình thường.
 
@@ -1292,13 +1292,13 @@ Sau khi cục máu co một thời gian ($24 - 48$ giờ) cục máu sẽ tan d�
 
 **Hình 4.5.** Sơ đồ tan cục máu đông
 
-# 4. ĐIỀU HÒA SỰ ĐÔNG MÁU
+# ĐIỀU HÒA SỰ ĐÔNG MÁU
 
-## 4.1. Các chất chống đông
+## Các chất chống đông
 
-### 4.1.1. Antithrombin: là một chất có sẵn trong máu, có tác dụng chống thrombin, ngăn cản quá trình biến đổi fibrinogen thành fibrin.
+### Antithrombin: là một chất có sẵn trong máu, có tác dụng chống thrombin, ngăn cản quá trình biến đổi fibrinogen thành fibrin.
 
-### 4.1.2. Heparin: là một chất do dưỡng bào (mast cells) và các bạch cầu ưa kiềm sản xuất. Nồng độ heparin trong máu bình thường khoảng $0,01\text{ mg}/100\text{ mL}$ máu (nồng độ này ít hơn $10 - 100$ lần nồng độ được dùng trong lâm sàng để ngăn chặn cục máu đông). Vì vậy, chỉ cần một lượng nhỏ heparin đủ cần thiết để ngăn chặn sự đông máu. Chích heparin với liều lượng từ
+### Heparin: là một chất do dưỡng bào (mast cells) và các bạch cầu ưa kiềm sản xuất. Nồng độ heparin trong máu bình thường khoảng $0,01\text{ mg}/100\text{ mL}$ máu (nồng độ này ít hơn $10 - 100$ lần nồng độ được dùng trong lâm sàng để ngăn chặn cục máu đông). Vì vậy, chỉ cần một lượng nhỏ heparin đủ cần thiết để ngăn chặn sự đông máu. Chích heparin với liều lượng từ
 
 0,5 đến 1 mg/kg trọng lượng cơ thể có thể làm cho thời gian đông máu kéo dài tới 30 phút hoặc hơn, tác dụng rất nhanh nhằm ngăn chặn sự phát triển của khối huyết. Heparin có tác dụng cả trong cơ thể (*in vivo*) và ngoài cơ thể (*in vitro*).
 
@@ -1317,7 +1317,7 @@ Heparin có tác dụng:
 - Dicoumarin (coumarin) có công thức hóa học tương tự vitamin K, do đó nó cạnh tranh với vitamin K, làm ngăn cản sự tổng hợp các yếu tố gây đông máu (II, VII, IX, X) của gan. Dicoumarin chỉ có tác dụng trong cơ thể. Tác dụng của dicoumarin chậm và kéo dài. Sau khi cho dicoumarin vào máu, hoạt tính đông máu giảm khoảng 50% mức bình thường sau 12 giờ và giảm xuống 20% mức bình thường sau 24 giờ. Ba ngày sau khi ngừng điều trị bằng dicoumarin, đông máu trở lại bình thường.
 - Các dung dịch muối có nồng độ cao ($\text{NaCl}$, $\text{Na}_2\text{SO}_4$,...) hoặc chất hirudin cũng có tác dụng chống đông máu.
 
-## 4. Một số phương pháp làm máu đông
+## Một số phương pháp làm máu đông
 
 Để chuẩn bị cho những trường hợp phẫu thuật lớn, hoặc cho những người mắc bệnh máu khó đông người ta thường sử dụng một số phương pháp sau:
 - Dùng các yếu tố gây đông máu
@@ -1327,27 +1327,27 @@ Heparin có tác dụng:
 - Acid gammacaproic: có tác dụng chống lại các yếu tố làm tan fibrin
 - Protamin sulfat ức chế hệ thống heparin.
 
-# 5. MỘT SỐ RỐI LOẠN CẦM MÁU Ở LÂM SÀNG
+# MỘT SỐ RỐI LOẠN CẦM MÁU Ở LÂM SÀNG
 
-## 5.1. Giảm phức hợp prothrombin (II, VII, IX, X) do thiếu hụt vitamin K
+## Giảm phức hợp prothrombin (II, VII, IX, X) do thiếu hụt vitamin K
 
 Hầu hết các yếu tố đông máu được tạo ra ở gan. Vì vậy, các bệnh ở gan (xơ gan, viêm gan, teo gan vàng da cấp tính) sẽ làm giảm các yếu tố đông máu làm bệnh nhân bị chảy máu. Nguyên nhân gây giảm các yếu tố đông máu bởi sự thiếu hụt vitamin K do gan không bài tiết mật vào ống tiêu hóa (do tắc ống dẫn mật, các bệnh gan). Thiếu mật, sự tiêu hóa và hấp thu của mỡ bị giảm, gây giảm hấp thu vitamin K.
 
-## 5.2. Hemophilia
+## Hemophilia
 
 Là bệnh ưa chảy máu do thiếu yếu tố VIII (Hemophilia A) hoặc thiếu yếu tố IX (Hemophilia B). Hemophilia là bệnh di truyền có liên quan giới tính chỉ gặp ở nam giới. Hemophilia C do thiếu yếu tố XI là bệnh ưa chảy máu không liên quan giới tính. Bệnh nhân Hemophilia thường bị chảy máu dưới da tự phát hoặc do chấn thương, chảy máu ở miệng, môi, lưỡi và ở các khớp. Cần điều trị bằng cách chích yếu tố VIII tinh khiết.
 
-## 5.3. Giảm tiểu cầu
+## Giảm tiểu cầu
 
 Giảm tiểu cầu thường gây chảy máu. Sự chảy máu do giảm tiểu cầu và chảy máu do hemophilia khác nhau là trong giảm tiểu cầu máu chảy từ nhiều tĩnh mạch nhỏ và mao mạch nên xuất hiện nhiều nốt xuất huyết trên toàn cơ thể, còn trong hemophilia máu chảy từ các mạch máu lớn.
 
-## 5.4. Thuyên huyết tắc
+## Thuyên huyết tắc
 
 Thrombus và emboli: cục máu đông bất thường xuất hiện, phát triển trong mạch máu gọi là thrombus (huyết khối). Cục máu phát triển trong lòng mạch bị dòng máu làm rời ra và lôi cuốn đi xa, cục máu lưu động tự do gọi là emboli. Emboli bị kẹt lại đến đoạn mạch máu có kích thích nhỏ hơn. Emboli bắt nguồn từ các động mạch lớn hoặc ở tim trái thường làm tắc động mạch nhỏ hơn hoặc các tiểu động mạch của não, thận,... Emboli bắt nguồn trong hệ tĩnh mạch và tim phải sẽ theo dòng máu đến phổi gây tắc động mạch phổi.
 
 Để điều trị huyết khối, hiện nay người ta dùng ống thông (catheter) để đưa các chất hoạt hóa plasminogen của mô vào vùng có huyết khối.
 
-## 5.5. Đông máu rải rác trong huyết quản (DIC)
+## Đông máu rải rác trong huyết quản (DIC)
 
 Đông máu rải rác trong huyết quản là do sự có mặt của các mô chết hoặc mô bị tổn thương trong cơ thể. Các mô này giải phóng thromboplastin mô vào máu làm hình thành các cục máu đông nhỏ nhưng rất nhiều. Chúng làm tắc các mạch máu nhỏ ngoại vi. Đông máu rải rác thường gặp trong sốc nhiễm khuẩn. Đặc trưng của đông máu rải rác trong huyết quản là bệnh thường bắt đầu bằng triệu chứng chảy máu do trong quá trình đông máu đã tiêu thụ quá nhiều yếu tố đông máu không còn đủ yếu tố đông máu để duy trì sự cầm máu.
 
@@ -1436,23 +1436,23 @@ PGS.TS.BS. Mai Phương Thảo
 
 Khi một lượng máu trong cơ thể mất do bất kỳ nguyên nhân nào thì cần phải có một lượng máu khác thay vào để đảm bảo hô hấp, cân bằng các chất điện giải, cân bằng acid-base cho cơ thể. Nhưng trong nhiều trường hợp truyền máu, người ta gặp phải hiện tượng ngưng kết hoặc tiêu huyết có thể gây tử vong. Máu những người khác nhau thường có kháng nguyên khác nhau, do đó, kháng thể trong huyết tương phản ứng với kháng nguyên trong tế bào người khác. Vì vậy, máu người này có thể không phù hợp với máu người khác. Tuy nhiên, người ta có thể xác định trước kháng nguyên và kháng thể tương ứng trong máu người cho và người nhận, để tránh tai biến trong truyền máu. Các loại máu phân nhóm dựa theo sự hiện diện của kháng nguyên trên màng tế bào.
 
-## 1. PHÂN LOẠI NHÓM MÁU
+## PHÂN LOẠI NHÓM MÁU
 
 Các kháng nguyên hồng cầu hệ ABO là các chất đa đường (mucopolysacarit). Những kháng nguyên A và B thể hiện các gen A và B trên bề mặt hồng cầu. Các kháng nguyên A và B cũng có thể khu trú ở những nơi khác ngoài hồng cầu như trong nước bọt, trong các tế bào bạch cầu, tiểu cầu, tế bào biểu mô, tế bào nội mô mạch máu. Khoảng 80% số người có kháng nguyên A và B trong nước bọt. Các kháng nguyên này là những kháng nguyên tan trong nước. Các kháng nguyên A, B có thể phát hiện được từ lúc bào thai 5 đến 6 tuần. Trong suốt thời kỳ bào thai, lượng kháng nguyên tăng không đáng kể, chỉ từ sau khi sanh mới tăng dần, nhưng từ 2 đến 4 năm sau mới phát triển tới mức ổn định và tồn tại hằng định suốt đời.
 
-### 1.1. Bốn nhóm máu hệ ABO
+### Bốn nhóm máu hệ ABO
 
 Dựa vào sự có mặt của các kháng nguyên trên màng hồng cầu, năm 1901 Landsteiner phân loại máu thành bốn nhóm: A, B, AB và O (**Bảng 5.1**).
 
-### 1.1.1. Phương pháp định nhóm máu
+### Phương pháp định nhóm máu
 
 Cần xác định nhóm máu cả người cho và người nhận máu bằng hai phương pháp sau:
 
-#### 1.1.1.1. Nghiệm pháp hồng cầu (định nhóm xuôi)
+#### Nghiệm pháp hồng cầu (định nhóm xuôi)
 
 Đây là nghiệm pháp trực tiếp nhằm xác định kháng nguyên hệ ABO trên hồng cầu (nghiệm pháp Beth-Vincent). Nguyên tắc phương pháp này là sử dụng những kháng huyết thanh, đã chuẩn hóa, chứa kháng thể anti-A, anti-B, anti-AB trộn với máu cần thử, dựa trên phản ứng ngưng kết với hồng cầu để định nhóm máu người thử.
 
-#### 1.1.1.2. Nghiệm pháp huyết thanh (định nhóm ngược)
+#### Nghiệm pháp huyết thanh (định nhóm ngược)
 
 Đây là nghiệm pháp xác định kháng thể hệ ABO trong huyết tương (nghiệm pháp Simonin). Nguyên tắc là sử dụng những hồng cầu chứa kháng nguyên đã biết, đem làm phản ứng ngưng kết với huyết thanh của người cần định nhóm máu, nhằm xác định sự có mặt hay không có mặt của kháng thể anti-A, anti-B trong huyết tương. Từ đó suy ra được nhóm máu người thử (**Bảng 5.2**).
 
@@ -1483,7 +1483,7 @@ Cần xác định nhóm máu cả người cho và người nhận máu bằng 
 | AB | A, B | Không | 4 | 5 | 5 | AB |
 | O | Không | Anti AB ($\alpha, \beta$) | 48 | 40 | 45 | OO |
 
-## 1.1.2. Sự thành lập kháng thể hệ ABO
+## Sự thành lập kháng thể hệ ABO
 
 Ở trẻ sơ sinh hầu như không tìm thấy sự có mặt các kháng thể nhóm máu. 2 – 8 tháng sau, cơ thể đứa trẻ bắt đầu sản xuất các kháng thể trong huyết tương với nồng độ tăng dần và đạt tối đa vào khoảng 8 – 10 tuổi. Sau đó giảm dần theo tuổi già (**Hình 5.1**). Vì vậy, cần chú ý khi định nhóm máu ở trẻ sơ sinh trong vòng 4 đến 6 tháng, nếu thấy hoạt tính anti-A, anti-B thấp là bình thường, ngược lại nếu thấy cao thì phải để ý đến loại anti-A hoặc anti-B miễn dịch, từ huyết thanh qua màng nhau sang tuần hoàn thai nhi.
 
@@ -1512,13 +1512,13 @@ Các kháng thể miễn dịch khác với các kháng thể tự nhiên ở ch
 
 Các kháng thể miễn dịch anti-A, anti-B (đặc biệt là anti-A) thường gặp ở người nhóm máu O, vì vậy những người này được gọi là người có nhóm máu O nguy hiểm, không dùng để truyền phổ thông như nhóm máu O thông thường. Các kháng thể miễn dịch cũng có thể gặp trong những người nhóm máu A hoặc B, nhưng hiếm hơn.
 
-## 1.1.3. Các nhóm phụ của hệ ABO
+## Các nhóm phụ của hệ ABO
 
 Nhóm máu A có thể chia làm hai nhóm phụ là $\text{A}_1$ và $\text{A}_2$. Hồng cầu $\text{A}_1$ phản ứng mạnh với anti-A còn hồng cầu $\text{A}_2$ phản ứng yếu với anti-A. 80% nhóm máu A hay AB là thuộc loại $\text{A}_1$ và 20% là $\text{A}_2$. Tuy nhiên, nhóm phụ A thường ít cần trong thực tế, vì phản ứng truyền máu của những nhóm phụ ít xảy ra.
 
 Các nhóm B yếu (dưới nhóm của B): các nhóm dưới B không hoặc rất ít gây ngưng kết với anti-B, nên không có ý nghĩa trong truyền máu.
 
-## 1.2. Hệ Rhesus
+## Hệ Rhesus
 
 Năm 1940, Landsteiner tìm thấy một loại kháng nguyên ở hồng cầu khỉ Macacus Rhesus, ông đặt tên kháng nguyên này là yếu tố Rh. Sau đó, người ta nhận thấy ở một số người có hồng cầu chứa đựng yếu tố Rh và một số người khác thì hồng cầu không chứa yếu tố Rh. Người ta quy ước: máu người nào hồng cầu có chứa yếu tố Rh gọi là $\text{Rh}^+$, còn không có thì gọi là $\text{Rh}^-$. Yếu tố Rh gồm 6 loại kháng nguyên phổ biến ($\text{C}$, $\text{D}$, $\text{E}$, $\text{c}$, $\text{d}$, $\text{e}$), trong đó có yếu tố D là mạnh nhất, có ý nghĩa quan trọng trong truyền máu.
 
@@ -1659,24 +1659,24 @@ Máu chảy qua tim một chiều do sự sắp xếp các van tim. Máu từ ti
 
 Hệ tuần hoàn được điều chỉnh bởi nhiều yếu tố phức tạp, nhằm giữ vững lưu lượng máu tại mao mạch, sao cho thích hợp với hoạt động của từng bộ phận cơ thể, nhất là tại các cơ quan đặc biệt như tim, não. Ngoài ra, còn hệ thống mạch bạch huyết, chuyên chở bạch huyết đến ống ngực rồi đổ vào hệ tĩnh mạch.
 
-# 1. ĐẶC ĐIỂM CẤU TRÚC CHỨC NĂNG CỦA TIM
-## 1.1. Sự phân buồng của tim: tim gồm có bốn buồng:
+# ĐẶC ĐIỂM CẤU TRÚC CHỨC NĂNG CỦA TIM
+## Sự phân buồng của tim: tim gồm có bốn buồng:
 
 Hai tâm nhĩ gồm tâm nhĩ phải và tâm nhĩ trái. Tâm nhĩ có thành cơ mỏng, áp suất trong tâm nhĩ thấp. Tâm nhĩ có chức năng như một bình chứa hơn là một bơm đẩy máu. Hai tâm nhĩ ngăn cách nhau bằng vách liên nhĩ.
 
 Hai tâm thất gồm tâm thất phải và tâm thất trái. Tâm thất có thành cơ dày, được cấu tạo bởi những sợi cơ bắt nguồn từ đáy tim. Các sợi này hướng về đỉnh tim ở ngoại tâm mạc, sau đó đổi chiều gần như $180^\circ$, hướng về nội tâm mạc, xếp gần như song song với các sợi ngoại tâm mạc, tạo nên nội tâm mạc, cơ tim và cơ cột. Tâm thất phải có áp suất trung bình bằng $1/7$ của tâm thất trái nên có thành mỏng hơn so với tâm thất trái. Hai tâm thất ngăn cách nhau bằng vách liên thất.
 
-## 1.2. Hệ thống van tim
+## Hệ thống van tim
 
 Máu chảy qua tim một chiều nhờ các van tim. Các van tim là những lá mỏng, mềm dẻo.
 
-### 1.2.1. Van nhĩ thất
+### Van nhĩ thất
 Van nhĩ thất ngăn giữa tâm nhĩ và tâm thất, bên trái có hai lá gọi là van hai lá, bên phải có ba lá gọi là van ba lá. Van nhĩ thất có những đặc điểm sau: (1) tổng diện tích các lá van gấp đôi diện tích lỗ thông giữa tâm nhĩ và tâm thất, do đó ở vị trí đóng kín, các lá của mỗi van xếp chồng lên nhau; (2) có những sợi dây thừng mịn gắn bờ tự do của các lá van vào cơ cột trong thành tâm thất, ngăn sự lộn ngược các lá van trong lúc tâm thất co bóp đẩy máu đi và (3) cho phép máu chảy một chiều từ nhĩ xuống thất.
 
-### 1.2.2. Van bán nguyệt
+### Van bán nguyệt
 Van bán nguyệt bên phải gọi là van động mạch phổi nằm ngăn giữa thất phải và động mạch phổi, cho phép máu từ thất phải qua động mạch phổi lên phổi lấy oxy. Van bán nguyệt bên trái gọi là van động mạch chủ nằm ngăn giữa thất trái và động mạch chủ, cho phép máu từ thất trái qua động mạch chủ ra ngoại vi nuôi cơ thể. Van bán nguyệt có đặc điểm sau: (1) mỗi van gồm ba vòm, gắn vào vòng nhẫn nơi thông giữa tâm thất và động mạch ngoại biên; (2) trong lúc tâm thất thu, các lá không ép sát vào thành động mạch mà nằm ở vị trí lưng chừng giữa lòng mạch; (3) các nơi phát xuất động mạch vành phải và trái nằm phía sau các vòm van động mạch chủ, giúp cho máu vào động mạch vành dễ dàng khi tâm thất co lại và (4) cho phép máu chảy một chiều từ tâm thất ra động mạch ngoại biên.
 
-## 1.3. Cấu trúc mô học của tế bào cơ tim
+## Cấu trúc mô học của tế bào cơ tim
 Tim là một khối cơ rỗng, nặng khoảng 300 g, được bao bên ngoài bằng một bao sợi, gọi là bao tim. Toàn bộ tim được cấu tạo bởi các sợi cơ tim kết thành mạng. Tim được cấu thành bởi ba loại cơ tim: cơ nhĩ, cơ thất và những sợi cơ có kích tính thích, dẫn truyền đặc biệt. Cơ nhĩ, cơ thất có hoạt động co rút giống cơ vân, loại còn lại co rút yếu hơn nhưng chúng có tính nhịp điệu và dẫn truyền nhanh các xung động trong tim. Các tế bào cơ tim có tính chất trung gian giữa tế bào cơ vân và tế bào cơ trơn. Đó là những tế bào nhỏ, có vân, chia nhánh và chỉ một nhân. Tế bào cơ tim cũng được cấu tạo bởi các nhục tiết (sarcomere) từ đường Z đến đường Z kế cận, bên trong chứa các sợi dày (myosin) và sợi mỏng (actin).
 
 Khác với cơ vân, các tế bào cơ tim kết lại với nhau như một mạng lưới, một khối vững chắc và có tính hợp bào nhờ có các cầu nối và những đoạn màng tế bào hòa với nhau. Chính nhờ các đoạn hòa màng này mà các tế bào cơ tim hoạt động như một đơn vị duy nhất khi đáp ứng với kích thích. Sự lan truyền điện thế giữa các sợi cơ tim xảy ra rất nhanh chóng nhờ các cầu nối có tính thấm cao nên các ion dễ dàng khuếch tán qua. Ngoài ra, các sợi cơ tim còn chứa nhiều ti thể và nhiều mao mạch, một mao mạch cho một sợi cơ tim. Do đó, khoảng cách khuếch tán rất ngắn giúp cho oxy, $CO_2$ và các chất chuyển hóa có thể di chuyển nhanh giữa tế bào cơ tim và mao mạch. Nơi dự trữ calci để cung cấp cho việc co cơ là mạng cơ tương (sarcoplasmic reticulum) xung quanh các sợi cơ tim, tuy nhiên mạng này kém phát triển hơn mạng cơ tương của cơ xương nhưng bù trừ lại là hệ thống ống T của cơ tim có đường kính to gấp 5 lần hệ thống ống T của cơ xương, do đó thể tích chứa ion calci lớn gấp 25 lần vì thế đủ để cung cấp cho nhu cầu của cơ tim.
@@ -1698,25 +1698,25 @@ Tim được cấu tạo như hai khối hợp bào là hợp bào nhĩ và hợ
 
 **Hình 6.2.** Cấu trúc mô học sợi cơ tim
 
-## 1.4. Hệ thống dẫn truyền của tim
-### 1.4.1. Nút xoang
+## Hệ thống dẫn truyền của tim
+### Nút xoang
 Nút xoang còn gọi là nút Keith-Flack, do hai ông Keith và Flack tả đầu tiên vào năm 1907, có hình dấu phẩy, dài khoảng 8 mm, rộng khoảng 2 mm, nằm ẩn dưới thượng tâm mạc trong rãnh nơi tĩnh mạch chủ trên đổ vào nhĩ phải. Nút xoang có hai loại tế bào chính: **(1)** tế bào P tròn nhỏ, có ít bào quan bên trong tế bào và ít sợi tơ cơ, là tế bào tạo nhịp và **(2)** tế bào dài, có hình dạng trung gian giữa tế bào tròn và tế bào cơ nhĩ bình thường, có chức năng dẫn truyền xung động trong mô nút và đến các vùng lân cận.
 
 Động mạch nuôi nút xoang là động mạch vành phải (60%) và động mạch vành trái (40%). Nút xoang chịu sự chi phối của nhánh thần kinh phế vị phải.
 
 Bình thường, xung động nút xoang có tính chu kỳ, nhịp nhàng, trung bình 60 – 100 lần/phút. Nút xoang phát xung nhanh nhất nên là nút dẫn nhịp cho toàn tim. Nút xoang phát xung phụ thuộc vào sự chi phối của hệ thần kinh và mạch máu nuôi dưỡng, có thể thay đổi tần số khi cần đáp ứng những hoạt động sinh lý như gắng sức, xúc động,... và sau đó trở lại trạng thái cân bằng, điều đó càng khẳng định tính tự động của nút xoang.
 
-### 1.4.2. Đường liên nút
+### Đường liên nút
 Đường liên nút gồm các tế bào biệt hóa chủ yếu là có khả năng dẫn truyền xung động, nhưng cũng có một số tế bào có khả năng tự động phát xung. Các đường này nối từ nút xoang đến nút nhĩ thất (Tawara) gồm đường trước có một nhánh đi sang nhĩ trái (bó Bachman), đường giữa (bó Wenckebach) và đường sau (bó Thorel).
 
-### 1.4.3. Nút nhĩ thất
+### Nút nhĩ thất
 Nút nhĩ thất, còn được gọi là nút Tawara, được Tawara tìm ra từ năm 1906. Nút nhĩ thất có hình bầu dục, mặt phải lõm, mặt trái lồi, dài khoảng 22 mm, rộng 10 mm và dày 3 mm. Nút nhĩ thất nằm ở mặt phải phần dưới vách liên nhĩ, giữa lá vách van ba lá và xoang vành. Nút nhĩ thất gồm nhiều tế bào biệt hóa đan với nhau chằng chịt làm cho xung động qua đây bị chậm lại và dễ bị nghẽn tắc. Nút nhĩ thất chủ yếu làm nhiệm vụ dẫn truyền và chỉ có ít tế bào tự động. Nút nhĩ thất có khả năng phát xung động $50 - 60$ lần/phút. Từ nhĩ xuống thất xung động chỉ truyền qua duy nhất ở nút này, đây là con đường độc đạo. Trong nút nhĩ thất, xung động dẫn truyền từ nhĩ xuống thất qua hai con đường là đường dẫn truyền nhanh (đường $\beta$) và đường dẫn truyền chậm (đường $\alpha$).
 
-### 1.4.4. Bó His
+### Bó His
 
 Bó His được His mô tả từ năm 1893, rộng $1 - 3$ mm, dài khoảng $20$ mm. Bó His nối tiếp với nút nhĩ thất, có đường đi trong vách liên thất ngay dưới mặt phải của vách và chia thành hai nhánh phải và trái. Cấu tạo bó His gồm các sợi dẫn truyền nhanh đi song song và có tế bào có tính tự động cao. Vì bó His và nút nhĩ thất nối tiếp với nhau không có ranh giới rõ rệt nên rất khó phân biệt về mặt tổ chức học, do đó, được gọi chung là bộ nối nhĩ thất.
 
-### 1.4.5. Các nhánh và mạng Purkinje
+### Các nhánh và mạng Purkinje
 
 Bó His chia ra hai nhánh: nhánh phải và nhánh trái. Nhánh phải đi trong vách liên thất phải, nhánh phải nhỏ và mảnh và dài nên rất dễ bị nghẽn tắc. Nhánh trái lớn và ngắn hơn, đi trong vách liên thất trái, đến $1/3$ trên và $1/3$ giữa ra hai nhánh nhỏ là nhánh *trước trên trái* và *sau dưới trái*. Nhánh phải và trái chia nhỏ và đan vào nhau như một lưới bọc hai tâm thất. Mạng này đi ngay dưới màng trong tâm thất và đi sâu vài milimet vào bề dày của lớp cơ. Hai nhánh bó His và mạng Purkinje rất giàu các tế bào có tính tự động cao có thể tạo nên các chủ nhịp tâm thất.
 
@@ -1742,8 +1742,8 @@ Bó His chia ra hai nhánh: nhánh phải và nhánh trái. Nhánh phải đi tr
 
 **Hình 6.3. Hệ thống dẫn truyền trong tim**
 
-## 1.5. Hệ thần kinh
-### 1.5.1. Hệ giao cảm
+## Hệ thần kinh
+### Hệ giao cảm
 
 Các dây thần kinh giao cảm tim bắt nguồn từ cột giữa bên của một hay hai đoạn cổ cuối và đoạn ngực trên $5 - 6$. Nơi tiếp hợp giữa dây thần kinh tiền hạch và hậu hạch chính yếu là ở hạch sao. Thần kinh giao cảm sau hạch đến đáy tim theo mạch máu lớn, sau đó phân thành mạng vào cơ tim, thường là theo sau mạch vành.
 
@@ -1774,7 +1774,7 @@ Nồng độ $\text{Ca}^{2+}$ ngoại bào được duy trì cao hơn nội bào
 
 Hình 6.4. Nồng độ các ion ở nội bào và ngoại bào của tế bào lúc nghỉ
 
-## 2.2. Điện thế động của tim
+## Điện thế động của tim
 
 Ngay khi có kích thích, màng tế bào bị khử cực, điện thế màng trở nên dương (từ $-90\text{ mV}$ lên $+30\text{ mV}$) do sự vận chuyển các ion qua màng tế bào. Điện thế động gồm 5 pha: pha 0 (pha khử cực nhanh); pha 1 (pha tái cực sớm); pha 2 (pha bình nguyên); pha 3 (pha tái cực nhanh); pha 4 (pha nghỉ hay phân cực, điện thế màng trở về trị số lúc ban đầu và ổn định).
 
@@ -1784,7 +1784,7 @@ Có hai loại điện thế động trong tim: (1) điện thế động loại
 
 **Hình 6.5.** Điện thế động cơ tim
 
-### 2.2.1. Cơ chế ion của điện thế động tế bào cơ tim loại đáp ứng nhanh
+### Cơ chế ion của điện thế động tế bào cơ tim loại đáp ứng nhanh
 
 Bất cứ kích thích nào làm thay đổi đột ngột điện thế màng đến trị số điện thế ngưỡng đều gây ra điện thế động. Điện thế động của tế bào cơ tim loại đáp ứng nhanh có cơ chế như sau:
 
@@ -1800,7 +1800,7 @@ Bất cứ kích thích nào làm thay đổi đột ngột điện thế màng 
 
 - **Pha 4**: hồi phục nồng độ các ion, điện thế màng trở về trị số lúc ban đầu và ổn định.
 
-## 2.2.2. Cơ chế ion của điện thế động tế bào cơ tim loại đáp ứng chậm
+## Cơ chế ion của điện thế động tế bào cơ tim loại đáp ứng chậm
 
 Điện thế động của tế bào cơ tim loại đáp ứng chậm có đặc điểm khác với loại đáp ứng nhanh như sau: (1) phân cực màng yếu, sau tái cực tế bào loại đáp ứng chậm chỉ đạt đến điện thế âm lớn nhất là –65 đến –60 mV, trong khi điện thế âm của tế bào loại đáp ứng nhanh là –90 mV do tế bào loại đáp ứng chậm khi nghỉ không có dòng $K^+$ thẩm thấu ra ngoài qua kênh $K^+$ chỉnh lưu nhập bào (kênh IK1) nên không đạt được giá trị cân bằng của ion $K^+$; (2) Khử cực chậm hơn, pha 0 ít dốc hơn trên sơ đồ, do sự khử cực không dựa vào dòng ion $Na^+$ qua kênh $Na^+$ nhanh mà dựa vào dòng ion $Ca^{++}$ đi vào tế bào qua kênh $Ca^{++}$ type L (long-lasting); (3) Không có pha bình nguyên do xảy ra quá trình tái cực chậm ngay sau khi khử cực; (4) Pha 4 không ổn định hay tế bào loại đáp ứng chậm không tồn tại điện thế nghỉ thật sự. Trong pha 4, tế bào sau khi tái cực đạt đến điện thế âm lớn nhất là –65 từ từ khử cực một cách tự phát, được gọi là khử cực tâm trương làm cho đường biểu diễn trên đồ dốc dần lên. Sự khử cực tâm trương được gây ra bởi tế bào giảm tính thấm với $K^+$ do kênh $K^+$ bị bất hoạt làm ion $K^+$ không ra khỏi tế bào và một lượng nhỏ $Na^+$ vào qua kênh If (funny current), ngoài ra còn có ion $Ca^{++}$ đi vào tế bào qua kênh $Ca^{++}$ type T (transient). Khi điện thế màng đạt trị số điện thế ngưỡng (–40 mV), kênh $Ca^{++}$ type L sẽ hoạt hóa gây khử cực và phát sinh điện thế động mới tạo nên tính tự động và nhịp nhàng của tim.
 
@@ -1810,17 +1810,17 @@ Các tế bào nút xoang và nút nhĩ – thất là loại đáp ứng chậm
 
 Hình 6.7. Điện thế động tế bào cơ tim loại đáp ứng chậm (a) so với loại đáp ứng nhanh (b)
 
-## 3. CÁC ĐẶC TÍNH SINH LÝ TẾ BÀO CƠ TIM
+## CÁC ĐẶC TÍNH SINH LÝ TẾ BÀO CƠ TIM
 
 Cơ tim có khả năng co ngắn như cơ xương, tuy nhiên, chức năng cơ tim có chỗ khác so với cơ xương. Cơ xương có khả năng co theo ý muốn, nhanh, chậm hay giữ nguyên tư thế. Còn cơ tim thì có chức năng co tự động, không theo ý muốn và có nhịp nhàng. Để đảm bảo chức năng bơm máu, cơ tim có các đặc tính sau:
 
-### 3.1. Tính hưng phấn tự nhiên của tế bào cơ tim
+### Tính hưng phấn tự nhiên của tế bào cơ tim
 
 Tính hưng phấn tự nhiên của cơ tim hay còn gọi tính tự động, là tính chất đặc trưng của những tế bào biệt hóa cơ có khả năng tự khử cực mà không cần một xung động kích thích ban đầu. Hệ thần kinh có vai trò điều hòa nhịp và lực co cơ tim. Tuy nhiên, khi bị tách rời ra khỏi cơ thể, được nuôi bằng dung dịch dinh dưỡng thích hợp và cung cấp đủ oxy, tim có thể đập liên tục trong một thời gian lâu. Ở bệnh nhân mà tim không nhận được xung động thần kinh (như ghép tim), tim vẫn hoạt động tốt và có thể thích ứng với các tình huống stress. Đây chính là tính hưng phấn tự nhiên do khả năng phát sinh điện thế động của tim.
 
 Cơ tim hưng phấn theo nguyên tắc "tất cả hoặc không có gì”, khi kích thích vào cơ tim với cường độ thấp (chưa tới ngưỡng) thì cơ tim hoàn toàn không đáp ứng. Khi tăng cường độ kích thích đến ngưỡng, thì cơ tim đáp ứng với biên độ tối đa. Nếu tiếp tục tăng cường độ kích thích lên trên ngưỡng, thì cơ tim cũng chỉ đáp ứng như kích thích ngưỡng. Hiện tượng “tất cả hoặc không có gì”, giúp cơ tim hoạt động nhịp nhàng, bền bỉ và kéo dài.
 
-### 3.2. Tính nhịp nhàng
+### Tính nhịp nhàng
 
 Tính nhịp nhàng là khả năng tự phát sinh nhịp kế tiếp làm cho tim có tần số đập. Tính nhịp nhàng là do nhờ vào đặc điểm điện thế động của các tế bào loại đáp ứng chậm như nút xoang, nút nhĩ thất. Bình thường, nút xoang phát xung với nhịp khoảng 60 - 100 lần/phút và toàn bộ tim hưng phấn theo nhịp này. Khi nút nhĩ thất không nhận được xung từ nút xoang thì nút nhĩ thất sẽ phát xung với nhịp khoảng 40 - 60 lần/phút. Tương tự các sợi Purkinje khi không nhận xung từ nơi khác đến sẽ tự phát xung với nhịp từ 15 - 40 lần/phút. Các trường hợp này gọi là dẫn nhịp lạc chỗ.
 
@@ -1828,15 +1828,15 @@ Tính nhịp nhàng là khả năng tự phát sinh nhịp kế tiếp làm cho 
 
 Bình thường, tần số phát nhịp được điều hòa bởi hoạt động của hệ thần kinh thực vật. Tăng hoạt động giao cảm, tăng phóng thích norepinephrine làm nhịp tim tăng. Ngược lại, tăng hoạt động phó giao cảm làm phóng thích acetylcholine làm nhịp tim chậm. Tần số nhịp của tế bào tạo nhịp có thể bị thay đổi khi: (1) thay đổi độ dốc của điện thế động ở pha 4; (2) đổi điện thế ngưỡng và (3) thay đổi điện thế nghỉ.
 
-## 3.3. Tính dẫn truyền
+## Tính dẫn truyền
 
 Điện thế động lan dọc sợi cơ tim bởi dòng điện cục bộ giống như tế bào cơ và thần kinh.
 
-### 3.3.1. Tính dẫn truyền của tế bào cơ tim loại đáp ứng nhanh
+### Tính dẫn truyền của tế bào cơ tim loại đáp ứng nhanh
 
 Trong loại đáp ứng nhanh, kênh $\text{Na}^+$ bị kích hoạt khi điện thế màng đạt đến trị số ngưỡng vào khoảng $-70\text{ mV}$. Khi đó, ion $\text{Na}^+$ từ ngoài vào trong tế bào làm khử cực tế bào rất nhanh ở vị trí đó. Vùng này trở nên vùng khử cực. Sự khử cực sau đó lại xảy ra ở vùng kế tiếp. Sự kiện được lặp đi lặp lại và điện thế động lan truyền dọc sợi cơ như làn sóng khử cực. Vận tốc dẫn truyền của loại đáp ứng nhanh là $0,3 - 1\text{ m/giây}$ cho tế bào cơ tim và $1 - 4\text{ m/giây}$ cho các sợi dẫn truyền đặc biệt trong nhĩ và thất.
 
-### 3.3.2. Tính dẫn truyền của tế bào cơ tim loại đáp ứng chậm
+### Tính dẫn truyền của tế bào cơ tim loại đáp ứng chậm
 
 Ở tế bào cơ tim đáp ứng chậm, điện thế ngưỡng vào khoảng $-40\text{ mV}$ và sự dẫn truyền chậm hơn loại nhanh (khoảng $0,02 - 0,1\text{ m/giây}$). Loại đáp ứng chậm dễ bị nghẽn tắc hơn loại đáp ứng nhanh và không dẫn truyền khi kích thích lặp đi lặp lại với tần số nhanh.
 
@@ -1857,21 +1857,21 @@ Trong loại đáp ứng nhanh, kênh $\text{Na}^+$ bị kích hoạt khi điệ
 | Hệ Purkinje | 4 |
 | Cơ thất | 1 |
 
-## 3.4. Tính trơ có chu kỳ
+## Tính trơ có chu kỳ
 
 Tính trơ của tế bào cơ tim tùy thuộc điện thế động là loại đáp ứng nhanh hay chậm.
 
-### 3.4.1. Đáp ứng nhanh
+### Đáp ứng nhanh
 
 Khi đáp ứng nhanh đã được khơi mào, tế bào đang bị khử cực sẽ không thể bị kích thích nữa cho đến khi đạt đến khoảng giữa giai đoạn tái cực nhanh. Khoảng thời gian từ lúc bắt đầu điện thế động cho đến khi sợi cơ tim không thể dẫn truyền một điện thế động khác gọi là thời kỳ trơ tuyệt đối. Giai đoạn này bắt đầu khởi điểm của pha 0 đến điểm giữa ở pha 3, lúc mà tái cực khoảng $-50\text{ mV}$. Giai đoạn còn lại của pha 3 gọi là thời kỳ trơ tương đối, trong giai đoạn này, có thể gây ra điện thế động, nhưng kích thích phải mạnh hơn kích thích gây đáp ứng trong pha 4. Tính hưng phấn không trở lại hoàn toàn cho tới khi sợi cơ tim hoàn toàn tái cực.
 
 [Hình: Hình 6.10. Tính trơ của một sợi cơ tim đáp ứng nhanh và chậm. ERP (effective refractive period): thời gian trơ tuyệt đối, RRP (relative refractive period): thời gian trơ tương đối]
 
-### 3.4.2. Đáp ứng chậm
+### Đáp ứng chậm
 
 Giai đoạn trơ tương đối của loại đáp ứng chậm khá dài, ngay cả sau khi tế bào đã hoàn toàn tái cực, do đó, đôi khi khó gây ra một đáp ứng lan truyền kế tiếp. Điện thế động tạo ra sớm trong thời kỳ trơ tương đối thường nhỏ và có đỉnh thấp. Giai đoạn hồi phục tính hưng phấn hoàn toàn chậm hơn đáp ứng nhanh.
 
-# 4. CÁC RỐI LOẠN HOẠT ĐỘNG ĐIỆN CỦA TIM
+# CÁC RỐI LOẠN HOẠT ĐỘNG ĐIỆN CỦA TIM
 
 Các rối loạn hoạt động điện của tim sẽ gây nên các rối loạn nhịp tim. Có ba nguyên nhân gây nên các rối loạn hoạt động điện của tim là: (1) rối loạn tạo xung động; (2) rối loạn dẫn truyền xung động và (3) rối loạn hỗn hợp giữa tạo xung và dẫn truyền.
 
@@ -1879,7 +1879,7 @@ Các yếu tố thuận lợi cho rối loạn hoạt động điện của tim:
 
 Cơ chế chính của ba nguyên nhân trên là hiện tượng vào lại, hiện tượng lẫy cò hay xung động kích hoạt và ổ phát xung tự động.
 
-## 4.1. Hiện tượng vào lại (re-entry)
+## Hiện tượng vào lại (re-entry)
 
 Một số trường hợp, xung động ở tim có thể tái kích thích vùng mà nó vừa đi qua trước đó. Hiện tượng này gọi là vào lại (re-entry) và là nguyên nhân gây nhiều rối loạn nhịp trên lâm sàng. Như vậy, hiện tượng vào lại là hiện tượng mà xung động từ vị trí ban đầu (xung động lần 1) được dẫn truyền trở lại vị trí đó và tiếp tục xung động lần thứ hai tạo nên một xung động đóng vòng.
 
@@ -1887,7 +1887,7 @@ Một số trường hợp, xung động ở tim có thể tái kích thích vù
 
 Vòng vào lại có thể rất lớn liên quan đến các bó dẫn truyền đặc biệt, hoặc chỉ ở mức vi thể. Các vòng có thể bao gồm sợi cơ tim, sợi dẫn truyền tế bào mô nút, mô tiếp hợp.
 
-## 4.2. Hiện tượng lẫy cò (trigger activity)
+## Hiện tượng lẫy cò (trigger activity)
 
 Hiện tượng lẫy cò còn được gọi là xung động kích hoạt. Một xung động đến tế bào cơ tim phải đủ hai điều kiện để gây khử cực cơ tim là xung động có điện thế đủ lớn và đúng vào thời kỳ đáp ứng của cơ tim. Nếu xung động đủ hai điều kiện trên sẽ có thể gây nên một rối loạn nhịp tim. Xung động này được xem như là một xung động kích hoạt khởi đầu làm khởi phát vòng vào lại cho một rối loạn nhịp nên được gọi là hiện tượng lẫy cò.
 
@@ -1913,23 +1913,23 @@ vào pha 2, pha 3 tạo nên hậu khử cực sớm EADs và (2) xung động k
 
 BCI: chiều dài chu kỳ cơ bản (based cycle length)
 
-## 4.3. Ổ phát xung tự động (ổ ngoại vi)
+## Ổ phát xung tự động (ổ ngoại vi)
 
 Bình thường nút xoang làm chủ nhịp phát xung động tạo dẫn truyền trong tim. Nếu có một ổ phát xung động không phải nút xoang nhưng phát xung ở điện thế hoặc tần số xung cao hơn nút xoang thì xung động đó sẽ được dẫn truyền. Ổ phát xung đó gọi là ổ ngoại vi.
 
-## 4.4. Hiện tượng ức chế do làm việc quá sức (overdrive suppression)
+## Hiện tượng ức chế do làm việc quá sức (overdrive suppression)
 
 Tính tự động của tế bào tạo nhịp trở nên bị ức chế sau một giai đoạn kích thích với tần số cao. Vì nút xoang có tính nhịp nhàng cao hơn những nơi tạo nhịp khác trong tim, sự phát xung động của nút xoang ức chế tính tự động của nơi khác. Ở một người có nhịp tim bình thường là 70 nhịp/phút, nếu có một ổ lạc trong tâm nhĩ phát xung động với tần số cao hơn, nó sẽ trở thành nút tạo nhịp cho toàn tim. Khi ổ lạc ngưng phát xung động đột ngột, nút xoang có thể giữ im lặng một thời gian do bị ức chế. Khoảng thời gian từ cuối giai đoạn ức chế đến lúc nút xoang phát xung động trở lại, gọi là giai đoạn phục hồi của nút xoang. Nếu thời gian phục hồi nút xoang lâu, giai đoạn tim ngưng đập sẽ lâu có thể gây ngất.
 
 Cơ chế của hiện tượng này như sau: trong giai đoạn khử cực, tần số càng cao, càng nhiều $Na^+$ vào trong tế bào trong một phút, bơm $Na^+$ trở nên hoạt động hơn để bơm $Na^+$ ra khỏi tế bào trong giai đoạn tái cực. Số lượng $Na^+$ bơm ra ngoài sẽ nhiều hơn số lượng $K^+$ vào tế bào, điều này làm tăng phân cực màng, điện thế mô nút cần nhiều thời gian hơn để đạt đến ngưỡng. Do đó, khi hiện tượng làm việc quá sức ngưng, bơm $Na^+$ vẫn không điều chỉnh kịp cùng lúc, nhiều $Na^+$ bị bơm ra ngoài tế bào đối kháng với sự khử cực chậm của tế bào tạo nhịp trong pha 4, do đó ức chế tính tự động nội tại của tế bào này tạm thời.
 
-## 5. ĐIỆN TÂM ĐỒ
+## ĐIỆN TÂM ĐỒ
 
 Cũng như mọi tế bào sống, khi cơ tim nghỉ ngơi, ở trạng thái phân cực, mặt ngoài mang điện (+), mặt trong mang điện (-). Khi có kích thích có hiện tượng khử cực. Khi kích thích đi qua, có hiện tượng tái cực. Ghi điện tâm đồ tức là ghi những thay đổi điện thế của tim ở nhiều vị trí khác nhau trên bề mặt cơ thể.
 
 Khi phân tích những chi tiết của những dao động điện thế này, bác sĩ có những thông tin về: hướng cơ thể học của tim, kích thước tương đối của buồng tim, rối loạn về nhịp và dẫn truyền, tổn thương do thiếu máu ở cơ tim (vị trí, mức độ, sự tiến triển), ảnh hưởng của các rối loạn về nồng độ ion, tác dụng của một số thuốc trên tim.
 
-## 5.1. Các chuyển đạo chuẩn
+## Các chuyển đạo chuẩn
 
 Chuyển đạo được định nghĩa là cách mắc một cặp điện cực gồm một điện cực dương (hay điện cực thăm dò) và một điện cực âm để ghi nhận sự thay đổi điện thế giữa hai vị trí khác nhau trên bề mặt cơ thể. Để ghi điện tâm đồ bình thường, người ta sử dụng các hệ thống chuyển đạo được định hướng trên một vài mặt phẳng của cơ thể. Lực điện học của tim tại một thời điểm nào đó có thể được biểu diễn bằng một vecto ba chiều. Một hệ thống chuyển đạo được định hướng trong một mặt phẳng cho phép ghi được hình chiếu của vecto ba chiều ấy trên mặt phẳng đó. ECG gồm 12 chuyển đạo trong đó có 6 chuyển đạo chi (limb leads) và 6 chuyển đạo trước ngực (precordial leads).
 
@@ -1937,7 +1937,7 @@ Chuyển đạo được định nghĩa là cách mắc một cặp điện cự
 
 **Hình 6.15.** Mười hai chuyển đạo chuẩn của một điện tâm đồ
 
-### 5.1.1. Chuyển đạo chi: có sáu chuyển đạo chi, gồm ba chuyển đạo lưỡng cực (bipolar leads) có nguồn gốc từ tam giác Einthoven và ba chuyển đạo đơn cực (unipolar leads) được phát triển vào những năm 1940.
+### Chuyển đạo chi: có sáu chuyển đạo chi, gồm ba chuyển đạo lưỡng cực (bipolar leads) có nguồn gốc từ tam giác Einthoven và ba chuyển đạo đơn cực (unipolar leads) được phát triển vào những năm 1940.
 
 - **Chuyển đạo lưỡng cực: tam giác Einthoven (DI, DII, DIII)**. Đây là hệ thống chuyển đạo đầu tiên được sử dụng để ghi điện tim. Einthoven xem trái tim nằm ở trọng tâm của một tam giác đều mà ba đỉnh là vai phải, vai trái và đỉnh xương mu. Tuy nhiên, đặt điện cực ở ba vị trí này gặp nhiều khó khăn. Vì vậy vào cuối những năm 1920, Wilson đã chỉ ra rằng: nếu dạng hai cánh tay ra và đặt điện cực ở cổ tay, có thể xem như cánh tay chính là dây dẫn với điện trở không đáng kể, không làm thay đổi điện thế ghi được từ các chuyển đạo. Tác giả Einthoven đo sự chênh lệch điện thế giữa tay phải và tay trái (gọi là chuyển đạo DI), giữa tay phải và chân trái (chuyển đạo DII), giữa tay trái và chân trái (chuyển đạo DIII). Đối với chuyển đạo DI, tay trái là nơi đặt điện cực dương, tay phải là nơi đặt điện cực âm. Như vậy, trục DI là đường thẳng nối vai phải-vai trái và có chiều dương hướng từ phải sang trái. Đối với chuyển đạo DII và DIII, điện cực dương được đặt ở chân trái. Do đó, DII và DIII có chiều dương hướng từ trên xuống dưới. Do cách bố trí các trục chuyển đạo như trên, Einthoven đã đưa ra công thức: $\text{DII} = \text{DI} + \text{DIII}$. Nghĩa là biên độ sóng ở DI cộng với ở DIII phải bằng biên độ sóng tương ứng ở DII. Nếu đo thấy không đúng như thế thì có thể là do ghi sai. Công thức này gọi là định luật Einthoven.
 
@@ -2069,19 +2069,19 @@ TS.BS. Đặng Huỳnh Anh Thư
 4. Định nghĩa cung lượng tim, phân suất tống máu.
 5. Trình bày các yếu tố điều hòa cung lượng tim.
 
-## 1. CHU CHUYỂN TIM
+## CHU CHUYỂN TIM
 
 Có thể chia chuỗi hoạt động co bóp nhịp nhàng liên tục của tim thành từng chu kỳ lặp đi lặp lại riêng rẽ. Mỗi chu kỳ hoạt động này được gọi là một chu chuyển tim. Chu chuyển tim là khoảng thời gian từ cuối kỳ co thắt này đến cuối kỳ co thắt kế tiếp. Tim có vai trò như một máy bơm, vừa hút vừa đẩy máu. Một chu chuyển tim gồm hai giai đoạn: (1) tâm thu có nhiệm vụ co bóp đẩy máu đi và (2) tâm trương với nhiệm vụ hút máu về tim.
 
-### 1.1. Các hiện tượng trong chu chuyển tim
+### Các hiện tượng trong chu chuyển tim
 
-#### 1.1.1. Tâm thu
+#### Tâm thu
 
-##### 1.1.1.1. Tâm nhĩ thu
+##### Tâm nhĩ thu
 
 Tâm nhĩ thu là kết quả của sự lan tỏa sóng điện thế dẫn nhịp từ nút xoang ra toàn bộ hai tâm nhĩ. Hiện tượng tâm nhĩ thu bắt đầu xảy ra ngay đỉnh sóng P trên điện tâm đồ. Thời gian tâm nhĩ thu là 0,1 giây. Có những đợt sóng co thắt gần như sóng nhu động ở tâm nhĩ và tâm nhĩ co lại đẩy máu xuống tâm thất. Lúc này van nhĩ thất vẫn còn đang mở, tâm nhĩ co đẩy 30% tổng lượng máu về tâm thất trong toàn thời kỳ tâm trương. Máu từ tâm nhĩ xuống tâm thất gây ra những dao động nhỏ tạo nên tiếng tim thứ tư trên tâm thanh đồ. Khi tâm nhĩ thu, áp suất của tâm nhĩ tăng lên tạo sóng a trên đường biểu diễn áp suất tâm nhĩ. Sau khi co, tâm nhĩ giãn ra trong suốt thời gian còn lại của chu chuyển tim (0,7 giây).
 
-##### 1.1.1.2. Tâm thất thu
+##### Tâm thất thu
 
 Tâm thất thu là kết quả co cơ khi sóng điện thế lan khắp tâm thất. Thời gian tâm thất thu là 0,3 giây, được tính từ lúc đóng van nhĩ thất đến lúc đóng van bán nguyệt, gồm hai giai đoạn:
 
@@ -2095,11 +2095,11 @@ Tâm thất thu là kết quả co cơ khi sóng điện thế lan khắp tâm t
 
 Khối lượng máu được tống ra từ mỗi tâm thất vào các động mạch trong kỳ tâm thu gọi là thể tích tâm thu. Mỗi lần tâm thất thu, tim bơm ra ngoài một lượng máu từ 70 – 90 mL, còn lại trong tâm thất khoảng 50 mL. Lượng máu còn lại trong mỗi tâm thất sau khi tâm thất thu thường cố định trong mỗi nhịp bình thường, nhưng có thể giảm khi sức co thắt của tim tăng, hay khi sức cản bên ngoài giảm và ngược lại. Trường hợp suy tim, thể tích máu bị ứ đọng trong tim có thể lớn hơn thể tích máu bơm ra ngoài.
 
-### 1.1.2. Tâm trương
+### Tâm trương
 
 Tâm trương là giai đoạn tim nghỉ cả tâm nhĩ lẫn tâm thất, không có sóng điện thế nào làm co cơ. Giai đoạn này kéo dài 0,5 giây, bắt đầu lúc van tổ chim đóng lại và kết thúc khi tâm nhĩ bắt đầu co.
 
-#### 1.1.2.1. Tâm thất trương
+#### Tâm thất trương
 
 Tâm thất trương gồm hai giai đoạn:
 
@@ -2107,7 +2107,7 @@ Tâm thất trương gồm hai giai đoạn:
 
 (2) Giai đoạn máu về tim: khi áp suất trong tâm thất giảm thấp hơn áp suất trong tâm nhĩ, van nhĩ – thất mở. Gồm hai thời kỳ: máu về tim nhanh và máu về tim chậm. Thời kỳ máu về tim nhanh chiếm khoảng 1/3 đầu tâm trương làm áp suất trong tâm thất tăng dần, 70% lượng máu về tâm thất là về trong giai đoạn này. Khi máu về tâm thất chạm vào thành tâm thất gây tiếng tim thứ ba trên tâm thanh đồ. Đến 1/3 giữa của tâm trương, chỉ có một ít máu chảy vào tâm thất, máu này từ tĩnh mạch về tâm nhĩ không dừng lại ở nhĩ mà đi thẳng xuống tâm thất, đây là thời kỳ máu về chậm. 1/3 cuối tâm trương còn lại trùng với giai đoạn tâm nhĩ thu, khi đó tâm nhĩ đẩy 30% lượng máu về thất. Thể tích máu trong tâm thất cuối tâm trương gọi là thể tích cuối tâm trương.
 
-#### 1.1.2.2. Tâm nhĩ trương
+#### Tâm nhĩ trương
 
 Sau khi kết thúc giai đoạn tâm nhĩ thu, tâm nhĩ giãn ra trong suốt thời gian còn lại của chu chuyển tim (0,7 giây).
 
@@ -2175,11 +2175,11 @@ Hình 7.2. Chu chuyển tim: **(A)** Tâm thu. **(B)** Tâm trương
 - 180, 120, 60, 15, 0 --> Áp suất (mmHg)
 - 50, 100, 150 --> Thể tích (mL)
 
-## 1.3. Điện tâm đồ trong chu chuyển tim
+## Điện tâm đồ trong chu chuyển tim
 
 Điện tâm đồ bình thường, trong **Hình 7.3**, có các sóng P, Q, R, S, T. Đây là các điện thế do tim phát ra và ghi được từ các điện cực đặt ở bề mặt cơ thể. Sóng P tạo nên bởi sự khử cực tỏa ra khắp tâm nhĩ, ngay sau sóng P là tâm nhĩ co, làm tăng nhẹ áp suất ở tâm nhĩ. Khoảng 0,16 giây sau khi bắt đầu sóng P, xuất hiện phức bộ QRS do khử cực thất. Khử cực này gây hiện tượng cơ học co tâm thất làm tăng vọt áp suất trong tâm thất. Sự co tâm thất bắt đầu sau một chút so với lúc bắt đầu phức bộ QRS. Cuối cùng là sóng T, đây là giai đoạn tái cực của tâm thất khi các sợi cơ thất bắt đầu dãn. Tuy nhiên, sóng T xuất hiện sớm một chút so với lúc kết thúc giai đoạn tâm thất co.
 
-## 1.4. Các trị số áp suất trong tim, trong các động mạch và tĩnh mạch đồ
+## Các trị số áp suất trong tim, trong các động mạch và tĩnh mạch đồ
 
 Sau đây là trị số áp suất (P) máu trong tim và các động mạch:
 
@@ -2223,15 +2223,15 @@ Tương tự tiếng T2 cũng có hai thành phần. Thành phần thứ nhất 
 
 Tiếng tim thứ ba T3 và thứ tư T4 ở người khỏe mạnh bình thường chỉ thể hiện trên tâm thanh đồ, không nhận biết được khi nghe. Khi nghe được các tiếng này gợi ý có sự dẫn bất thường của thất, thường đi kèm với tình trạng suy tim.
 
-## 3. TƯƠNG QUAN GIỮA CẤU TRÚC VÀ CHỨC NĂNG CỦA TIM
+## TƯƠNG QUAN GIỮA CẤU TRÚC VÀ CHỨC NĂNG CỦA TIM
 
 Tim có một cấu trúc khá đơn giản, nhưng khả năng hoạt động rất lớn, thực hiện một công suất quãng đời dài của một cá thể. Để hiểu tại sao tim thực hiện được công việc quan trọng này cần khảo sát tương quan giữa cấu trúc và chức năng của các thành phần của tim.
 
-### 3.1. Các buồng tim
+### Các buồng tim
 
 Tâm nhĩ là buồng có áp suất thấp, thành mỏng, có chức năng như là một bình chứa, dẫn máu về tâm thất. Tâm thất là một bơm quan trọng để bơm máu ra ngoại biên. Tâm thất được cấu tạo bởi các dãy cơ, các cơ này bắt nguồn từ sườn mô sợi ở đáy tim quanh động mạch chủ, các sợi này lướt về đỉnh tim ở ngoại tâm mạc rồi đổi hướng 180° song song với các sợi ngoại tâm mạc để tạo thành nội tâm mạc và cơ nhú. Ở đỉnh tim các sợi này xoắn lại tạo thành cơ nhú, trong khi ở đáy và quanh lỗ van, chúng tạo nên cơ rất dày, vừa làm giảm đường kính của tâm thất khi tim bơm máu, vừa làm hẹp lỗ thông nhĩ và thất, giúp cho van nhĩ thất đóng kín. Ngoài việc làm giảm đường kính của thất, đáy tim cũng hạ xuống, làm giảm chiều dài theo trục dọc của tim. Tâm thất phải chỉ có áp suất trung bình bằng 1/7 áp suất ở thất trái, nên thành thất phải mỏng hơn thành thất trái.
 
-### 3.2. Tế bào cơ tim
+### Tế bào cơ tim
 
 Tế bào cơ tim có nhiều điểm giống tế bào cơ vân. Cơ tim được cấu tạo bởi các nhục tiết (tính từ đường Z này đến đường Z kia) chứa sợi dày (gol là myosin) xen kẽ với sợi mỏng (gọi là actin). Khi cơ co, các sợi mỏng lướt trên sợi dày nhờ có sự thành lập các cầu nối theo kỳ, làm hai đường Z tiến sát lại gần nhau.
 
@@ -2243,7 +2243,7 @@ Cơ tim và cơ vân giống nhau trong mối tương quan giữa chiều dài v
 
 Bình thường, áp suất tâm trương của thất vào khoảng $0 - 7\text{ mmHg}$ và chiều dài trung bình của một nhục tiết là $2,2\text{ µm}$. Lực phát triển tối đa khi chiều dài của nhục tiết từ $2 - 2,4\text{ µm}$, ở chiều dài này số cầu nối được thành lập là tối đa. Trong trái tim nguyên vẹn, lực phát triển tối đa ở áp suất đổ đầy tâm thất lúc tâm trương là $12\text{ mmHg}$, tương ứng với chiều dài một nhục tiết là $2,2\text{ µm}$. Tuy nhiên, ở tim cô lập, lực phát triển tối đa ở áp suất đổ đầy tâm thất lúc tâm trương là $30\text{ mmHg}$, chiều dài một nhục tiết không lớn hơn $2,6\text{ µm}$. Sự kháng lại để không bị giãn quá độ khi áp suất đầy thất quá cao có thể là do các thành phần không co thắt của mô và là một yếu tố an toàn, chống lại hiện tượng quá tải của tim trong kỳ tâm trương.
 
-## 3.2.1. Phức hợp kích thích – co cơ
+## Phức hợp kích thích – co cơ
 
 Sự song hành hưng phấn co cơ là cơ chế chuyển điện thế hoạt động thành sự co cơ tim, diễn biến như sau:
 
@@ -2263,7 +2263,7 @@ Các nghiên cứu trên cơ tim cô lập được nuôi dưỡng với dung d�
 
 phosphoryl hóa kênh $\text{Ca}^{++}$ bởi men protein kinase phụ thuộc AMP vòng. Khi $\text{Ca}^{++}$ không vào tế bào nữa, mạng lưới nội bào thu hồi $\text{Ca}^{++}$ bởi Hoạt động của bơm $\text{Ca}^{++}$. Sự phosphoryl hóa troponin I ức chế $\text{Ca}^{++}$ gắn với troponin C, cho phép tropomyosin phong tỏa trở lại vị trí tác dụng giữa actin và myosin và gây giãn cơ. $\text{Ca}^{++}$ vào trong tế bào gây co cơ sẽ bị lấy ra ngoài lúc tâm trương bởi cơ chế trao đổi $3\text{ Na}^+$ và $1\text{ Ca}^{++}$. Lấy $\text{Ca}^{++}$ ra khỏi dung dịch ngoại bào sẽ làm giảm áp lực cơ cơ và làm tim ngưng đập kỳ tâm trương. Ngược lại, tăng $\text{Ca}^{++}$ ngoại bào làm tăng lực co thắt cơ và với nồng độ $\text{Ca}^{++}$ ngoại bào cao sẽ làm tim ngưng đập kỳ tâm thu.
 
-## 3.2.2. Bộ máy co cơ và tính co bóp của cơ
+## Bộ máy co cơ và tính co bóp của cơ
 
 - Vận tốc và lực co cơ là hàm số của nồng độ $\text{Ca}^{++}$ tự do trong tế bào. Lực co cơ và vận tốc liên quan ngược chiều. Khi không có tải trọng, lực không đáng kể và vận tốc cực đại. Trong cơ cơ đẳng trường, cơ không rút ngắn lại, lực phát triển tối đa và vận tốc bằng 0. Khái niệm về tiền tải và hậu tải trong cơ cơ đẳng trường của một mảnh cơ cột được diễn tả như sau.
 
@@ -2289,18 +2289,18 @@ Tính co bóp dùng để đo lường chức năng của tim ở một tiền t
 
 Phân suất tống máu (ejection fraction) là tỉ lệ giữa thể tích máu bơm từ thất trái trong mỗi nhịp với thể tích máu trong thất trái cuối kỳ tâm trương và được sử dụng rộng rãi như là một chỉ tiêu về tính co bóp trên lâm sàng.
 
-## 4. CUNG LƯỢNG TIM
-### 4.1. Định nghĩa
+## CUNG LƯỢNG TIM
+### Định nghĩa
 
 Cung lượng tim (CO: cardiac output) là lượng máu do tim bơm ra trong một phút. Cung lượng tim được tính theo công thức: $\text{CO} = \text{HR} \times \text{SV}$; với $\text{HR}$ là nhịp tim (heart rate), $\text{SV}$ là thể tích nhát bóp (stroke volume). Ở người bình thường: $\text{CO} = 80\text{ mL} \times 70\text{ L/ph} = 5.600\text{ mL/ph}$.
 
-### 4.2. Biến đổi sinh lý của cung lượng tim
+### Biến đổi sinh lý của cung lượng tim
 
 Cung lượng tim thay đổi theo hoạt động của cơ thể. Các yếu tố ảnh hưởng trực tiếp đến cung lượng tim là mức chuyển hóa cơ bản của cơ thể, hoạt động thể lực, tuổi và kích cỡ cơ thể. Tuổi ảnh hưởng đến cung lượng tim do tuổi càng tăng thì hoạt động cơ thể càng giảm. Ở người nam, trẻ, khỏe mạnh, cung lượng tim khoảng 5,6 L/phút ($\text{CO} = 80\text{ mL} \times 70\text{ L/ph} = 5.600\text{ mL/ph}$), ở nữ khoảng 4,9 L/phút. Cung lượng tim trung bình ở người trưởng thành khi nghỉ ngơi thường ổn định ở khoảng 5 L/phút.
 
 Cung lượng tim tăng khi: lo lắng, bị kích thích (50 – 100%); ăn (30%); vận động (70%); nhiệt độ môi trường cao; có thai; epinephrine; histamin. Cung lượng tim giảm khi: tư thế nằm chuyển sang ngồi hay đứng đột ngột, nhịp tim nhanh, bệnh tim.
 
-## 4.3. Các yếu tố điều hòa cung lượng tim
+## Các yếu tố điều hòa cung lượng tim
 
 **Sơ đồ: Tương tác giữa các yếu tố điều hòa cung lượng tim và huyết áp động mạch**
 - Tiền tải --> Độ lớn thất trái
@@ -2315,9 +2315,9 @@ Cung lượng tim tăng khi: lo lắng, bị kích thích (50 – 100%); ăn (30
 
 Hình 7.9. Tương tác giữa các yếu tố điều hòa cung lượng tim và huyết áp động mạch
 
-## 4.4. Phương pháp đo cung lượng tim
+## Phương pháp đo cung lượng tim
 
-### 4.4.1. Phương pháp Fick
+### Phương pháp Fick
 Ứng dụng định luật bảo toàn khối lượng: số lượng oxy từ động mạch phổi vào mao mạch phổi cộng với số lượng oxy từ phế nang vào mao mạch phổi thì bằng lượng oxy trong tĩnh mạch phổi.
 
 Cung lượng tim được tính bằng công thức: $\text{CO (L/ph)} = \text{V}_{\text{o2}} / (\text{C}_{\text{aO2}} - \text{C}_{\text{vO2}})$
@@ -2332,11 +2332,11 @@ Hình 7.10. Phương pháp Fick xác định cung lượng tim
 
 Theo Hình 7.10 cho thấy máu từ tim phải lên phổi có nồng độ oxy là $160\text{ mL/L}$, máu từ tim trái có nồng độ oxy là $200\text{ mL/L}$. Như vậy, ta thấy mỗi lít máu qua phổi hấp thu được $40\text{ mL}$ oxy. Trong 1 phút, lượng oxy được hấp thụ từ phổi vào mạch máu phổi $200\text{ mL}$, như vậy cần 5 lít máu qua phổi mỗi phút để hấp thu hết $200\text{ mL}$ oxy. Đó chính là cách tính cung lượng tim. Áp dụng phương pháp Fick trên lâm sàng: lượng oxy tiêu thụ khi đo thể tích và nồng độ oxy trong khí thở ra trong một đơn vị thời gian, $\text{C}_{\text{aO2}}$ được đo từ một mẫu máu động mạch ngoại biên, $C_{vO_2}$ được đo từ máu tĩnh mạch trộn bằng cách luồng ống thông Swanz Ganz vào tĩnh mạch cánh tay, qua tĩnh mạch dưới đòn, xuống nhĩ phải, thất phải và dừng lại ở động mạch phổi.
 
-## 4.4.2. Phương pháp pha loãng chất chỉ thị
+## Phương pháp pha loãng chất chỉ thị
 
 Phương pháp pha loãng chất chỉ thị màu được dùng rộng rãi để đo cung lượng tim ở người. Một lượng chất chỉ thị màu biết trước được chích nhanh vào một tĩnh mạch lớn hay tim phải. Máu động mạch được lấy mẫu liên tục để đo nồng độ chất chỉ thị màu và vẽ đường cong nồng độ chất chỉ thị màu theo thời gian.
 
-## 4.4.3. Phương pháp pha loãng nhiệt (PiCCO)
+## Phương pháp pha loãng nhiệt (PiCCO)
 
 Dùng chất chỉ thị màu có hạn chế là không đo được nhiều lần khi nồng độ chất chỉ thị màu đã tăng cao trong cơ thể. Do đó, phương pháp pha loãng nhiệt được dùng thường xuyên hơn. Nhiệt độ và thể tích nước muối được chích. Cho một ống thông vào tĩnh mạch ngoại biên vào đến động mạch phổi, đầu ống có thiết bị ghi sự thay đổi nhiệt độ, cách đầu ống vài cm có một cái lỗ. Khi đầu ống ở động mạch phổi, lỗ này nằm trong hoặc gần nhĩ phải. Nước muối lạnh được chích nhanh vào nhĩ phải, sự thay đổi nhiệt độ sẽ được ghi lại.
 
@@ -2356,7 +2356,7 @@ Khi cung lượng tim tốt, thời gian xuất hiện thay đổi nhiệt độ
 
 **Hình 7.11.** Đo cung lượng tim bằng phương pháp PiCCO
 
-## 4.4.4. Siêu âm tim
+## Siêu âm tim
 
 Cung lượng tim được tính bằng khối lượng máu bơm ra của mỗi lần đập nhân với tần số tim. Nếu như không có hở van tim và các shunt ở trong tim thì khối lượng máu chảy qua van hai lá, van ba lá, van động mạch chủ và van động mạch phổi trong mỗi lần đập đều bằng nhau và có thể dùng để tính cung lượng tim. Khi có hở một van tim nào đó thì không thể dùng khối lượng tổng máu ra qua van đó để tính cung lượng tim được vì dòng máu vào đại tuần hoàn sẽ nhỏ hơn là dòng máu chảy qua van bị hở. Để xác định lượng máu chảy qua một van tim ta phải dựa vào siêu âm 2D để đo diện tích mà dòng máu chảy qua, sau đó dùng siêu âm Doppler để đo tích phân thời gian tốc độ dòng chảy tại chỗ mà ta đo diện tích và dựa vào phương trình thủy động học để tính lượng máu chảy qua vị trí đó trong mỗi lần đập của tim. Thông thường, người ta hay sử dụng động mạch chủ và van hai lá để tính cung lượng tim vì mọi sự đo đạc ở trên hai van này dễ dàng hơn là trên các van ba lá và động mạch phổi.
 
@@ -2498,15 +2498,15 @@ Thụ thể áp suất là các thụ thể nằm ở các động mạch lớn,
 
 Như vậy, khi huyết áp tăng, nhịp tim sẽ giảm và ngược lại. Tuy nhiên, khả năng điều hòa theo quy luật này chỉ nằm trong khoảng huyết áp dao động từ $70-160\text{ mmHg}$. Khi huyết áp giảm dưới $70\text{ mmHg}$, dù huyết áp có giảm hơn nữa thì nhịp tim cũng không tăng thêm. Ngược lại, khi huyết áp tăng trên $160\text{ mmHg}$, dù huyết áp có tăng hơn nữa thì nhịp tim cũng không giảm thêm.
 
-### 1.1.3.2. Phản xạ do thụ thể ở tâm thất
+### Phản xạ do thụ thể ở tâm thất
 
 Các thụ thể cảm giác nằm gần nội tâm mạc của thất gây phản xạ giống các thụ thể áp suất ở động mạch. Kích thích các thụ thể trong nội tâm mạc làm giảm nhịp tim và sức cản ngoại biên. Các thụ thể tâm thất bị kích thích bởi các kích thích cơ học và hóa học nhưng chức năng sinh lý chưa rõ.
 
-### 1.1.3.3. Phản xạ Bainbridge và phản xạ nhĩ
+### Phản xạ Bainbridge và phản xạ nhĩ
 
 Khi truyền dịch hoặc khi máu dồn về tim nhiều, nếu nhịp tim trước khi truyền nhỏ hơn 140 lần/phút, nhịp sẽ tăng. Sự tăng nhịp tim này xảy ra có kèm theo hoặc không tăng huyết áp. Sự tăng nhịp xảy ra khi áp suất tĩnh mạch trung ương tăng đủ để làm giãn tim phải, làm căng vùng Bainbridge (vùng quanh hai tĩnh mạch chủ đổ vào nhĩ phải) nơi có các thụ thể áp suất. Từ đây phát ra các xung động đi theo các sợi cảm giác của dây X về hành não làm ức chế dây X xuống tim. Do đó, tim đập nhanh để đẩy hết lượng máu ứ ở tim phải. Tác dụng của phản xạ Bainbridge là đẩy máu ứ đọng ở tâm nhĩ phải và tác dụng này bị mất khi cắt đứt dây X ở hai bên.
 
-### 1.1.3.4. Vai trò của hô hấp đối với nhịp tim
+### Vai trò của hô hấp đối với nhịp tim
 
 Nhịp tim tăng khi hít vào, giảm khi thở ra. Có hai yếu tố ảnh hưởng đến nhịp tim do hô hấp:
 
@@ -2602,7 +2602,7 @@ Rối loạn nhịp tim cũng làm thay đổi thể tích tâm thất và liên
 
 Cơ chế Frank-Starling giữ cân bằng chính xác cho lượng máu do thất trái và thất phải bơm ra ngoài. Vì hai tâm thất được sắp xếp trong một chu trình kín, chỉ một sự thay đổi không cân bằng giữa lưu lượng thất trái và thất phải sẽ gây rối loạn huyết động.
 
-## 2.1.2. Điều hòa bởi nhịp tim
+## Điều hòa bởi nhịp tim
 
 Thay đổi tần số co bóp sẽ làm thay đổi lực phát sinh do cơ. Khi nhịp tim giảm, lực co cơ sẽ tăng. Sự tăng từ từ của lực phát sinh khi khoảng cách giữa các nhịp giảm là do tăng từ từ nồng độ $\text{Ca}^{++}$ trong tế bào. Ion $\text{Ca}^{++}$ vào cơ tim trong giai đoạn bình nguyên. Khi khoảng cách giữa các nhịp giảm, số bình nguyên trong một phút tăng, làm tăng $\text{Ca}^{++}$ trong tế bào.
 
@@ -2612,12 +2612,12 @@ Sự thay đổi thoáng qua của khoảng cách giữa các nhịp cũng ảnh
 
 Sự tăng nhịp tim ở mức độ tối ưu sẽ làm tăng lưu lượng tim. Nhịp tim tối ưu đó vào khoảng 150 – 170 L/ph. Nếu nhịp tim tăng cao hơn nữa thì lưu lượng tim sẽ giảm do tim đập quá nhanh, chu kỳ tim ngắn lại, thời gian tâm trương quá ngắn không đủ cho máu trở về tim.
 
-## 2.2. Điều hòa ngoại sinh đối với chức năng tim
-### 2.2.1. Điều hòa bằng cơ chế thần kinh
-#### 2.2.1.1. Giao cảm
+## Điều hòa ngoại sinh đối với chức năng tim
+### Điều hòa bằng cơ chế thần kinh
+#### Giao cảm
 Hệ giao cảm làm tăng tính co bóp của tâm nhĩ và tâm thất. Giao cảm bên trái có tác dụng trên co bóp tâm thất mạnh hơn giao cảm bên phải. Chất trung gian là norepinephrin hay catecholamin trong máu tác dụng trên thụ thể $\beta$ ở màng tế bào cơ tim. Phản ứng này kích hoạt adenyl cyclaz làm tăng AMP vòng. Do đó, protein kinase được kích hoạt làm thuận lợi cho việc phosphoryl hóa nhiều protein trong tế bào cơ tim, điều này kích hoạt các kênh $\text{Ca}^{++}$ trong màng tế bào cơ tim. Kích hoạt kênh $\text{Ca}^{++}$ làm tăng dòng $\text{Ca}^{++}$ đi vào trong giai đoạn bình nguyên và nhiều $\text{Ca}^{++}$ được phóng thích từ lưới nội bào, làm tăng co cơ.
 
-#### 2.2.1.2. Phó giao cảm
+#### Phó giao cảm
 Acetycholin được phóng thích bởi hệ phó giao cảm tác dụng trên thụ thể muscarinic trong màng tế bào cơ tim, phản ứng này ức chế men adenyl cyclaz. Hậu quả là giảm nồng độ AMP vòng trong tế bào, giảm độ dẫn $\text{Ca}^{++}$ qua màng tế bào và làm giảm tính co bóp của cơ. Acetylcholin từ đầu tận cùng của dây phó giao cảm cũng ức chế sự phóng thích norepinephrin từ đầu tận cùng giao cảm lân cận.
 
 [Hình: Trước khi kích thích hạch sao, Kích thích hạch sao. Trục tung: Áp suất thất trái (mmHg), dP/dt. Trục hoành: Thời gian (giây)]
@@ -2744,7 +2744,7 @@ TS.BS. Đặng Huỳnh Anh Thư
 5. Trình bày chức năng tĩnh mạch và các yếu tố giúp máu về tim.
 6. Trình bày chức năng hệ bạch huyết.
 
-## 1. CÁC THÀNH PHẦN CHỨC NĂNG CỦA HỆ MẠCH
+## CÁC THÀNH PHẦN CHỨC NĂNG CỦA HỆ MẠCH
 
 Máu đi nuôi khắp cơ thể là do lưu chuyển trong hệ thống mạch máu. Mạch máu là một hệ thống kín, dẫn máu từ tim đến các tổ chức trong cơ thể và dẫn máu trở lại tim. Các thành phần của hệ mạch bao gồm động mạch, mao mạch và tĩnh mạch.
 
@@ -2756,9 +2756,9 @@ Tiểu tĩnh mạch thu gom máu từ mao mạch sau khi đã được trao đ�
 
 Tiểu động mạch, mao mạch và tiểu tĩnh mạch gọi chung là hệ vi tuần hoàn.
 
-## 2. HUYẾT ĐỘNG LỰC
+## HUYẾT ĐỘNG LỰC
 
-### 2.1. Tổng thiết diện (A)
+### Tổng thiết diện (A)
 
 Tổng thiết diện của các phần của hệ mạch phân bố như sau: động mạch chủ $2,5\text{ cm}^2$; tiểu động mạch $40\text{ cm}^2$; mao mạch $2.500\text{ cm}^2$; tiểu tĩnh mạch $250\text{ cm}^2$; tĩnh mạch chủ $8\text{ cm}^2$. Như vậy, tĩnh mạch có thiết diện rộng hơn động mạch khoảng gấp bốn lần.
 
@@ -2776,13 +2776,13 @@ Tổng thiết diện của các phần của hệ mạch phân bố như sau: �
 | Tĩnh mạch nhỏ | 80 |
 | Tĩnh mạch chủ | 8 |
 
-## 2.2. Vận tốc máu (V)
+## Vận tốc máu (V)
 
 Vận tốc máu là khoảng cách máu di chuyển trong một đơn vị thời gian, được tính bằng cm/giây. Lưu lượng máu (F) là thể tích máu di chuyển trong một đơn vị thời gian, được tính bằng mL/giây. Giữa lưu lượng và vận tốc ta có mối quan hệ như sau: V = F/A.
 
 Do đó, khi lưu lượng cố định thì vận tốc tỉ lệ nghịch với thiết diện. Trong hệ mạch, mao mạch có tổng thiết diện lớn nhất nên vận tốc máu tại mao mạch là chậm nhất. Vận tốc máu ở động mạch chủ khoảng $33\text{ cm/giây}$, trong khi vận tốc ở mao mạch chỉ khoảng $0,3\text{ mm/giây}$ (tức là bằng $1/1.000$ so với động mạch chủ). Như vậy, với chiều dài mao mạch thông thường từ $0,3 - 1\text{ mm}$; máu lưu trong mao mạch từ 1 đến 3 giây, thời gian đó là đủ cho khuếch tán mọi chất. Trên lâm sàng, vận tốc của hệ tuần hoàn được tính bằng cách chích một dung dịch muối mật vào tĩnh mạch cánh tay, rồi tính thời gian từ lúc chích đến lúc thấy vị đắng ở miệng. Bình thường, thời gian tuần hoàn từ cánh tay đến lưỡi là 15 giây.
 
-## 2.3. Áp suất (P) của các thành phần mạch máu
+## Áp suất (P) của các thành phần mạch máu
 
 Áp suất cao nhất là ở động mạch gần tim, khoảng $100\text{ mmHg}$ ở động mạch chủ với dao động qua các trị số huyết áp tâm thu là $110\text{ mmHg}$ và huyết áp tâm trương là $70\text{ mmHg}$. Áp suất giảm dần xuôi theo cây mạch, đến chỗ tĩnh mạch chủ đổ vào nhĩ phải thì còn khoảng $0 - 5\text{ mmHg}$. Ở mao mạch hệ thống, áp suất ở đầu mao động mạch là $35\text{ mmHg}$, ở đầu mao tĩnh mạch là $10\text{ mmHg}$, áp suất trung bình của dòng mao mạch chỉ khoảng $17\text{ mmHg}$, nhờ đó nước không rò rỉ qua lỗ mao mạch, khi chất dinh dưỡng vẫn khuếch tán dễ dàng.
 
@@ -2792,7 +2792,7 @@ Do đó, khi lưu lượng cố định thì vận tốc tỉ lệ nghịch vớ
 
 Hình 9.1. Sơ đồ sự thay đổi áp suất trong hệ tuần hoàn
 
-## 2.4. Lưu lượng máu (F)
+## Lưu lượng máu (F)
 
 Tỉ lệ lượng máu chứa nhiều nhất là ở tĩnh mạch chiếm $64\%$ máu toàn cơ thể, $7\%$ ở động mạch lớn, $8\%$ ở tiểu động mạch và $5\%$ mao mạch hệ thống, $7\%$ ở tim và $9\%$ ở các mạch máu phổi. Mao mạch hệ thống mặc dù chỉ có thể tích máu nhỏ nhưng cường độ trao đổi cao nhờ có diện tích tiếp xúc rất rộng.
 
@@ -2818,7 +2818,7 @@ Như vậy, lưu lượng máu tỉ lệ thuận với $P$ vào và ra mạch, b
 
 Hình 9.2. Phân phối thể tích máu trong các phần của mạch máu
 
-## 2.5. Sức cản (R: resistance)
+## Sức cản (R: resistance)
 
 Sức cản là lực chống lại dòng máu chảy trong mạch.
 
@@ -2842,13 +2842,13 @@ Như vậy, sức cản tỉ lệ thuận với độ nhớt của máu. Độ n
 
 Khi độ nhớt và chiều dài mạch máu không đổi, sức cản R sẽ thay đổi theo bán kính r của mạch máu. Sức cản R của mạch máu tỉ lệ nghịch với bán kính ống dẫn. Nói cách khác là bán kính nhỏ thì sức cản cao, phải tốn nhiều công của tim mới bơm được máu. Bán kính lớn thì sức cản thấp, máu dễ qua, tim giảm công bơm máu.
 
-## 2.6. Áp suất đóng mạch (critical closing pressure)
+## Áp suất đóng mạch (critical closing pressure)
 
 Trong hệ thống ống cứng, tương quan giữa áp suất (P) và lưu lượng (F) theo đường thẳng, khi áp suất bằng 0, máu sẽ không chảy trong lòng mạch. Tuy nhiên, ở mạch máu thì không như vậy, khi áp suất máu trong các mạch máu nhỏ giảm mặc dù chưa bằng 0 nhưng máu không còn chảy trong mạch nữa thì trị số áp suất đó tương ứng với lúc mạch xẹp được gọi là áp suất đóng mạch.
 
 Khi áp suất máu trong lòng mạch nhỏ hơn áp suất mô bao quanh mạch thì mạch xẹp lại. Trong mô không hoạt động, áp suất trong nhiều mao mạch rất thấp, do các cơ vòng tiền mao mạch và các mạch nối thẳng (metarteioles) co lại, nên nhiều mao mạch bị xẹp.
 
-## 2.7. Định luật Laplace
+## Định luật Laplace
 
 Các mạch nhỏ như mao mạch có thành mỏng, chịu áp suất máu khá lớn mà không bị vỡ. Theo định luật Laplace, giữa áp suất trong lòng mạch và sức căng thành mạch liên quan theo công thức:
 
@@ -2858,13 +2858,13 @@ Trong đó, T là sức căng thành mạch, R là bán kính mạch máu (cm), 
 
 [Hình: Hình 9.3. Tương quan giữa áp suất P trong lòng mạch và sức căng T trên thành mạch]
 
-## 3. SINH LÝ TUẦN HOÀN ĐỘNG MẠCH
+## SINH LÝ TUẦN HOÀN ĐỘNG MẠCH
 
 Chức năng chính của hệ động mạch là phân phối máu đến mao mạch toàn cơ thể. Tiểu động mạch có chức năng điều hòa sự phân phối máu vào mao mạch.
 
-### 3.1. Đặc tính sinh lý của động mạch
+### Đặc tính sinh lý của động mạch
 
-#### 3.1.1. Tính đàn hồi
+#### Tính đàn hồi
 
 Thành động mạch có tính đàn hồi tức là có khả năng dãn nở, khi có áp suất tăng bên trong lòng mạch thì mạch sẽ phình dãn ra theo mức áp suất đó. Tính đàn hồi của động mạch là cơ sở vật lý giúp động mạch giảm sức cản và tạo dòng máu chảy liên tục trong động mạch.
 
@@ -2894,27 +2894,27 @@ Khi động mạch đàn hồi tốt, máu chảy qua mao mạch trong suốt ch
 
 **(6B)** Ở mạch máu bị xơ cứng máu: lúc tâm thu mạch máu không phình ra được nên không được dự trữ trong động mạch, vì thế không có máu chảy trong thì tâm trương
 
-### 3.1.2. Tính co thắt
+### Tính co thắt
 
 Thành động mạch có chứa cơ trơn, nên có thể chủ động thay đổi đường kính, nhất là ở các tiểu động mạch. Khi các sợi cơ trơn của thành mạch co lại, thể tích mạch sẽ giảm đi và áp suất mạch tăng lên; còn khi các sợi cơ trơn mạch giãn ra, thể tích mạch tăng lên và áp suất mạch giảm đi.
 
-## 3.2. Hiện tượng mạch đập
+## Hiện tượng mạch đập
 
 Bắt mạch là sự cảm nhận được mạch nẩy ở đầu ngón tay khi đặt tay nhẹ lên vị trí động mạch. Trong thì tâm thu, áp suất từ tim không những đẩy máu đi ra trước mà còn gây ra sóng áp suất lan dọc theo động mạch. Sóng áp suất làm căng thành động mạch khi nó đi qua và có thể sờ được gọi là mạch đập. Nhịp lan truyền của sóng áp suất độc lập và cao hơn vận tốc của dòng máu, khoảng $4\text{ m/giây}$ trong động mạch chủ, $8\text{ m/giây}$ trong động mạch lớn và $16\text{ m/giây}$ trong động mạch nhỏ ở người trẻ tuổi. Do đó, mạch sờ được ở cổ tay xảy ra $0,1\text{ giây}$ sau đỉnh của kỳ bơm máu lúc thu tâm thất. Tuổi càng cao, thành mạch càng cứng, nên sóng mạch di chuyển nhanh hơn.
 
-## 3.3. Huyết áp động mạch
+## Huyết áp động mạch
 
-### 3.3.1. Định nghĩa
+### Định nghĩa
 
 Huyết áp động mạch là lực của máu tác động lên một đơn vị diện tích thành động mạch. Máu chảy được trong động mạch là kết quả của hai lực đối lập, lực đẩy máu của tim và lực cản của thành động mạch, trong đó lực đẩy máu của tim mạnh hơn nên máu chảy được trong động mạch với một tốc độ và áp suất nhất định. Đơn vị đo huyết áp là $\text{mmHg}$ hoặc $\text{Kpa}$ ($\text{KiloPascal}$), $1\text{ KPa} = 7,5\text{ mmHg}$.
 
-### 3.3.2. Các thông số của huyết áp
+### Các thông số của huyết áp
 
-#### 3.3.2.1. Huyết áp tâm thu
+#### Huyết áp tâm thu
 
 Huyết áp tâm thu hay còn gọi là huyết áp tối đa, là giới hạn cao nhất của những dao động có chu kỳ của huyết áp trongmạch, thể hiện sức bơm máu của tim.
 
-#### 3.3.2.2. Huyết áp tâm trương
+#### Huyết áp tâm trương
 
 Huyết áp tâm trương, hay còn gọi là huyết áp tối thiểu, là giới hạn thấp nhất của những dao động có chu kỳ của huyết áp trong mạch, thể hiện sức cản của thành mạch.
 
@@ -2927,17 +2927,17 @@ Huyết áp tâm trương, hay còn gọi là huyết áp tối thiểu, là gi�
 
 **Hình 9.7.** Huyết áp động mạch trung bình
 
-### 3.3.2.3. Hiệu áp hay áp suất đẩy
+### Hiệu áp hay áp suất đẩy
 
 Hiệu áp hay áp suất đẩy là hiệu số giữa huyết áp tối đa và tối thiểu. Hiệu áp tùy thuộc lực bóp của tim và sức cản của mạch máu từ tim đến mao mạch.
 
-### 3.3.2.4. Huyết áp trung bình
+### Huyết áp trung bình
 
 Huyết áp trung bình là trung bình của tất cả áp suất máu được đo trong một chu kỳ thời gian. Huyết áp trung bình thể hiện sức làm việc thực sự của tim, là áp suất tạo ra dòng máu chảy liên tục và có lưu lượng bằng với cung lượng tim. Huyết áp trung bình gần với huyết áp tâm trương hơn huyết áp tâm thu trong chu kỳ hoạt động của tim.
 
 Huyết áp trung bình = huyết áp tâm trương + $1/3$(huyết áp tâm thu – huyết áp tâm trương)
 
-## 3.3.3. Đồ thị dao động áp suất động mạch *(pressure contours)*
+## Đồ thị dao động áp suất động mạch *(pressure contours)*
 
 Đồ thị dao động áp suất có hai đỉnh sóng, đỉnh sóng thứ nhất dâng cao ở mức $120\text{ mmHg}$, đó là trị số huyết áp tâm thu do tâm thất tống máu. Cuối tâm thu, khi đồ thị bắt đầu đi xuống thì lại có một đỉnh sóng nhỏ nhô lên một chút tạo thành một khuyết *(incisura)*. Đỉnh sóng thứ hai này là do đóng van động mạch đột ngột, máu dội vào lá van gây gợn sóng áp suất. Sau đó, đường biểu diễn đi xuống, áp suất giảm dần tới mức $80\text{ mmHg}$ là trị số huyết áp tâm trương, do sức co đàn hồi thành động mạch.
 
@@ -2945,7 +2945,7 @@ Huyết áp trung bình = huyết áp tâm trương + $1/3$(huyết áp tâm thu
 
 **Hình 9.8.** Biểu đồ dao động áp suất ở mạch máu
 
-## 3.3.4. Các yếu tố quyết định huyết áp động mạch và hiệu áp *(áp suất đẩy)*
+## Các yếu tố quyết định huyết áp động mạch và hiệu áp *(áp suất đẩy)*
 - Yếu tố vật lý: (1) thể tích máu trong động mạch, (2) sức đàn hồi thành động mạch
 - Yếu tố sinh lý: (1) cung lượng tim, (2) sức cản ngoại biên
 
@@ -2972,14 +2972,14 @@ Huyết áp trung bình = huyết áp tâm trương + $1/3$(huyết áp tâm thu
 
 Trong tăng huyết áp mạn tính, đường biểu diễn áp suất – thể tích của bệnh nhân không phải là đường thẳng mà là hình cong. Nếu cung lượng tim cũng không đổi, tăng TPR làm tăng huyết áp trung bình (từ P2 lên P5). Nếu độ tăng thể tích (V4-V3) bằng với độ tăng làm chứng (V2-V1), hiệu áp (P6-P4) khi TPR cao lại lớn hơn (P3-P1) khi TPR bình thường. Độ tăng huyết áp tâm thu (P6-P3) lớn hơn độ tăng huyết áp tâm trương (P4-P1). Do đó, tăng TPR sẽ làm tăng huyết áp tâm thu nhiều hơn là huyết áp tâm trương.
 
-## 3.3.5. Những biến đổi sinh lý của huyết áp
-### 3.3.5.1. Tuổi: tuổi càng cao, huyết áp càng tăng, mức độ tăng huyết áp song song với độ xơ cứng động mạch, tức là tăng huyết áp tâm trương, sau đó là tăng huyết áp tâm thu.
-### 3.3.5.2. Trọng lực: với độ đậm đặc bình thường của máu, ở vị trí đứng thẳng, huyết áp trung bình ở động mạch ngang tim là 100 mmHg. Do ảnh hưởng của trọng lực, động mạch cao hơn tim 1 cm thì huyết áp giảm $0,77\text{ mmHg}$, động mạch thấp hơn tim 1 cm thì huyết áp tăng $0,77\text{ mmHg}$. Thí dụ: huyết áp trung bình của động mạch lớn ở đầu, cách tim 50 cm = $100 - (0,77 \times 50) = 62\text{ mmHg}$. Huyết áp trung bình của động mạch lớn ở chân, cách tim 105 cm = $100 + (0,77 \times 105) = 180\text{ mmHg}$.
-### 3.3.5.3. Chế độ ăn: ăn mặn quá, huyết áp tăng. Ăn nhiều thịt, huyết áp tăng do protein trong máu nhiều làm tăng độ nhớt.
-### 3.3.5.4. Vận động: khi vận động, ở giai đoạn đầu huyết áp tăng do nhiều phản xạ xúc cảm trước vận động, sau đó huyết áp giảm dần, nhưng vẫn cao hơn bình thường. Lao động nặng nhọc, huyết áp giảm là dấu hiệu tim không đáp ứng nổi nhu cầu, không đủ hiệu lực hoàn thành chức năng bơm máu.
+## Những biến đổi sinh lý của huyết áp
+### Tuổi: tuổi càng cao, huyết áp càng tăng, mức độ tăng huyết áp song song với độ xơ cứng động mạch, tức là tăng huyết áp tâm trương, sau đó là tăng huyết áp tâm thu.
+### Trọng lực: với độ đậm đặc bình thường của máu, ở vị trí đứng thẳng, huyết áp trung bình ở động mạch ngang tim là 100 mmHg. Do ảnh hưởng của trọng lực, động mạch cao hơn tim 1 cm thì huyết áp giảm $0,77\text{ mmHg}$, động mạch thấp hơn tim 1 cm thì huyết áp tăng $0,77\text{ mmHg}$. Thí dụ: huyết áp trung bình của động mạch lớn ở đầu, cách tim 50 cm = $100 - (0,77 \times 50) = 62\text{ mmHg}$. Huyết áp trung bình của động mạch lớn ở chân, cách tim 105 cm = $100 + (0,77 \times 105) = 180\text{ mmHg}$.
+### Chế độ ăn: ăn mặn quá, huyết áp tăng. Ăn nhiều thịt, huyết áp tăng do protein trong máu nhiều làm tăng độ nhớt.
+### Vận động: khi vận động, ở giai đoạn đầu huyết áp tăng do nhiều phản xạ xúc cảm trước vận động, sau đó huyết áp giảm dần, nhưng vẫn cao hơn bình thường. Lao động nặng nhọc, huyết áp giảm là dấu hiệu tim không đáp ứng nổi nhu cầu, không đủ hiệu lực hoàn thành chức năng bơm máu.
 
-## 3.3.6. Phương pháp đo huyết áp
-### 3.3.6.1. Đo trực tiếp: cho ống thông vào động mạch, đo áp suất máu bằng huyết áp kế thủy ngân (Ludwig). Đồ thị huyết áp có ba sóng:
+## Phương pháp đo huyết áp
+### Đo trực tiếp: cho ống thông vào động mạch, đo áp suất máu bằng huyết áp kế thủy ngân (Ludwig). Đồ thị huyết áp có ba sóng:
 - Sóng $\alpha$: do tim co bóp tạo nên. Đỉnh sóng là huyết áp tối đa, chân sóng là huyết áp tối thiểu. Thường huyết áp kế thủy ngân Ludwig có quán tính cao nên chỉ ghi được huyết áp trung bình.
 - Sóng $\beta$: nối các đỉnh sóng $\alpha$ có đường biểu diễn dao động huyết áp theo hô hấp. Ở người, huyết áp tăng lúc hít vào và giảm lúc thở ra.
 - Sóng $\gamma$: trên một đoạn ghi dài, các đỉnh sóng $\beta$ dao động tạo nên sóng $\gamma$. Sóng $\gamma$ còn gọi là sóng trương lực mạch do tác dụng co mạch từ trung tâm vận mạch xuống mạch tăng giảm đều đặn. Sóng $\gamma$ chậm và kéo dài từ một đến nhiều phút.
@@ -3020,7 +3020,7 @@ Do đó, phương pháp nghe cho biết cả hai trị số: huyết áp tâm th
 
 Hình 9.15. Do huyết áp động mạch gián tiếp. **(A)** Bắt mạch quay và bơm hơi vào túi khí cho đến khi không còn thấy mạch đập, bơm thêm 30 mmHg trên mức mất mạch. Đặt ống nghe lên trên vị trí động mạch cánh tay, ống nghe không nét dưới băng quấn. **(B)** Sau đó, mở van làm giảm áp suất từ từ, khoảng 2 mmHg mỗi giây. Đến khi nghe tiếng động đầu tiên, đó là huyết áp tâm thu. Tiếp tục giảm áp suất trong túi khí, tiếng động to dần đến cực đại sau đó giảm dần cường độ. **(C)** Trị số tương ứng với lúc tiếng động mất hẳn là huyết áp tâm trương.
 
-## 4. SINH LÝ VI TUẦN HOÀN
+## SINH LÝ VI TUẦN HOÀN
 
 Máu từ tiểu động mạch vào mao mạch, sau đó lại thành tĩnh mạch lớn dần và cuối cùng về tim. Vi tuần hoàn hay tuần hoàn mao mạch là nơi thực hiện mục tiêu cuối cùng của tuần hoàn máu là đi các chất thải của các tế bào. Ở một thời điểm nhất định, chỉ có 5% máu tuần hoàn là trong mao mạch, nhưng 5% này là phần quan trọng nhất vì tại mao mạch có sự trao đổi các chất dinh dưỡng, oxy, CO$_2$ giữa máu và mô. Có khoảng 10 tỉ mao mạch và tổng diện tích trao đổi vào khoảng 500 – 700 m$^2$. Rất hiếm khi một tế bào nào có chức năng của cơ thể mà ở cách xa mao mạch. Bất kỳ tế bào hoạt động chức năng nào cũng có một mao mạch nuôi nó không cách xa quá 20 đến 30 µm.
 
@@ -3032,7 +3032,7 @@ Hình 9.16. Hệ vi tuần hoàn
 
 Hình 9.17. Cơ vòng tiền mao mạch
 
-## 4.1. Cấu trúc mao mạch
+## Cấu trúc mao mạch
 
 Mỗi cơ quan có một mạng lưới vi tuần hoàn đặc biệt; phù hợp với nhu cầu riêng của mình. Thường động mạch nuôi cơ quan chia nhánh từ 6 đến 8 lần thành tiểu động mạch có đường kính trong dưới 20 µm, nhánh cuối cùng chuyển vào mao mạch. Thành mao mạch không có cơ trơn, đường kính mao mạch vào khoảng 5 – 10 mm đủ để một hồng cầu ép mình kéo dài ra để đi qua, cấu trúc thay đổi tùy mô. Đầu mao mạch có cơ vòng tiền mao mạch có thể co thắt, làm đóng hoặc mở mao mạch.
 
@@ -3099,7 +3099,7 @@ $$\text{Sự di chuyển dịch} = \text{K} \times \text{Áp suất lọc (NET)}
 
 Trung bình khoảng 24 lít dịch được lọc qua mao mạch mỗi ngày, chiếm khoảng 0,3% cung lượng tim. 85% dịch lọc được tái hấp thu trở lại mao mạch và phần còn lại qua hệ mạch bạch huyết.
 
-### 4.2.3.2. Tại mao mạch phổi
+### Tại mao mạch phổi
 
 $$\text{Sự chuyển dịch} = \text{k } [(P_c + \pi_i) - (P_i + \pi_c)]$$
 
@@ -3138,8 +3138,8 @@ Trên lâm sàng, có thể ước lượng áp suất tĩnh mạch trung ương
 - Sóng c: áp suất trong nhĩ tăng do van nhĩ thất phải bị đẩy về nhĩ trong kỳ thu thất đẳng trường (pha co đồng thể tích).
 - Sóng v: áp suất trong nhĩ tăng trong giai đoạn tâm trương đổ đầy nhĩ, trước khi van nhĩ thất mở đẩy máu xuống thất.
 
-## 5.3. Các yếu tố giúp máu về tim
-### 5.3.1. Co thắt cơ
+## Các yếu tố giúp máu về tim
+### Co thắt cơ
 
 Ở chi, tĩnh mạch được cơ xương bao bọc, khi cử động, các cơ co lại ép vào tĩnh mạch, đẩy máu chảy về tim. Khi đứng yên, dưới ảnh hưởng của trọng lượng, áp suất tĩnh mạch ở chân là $85 - 90\text{ mmHg}$. Các co thắt nhịp nhàng của cơ chân khi đứng giúp đẩy máu về tim, sẽ làm áp suất tĩnh mạch ở chân thấp hơn 30 mmHg. Trong trường hợp các van yếu, máu ứ lại các tĩnh mạch gây phù và nếu ứ thường xuyên sẽ gây giãn các tĩnh mạch ở chân.
 
@@ -3195,7 +3195,7 @@ Hầu hết dịch lọc từ mao động mạch vào khoảng kẽ tế bào s�
 
 Hạch bạch huyết tròn, bầu dục hoặc hình hạt đậu phân bố dọc theo nhiều mạch bạch huyết. Trong các hạch có bạch huyết, bạch huyết vào và ra khỏi hạch thông qua các mạch bạch huyết. Các hạch bạch huyết nối với nhau thành từng chuỗi, nên bạch huyết ra khỏi hạch này sẽ được chuyển đến hạch khác và cứ tiếp tục thế. Mao mạch bạch huyết tụ lại để tạo thành các mạch bạch huyết lớn hơn. Mạch bạch huyết tụ vào tạo thành vòi bạch huyết lớn hơn, dẫn lưu cho các vùng chính của cơ thể. Các vòi bạch huyết trực tiếp đổ vào tĩnh mạch ngực hoặc liên kết lại để tạo thành các ống bạch huyết lớn rồi đổ vào tĩnh mạch ngực.
 
-## 6.2. Thành phần dịch bạch huyết
+## Thành phần dịch bạch huyết
 
 Thành phần của dịch bạch huyết tương tự như thành phần của dịch kẽ. Cùng với nước, bạch huyết chứa các chất tan lấy từ hai nguồn: (1) các chất trong huyết tương, như các ion, các chất dinh dưỡng, các khí và một số protein, đi từ mao mạch máu vào dịch kẽ và trở thành thành phần của bạch huyết và (2) các chất lấy từ các tế bào như các hormon, các enzyme và các chất thải, cũng được tìm thấy trong bạch huyết.
 
@@ -3203,26 +3203,26 @@ Nồng độ protein trong dịch kẽ của hầu hết các mô vào khoảng 
 
 Ngoài ra, một số phần tử lớn như vi khuẩn có thể chui qua khe hở giữa các tế bào nội mạc của mao mạch bạch huyết để đi vào bạch huyết. Khi qua các hạch bạch huyết, các phần này sẽ bị giữ lại và bị phá hủy. Bạch cầu lympho đi vào hệ thống tuần hoàn chủ yếu qua đường bạch huyết, vì vậy có một số bạch cầu lympho trong bạch huyết của ống ngực.
 
-## 6.3. Lưu lượng bạch huyết
+## Lưu lượng bạch huyết
 
 Ở một người nghỉ ngơi, lưu lượng bạch huyết vào khoảng 120 mL/giờ nghĩa là bằng 1/120.000 tốc độ khuếch tán của dịch qua mao mạch. Lưu lượng bạch huyết chịu ảnh hưởng của 2 yếu tố: áp suất dịch kẽ và mức độ hoạt động của bơm bạch huyết.
 
-### 6.3.1. Ảnh hưởng của áp suất dịch kẽ
+### Ảnh hưởng của áp suất dịch kẽ
 Áp suất dịch kẽ càng tăng thì lưu lượng bạch huyết càng tăng. Các yếu tố làm tăng áp suất kẽ sẽ làm tăng lưu lượng bạch huyết như: tăng áp suất thủy tĩnh mao mạch, giảm áp suất keo huyết tương, tăng nồng độ protein trong dịch kẽ, tăng tính thấm của mao mạch.
 
-### 6.3.2. Ảnh hưởng của bơm bạch huyết
+### Ảnh hưởng của bơm bạch huyết
 - Các tế bào nội mô của mao mạch bạch huyết chứa các sợi actomyosin làm cho các mao mạch bạch huyết bóp theo nhịp
 - Sự co của thành mạch bạch huyết
 - Các yếu tố bên ngoài ép lên mạch bạch huyết như: sự co cơ, sự vận động của các phần của cơ thể, các vật ở bên ngoài cơ thể đè ép lên các mô.
 
-## 6.4. Chức năng của hệ thống bạch huyết
-### 6.4.1. Cân bằng thể dịch, hấp thu protein
+## Chức năng của hệ thống bạch huyết
+### Cân bằng thể dịch, hấp thu protein
 Khoảng 24 lít dịch đi từ các mao mạch vào dịch kẽ mỗi ngày, trong đó chỉ có 85% đi từ dịch kẽ trở lại mao mạch. 15% còn lại đi vào các mạch bạch huyết trở về máu, nếu lượng dịch này vẫn ở trong dịch kẽ sẽ gây phù, khiến tổn thương mô. Hệ bạch huyết hoạt động như một cơ chế hỗ trợ đưa protein về lại hệ thống tuần hoàn. Do đó hệ thống bạch huyết đóng vai trò quan trọng trong việc kiểm soát nồng độ protein trong dịch kẽ, thể tích dịch kẽ và áp suất dịch kẽ. Việc kiểm soát này được tiến hành theo cơ chế điều hòa ngược như sau: một lượng protein qua các lỗ của thành mao mạch thoát vào dịch kẽ, các protein này tích lại trong dịch kẽ làm tăng áp suất keo của dịch kẽ do đó kéo dịch từ mao mạch vào dịch kẽ. Áp suất dịch kẽ tăng lên sẽ làm tăng lưu lượng bạch huyết để lấy đi lượng protein ứ lại ở dịch kẽ đồng thời lấy đi khối lượng dịch thừa ra khỏi dịch kẽ.
 
-### 6.4.2. Hấp thu chất béo
+### Hấp thu chất béo
 Hệ bạch huyết hấp thụ các chất béo và các chất khác từ đường tiêu hóa. Các mạch bạch huyết gọi là các bạch mạch nằm ở lớp lót ruột non. Mỡ đi vào các mạch bạch and đi qua các mạch bạch huyết vào vòng tuần hoàn tĩnh mạch. Bạch huyết đi qua các mạch bạch huyết này, gọi là dưỡng trấp, có dạng sữa vì có chứa mỡ.
 
-### 6.4.3. Bảo vệ
+### Bảo vệ
 Các vi thể và các dị vật đổ vào bạch huyết và máu từ các hạch bạch huyết và lá lách. Các tế bào bạch huyết và các tế bào khác có khả năng tiêu hủy các vi thể và các dị vật này.
 
 ## CÂU HỎI TỰ LƯỢNG GIÁ
@@ -3298,14 +3298,14 @@ TS.BS. Đặng Huỳnh Anh Thư
 
 Tuần hoàn ngoại biên chịu sự điều hòa của các cơ chế trung ương qua hệ thần kinh và tại chỗ bởi các điều kiện môi trường chung quanh mạch. Mức độ quan trọng của hai cơ chế này thay đổi tùy loại mô. Trong một vài vùng của cơ thể như da và nội tạng, lưu lượng máu được điều hòa chính yếu bởi cơ chế thần kinh, trong khi ở tim và não, cơ chế thần kinh ít quan trọng hơn. Các tiểu động mạch có sức cản lớn với dòng máu, nên giữ vai trò chính trong việc điều hòa lưu lượng máu vào mô.
 
-## 1. CƠ CHẾ ĐIỀU HÒA TẠI CHỖ
-### 1.1. Hiện tượng tự điều chỉnh và điều hòa do cơ
+## CƠ CHẾ ĐIỀU HÒA TẠI CHỖ
+### Hiện tượng tự điều chỉnh và điều hòa do cơ
 Trong một số mô, lưu lượng máu được điều hòa bởi hoạt động chuyển hóa của mô. Khi áp suất truyền vào mạch tăng, mạch co lại. Khi áp suất truyền vào mạch giảm, mạch giãn ra. Đây là cơ chế tự điều chỉnh lưu lượng máu vào mô của mạch và được giải thích là do cơ trơn thành mạch khi bị căng sẽ co lại và khi áp suất giảm thì giãn ra. Đáp ứng này độc lập với tế bào nội mô, vì đáp ứng giống nhau ở mạch còn nguyên vẹn và mạch bị lấy đi nội mô. Hiện tượng tự điều chỉnh này thấy rõ ở thận, màng ruột, cơ, não, gan, tim.
 
-### 1.2. Điều hòa qua trung gian tế bào nội mô
+### Điều hòa qua trung gian tế bào nội mô
 Kích thích tế bào nội mô gây đáp ứng của cơ trơn thành mạch. Tế bào nội mô thành mạch tiết ra endothelin là một polypeptit có tính co mạch. Khi tăng vận tốc máu, nội mô tiết ra chất gây giãn mạch là EDRF (Endothelial- derived relaxing factor).
 
-### 1.3. Điều hòa do cơ chế chuyển hóa
+### Điều hòa do cơ chế chuyển hóa
 Theo cơ chế chuyển hóa, lưu lượng máu được điều hòa bởi hoạt động chuyển hóa của mô.
 
 Bất cứ nguyên nhân nào làm giảm cung cấp oxy cho nhu cầu mô đều làm tăng sự tạo thành chất chuyển hóa giãn mạch. Những chất này do mô phóng thích và tác dụng tại chỗ làm giãn mạch: acid lactic, $\text{CO}_2$, $\text{H}^+$. Sự thay đổi áp suất phần oxy ($\text{PO}_2$) cũng gây thay đổi trạng thái co thắt của cơ trơn. $\text{PO}_2$ tăng gây co mạch và $\text{PO}_2$ giảm gây giãn mạch. Ngoài ra, ion $\text{K}^+$, phosphat vô cơ, tính thẩm thấu của mô kẽ, adenosin, prostaglandin cũng gây giãn mạch.
@@ -3332,13 +3332,13 @@ Trương lực co mạch giao cảm là trạng thái co nhẹ của mạch máu
 [Hình: Hình 10.3. Phản xạ thụ thể áp suất]
 [Nhãn: Dây thiệt hầu, Dây Hering, Thể cảnh, Xoang cảnh, Dây lang thang, Thụ thể áp suất động mạch chủ]
 
-## 2.2. Những đường xung động thần kinh vào trung tâm vận mạch
-### 2.2.1. Từ thụ thể áp suất
+## Những đường xung động thần kinh vào trung tâm vận mạch
+### Từ thụ thể áp suất
 Thụ thể áp suất là những thụ thể cảm nhận sự thay đổi của áp suất, có nhiều ở thành tim và mạch máu lớn. Các thụ thể áp suất ở xoang cảnh và quai động mạch chủ giữ vai trò chính trong điều hòa tuần hoàn mạch. Ngoài ra, còn có các thụ thể áp suất ở thành nhĩ phải, nhĩ trái, trong tuần hoàn phổi và thất trái. Từ các thụ thể áp suất ở xoang cảnh, xung động sẽ theo dây thần kinh Hering đến dây thần kinh thiệt hầu rồi về hành não. Từ các thụ thể áp suất ở quai động mạch chủ, xung động sẽ theo dây thần kinh Cyon về đến hành não. Các neuron này tận cùng ở nhân của bó đơn độc, những neuron ức chế trung gian phóng xung động đến trung tâm vận mạch ở bụng bên của hành não.
 
 Khi áp suất máu ở động mạch chủ và xoang cảnh tăng, kích thích các thụ thể áp suất, xung động về hành não, ức chế vùng co mạch làm giảm xung động giao cảm ra ngoại biên, gây giãn mạch, làm huyết áp giảm, đồng thời kích thích trung tâm ức chế tim, làm tim đập chậm. Khi áp suất máu ở quai động mạch chủ và xoang cảnh giảm, giảm xung động thần kinh từ thụ thể áp suất, giảm ức chế trung tâm vận mạch, tăng xung động giao cảm ra ngoại biên, gây co mạch và làm tăng huyết áp, đồng thời giảm kích thích trung tâm ức chế tim làm tim đập nhanh.
 
-### 2.2.2. Vùng hạ đồi
+### Vùng hạ đồi
 Chức năng của các phản xạ tim mạch cần có sự an toàn của các cấu trúc cầu não và vùng hạ đồi. Các cấu trúc này chịu trách nhiệm điều hòa hệ tim mạch trong thái độ và cảm xúc. Kích thích vùng hạ đồi trước gây giảm huyết áp, tim đập chậm; trong khi kích thích vùng hạ đồi sau và bên làm tăng huyết áp và tim đập nhanh. Vùng hạ đồi cũng có trung tâm điều hòa nhiệt độ, ảnh hưởng đến các mạch máu ở da. Khi da tiếp xúc với lạnh, hay cho truyền máu lạnh đến vùng hạ đồi, làm co mạch máu ở da và gây phản ứng giữ nhiệt, trong khi kích thích nóng ở da sẽ làm
 2.2.3. Não
 
@@ -3432,25 +3432,25 @@ Khi có kích thích thụ thể áp suất, thụ thể hóa học, kích thíc
 - Aldosterone --> Tim
 - Thận --> Giữ muối nước --> Tăng huyết áp --> Co mạch --> Động mạch
 
-## 4.1.3. Cơ chế tại chỗ
+## Cơ chế tại chỗ
 
 - Di chuyển dịch tại mao mạch: khi huyết áp thay đổi, áp suất của mao mạch cũng thay đổi cùng chiều, do đó sẽ gây thay đổi trao đổi dịch ở mao mạch. Ví dụ trong trường hợp tăng huyết áp, áp suất thủy tĩnh trong lòng mạch tăng, làm tăng đẩy dịch ra khỏi lòng mạch, giúp giảm lượng dịch trong lòng mạch, từ đó giảm huyết áp. Cơ chế này giúp đem huyết áp trở về bình thường, nhưng chậm hơn cơ chế thần kinh.
 
 - Cơ chế thích ứng của mạch: sự thay đổi khẩu kính mạch máu giúp mạch máu thích ứng với sự thay đổi thể tích máu. Khi truyền dịch, huyết áp tăng đáng kể lúc đầu trong 10 phút đầu đến 1 giờ, sau đó nhờ cơ chế thích ứng này, mạch máu có khuynh hướng dãn nhẹ giúp huyết áp có khuynh hướng trở về bình thường dù thể tích máu tăng đến 30%. Sau xuất huyết nặng, mạch máu có khuynh hướng co hẹp lại, giúp vào việc tái lập động học của hệ tuần hoàn. Cơ chế thích ứng này có hiệu quả trong giới hạn lượng máu tăng hay giảm cấp tính (tăng dưới 30% và giảm dưới 14%).
 
-## 4.2. Hệ thống điều hòa huyết áp dài hạn
+## Hệ thống điều hòa huyết áp dài hạn
 
 Khi huyết áp động mạch có biến đổi chậm kéo dài nhiều giờ hay nhiều ngày, vai trò của hệ thống thần kinh giảm dần hiệu lực. Thay vào đó, thận sẽ phát huy vai trò chủ yếu kiểm soát
 
-### 4.2.1. Vai trò của hệ thận – thể dịch
+### Vai trò của hệ thận – thể dịch
 
 Hệ thận – thể dịch là hệ thống rất đơn giản trong điều hòa huyết áp. Huyết áp tăng khi cơ thể có nhiều dịch ngoại bào. Huyết áp tăng sẽ tác dụng trực tiếp làm thận bài xuất lượng dịch thừa giúp huyết áp trở lại bình thường. Tăng áp suất máu làm tăng thải nước và Na⁺ ở thận. Đây là hiện tượng bài niệu do áp suất. Khi áp suất máu ở mức bình thường khoảng 100 mmHg, lượng nước tiểu thải ra bình thường. Khi áp suất máu giảm phân nửa (khoảng 50 – 60 mmHg), lượng nước tiểu thải ra bằng 0. Khi áp suất máu tăng gấp đôi (khoảng 200 mmHg), lượng nước tiểu
 
-### 4.2.2. Hệ thống renin – angiotensin – aldosterone
+### Hệ thống renin – angiotensin – aldosterone
 
 Hệ renin – angiotensin tiếp tục là một cơ chế điều hòa huyết áp dài hạn quan trọng thông qua tác dụng trực tiếp co mạch cơ thể và gián tiếp qua thận bằng con đường giảm lọc cầu thận và tăng tái hấp thu muối nước ở ống thận dưới tác dụng của aldosterone. Hệ renin – angiotensin – aldosterone tác dụng mạnh đưa huyết áp về bình thường sau khi mất máu nặng, đặc biệt trong sốc mất máu. Tuy nhiên hệ này cần khoảng 20 phút để phát huy hết tác dụng, nên rất chậm khi so sánh với phản xạ thần kinh và hệ giao cảm.
 
-### 4.2.3. Các yếu tố thể dịch khác
+### Các yếu tố thể dịch khác
 
 Khi huyết áp giảm, vùng hạ đồi tăng tiết vasopressin hay còn gọi hormon chống bài niệu (ADH: antidiuretic hormone). Được gọi là hormon chống bài niệu vì nó làm tăng tái hấp thu dịch ở ống thận từ đó làm giảm bài niệu. Được gọi là vasopressin vì có tác dụng trực tiếp co mạch làm tăng sức cản, tăng áp suất trung bình (vaso là mạch, pressin là tăng áp)
 
@@ -3543,7 +3543,7 @@ ThS.BS. Vũ Trần Thiên Quân
 4. Áp dụng các khái niệm, cơ chế để giải thích một số tình trạng bệnh lý hệ hô hấp.
 5. Nắm được đại cương thăm dò chức năng hô hấp.
 
-### 1. KHÁI NIỆM CHUNG VỀ HÔ HẤP
+### KHÁI NIỆM CHUNG VỀ HÔ HẤP
 
 Hô hấp có nghĩa là đem oxy từ khí trời vào tế bào và đem khí cacbonic (carbon dioxide) của tế bào ra ngoài khí trời. Hô hấp gồm bốn giai đoạn: (1) thông khí ở phổi (hay còn gọi là cơ học hô hấp) để trao đổi khí giữa phế nang và khí trời; (2) khuếch tán khí oxy và khí cacbonic giữa phế nang và máu tại phổi; (3) chuyên chở oxy và khí cacbonic trong máu và dịch cơ thể đến hoặc rời khỏi tế bào và (4) trao đổi khí giữa dịch cơ thể và tế bào. Các giai đoạn trên luôn luôn được điều hòa bởi trung tâm hô hấp để hô hấp thích ứng với nhu cầu của cơ thể mỗi lúc. Mục đích chính của hô hấp là dùng oxy hấp thụ được, đốt các thực phẩm trong tế bào để lấy năng lượng và khí cacbonic sinh ra trong quá trình này sẽ được thải ra ngoài.
 
@@ -3558,7 +3558,7 @@ HÔ HẤP TẾ BÀO
 
 **Hình 11.1.** Các giai đoạn hô hấp (hô hấp ngoại bào) và hô hấp tế bào: Hô hấp ngoại bào bao gồm các bước từ 1 đến 4, đây là quá trình trao đổi $O_2$ và $CO_2$ giữa tế bào và môi trường bên ngoài. Hô hấp tế bào là quá trình sử dụng $O_2$ và thức ăn để sinh ra năng lượng dưới dạng ATP và tạo ra $CO_2$
 
-## 2. GIẢI PHẪU HỌC HỆ HÔ HẤP
+## GIẢI PHẪU HỌC HỆ HÔ HẤP
 **2.1. Lồng ngực:** là một lồng kín, đáy là cơ hoành; gồm các bộ phận: cố định (cột sống), di chuyển được (xương sườn, xương ức) và cử động (các cơ hít vào và thở ra). Để thực hiện nhiệm vụ trong cơ học hô hấp, lồng ngực phải kín và đàn hồi.
 **2.2. Các cơ hô hấp:** có tác dụng làm thay đổi thể tích lồng ngực, chia làm hai nhóm:
 - Cơ hít vào: khi bình thường gồm cơ hoành, cơ liên sườn ngoài; khi gắng sức gồm cơ lệch, cơ răng trước, cơ ức đòn chũm, cơ má, cơ lưỡi, cơ cánh mũi,...
@@ -3642,7 +3642,7 @@ Các cơ chế bảo vệ trên thường là hữu hiệu cao, nên khí đến
 
 Đường dẫn khí bên cạnh các công dụng trên, lại chiếm một thể tích khí không dùng để trao đổi máu nên đã tạo ra khoảng chết cơ thể.
 
-## 2.5. Phổi
+## Phổi
 
 Đơn vị chức năng là phế nang. Phế nang được mao mạch phổi bao bọc như một mạng lưới. Có độ $300\times10^6$ phế nang ở người và diện tích tiếp xúc giữa phế nang và mao mạch phổi là $70 - 90\text{ m}^2$. Biểu mô phế nang gồm hai loại tế bào: loại 1 là tế bào lót nguyên thủy, mẫn cảm với mọi đột nhập có hại vào phế nang và loại 2 là tế bào tiết chất hoạt diện. Có thể có những loại tế bào biểu mô khác. Ở phổi còn có đại thực bào phế nang phổi, tế bào lympho, tương bào, dưỡng bào (mast cell).
 
@@ -3663,7 +3663,7 @@ Các cơ chế bảo vệ trên thường là hữu hiệu cao, nên khí đến
 
 **Hình 11.5.** Cấu tạo của phế nang
 
-## 3. CƠ HỌC HÔ HẤP
+## CƠ HỌC HÔ HẤP
 
 Khí cũng như nước, đi từ nơi có áp suất cao đến nơi có áp suất thấp. Muốn đem khí vào phổi thì áp suất khí quyển ($P_{kq}$) phải lớn hơn áp suất phế nang ($P_{pn}$) và muốn đưa khí ra thì áp suất phế nang phải lớn hơn áp suất khí quyển. Khi hai áp suất nầy bằng nhau thì không có sự lưu chuyển khí.
 
@@ -3673,17 +3673,17 @@ Như vậy, có hai cách để tạo chênh lệch áp suất là: (1) áp su�
 
 Kiểu thở của người bình thường là thở âm, nhưng phổi lại hoàn toàn thụ động: lồng ngực tăng thể tích, áp suất âm trong màng phổi sẽ làm phổi nở lớn theo, làm áp suất không khí trong phế nang thấp hơn áp suất khí quyển, khí ùa vào phổi.
 
-## 3.1. Tác dụng của các cơ hô hấp
+## Tác dụng của các cơ hô hấp
 
-### 3.1.1. Các cơ hô hấp làm tăng, giảm thể tích lồng ngực
+### Các cơ hô hấp làm tăng, giảm thể tích lồng ngực
 
 Các cơ hô hấp co lại khi có kích thích của hệ thần kinh, chủ yếu là từ trung tâm hô hấp, nhưng cũng có thể từ vỏ não đi xuống, hoặc từ tủy gai do lệnh của thoi cơ.
 
 Các cơ hô hấp có thể làm thay đổi thể tích lồng ngực bằng ba cách: (1) tăng đường kính trước sau bằng cách nâng xương sườn và xương ức ra phía trước; (2) tăng đường kính trên dưới do kéo cơ hoành xuống và (3) tăng đường kính ngang: không quan trọng.
 
-### 3.1.2. Động tác hô hấp
+### Động tác hô hấp
 
-#### 3.1.2.1. Động tác hít vào
+#### Động tác hít vào
 
 **Hít vào bình thường do hai cơ chính:**
 
@@ -3693,7 +3693,7 @@ Các cơ hô hấp có thể làm thay đổi thể tích lồng ngực bằng b
 
 **Hít vào gắng sức**, các cơ tham gia là: các cơ lệch, răng trước, ức đòn chũm, là những cơ hít vào phụ, làm tăng đường kính trước sau khi gắng sức. Một số cơ khác giúp hít vào bằng cách giảm kháng lực luồng khí: cơ cánh mũi, cơ má, cơ lưỡi,...
 
-#### 3.1.2.2. Động tác thở ra
+#### Động tác thở ra
 
 **Thở ra bình thường**: là quá trình thụ động, nghĩa là không có cơ nào phải co lại để đẩy khí ra, mà khi các cơ hít vào giãn nghỉ, thì các mô đàn hồi của phổi và lồng ngực vốn bị căng giãn sẽ co về vị trí cũ. Bụng sẽ đẩy cơ hoành lên. Nhờ đó, ta có sự thở ra.
 
@@ -3708,13 +3708,13 @@ T1 – T11. Cơ thành bụng trước cũng làm kéo lồng ngực xuống dư
 
 **Hình 11.6.** Thay đổi thể tích lồng ngực trong chu kỳ thở: sự di chuyển của cơ hoành và lồng ngực gây ra thay đổi thể tích lồng ngực, làm lồng ngực tăng thể tích trong thì hít vào và giảm thể tích trong thì thở ra. (A) Khi nghỉ, trong thì hít vào, cơ hoành co và đẩy các nội tạng trong bụng xuống. Sự di chuyển xuống này còn giúp đẩy xương sườn ra phía ngoài. Khi hít vào gắng sức, các cơ hô hấp phụ (cơ liên sườn trong, cơ ức đòn chũm,...) cũng ký co và kéo lồng ngực lên trên và ra ngoài. (B) Thì thở ra là thì thụ động khi thở bình thường không gắng sức. Cơ hoành thư giãn và trở về dạng vòm và xương sườn hạ xuống. Trong thở ra gắng sức, cơ liên sườn trong co, kéo lồng ngực xuống và vào trong. Các cơ bụng cũng co và kéo lồng ngực xuống, nén lồng ngực
 
-## 3.2. Tính đàn hồi của phổi và lồng ngực – Chất hoạt diện – Các áp suất và công hô hấp
-### 3.2.1. Phổi
+## Tính đàn hồi của phổi và lồng ngực – Chất hoạt diện – Các áp suất và công hô hấp
+### Phổi
 Vị trí ban đầu của phổi khi không chịu tác dụng của một ngoại lực nào là co xẹp. Khuynh hướng co xẹp này tạo nên lực đàn hồi của phổi bao gồm hai yếu tố: (1) các sợi đàn hồi ở khắp phổi bị căng giãn, luôn luôn muốn co ngắn lại: chiếm 1/3 lực đàn hồi của phổi và (2) do sức căng bề mặt của lớp dịch lót phế nang luôn luôn muốn làm giảm diện tích mặt thoáng, chiếm 2/3 lực đàn hồi của phổi. Lực này bị chất hoạt diện chi phối. Bình thường, phổi ở trạng thái nở do bị kéo theo lồng ngực. Suất đàn hồi của phổi sẽ được mô tả kĩ hơn ở phần sau
 
 Chúng ta sẽ bàn kỹ về chất hoạt diện (surfactant) trong phế nang. Chất hoạt diện là một hợp chất trong đó ba thành phần chủ yếu là dipalmytol phosphatidylcholin, apoprotein và ion calci được tế bào II của biểu mô phế nang tiết ra. Chất hoạt diện có ba vai trò chính:
 
-#### 3.2.1.1. Ảnh hưởng lên khuynh hướng co xẹp của phổi (tính đàn hồi của phổi)
+#### Ảnh hưởng lên khuynh hướng co xẹp của phổi (tính đàn hồi của phổi)
 Chất hoạt diện có khả năng làm giảm sức căng bề mặt của lớp dịch lót phế nang bằng cơ chế như sau (**Hình 11.7**). Trong mỗi phế nang, lớp dịch lót phế nang tạo nên một mặt thoáng. Bình thường, các phân tử nằm trên mặt thoáng chịu sức hút của lớp dịch phía dưới vốn lớn hơn so với sức hút của phân tử không khí nằm phía trên mặt thoáng, nên chúng có khuynh hướng bị kéo xuống, tạo nên sức căng bề mặt. Chính đây là tác nhân gây nên 2/3 lực đàn hồi của phổi làm phổi co rút lại. Chất hoạt diện khi trải trên mặt thoáng của lớp dịch lót phế nang, sẽ làm giảm sức căng bề mặt vì không bị lực hút của các phân tử nước trong lớp dịch lót phế nang. Do đó, chất hoạt diện làm sức căng bề mặt giảm từ 2 đến 14 lần nhỏ hơn, nên phổi ít có khuynh hướng co rút. Nếu không có chất hoạt diện, khuynh hướng co rút của phổi sẽ rất lớn (áp suất âm trong màng phổi có thể tăng lên từ +20 đến +30 mmHg). Ở một số trẻ sơ sinh, nhất là thiếu tháng, tiết không đủ chất hoạt diện làm phổi rất khó nở trong những nhịp thở ban đầu. Nếu không điều trị ngay, trẻ chết vì không thông khí đủ. Đó là bệnh màng trong hay hội chứng suy hô hấp cấp.
 
 3.2.1.2. Ảnh hưởng lên sự ổn định của các phế nang
@@ -3743,7 +3743,7 @@ Chất hoạt diện rất quan trọng khi sinh. Thai nhi có những cử đ�
 
 Ngoài ra, ở người lớn, có một số tình trạng bệnh lý làm giảm chất hoạt diện như: sau khi mổ tim dùng tim phổi nhân tạo và ngưng tuần hoàn phổi, nghẽn tắc động mạch phổi, thở oxy liều cao dài ngày.
 
-## 3.2.2. Lồng ngực
+## Lồng ngực
 
 Cũng là một cấu trúc đàn hồi. Lồng ngực luôn luôn bị phổi kéo vào trong, do đó, khi ta mở lồng ngực và phổi, làm mất sự liên kết giữa lồng ngực và phổi, phổi sẽ xẹp lại và lồng ngực phình ra. Khi phổi ở trong tình trạng bệnh lý làm giảm tính đàn hồi, thì lực tác dụng kéo lồng ngực vào trong cũng giảm. Kết quả là bệnh nhân sẽ có một lồng ngực phình tròn *(barrel-chest)* như trong bệnh khí phế thũng.
 
@@ -3751,9 +3751,9 @@ Cũng là một cấu trúc đàn hồi. Lồng ngực luôn luôn bị phổi k
 
 **Hình 11.9.** Thay đổi áp suất trong phổi và áp suất màng phổi (so áp suất khí trời) lúc hít vào
 
-## 3.2.3. Các áp suất trong hô hấp
+## Các áp suất trong hô hấp
 
-### 3.2.3.1. Áp suất trong màng phổi ($P_{pl}$)
+### Áp suất trong màng phổi ($P_{pl}$)
 
 Theo định luật vật lý, trong một bình kín, nếu nhiệt độ không thay đổi thì áp suất sẽ giảm khi thể tích tăng. Lồng ngực cũng là một cấu trúc kín và cứng, nên khi phổi bị căng giãn ở thì hít vào, do có tính đàn hồi phổi sẽ có khuynh hướng co rút, làm tăng thể tích của khoang ảo giữa hai lá phổi, gây nên một áp suất âm tại đây, gọi là áp suất âm trong màng phổi. Khi phổi càng nở lớn (hít vào) thì phổi co rút càng mạnh nên áp suất càng âm và khi phổi xẹp bớt (thở ra) thì áp suất bớt âm hơn. Sau khi hít vào bình thường, áp suất âm trong màng phổi bằng $-6\text{ mmHg}$, hít vào hết sức $-30\text{ mmHg}$. Sau khi thở ra bình thường, áp suất âm trong màng phổi bằng $-2,5\text{ mmHg}$, thở ra hết sức $-0,5\text{ mmHg}$ hay dương.
 
@@ -3783,7 +3783,7 @@ Thở ra bình thường: áp suất phế nang được nâng lên $+1$ đến 
 
 **Hình 11.10.** Thay đổi áp suất phế nang, áp suất màng phổi và áp suất xuyên phổi so với thay đổi thể tích lưu thông trong quá trình hô hấp
 
-## 3.2.4. Suất đàn của phổi – Cách đo tính đàn hồi của phổi và lồng ngực
+## Suất đàn của phổi – Cách đo tính đàn hồi của phổi và lồng ngực
 
 Tính đàn hồi của phổi thể hiện qua suất đàn của phổi (compliance). Suất đàn là độ tăng thể tích khi tăng một đơn vị áp suất. Suất đàn tổng cộng của cả hai phổi ở người lớn bình thường trung bình là khoảng $200\text{ mL không khí/cmH}_2\text{O}$ áp suất xuyên phổi. Nghĩa là, mỗi khi áp suất xuyên phổi tăng thêm $1\text{ cmH}_2\text{O}$, thể tích phổi sau 10 đến 20 giây sẽ giãn ra $200\text{ mL}$.
 
@@ -3809,7 +3809,7 @@ Trong quá trình hô hấp bình thường, công hô hấp để thực hiện
 
 Bình thường, công hô hấp tiêu hao $3 - 5\%$ tổng năng lượng tiêu dùng của cơ thể, khi hoạt động nặng tiêu hao $3 - 4\%$ tổng năng lượng. Tuy nhiên, khi gắng sức cường độ cao, công hô hấp cần thiết có thể tăng tới $50$ lần, đặc biệt nếu ở người có tình trạng tăng sức cản đường dẫn khí hoặc giảm suất đàn hồi phổi. Do đó, một trong những hạn chế lớn nhất về cường độ tập luyện có thể được thực hiện là khả năng của một người có thể cung cấp đủ năng lượng cho cơ thể hô hấp. Khi bệnh lý tăng kháng lực hay tính đàn hồi, làm công hô hấp tiêu hao lớn hơn hay bằng $1/3$ tổng năng lượng cơ thể, có thể tử vong.
 
-## 3.3. Các thể tích, dung tích phổi
+## Các thể tích, dung tích phổi
 
 Các thể tích, dung tích phổi là các thông số cơ bản cho biết thông tin về chức năng hô hấp. Dung tích phổi là tổng của từ hai thể tích phổi trở lên. Các thể tích, dung tích phổi được minh họa trong **Hình 11.12**.
 
@@ -3828,9 +3828,9 @@ TLC có thể được chia thành các dung tích nhỏ hơn để xác định
 
 Trong mỗi lần hít vào và thở ra bình thường, dung tích cặn cơ năng còn lại trong phổi là $2,2 - 2,5\text{ L}$ mà mỗi lần hít vào, sau khi lấp khoảng chết, lượng thông khí phế nang mới chỉ khoảng $280\text{ mL}$. Do đó, mà khí mới vào phải hòa lẫn với khí còn lại trong phế nang và sau 17 nhịp chỉ có $\frac{1}{2}$ khí trong phế nang được đổi mới. Như vậy, trong mỗi nhịp hô hấp, lượng khí trong phổi không được thay đổi hoàn toàn mà thay đổi từ từ theo các nhịp hô hấp.
 
-## 3.4. Các phản xạ của hệ hô hấp
+## Các phản xạ của hệ hô hấp
 
-### 3.4.1. Phản xạ ho
+### Phản xạ ho
 
 Phản xạ ho có cảm giác kích thích khởi phát từ đường hô hấp đến phế nang, theo dây X vào trung tâm ở hành não. Điều này gây ra chuỗi phản xạ theo các dây thần kinh đến các cơ hô hấp: **(1)** hít vào khoảng $2,5\text{ L}$; **(2)** nắp thanh quản đóng lại, hai dây thanh âm khép chặt; **(3)** cơ bụng co rất mạnh và những cơ thở ra phụ cũng co mạnh, nâng áp suất trong phổi lên đến $100\text{ mmHg}$ và **(4)** nắp thanh quản và dây thanh âm thình lình mở ra, khí bị nén phóng ra ngoài với vận tốc lên đến $1.000\text{ km/giờ}$. Điểm rất quan trọng là áp suất cao trong lồng ngực làm xẹp các đường dẫn khí, nên luồng khí chà xát các mặt trong của chúng, đem đi mọi vật lạ.
 
@@ -3850,19 +3850,19 @@ Phản xạ ho có cảm giác kích thích khởi phát từ đường hô hấ
   - Lang thang --> Thanh quản, Khí quản, Phế quản
 - Cơ quan thực thi
 
-## 3.4.2. Phản xạ hắt hơi
+## Phản xạ hắt hơi
 
 Phản xạ hắt hơi cũng như phản xạ ho nhưng dây hướng tâm là dây V và lúc tống khí ra, lưỡi gà hạ thấp nên phần lớn khí đi qua mũi, làm sạch đường dẫn khí ở mũi.
 
-# 4. THĂM DÒ CƠ HỌC HÔ HẤP (QUÁ TRÌNH THÔNG KHÍ PHỔI) VÀ CÁC THỂ TÍCH PHỔI
+# THĂM DÒ CƠ HỌC HÔ HẤP (QUÁ TRÌNH THÔNG KHÍ PHỔI) VÀ CÁC THỂ TÍCH PHỔI
 
 Để khảo sát hiện tượng và kết quả của cơ học hô hấp, ta dùng:
 
-## 4.1. Phế động ký
+## Phế động ký
 
 Ghi cử động của lồng ngực qua trung gian sự thay đổi thể tích của trống Marey. Trên giản đồ ta thấy: đoạn hít vào ngắn hơn, dốc hơn đoạn thở ra, chỉ sau lúc thở ra mới có giai đoạn nghỉ. Ngày nay, phế động ký điện tử dùng nguyên tắc đo sự thay đổi tổng trở, dùng hai điện cực hoặc hai kim cắm hai bên lồng ngực sẽ ghi được sự thay đổi thể tích lồng ngực.
 
-## 4.2. Hô hấp ký
+## Hô hấp ký
 
 Ghi lại sự thay đổi thể tích phổi và các lưu lượng trong các thì hô hấp bình thường và gắng sức. Các thể tích, dung tích phổi và lưu lượng không giống nhau giữa các cá nhân mà phụ thuộc vào ví dụ như kết quả của thanh niên Việt Nam, nam, 20 tuổi, cao 1,65 m, nặng 55 kg, ta có các chỉ số sau: (1) tần số hô hấp: 16 lần/phút; (2) thể tích lưu thông: thể tích khí trao đổi với bên ngoài mỗi lần hít vào hay thở ra bình thường; (3) thể tích dự trữ hít vào: lượng khí có thể hít vào thêm khi cố gắng hết sức; (4) thể tích dự trữ thở ra: lượng khí có thể thở ra thêm khi cố gắng hết sức và (5) dung tích sống: lượng khí tối đa có thể huy động được.
 
@@ -3896,7 +3896,7 @@ Thể tích thở ra tối đa trong một giây đầu ($\text{FEV}_1$) ($\text
 
 [Hình: Hô hấp đồ. FEV: forced expiratory volume; FEF: forced expiratory flow; FVC: forced vital capacity]
 
-## 4.3. Khí cặn và các phương pháp đo thể tích khí cặn
+## Khí cặn và các phương pháp đo thể tích khí cặn
 
 Như đã mô tả ở trên, lúc thở ra hết sức, phổi vẫn không xẹp hoàn toàn mà vẫn còn chứa một lượng khí, gọi là khí cặn. Khí cặn có ba vai trò: (1) trao đổi khí với máu giữa hai giai đoạn hít vào – thở ra; (2) hòa lẫn khí cũ và mới để làm $O_2$ và $CO_2$ không thay đổi đột ngột theo nhịp thở gây xáo trộn cho cơ thể; (3) giữ cho phổi không xẹp, để dễ thay đổi thể tích. Sau mỗi lần thở ra bình thường, phổi còn chứa thể tích cặn (1 L) và thể tích dự trữ thở ra (1,3 L) gọi chung là dung tích cặn cơ năng. Như vậy, toàn bộ sức chứa của phổi bao gồm dung tích sống và thể tích cặn gọi là tổng dung lượng phổi.
 
@@ -3914,13 +3914,13 @@ Hình 11.16. Nguyên lý đo thể tích khí cặn bằng phương pháp khuế
 
 Hình 11.17. Nguyên lý đo thể tích khí cặn bằng phương pháp phế thân ký
 
-## 4.4. Khoảng chết – Cách đo
+## Khoảng chết – Cách đo
 
-### 4.4.1. Khoảng chết
+### Khoảng chết
 
 Vì sự trao đổi khí chỉ xảy ra tại phế nang, nên thể tích khí lấp đầy khoảng còn lại của hệ hô hấp là đường dẫn khí không dùng để trao đổi với máu của mao mạch phổi. Đó là khoảng chết của cơ thể. Khoảng chết sinh lý là thể tích tất cả những vùng khí không dùng để trao đổi với máu tại mao quản phổi dù khí ở phế nang. Ở người bình thường, khoảng chết cơ thể và khoảng chết sinh lý là một, ngoại trừ trường hợp: **(1)** có những phế nang đầy khí nhưng không có máu đến (do thuyên tắc mạch máu phổi) và **(2)** hoặc lượng máu đến quá ít, hay khí đến quá dư để trao đổi thì khoảng chết sinh lý sẽ lớn hơn khoảng chết cơ thể, có khi gấp 10 lần (thí dụ khí phế thũng).
 
-### 4.4.2. Các cách đo khoảng chết cơ thể
+### Các cách đo khoảng chết cơ thể
 
 - Phương pháp rửa nitrogen
 - Phỏng tính: thể tích khoảng chết là $2,2\text{ mL}$ cho mỗi $\text{kg}$ trọng lượng cơ thể lý tưởng
@@ -3932,7 +3932,7 @@ Như vậy, lượng $\text{CO}_2$ thở ra bằng lượng khí $\text{CO}_2$ t
 
 - Hoặc dùng toán đồ cho phép ước lượng tỉ lệ khoảng chết sinh lý trên thể tích lưu thông ($\text{VD}/\text{VT}$) ở các mức $\text{P}_a\text{CO}_2$ và thông khí phút $\text{VE}$ cụ thể.
 
-## 4.5. Thông khí phế nang (TKPN)
+## Thông khí phế nang (TKPN)
 
 Do có khoảng chết, nên lượng khí thật sự dùng để trao đổi bằng thể tích lưu thông trừ đi khoảng chết. Vậy thông khí phế nang mỗi phút là: $\text{TKPN} = \text{TSHH} \times (\text{KLT} - \text{KC})$.
 
@@ -3946,7 +3946,7 @@ Thông khí phế nang là một trong những yếu tố chính quyết định
 
 - Những người lao động thở bằng mặt nạ, những bệnh nhân thở máy, thì công hô hấp đều phải tính thêm công để lấp đầy khoảng chết do các ống dẫn khí. Điều này làm cho đối tượng phải tăng công hô hấp nên dễ mệt. Cần phải đặc biệt chú ý khoảng chết của các máy, nhất là loại máy chế cho người nước ngoài có tầm vóc to sử dụng.
 
-## 4.6. Điều kiện tiêu chuẩn của các thể tích
+## Điều kiện tiêu chuẩn của các thể tích
 
 Vì thể tích khí thay đổi theo nhiệt độ và áp suất, lượng hơi nước cũng thay đổi theo từng điều kiện, nên các thể tích hô hấp đo được phải quy về những điều kiện tiêu chuẩn để có thể so sánh được kết quả với nhau. Có ba tiêu chuẩn thường dùng: (1) STPD (standard temperature, pressure and dry): $0^\circ\text{C}$, 760 mmHg, $\text{P H}_2\text{O} = 0\text{ mmHg}$; (2) BTPS (body temperature, ambient pressure, saturated with water vapor): $37^\circ\text{C}$, áp suất của môi trường, $\text{P H}_2\text{O} = 47\text{ mmHg}$; (3) ATPS (ambiant temperature, pressure, saturated with water vapor): nhiệt độ, áp suất của môi trường, bão hòa hơi nước ở nhiệt độ đó.
 
@@ -4043,7 +4043,7 @@ ThS.BS. Vũ Trần Thiên Quân
 
 Sau khi hệ thống cơ học hô hấp đã thực hiện thông khí phế nang, bước thứ hai của hô hấp là khuếch tán oxy từ phế nang vào mao mạch phổi và khí cacbonic theo chiều ngược lại. Đây là giai đoạn quan trọng nhất và cũng là mục đích của sự thông khí tại phổi.
 
-## 1. THÀNH PHẦN VÀ PHÂN ÁP KHÍ HAI BÊN MÀNG PHẾ NANG MAO MẠCH
+## THÀNH PHẦN VÀ PHÂN ÁP KHÍ HAI BÊN MÀNG PHẾ NANG MAO MẠCH
 
 Khí hít vào gồm nhiều loại, ba loại khí chính là oxy ($\text{O}_2$), khí cacbonic ($\text{CO}_2$) và nitrogen ($\text{N}_2$), còn các loại khí khác rất ít. Phân áp của mỗi loại khí của hỗn hợp này sẽ bằng tổng áp suất nhân với số phần trăm thể tích chiếm bởi khí (luật Dalton) (**Hình 12.1**).
 
@@ -4092,7 +4092,7 @@ Khí hít vào gồm nhiều loại, ba loại khí chính là oxy ($\text{O}_2$
 
 **1.4. Máu tĩnh mạch trộn ở phần đầu mao mạch phổi** (chưa qua phế nang) có các phân áp sau: $\text{pO}_2 = 40\text{ mmHg}$, $\text{pCO}_2 = 46\text{ mmHg}$, $\text{pN}_2 = 573\text{ mmHg}$, $\text{pH}_2\text{O} = 47\text{ mmHg}$. Do có sự chênh lệch về phân áp của các loại khí ở hai bên màng phế nang – mao mạch, sự khuếch tán sẽ xảy ra qua màng để đạt được sự cân bằng. Ta sẽ khảo sát màng phế nang - mao mạch và hiện tượng khuếch tán qua nó.
 
-## 2. MÀNG PHẾ NANG – MAO MẠCH
+## MÀNG PHẾ NANG – MAO MẠCH
 
 Khí muốn xuyên qua màng phế nang – mao mạch thì phải qua các lớp sau (**Hình 12.2**): (1) lớp dịch lót phế nang có chất hoạt điện, (2) lớp biểu bì phế nang, (3) màng đáy biểu bì, (4) khoang kẽ, (5) màng đáy mao mạch, (6) lớp nội mạc mao mạch, (7) lớp huyết tương và (8) màng tế bào hồng cầu. Còn phải kể đến lớp tế bào chất trong hồng cầu mà oxy phải vượt qua để gặp được phân tử hemoglobin. Các lớp kể trên có hai điểm đáng chú ý:
 
@@ -4155,7 +4155,7 @@ Xảy ra qua một lớp màng phế nang mao mạch rất mỏng (0,6 mm) lại
 
 Tuy nhiên, máu đổ vào tĩnh mạch phổi lại bị một phần máu đến từ động mạch phế quản sau khi nuôi nhu mô phổi đổ vào (2%); lại thêm một phần máu từ động mạch vành sau khi nuôi cơ tim đổ thẳng vào ngân tim trái qua tĩnh mạch Thébesian nhỏ, nên ở trong máu động mạch đến các mô, $\text{pO}_2$ chỉ còn $95\text{ mmHg}, \text{pCO}_2$ không đổi nhờ sự hòa tan cao. Đến mô, sự trao đổi khí xảy ra cũng do khuếch tán, nhưng theo chiều ngược lại và máu đen nhiều $\text{CO}_2$ theo các tĩnh mạch về tim phải, để được bơm lên động mạch phổi.
 
-## 3.3. Đánh giá khả năng khuếch tán của khí qua màng phế nang – mao mạch
+## Đánh giá khả năng khuếch tán của khí qua màng phế nang – mao mạch
 
 Quan trọng nhất là với $\text{O}_2, \text{CO}_2$ không thành vấn đề. Nhưng khó đo $\text{O}_2$ vì muốn biết $\text{pO}_2$ trong máu ở phổi phải làm tích phân từng lúc một, suốt đoạn mao mạch phổi. Do đó, phải tìm chất nào để không cần tính áp suất phần khí đó trong mao mạch phổi. Đơn giản nhất là dùng $\text{CO}$ vì $\text{CO}$ kết hợp $\text{Hb}$ rất mạnh, nên có thể coi $\text{pCO}$ trong mao mạch bằng 0, ta sẽ tính được khả năng khuếch tán của $\text{CO}$ qua màng phế nang mao mạch ($\text{D}_\text{L}\text{CO}$) bằng công thức:
 
@@ -4165,7 +4165,7 @@ Lượng $\text{CO}$ từ phế nang vào máu/phút đo từ các mẫu khí ph
 
 Đo khả năng khuếch tán cho phép ta: (1) xác định nơi gây tắc nghẽn, thường là ở màng phế nang – mao mạch do hóa sợi mô kẽ hay hóa sợi phế nang; (2) khám phá sớm bệnh lý ở màng phế nang – mao mạch trước khi $\text{PaO}_2$ động mạch giảm, vì $\text{PaO}_2$ thường được các cơ chế trao đổi $\text{O}_2$ bù. Khi $\text{D}_\text{L}\text{CO}$ còn $50 - 75\%$ thì $\text{PaO}_2$ vẫn bình thường.
 
-## 3.4. Sự xứng hợp giữa thông khí và tưới máu
+## Sự xứng hợp giữa thông khí và tưới máu
 
 Để đảm bảo sự trao đổi khí tốt phải có sự xứng hợp giữa thông khí và tưới máu. Cơ thể có hai phản xạ để bảo vệ sự xứng hợp tốt giữa thông khí và tưới máu: (1) Nơi nào có $\text{pO}_2$ phế nang thấp, mao mạch phế nang sẽ co lại: máu không đến những nơi thông khí kém; (2) Nơi nào mà $\text{pCO}_2$ phế nang thấp, các tiểu phế quản co lại, khí không đến những nơi tưới máu kém. Tỉ lệ xứng hợp tốt nhất là $1$. Tỉ lệ chung là:
 
@@ -4173,20 +4173,20 @@ $$\frac{\text{V}_\text{A}}{\text{Q}} = \frac{\text{Thông khí }(4.000\text{ mL/
 
 Trong cơ thể bình thường, $\text{V}_\text{A}$ và $\text{Q}$ cao nhất ở vùng có $\text{V}_\text{A}/\text{Q} = 1$. Tuy nhiên, trong thực tế vẫn có những trường hợp không xứng hợp do xẹp hay tắc nghẽn đường thở hay mạch máu, gây giảm $\text{O}_2$ và tăng $\text{CO}_2$.
 
-### 3.4.1. Bất xứng giữa thông khí và tưới máu trong tình trạng bình thường
+### Bất xứng giữa thông khí và tưới máu trong tình trạng bình thường
 - Khi một người đứng, lưu lượng máu và thông khí phế nang ở đỉnh phổi đều giảm, nhưng lưu lượng máu giảm hơn so thông khí, do đó vùng này có khoảng chết sinh lý ($V_A/Q = 2,4$). Ngược lại ở đáy phổi, thông khí ít hơn tưới máu gây shunt sinh lý ($V_A/Q = 0,5$).
 - 2% cung lượng tim từ động mạch cuống phổi sau khi nuôi mô phổi lại đổ vào tĩnh mạch phổi cũng là một shunt sinh lý.
 
 Các bất thường này làm giảm kết quả trao đổi khí của phổi. Nhưng trong vận động, lưu lượng máu đến phổi tăng rất cao, nên tỉ lệ $V_A/Q$ đạt được mức tối hảo.
 
-### 3.4.2. Bất xứng giữa thông khí và tưới máu trong bệnh lý
+### Bất xứng giữa thông khí và tưới máu trong bệnh lý
 Hút thuốc lâu dài sẽ gây bệnh phổi tắc nghẽn mạn tính COPD (Chronic obstructive pulmonary disease), gây suy hô hấp cao nhất ở các nước phát triển. Bệnh lý gồm nghẽn tắc phế quản, khí bị nhốt lại làm giãn phế nang và thành phế nang bị hủy hoại, gây ra hai hậu quả:
 - Các tiểu phế quản bị tắc, nên các phế nang không được thông khí, gây shunt sinh lý.
 - Giãn phế nang làm tăng khoảng chết sinh lý, vì thành phế nang bị hủy hoại nên không đủ máu đến. Do đó, trong bệnh phổi tắc nghẽn mạn tính, vừa có khoảng chết sinh lý vừa có shunt sinh lý, nên khả năng trao đổi khí của phổi giảm có thể còn 1/10.
 
-### 3.4.3. Phương pháp khảo sát sự xứng hợp giữa thông khí và tưới máu tốt nhất là dùng đồng vị phóng xạ, cho hít và tiêm chất phóng xạ vào tĩnh mạch, để khám phá vùng có sự bất xứng trên màn ảnh.
+### Phương pháp khảo sát sự xứng hợp giữa thông khí và tưới máu tốt nhất là dùng đồng vị phóng xạ, cho hít và tiêm chất phóng xạ vào tĩnh mạch, để khám phá vùng có sự bất xứng trên màn ảnh.
 
-## 4. KẾT QUẢ TRAO ĐỔI KHÍ
+## KẾT QUẢ TRAO ĐỔI KHÍ
 - Khả năng khuếch tán $O_2$: khuynh áp chung của $O_2$ là tích phân khuynh áp đầu nọ đến đầu kia mao mạch phổi là 11 mmHg (không phải $100 - 40$ mmHg và $100 - 99,9$ mmHg). Khuếch tán $O_2$ ở phổi là $21$ mL/phút/mmHg nên có khoảng $200 - 250$ mL $O_2$ vào máu/phút.
 - Khả năng khuếch tán của $CO_2$: cũng như $O_2$, khuynh áp của $CO_2$ qua màng phế nang mao mạch là 1 mmHg. Nhưng $CO_2$ khuếch tán dễ hơn $O_2$ đến 20 lần. Do đó, khả năng thải $CO_2$ là 400 L/phút, vượt xa nhu cầu thải $CO_2$ của cơ thể vốn chỉ cần thải 200 mL/phút (**Hình 12.4**).
 
@@ -4287,7 +4287,7 @@ ThS.BS. Vũ Trần Thiên Quân
 6. Sự tương quan giữa thông khí từng vùng và lưu lượng máu từng vùng.
 7. Shunt giải phẫu ảnh hưởng đến tỉ lệ thông khí/tưới máu từng vùng.
 
-## 1. GIẢI PHẪU CHỨC NĂNG TUẦN HOÀN PHỔI
+## GIẢI PHẪU CHỨC NĂNG TUẦN HOÀN PHỔI
 
 Tim có hai hệ thống tuần hoàn riêng biệt: tuần hoàn phổi và toàn thân. Tuần hoàn phổi mang máu tĩnh mạch từ tim lên phổi và mang máu động mạch từ phổi về tim. Tuần hoàn phổi tương đồng với tuần hoàn toàn thân do nó nhận tất cả cung lượng tim. Vì thế, tuần hoàn phổi không phải là tuần hoàn vùng như tuần hoàn thận, gan, hay mạch vành. Sự thay đổi sức cản mạch máu phổi trên thất phải cũng giống như sức cản mạch máu toàn thân trên thất trái. Các nhánh động mạch phổi phân bố theo dạng cành cây giống như đường thở và đi song song nhau. Máu trong mạch máu phổi chiếm $> 40\%$ trọng lượng phổi. Tổng lượng máu của tuần hoàn phổi (động mạch phổi gốc đến nhĩ trái) khoảng $500\text{ mL}$ hay $10\%$ tổng thể tích tuần hoàn ($5.000\text{ mL}$). Tĩnh mạch phổi chứa nhiều máu hơn động mạch ($270\text{ mL}$ so với $150\text{ mL}$). Trong điều kiện sinh lý, thể tích máu trong mao mạch phổi gần bằng thể tích nhát bóp thất phải ($80\text{ mL}$).
 
@@ -4307,7 +4307,7 @@ Chức năng chủ yếu của tuần hoàn phổi là mang máu tĩnh mạch t�
 
 (3) Dự trữ máu: khoảng 500 mL hay 10% thể tích tuần hoàn nằm trong tuần hoàn phổi. Trong sốc xuất huyết, một phần máu sẽ vận chuyển nhằm cải thiện cung lượng tim.
 
-## 2. CÁC HÌNH THÁI HUYẾT ĐỘNG HỌC
+## CÁC HÌNH THÁI HUYẾT ĐỘNG HỌC
 
 Ngược với tuần hoàn toàn thân, tuần hoàn phổi là hệ thống lưu lượng cao, áp lực thấp, lực cản thấp. Động mạch phổi và các nhánh có thành mỏng hơn nhiều so với động mạch chủ và chun giãn hơn. Động mạch phổi ngắn hơn nhiều và thành mạch chứa ít elastin và cơ trơn. Mao mạch phổi có thành mỏng và chứa ít cơ trơn và do đó ít khả năng co thắt hơn tiểu động mạch toàn thân có nhiều cơ và thành dày hơn. Tĩnh mạch phổi cũng có thành mỏng, chun giãn nhiều và ít cơ trơn so với mạch máu toàn thân. Giường mao mạch phổi mắc lưới với nhau trong thành phế nang để lượng máu tới như một màng mỏng. Thành mao mạch cực kỳ mỏng nên dễ bị xẹp nếu áp lực phế nang vượt quá áp lực mao mạch.
 
@@ -4321,7 +4321,7 @@ Kháng lực mạch máu phổi cực kỳ thấp, khoảng 1/10 kháng lực m�
 
 Tóm lại, khác với tuần hoàn toàn thân, tuần hoàn phổi là một hệ thống áp lực thấp và sức cản thấp. Tuần hoàn phổi được đặc trưng là tuần hoàn giãn trong điều kiện bình thường, còn tuần hoàn toàn thân được đặc trưng như là tuần hoàn co thắt trong điều kiện bình thường. Áp lực được tính bằng mmHg; thanh trên con số chỉ áp lực trung bình.
 
-## 2.1. Kháng lực mạch máu phổi giảm cùng với gia tăng cung lượng tim
+## Kháng lực mạch máu phổi giảm cùng với gia tăng cung lượng tim
 
 Một đặc tính khác của tuần hoàn phổi là khả năng giảm sức cản khi áp lực động mạch phổi tăng. Khi cung lượng tim tăng, áp lực động mạch phổi tăng gây giảm đáng kể kháng lực mạch máu phổi. Tăng áp lực tĩnh mạch phổi gây giảm kháng lực mạch máu phổi. Những đáp ứng này khác với đáp ứng của tuần hoàn toàn thân (tăng áp lực tưới máu sẽ làm tăng kháng lực mạch máu).
 
@@ -4354,7 +4354,7 @@ Thuyên tắc phổi khó chẩn đoán do không có triệu chứng đặc hi�
 
 Xét nghiệm tầm soát thuyên tắc phổi là scan tưới máu (tiêm những khối albumin người có gắn phóng xạ vào trong tĩnh mạch ngoại biên). Khối albumin này ($10 - 50\ \mu m$) qua tim phải vào trong mạch máu phổi và kẹt lại ở mạch máu phổi nhỏ. Chỉ những vùng phổi nhận máu lưu thông sẽ biểu hiệu hấp thu bằng hình ảnh vạch (tracer). Vùng không tưới máu sẽ không thấy bất kỳ sự hấp thu albumin bị tắc. Khối albumin sẽ tan và giải phóng khỏi phổi trong vòng một ngày.
 
-## 2.2. Sức cản mao mạch phổi tăng ở mức thể tích phổi cao và thấp
+## Sức cản mao mạch phổi tăng ở mức thể tích phổi cao và thấp
 
 Sức cản mạch máu phổi cũng bị ảnh hưởng nhiều bởi thể tích phổi. Do mao mạch phổi ít cấu trúc nâng đỡ nên dễ dàng căng hay xẹp phụ thuộc vào áp lực xung quanh. Sự thay đổi áp lực xuyên thành (áp lực qua mao mạch) ảnh hưởng đến kích thước mạch máu.
 
@@ -4381,7 +4381,7 @@ Do cơ trơn mạch máu giữ vai trò chính trong xác định kích thước
 
 **Hình 13.3.** Sự huy động mao mạch (recruitment) và giãn mao mạch (distention) là những cơ chế chịu trách nhiệm giảm kháng lực mạch máu phổi. Trong điều kiện bình thường, không phải tất cả mao mạch được tưới máu. Sự huy động mao mạch (mở những mạch máu bị đóng trước đó) tạo nên sự tưới máu gia tăng các mạch máu và giảm đồng thời sức cản. Giãn mao mạch (tăng khẩu kính mạch máu) do mạch máu chun giản tốt cũng gây giảm sức cản và tưới máu nhiều hơn
 
-## 2.3. Áp lực oxy phế nang và/hay máu phổi thấp gây co mạch phổi
+## Áp lực oxy phế nang và/hay máu phổi thấp gây co mạch phổi
 
 Mặc dù thay đổi kháng lực mạch máu phổi chủ yếu bằng cơ chế thụ động, tăng kháng lực do giảm oxy trong phế nang (alveolar hypoxia) và giảm oxy trong máu (hypoxemia). Giảm oxy máu gây giãn mạch trong tuần hoàn toàn thân nhưng trong mạch máu phổi, giảm oxy máu hay giảm oxy phế nang gây co động mạch phổi nhỏ. Hiện tượng co mạch phổi do giảm oxy duy nhất này gia tăng khi $\text{CO}_2$ cao và pH máu thấp. Cơ chế chính xác chưa rõ nhưng giảm oxy có thể tác động trực tiếp trên tế bào cơ trơn mạch máu, không phụ thuộc vào bất cứ chất đồng vận hay dẫn truyền thần kinh được phóng bởi giảm oxy.
 
@@ -4410,13 +4410,13 @@ Giảm oxy
 
 Trong tăng áp phổi do giảm oxy mạn tính, động mạch phổi bị tái cấu trúc trong nhiều ngày. Thành mạch dày lên do phì đại và tăng sinh cơ trơn mạch máu và tăng mô liên kết. Sự thay đổi cấu trúc này xảy ra cả động mạch lớn và nhỏ. Ngoài ra, có sự lan rộng bất thường cơ trơn vào mạch máu phổi ngoại biên, đặc biệt nổi bật trong những phần tiền mao mạch mà trong điều kiện bình thường không có. Sự thay đổi này dẫn tới tăng đáng kể sức cản mạch máu phổi. Khi tăng áp phổi do giảm oxy mạn tính nặng, sẽ có hiện tượng tắc các động mạch phổi nhỏ và tiểu động mạch và phù phổi do tăng cao áp lực thủy tĩnh mao mạch. Hình ảnh nổi bật của tái cấu trúc mạch máu là co thắt cả động mạch và tĩnh mạch phổi khi bị giảm oxy, nhưng chỉ động mạch phổi bị tái cấu trúc, những đoạn mạch máu sau mao mạch và tĩnh mạch ít bị biến đổi cấu trúc do thiếu oxy. Tăng áp phổi sẽ gây phì đại và suy thất phải, là nguyên nhân chính gây tử vong trên bệnh nhân COPD.
 
-## 3. SỰ TRAO ĐỔI DỊCH TRONG MAO MẠCH PHỔI
-### 3.1. Lực Starling, sức căng bề mặt và áp lực phế nang
+## SỰ TRAO ĐỔI DỊCH TRONG MAO MẠCH PHỔI
+### Lực Starling, sức căng bề mặt và áp lực phế nang
 Lực Starling chi phối sự trao đổi dịch qua thành mao mạch trong tuần hoàn toàn thân và trong mao mạch phổi. Dịch qua mao mạch phổi phụ thuộc độ chênh giữa áp lực thủy tĩnh và áp lực keo trong và ngoài mao mạch. Trong tuần hoàn phổi có thêm hai lực giữ vai trò trong dịch chuyển: sức căng bề mặt và áp lực phế nang. Lực sức căng bề mặt phế nang kéo vào trong làm hạ thấp áp lực mô kẽ và rút dịch trong khoảng kẽ. Ngược lại, áp lực phế nang có khuynh hướng chèn ép mô kẽ và làm tăng áp mô kẽ.
 
 Dịch di chuyển vào hay ra khỏi mao mạch phụ thuộc vào sự chênh lệch giữa áp lực thủy tĩnh và áp lực keo. Trong phổi có thêm hai yếu tố (sức căng và áp lực bề mặt phế nang) chịu ảnh hưởng trong sự trao đổi dịch. Sức căng bề mặt phế nang làm tăng sự lọc và áp lực phế nang có tác dụng ngược lại. Áp lực thủy tĩnh mao mạch phổi tương đối thấp giúp cho phế nang “khô” và ngăn cản phù phổi.
 
-### 3.2. Phù phổi do tăng bất thường áp lực mao mạch, tính thấm thành mạch, sức căng bề mặt phế nang, hay giảm áp lực keo
+### Phù phổi do tăng bất thường áp lực mao mạch, tính thấm thành mạch, sức căng bề mặt phế nang, hay giảm áp lực keo
 Áp lực thủy tĩnh trung bình mao mạch phổi bình thường khoảng $8-10\text{ mmHg}$, thấp hơn áp keo huyết tương ($25\text{ mmHg}$) tạo điều kiện hấp thu dịch. Sức căng bề mặt phế nang có khuynh hướng đẩy dịch ra khỏi mao mạch vào trong khoảng kẽ. Dịch này qua khoảng kẽ đến các vùng quanh mạch máu và quanh phế quản sau đó đi vào bạch huyết. Hai phổi có hệ thống mạch bạch huyết nhiều hơn các cơ quan khác. Mạch bạch huyết không có trong vùng phế nang – mao mạch nhưng phân bố một cách có chiến thuật gần tiểu phế quản tận để dẫn lưu dịch quá tải. Kênh bạch huyết, giống như những mạch máu phổi nhỏ, được giữ mở nhờ hệ thống mô liên kết xung quanh. Lưu lượng bạch huyết toàn phổi khoảng $0,5\text{ mL/p}$ và dịch bạch huyết được đẩy bởi cơ trơn thành bạch huyết và vận động thông khí của phổi.
 
 Phù phổi xảy ra khi dịch tích tụ quá mức trong khoảng kẽ, phế nang và thường xảy ra khi sự thanh lọc mao mạch > giải phóng dịch. Phù phổi được phân thành hai loại: phù phổi do tim và không do tim. Phù phổi do tim gây ra bởi: (1) tăng áp thủy tĩnh mao mạch, (2) tăng tính thấm mao mạch, (3) tăng sức căng bề mặt phế nang và (4) giảm áp keo huyết tương.
@@ -4433,11 +4433,11 @@ Phù phổi là vấn đề nghiêm trọng do dịch vào phế nang và cản 
 
 Trong ngạt nước mặn, nước hít vào ưu trương làm tăng natri huyết tương và phù phổi, nguyên nhất chết là do ngạt. Trong khi đó, ngạt nước ngọt gây chết không phải do phổi mà là do rung thất. Áp lực mao mạch thấp bình thường giữ màng phế nang mao mạch không quá thừa dịch trở nên bất lợi nặng nề do nước vào phế nang tình cờ và nhanh chóng vào mao mạch phổi (do áp lực thủy tĩnh thấp và áp lực keo cao), đưa đến hậu quả huyết tương bị pha loãng, tạo ra môi trường nhược trương gây vỡ hồng cầu, tăng kali và giảm natri máu gây biến đổi điện tim. Rung thất là kết quả phối hợp thay đổi điện giải và giảm oxy máu.
 
-## 4. PHÂN BỐ LƯU LƯỢNG MÁU TRONG PHỔI
+## PHÂN BỐ LƯU LƯỢNG MÁU TRONG PHỔI
 
 Máu chiếm phân nửa trọng lượng phổi. Ảnh hưởng của trọng lực trên tuần hoàn phổi là rõ rệt và gây mất cân bằng trong phân bố máu trong phổi. Trong tư thế ngồi, trọng lực kéo máu xuống. Vì mạch máu có độ giãn nở cao nên trọng lực làm thể tích và lưu lượng máu nhiều ở đáy hơn đỉnh phổi. Mạch máu phổi có thể so-sánh với cột nước liên tục, sự chênh lệch áp lực động mạch giữa đỉnh và đáy phổi $\neq 30 \text{ cmH}_2\text{O}$ ($1,36 \text{ cmH}_2\text{O} = 1 \text{ mmHg}$). Do tim nằm ngay đường giữa đỉnh và đáy phổi, áp lực động mạch giảm đi $11 \text{ cmH}_2\text{O}$ ($\neq 15 \text{ mmHg}$) ở đỉnh phổi (15 cm trên tim) và tăng $11 \text{ cmH}_2\text{O}$ ở đáy phổi (15 cm dưới tim) so với áp lực trung bình trong phần giữa phổi. Do đó, áp lực động mạch phổi thấp gây giảm lưu lượng máu đến đỉnh phổi, còn mao mạch ở đáy giãn ra do tăng áp lực và lưu lượng máu.
 
-### 4.1. Trọng lực làm giảm tưới máu ở đỉnh và tăng tưới máu ở đáy
+### Trọng lực làm giảm tưới máu ở đỉnh và tăng tưới máu ở đáy
 
 Trong tư thế ngồi, lưu lượng máu giảm từ đáy lên đỉnh theo đường thẳng, phân bố lưu lượng máu bị ảnh hưởng bởi trọng lực và có thể bị thay đổi theo tư thế. Khi nằm xuống, lưu lượng máu phân bố ngang nhau từ đáy tới đỉnh. Đo lưu lượng máu một người bị treo ngược sẽ thấy lưu lượng máu đỉnh phổi cao hơn đáy. Gắng sức sẽ có khuynh hướng bù trừ tác dụng trọng lực ở tư thế đứng. Khi tăng cung lượng tim do gắng sức, áp lực động mạch phổi tăng sẽ dẫn đến huy động và giãn mao mạch ở đỉnh phổi làm tăng lưu lượng máu và giảm sự chênh lệch lưu lượng máu trong phổi.
 
@@ -4457,7 +4457,7 @@ Vùng 1 có thể dễ dàng hình thành trong những bệnh lý làm tăng á
 
 **Hình 13.5.** Các vùng được thiết lập là kết quả của trọng lực. Có ba vùng được thiết lập khi đứng thẳng và phụ thuộc vào tương quan giữa áp lực động mạch phổi (Pa), áp lực tĩnh mạch phổi (Pv), áp lực phế nang ($P_A$). **Vùng 1**: được thiết lập khi $P_A > Pa$, không có tưới máu. **Vùng 2**: được thiết lập khi áp lực động mạch vượt quá áp lực phế nang, tưới máu phụ thuộc vào độ chênh giữa áp lực động mạch và phế nang. **Vùng 3**: cả áp lực động mạch và tĩnh mạch > áp lực phế nang, tưới máu phụ thuộc vào độ chênh áp lực động mạch – tĩnh mạch bình thường
 
-## 4.2. Trọng lực gây mất cân bằng thông khí – tưới máu từng vùng trong phổi
+## Trọng lực gây mất cân bằng thông khí – tưới máu từng vùng trong phổi
 
 Giả dụ nếu thông khí và cung lượng tim bình thường thì trao đổi khí cũng sẽ bình thường (do thông khí và tưới máu cân bằng). Mặc dù tổng thông khí và tổng tưới máu có thể bình thường, nhưng một số vùng phổi không có sự cân bằng thông khí tưới máu, như thế một vài phân suất cung lượng tim không được cung cấp oxy đầy đủ.
 
@@ -4467,7 +4467,7 @@ Thông khí và tưới máu được đo bởi tỉ lệ thông khí/tưới m�
 
 Thông khí và tưới máu vùng (Hình 13.6) có ba điểm chú ý như sau: (1) cả thông khí và tưới máu đều phụ thuộc trọng lực, thông khí và lưu lượng máu tăng từ trên xuống; (2) lưu lượng máu chênh lệch gấp 5 lần giữa đỉnh và đáy phổi, còn thông khí chênh lệch gấp hai lần, làm thay đổi $V_A/Q$ từng vùng theo trọng lực từ 0,6 ở đáy tới 3 hay hơn ở đỉnh và (3) ở đáy phổi: tưới máu > thông khí theo tỉ lệ thuận và ở đỉnh phổi: thông khí > tưới máu theo tỉ lệ thuận.
 
-## 5. NỐI TẮT (SHUNT) VÀ HIỆN TƯỢNG PHA TRỘN MÁU TĨNH MẠCH
+## NỐI TẮT (SHUNT) VÀ HIỆN TƯỢNG PHA TRỘN MÁU TĨNH MẠCH
 
 Cân bằng thông khí – tưới máu không phải hoàn hảo, luôn có sự lãng phí thông khí (như khoảng chết sinh lý) và sự lãng phí tưới máu (máu tĩnh mạch không được cung cấp oxy đầy đủ). Sự pha trộn máu không được oxy hóa với máu được oxy hóa gọi là sự pha trộn máu tĩnh mạch. Có hai nguyên nhân của hiện tượng này là: sự nối tắt và tỉ số $V_A/Q$ thấp.
 
@@ -4489,7 +4489,7 @@ nhưng không được cung cấp oxy đầy đủ tạo nên máu thừa. Tổn
 
 Tóm lại, pha trộn tĩnh mạch do shunt giải phẫu và $V_A/Q$ từng vùng thấp. Ở người khỏe mạnh, khoảng 50% pha trộn tĩnh mạch do từ shunt giải phẫu (tuần hoàn phế quản) và 50% từ tỉ số $VA/Q$ thấp ở đáy phổi do trọng lực. Shunt sinh lý (trộn tĩnh mạch toàn bộ) khoảng $1 - 2\%$ cung lượng tim ở người khỏe mạnh. Lượng này có thể tăng lên 15% cung lượng tim trong một số bệnh phế quản. Trong bệnh tim bẩm sinh, shunt phải – trái có thể chiếm 50% cung lượng tim. Nên nhớ rằng, bất cứ sự thay đổi $V_A/Q$ nào từ điều kiện lý tưởng 0,8 đều sẽ làm ảnh hưởng sự trao đổi khí và làm giảm $\text{PaO}_2$. Shunt luôn luôn gây pha trộn tĩnh mạch và giảm lượng oxy cung cấp cho cơ thể.
 
-## 6. TUẦN HOÀN PHẾ QUẢN
+## TUẦN HOÀN PHẾ QUẢN
 
 Đường hô hấp có một hệ tuần hoàn riêng gọi là tuần hoàn phế quản, khác với tuần hoàn phổi. Chức năng chủ yếu của tuần hoàn phế quản là nuôi dưỡng thành đường thở và các mô xung quanh bằng cách phân bố máu tới cấu trúc nâng đỡ của phổi. Dưới điều kiện bình thường, tuần hoàn phế quản không cung cấp máu cho tiểu phế quản hô hấp, ống phế nang và phế nang. Dòng máu tĩnh mạch trở về từ tuần hoàn phế quản theo hai đường: tĩnh mạch phế quản đổ vào tĩnh mạch đơn (azygos), đường còn lại qua những thông nối nhỏ phế quản phổi đổ vào tĩnh mạch phổi.
 
@@ -4532,13 +4532,13 @@ Sau khi đã trao đổi khí ở phế nang, máu đỏ sẽ được chuyên c
 
 [Hình: Hình 14.1. Vận chuyển $O_2$ và $CO_2$ trong cơ thể]
 
-# 1. SỰ CHUYÊN CHỞ VÀ GIAO OXY TRONG MÔ
+# SỰ CHUYÊN CHỞ VÀ GIAO OXY TRONG MÔ
 
-## 1.1. Các dạng chuyên chở
+## Các dạng chuyên chở
 
 Với phân áp oxy trong máu động mạch là 95 mmHg, thể tích oxy trong 1 dL máu là 20,3 mL. Oxy trong máu có hai dạng: hòa tan và kết hợp với Hb.
 
-### 1.1.1. Dạng hòa tan
+### Dạng hòa tan
 
 Lượng oxy hòa tan trong máu ($\text{VO}_2$ hòa tan) là một hàm số thẳng của áp suất oxy trong máu ($\text{PO}_2$) (**Hình 14.2**). Ở 37°C, $\text{VO}_2$ hòa tan = $\text{PO}_2\text{(mmHg)} \times 0,00314$. Trị số 0,00314 là chỉ số hòa tan của oxy trong máu ở 37°C. Do đó, ở một người trẻ với $\text{PaO}_2$ là 95 mmHg, lượng oxy được chuyên chở ở dạng hòa tan trong máu động mạch là:
 
@@ -4550,7 +4550,7 @@ Lượng oxy hòa tan chỉ chiếm 2 – 3% tổng số oxy chuyên chở nên 
 
 **Hình 14.2.** Mối tương quan giữa phân áp oxy trong phổi và lượng oxy hòa tan trong máu oxy gắn hemoglobin phải trở về dạng hòa tan trước khi được sử dụng
 
-### 1.1.2. Dạng kết hợp với hemoglobin
+### Dạng kết hợp với hemoglobin
 
 [Hình: Sơ đồ cấu trúc hóa học của heme và phân tử hemoglobin]
 - Chuỗi polypeptide beta (globins)
@@ -4584,7 +4584,7 @@ Giữa phân áp $PO_2$ và độ bão hòa của Hb với oxy có mối tương
 
 Ta nhận thấy ở phân đoạn $PO_2$ thấp – nơi Hb phải nhả oxy cho mô, đường cong Barcroft rất dốc. Điều đó có nghĩa là một sự thay đổi rất nhỏ của phân áp oxy trong mô cũng sẽ làm thay đổi sự giao oxy cho mô từ $HbO_2$ một cách đáng kể, giúp cho sự hằng định $PO_2$ mô. Nhưng ở phân đoạn $PO_2$ cao – nơi Hb lấy oxy từ phổi, đường cong Barcroft rất tà. Ta thấy, khi $PO_2 =$ $60\text{ mmHg}$, độ bão hòa của Hb với oxy là $89\%$, nhưng nếu $PO_2$ lên đến $600\text{ mmHg}$ độ bão hòa của Hb đối với oxy cũng chỉ lên đến $100\%$. Điều này có nghĩa là $PO_2$ của môi trường, của phế nang có thể dao động nhiều nhưng độ bão hòa Hb đối với oxy và cả lượng oxy giao cho mô cũng không dao động lắm, để tránh sự ngộ độc oxy cho mô khi oxy trong khí hít vào cao và cũng chứng tỏ rằng phân áp $O_2$ ở phổi khoảng trên $100\text{ mmHg}$ là đủ cho Hb bão hòa oxy $100\%$. Hai điểm vừa nêu biểu diễn tính đệm của Hb đối với oxy trong cơ thể, giúp cho $PO_2$ trong mô luôn được duy trì ở mức ổn định tối ưu, dù nguồn cung cấp oxy hay nhu cầu oxy của mô dao động.
 
-## 1.1.2.4. Các yếu tố ảnh hưởng lên ái lực của Hb đối với oxy
+## Các yếu tố ảnh hưởng lên ái lực của Hb đối với oxy
 
 Để biểu thị ái lực của hemoglobin một loại máu đối với oxy, người ta dùng trị số $P_{50}$, là phân áp oxy cần thiết để $50\%$ Hb của loại máu muốn khảo sát được bão hòa với oxy. Trị số bình thường của $P_{50}$ là $26,8\text{ mmHg}$. $P_{50}$ giảm chứng tỏ Hb của loại máu đó tăng ái lực đối với oxy và ngược lại. Các yếu tố ảnh hưởng lên ái lực của Hb đối với oxy là:
 
@@ -4741,13 +4741,13 @@ Hình 14.8. Các phản ứng trong trao đổi $O_2$ và $CO_2$ tại phổi (h
 > 
 > - **Tác dụng trên não:** trong tình trạng hạ oxy, não bị ảnh hưởng đầu tiên. Sự sụt giảm đột ngột của $PO_2$ hít vào dưới 20 mmHg (ví dụ như khi đột nhiên mất áp suất trong cabin máy bay khi bay ở độ cao 16.000 m) sẽ gây mất ý thức sau 10 đến 20 giây và tử vong sau $4 - 5$ phút. Hạ oxy máu nhẹ – trung bình làm ảnh hưởng đến tri giác: bứt rứt, buồn ngủ, nhạy cảm đau, mất phương hướng, nhức đầu, ...
 
-## 3. SỰ TƯƠNG TÁC GIỮA $O_2$ VÀ $CO_2$ TRONG CHUYÊN CHỞ VÀ TRAO ĐỔI KHÍ
-### 3.1. Ảnh hưởng của $PO_2$ trên lượng $CO_2$ trong máu – Hiệu quả Haldane
+## SỰ TƯƠNG TÁC GIỮA $O_2$ VÀ $CO_2$ TRONG CHUYÊN CHỞ VÀ TRAO ĐỔI KHÍ
+### Ảnh hưởng của $PO_2$ trên lượng $CO_2$ trong máu – Hiệu quả Haldane
 $PO_2$ cao sẽ đẩy $CO_2$ ra khỏi máu, do hai nguyên nhân: (1) Hb $O_2$ làm giảm ái lực của Hb với $CO_2$ (Hb $CO_2$) nên $CO_2$ bị tách ra khỏi Hb và (2) Hb $O_2$ làm tăng tính acid của huyết tương lẫn hồng cầu, nên biến $HCO_3^-$ thành $H_2CO_3 \Rightarrow H_2O + CO_2$, $CO_2$ bị thải ra từ dạng $HCO_3^-$ trong huyết tương.
 
 Trên **Hình 14.9** ta thấy, nếu $\text{PO}_2$ không đổi = 40 mmHg, khi $\text{PCO}_2$ giảm từ 45 xuống 40 mmHg, thể tích $\text{CO}_2$ máu chỉ giảm từ 52 (điểm A) xuống 50 mL (điểm B). Nhưng nhờ tại phổi $\text{PO}_2$ lên đến 100 mmHg nên với $\text{PCO}_2 = 40\text{ mmHg}$ thể tích $\text{CO}_2$ máu chỉ còn 48 mL (điểm C). Như vậy, hiệu quả Haldane đã làm sự thải $\text{CO}_2$ tại phổi cũng như sự lấy $\text{CO}_2$ tại các mô tăng gấp đôi.
 
-## 3.2. Ảnh hưởng của $\text{PCO}_2$ trên sự chuyên chở oxy
+## Ảnh hưởng của $\text{PCO}_2$ trên sự chuyên chở oxy
 
 - Máu qua phổi nhả nhiều $\text{CO}_2$ tức là nhiều $\text{H}_2\text{CO}_3$, làm pH tăng, độ bão hòa của Hb đối với $\text{O}_2$ tăng, lượng $\text{O}_2$ lấy ở phổi để chở đến mô tăng (đường cong Barcroft lệch trái).
 - Máu qua mô lấy nhiều $\text{CO}_2$ làm $\text{H}_2\text{CO}_3$ tăng, pH giảm, độ bão hòa của Hb đối với $\text{O}_2$ giảm, $\text{O}_2$ nhả cho mô tăng (đường cong Barcroft lệch phải). Nghĩa là ở mô, do nồng độ $\text{CO}_2$ cao có tác dụng tăng phân ly $\text{HbO}_2$, $\text{O}_2$ tách khỏi Hb và giao cho mô. Đó là hiệu quả Bohr.
@@ -4868,7 +4868,7 @@ Mặc dù người ta có thể tự điều chỉnh kiểu hô hấp, nhưng ch
 
 Hình 15.1. Sơ đồ điều hòa hô hấp. Hô hấp được điều hòa bởi trung tâm điều hòa hô hấp dựa trên việc nhận các tín hiệu điều hòa từ nhiều loại thụ thể phân bố trong cơ thể
 
-## 1. TRUNG TÂM HÔ HẤP
+## TRUNG TÂM HÔ HẤP
 
 Là những nhóm tế bào thần kinh nằm ở hai bên trong vùng chất lưới của cầu não và hành não (**Hình 15.1**). Gồm có bốn vùng: (1) vùng hít vào là nhóm tế bào thần kinh ở mặt lưng hành não; (2) vùng thở ra là nhóm tế bào thần kinh ở vùng bụng hành não; (3) vùng kích thích hô hấp ở cầu não và (4) vùng gây ngưng thở ở cầu não vùng dưới.
 
@@ -4893,11 +4893,11 @@ Là những nhóm tế bào thần kinh nằm ở hai bên trong vùng chất l�
 
 Gần đây, người ta phát hiện thêm các tế bào thần kinh nằm trong phức hợp prebotzinger giữa nhân mơ hồ và nhân lưới bên, phát nhịp đều đặn gây sự hít vào, tạo nhịp cho hô hấp.
 
-## 2. CÁC TÁC NHÂN ĐIỀU HÒA TRUNG TÂM HÔ HẤP
-### 2.1. Các yếu tố hóa học
+## CÁC TÁC NHÂN ĐIỀU HÒA TRUNG TÂM HÔ HẤP
+### Các yếu tố hóa học
 2.1.1. Yếu tố điều hòa hoạt động của trung tâm hô hấp: quan trọng nhất là $CO_2$, kế đến là $H^+$, $O_2$ tác động yếu nhất. Các yếu tố này tác động lên trung tâm hô hấp qua trung gian vùng cảm ứng hóa học ở cuống não, thể cảnh và thể động mạch chủ.
 
-## 2.1.2. Các vùng cảm ứng
+## Các vùng cảm ứng
 
 [Hình: V (trái), VI, VII, VIII, IX, X, XI, XII, R, C, Cầu não. (phải): Vùng cảm ứng hóa học, Vùng hít vào, $H^+ + HCO_3^- \uparrow H_2CO_3 \uparrow CO_2 + H_2O$]
 
@@ -4942,7 +4942,7 @@ ca = Carbonic anhydrase
 
 **Hình 15.7.** Cơ chế kích thích tế bào cầu ở thể cảnh khi nồng độ $\text{O}_2$. Khi $\text{PaO}_2$ giảm dưới 60 mmHg, các kênh kali đóng gây khử cực tế bào, dẫn đến mở các kênh calci làm tăng nồng độ ion calci nội bào, kích thích phóng thích các chất dẫn truyền thần kinh (ATP quan trọng nhất), mà kích hoạt các sợi hướng tâm mà gửi tín hiệu cho hệ thần kinh trung ương (CNS) gây ra kích thích hô hấp. Cơ chế khi hạ $\text{PaO}_2$ gây kích thích hoạt động của kênh kali vẫn chưa rõ ràng. $\Delta Vm$: thay đổi điện thế màng
 
-## 2.1.3.4. Sự tương tác của ba yếu tố hóa học $\text{O}_2$, $\text{CO}_2$ và $\text{H}^+$
+## Sự tương tác của ba yếu tố hóa học $\text{O}_2$, $\text{CO}_2$ và $\text{H}^+$
 
 Trong cơ thể, tác dụng của mỗi yếu tố dịch thể còn tùy thuộc vào hai yếu tố còn lại. $\text{pO}_2$ thấp sẽ làm tăng hiệu quả của sự gia tăng $\text{CO}_2$ trên sự thông khí phế nang. $\text{pH}$ giảm cũng sẽ làm tăng hiệu quả của $\text{CO}_2$. Sau đây là bảng biểu hiện sự tương tác của ba yếu tố hóa học.
 
@@ -4952,18 +4952,18 @@ Trong cơ thể, tác dụng của mỗi yếu tố dịch thể còn tùy thu�
 
 Từ giản đồ trên ta thấy: (1) với cùng một $p\text{CO}_2$ phế nang, cùng một pH, $p\text{O}_2$ càng thấp thì mức kích thích trung tâm hô hấp càng mạnh; (2) Cùng với một $p\text{O}_2$, pH càng thấp thì $p\text{CO}_2$ kích thích càng mạnh và (3) pH và $p\text{O}_2$ càng giảm thì $p\text{CO}_2$ kích thích càng mạnh.
 
-## 2.2. Các yếu tố không hóa học
+## Các yếu tố không hóa học
 
-### 2.2.1. Luồng thần kinh đi từ các trung tâm cao hơn
+### Luồng thần kinh đi từ các trung tâm cao hơn
 
 Luồng thần kinh phát xuất từ vỏ não làm cho ta có thể điều chỉnh cử động hô hấp theo ý muốn. Các bệnh nhân bị đè ép hành não, sốt tê liệt tủy, tổn thương vùng bên trước của hai bên cột sống cổ, sẽ bị mất đường thần kinh hô hấp tự động, nhưng đường tự ý theo vỏ sống vẫn còn (Ondine's curse). Khi có một vùng vỏ não đang hoạt động mạnh, vùng này sẽ phát xung ức chế các vùng chung quanh, trong đó có cả trung tâm hô hấp, ví dụ hô hấp giảm khi tập trung làm toán. Đau, cảm xúc, sợ hãi sẽ gây nên những luồng thần kinh đi từ vỏ não, hệ viền, vùng dưới đồi làm thay đổi hô hấp. Trong giai đoạn chuẩn bị vận động và vận động, có những luồng thần kinh từ vỏ não đến các tế bào thần kinh hô hấp, gây tăng thông khí trước cả lúc vận động, giúp cơ thể sẵn sàng.
 
-### 2.2.2. Luồng thần kinh từ các thụ thể ngoại biên
+### Luồng thần kinh từ các thụ thể ngoại biên
 
 - Cắt tủy gai, trung tâm hô hấp hoạt động rất yếu. Điều này chứng tỏ các cảm giác khắp nơi trên cơ thể đã làm tăng hoạt động của trung tâm hô hấp. Do đó, khi trung tâm hô hấp bị ức chế gây ngưng thở, những kích thích như nước lạnh, gây đau có thể làm hô hấp trở lại.
 - Các thụ thể bản thể ở khớp, gân cơ, cùng với những kích thích từ vỏ não đã kích thích trung tâm hô hấp làm tăng thông khí rất sớm và rất mạnh lúc chuẩn bị vận động.
 
-### 2.2.3. Luồng thần kinh từ thụ thể của phổi – Phản xạ Hering Breuer
+### Luồng thần kinh từ thụ thể của phổi – Phản xạ Hering Breuer
 
 Các thụ thể căng ở các cơ trơn đường thở, phế nang, lá tạng màng phổi bị kích thích khi phổi căng ra do hít vào sẽ truyền xung động theo dây X vào trung tâm hô hấp, ức chế trung tâm hít vào gây thở ra: phản xạ căng Hering Breuer. Ngược lại khi thở ra, các thụ thể xẹp sẽ kích thích trung tâm hít vào gây hít vào: phản xạ xẹp Hering Breuer, yếu hơn phản xạ căng.
 
@@ -4982,7 +4982,7 @@ Tuy nhiên, các thí nghiệm mới đây cho thấy phản xạ này chỉ ho�
 
 **2.2.7. Các phản xạ nội tạng liên quan đến hô hấp:** (1) hắt hơi, ho: đã nói ở trên; (2) nuốt, nôn làm đóng thanh quản, ức chế hô hấp để bảo vệ đường thở, phản xạ này bị mất khi hôn mê sâu sẽ đưa đến tình trạng viêm phổi do hít phải chất ói (aspiration pneumonia) và (3) rặn làm đóng thanh quản, ức chế hô hấp.
 
-## 3. CHỨC NĂNG KHÔNG HÔ HẤP CỦA PHỔI
+## CHỨC NĂNG KHÔNG HÔ HẤP CỦA PHỔI
 - Tổng hợp và dùng tại chỗ: surfactant
 - Tổng hợp, tích trữ đưa vào máu các chất: prostaglandin F2 (gây co mạch phổi khi oxy giảm), histamin, kallikrein làm $\alpha$-globulin chuyển thành kallidin (kinin) gây giãn mạch
 - Lấy một phần ra khỏi máu các chất: prostaglandins E và F, bradykinin, adenin nucleotit (adenine nucleotide), acetylcholine, serotonin (làm giảm lượng các chất vận mạch trong máu toàn thân), norepinephrin
@@ -5112,13 +5112,13 @@ Về mặt giải phẫu, hệ tiết niệu bao gồm hai quả thận có ch�
 
 Hai thận có nhiệm vụ tạo nước tiểu; thông qua đó thực hiện chức năng bài xuất những sản phẩm cuối cùng trong các quá trình chuyển hóa, điều hòa nồng độ của các thành phần trong dịch cơ thể, duy trì sự hằng định nội môi. Bên cạnh đó, thận còn sản sinh các hormon nội tiết, bao gồm: **renin**, **erythropoietin**, **calcitriol** (dạng hoạt hóa của vitamin D).
 
-## 1. TỔNG QUAN VỀ CẤU TRÚC VÀ CHỨC NĂNG THẬN
+## TỔNG QUAN VỀ CẤU TRÚC VÀ CHỨC NĂNG THẬN
 
 Hai thận có kích thước tương đối nhỏ (300 mg), nhưng lại được tưới máu rất phong phú, khoảng 20% cung lượng tim. Mỗi thận gồm hai vùng: **vùng vỏ (cortex)** ở phía ngoài và **vùng tủy (medulla)** ở phía trong. Vùng vỏ điển hình màu nâu đỏ và có các hạt, là nơi chứa các cấu trúc: cầu thận (glomeruli), ống lượn gần (proximal convoluted tubule), ống lượn xa (distal convoluted tubule) và ống góp vỏ (cortical collecting duct). Vùng tủy sáng màu hơn và có các vân tạo thành từ sự sắp xếp song song của các quai Henle (loop of Henle), các ống góp tủy (medullary collecting duct) và các mạch máu tủy. Vùng tủy bao gồm tủy ngoài (outer medulla) gần với vùng vỏ và tủy trong (inner medulla) nằm xa vùng vỏ hơn. Bao thận là một tổ chức mỏng nhưng dai chắc, bao quanh thận. Nếu thận bị phù viêm, bao giới hạn sự phình ra của thận, làm áp suất khoảng kẽ tăng lên, gây giảm độ lọc cầu thận.
 
 Mỗi thận được chia thành 8 – 10 thùy nhỏ, mỗi thùy gồm một tháp tủy (medullary pyramid) và vùng vỏ bên trên nó. Đỉnh của tháp thận gọi là nhú thận (renal papilla). Mỗi nhú thận dẫn nước tiểu vào một đài thận nhỏ (minor calyx), sau đó tập hợp lại thành các đài thận lớn (major calyx), rồi đổ vào xoang thận (renal pelvis). Nhu động đẩy nước tiểu theo niệu quản xuống bàng quang và lưu giữ tại đây cho đến khi được tống xuất ra ngoài. Bình thường, cấu trúc vỏ thận và các tháp tủy có độ hồi âm khác nhau rõ ràng. Cấu trúc vỏ tủy kém phân biệt trên siêu âm là dấu hiệu đặc trưng thường gặp trong những ca suy thận mạn giai đoạn muộn.
 
-### 1.1. Nephron – đơn vị cấu trúc và chức năng của thận
+### Nephron – đơn vị cấu trúc và chức năng của thận
 
 Mỗi thận chứa khoảng một triệu đơn vị cơ bản có khả năng tạo nước tiểu độc lập với nhau, gọi là **nephron**. Mỗi nephron được cấu tạo bởi hai thành phần: cầu thận (glomeruli), nơi dịch lọc được tạo ra từ máu và ống thận (tubule), nơi dịch lọc được biến đổi để tạo thành nước tiểu đổ vào bể thận.
 
@@ -5140,7 +5140,7 @@ Cầu thận có đường kính khoảng 200 microns, được bao quanh bởi 
 
 Có hai nhóm nephron khác nhau, phân biệt dựa vào vị trí của cầu thận trong phần vỏ thận: nephron vỏ (cortical nephron) và nephron cận tủy (juxtamedullary nephron). Các nephron cận tủy có cầu thận nằm sát phần tủy, chiếm khoảng 10 – 15% tổng số các nephron. So với nhóm nephron vỏ, chúng có quai Henle thọc sâu vào tủy thận nên đoạn cành mỏng dài hơn; nồng độ renin bài tiết thấp hơn; khác biệt về khả năng vận chuyển và tính thấm; không có mạng mạch quanh ống mà được thay bằng cấu trúc mạch thẳng (vasa recta).
 
-## 1.2. Phức hợp cận cầu thận
+## Phức hợp cận cầu thận
 
 Phức hợp cận cầu thận (juxta-glomerular apparatus) là nơi đoạn đầu của ống lượn xa tiếp xúc với cực mạch máu của cùng một cầu thận. Vùng này được cấu tạo bởi vết đặc, các tế bào trung mô ngoài cầu thận và các tế bào hạt. Vết đặc (macula densa) chính là các tế bào biểu mô tại nơi tiếp xúc với chùm mạch máu cầu thận, xếp thành lớp dày đặc so với các nơi khác trên ống thận. Các tế bào này có nhiệm vụ cảm nhận thành phần dịch ống đi qua đây. Bộ máy Golgi của các tế bào này hướng về thành tiểu động mạch vào, chứ không hướng về lòng ống như các tế bào biểu mô ống khác. Điều này chứng tỏ vai trò của chúng là bài tiết các chất tác động vào tế bào cận cầu thận trên thành tiểu động mạch vào. Các tế bào trung mô ngoài cầu thận (extra-glomerular mesangial cell) liên tiếp với các tế bào trung mô trong cầu thận, chúng truyền thông tin từ vết đặc sang các tế bào hạt. Các tế bào hạt (granular cell), còn gọi là tế bào cận cầu thận (juxta-glomerular cell), được biến đổi từ các tế bào cơ trơn mạch máu, nằm chủ yếu trên vùng tiểu động mạch vào gần cầu thận. Chúng phình lên và chứa các hạt đông đặc (tiền chất của renin). Các tế bào này có vai trò tổng hợp và phóng thích renin, một enzyme có chức năng chuyển angiotensinogen thành angiotensin I, tham gia điều hòa huyết áp và lưu lượng máu qua từng nephron.
 
@@ -5149,7 +5149,7 @@ Phức hợp cận cầu thận (juxta-glomerular apparatus) là nơi đoạn đ
 
 **Hình 16.2.** Phức hợp cận cầu thận
 
-## 1.3. Sự phân bố thần kinh và mạch máu thận
+## Sự phân bố thần kinh và mạch máu thận
 
 - Phân bố mạch máu vùng vỏ thận: động mạch thận tách ra từ động mạch chủ, đi vào rốn thận (hilum), tách ra năm nhánh lớn, rồi phân thành các động mạch gian thùy (interlobar
 
@@ -5163,7 +5163,7 @@ Tóm lại, lưu lượng máu qua cả hai thận ở một người lớn bìn
 
 - **Phân bố mạch bạch huyết**: thận có mạng lưới mạch bạch huyết phong phú, đổ về ống ngực, tuy nhiên, chức năng của chúng còn chưa được biết rõ.
 
-## 1.4. Thận – cơ quan duy trì sự hằng định nội môi
+## Thận – cơ quan duy trì sự hằng định nội môi
 
 Thận là cơ quan chịu trách nhiệm cho hầu hết các chức năng duy trì thăng bằng thành phần chất tan trong cơ thể. Những chức năng quan trọng nhất bao gồm:
 
@@ -5194,7 +5194,7 @@ Toàn bộ các chức năng trên của thận có thể chia thành hai nhóm 
 
 Như vậy, trong trường hợp suy thận, hàng loạt vấn đề sẽ xảy ra, bao gồm sự ứ đọng các sản phẩm chuyển hóa trong cơ thể, gây mất tính hằng định nội môi và cả sự rối loạn của các chức năng nội tiết. Trên lâm sàng, thẩm phân phúc mạc liên tục (peritoneal dialysis), lọc máu chu kỳ (hemodialysis) và ghép thận (kidney transplantation) chính là những liệu pháp thường được sử dụng để điều trị cho bệnh nhân suy thận giai đoạn cuối (end-stage renal failure).
 
-## 2. KHÁI QUÁT VỀ HOẠT ĐỘNG TẠO NƯỚC TIỂU CỦA THẬN
+## KHÁI QUÁT VỀ HOẠT ĐỘNG TẠO NƯỚC TIỂU CỦA THẬN
 
 [Hình: Quá trình bài xuất nước tiểu tại nephron]
 - Từ động mạch thận
@@ -5214,18 +5214,18 @@ Sự tạo thành nước tiểu gắn liền với ba quá trình: lọc tại 
 
 Sự bài xuất (*excretion*) được định nghĩa là sự loại bỏ các chất ra nước tiểu sau khi đi qua toàn bộ nephron, nghĩa là gồm cả quá trình: lọc, tái hấp thu và bài tiết. Nhìn chung, lượng bài xuất được tính theo công thức sau: **Bài xuất = Lọc – Tái hấp thu + Bài tiết**. Lượng bài xuất của một chất từ máu ra nước tiểu trong một đơn vị thời gian cũng chính là hệ số thanh thải (*clearance*) của chất đó. Tình trạng chức năng thận có thể được đánh giá qua các test đo hệ số thanh thải của các chất khác nhau; ví dụ như test đo độ lọc cầu thận thông qua hệ số thanh thải creatinine hoặc cystatin C, test đo lưu lượng máu qua thận thông qua hệ số thanh thải PAH,... Trong đó, test đo độ lọc cầu thận GFR (*glomerular filtration rate*) gần như được sử dụng thường quy trên lâm sàng để thăm dò và quyết định chẩn đoán suy thận mạn tính.
 
-## 3. SỰ VẬN CHUYỂN NƯỚC TIỂU QUA ĐƯỜNG NIỆU
+## SỰ VẬN CHUYỂN NƯỚC TIỂU QUA ĐƯỜNG NIỆU
 
 Nước tiểu từ các ống góp đổ vào hệ thống đài bể thận. Mỗi bể thận có một ống dẫn là niệu quản đưa nước tiểu xuống bàng quang. Từ bàng quang có một ống dẫn là niệu đạo đưa nước tiểu ra khỏi cơ thể.
 
-### 3.1. Vận chuyển nước tiểu qua niệu quản
+### Vận chuyển nước tiểu qua niệu quản
 
 Niệu quản là một ống cơ trơn nhỏ, xuất phát từ bể thận và đi xuống phía dưới cắm vào bàng quang. Mỗi niệu quản được phân phối bởi hai loại sợi thần kinh: giao cảm và đối giao cảm. Khi thể tích nước tiểu chứa trong bể thận tăng dần, áp suất trong bể thận cũng tăng theo. Điều này kích thích hình thành các nhu động trong bể thận và đi xuống dưới dọc theo niệu quản để đẩy nước tiểu vào bàng quang. Sóng nhu động đi với tốc độ $3\text{ cm/giây}$, có thể xảy ra cách nhau $10\text{ giây}$, hay từ $2 - 3$ phút. Sóng nhu động giúp vận chuyển nước tiểu trong niệu quản, có thể chống lại sự tắc nghẽn với một áp suất cao từ $50 - 100\text{ mmHg}$. Các kích thích giao cảm có thể làm giảm cả tần số và cường độ của sóng nhu động; trong khi các kích thích đối giao cảm sẽ đưa đến biểu hiện ngược lại.
 
 Niệu quản cũng được phân phối bởi các sợi thần kinh cảm giác đau. Khi niệu quản bị tắc nghẽn (do sỏi hay u chèn ép), sẽ dẫn đến phản xạ co thắt và tạo thành cơn đau quặn thận. Bên cạnh đó, xung cảm giác đau lại tạo ra một phản xạ giao cảm trở về thận, làm co các tiểu động mạch vào và gây giảm lượng nước tiểu từ thận. Tác dụng này gọi là phản xạ niệu quản – thận, có ý nghĩa quan trọng để phòng ngừa dòng dịch quá mức trong bể thận, trong khi niệu quản đang bị tắc nghẽn không dẫn được nước tiểu.
 
-### 3.2. Lưu trữ và vận chuyển nước tiểu qua bàng quang
-#### 3.2.1. Cấu trúc và sự phân bố thần kinh ở bàng quang
+### Lưu trữ và vận chuyển nước tiểu qua bàng quang
+#### Cấu trúc và sự phân bố thần kinh ở bàng quang
 
 Bàng quang là một buồng cơ trơn đặc biệt, gồm hai phần: (1) thân bàng quang là phần chính chứa nước tiểu và (2) cổ bàng quang đi xuống phía dưới nối với niệu đạo, phần thấp của cổ bàng quang cũng được gọi là niệu đạo sau. Các sợi cơ trơn của bàng quang còn gọi là cơ chóp (*detrusor muscle*), có thể căng ra theo mọi hướng, làm tăng áp suất trong bàng quang từ $40 - 60\text{ mmHg}$ và giúp đẩy nước tiểu xuống niệu đạo. Ở thành sau, ngay phía trên cổ bàng quang là một vùng nhỏ, được gọi là tam giác bàng quang (*trigone*). Hai niệu quản đổ vào bàng quang ở hai góc cao nhất của tam giác, còn phần cổ bàng quang đổ vào niệu đạo sau ở đỉnh thấp nhất của tam giác. Để tống nước tiểu ra niệu đạo, các cơ của thành bàng quang co lại, ép chặt hai lỗ niệu quản, ngăn không cho nước tiểu trào ngược lên bể thận.
 
@@ -5258,11 +5258,11 @@ Ngoài ra, bàng quang còn chịu sự chi phối từ thần kinh thẹn và c
 
 Hoạt động của bàng quang diễn ra theo những chu kỳ không đều về mặt thời gian, tùy theo thể tích và áp suất nước tiểu chứa bên trong. Mỗi chu kỳ hoạt động như vậy bao gồm hai pha nối tiếp nhau là pha làm đầy và pha tống xuất.
 
-### 3.2.2. Pha làm đầy bàng quang
+### Pha làm đầy bàng quang
 
 Khi không có nước tiểu, áp suất trong bàng quang bằng không. Khi có $30 - 50\text{ mL}$ nước tiểu, áp suất sẽ tăng lên khoảng $5 - 10\text{ cmH}_2\text{O}$. Nếu nước tiểu tăng từ $200 - 300\text{ mL}$, áp suất chỉ tăng rất ít, điều này là do cơ thành bàng quang có khả năng co giãn cao. Chỉ khi thể tích nước tiểu đạt $300 - 400\text{ mL}$ thì áp suất mới tăng nhanh. Khi nước tiểu đầy dần, nó kích thích co cơ trơn bàng quang, làm áp suất tăng lên thành từng đợt, kéo dài từ vài giây tới trên một phút. Ấp suất lúc đó có thể tăng lên đến $100\text{ cmH}_2\text{O}$, tạo nên phản xạ tiểu tiện.
 
-## 3.2.3. Pha tống xuất bàng quang (phản xạ tiểu tiện)
+## Pha tống xuất bàng quang (phản xạ tiểu tiện)
 
 Khi bàng quang đầy, những cơn co kích thích tiểu tiện bắt đầu xuất hiện. Đó là kết quả của phản xạ căng, khởi đầu từ những thụ thể cảm giác trong thành bàng quang, nhất là do các thụ thể ở niệu đạo sau. Các tín hiệu cảm giác được dẫn truyền tới các khoanh tủy cùng qua thần kinh chậu, rồi trở lại bàng quang qua các sợi đối giao cảm.
 
@@ -5374,17 +5374,17 @@ TS.BS. Lê Quốc Tuấn
 6. Trình bày được sự vận chuyển các chất tại phần xa nephron: sự tái hấp thu $\text{Na}^+$ và nước; sự bài tiết $\text{K}^+$ và $\text{H}^+$.
 7. Vận dụng được sự cô đặc hoặc pha loãng nước tiểu tại phần xa nephron.
 
-## 1. QUÁ TRÌNH LỌC TẠI CẦU THẬN
+## QUÁ TRÌNH LỌC TẠI CẦU THẬN
 
-### 1.1. Nguyên lý siêu lọc
+### Nguyên lý siêu lọc
 
 Quá trình lọc tại cầu thận diễn ra thông qua cơ chế **siêu lọc** (**ultrafiltration**), cho phép các phân tử nhỏ đi qua, hạn chế các đại phân tử như protein huyết tương. Siêu lọc được định nghĩa là sự di chuyển dịch qua màng bán thấm dưới tác dụng của sự chênh lệch áp lực. Để hiểu rõ hiện tượng siêu lọc, chúng ta có thể liên tưởng đến cách pha cà phê bằng phin. Phin cho phép nước nhỏ giọt xuống ly nhờ trọng lực, trong khi bã cà phê vẫn bị giữ lại. Tương tự, quá trình siêu lọc xảy ra tại cầu thận cũng cần hai điều kiện: (1) phin lọc tại các nephron, chính là **màng lọc cầu thận** (**glomerular filtration barrier**); (2) sự chênh lệch áp lực hai bên màng lọc, tức là giữa mao mạch cầu thận và khoang Bowman, tạo ra **áp suất siêu lọc** (**ultra-filtration pressure**) đẩy dịch qua màng.
 
 Lượng dịch lọc qua cầu thận trong một phút ở cả hai thận gọi là độ lọc cầu thận GFR (glomerular filtration rate). Ở người bình thường, GFR vào khoảng $125\text{ mL/phút}$, tức là bằng $180\text{ L/24 giờ}$. Tuy vậy, có đến $99\%$ dịch lọc được tái hấp thu tại ống thận, chỉ còn $1\%$ (khoảng $1,8\text{ L/24 giờ}$) trở thành nước tiểu chính thức.
 
-### 1.2. Màng lọc cầu thận
+### Màng lọc cầu thận
 
-#### 1.2.1. Cấu trúc của màng lọc cầu thận
+#### Cấu trúc của màng lọc cầu thận
 
 Các chất trong huyết tương đi từ mao mạch cầu thận vào khoang Bowman qua các lỗ trên màng lọc cầu thận. Màng này bao gồm ba lớp sắp xếp chồng lên nhau:
 
@@ -5426,7 +5426,7 @@ $\alpha 1:\alpha 1:\alpha 2$ | $\alpha 3:\alpha 4:\alpha 5$ | $\alpha 5:\alpha 5
 
 **Hình 17.3.** Gen quy định các chuỗi $\alpha$ và các đồng phân của collagen type IV cầu thận
 
-## 1.2.2. Tế bào biểu mô cầu thận (tế bào có chân)
+## Tế bào biểu mô cầu thận (tế bào có chân)
 
 Chính cấu trúc, vị trí và mức độ biệt hóa của biểu mô cầu thận đã gây khó khăn rất nhiều cho việc nghiên cứu loại tế bào này. Tuy nhiên, trong thời gian gần đây có rất nhiều tiến bộ vượt bậc trong kiến thức về sinh lý và bệnh lý của tế bào biểu mô có chân. Nhiều nhóm nghiên cứu, khi nuôi cấy tế bào này, đã chứng minh rằng đột biến các gen quy định cấu trúc của màng khe SD (slit diaphragm) dẫn đến những các bệnh lý cầu thận. Biểu mô cầu thận có nguồn gốc từ tế bào trung mô (precursor mesenchymal cell), không có khả năng phân bào. Do đó, sự tổn thương của chúng dẫn đến sự suy giảm chức năng màng lọc theo thời gian. Đó là yếu tố quyết định trong quá trình gây xơ hóa cầu thận và suy thận mạn tính.
 
@@ -5451,7 +5451,7 @@ Có nhiều nguyên nhân khác nhau đưa đến bệnh lý cầu thận. Quá 
 
 thành phần cấu trúc trong cầu thận ví dụ kháng thể kháng màng nền cầu thận trong bệnh Goodpasture), (2) sự lắng đọng phức hợp kháng nguyên kháng thể tại cầu thận (ví dụ phức hợp DNA-nucleosome trong bệnh lupus đỏ hệ thống). Trên lâm sàng, viêm cầu thận có các biểu hiện như sau: tiểu máu nguồn gốc cầu thận (quan trọng nhất), trụ hồng cầu trong nước tiểu, tiểu đạm không cố định, suy thận với giảm GFR hay thiểu niệu (nước tiểu < 400 mL/24 giờ), và tăng giữ muối nước (tăng huyết áp, phù mô kẽ).
 
-## 1.2.3. Tính thấm của màng lọc cầu thận
+## Tính thấm của màng lọc cầu thận
 
 Tính thấm của màng lọc cầu thận (permeability property) thể hiện qua hệ số khuếch tán $DC$ (diffusion coefficient), tính bằng tỉ số giữa nồng độ của một chất trong dịch lọc (dịch trong khoang Bowman) với nồng độ của chất đó trong huyết tương. Hệ số $DC$ bằng 1 (đối với nước, glucose và inulin) có nghĩa rằng chất đó được lọc hoàn toàn qua cầu thận; còn $DC$ bằng 0 nghĩa là không thấm qua được màng lọc. Hệ số $DC$ của albumin (0,001) và hemoglobin (0,01) rất thấp, cho thấy tính thấm của màng lọc đối với chất này rất hạn chế.
 
@@ -5464,8 +5464,8 @@ Kết quả dịch lọc cầu thận có thành phần giống dịch kẽ gian
 
 Khi có nhiều protein lọc qua cầu thận, biểu mô ống lượn gần sẽ thực bào một lượng lớn protein nhằm tái hấp thu lại máu. Điều này gây nên các stress oxy hóa độc hại cho tế bào ống thận, dẫn đến tăng cường biểu hiện các yếu tố hoạt mạch và hóa ứng động, gây tình trạng thiếu máu cục bộ, viêm mạn tính và xơ hóa mô kẽ. Vi đạm niệu (microalbuminuria), một dạng của tiểu đạm, được định nghĩa là sự bài xuất albumin niệu trong khoảng $30 - 300\text{ mg/ngày}$. Vi đạm niệu có thể là dấu hiệu sớm của các tổn thương thận ở bệnh nhân đái tháo đường và tăng huyết áp. Tiểu máu (hematuria) là tình trạng hiện diện quá nhiều hồng cầu trong nước tiểu, được phân loại thành tiểu vi thể (chỉ quan sát được dưới kính hiển vi hoặc làm cặn Addis), và tiểu máu đại thể (nước tiểu màu trà, màu cola, hồng, thậm chí đỏ). Theo định nghĩa, tiểu máu được xác định khi có hơn hai hồng cầu trên mỗi quang trường HPF (high-power field) trong mẫu nước tiểu ly tâm. Que dipstick thử nước tiểu là một test rất nhạy, có thể phát hiện được $1 - 2$ hồng cầu trên mỗi quang trường HPF. Một kết quả dipstick âm tính hầu như có thể loại trừ tiểu máu. Tương tự như đạm, tiểu máu cũng có ba nguyên nhân chính: (1) tiểu máu trước thận hiếm gặp, xảy ra sau các loạn đông máu nặng; (2) tiểu máu tại thận xảy ra khi viêm cầu thận (đặc trưng khi có sự hiện diện trụ hồng cầu), hoặc viêm ống thận mô kẽ; (3) tiểu máu sau thận xảy ra khi có vỡ mạch máu vào đường dẫn niệu (như sỏi, viêm nhiễm, chấn thương đường dẫn niệu). Tiểu máu do cầu thận đặc trưng bởi sự biến dạng hồng cầu do các "stress" thẩm thấu và áp lực khi hồng cầu đi qua nephron. Việc phát hiện protein (nhất là $> 2\text{ g/ngày}$), trụ hồng cầu, hemoglobin trong nước tiểu giúp nhận định tiểu máu có nguồn gốc cầu thận. Trong trường hợp này, nước tiểu thường có màu nâu hay màu cola, và không có cục máu đông; so với tiểu máu do tổn thương các vị trí khác trên đường dẫn niệu thường gây tiểu đỏ tươi, và có cục máu đông. Các chẩn đoán phân biệt của một tiểu máu nguồn gốc cầu thận đơn độc kéo dài (không kèm đạm niệu, suy thận và trụ hồng cầu) gồm bệnh thận IgA, bệnh thận màng nền mỏng và hội chứng Alport
 
-## 1.3. Sự chênh áp hai bên màng lọc – động học của quá trình siêu lọc tại cầu thận
-### 1.3.1. Áp suất siêu lọc của cầu thận UF (ultrafiltration pressure)
+## Sự chênh áp hai bên màng lọc – động học của quá trình siêu lọc tại cầu thận
+### Áp suất siêu lọc của cầu thận UF (ultrafiltration pressure)
 Quá trình lọc tại cầu thận phụ thuộc vào sự cân bằng giữa các áp suất thủy tĩnh và các áp suất keo tác động lên màng lọc theo định luật Starling. Áp suất thủy tĩnh mao mạch cầu thận $\text{P}_{\text{GC}}$ (glomerular capillary hydrostatic pressure) là động lực chính đẩy dịch qua màng vào khoang Bowman. Áp suất này phụ thuộc vào huyết áp động mạch hệ thống và sự bơm máu của tim. Trong khi đó, áp suất thủy tĩnh trong khoang Bowman $\text{P}_{\text{BS}}$ (Bowman space hydrostatic pressure) và áp suất keo $\text{COP}$ (colloid osmotic pressure) tạo bởi các protein trong mao mạch cầu thận đều có tác dụng đối kháng lại hoạt động siêu lọc. Lượng protein trong dịch lọc là không đáng kể, do đó có thể bỏ qua áp suất keo trong khoang Bowman.
 
 Như vậy, trong công thức tính $\text{GFR}$, áp suất siêu lọc $\text{UP}$ (ultrafiltration pressure) sẽ bằng hiệu số giữa các áp suất đẩy và các áp suất đối kháng với quá trình lọc:
@@ -5478,11 +5478,11 @@ Trong đó, $\text{K}_\text{f}$ gọi là hệ số siêu lọc (ultrafiltration
 
 Hình 17.6. Động lực của hoạt động siêu lọc tại cầu thận chính là hiệu số giữa các áp suất ($P_{GC}$: áp suất thủy tĩnh mao mạch cầu thận, $P_{BS}$: áp suất thủy tĩnh khoang Bowman, $\pi_{GC}$: áp suất keo máu)
 
-### 1.3.2. Áp suất thủy tĩnh của mao mạch cầu thận
+### Áp suất thủy tĩnh của mao mạch cầu thận
 
 Áp suất thủy tĩnh $P_{GC}$ rất ít thay đổi khi huyết áp dao động trong một khoảng khá rộng ($80 - 180\text{ mmHg}$) là nhờ vào hoạt động tự điều hòa lưu lượng máu thận RBF (renal blood flow). Tuy nhiên, nếu huyết áp giảm dưới mức $80\text{ mmHg}$ thì $P_{GC}$ sẽ giảm và nếu huyết áp ở mức $40 - 50\text{ mmHg}$ thì quá trình lọc gần như dừng lại. Chính vì vậy, thiểu niệu (tiểu $< 400\text{ mL}/24\text{ giờ}$) hoặc vô niệu (tiểu $< 100\text{ mL}/24\text{ giờ}$) là một trong những dấu hiệu cổ điển cần theo dõi ở bệnh nhân có shock tim hoặc shock mất máu. Một số hormon nội tiết và hệ thần kinh giao cảm cũng có thể làm thay đổi đường kính của các tiểu động mạch vào và ra tại cầu thận. Giãn tiểu động mạch vào làm tăng RBF, $P_{GC}$ và GFR; trong khi co tiểu động mạch ra tạo ra hiệu quả ngược lại. Sự co giãn ở tiểu động mạch ra tạo nên những thay đổi phức tạp hơn. Giãn tiểu động mạch ra làm tăng RBF nhưng lại gây giảm $P_{GC}$ và GFR. Ngược lại, co tiểu động ra làm giảm RBF nhưng tăng GFR do tăng $P_{GC}$; tuy nhiên, khi co quá mạnh lại gây giảm GFR do giảm đáng kể RBF.
 
-### 1.3.3. Áp suất keo huyết tương và áp suất thủy tĩnh khoang Bowman
+### Áp suất keo huyết tương và áp suất thủy tĩnh khoang Bowman
 
 Áp suất thủy tĩnh khoang Bowman $P_{BS}$ phụ thuộc vào lượng dịch được lọc qua cầu thận và mức tái hấp thu tại ống thận. Khi có tắc nghẽn xảy ra trên đường dẫn niệu (do sỏi hoặc u chèn ép niệu quản, phì đại tiền liệt tuyến), thì áp suất ngay phía trên vị trí tắc sẽ tăng cao, dẫn đến phản xạ niệu quản – thận gây co tiểu động mạch vào và làm giảm GFR. Trong trường hợp này, nếu sự tái hấp thu nước tại ống thận bị ức chế, chẳng hạn như sử dụng thuốc lợi tiểu kèm theo, thì áp suất trong các ống thận sẽ càng tăng, kết quả là giảm GFR đáng kể.
 
@@ -5492,7 +5492,7 @@ Như đề cập bên trên, sự thay đổi lưu lượng máu qua thận RBF 
 
 GFR sẽ giảm theo tương ứng với RPF, và phân suất lọc FF (filtration fraction), tỉ số giữa GFR và RPF, vẫn không đổi so với khi không hiện tượng co các tiểu động mạch vào. Trong điều kiện bình thường, phân suất lọc dao động khoảng 20% (GFR/RPF = 0,2).
 
-## 1.3.4. Đặc điểm huyết động học cầu thận
+## Đặc điểm huyết động học cầu thận
 
 Điểm đặc trưng của huyết động học tại cầu thận là áp suất thủy tĩnh mao mạch luôn được duy trì ở mức cao, tạo điều kiện thuận lợi cho quá trình siêu lọc. Có hai lý do dẫn đến đặc điểm trên. Thứ nhất, áp suất thủy tĩnh mao mạch trong cầu thận PGC (55 mmHg) có giá trị cao hơn so với các nơi khác trong cơ thể (ví dụ như ở cơ xương là 25 mmHg), do động mạch thận xuất phát trực tiếp từ động mạch chủ bụng. Thứ hai, áp suất này giảm rất ít dọc theo chiều dài của mao mạch cầu thận (chỉ 1-2 mmHg), bởi vì kháng lực mạch luôn được giữ ở mức thấp. Điều này là kết quả từ cấu tạo gồm nhiều quai mao mạch song song trong cầu thận.
 
@@ -5530,15 +5530,15 @@ Hai cơ chế hoạt động chính trong thận nhân tạo là cơ chế khu�
 
 **Hình 17.8.** Hình ảnh minh họa thẩm phân phúc mạc
 
-## 1.4. Điều hòa lưu lượng máu thận và độ lọc cầu thận
+## Điều hòa lưu lượng máu thận và độ lọc cầu thận
 
 Lưu lượng máu qua thận RBF (renal blood flow) được duy trì ở mức cao hơn hẳn các cơ quan khác, khoảng $1,2\text{ L/phút}$, chiếm gần $1/4$ cung lượng tim. Lưu lượng máu giảm dần khi đi từ vỏ thận vào tủy thận. Lưu lượng máu cao nhất tại vùng vỏ, trung bình khoảng $4 - 5\text{ mL/phút/gram}$ mô, nhằm duy trì độ lọc cầu thận GFR hiệu quả. Ngược lại, lưu lượng máu thấp trong vùng tủy giúp duy trì môi trường ưu trương tại đây, với RBF tại tủy ngoài là khoảng $0,7 - 1\text{ mL/phút/gram}$ mô, và vùng tủy trong chỉ là khoảng $0,2 - 0,25\text{ mL/phút/gram}$ mô. Có nhiều yếu tố ảnh hưởng lên lưu lượng máu thận, gồm cả yếu tố nội tại (sự tự điều hòa) và yếu tố bên ngoài (thần kinh, nội tiết). Sự điều hòa lưu lượng máu qua thận chúng chính là điều hòa độ lọc cầu thận, duy trì GFR ổn định $125\text{ mL/phút/1,73 m}^2$ đa ở người bình thường. Nếu GFR giảm bất thường, các sản phẩm chuyển hóa sẽ ứ đọng lại trong cơ thể. Nếu GFR tăng bất thường, ống thận không kịp tái hấp thu, cơ thể sẽ mất nhiều chất còn cần thiết.
 
-## 1.4.1. Điều hòa tại chỗ lưu lượng máu thận
+## Điều hòa tại chỗ lưu lượng máu thận
 
 Lưu lượng máu qua thận luôn được giữ ở mức tương đối ổn định trước sự dao động khá rộng của huyết áp động mạch ($80 - 180\text{ mmHg}$) chính là nhờ sự tự điều hòa (autoregulation). Đây là đặc tính nội tại của thận, giúp tự điều hòa độ lọc cầu thận GFR. Khi huyết áp tăng hoặc giảm, thì các tiểu động mạch vào tại cầu thận sẽ co hoặc giãn tương ứng, do đó duy trì hằng định lưu lượng máu cầu thận và áp suất thủy tĩnh mao mạch. Bên ngoài phạm vi tự điều hòa, RBF và GFR thay đổi đáng kể theo huyết áp động mạch. Có hai cơ chế tự điều hòa chính là cơ chế điều hòa ngược ống – cầu và cơ chế tự co cơ trơn tiểu động mạch vào.
 
-### 1.4.1.1. Cơ chế điều hòa ngược ống – cầu (tubuloglomerular feedback mechanism)
+### Cơ chế điều hòa ngược ống – cầu (tubuloglomerular feedback mechanism)
 
 Trong cơ chế này, sự tăng GFR tạm thời do huyết áp cao làm tăng lượng NaCl đến vết đặc. Điều này dẫn đến tăng tái hấp thu NaCl và sử dụng ATP (adenosine triphosphate) bởi vết đặc. Phân tử ATP chuyển thành ADP (adenosine diphosphate), AMP (adenosine monophosphate), và adenosine trong mô kẽ cận cầu thận. Adenosine kết hợp với thụ thể tại tiểu động mạch vào gây: (1) co cơ trơn tiểu động mạch vào và (2) giảm tiết renin từ các tế bào cận cầu thận, dẫn đến giãn tiểu động ra và các mạch máu khác trong cơ thể, làm giảm RBF và huyết áp, đưa GFR về lại mức bình thường. Lưu ý rằng sự nhạy cảm của cơ chế điều hòa ngược ống – cầu có thể thay đổi theo hoạt động renin tại chỗ, nhưng tác nhân gây co tiểu động mạch vào ở đây là adenosine, không phải angiotensin II. Ngược lại, sự co tiểu động ra giống các mạch máu khác trong cơ thể, chịu tác động của hệ renin – angiotensin.
 
@@ -5567,23 +5567,23 @@ Mục đích của cơ chế điều hòa ngược cầu ống là nhằm kiểm
 
 Trong cơ chế này, sự tăng áp suất thủy tĩnh trong dòng máu gây căng thành mạch, do đó làm mở kênh ion nhạy cảm sự kéo căng (stretch-activated cation channel), còn có tên là protein Degenerin trong tế bào cơ trơn (Hình 17.11). Sự khử cực màng sau đó đưa đến mở kênh $Ca^{2+}$ nhạy cảm điện thế VGCC (voltage-dependent $Ca^{2+}$ channel), kết quả là tăng nồng độ $Ca^{2+}$ nội bào, gây co cơ trơn tiểu động mạch vào, làm giảm RBF và GFR về lại bình thường. Sự giảm áp suất thủy tĩnh trong dòng máu đưa đến kết quả ngược lại.
 
-### 1.4.2. Điều hòa lưu lượng máu qua thận bởi thần kinh và nội tiết
+### Điều hòa lưu lượng máu qua thận bởi thần kinh và nội tiết
 
 Sự kích thích hệ giao cảm gây co mạch thận, làm giảm RBF và GFR. Thần kinh giao cảm bị kích thích trong tình trạng căng thẳng (stress) như: lạnh, sợ hãi, xuất huyết, đau, tập luyện mạnh,... Sự co mạch do giao cảm được xem như cơ thể khẩn cấp làm tăng kháng lực mạch ngoại biên, tăng huyết áp và cải thiện tưới máu các cơ quan quan trọng (như não, cơ, tim).
 
 Nhiều chất trong dịch cơ thể tham gia gây co mạch thận như: adenosine, angiotensin II, endothelin, epinephrine, norepinephrine, thromboxane A2, vasopressin. Trong khi nhiều chất khác lại gây giãn mạch thận, bao gồm: ANP (atrial natriuretic peptid), dopamin, histamin, kinin, NO, prostaglandin E2 và I2. Sự tăng hoạt giao cảm hoặc nồng độ angiotensin II trong huyết tương kích thích sản sinh các prostaglandin giúp giãn mạch tại chỗ, ổn định RBF, và ngăn ngừa tổn thương thận. Một số thuốc kháng viêm NSAIDs ức chế tổng hợp các phân tử prostaglandin này, dẫn đến co mạch tại chỗ, gây ứ muối nước lại trong dịch ngoại bào.
 
-## 2. QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI ỐNG LƯỢN GẦN
+## QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI ỐNG LƯỢN GẦN
 
 Dịch lọc cầu thận được chuyển qua hệ thống ống thận của nephron gồm ống lợn gần, quai Henle, ống lợn xa và ống góp, rồi đổ vào bể thận. Tại đây, nhờ hệ thống mao mạch quanh ống: (1) có những chất được tái hấp thu hoàn toàn như glucose, protein, acid amin, lipid, vitamin; (2) có những chất được tái hấp thu một phần điện giải quan trọng và ure; (3) có những chất được bài tiết hoàn toàn như các sản phẩm chuyển hóa; (4) có những chất được bài tiết một phần như các chất điện giải dư thừa.
 
-### 2.1. Tế bào biểu mô ống lợn gần
+### Tế bào biểu mô ống lợn gần
 
 Tế bào biểu mô của ống lợn gần có khá nhiều ti thể, thích hợp cho quá trình vận chuyển tích cực nhiều chất khác nhau. Tại bờ bàn chải (brush border) của tế bào có các vi nhung mao (microvilli), làm tăng diện tiếp xúc lên khoảng 20 lần, thuận lợi cho quá trình trao đổi chất với dịch ống. Quá trình tái hấp thu diễn ra chủ yếu tại ống lợn gần (khoảng $65\%$ lượng dịch lọc qua cầu thận). Các chất dinh dưỡng còn cần thiết như glucose, protein, acid amin, acetoacetat, các vitamin được tái hấp thu gần như hoàn toàn. Một số chất khác được tái hấp thu một phần như: các ion $Na^+, K^+, Cl^-, HCO_3^-$, nước, ure,...
 
 Giữa mức lọc ở cầu thận và mức tái hấp thu ở ống lợn gần có sự thăng bằng, với mức tái hấp thu luôn duy trì khoảng $65\%$ mức lọc. Ví dụ nếu mức lọc là $100$ mL/phút thì mức tái hấp thu là $65$ mL/phút, nếu mức lọc tăng lên $200$ mL/phút thì mức tái hấp thu là $130$ mL/phút. Sự thăng bằng này quan trọng trong phòng ngừa sự quá tải ở các đoạn sau của ống thận.
 
-### 2.2. Tái hấp thu ion $Na^+$ và $K^+$
+### Tái hấp thu ion $Na^+$ và $K^+$
 
 Đầu tiên, trên bờ bàn chải của tế bào biểu mô ống lợn gần, ion $Na^+$ được tái hấp thu theo hai cơ chế: (1) khuếch tán thụ động (passive diffusion) theo bậc thang nồng độ hoặc (2) đồng vận chuyển tích cực thứ phát (secondary active transport). Tại đây có các kênh đồng vận chuyển $Na^+$ với glucose hoặc acid amin, phosphate, $Ca^{++}$, $Mg^{++}$,... Sau khi gắn đủ cả ion $Na^+$ và một chất đồng vận chuyển khác (như glucose), kênh sẽ đưa cả hai chất tan từ lòng ống vào tế bào theo thế năng $Na^+$ mà không cần năng lượng do ATP cung cấp trực tiếp.
 
@@ -5615,7 +5615,7 @@ Như vậy, tại bờ bàn chải ở lòng ống luôn có hai yếu tố làm
 
 **Hình 17.12.** Hoạt động các kênh SGLT. Sự tái hấp thu $\text{Na}^+$ gồm hai bước: (1) tại bờ lòng ống qua hai cơ chế khuếch tán thụ động và đồng vận chuyển tích cực thứ phát, (2) tại bờ màng đáy qua cơ chế vận chuyển tích cực nguyên phát bằng bơm $\text{Na}^+\text{-K}^+\text{-ATPase}$
 
-## 2.3. Tái hấp thu glucose
+## Tái hấp thu glucose
 
 Ở người bình thường, glucose huyết tương được lọc tự do qua màng lọc cầu thận. Mức lọc của glucose phụ thuộc vào nồng độ glucose trong máu, ví dụ với glucose huyết là $100 \text{ mg/dL}$, độ lọc cầu thận là $125 \text{ mL/phút}$, thì mức lọc của glucose trong một phút là ($100 \text{ mg glucose} \times 125 \text{ mL/phút})/100 \text{ mL huyết tương} = 125 \text{ mg/phút}$. Sau đó, glucose được tái hấp thu tại ống lượn gần. Bình thường, mức tái hấp thu tương ứng với mức lọc, nghĩa là lượng glucose lọc qua cầu thận sẽ được tái hấp thu hoàn toàn tại ống thận.
 
@@ -5679,7 +5679,7 @@ Khi các chất hòa tan được tái hấp thu, áp suất thẩm thấu trong
 
 Tại ống lượn gần, nước được thẩm thấu song hành cùng với các chất tan, do đó dịch sau khi qua ống vẫn tiếp tục duy trì tính đẳng trương như huyết tương và dịch lọc. Lượng nước được tái hấp thu tại đây chiếm khoảng $65\%$ tổng lượng dịch lọc (vào khoảng $117\text{ l/24 giờ}$).
 
-## 2.7. Bài tiết ion $\text{H}^+$ và $\text{NH}_3$
+## Bài tiết ion $\text{H}^+$ và $\text{NH}_3$
 
 Các ion $\text{H}^+$ trong tế bào biểu mô sẽ được vận chuyển ra lòng ống bằng cơ chế vận chuyển tích cực thứ phát ngược chiều nhờ kênh trao đổi $\text{Na}^+\text{-H}^+$ ở bờ bàn chải. Kênh này có đầu trong gắn với ion $\text{H}^+$, còn đầu ngoài gắn với ion $\text{Na}^+$. Khi gắn đủ cả hai ion, kênh sẽ xoay ngược lại đưa $\text{Na}^+$ từ lòng ống vào tế bào và $\text{H}^+$ từ tế bào ra lòng ống (Hình 17.15). Tại ống lượn gần, sự bài tiết $\text{H}^+$ gắn liền với cơ chế tái hấp thu ion $\text{HCO}_3^-$, giúp duy trì pH huyết tương ổn định từ 7,35 – 7,45; dù hoạt động chuyển hóa của cơ thể liên tục thải các acid không bay hơi vào máu.
 
@@ -5689,15 +5689,15 @@ Do hòa tan dễ dàng trong lớp lipid kép tại bờ bàn chải, $\text{NH}
 
 **Hình 17.15.** Sự bài tiết ion $\text{H}^+$ và tái hấp thu $\text{HCO}_3^-$ tại ống lượn gần
 
-# 3. QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI QUAI HENLE
+# QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI QUAI HENLE
 
-## 3.1. Tế bào biểu mô quai Henle
+## Tế bào biểu mô quai Henle
 
 Tiếp theo ống lượn gần là quai Henle, với cấu trúc hai cành là cành mỏng và cành dày. Cành mỏng là toàn bộ nhánh xuống và đoạn đầu nhánh lên, có tính thấm mạnh với nước và chất tan, tại đây diễn ra sự vận chuyển các chất theo cơ chế khuếch tán thụ động. Cành dày là phần còn lại của nhánh lên, không thấm nước. Tế bào biểu mô ở cành dày có khả năng vận chuyển tích cực ion $\text{Na}^+$ và $\text{Cl}^-$ từ lòng ống vào dịch kẽ, nhưng vùng ranh giới giữa hai tế bào liền kề trong đoạn này tồn tại nhiều kết nối chặt (tight junction), do đó nước và ure không thể di chuyển qua được.
 
 Quai Henle của những nephron cận tủy không có mạng lưới mao mạch quanh ống như các nephron vỏ, mà được thay thế bằng mạch thẳng (vasa recta) chọc sâu vào tủy thận. Các quai Henle cận tủy có một chức năng đặc biệt, giúp duy trì đặc tính ưu trương của vùng tủy thận, tạo điều kiện thuận lợi cho sự tái hấp thu nước tại đoạn cuối cùng là ống góp, đóng vai trò quan trọng trong sự cô đặc nước tiểu. Chức năng này được thực hiện thông qua hai cơ chế: tăng nồng độ ngược dòng trong quai Henle và trao đổi ngược dòng trong mạch vasa recta.
 
-## 3.2. Cơ chế tăng nồng độ ngược dòng trong quai Henle cận tủy
+## Cơ chế tăng nồng độ ngược dòng trong quai Henle cận tủy
 
 Dịch từ ống lượn gần đổ vào quai Henle là đẳng trương, có độ thẩm thấu khoảng $300\text{ mOsm/L}$. Trong khi đó, độ thẩm thấu của dịch kẽ tủy ngày càng tăng dần từ vùng tủy ngoài
 
@@ -5735,18 +5735,18 @@ Như vậy, hai cơ chế tăng nồng độ ngược dòng trong Henle và trao
 
 **Hình 17.18.** Sự “ngược dòng” giữa dịch ống trong quai Henle và dòng máu trong vasa recta
 
-## 4. QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI PHẦN XA CỦA NEPHRON
-### 4.1. Tế bào biểu mô tại phần xa của nephron
+## QUÁ TRÌNH VẬN CHUYỂN CÁC CHẤT TẠI PHẦN XA CỦA NEPHRON
+### Tế bào biểu mô tại phần xa của nephron
 
 Phần xa của nephron bao gồm các đoạn sau: ống lượn xa, ống góp vỏ và ống góp tủy. Sự vận chuyển các chất tại phần xa của nephron có nhiều điểm khác biệt so với ống lượn gần. Đoạn này chỉ tái hấp thu một lượng muối và nước ít ỏi, gồm khoảng $8\%\text{ Na}^+$ và $19\%$ nước trong dịch lọc qua cầu thận, so với mức $65\%$ tại ống lượn gần. Có các nối kết chặt giống giống cành dày quai Henle, do đó không thấm nước qua vùng ranh giới giữa các tế bào liền kề. Tại ống lượn gần, sự tái hấp thu các chất diễn ra theo hướng “đẳng trương”, nghĩa là sự vận chuyển $\text{Na}^+$ và nước “bắt cặp” song hành với nhau, dẫn đến nồng độ $\text{Na}^+$ và độ thẩm thấu của dịch ống tương tự như trong huyết tương. Trong khi đó, hoạt động tái hấp thu tại các tế bào biểu mô ở phần xa nephron có thể tạo nên một gradient nồng độ rất lớn đối với muối và nước. Chẳng hạn, nồng độ $\text{Na}^+$ trong nước tiểu có thể dao động trong một khoảng khá rộng từ $40 - 220\text{ mEq/L}$, so với sự hằng định ở mức $135 - 145\text{ mEq/L}$ trong huyết tương. Tương tự, tỷ trọng hoặc độ thẩm thấu của nước tiểu cũng rất dao động so với sự hằng định trong huyết tương ($280 - 300\text{ mOsmol/L}$), tùy thuộc vào trạng thái hiện tại của cơ thể. Chính vì vậy, mặc dù chỉ vận chuyển một lượng chất tan rất nhỏ so với ống lượn gần (thể hiện qua số lượng ít ỏi vi nhung mao trên bề mặt tế bào so với ống gần), nhưng hoạt động tái hấp thu và bài tiết tại ống lượn xa đòi hỏi một nhu cầu năng lượng rất lớn (thể hiện qua số lượng ty thể phong phú bên trong tế bào so với ống gần).
 
 Về mặt chức năng, ống lượn xa được chia thành hai phần: đoạn đầu và đoạn sau. Đoạn đầu ống lượn xa là đoạn pha loãng, cấu trúc và hoạt động giống cành dày quai Henle, có khả năng tái hấp thu NaCl, nhưng không thấm nước và ure (vì không có kênh aquaporin), do đó tiếp tục làm dịch ống có tính nhược trương. Đoạn sau của ống lượn xa và ống góp có đặc điểm giống nhau, sự vận chuyển các chất chịu sự điều phối của các hormon, trong đó hormon aldosterone từ tuyến vỏ thượng thận làm tăng tái hấp thu $\text{Na}^+$, bài tiết $\text{K}^+$ và $\text{H}^+$; còn hormon AVP (hay ADH) từ tuyến yên sau làm tăng tái hấp thu nước qua kênh aquaporin.
 
-## 4.2. Tái hấp thu ion $\text{Na}^+$
+## Tái hấp thu ion $\text{Na}^+$
 
 Ion $\text{Na}^+$ xuống ống xa chỉ còn khoảng 8%, vì 65% đã được tái hấp thu ở ống lượn gần và 27% đã được tái hấp thu ở cành dày quai Henle.
 
-## 4.2. Tái hấp thu ion $\text{Na}^+$
+## Tái hấp thu ion $\text{Na}^+$
 
 Ion $\text{Na}^+$ xuống ống xa chỉ còn khoảng 8%, vì 65% đã được tái hấp thu ở ống lượn gần và 27% được tái hấp thu ở cành dày cành lên của quai Henle. Ở nửa đầu của ống lượn xa (đoạn pha loãng), ion $\text{Na}^+$ và $\text{Cl}^-$ được đưa từ dịch ống vào tế bào biểu mô qua cơ chế vận chuyển tích cực thứ phát nhờ bơm đồng vận chuyển $\text{Na}^+-\text{Cl}^-$ ở bờ lòng ống. Sau đó, ion $\text{Na}^+$ được vận chuyển tích cực nguyên phát tại bờ màng đáy nhờ bơm $\text{Na}^+-\text{K}^+$-ATPase để tái hấp thu về dịch kẽ. Bơm $\text{Na}^+-\text{Cl}^-$ ở bờ lòng ống bị ức chế bởi nhóm thuốc lợi tiểu thiazide ($\text{Na}^+-\text{Cl}^-$ symporter inhibitor), được ứng dụng trong điều trị tăng huyết áp trên lâm sàng (**Hình 17.19**).
 
@@ -5762,7 +5762,7 @@ Tại đoạn đầu ống lượn xa (đoạn pha loãng), ion $\text{Na}^+$ v�
 
 Tại đoạn sau ống lượn xa và ống góp vỏ, sự tái hấp thu ion $\text{Na}^+$ gắn liền với hoạt động bài tiết ion $\text{K}^+$, phụ thuộc hoàn toàn vào tác dụng kích thích của hormon aldosterone.
 
-## 4.3. Bài tiết ion $\text{K}^+$
+## Bài tiết ion $\text{K}^+$
 
 Nồng độ $\text{K}^+$ huyết tương phải luôn được duy trì ở mức ổn định ($3,5 - 4,5\text{ mEq/L}$), nếu ứ đọng lại ở mức cao trong cơ thể sẽ gây loạn nhịp tim, ngừng tim hay rung tim, đưa đến tử vong. Lượng $\text{K}^+$ qua dịch lọc cầu thận hàng ngày vào khoảng $800\text{ mEq}$, phần lớn được tái hấp thu tại ống lượn gần và quai Henle. Đoạn sau của ống lượn xa và ống góp vỏ chính là vị trí quan trọng để bài tiết ion $\text{K}^+$ dư thừa ra nước tiểu, duy trì sự hằng định các chất điện giải, tạo môi trường tối ưu cho các hoạt động điện sinh lý nhất là ở cơ tim. Khi nồng độ $\text{K}^+$ trong dịch ngoại bào rất thấp, ion $\text{K}^+$ cũng có thể được tái hấp thu ở ống lượn xa và ống góp vỏ mặc dù với số lượng rất ít ỏi.
 
@@ -5772,13 +5772,13 @@ Cả sự tái hấp thu $\text{Na}^+$ và sự bài tiết $\text{K}^+$ tại �
 
 Ngược lại, khi có sự hiện diện của hormon ANP (atrial natriuretic peptid), đoạn sau ống lượn xa và ống góp vỏ sẽ thực hiện chức năng ức chế cả sự tái hấp thu $\text{Na}^+$ và bài tiết $\text{K}^+$ ra nước tiểu. Như vậy, hoạt động cân bằng nhàng giữa aldosterone và ANP sẽ giúp duy trì ổn định thể tích dịch tuần hoàn ($\text{Na}^+$ và nước), huyết áp hệ thống, và nồng độ $\text{K}^+$ máu.
 
-## 4.4. Bài tiết ion $\text{H}^+$ và $\text{NH}_3$
+## Bài tiết ion $\text{H}^+$ và $\text{NH}_3$
 
 Đoạn sau của ống lượn xa và ống góp vỏ có chứa một loại tế bào biểu mô đặc biệt gọi là tế bào kẽ alpha (alpha intercalated cell), nằm xen kẽ với các tế bào biểu mô bình thường, có khả năng bài tiết ion $\text{H}^+$ bằng cơ chế vận chuyển tích cực nguyên phát qua bơm $\text{H}^+$-ATPase ở bờ lòng ống. Tế bào này có thể bài tiết ion $\text{H}^+$ chống lại bậc thang nồng độ gấp $1.000$ lần, trong khi sự bài tiết tích cực thứ phát ion $\text{H}^+$ tại ống lượn gần chỉ chống lại bậc thang nồng độ cao gấp vài ba lần. Vì vậy, đây chính là đoạn quan trọng trong hoạt động thải acid ra nước tiểu. Sự biểu hiện các bơm $\text{H}^+$-ATPase tại tế bào kẽ alpha cũng phụ thuộc vào hoạt động kích thích từ hormon aldosterone của tuyến vỏ thượng thận.
 
 Ngoài ra, ống lượn xa và ống góp cũng bài tiết $\text{NH}_3$ theo cơ chế khuếch tán thụ động do chất này tan trong màng phospholipid kép của tế bào.
 
-## 4.5. Tái hấp thu nước tại phần xa của nephron – Sự cô đặc nước tiểu
+## Tái hấp thu nước tại phần xa của nephron – Sự cô đặc nước tiểu
 
 Tại đoạn đầu của ống lượn xa (đoạn pha loãng), sự tái hấp thu nước diễn ra rất hạn chế và không chịu tác động của hormon ADH.
 
@@ -5884,7 +5884,7 @@ TS.BS. Lê Quốc Tuấn
 3. Vận dụng được các phương pháp đánh giá độ lọc cầu thận (GFR) trên lâm sàng.
 4. Vận dụng được các phương pháp thăm dò chức năng tái hấp thu và bài tiết của ống thận.
 
-## 1. HỆ SỐ THANH THẢI – THƯỚC ĐO KHẢ NĂNG BÀI XUẤT CỦA THẬN
+## HỆ SỐ THANH THẢI – THƯỚC ĐO KHẢ NĂNG BÀI XUẤT CỦA THẬN
 
 Khi một chất được bài xuất ra nước tiểu, cũng đồng nghĩa rằng có một lượng tương đương của chất đó trong huyết thanh được loại bỏ. **Hệ số thanh thải** (*renal clearance*) của một chất được định nghĩa là thể tích huyết tương mà thận lọc sạch hoàn toàn chất đó trong một đơn vị thời gian, đơn vị là ml/phút. Công thức tính hệ số thanh thải của chất X:
 $$C_x = U_x \times V / P_x$$
@@ -5935,7 +5935,7 @@ Giá trị bình thường của hệ số thanh thải inulin hay GFR (đã hi�
 
 Nếu chúng ta chọn giá trị GFR ở người bình thường là khoảng $125\text{ mL/phút}$, thì thể tích huyết tương được lọc qua cầu thận hàng ngày là $180\text{ L}$ ($125\text{ mL/phút} \times 1.440\text{ phút/ngày}$). Thể tích huyết tương ở người nam trẻ cân nặng $70\text{ kg}$ chỉ khoảng $3\text{ L}$, như vậy có nghĩa rằng cả hai thận phải lọc toàn bộ huyết tương 60 lần mỗi ngày. Dịch lọc cầu thận chứa nhiều chất còn cần thiết cho cơ thể (như muối, nước, các chất dinh dưỡng, vitamin,...), hầu hết được tái hấp thu bởi hệ thống ống thận.
 
-## 2.2. Độ lọc cầu thận ước đoán eGFR và hệ số thanh thải của creatinine
+## Độ lọc cầu thận ước đoán eGFR và hệ số thanh thải của creatinine
 
 Hệ số thanh thải inulin cho phép ước đoán chính xác GFR, nhưng quy trình quá phức tạp để có thể áp dụng trên thực tế. Inulin là chất ngoại sinh, phải được truyền tĩnh mạch vào cơ thể và bàng quang phải được đặt thông tiểu do thời gian thu thập nước tiểu ngắn. Do đó, một chất có nguồn gốc nội sinh với nồng độ ổn định trong huyết tương, đảm bảo điều kiện chỉ được lọc qua cầu thận, không được tái hấp thu hay bài tiết thêm tại ống thận sẽ đơn giản hơn cho việc đánh giá GFR. Tuy nhiên, người ta chưa tìm thấy được chất nào lý tưởng như vậy, chỉ có creatinine là gần đạt được các tiêu chuẩn trên.
 
@@ -5945,9 +5945,9 @@ $$\text{GFR } (\text{mL/ph}) = \text{C}_{\text{Creatinine}} = \text{U}_{\text{Cr
 
 Hệ số thanh thải creatinine sau đó cần được hiệu chỉnh theo diện tích da như trong trường hợp của inulin để có kết quả eGFR (estimated GFR) chính xác. Có hai sai số khác nhau khi sử dụng creatinine để ước đoán GFR. Thứ nhất, creatinine không chỉ được lọc qua cầu thận, mà còn được bài tiết thêm bởi ống thận. Vì vậy, lượng creatinine bài xuất ra nước tiểu sẽ lớn hơn lượng lọc tại cầu thận, gây tăng khoảng 20% tử số trong công thức tính hệ số thanh lọc. Thứ hai, kỹ thuật Jaffé có thể đưa đến sai lầm khi định lượng cả một số chất sinh màu khác trong huyết tương không phải là creatinine (như glucose, vitamin C, acid uric) gây tăng 20% mẫu số trong công thức tính hệ số thanh lọc. Như vậy, cả tử số và mẫu số đều tăng 20%, nên hai sai số này triệt tiêu nhau và hệ số thanh thải creatinine chính là một cách ước đoán thích hợp để tính GFR. Tuy nhiên, khi GFR giảm xuống chỉ còn khoảng 20 mL/phút do bệnh thận mạn, ước đoán GFR từ hệ số thanh thải creatinine nội sinh có thể gây tăng giả tạo đến 50% so với trị số thực. Điều này dễ hiểu, bởi vì khi nồng độ creatinine huyết tương tăng cao, thì sự bài tiết creatinine bởi ống thận cũng tăng theo. Ngoài ra, thuốc ức chế bài tiết creatinine bởi ống thận, hoặc tăng nồng độ chất sinh màu trong huyết tương cũng gây tăng giả GFR.
 
-## 2.3. Ước đoán eGFR từ nồng độ creatinine huyết tương
+## Ước đoán eGFR từ nồng độ creatinine huyết tương
 
-### 2.3.1. Khả năng ước đoán eGFR từ nồng độ creatinine huyết tương
+### Khả năng ước đoán eGFR từ nồng độ creatinine huyết tương
 
 Thận lọc liên tục creatinine từ máu ra nước tiểu, do đó, GFR và nồng độ creatinine huyết tương có mối tương quan nghịch với nhau theo kiểu “hyperbole” trên đồ thị (**Hình 18.2**). Khi GFR giảm đi một nửa, từ giá trị bình thường là 180 L/ngày xuống còn 90 L/ngày, gây tăng gấp đôi nồng độ creatinine huyết tương từ 1 mg/dL lên 2 mg/dL. Tương tự, sự giảm GFR từ 90 L/ngày xuống còn 45 L/ngày gây tăng creatinine huyết tương từ 2 mg/dL lên 4 mg/dL. Sơ đồ cho thấy tại mức giá trị GFR thấp, sự thay đổi nhẹ của GFR sẽ đưa đến sự biến động lớn trong nồng độ creatinine huyết tương. Trong khi đó, tại mức giá trị GFR cao, sự dao động lớn của GFR cũng chỉ tương ứng với sự biến động nhẹ trong nồng độ creatinine huyết tương.
 
@@ -5969,7 +5969,7 @@ Mối tương quan giữa creatinine huyết tương và GFR là một minh họ
 
 Có hai phương pháp chính được sử dụng để định lượng creatinine huyết tương: phương pháp enzyme và phương pháp Jaffé (alkaline picrate). Phương pháp enzyme không chịu ảnh hưởng bởi tổng nồng độ protein trong cơ thể. Ngược lại, phương pháp Jaffé được sử dụng phổ biến trên toàn thế giới, nhưng lại bị ảnh hưởng mạnh bởi nồng độ protein trong máu. Điều này quan trọng ở trẻ nhỏ (nhất là < 2 tuổi) vì nồng độ protein ở nhóm đối tượng này thường thấp, dẫn đến không thể áp dụng các công thức ước đoán GFR như Cockcroft Gault hay hay CKD-EPI, mà cần có công thức hiệu chỉnh riêng.
 
-### 2.3.2. Công thức ước đoán eGFR từ creatinine cho người trưởng thành ($\ge 18$ tuổi)
+### Công thức ước đoán eGFR từ creatinine cho người trưởng thành ($\ge 18$ tuổi)
 
 Một số công thức thực nghiệm đã được phát triển nhằm giúp các nhà lâm sàng có thể ước đoán GFR chỉ với nồng độ creatinine huyết tương. Điều này giúp đơn giản hóa việc đo lường GFR trên thực tế, không cần phải đo creatinine nước tiểu 24 giờ theo công thức hệ số thanh thải. Hiện nay, có hai nhóm công thức được KDIGO khuyến cáo áp dụng rộng rãi trên thế giới là: (1) Cockcroft Gault và (2) CKD-EPI. Các yếu tố hiệu chỉnh được đưa vào công thức tính bao gồm: tuổi, giới tính, chủng tộc và cân nặng.
 
@@ -6007,7 +6007,7 @@ Bảng 18.1. Công thức CKD-EPI creatinine $2009$
 
 Sự phân chia giai đoạn bệnh thận mạn luôn dựa trên eGFR, giá trị $< 60\text{ mL/ph/1,73 m}^2$ được xem là cột mốc để chẩn đoán tình trạng suy thận mạn tính.
 
-## 2.3.3. Công thức ước đoán eGFR từ creatinine cho trẻ em
+## Công thức ước đoán eGFR từ creatinine cho trẻ em
 
 Đối với trẻ em, có ba vấn đề chính ảnh hưởng đến việc ước tính eGFR: (1) khối lượng cơ thay đổi theo tuổi; (2) nồng độ creatinine huyết thanh thấp làm sai số của phương pháp đo trở nên lớn hơn ở người lớn và (3) lượng protein huyết thanh thấp làm thay đổi mức độ ảnh hưởng của các phản ứng protein không đặc hiệu lên phương pháp đo màu Jaffé. Công thức tốt nhất để ước đoán eGFR hiện nay ở trẻ em là phương trình *Bedside Schwartz* với phương pháp đo creatinine được chuẩn hóa theo IDMS (isotope dilution mass spectroscopy):
 
@@ -6015,7 +6015,7 @@ $$\text{eGFR} = (0,41 \times \text{chiều cao})/\text{P}_{\text{creatinine}}$$
 
 Chiều cao tính bằng cm, $\text{P}_{\text{creatinine}}$ tính bằng mg/dL, $\text{eGFR}$ là $\text{mL/ph/1,73 m}^2\text{ da}$. Trong trường hợp này, ước đoán GFR từ cystatin C huyết tương có thể là một chọn lựa thích hợp.
 
-## 2.4. Ước đoán eGFR từ nồng độ cystatin C huyết tương
+## Ước đoán eGFR từ nồng độ cystatin C huyết tương
 
 Năm 1961, cystatin được Butler và Clausen mô tả trong dịch não tủy người bình thường và trong nước tiểu của bệnh nhân tiểu đạm do ống thận. Năm 1982, Grubb và Löfberg ghi nhận chất này tăng lên ở giai đoạn đầu của suy thận. Sau đó, lần đầu tiên vào năm 1985, Grubb và cộng sự đã đề nghị cystatin C là chất dùng để đánh giá độ lọc cầu thận. Một loạt các nghiên cứu về cystatin C được tiến hành trong hơn hai thập kỷ tiếp theo, đến tháng 7/2012 tạp chí *New England Journal of Medicine* đã công bố tính chính xác của cystatin C trong phản ánh độ lọc cầu thận.
 
@@ -6054,7 +6054,7 @@ Bài 18. Các phương pháp thăm dò chức năng thận 229
 *Nhân với 1,08 nếu là người da đen*
 *(Với $\text{Pcr}$ và $\text{PcysC}$ là nồng độ creatinine và cystatin C huyết tương, đơn vị $\text{mg/dL}$)*
 
-## 2.5. Phương pháp đo độ lọc cầu thận bằng dược chất phóng xạ
+## Phương pháp đo độ lọc cầu thận bằng dược chất phóng xạ
 
 Đây là phương pháp đưa dược chất phóng xạ (DCPX) vào cơ thể người để xạ hình các cơ quan. Các DCPX phải được lựa chọn sao cho khi vào cơ thể nó chỉ tập trung vào cơ quan cần ghi hình, ít hoặc không tập trung ở các cơ quan khác và phải được lưu giữ ở đó một thời gian đủ dài. Sự phân bố không gian của DCPX sẽ được ghi hình ảnh thông qua các thiết bị thu nhận (như máy Gamma camera, SPECT, SPECT/CT, PET, PET/CT), cho hình ảnh thu được có tính đặc hiệu của cơ quan cần nghiên cứu.
 
@@ -6096,8 +6096,8 @@ Cần lưu ý độ lọc cầu thận chỉ phản ánh chức năng thận ổ
 
 Theo các thống kê trên thế giới, hai nguyên nhân hàng đầu đưa đến suy thận mạn hiện nay chính là đái tháo đường (40%) và tăng huyết áp (30%). Tại Việt Nam, nguyên nhân được ghi nhận nhiều nhất là tăng huyết áp (thường gặp hơn đái tháo đường); ngoài ra, các nguyên nhân khác như: sỏi thận, nhiễm trùng tiểu cũng đóng góp một phần đáng kể.
 
-# 3. THĂM DÒ CHỨC NĂNG TÁI HẤP THU VÀ BÀI TIẾT TẠI ỐNG THẬN
-## 3.1. Lưu lượng huyết tương qua thận RPF
+# THĂM DÒ CHỨC NĂNG TÁI HẤP THU VÀ BÀI TIẾT TẠI ỐNG THẬN
+## Lưu lượng huyết tương qua thận RPF
 Lưu lượng huyết tương qua thận $RPF$ (*renal plasma flow*) gồm hai phần: một phần được lọc qua hệ mao mạch cầu thận là $GFR$ và phần lớn hơn theo tiểu động mạch ra xuống hệ mao mạch quanh ống. Do vậy, nếu một chất nào đó thỏa mãn các điều kiện sau: (1) được lọc tự do qua cầu thận, (2) được bài tiết hoàn toàn bởi ống thận và (3) không được tái hấp thu bởi ống thận; thì chất đó sẽ được bài xuất hoàn toàn khỏi dòng huyết tương qua thận và máu của tĩnh mạch thận sẽ không còn sự hiện diện của chất đó. Theo định nghĩa, hệ số thanh thải của một chất như vậy sẽ bằng đúng lưu lượng huyết tương qua thận RPF.
 
 Thực tế, không có chất nào lý tưởng như vậy, không phải vì bản thân nó, mà vì chính cấu trúc của thận. Chúng ta cần nhớ rằng chỉ có $85 - 90\%$ dòng máu thận là đi qua vỏ thận, nơi các ống thận có chức năng tiến hành việc bài tiết; còn $10 - 15\%$ dòng máu thận còn lại đi qua tủy thận, nơi chỉ có ống góp và một số quai Henle của các nephron cận tủy không có khả năng bài tiết. Trên thực nghiệm, RPF được ước tính từ hệ số thanh thải của một anion hữu cơ là **PAH** (*para-aminohippurate*) thông qua truyền tĩnh mạch. PAH được được bài xuất gần như hoàn toàn qua thận ($90\%$). Vì vậy, tại mức PAH huyết tương thấp, hệ số thanh thải PAH xấp xỉ bằng với lưu lượng huyết tương qua thận.
@@ -6117,27 +6117,27 @@ $$\text{RPF} = \text{C}_{\text{PAH}}/\text{E}_{\text{PAH}}$$
 
 Công thức này cho kết quả RPF chính xác, nhưng đòi hỏi cần phải lấy mẫu máu trong tĩnh mạch thận để đo nồng độ PAH, vì vậy không thể thực hiện thường quy trên thực tế.
 
-## 3.2. Lưu lượng huyết tương qua thận có hiệu quả ERPF
+## Lưu lượng huyết tương qua thận có hiệu quả ERPF
 Nếu chúng ta giả định rằng PAH được bài tiết $100\%$, có nghĩa là trong máu tĩnh mạch thận sẽ không còn PAH ($\text{RV}_{\text{PAH}} = 0$), khi đó $\text{E}_{\text{PAH}} = 1.00$ và RPF bằng đúng hệ số thanh thải PAH. Giá trị của RPF khi tính bằng công thức hệ số thanh thải PAH được gọi là **lưu lượng huyết tương qua thận có hiệu quả ERPF** (*effective renal plasma flow*):
 $$\text{ERPF} = \text{C}_{\text{PAH}} = \text{U}_{\text{PAH}} \times \text{V}/\text{P}_{\text{PAH}}$$
 
 Như vậy, việc ước đoán ERPF từ hệ số thanh thải PAH trở nên đơn giản hơn rất nhiều so với tính toán trực tiếp RPF, với $\text{ERPF} = 90\% \text{RPF}$.
 
-## 3.3. Lưu lượng máu qua thận RBF
+## Lưu lượng máu qua thận RBF
 
 Lưu lượng máu qua thận $RBF$ (*renal blood flow*) được xác định dựa trên lưu lượng huyết tương qua thận $RPF$ và dung tích hồng cầu $Hct$ (*hematocrit*) theo công thức sau:
 $$\text{RBF} = \text{RPF}/(1 - \text{Hct})$$
 
 Ví dụ, lưu lượng huyết tương qua thận là 650 mL/ph, Hct là 45% thì lưu lượng máu qua thận sẽ là 1.182 mL/ph.
 
-## 3.4. Phân suất lọc FF
+## Phân suất lọc FF
 
 Bình thường, khoảng 20% lượng huyết tương vào thận sẽ được lọc qua các cầu thận. Tỉ lệ % này được gọi là phân suất lọc FF (*filtration fraction*), được tính như sau:
 $$\text{FF} = \text{GFR}/\text{ERPF} = \text{C}_{\text{Inulin}}/\text{C}_{\text{PAH}}$$
 
 Sự co giãn tiểu động mạch ra có thể thay đổi phân suất lọc, ví dụ co tiểu động mạch ra làm tăng phân suất lọc. Trong khi đó, sự co giãn tiểu động mạch vào thường làm thay đổi lưu lượng máu qua thận RBF, nhưng không làm thay đổi phân suất lọc FF. Điều này là do khi tăng RBF, áp suất thủy tĩnh mao mạch cầu thận tăng lên, đẩy nhiều dịch qua màng lọc, dẫn đến áp suất keo huyết tương cũng tăng theo để cân bằng lại. Do đó, tỉ số GFR/ERPF gần như không đổi.
 
-## 3.5. Mức vận chuyển của ống thận – Lượng lọc và lượng bài xuất
+## Mức vận chuyển của ống thận – Lượng lọc và lượng bài xuất
 
 **Mức vận chuyển của ống thận**, ký hiệu $T$ (*tubular transport rate*), là mức tái hấp thu hay bài tiết đối với một chất bởi ống thận, có thể được tính toán bằng cách so sánh lượng lọc và lượng bài xuất của chất đó trong một đơn vị thời gian.
 
@@ -6155,7 +6155,7 @@ $$\text{T}_{\text{bài tiết}} = \text{ER} - \text{FL} = (\text{U}_{\text{X}} \
 
 Trong các công thức trên, chúng ta giả định rằng chất X được lọc tự do qua cầu thận. Tuy nhiên, trên thực tế, nhiều trường hợp X là chất gắn với protein huyết tương, không thể lọc tự do và cần được hiệu chỉnh lại lượng lọc FL cho phù hợp. Ví dụ, $\text{Ca}^{2+}$ tồn tại trong huyết tương ở hai dạng: 40% gắn với protein, 60% tự do. Khi đó chỉ có 60% $\text{Ca}^{2+}$ tự do là được lọc qua cầu thận và lượng lọc $\text{FL} = 0,6 \times \text{GFR} \times \text{P}_{\text{Ca}}$.
 
-## 3.6. Thăm dò mức tái hấp thu glucose tại ống thận
+## Thăm dò mức tái hấp thu glucose tại ống thận
 
 Các nghiên cứu về mức tái hấp thu glucose tại ống thận được thực hiện bằng cách truyền tĩnh mạch dung dịch glucose để làm tăng nồng độ glucose huyết. Inulin cũng được truyền đồng thời cho phép xác định GFR, từ đó tính được lượng lọc của glucose: $\text{FL} = \text{GFR} \times \text{P}_{\text{glucose}}$. Mức tái hấp thu glucose được đo lường dựa trên sự chênh lệch giữa $\text{FL}_{\text{glucose}}$ và $\text{ER}_{\text{glucose}}$. Ở mức glucose huyết bình thường (khoảng 100 mg/dL), tất cả glucose lọc qua cầu thận đều được tái hấp thu, không có glucose ra nước tiểu. Khi nồng độ glucose huyết vượt quá một giá trị nhất định (chẳng hạn như $180\text{ mg/dL}$) thì bắt đầu có sự hiện diện của glucose trong nước tiểu. Mức glucose huyết này được gọi là **ngưỡng thận của glucose** (glucose threshold). Sự xuất hiện glucose trong nước tiểu chứng tỏ lượng glucose lọc qua cầu thận đã vượt qua khả năng tái hấp thu của ống thận. Nếu glucose huyết tiếp tục tăng cao thì càng có nhiều glucose được bài xuất vào nước tiểu hơn nữa, đến một lúc nào đó ống thận sẽ đạt được mức tái hấp thu cực đại và hằng định, gọi là **mức vận chuyển tối đa của ống thận Tm** (tubular transport maximum) đối với glucose ($Tm_G$). Tại $Tm_G$, các kênh vận chuyển glucose (glucose carrier hay SGLT) đều ở trạng thái bão hòa.
 
@@ -6170,7 +6170,7 @@ Ngưỡng thận của glucose không cố định ở tất cả mọi cá th�
 
 Trong trường hợp đái tháo đường (diabetes mellitus) chưa kiểm soát, nồng độ glucose huyết tăng bất thường, khi vượt ngưỡng thận sẽ gây tiểu glucose (glucosuria). Glucose khi được bài xuất ra ngoài sẽ kéo theo nước, đưa đến sự lợi tiểu thẩm thấu. Vì vậy, tên bệnh “diabetes” có nguồn gốc từ triệu chứng tiểu nhiều, thứ phát gây nên uống nhiều.
 
-## 3.7. Thăm dò mức bài tiết PAH của hệ thống ống lượn gần
+## Thăm dò mức bài tiết PAH của hệ thống ống lượn gần
 
 PAH chỉ được bài tiết bởi các ống lượn gần. Ở mức PAH huyết tương thấp, mức bài tiết tại ống thận tăng tuyến tính với nồng độ PAH trong huyết tương. Ở mức PAH huyết tương cao, mức bài tiết đạt ổn định tại một giá trị cực đại, gọi là **mức vận chuyển tối đa của ống thận cho PAH** ($Tm_{PAH}$). Giá trị $Tm_{PAH}$ liên quan trực tiếp với số ống lượn gần có chức năng, cung cấp một chỉ số nhằm đánh giá khối mô ống lượn gần.
 
@@ -6254,24 +6254,24 @@ TS.BS. Lê Quốc Tuấn
 3. Vận dụng được hoạt động điều hòa thăng bằng kali huyết tương bởi thận.
 4. Vận dụng được hoạt động điều hòa thăng bằng kiềm toan máu bởi thận.
 
-## 1. CHỨC NĂNG NỘI TIẾT CỦA THẬN
+## CHỨC NĂNG NỘI TIẾT CỦA THẬN
 
 Bên cạnh chức năng tạo nước tiểu và bài xuất các sản phẩm chuyển hóa, thận còn có những chức năng nội tiết quan trọng như: (1) hệ renin – angiotensin – aldosterone với chức năng điều hòa huyết áp; (2) hệ erythropoietin với chức năng kích thích sản sinh hồng cầu tại tủy xương và (3) hệ calcitriol ($1,25\text{-dihydroxycholecalciferol}$) với chức năng điều hòa chuyển hóa calci phosphate trong cơ thể và duy trì hằng định nồng độ calci phosphate huyết tương.
 
-### 1.1. Hệ renin – angiotensin – aldosterone (RAA)
+### Hệ renin – angiotensin – aldosterone (RAA)
 
 Khi huyết áp hay $\text{Na}^+$ máu giảm, độ lọc cầu thận giảm theo, gây tác dụng kích thích các tế bào cận cầu thận tiết renin vào máu. Ngoài ra, khi kích thích thần kinh giao cảm thận gây co tiểu động mạch vào, độ lọc cầu thận cũng giảm và gây bài tiết renin. Trong máu, renin đóng vai trò là enzyme có tác dụng chuyển hóa angiotensinogen, một protein do gan sản xuất ra, thành một chất có hoạt tính hơn gọi là angiotensin I (có 10 acid amin). Angiotensin I tiếp tục được men chuyển ACE (angiotensin converting enzyme) ở phổi hoặc nội mô mạch máu ở thận tiếp tục cắt bớt đi 2 acid amin trở thành angiotensin II (có 8 acid amin). Đây là một chất có tác dụng sinh học cao với nhiều chức năng quan trọng trong cơ thể.
 
-#### 1.1.1. Tác dụng trên hệ mạch:
+#### Tác dụng trên hệ mạch:
 angiotensin II gây co tiểu động mạch ngoại biên, làm tăng cả huyết áp tâm thu và tâm trương. Đây là chất gây co mạch mạnh nhất, gấp từ 4 đến 8 lần tác dụng co mạch của noradrenaline.
 
-#### 1.1.2. Tác dụng trên tuyến thượng thận:
+#### Tác dụng trên tuyến thượng thận:
 angiotensin II tác dụng trực tiếp trên lớp cầu của vỏ thượng thận, làm tăng sự tổng hợp và bài tiết hormon aldosterone. Hormon này kích thích tế bào biểu mô đoạn sau ống lượn xa và ống góp của thận tăng tái hấp thu $\text{Na}^+$ và nước, dẫn đến tăng thể tích máu và huyết áp.
 
-#### 1.1.3. Tác dụng trên hệ thần kinh:
+#### Tác dụng trên hệ thần kinh:
 angiotensin II tác dụng trực tiếp trên các tế bào thần kinh tại hạch của hệ giao cảm, kích thích bài tiết noradrenaline và làm tăng dẫn truyền qua synapse. Nó cũng có tác dụng trên vùng postrema của não gây tăng huyết áp, kích thích nhân trên thị bài tiết ADH làm tăng tái hấp thu nước ở ống thận. Ngoài ra, angiotensin II còn gây ra cảm giác khát để uống bổ sung nước và làm tăng thể tích máu.
 
-#### 1.1.4. Tác dụng trên thận
+#### Tác dụng trên thận
 Angiotensin II gây co mạnh tiểu động mạch ra và co nhẹ tiểu động mạch vào. Kết quả co tiểu động mạch ra làm tăng áp suất thủy tĩnh trong mao mạch cầu thận, nhưng cũng đồng thời làm giảm lưu lượng máu qua thận (RBF). Tăng áp suất thủy tĩnh trong cầu thận dẫn đến tăng độ lọc cầu thận, còn giảm lưu lượng máu qua thận lại gây giảm độ lọc cầu thận. Hai tác dụng này triệt tiêu nhau, do đó sự co tiểu động mạch ra làm thay đổi rất ít độ lọc cầu thận (GFR) cũng như phân suất lọc (FF). Mặt khác, sự giảm lưu lượng máu qua thận sẽ kéo theo giảm cả lưu lượng máu và áp lực thủy tĩnh trong các mao mạch quanh ống, nghĩa là tạo điều kiện thuận lợi cho hoạt động tái hấp thu cũng như hạn chế bớt hoạt động bài tiết tại các ống thận. Như vậy, tác dụng chính yếu của sự co tiểu động mạch ra chính là làm giảm sự bài xuất dịch. Khi tiểu động mạch ra co lại, độ lọc cầu thận vẫn không thay đổi đáng kể, do đó sự bài xuất các sản phẩm chuyển hóa như ure và creatinine cũng hầu như không thay đổi. Tuy nhiên, sự co tiểu động mạch ra lại dẫn đến ứ muối nước do tăng hoạt động tái hấp thu tại ống thận. Do đó, tác dụng đặc hiệu của angiotensin II trên thận, phối hợp với aldosterone, chính là tăng cường giữ lại muối nước để duy trì thể tích máu và huyết áp ổn định, kéo theo gia tăng cô đặc nước tiểu và duy trì sự bài xuất các sản phẩm chuyển hóa diễn ra bình thường.
 
 Ngoài ra, angiotensin II còn có vai trò quan trọng trong sự thăng bằng hoạt động chức năng giữa các nephron. Khi một nhóm nephron bị giảm tưới máu, chúng sẽ bài tiết renin, dẫn đến tạo thành angiotensin II và phân phối đều đến các nephron còn lại qua hệ thống tuần hoàn. Theo nguyên tắc bên trên, angiotensin II sẽ gây co mạnh tiểu động mạch ra và co nhẹ hơn tiểu động mạch vào ở tất cả các nephron, dẫn đến tăng giữ muối nước lại trong cơ thể. Như vậy, sự giảm tưới máu dù chỉ ở một thận cũng sẽ dẫn tới tăng tái hấp thu muối nước ở cả hai thận, làm huyết áp động mạch tăng mạnh và phục hồi tưới máu cho các nephron bị giảm chức năng, đảm bảo cho sự đào thải các sản phẩm chuyển hóa diễn ra bình thường. Chính vì vậy, những bệnh nhân bị hẹp hoặc tắc động mạch thận không nên sử dụng nhóm thuốc ức chế men chuyển hoặc ức chế thụ thể angiotensin II, vì nguy cơ suy thận có thể diễn tiến nghiêm trọng hơn.
@@ -6293,7 +6293,7 @@ Ngoài ra, angiotensin II còn có vai trò quan trọng trong sự thăng bằn
 
 **Hình 19.1. Hệ renin – angiotensin – aldosterone**
 
-## 1.2. Hệ erythropoietin
+## Hệ erythropoietin
 
 Erythropoietin (EPO) có hai nguồn gốc: **(1)** từ các nguyên bào sợi trong mô kẽ, nằm cạnh ống lượn gần và hệ mao mạch quanh ống và **(2)** từ các tế bào quanh xoang trong gan. Hoạt động tạo erythropoietine tại gan chiếm ưu thế trong giai đoạn bào thai và sơ sinh, trong khi ở người trưởng thành lại chủ yếu do thận bài tiết.
 
@@ -6311,9 +6311,9 @@ Ngoài kích thích tạo hồng cầu, EPO còn được ghi nhận là có kh�
 
 [Hình: Hình 19.2. Hệ erythropoietin và tạo hồng cầu tại tủy xương]
 
-## 1.3. Hệ 1,25-dihydroxycholecalciferol (calcitriol)
+## Hệ 1,25-dihydroxycholecalciferol (calcitriol)
 
-### 1.3.1. Nguồn gốc của calcitriol
+### Nguồn gốc của calcitriol
 
 Vitamin D thuộc nhóm steroid tan trong lipid, gồm hai chất quan trọng ở người là vitamin $D_3$ (còn gọi là cholecalciferol) và vitamin $D_2$ (còn gọi là ergocalciferol, hiệu quả thấp hơn). Vitamin $D_3$ do hai nguồn đưa vào cơ thể: (1) cung cấp từ thức ăn và (2) cơ thể tự tổng hợp. Tia cực tím (UV) trong ánh sáng mặt trời chiếu trên da sẽ chuyển 7-dehydrocholesterol thành cholecalciferol. Khi đến gan, dưới tác dụng của enzyme 25-hydroxylase, cholecalciferol được biến đổi thành 25-hydroxycholecalciferol. Chất này tuần hoàn qua thận, dưới tác dụng của enzyme 1-hydroxylase (do màng trong ti thể của tế bào biểu mô ống sản xuất ra), được biến đổi thành 1,25-dihydroxycholecalciferol (hay còn gọi là calcitriol). Calcitriol là chất có hoạt tính sinh học cao, trong khi các tiền chất của nó lại hầu như không có hoạt tính sinh học.
 
@@ -6334,18 +6334,18 @@ Nồng độ phosphate huyết tương giảm gây hoạt hóa enzyme 1-hydroxyl
 
 Hormon của tuyến cận giáp (PTH) kích thích bài tiết calcitriol. Khi nồng độ $\text{Ca}^{++}$ huyết tương giảm thì PTH được kích thích bài tiết, dẫn đến tăng tổng hợp calcitriol. Quá trình ngược lại xảy ra khi nồng độ $\text{Ca}^{++}$ huyết tương tăng cao. Các hormon như estrogen và prolactin cũng làm tăng hoạt tính của 1-hydroxylase, do đó nồng độ calcitriol trong máu tăng khi tạo sữa. Ngoài ra, tăng calcitriol trong máu cũng gây ức chế ngược lên enzyme 1-hydroxylase.
 
-## 2. HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG DỊCH CƠ THỂ VÀ HUYẾT ÁP
+## HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG DỊCH CƠ THỂ VÀ HUYẾT ÁP
 
 Phần lớn các chất còn cần thiết cho cơ thể có trong dịch lọc cầu thận sẽ được ống thận tái hấp thu, còn các sản phẩm đào thải từ quá trình chuyển hóa và các chất dư thừa sẽ được thải qua nước tiểu. Do vậy, thông qua sự tạo nước tiểu, thận có khả năng duy trì ổn định huyết áp, tổng nồng độ và thành phần của từng chất trong huyết tương cũng như các dịch cơ thể.
 
-## 2.1. Sự phân bố nước và điện giải trong 3 khoang dịch cơ thể
+## Sự phân bố nước và điện giải trong 3 khoang dịch cơ thể
 ### 2.1.1 Sự phân bố nước và điện giải trong cơ thể
 Nước chiếm khoảng 50% trọng lượng cơ thể ở nữ và 60% trọng lượng cơ thể ở nam, do tỉ lệ mô mỡ ở nữ cao hơn. Nước trong cơ thể được chia thành hai khu vực chính: khu vực nội bào (chiếm 55 – 75%) và khu vực ngoại bào (chiếm 25 – 45%). Khu vực ngoại bào lại bao gồm khoang lòng mạch (huyết tương) và khoang dịch kẽ. Trong cơ thể, sự di chuyển của nước giữa các khu vực luôn tuân theo thăng bằng Donnan, nghĩa là nước sẽ đi từ nơi có áp suất thẩm thấu thấp sang nơi có áp suất thẩm thấu cao. Hàng ngày, tổng lượng nước nhập vào bằng tổng lượng nước xuất ra. Khi cân bằng này bị phá vỡ sẽ đưa đến giảm hoặc tăng $\text{Na}^+$ máu, nghĩa là thay đổi áp suất thẩm thấu máu. Kích thích chủ yếu của sự nhập nước là cảm giác khát, xuất hiện khi áp lực thẩm thấu máu tăng, hoặc khi thể tích dịch ngoại bào và huyết áp giảm. Lượng nước xuất ra chủ yếu qua thận (nước tiểu), phân, da và hô hấp; trong đó yếu tố chính quyết định sự bài tiết nước qua thận là hormon $\text{ADH}$. Ion $\text{Na}^+$ được đưa vào cơ thể chủ yếu từ thức ăn, cơ quan bài xuất $\text{Na}^+$ quan trọng nhất là thận và hoạt động này chịu ảnh hưởng phần lớn từ hormon aldosterone.
 
-### 2.1.2. Sự trao đổi nước và điện giải giữa dịch kẽ – tế bào
+### Sự trao đổi nước và điện giải giữa dịch kẽ – tế bào
 Khoang dịch kẽ là khu vực đệm giữa lòng mạch và tế bào, nhờ vậy những biến động từ lòng mạch không ảnh hưởng trực tiếp lên các hoạt động của tế bào. Màng phospholipid kép của tế bào đóng vai trò là một màng bán thấm, không cho phép các ion tự do khuếch tán qua lại. Sự trao đổi ion giữa hai khu vực dịch kẽ và nội bào được điều thông qua: (1) các kênh ion với sự khuếch tán thụ động theo chiều gradient nồng độ và điện thế hoặc (2) các bơm chủ động trao đổi ion ngược chiều sử dụng năng lượng. Do đó, thành phần điện giải giữa hai khu vực này hoàn toàn khác nhau: ion $\text{Na}^+$ có nồng độ cao ở dịch kẽ, ngược lại ion $\text{K}^+$ có nồng độ cao trong nội bào. Sự khác biệt này được duy trì liên tục nhờ hoạt động của bơm $\text{Na}^-\text{K}^+\text{-ATPase}$. Mặc dù thành phần chất tan ở hai khu vực nội bào và ngoại bào rất khác nhau, nhưng tổng nồng độ chất tan là tương đương nhau. Điều này có nghĩa là áp suất thẩm thấu của dịch kẽ và dịch nội bào luôn bằng nhau, nếu có chênh lệch nước sẽ trao đổi để lập lại cân bằng. Trong điều kiện bình thường, giá trị này dao động trong khoảng $280 - 300\text{ mOsmol/L}$ (dịch đẳng trương).
 
-### 2.1.3. Sự trao đổi nước và điện giải giữa lòng mạch – dịch kẽ
+### Sự trao đổi nước và điện giải giữa lòng mạch – dịch kẽ
 Thành mao mạch, màng ngăn cách giữa dịch kẽ và lòng mạch, có những lỗ nhỏ cho phép nước, điện giải và các phân tử hòa tan có trọng lượng phân tử thấp di chuyển qua lại một cách tự do. Bình thường, nồng độ protein trong lòng mạch cao hơn nhiều so với dịch kẽ, còn thành phần điện giải và áp suất thẩm thấu hai bên cân bằng nhau. Theo cơ chế siêu lọc (hay định luật Starling), sự vận chuyển các chất qua lại thành mao mạch do 4 lực ngược chiều chi phối:
 
 (1) **Áp suất thủy tĩnh của mao mạch**, ký hiệu là $\text{P}_\text{c}$ (capillary pressure), tạo nên lực đẩy nước và các chất hòa tan từ lòng mạch ra dịch kẽ. Áp suất này do sự co bóp của tim tạo nên, càng xa tim áp lực càng giảm dần, thay đổi từ $35\text{ mmHg}$ ở đầu động mạch, giảm dần đến $15\text{ mmHg}$ ở đầu tĩnh mạch của mao mạch.
@@ -6380,19 +6380,19 @@ Khoảng trống áp suất thẩm thấu bình thường $< 10\text{ mOsmol}$, 
 
 Để bảo vệ tế bào trước những thay đổi của áp suất thẩm thấu, cơ thể phải điều hòa ổn định nồng độ $\text{Na}^+$ và áp suất thẩm thấu máu qua hai cơ chế: (1) cơ chế thần kinh thông qua cảm giác khát và cảm giác thèm ăn muối; (2) cơ chế nội tiết thông qua hoạt động của $\text{ADH}$.
 
-### 2.2.1. Cơ chế thần kinh – Cảm giác khát và cảm giác thèm ăn muối
+### Cơ chế thần kinh – Cảm giác khát và cảm giác thèm ăn muối
 
 Trung tâm cảm giác khát nằm ở hai vị trí: dọc theo vách trước bụng của não thất và vùng trước thị của hạ đồi. Các tế bào thần kinh tại đây có bộ phận nhận cảm áp suất thẩm thấu và hoạt hóa cơ chế khát. Những kích thích cơ bản gây khát bao gồm: (1) sự mất nước trong các tế bào tại trung tâm khát; (2) sự tăng nồng độ thẩm thấu dịch ngoại bào (thường do tăng nồng độ $\text{Na}^+$ huyết tương) và (3) sự giảm nồng độ $\text{K}^+$ trong huyết tương, làm giảm $\text{K}^+$ trong các tế bào tại trung tâm khát.
 
 Trung tâm thèm ăn muối ở não cũng chính là trung tâm khát. Có hai tác nhân chính kích thích cảm giác thèm ăn muối: (1) giảm nồng độ $\text{Na}^+$ trong dịch ngoại bào và (2) suy tuần hoàn gây ra do giảm thể tích máu. Sự khác nhau giữa cảm giác khát và thèm ăn muối là khát thì xảy ra ngay lập tức, còn thèm ăn muối thường chậm sau nhiều giờ và tăng lên dần dần.
 
-### 2.2.2. Cơ chế nội tiết – Hoạt động của hormon chống bài niệu $\text{ADH}$ ($\text{AVP}$)
+### Cơ chế nội tiết – Hoạt động của hormon chống bài niệu $\text{ADH}$ ($\text{AVP}$)
 
 Áp suất thẩm thấu máu tăng sẽ kích thích lên bộ phận nhận cảm tại phần trước của vùng hạ đồi, gần nhân trên thị. Sau đó, bộ phận nhận cảm này sẽ tác động lên nhân trên thị và nhân cạnh não thất, tạo thành các xung thần kinh truyền đến thùy sau tuyến yên, làm phóng thích hormon $\text{ADH}$ vào máu. Khoảng $5/6$ lượng $\text{ADH}$ được tạo ra từ nhân trên thị và chỉ $1/6$ được tạo ra từ nhân cạnh não thất. Hormon $\text{ADH}$ theo vòng tuần hoàn đến thận, làm tăng tính thấm nước tại đoạn sau ống lượn xa và ống góp bằng cách đưa các kênh aquaporin-2 lên màng tế bào biểu mô. Như vậy, dưới tác dụng của $\text{ADH}$, thận tái hấp thu nước, nhưng vẫn bài xuất $\text{Na}^+$ và các chất thẩm thấu khác ra nước tiểu (tái hấp thu nước độc lập với tái hấp thu các chất tan), từ đó điều chỉnh áp suất thẩm thấu máu giảm về mức bình thường.
 
 Ngược lại, nếu áp suất thẩm thấu máu giảm, nhân trên thị và nhân cạnh não thất không bị kích thích, thùy sau tuyến yên sẽ giảm tiết $\text{ADH}$. Khi đó, thận thải nhiều nước ra ngoài, làm cô đặc dịch ngoại bào và đưa áp suất thẩm thấu máu tăng về mức bình thường.
 
-## 2.3. Hoạt động điều hòa thể tích dịch và huyết áp
+## Hoạt động điều hòa thể tích dịch và huyết áp
 
 Tổng thể tích máu ước lượng trong cơ thể vào khoảng $75\text{ mL/kg}$ cân nặng, trong đó thể tích huyết tương là $50\text{ mL/kg}$ cân nặng. Tăng thể tích máu sẽ kéo theo tăng cung lượng tim và áp suất động mạch chủ (huyết áp). Điều này đưa đến tăng độ lọc cầu thận và lượng nước tiểu, cơ thể mất bớt dịch nhằm đưa thể tích máu trở về bình thường. Ngược lại, giảm thể tích máu sẽ làm giảm huyết áp, đưa đến giảm độ lọc cầu thận và giữ dịch lại cho cơ thể.
 
@@ -6435,17 +6435,17 @@ Có hai cơ chế điều hòa thể tích máu: (1) cơ chế thần kinh thôn
 
 (2) Tích dịch nội bào tại thận: ($\text{Na}^+$ niệu $> 20\text{ mEq/L}$): hội chứng tăng tiết ADH không thích hợp SIADH (syndrome of inappropriate ADH production), thường gặp sau các tổn thương thần kinh trung ương hoặc phẫu thuật não, u tiết ADH, các thuốc hướng thần,...
 
-## 3. HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG K$^+$ HUYẾT TƯƠNG
-### 3.1. Sự phân bố K$^+$ trong cơ thể
+## HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG K$^+$ HUYẾT TƯƠNG
+### Sự phân bố K$^+$ trong cơ thể
 Hầu hết các tế bào trong cơ thể đều sở hữu bơm $\text{Na}^+$-$\text{K}^+$-ATPase, giúp đẩy ion $\text{Na}^+$ ra ngoài và đưa ion $\text{K}^+$ vào trong tế bào, chịu trách nhiệm duy trì sự chênh lệch điện giải và điện thế màng. Như vậy, ion $\text{K}^+$ chủ yếu nằm trong khu vực nội bào (chiếm hơn $90\%$ lượng $\text{K}^+$ của toàn cơ thể, đa số được dự trữ ở cơ xương), chỉ một ít $\text{K}^+$ ở khu vực ngoại bào. Tổng lượng $\text{K}^+$ trong cơ thể vào khoảng $30\text{ mEq/L}$, trong đó số lượng đưa vào qua khẩu phần ăn dao động từ $50 - 100\text{ mEq/ngày}$, số lượng thải qua đường phân và mồ hôi là $10\text{ mEq/ngày}$, còn lại chủ yếu thải qua thận. Do đó, thận giữ vai trò quan trọng trong sự thăng bằng $\text{K}^+$ của toàn cơ thể (**potassium handling**). Nồng độ $\text{K}^+$ huyết tương được kiểm soát rất chặt chẽ, giới hạn từ $3,5 - 5\text{ mEq/L}$, nhằm đảm bảo hoạt động điện của các tế bào, nhất là ở các mô điện học như thần kinh và cơ tim. Cơ thể có nhiều yếu tố tham gia điều hòa ổn định nồng độ $\text{K}^+$ huyết tương, trong đó thận và cơ xương là hai cơ quan quan trọng nhất.
 
-### 3.2. Vai trò của thận – Sự bài xuất ion $\text{K}^+$ dư thừa ra nước tiểu
+### Vai trò của thận – Sự bài xuất ion $\text{K}^+$ dư thừa ra nước tiểu
 Thận là cơ quan chủ yếu chịu trách nhiệm duy trì tổng lượng $\text{K}^+$ trong cơ thể bằng cách cân bằng giữa $\text{K}^+$ nhập và xuất hàng ngày. Quá trình bài xuất ion $\text{K}^+$ thực hiện chủ yếu tại đoạn sau ống lượn xa và ống góp dưới tác dụng của hormon aldosterone (see bài “Chức năng tạo nước tiểu và bài xuất các sản phẩm chuyển hóa”).
 
-### 3.2.1. Vai trò của cơ xương – Sự điều chỉnh nội cân bằng K$^+$
+### Vai trò của cơ xương – Sự điều chỉnh nội cân bằng K$^+$
 Sự bài xuất $\text{K}^+$ tại thận diễn ra chậm, kéo dài trong khoảng vài giờ, do đó $\text{K}^+$ trong dịch ngoại bào cần được đệm nhanh chóng bởi sự vận chuyển $\text{K}^+$ ra vào các tế bào cơ xương. Quá trình tái phân bố ion $\text{K}^+$ giữa hai khu vực nội bào và ngoại bào được gọi **nội cân bằng K$^+$** (**internal K$^+$ balance**). Như vậy, cơ xương hoạt động như một hồ chứa $\text{K}^+$ dùng để đệm cho nồng độ $\text{K}^+$ huyết tương luôn ở mức độ hằng định, tạo điều kiện cho các tế bào trong cơ thể hoạt động ổn định. Trong điều kiện bình thường, yếu tố quan trọng nhất để thiết lập nội cân bằng $\text{K}^+$ là các hormon insulin và catecholamin. Trong một số rối loạn bệnh lý, sự thay đổi của áp suất thẩm thấu máu và thăng bằng kiềm toan cũng làm thay đổi nội cân bằng $\text{K}^+$.
 
-### 3.2.2. Các hormon điều chỉnh nội cân bằng K$^+$ trong điều kiện bình thường
+### Các hormon điều chỉnh nội cân bằng K$^+$ trong điều kiện bình thường
 Sau bữa ăn, sự bài tiết insulin từ tuyến tụy không chỉ điều hòa nồng độ glucose huyết, mà còn có vai trò vận chuyển ion $\text{K}^+$ từ thức ăn vào tế bào (chủ yếu là cơ xương), cho đến khi thận kịp đào thải $\text{K}^+$ và tái lập lại cân bằng nội môi. Insulin có ba mô đích chính trong cơ thể là mô gan, mô cơ xương và mô mỡ. Chức năng của insulin tại mô đích được thực hiện thông qua việc đưa các kênh GLUT4 (glucose transporter 4) và các bơm $\text{Na}^+$-$\text{K}^+$-ATPase lên màng tế bào (**Hình 19.5**). Điều này dẫn đến tăng hấp thu glucose và ion $\text{K}^+$ từ dịch ngoại bào vào nội bào, làm giảm nồng độ glucose và $\text{K}^+$ huyết tương. Ở những bệnh nhân có hội chứng chuyển hóa hoặc suy thận, sự hấp thu glucose qua trung gian insulin bị suy giảm, nhưng sự hấp thu $\text{K}^+$ vào tế bào vẫn diễn ra bình thường. Do vậy, trong điều trị tiêm truyền insulin liều cao, cần lưu ý dự phòng biến chứng hạ $\text{K}^+$ máu, có thể dẫn đến ảnh hưởng lên hoạt động dẫn truyền tại tim, nhất là trên bệnh nhân hôn mê.
 
 Các hormon catecholamine (adrenaline, noradrenaline) từ tủy thượng thận cũng tham gia điều chỉnh nội cân bằng $\text{K}^+$ bằng cách tác động lên nhóm thụ thể $\beta$-adrenergic ($\beta_2$), kích hoạt các bơm $\text{Na}^+$-$\text{K}^+$-ATPase và dẫn đến sự nhập bào $\text{K}^+$, trong khi đó nhóm thụ thể $\alpha$-adrenergic lại có tác dụng làm giảm hoạt động các bơm $\text{Na}^+$-$\text{K}^+$-ATPase. Hiệu ứng này đóng vai trò quan trọng trong hoạt động thể thao. Ở điều kiện bình thường, sự co cơ khi tập luyện sẽ kết hợp với việc vận chuyển ion $\text{K}^+$ theo hướng từ nội bào ra dịch kẽ, có thể đạt đến mức $10 - 12\text{ mM}$ với các bài vận động mạnh. Sự tích lũy $\text{K}^+$ trong khu vực ngoại bào là một yếu tố hạn chế tính kích thích và lực co của cơ xương, dẫn đến sự mỏi cơ. Ngoài ra, tăng $\text{K}^+$ trong dịch kẽ còn làm giãn mạch nhanh, gây tăng lưu lượng máu đến cơ. Do đó, trong lúc này, sự giải phóng catecholamine gây kích thích lên thụ thể $\beta_2$ sẽ làm giảm tình trạng tích tụ $\text{K}^+$ ngoại bào và giới hạn lưu lượng máu đến cơ xương.
@@ -6477,8 +6477,8 @@ Về mặt sinh lý, toan chuyển hóa nội bào có thể được phân thà
 > (3) Giảm bài xuất $K^+$ qua thận: suy thận, hội chứng Addison gây giảm tiết aldosterone, lợi tiểu giữ $K^+$,...
 > (4) Tái phân bố $K^+$ từ nội bào ra ngoại bào: toan hóa máu, quá liều thuốc digitalis, giảm tiết insulin nội sinh,...
 
-## 4. HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG KIỂM TOAN TRONG MÁU
-### 4.1. Khái niệm về pH máu
+## HOẠT ĐỘNG ĐIỀU HÒA THĂNG BẰNG KIỂM TOAN TRONG MÁU
+### Khái niệm về pH máu
 Về mặt hóa học, theo định nghĩa của Bronsted và Lowry, acid là chất cho proton (ion $\text{H}^+$), còn base là chất nhận proton. Độ acid của một dung dịch được biểu thị bằng giá trị $\text{pH}$:
 
 $$\text{pH} = -[\text{logH}^+]$$
@@ -6493,7 +6493,7 @@ Do đó, sự duy trì thăng bằng kiềm toan cũng chính là sự duy trì 
 
 $$\text{pH máu} = -\text{log } [\text{H}^+] = -(\text{log } 4 \times 10^{-8}) = 7,4$$
 
-## 4.2. Sự điều hòa pH nội bào
+## Sự điều hòa pH nội bào
 
 Các phản ứng xảy ra trong cơ thể luôn đòi hỏi một pH thích hợp, trong khi đó phần lớn các sản phẩm chuyển hóa tại tế bào lại có tính acid, làm cho pH nội bào có khuynh hướng giảm. Sự oxy hóa hoàn toàn glucose và triglycerid sinh ra $\text{CO}_2$, hóa hợp với nước tạo thành $\text{H}_2\text{CO}_3$ (acid bay hơi). Sự oxy hóa không hoàn toàn glucose và triglycerid sinh ra các acid cố định (acid không bay hơi) như: acid lactic, acid pyruvic, aceton,... tạo ra tình trạng toan chuyển hóa hữu cơ (organic acidosis). Sự chuyển hóa các acid amin, protein và acid nucleic (có chứa các gốc sulfua, phosphor, clo) sẽ tạo ra các acid mạnh như $\text{HCl}, \text{H}_2\text{SO}_4, \text{H}_3\text{PO}_4,...$ tạo ra tình trạng toan chuyển hóa muối (mineral acidosis).
 
@@ -6505,15 +6505,15 @@ Tất cả các acid này đều đe dọa đến sự tồn tại của tế b�
 
 Như vậy, khi hoạt động, các tế bào liên tục bài xuất ion $\text{H}^+$ vào máu, làm cho pH máu giảm theo pH nội bào. Tuy nhiên, pH máu vẫn được duy trì ổn định trong khoảng $7,35 - 7,45$ là nhờ 4 cơ chế sau: (1) các hệ đệm trong huyết tương và hồng cầu, (2) sự trao đổi ion giữa huyết tương và hồng cầu, (3) sự đào thải acid bay hơi qua phổi và (4) sự tái hấp thu $\text{HCO}_3^-$ và đào thải acid không bay hơi qua thận. Sự điều hòa pH máu chính là để ổn định mức pH tại khu vực nội bào.
 
-## 4.3. Vai trò của các hệ thống đệm trong điều hòa pH máu
+## Vai trò của các hệ thống đệm trong điều hòa pH máu
 
-### 4.3.1. Nguyên tắc hoạt động của hệ thống đệm tức thời
+### Nguyên tắc hoạt động của hệ thống đệm tức thời
 
 Hệ thống đệm là hệ thống có khả năng duy trì ổn định độ pH của dịch cơ thể bằng cách bổ sung vào dịch các ion $\text{H}^+$ hoặc $\text{OH}^-$. Hệ thống này luôn bao gồm hai thành phần: (1) một acid yếu và muối của nó với một base mạnh hoặc (2) một base yếu và muối của nó với một acid mạnh. Ví dụ: hệ đệm bicarbonate gồm một acid yếu là $\text{H}_2\text{CO}_3$ và muối với base mạnh ($\text{NaOH}$) là $\text{NaHCO}_3$, hoặc hệ đệm $\text{NH}_4\text{OH}/\text{NH}_4\text{Cl}$ gồm một base yếu là $\text{NH}_4\text{OH}$ và muối với acid mạnh ($\text{HCl}$) là $\text{NH}_4\text{Cl}$.
 
 Hoạt động của hệ đệm phụ thuộc vào mức độ phân ly của nó trong dung dịch. Mỗi hệ thống đệm có một hằng số phân ly $\text{pK}$ riêng, $\text{pK}$ càng nhỏ thì càng dễ phân ly và ngược lại. Hệ đệm nào có $\text{pK}$ càng gần với pH của dịch cơ thể ($7,35 - 7,45$) hoạt động càng hiệu quả.
 
-### 4.3.2. Các hệ thống đệm tức thời trong máu
+### Các hệ thống đệm tức thời trong máu
 
 Có hai hệ thống đệm pH tồn tại trong máu:
 
@@ -6545,7 +6545,7 @@ Như vậy, khi có hoạt động của hệ đệm bicarbonat thì pH của d�
 
 Như vậy, các hệ thống đệm của cơ thể can thiệp rất sớm vào quá trình duy trì thăng bằng kiềm toan, trước khi có được hiệu quả từ hoạt động điều hòa của phổi và thận. Trong đó, vai trò chủ chốt thuộc về hệ đệm bicarbonate, vì vậy các tính toán suy luận trong chẩn đoán rối loạn thăng bằng kiềm toan chủ yếu dựa trên hệ đệm này.
 
-### 4.3.3. Vai trò của sự trao đổi ion giữa huyết tương và hồng cầu trong điều hòa pH máu
+### Vai trò của sự trao đổi ion giữa huyết tương và hồng cầu trong điều hòa pH máu
 
 Tại các mô, khi $\text{CO}_2$ khuếch tán vào hồng cầu luôn kèm theo sự di chuyển của ion $\text{HCO}_3^-$ từ hồng cầu ra huyết tương, cũng như sự di chuyển ngược lại của ion $\text{Cl}^-$ từ huyết tương đi vào hồng cầu. Hiện tượng này gọi là sự chuyển đổi Hamburger (Humburger shift). Nguyên nhân là do khi vào hồng cầu, $\text{CO}_2$ sẽ được các enzym CA (carbonic anhydrase) chuyển thành $\text{H}_2\text{CO}_3$, sau đó phân ly thành $\text{H}^+$ và $\text{HCO}_3^-$. Ion $\text{H}^+$ được đệm bởi hemoglobin, trong khi ion $\text{HCO}_3^-$ khuếch tán ra lại huyết tương do sự chênh lệch nồng độ. Tuy nhiên, vì gặp phải sức hút lớn từ các cation $\text{H}^+$ trong hồng cầu, nên $\text{HCO}_3^-$ chỉ di chuyển ra huyết tương khi có một lượng tương đương ion $\text{Cl}^-$ từ huyết tương vào thay thế nhằm cân bằng lại điện tích. Điều này giải thích tại sao trong máu tĩnh mạch, nồng độ $\text{Cl}^-$ lại thấp hơn đáng kể so với máu động mạch, đồng thời hồng cầu lại có kích thước hơi to hơn (do chứa nhiều ion nên hồng cầu tăng giữ nước và trương lên). Như vậy, tại mô, $\text{HCO}_3^-$ ra huyết tương, tạo nên hệ đệm bicarbonate nhằm giúp duy trì ổn định cho pH ở khu vực này.
 
@@ -6555,7 +6555,7 @@ Khi đến phổi, do áp suất $\text{CO}_2$ giảm, sự chuyển đổi Hamb
 
 **Hình 19.9. Hiện tượng Hamburger trong điều hòa pH máu**
 
-## 4.4. Vai trò của hô hấp trong điều hòa pH máu – Đào thải acid bay hơi ($\text{CO}_2$)
+## Vai trò của hô hấp trong điều hòa pH máu – Đào thải acid bay hơi ($\text{CO}_2$)
 
 Sự đào thải $\text{CO}_2$ đòi hỏi sự phối hợp của nhiều hệ cơ quan trong cơ thể, bao gồm: trung tâm hô hấp, hệ thống phế nang (thực hiện giai đoạn thông khí và khuếch tán khí), hệ tuần hoàn và hemoglobin trong hồng cầu (thực hiện giai đoạn vận chuyển khí trong máu).
 
@@ -6565,10 +6565,10 @@ $$\text{pH} = 6,1 + \log [\text{HCO}_3^-/\text{H}_2\text{CO}_3)] = 6,1 + \log [\
 
 Trung tâm hô hấp rất nhạy cảm với nồng độ $\text{CO}_2$ trong máu. Khi huyết tương tích nhiều $\text{CO}_2$, giảm $\text{HCO}_3^-$ hoặc giảm pH sẽ gây kích thích trung tâm hô hấp, dẫn đến tăng thông khí và đào thải $\text{CO}_2$ qua phổi cho tới khi tỉ lệ $\text{HCO}_3^-/\text{H}_2\text{CO}_3$ đạt lại giá trị chuẩn là 20/1. Ngược lại, khi huyết tương giảm $\text{CO}_2$, tăng $\text{HCO}_3^-$ hoặc tăng pH thì trung tâm hô hấp sẽ bị ức chế. Như vậy, lượng $\text{CO}_2$ sinh ra từ các tế bào trong quá trình chuyển hóa, cùng với lượng $\text{H}_2\text{CO}_3$ sinh ra từ phản ứng của các hệ đệm sẽ được hai hệ đệm chủ lực là hemoglobin và bicarbonat trung hòa, rồi thải ra ngoài qua phổi sau đó. Sự điều hòa pH máu qua hô hấp diễn ra nhanh, là tiền đề bước đầu cho thăng bằng kiềm toan, tiếp theo là sự điều hòa hiệu quả nhưng chậm hơn đến từ thận.
 
-## 4.5. Vai trò của thận – Sự tái hấp thu $\text{HCO}_3^-$ và đào thải acid không bay hơi
+## Vai trò của thận – Sự tái hấp thu $\text{HCO}_3^-$ và đào thải acid không bay hơi
 Thận điều chỉnh thăng bằng kiềm toan chậm sau nhiều giờ, nhưng là cơ chế điều tiết quan trọng và hiệu quả nhất. Thận có khả năng lọc các acid không bay hơi (các ion $\text{H}^+$ và các anion hữu cơ) tại cầu thận, đồng thời tái hấp thu các ion $\text{HCO}_3^-$ tại ống thận để phục hồi lại dự trữ kiềm cho huyết tương, làm hạn chế đến mức tối đa sự thay đổi trong nội môi.
 
-### 4.5.1. Hoạt động bài tiết ion $\text{H}^+$ gắn liền với sự tái hấp thu ion $\text{HCO}_3^-$ tại ống thận
+### Hoạt động bài tiết ion $\text{H}^+$ gắn liền với sự tái hấp thu ion $\text{HCO}_3^-$ tại ống thận
 Tại phần đầu của ống thận (ống lượn gần và quai Henle), ion $\text{H}^+$ được bài tiết từ tế bào biểu mô ra lòng ống theo cơ chế đồng vận chuyển tích cực thứ phát, ngược chiều với ion $\text{Na}^+$ nhờ các kênh trao đổi $\text{Na}^+-\text{H}^+$ ($\text{Na}^+-\text{H}^+$ exchanger) tại bờ bàn chải. Cơ chế vận chuyển $\text{H}^+$ này chỉ có khả năng chống lại bậc thang nồng độ cao gấp $3 - 4$ lần. Tiếp theo, trong dịch ống, các ion $\text{H}^+$ sẽ kết hợp với các "ion $\text{HCO}_3^-$ cũ" ($\text{HCO}_3^-$ đã lọc qua cầu thận đưa xuống), tạo thành $\text{H}_2\text{CO}_3$. Đây là một acid yếu, dễ dàng phân ly thành $\text{CO}_2$ và $\text{H}_2\text{O}$ dưới tác dụng của enzyme $\text{CA}$ (carbonic anhydrase) trong lòng ống. Sau đó, khí $\text{CO}_2$ khuếch tán vào tế bào biểu mô, hóa hợp với $\text{H}_2\text{O}$ dưới tác dụng của enzyme $\text{CA}$ (carbonic anhydrase) trong nội bào, tạo ngược lại ra $\text{H}_2\text{CO}_3$, rồi phân ly thành $\text{HCO}_3^-$ và $\text{H}^+$. Tại bờ màng đáy của tế bào biểu mô, các "ion $\text{HCO}_3^-$ cũ" được tái hấp thu về lại dịch kẽ qua các kênh đồng vận chuyển $\text{Na}^+-3\text{HCO}_3^-$ ($\text{Na}^+-3\text{HCO}_3^-$ cotransporter). Theo đó, cứ một ion $\text{H}^+$ được bài tiết ra lòng ống, thì tương ứng có 1 ion $\text{Na}^+$ và 3 ion $\text{HCO}_3^-$ được tái hấp thu về lại dịch kẽ và huyết tương (Hình 10 trái). Như vậy, chức năng chính của ống lượn gần trong điều hoà $\text{pH}$ máu chính là hoạt động tái hấp thu $\text{HCO}_3^-$ nhờ các enzyme $\text{CA}$. Khi bệnh nhân sử dụng thuốc acetazolamide (ức chế enzyme $\text{CA}$), ống lượn gần sẽ giảm khả năng tái hấp thu $\text{HCO}_3^-$, dẫn đến giảm dự trữ kiềm trong máu, đồng thời gây tác dụng lợi tiểu nhẹ do cơ chế thẩm thấu nước theo $\text{HCO}_3^-$.
 
 [Hình: Sơ đồ sự bài tiết ion $\text{H}^+$ và tái hấp thu ion $\text{HCO}_3^-$ tại hệ thống ống thận. Trái: tại ống lượn gần và quai Henle. Phải: tại đoạn sau ống lượn xa và ống góp]
@@ -6577,7 +6577,7 @@ Hình 19.10. Sự bài tiết ion $\text{H}^+$ và tái hấp thu ion $\text{HCO
 
 Tại phần sau của ống thận (đoạn sau ống lượn xa và ống góp), ion $\text{H}^+$ được bài tiết ra lòng ống theo cơ chế vận chuyển tích cực nguyên phát nhờ các bơm $\text{H}^+-\text{ATPase}$ nằm trên bờ lòng ống của các "tế bào kẽ alpha" ($\text{alpha intercalated cell}$). Sự đào thải tích cực $\text{H}^+$ này có khả năng chống lại bậc thang nồng độ cao gấp $1.000$ lần, làm giảm độ $\text{pH}$ của dịch ống (hay nước tiểu) xuống chỉ còn khoảng $4,5$. Hoạt động này tiêu tốn nhiều ATP, đòi hỏi tốc độ chuyển hóa năng lượng ở mức cao trong các tế bào kẽ alpha, dẫn đến sự tạo ra một lượng lớn $\text{CO}_2$ nội bào. Đây chính là nguồn gốc hình thành nên các "ion $\text{HCO}_3^-$ mới" (không phải $\text{HCO}_3^-$ được lọc qua cầu thận đưa xuống). Sau đó, tại bờ màng đáy của tế bào alpha, các "ion $\text{HCO}_3^-$ mới" được hấp thu về lại dịch kẽ qua kênh trao đổi $\text{Cl}^--\text{HCO}_3^-$ (anion exchanger), trong khi các ion $\text{Cl}^-$ được đưa ngược lại từ dịch kẽ vào tế bào để cân bằng điện tích (**Hình 19.10 phải**). Tuy nhiên, kể cả khi pH nước tiểu đã đạt đến mức thấp nhất là 4,5 và sự bài tiết ion $\text{H}^+$ trở nên bão hòa, thì nồng độ $\text{H}^+$ được đào thải cũng chỉ vào khoảng 0,03 mEq/L, trong khi lượng acid không bay hơi tạo ra hàng ngày lên đến 80 mEq. Vấn đề này được giải quyết bằng kết hợp các ion $\text{H}^+$ với những chất đệm là kiềm mạnh nằm trong dịch ống lượn xa và ống góp (phosphate, ammonia). Mặc dù vậy, ở các bệnh nhân bị toan hóa máu, lượng ion $\text{H}^+$ được bài tiết vào ống lượn xa cũng sẽ nhanh chóng đạt đến mức bão hòa trong dịch ống. Do đó, tác dụng thực sự của việc bài tiết $\text{H}^+$ trong những trường hợp này chính là làm tăng mức hấp thu các “ion $\text{HCO}_3^-$ mới”, giúp phục hồi lại dự trữ kiềm (bicacbonat trong huyết tương) để điều chỉnh trạng thái toan máu đang xảy ra.
 
-## 4.5.2. Hoạt động bài tiết ion $\text{H}^+$ gắn liền với các hệ đệm đặc biệt tại ống thận
+## Hoạt động bài tiết ion $\text{H}^+$ gắn liền với các hệ đệm đặc biệt tại ống thận
 
 Có hai phản ứng đệm quan trọng tại dịch ống, cho phép ion $\text{H}^+$ bài tiết liên tục: (1) phản ứng với $\text{HPO}_4^{2-}$ tạo thành $\text{H}_2\text{PO}_4^-$ và (2) phản ứng với $\text{NH}_3$ tạo thành $\text{NH}_4^+$. Ngoài ra, còn một số hệ đệm khác yếu hơn và ít quan trọng như urate, citrate,...
 
@@ -6730,7 +6730,7 @@ Hệ tiêu hóa bao gồm ống tiêu hóa và các tuyến tiêu hóa. Ống ti
 
 **Hình 20.1. Thành phần của hệ tiêu hóa**
 
-# 1. CẤU TRÚC CỦA THÀNH ỐNG TIÊU HÓA
+# CẤU TRÚC CỦA THÀNH ỐNG TIÊU HÓA
 Thành ống tiêu hóa từ ngoài vào trong có bốn lớp:
 
 - **Lớp thanh mạc**: có nhiệm vụ bảo vệ các mô bên dưới và bài tiết thanh dịch để giảm sự ma sát trong ổ bụng khi ruột co bóp.
@@ -6756,9 +6756,9 @@ Thành ống tiêu hóa từ ngoài vào trong có bốn lớp:
 - Đám rối thần kinh cơ ruột
 - Thanh mạc
 
-## 2. CHỨC NĂNG CỦA HỆ TIÊU HÓA
-### 2.1. Hoạt động cơ học
-#### 2.1.1. Đặc tính sinh lý cơ trơn ruột non
+## CHỨC NĂNG CỦA HỆ TIÊU HÓA
+### Hoạt động cơ học
+#### Đặc tính sinh lý cơ trơn ruột non
 2.1.1.1. Tính hợp bào: các tế bào cơ trơn ruột được sắp xếp thành từng bó cơ, chỉ phân cách với nhau bởi mô liên kết lỏng lẻo, có nhiều nơi các bó cơ này hòa cả vào nhau. Có các liên kết khe giữa các sợi cơ giúp cho xung động thần kinh truyền nhanh chóng từ tế bào này sang tế bào khác. Vì thế về mặt chức năng, khối cơ ruột hoạt động như một hợp bào, có nghĩa là khi một điện thế động xuất hiện tại một nơi nào đó thì nó sẽ lan truyền ra toàn bộ khối cơ.
 
 2.1.1.2. Hoạt động điện của ruột non: biểu hiện bằng hai loại sóng: sóng chậm và sóng nhọn.
@@ -6806,35 +6806,35 @@ Thời điểm 0
 
 **Hình 20.5. Trái:** Nhu động ruột. **Phải:** Cử động phân đoạn
 
-## 2.2. Hoạt động bài tiết
+## Hoạt động bài tiết
 
 Mỗi ngày trung bình có khoảng $7\text{ L}$ dịch tiêu hóa được bài tiết vào lòng ống tiêu hóa.
 
-### 2.2.1. Các tuyến tiêu hóa
+### Các tuyến tiêu hóa
 
 Các tuyến tiêu hóa bài tiết hai loại chất quan trọng là enzyme tiêu hóa và chất nhầy. Enzyme tiêu hóa có vai trò thủy phân thức ăn, biến chúng thành những phân tử có thể hấp thu được. Trong biểu mô của ống tiêu hóa có nhiều tế bào bài tiết chất nhầy. Chất nhầy giúp bôi trơn thức ăn và bảo vệ niêm mạc của ống tiêu hóa. Các tuyến nước bọt, tuyến tụy và gan có hệ thống ống dẫn đổ chất tiết vào lòng ống tiêu hóa. Ngoài ra, còn có các tuyến chuyên biệt của dạ dày và ruột bài tiết dịch dạ dày và dịch ruột.
 
-### 2.2.2. Các giai đoạn bài tiết
+### Các giai đoạn bài tiết
 
 Hoạt động bài tiết dịch tiêu hóa diễn ra theo ba giai đoạn: (1) giai đoạn tâm linh: khi thức ăn chưa vào đến dạ dày; (2) giai đoạn dạ dày: khi thức ăn vào đến dạ dày và (3) giai đoạn ruột: khi thức ăn vào đến ruột.
 
-### 2.2.3. Cơ chế kích thích các tuyến tiêu hóa
+### Cơ chế kích thích các tuyến tiêu hóa
 
 - Kích thích tại chỗ: thức ăn thường kích thích sự bài tiết, một phần do tác dụng trực tiếp lên tế bào bài tiết nằm ở bề mặt niêm mạc, một phần do kích thích hệ thần kinh ruột thông qua kích thích cơ học hay hóa học.
 - Kích thích thần kinh: hệ phó giao cảm làm tăng sự bài tiết của tuyến nước bọt, thực quản, dạ dày, tuyến Brunner của ruột non và các tuyến ở đoạn xa của ruột già. Các tuyến khác của ruột non và các tuyến của đoạn gần ruột già là do hệ thần kinh ruột. Hệ giao cảm làm tăng sự bài tiết của một số tuyến nhưng lại làm giảm lưu lượng máu đến các tuyến đó.
 - Kích thích hệ nội tiết: các hormon có vai trò quan trọng trong sự bài tiết của dạ dày, tuyến tụy và túi mật.
 
-## 2.3. Hoạt động tiêu hóa và hấp thu: ruột non là nơi tiêu hóa và hấp thu chính của cơ thể.
+## Hoạt động tiêu hóa và hấp thu: ruột non là nơi tiêu hóa và hấp thu chính của cơ thể.
 
-## 2.3.1. Sự tiêu hóa thức ăn
+## Sự tiêu hóa thức ăn
 Phản ứng căn bản của sự tiêu hóa thức ăn là phản ứng thủy phân, xảy ra như sau:
 $$R” - R’ + H_2O \xrightarrow{\text{Men tiêu hóa}} R”OH + R’H$$
 
 Cacbohydrat được amylase nước bọt và amylase tụy thủy phân thành maltose và polymer của glucose. Các men tiêu hóa trên màng các vi nhung mao ruột tiếp tục thủy phân chúng thành đường đơn để được hấp thu. Protein được thủy phân bởi pepsin dạ dày thành peptone và polypeptid. Sau đó, các men tiêu hóa protein của tuyến tụy thủy phân chúng thành polypeptid và acid amin. Các polypeptid được thủy phân tiếp bởi peptidase của vi nhung mao ruột non thành tripeptid, dipeptid và acid amin để được hấp thu. Cuối cùng peptidase bên trong tế bào biểu mô ruột thủy phân dipeptid và tripeptid thành acid amin. Lipid phải được nhũ tương hóa bởi muối mật, trước khi bị thủy phân thành acid béo và monoglyceride bởi lipase của tụy. Các sản phẩm tiêu hóa của mỡ không tan trong nước nên phải được vận chuyển trong các hạt micelle để đến các vi nhung mao và được hấp thu ở đây.
 
-## 2.3.2. Sự hấp thu thức ăn
+## Sự hấp thu thức ăn
 
-### 2.3.2.1. Diện tích hấp thu của niêm mạc ruột
+### Diện tích hấp thu của niêm mạc ruột
 Niêm mạc ruột có rất nhiều nếp gấp, làm tăng diện tích hấp thu lên ba lần. Trên bề mặt niêm mạc có rất nhiều nhung mao, làm tăng diện tích lên thêm mười lần. Mỗi tế bào nhung mao lại có nhiều vi nhung mao tạo thành bờ bàn chải, làm tăng diện tích lên thêm hai mươi lần. Ba yếu tố trên cộng lại làm tăng diện tích hấp thu lên sáu trăm lần. Do đó, diện tích hấp thu của ruột được tính vào khoảng $250\text{ m}^2$.
 
 [Hình: Cấu trúc của ruột non giúp ruột non tăng diện tích bề mặt]
@@ -6844,7 +6844,7 @@ Niêm mạc ruột có rất nhiều nếp gấp, làm tăng diện tích hấp 
 
 **Hình 20.6.** Cấu trúc của ruột non giúp ruột non tăng diện tích bề mặt
 
-### 2.3.2.2. Cơ chế hấp thu
+### Cơ chế hấp thu
 Sự hấp thu các chất dinh dưỡng, nước và điện giải xảy ra tại màng đỉnh của tế bào biểu mô ruột và tại màng đáy bên, qua đó các chất sẽ đi vào khoảng gian bào trước khi đi vào mao mạch hay mạch bạch huyết. Có hai cơ chế hấp thu là chủ động và thụ động.
 
 - Cơ chế hấp thu chủ động cần năng lượng và nguồn năng lượng có thể là ATP, glucose, oxy,... Một chất được hấp thu chủ động có thể được hấp thu ngược với bậc thang nồng độ. Sự
@@ -6853,8 +6853,8 @@ hấp thu chủ động của một ion có thể liên quan đến sự trao đ
 
 - Cơ chế hấp thu thụ động xảy ra theo bậc thang nồng độ và tốc độ vận chuyển tùy thuộc vào sự sai biệt nồng độ ngang qua màng tế bào. Sự khuếch tán tăng cường không xảy ra ngược với bậc thang nồng độ nhưng so với khuếch tán thụ động thì nó nhanh hơn. Nó cũng tỉ lệ với sự sai biệt nồng độ ngang qua màng tế bào khi sự sai biệt nồng độ thấp.
 
-## 3. TUẦN HOÀN CỦA HỆ TIÊU HÓA
-### 3.1. Tuần hoàn tạng
+## TUẦN HOÀN CỦA HỆ TIÊU HÓA
+### Tuần hoàn tạng
 
 Các mạch máu của hệ tiêu hóa là một phần của tuần hoàn tạng. Máu từ ruột, lách và tụy đi về gan qua tĩnh mạch cửa. Trong gan, máu đi qua các xoang tĩnh mạch và rời khỏi gan bằng các tĩnh mạch gan để đổ về tĩnh mạch chủ. Do đó, các tế bào Kupffer lót bên trong các xoang tĩnh mạch có thể ngăn chặn vi khuẩn và các vật lạ khác đi vào ruột không cho đi đến các phần còn lại của cơ thể. Các chất dinh dưỡng hòa tan trong nước được hấp thu tại ruột rồi đi vào các xoang tĩnh mạch, được các tế bào gan hấp thu và chuyển hóa tại đây. Các chất mỡ được hấp thu tại ruột không đi vào tĩnh mạch cửa mà đi vào các mạch bạch huyết nên đi vào hệ tuần hoàn qua ống ngực.
 
@@ -6885,15 +6885,15 @@ Khi đói, lưu lượng máu đến các cơ quan tiêu hóa tương đối th�
 
 Trong nhung mao máu lưu thông trong tiểu động mạch ngược chiều với trong tiểu tĩnh mạch. Hai mạch máu này nằm kề nhau nên phần lớn oxy trong tiểu động mạch khuếch tán trực tiếp vào máu tiểu tĩnh mạch mà không đi đến đỉnh của nhung mao. Trong điều kiện bình thường, shunt này không ảnh hưởng nhiều đến nhung mao, nhưng khi lưu lượng máu đến ruột giảm như trong trường hợp sốc tuần hoàn, phần đỉnh hay nguyên cả nhung mao bị thiếu oxy nhiều đến nỗi sẽ bị hoại tử.
 
-## 4. CÁC CƠ CHẾ ĐIỀU HÒA HỆ TIÊU HÓA
+## CÁC CƠ CHẾ ĐIỀU HÒA HỆ TIÊU HÓA
 
 Hoạt động của hệ tiêu hóa được điều hòa bởi hệ thần kinh, hệ nội tiết và cận tiết.
 
-### 4.1. Hệ thần kinh
+### Hệ thần kinh
 
 Hệ thần kinh điều hòa các hoạt động của hệ tiêu hóa bao gồm: hệ thần kinh ruột là hệ thống thần kinh nội tại của ruột và hệ thần kinh trung ương (hệ thần kinh tự chủ).
 
-#### 4.1.1. Hệ thần kinh ruột
+#### Hệ thần kinh ruột
 
 Hệ thần kinh ruột bao gồm các đám rối: đám rối thần kinh cơ nằm giữa hai lớp cơ điều khiển chủ yếu hoạt động cơ học; đám rối thần kinh dưới niêm mạc thông tin về môi trường trong lòng ruột, điều hòa lưu lượng máu và điều khiển hoạt động bài tiết, hấp thu. Trong các đám rối có các neuron hướng tâm, neuron trung gian và neuron ly tâm. Các neuron hướng tâm truyền thông tin từ các thụ thể nằm trong thành ruột như thụ thể căng, thụ thể hóa học, thụ thể cơ học, thụ thể thẩm thấu,... về đám rối. Các neuron ly tâm truyền xung động từ đám rối đến các tổ chức cơ của ruột, niêm mạc ruột, tế bào nội tiết và mạch máu. Hệ thần kinh ruột điều hòa các hoạt động của hệ tiêu hóa bằng các phản xạ tại chỗ gọi là phản xạ đường ngắn.
 
@@ -6908,7 +6908,7 @@ Hệ thần kinh ruột bao gồm các đám rối: đám rối thần kinh cơ 
 
 **Hình 20.8.** Hệ thống thần kinh ruột trong ống tiêu hóa
 
-### 4.1.2. Hệ thần kinh tự chủ
+### Hệ thần kinh tự chủ
 
 Hệ phó giao cảm phân phối cho hệ tiêu hóa chủ yếu là qua các dây thần kinh X và thần kinh cùng. Các dây này phân nhánh và tận cùng trong các đám rối của hệ thần kinh ruột, đồng thời chúng cũng chứa các dây thần kinh hướng tâm từ niêm mạc ruột. Kích thích hệ phó giao cảm sẽ gây co cơ tăng hoạt động cơ học của ruột, làm tăng bài tiết dịch tiêu hóa và giãn mạch tăng lưu lượng máu đến ruột.
 
@@ -6916,17 +6916,17 @@ Hệ giao cảm phát xuất từ đoạn ngực T5 đến đoạn lưng L2 củ
 
 Như vậy, hệ thần kinh tự chủ điều hòa các hoạt động của hệ tiêu hóa bằng các phản xạ đường dài như xung động đi từ dạ dày ruột đến các nhân thần kinh X hay tủy gai, rồi lại trở về ruột qua các phản xạ dây X, phản xạ ruột – dạ dày,...
 
-### 4.2. Hệ nội tiết
+### Hệ nội tiết
 
 Hệ tiêu hóa có các tế bào nội tiết nằm rải rác trong niêm mạc. Chúng bị kích thích bởi thức ăn (do tiếp xúc, do các chất hóa học của thức ăn) và các xung động thần kinh. Các chất nội tiết điều hòa hoạt động cơ học và bài tiết. Dạ dày bài tiết gastrin, histamin và somatostatin. Ruột non bài tiết cholecystokinin (CCK), secretin, motilin và somatostatin.
 
-### 4.3. Điều hòa ăn uống
+### Điều hòa ăn uống
 
 Việc điều hòa ăn uống được thực hiện bởi hai trung tâm nằm tại vùng hạ đồi. Các nhân bên của vùng hạ đồi tạo thành trung tâm đói và các nhân trước trong tạo thành trung tâm no. Các trung tâm này nhận các tín hiệu từ hệ tiêu hóa, từ các chất dinh dưỡng trong máu, từ hormon và từ vỏ não.
 
-#### 4.3.1. Điều hòa ăn uống ngắn hạn: là do các tín hiệu cảm giác từ hệ tiêu hóa. Khi dạ dày trống, người ta có cảm giác đói là do sự kích thích dây X bởi nồng độ glucose trong máu thấp. Kích thích dây X gây ra những co thắt dạ dày gọi là co thắt lúc đói. Ngược lại, khi căng thành dạ dày, tín hiệu từ các thụ thể cơ học theo các dây thần kinh cảm giác của dây X về kích thích trung tâm no nên ức chế trung tâm đói. Mỡ trong tá tràng kích thích sự bài tiết của cholecystokinin và hormon này lại kích thích trung tâm no.
+#### Điều hòa ăn uống ngắn hạn: là do các tín hiệu cảm giác từ hệ tiêu hóa. Khi dạ dày trống, người ta có cảm giác đói là do sự kích thích dây X bởi nồng độ glucose trong máu thấp. Kích thích dây X gây ra những co thắt dạ dày gọi là co thắt lúc đói. Ngược lại, khi căng thành dạ dày, tín hiệu từ các thụ thể cơ học theo các dây thần kinh cảm giác của dây X về kích thích trung tâm no nên ức chế trung tâm đói. Mỡ trong tá tràng kích thích sự bài tiết của cholecystokinin và hormon này lại kích thích trung tâm no.
 
-#### 4.3.2. Điều hòa dài hạn: là do nồng độ các chất dinh dưỡng trong máu, đặc biệt là glucose. Nồng độ glucose cao trong máu kích thích trung tâm no. Cũng có vai trò của acid amin và acid béo nhưng không rõ bằng. Thời tiết cũng ảnh hưởng lên việc ăn uống. Khi trời lạnh người ta ăn nhiều hơn để tăng sự tạo nhiệt và tạo mỡ để tăng sự cách nhiệt. Ngược lại khi trời nóng người ta ăn ít hơn. Giữa trung tâm điều nhiệt và trung tâm điều hòa ăn uống của vùng hạ đồi có sự tác động qua lại.
+#### Điều hòa dài hạn: là do nồng độ các chất dinh dưỡng trong máu, đặc biệt là glucose. Nồng độ glucose cao trong máu kích thích trung tâm no. Cũng có vai trò của acid amin và acid béo nhưng không rõ bằng. Thời tiết cũng ảnh hưởng lên việc ăn uống. Khi trời lạnh người ta ăn nhiều hơn để tăng sự tạo nhiệt và tạo mỡ để tăng sự cách nhiệt. Ngược lại khi trời nóng người ta ăn ít hơn. Giữa trung tâm điều nhiệt và trung tâm điều hòa ăn uống của vùng hạ đồi có sự tác động qua lại.
 
 ## CÂU HỎI TỰ LƯỢNG GIÁ
 
@@ -7018,23 +7018,23 @@ Khởi đầu của quá trình tiêu hóa là giai đoạn tiêu hóa ở miệ
 
 **Hình 21.1.** Giải phẫu miệng, hầu, thực quản
 
-## 1. HOẠT ĐỘNG CƠ HỌC Ở MIỆNG VÀ THỰC QUẢN
+## HOẠT ĐỘNG CƠ HỌC Ở MIỆNG VÀ THỰC QUẢN
 Ở miệng, thức ăn được nhào trộn với nước bọt rồi đẩy xuống thực quản, sau đó các sóng nhu động của thực quản sẽ đẩy thức ăn xuống dạ dày.
 
-### 1.1. Nhai
+### Nhai
 Nhai có vai trò nghiền nhỏ thức ăn. Khi nhai, hàm trên cố định, còn hàm dưới di động nghiền vào hàm trên. Có sự tham gia của các cơ hàm, cơ nhai và răng trong quá trình nhai. Có ba loại răng là răng cửa để cắn, răng nanh để xé và răng hàm để nghiền. Phản xạ nhai diễn ra như sau: khi thức ăn ép vào miệng sẽ ức chế các cơ nhai làm hàm dưới hạ xuống và căng cơ hàm; cơ hàm căng sẽ co lại nâng hàm dưới lên làm hai hàm khít lại đồng thời cũng ép thức ăn vào miệng gây ức chế cơ nhai trở lại giúp cho động tác nhai lặp đi lặp lại.
 
 266
 
 Nhai giữ vai trò rất quan trọng trong sự tiêu hóa vì các men tiêu hóa chỉ tác dụng trên bề mặt các phân tử thức ăn. Nhai làm tăng diện tích tiếp xúc của các mảnh thức ăn nhỏ với enzyme tiêu hóa ở miệng và tránh cho thức ăn làm trầy niêm mạc ống tiêu hóa và khiến cho thức ăn trở nên dễ nuốt. Đặc biệt, nhai giúp cho việc tiêu hóa rau và trái cây, vì rau và trái cây có vỏ cellulose là thành phần không chịu sự tiêu hóa của men, nên nhai giúp phá vỡ lớp vỏ này để enzyme có thể tiếp xúc với phần dinh dưỡng bên trong. Nhai là một hành động tự ý, nhưng được điều khiển bởi các trung tâm phản xạ trong cuống não.
 
-## 1.2. Nuốt
+## Nuốt
 
 Khởi đầu nuốt là một hành động tự ý, nhưng sau đó hoàn toàn mang tính chất phản xạ. Nuốt diễn tiến qua ba giai đoạn: miệng, hầu và thực quản.
 
-### 1.2.1. Giai đoạn miệng: là giai đoạn tự ý. Lưỡi ngắt một phần của viên thức ăn rồi cong lên, áp vào vòm khẩu cứng đẩy viên thức ăn về phía hầu. Sau giai đoạn miệng, hoạt động nuốt diễn ra một cách tự động.
+### Giai đoạn miệng: là giai đoạn tự ý. Lưỡi ngắt một phần của viên thức ăn rồi cong lên, áp vào vòm khẩu cứng đẩy viên thức ăn về phía hầu. Sau giai đoạn miệng, hoạt động nuốt diễn ra một cách tự động.
 
-### 1.2.2. Giai đoạn hầu: là một phản xạ và được điều khiển bởi trung tâm nuốt ở hành não và phần dưới cầu não. Khi thức ăn kích thích các thụ thể nuốt ở vùng hầu, xung động sẽ theo các sợi cảm giác của dây V, dây IX truyền về trung tâm nuốt. Từ trung tâm nuốt, xung động theo các dây thần kinh V, IX, X đến hầu và thực quản sẽ gây ra một loạt phản xạ co các cơ vùng hầu theo thứ tự như sau:
+### Giai đoạn hầu: là một phản xạ và được điều khiển bởi trung tâm nuốt ở hành não và phần dưới cầu não. Khi thức ăn kích thích các thụ thể nuốt ở vùng hầu, xung động sẽ theo các sợi cảm giác của dây V, dây IX truyền về trung tâm nuốt. Từ trung tâm nuốt, xung động theo các dây thần kinh V, IX, X đến hầu và thực quản sẽ gây ra một loạt phản xạ co các cơ vùng hầu theo thứ tự như sau:
 
 - Khẩu cái mềm được kéo lên đóng lỗ mũi sau, không cho thức ăn trào ngược vào mũi.
 - Các nếp khẩu hầu ở hai bên được kéo vào trong sát vào nhau tạo ra một khe để thức ăn đi qua. Khe này chỉ cho thức ăn đã được nhai kỹ đi qua, chặn lại các mảnh thức ăn lớn.
@@ -7213,7 +7213,7 @@ BS. Nguyễn Bình Thư, ThS.BS. Đặng Huỳnh Anh Thư
 
 Dạ dày là một túi cơ rỗng, là phần giãn nở của hệ tiêu hóa có chức năng như là cơ quan chứa đựng thức ăn của cơ thể. Chức năng quan trọng khác của dạ dày là chuẩn bị dưỡng trấp cho quá trình tiêu hóa ở ruột non bằng việc chia nhỏ mảnh thức ăn đã được khởi sự bởi các enzyme tiêu hóa của nước bọt, thông qua nhu động dạ dày kết hợp với co thắt cơ vòng môn vị. Ngoài ra, dạ dày còn có khả năng tiết ra acid mạnh và enzyme ly giải protein. Thức ăn sau đó được nhào trộn kỹ với dịch vị cho đến khi trở thành dưỡng trấp. Dưỡng trấp chỉ được đưa từ từ xuống tá tràng để phù hợp với khả năng tiêu hóa và hấp thu ở ruột.
 
-## 1. GIẢI PHẪU CỦA DẠ DÀY
+## GIẢI PHẪU CỦA DẠ DÀY
 
 Về mặt chức năng, dạ dày được chia thành ba phần: đáy vị, thân vị và hang vị. Chỗ nối giữa thực quản và dạ dày là tâm vị. Chỗ nối giữa dạ dày và tá tràng là môn vị, có cơ vòng môn vị. Ở khắp biểu mô của dạ dày đều có các tế bào bài tiết chất nhầy. Ở thân vị và đáy vị có các tuyến acid bài tiết HCl, pepsinogen, yếu tố nội tại và chất nhầy. Ở hang môn vị có các tuyến môn vị bài tiết gastrin, chất nhầy và somatostatin. Dạ dày có mạng lưới mạch máu và mạch bạch huyết phong phú. Hệ thần kinh tự chủ chi phối dạ dày gồm dây thần kinh phó giao cảm là dây X, dây giao cảm đi từ đám rối cổ.
 
@@ -7228,7 +7228,7 @@ Về mặt chức năng, dạ dày được chia thành ba phần: đáy vị, t
 
 **Hình 22.1.** Các vùng chức năng của dạ dày
 
-## 2. HOẠT ĐỘNG CƠ HỌC
+## HOẠT ĐỘNG CƠ HỌC
 
 **2.1. Chức năng chứa đựng thức ăn:** ở trạng thái nghỉ, dạ dày chứa khoảng $50\text{ mL}$ chất dịch. Khi thức ăn vào đến dạ dày, các thụ thể căng bị kích thích, gây phản xạ dây X làm giảm trương lực cơ ở đáy vị và thân vị, gọi là giãn tiếp nhận. Thành dạ dày phình dần ra phía ngoài giúp chứa nhiều thức ăn hơn, thức ăn được xếp thành vòng tròn đồng tâm trong thân và đáy dạ dày, thức ăn mới nằm ở giữa, thức ăn cũ nằm ở sát thành dạ dày. Do đó, dạ dày có thể giãn ra để chứa một thể tích thức ăn lên đến $1,5\text{ L}$ mà áp suất dạ dày lúc này không tăng.
 
@@ -7290,7 +7290,7 @@ Các hormon của tá tràng cũng ức chế nhu động môn vị và làm tă
 
 Bằng các cơ chế điều hòa trên đây, sự thoát thức ăn ra khỏi dạ dày được thực hiện sao cho phù hợp với khả năng xử lý thức ăn của ruột non. Sự thoát thức ăn chậm lại khi đã có quá nhiều dưỡng trấp trong tá tràng; khi dưỡng trấp quá acid, chứa nhiều protein hay mỡ; dưỡng trấp ưu trương hay gây khó chịu cho niêm mạc ruột non.
 
-## 3. HOẠT ĐỘNG BÀI TIẾT
+## HOẠT ĐỘNG BÀI TIẾT
 
 Niêm mạc dạ dày có rất nhiều tuyến. Ngoài các tế bào nhầy hiện diện ở khắp bề mặt niêm mạc dạ dày còn có các tuyến acid và các tuyến môn vị. Tuyến acid có ở đáy và thân dạ dày, được cấu tạo bởi ba loại tế bào: tế bào cổ tuyến bài tiết chất nhầy, tế bào thành bài tiết HCl và yếu tố nội tại, tế bào chính bài tiết pepsinogen. Tuyến môn vị có ở hang môn vị, được cấu tạo bởi những tế bào cổ tuyến tiết ra chất nhầy, còn tế bào G tiết ra hormon gastrin đi vào trong máu và một số tế bào nội tiết. Khoảng 2 lít dịch vị được bài tiết mỗi ngày. Dịch vị có vai trò tiếp tục sự phân nhỏ thức ăn đã được khởi sự bởi các enzyme tiêu hóa của nước bọt. Tính chất của dịch vị là không màu, quánh, pH từ 2 – 3. Thành phần gồm có các men tiêu hóa (như pepsin, lipase, gelatinase), các chất vô cơ (như HCl, ion $\text{K}^+$, $\text{Na}^+$, $\text{Mg}^{++}$, $\text{H}^+$, $\text{HPO}_4^-$, $\text{SO}_4^{2-}$); yếu tố nội tại và chất nhầy.
 
@@ -7300,9 +7300,9 @@ Niêm mạc dạ dày có rất nhiều tuyến. Ngoài các tế bào nhầy hi
 
 **Hình 22.5.** **Trái:** Tuyến acid ở đáy và thân dạ dày. **Phải:** Sự bài tiết HCl bởi tế bào thành
 
-## 3.1. Sự bài tiết của các tuyến acid
-### 3.1.1. Sự bài tiết HCl
-#### 3.1.1.1. Cơ chế bài tiết HCl
+## Sự bài tiết của các tuyến acid
+### Sự bài tiết HCl
+#### Cơ chế bài tiết HCl
 Khi bị kích thích, tế bào thành sẽ tiết ra dung dịch chứa khoảng 160 mmol/L $\text{HCl}$, pH khoảng 0,8. Ở nồng độ này, ion $\text{H}^+$ gấp 3 triệu lần trong máu động mạch. $\text{HCl}$ có vai trò tạo môi trường acid cho hoạt động của pepsin, biến đổi pepsinogen thành pepsin và diệt khuẩn. Tế bào thành có nhiều tiểu quản nội bào đổ vào lòng ống tuyến acid. $\text{HCl}$ được tạo ra trong các tiểu quản này, nghĩa là ở ngoài bào tương. Do đó khi nhuộm các tế bào thành, các tiểu quản nội bào bắt màu acid rất mạnh còn pH trong lòng tế bào là 7,0 đến 7,2.
 
 Cơ chế bài tiết $\text{HCl}$ diễn ra như sau:
@@ -7337,7 +7337,7 @@ Cơ chế bài tiết $\text{HCl}$ diễn ra như sau:
   - $Cl^-$ ---> $Cl^-$ (173 mEq/L)
   - $H_2O$ ------> $H_2O$
 
-## 3.1.1.2. Điều hòa sự bài tiết HCl
+## Điều hòa sự bài tiết HCl
 
 Sự bài tiết HCl được điều hòa bởi các chất trung gian thần kinh và các hormon: acetylcholin, GRP (gastrin releasing peptid), gastrin, histamin và somatostatin.
 
@@ -7382,11 +7382,11 @@ Ngoài chịu sự tác động gián tiếp từ hormon gastrin, tế bào thà
 
 **Hình 22.8. Sự điều hòa bài tiết acid HCl**
 
-### 3.1.2. Sự bài tiết và hoạt hóa pepsinogen
+### Sự bài tiết và hoạt hóa pepsinogen
 
 Pepsinogen là tiền chất pepsin trong dịch vị được bài tiết bởi các tế bào chính. Khi được bài tiết, pepsinogen chưa có hoạt tính, chỉ khi tiếp xúc với $\text{HCl}$, thì nó mới được hoạt hóa thành pepsin. Trong quá trình hoạt hóa này, phân tử pepsinogen có trọng lượng phân tử $42.500$ bị tách ra để tạo thành pepsin có trọng lượng phân tử $35.000$. Pepsin là một enzyme tiêu hóa protein, hoạt động ở môi trường acid ($\text{pH}$ tối ưu là $1,8 - 3,5$) và sẽ bị bất hoạt khi $\text{pH}$ lớn hơn $5$. Acetylcholin, acid dạ dày và secretin đều làm tăng sự bài tiết pepsinogen.
 
-### 3.1.3. Sự bài tiết yếu tố nội tại
+### Sự bài tiết yếu tố nội tại
 
 Yếu tố nội tại được bài tiết cùng lúc với $\text{HCl}$ bởi tế bào thành. Đây là một mucoprotein, trọng lượng phân tử $53.000$ dalton. Nó cần thiết cho sự hấp thu vitamin $\text{B}_{12}$ ở hỗng tràng.
 
@@ -7443,7 +7443,7 @@ Có nhiều chất có thể gây tổn thương cho niêm mạc dạ dày và k
 
 4.2. Sự hấp thu ở dạ dày: khả năng hấp thu ở dạ dày rất yếu vì niêm mạc dạ dày không có nhung mao và khe hở giữa các tế bào biểu mô rất hẹp vì thế rất ít chất dinh dưỡng được hấp thu tại dạ dày. Những chất được hấp thu nhiều là những chất hòa tan nhiều trong lipid. Ethanol được hấp thu nhanh chóng. Salicylate (aspirin) không bị ion hóa ở pH dạ dày, chỉ sau khi vào trong tế bào niêm mạc nó mới bị ion hóa nên gây tổn thương cho tế bào.
 
-## 5. KẾT QUẢ CÁC HOẠT ĐỘNG TIÊU HÓA CỦA DẠ DÀY
+## KẾT QUẢ CÁC HOẠT ĐỘNG TIÊU HÓA CỦA DẠ DÀY
 
 Nhờ hoạt động cơ học và bài tiết của dạ dày, thức ăn được nghiền và trộn lẫn với dịch vị thành dưỡng trấp. Trong đó, một phần nhỏ protein được tiêu hóa dang dở thành proteose và pepton, một phần tinh bột chính được tiêu hóa thành maltose dưới tác dụng của men amylase nước bọt, mỡ hầu như chưa bị phân giải.
 
@@ -7529,11 +7529,11 @@ BS. Nguyễn Bình Thư, TS.BS. Đặng Huỳnh Anh Thư
 7. Giải thích được sự hấp thu nước tại ruột non.
 8. Nêu được sự hấp thu sắt và calci tại ruột non.
 
-## 1. GIẢI PHẪU RUỘT NON
+## GIẢI PHẪU RUỘT NON
 
 Ruột non là nơi quan trọng nhất thực hiện sự tiêu hóa và hấp thu thức ăn, với sự hỗ trợ của tuyến tụy và mật.
 
-### 1.1. Ruột non
+### Ruột non
 
 Ruột non được chia thành ba đoạn: tá tràng, hỗng tràng và hồi tràng. Đoạn đầu của tá tràng gọi là hành tá tràng, do thường xuyên tiếp xúc với HCl từ dạ dày đưa xuống nên đoạn này dễ loét. Dây chằng Treitz là ranh giới giữa tá tràng và hỗng tràng. Sự phân chia giữa hỗng tràng và hồi tràng không rõ ràng vì không có ranh giới giải phẫu nào giữa hai cấu trúc này. Van hồi manh tràng ngăn sự trào ngược của phân vào ruột non.
 
@@ -7573,11 +7573,11 @@ Trong nhung mao có một mạch lưới mao mạch và mạch bạch huyết. H
 
 **1.2. Các cơ quan phụ:** các cơ quan phụ liên quan đến hoạt động tiêu hóa của ruột non là tuyến tụy, gan và túi mật.
 
-## 2. HOẠT ĐỘNG CƠ HỌC
+## HOẠT ĐỘNG CƠ HỌC
 
 Hoạt động cơ học của ruột non có vai trò nhào trộn dưỡng trấp với dịch tiêu hóa và mật và đẩy dưỡng trấp xuống ruột già.
 
-### 2.1. Các loại cử động ruột non
+### Các loại cử động ruột non
 
 **2.1.1. Co bóp phân đoạn:** khi dưỡng trấp làm căng một đoạn ruột non, sẽ gây ra những co thắt tại chỗ, mỗi chỗ co thắt dài khoảng 1 cm nên chia ruột thành những đoạn cách quãng nhau. Các cử động này giúp dưỡng trấp được nhào trộn kỹ với dịch tiêu hóa và tăng tiếp xúc với diện tích hấp thu của ruột non. Chúng xuất hiện khoảng 12 lần/phút ở tá tràng và 8 lần/phút ở hồi tràng. Tần số cao hơn ở tá tràng giúp đẩy dưỡng trấp về phía hồi tràng.
 
@@ -7591,7 +7591,7 @@ Hoạt động cơ học của ruột non có vai trò nhào trộn dưỡng tr�
 
 **2.1.4. Vận động của nhung mao:** một số sợi cơ trơn ở lớp cơ dưới niêm mạc đi vào trong nhung mao làm các nhung mao co bóp theo nhịp một cách hằng định: ngắn lại, dài ra rồi ngắn lại,... Vận động của nhung mao giúp cho dịch bạch huyết từ ống bạch huyết trung tâm chảy vào hệ bạch huyết.
 
-## 2.2. Điều hòa hoạt động cơ học của ruột non
+## Điều hòa hoạt động cơ học của ruột non
 
 Sự vận động của ruột non chủ yếu chịu sự điều hòa của hệ thần kinh ruột và tương đối độc lập với những dây thần kinh từ ngoài ruột đến. Nhu động ruột non tăng lên sau bữa ăn do phản xạ dạ dày – ruột và do các hormon gastrin, cholecystokinin, motilin và insulin. Trái lại, secretin và glucagon làm giảm nhu động ruột.
 
@@ -7599,14 +7599,14 @@ Kích thích dây X làm tăng vận động của nhung mao. Kích thích giao 
 
 Cơ thắt hồi manh tràng bình thường ở trạng thái hơi co, làm chậm sự thoát dưỡng trấp ra khỏi hồi tràng. Chỉ ngay sau ăn, phản xạ dạ dày – hồi tràng mới làm tăng nhu động hồi tràng, nên dưỡng trấp đi qua nhanh hơn. Gastrin cũng làm tăng nhu động hồi tràng và làm giãn cơ thắt hồi manh tràng. Phản xạ căng thành manh tràng có tác dụng ngược lại là làm co cơ thắt hồi manh tràng và ức chế nhu động hồi tràng.
 
-## 2.3. Các rối loạn hoạt động cơ học của ruột non
+## Các rối loạn hoạt động cơ học của ruột non
 
 Khi ruột non bị tổn thương, cơ trơn ruột bị ức chế trực tiếp, dẫn đến giảm cử động ruột; đồng thời màng bụng bị kích thích cũng gây phản xạ ức chế cử động ruột do tăng xung động noradrenergic trong các dây thần kinh tạng. Cả hai loại ức chế này dẫn đến liệt ruột sau phẫu thuật bụng. Nhu động ruột non sẽ trở lại sau $6 - 8$ giờ, tiếp theo là nhu động dạ dày, còn nhu động ruột già phải mất $2 - 3$ ngày.
 
 Tắc ruột do nguyên nhân cơ học tại một nơi nào đó, sẽ gây đau bụng dữ dội từng cơn. Đoạn ruột phía trên chỗ bị tắc phình lên, do chứa dịch và hơi. Áp suất trong đoạn ruột này tăng cao, ép các mạch máu trong thành ruột, gây thiếu máu cơ. Các dây thần kinh tạng bị kích thích, gây tăng tiết mồ hôi, hạ huyết áp và ói nhiều, hậu quả là kiềm chuyển hóa và mất nước, nếu không cấp cứu kịp thời có thể dẫn đến tử vong.
 
-# 3. HOẠT ĐỘNG BÀI TIẾT
-## 3.1. Sự bài tiết dịch tụy
+# HOẠT ĐỘNG BÀI TIẾT
+## Sự bài tiết dịch tụy
 
 [Hình: Cấu trúc tuyến tụy]
 - Tế bào ngoại tiết (tiết enzyme)
@@ -7622,21 +7622,21 @@ Tắc ruột do nguyên nhân cơ học tại một nơi nào đó, sẽ gây đ
 
 Hầu hết các chất dinh dưỡng vào trong ống tiêu hóa ở dạng đại phân tử và tế bào ruột không thể hấp thu những đại phân tử này. Do đó, cần có enzyme phân cắt các đại phân tử này thành những phân tử nhỏ hơn để tế bào ruột có thể hấp thu dễ dàng. Men tụy góp phần rất lớn trong việc tiêu hóa thức ăn. Tuyến tụy có ba loại tế bào: tế bào nội tiết, tế bào ngoại tiết và tế bào ống bài xuất. Tế bào ngoại tiết bài tiết các enzyme tiêu hóa là các protease, lipase, amylase và nuclease. Tế bào ống bài xuất bài tiết dung dịch bicarbonate vào khoảng $1.200 - 1.500\text{ mL}$. Sản phẩm hỗn hợp của tuyến tụy ngoại tiết chảy vào ống Wirsung. Ống này nối với ống mật chủ ở ống Vater rồi đổ vào tá tràng qua cơ thắt Oddi.
 
-### 3.1.1. Thành phần dịch tụy
+### Thành phần dịch tụy
 
 Chức năng chính của tuyến tụy là để trung hòa acid trong dưỡng trấp từ dạ dày đưa xuống tá tràng, đồng thời tạo môi trường pH trung tính cho sự hoạt hóa các enzyme tụy. Một chức năng quan trọng khác của tụy là sản xuất ra các enzyme để tiêu hóa thức ăn có chứa carbohydrate, chất béo và protein.
 
-#### 3.1.1.1. Các enzyme tiêu hóa
+#### Các enzyme tiêu hóa
 
 Dịch tụy gồm các enzyme tiêu hóa cacbohydrat, protein và lipid. Carbohydrate được tiêu hóa bởi amylase tụy, tiếp theo sự tiêu hóa tinh bột được khơi nguồn từ khoang miệng bởi amylase nước bọt. Amylase tụy có cấu trúc giống như amylase nước bọt nhưng tác dụng mạnh hơn nhiều lần, tiêu hóa cả tinh bột sống và chín. Amylase thủy phân tinh bột, glycogen và các cacbohydrate khác (trừ cellulose) thành maltose và các polymer của glucose. Các enzyme thủy phân protein quan trọng là trypsin, chymotrypsin và carboxy-polypeptidase. Trypsin và chymotrypsin cắt protein thành các polypeptid. Carboxy-polypeptidase cắt polypeptid ở đầu C-tận, nên phóng thích acid amin. Các enzyme thủy phân protein này được sản xuất trong tế bào nang tụy, dưới dạng không hoạt động là các tiền enzyme, trypsinogen, chymotrypsinogen và procarboxy-polypeptidse. Chúng chỉ được hoạt hóa thành enzyme hoạt động sau khi đã được bài tiết vào lòng ruột. Trypsinogen được hoạt hóa bởi enterokinase do niêm mạc ruột non bài tiết khi tiếp xúc với dưỡng trấp và còn có thể tự hoạt hóa. Chymotrypsinogen và procarboxypolypeptidase là do trypsin hoạt hóa. Trong khi bài tiết các enzyme tiêu hóa protein tế bào tụy cũng bài tiết chất ức chế trypsin (antitrypsin). Chất này được dự trữ trong bào tương bao chung quanh các hạt bài tiết, nên ngăn ngừa sự hoạt hóa của trypsin bên trong tế bào bài tiết và ống bài xuất. Enzyme tiêu hóa mỡ là lipase tụy, thủy phân triglycerid thành acid béo và monoglycerid; cholesterol esterase cắt acid béo ra khỏi cholesterol este; phospholipase cắt các acid béo ra khỏi phospholipid.
 
-#### 3.1.1.2. Ion bicacbonat
+#### Ion bicacbonat
 
 [Hình: Cơ chế bài tiết $HCO_3^-$ của tế bào ống dẫn tuyến tụy]
 
 Nồng độ bicacbonat trong dịch tụy cao hơn nhiều so với trong huyết tương (100 mEq/L so với 24 mEq/L). Sự bài tiết bicacbonat diễn ra theo cơ chế sau: (1) $HCO_3^-$ và $H^+$ được tạo ra do sự phân ly $H_2CO_3$; (2) $HCO_3^-$ được chuyên chở chủ động vào lòng ống bài xuất; (3) $H^+$ được trao đổi với $Na^+$ ở mặt tế bào tiếp xúc với mạch máu; (4) $Na^+$ đi vào tế bào, khuếch tán vào lòng ống; (5) sự di chuyển của $HCO_3^-$ và $Na^+$ vào lòng ống tạo ra một bậc thang thẩm thấu, kéo theo sự di chuyển của nước vào lòng ống, tạo ra dung dịch bicacbonat. Khi dung dịch này chảy qua ống bài xuất, $Cl^-$ được hoán đổi với $HCO_3^-$. Sự hoán đổi này nhiều hay ít tùy thuộc vào vận tốc dịch tụy chảy qua ống bài xuất. Nếu dịch chảy nhanh sẽ không có thời gian cho sự hoán đổi và nồng độ $HCO_3^-$ trong dịch tụy sẽ cao hơn.
 
-### 3.1.2. Điều hòa sự bài tiết dịch tụy
+### Điều hòa sự bài tiết dịch tụy
 
 Các chất ảnh hưởng lên sự bài tiết dịch tụy là acetylcholine, gastrin, cholecystokinin và secretin. Giống như dịch vị, dịch tụy được bài tiết theo ba giai đoạn: đầu, dạ dày và ruột.
 
@@ -7659,11 +7659,11 @@ Các phản xạ thần kinh gây bài tiết dịch vị cũng kích thích dâ
 
 Trong khi secretin có vai trò trong kích thích tế bào ống tụy thì cholecystokinin đóng vai trò quan trọng ở mức độ tế bào ngoại tiết. Tế bào I ở ruột non sản xuất ra cholecystokinin khi thức ăn đến ruột non, đặc biệt là các acid béo tự do và amino acid. Sự bài tiết cholecystokinin được điều hoà bởi hai yếu tố: một là do các yếu tố bài tiết cholecystokinin (CCK-releasing factor) do tế bào cận tiết ở ruột non bài tiết khi có chất béo hoặc protein, hai là monitor peptid do tế bào ngoại tiết tụy sản xuất vào trong dịch tụy.
 
-## 3.2. Sự bài tiết mật
+## Sự bài tiết mật
 
 Mật ban đầu được tạo ra bởi các tế bào gan chứa lượng lớn acid mật, cholesterol và các thành phần hữu cơ khác. Sau đó đi qua các ống dẫn, mật có thêm sự bài tiết của $Na^+$ và $HCO_3^-$ vào dịch mật. Mật được đưa xuống tá tràng bởi hệ thống dẫn mật hoặc được dự trữ trong túi mật. Khoảng $600 - 1.000\text{ mL}$ mật được bài tiết mỗi ngày. Thể tích tối đa của túi mật là 30 đến $60\text{ mL}$, trong khi lượng bài tiết trong 12 giờ khoảng $450\text{ mL}$ vẫn có thể dự trữ được. Do niêm mạc túi mật hấp thu liên tục nước, $Na^+$, $Cl^-$ và các chất điện giải khác. Sự hấp thu của nước và các chất điện giải là do sự vận chuyển tích cực của $Na^+$ qua tế bào biểu mô túi mật. Do đó, các thành phần khác của mật như muối mật, cholesterol, lecithin, bilirubin được cô đặc trong túi mật. Bình thường mật được cô đặc khoảng 5 lần, khả năng cô đặc tối đa có thể tới 12 đến 20 lần.
 
-### 3.2.1. Thành phần của mật
+### Thành phần của mật
 
 Thành phần chủ yếu của mật là muối mật, chiếm khoảng $50\%$ các chất hòa tan của mật. Ngoài ra, trong mật còn có bilirubin, cholesterol, lecithin, ion và nước. Thành phần mật ở gan và túi mật khác nhau. Trong quá trình cô đặc ở túi mật, nước và phần lớn các chất điện giải (trừ $Ca^{++}$) được tái hấp thu qua tế bào biểu mô túi mật. Muối mật, cholesterol, lecithin được cô đặc ở túi mật.
 
@@ -7683,13 +7683,13 @@ Thành phần chủ yếu của mật là muối mật, chiếm khoảng $50\%$ 
 | $\text{Cl}^-$ | $100\text{ mEq/L}$ | $25\text{ mEq/L}$ |
 | $\text{HCO}_3^+$ | $28\text{ mEq/L}$ | $10\text{ mEq/L}$ |
 
-### 3.2.2. Chức năng của dịch mật
+### Chức năng của dịch mật
 
 Nhũ tương hóa mỡ bởi muối mật là bước đầu tiên tiêu hóa mỡ. Muối mật làm giảm sức căng bề mặt của các hạt mỡ, với các cử động của nhu động ruột làm vỡ những hạt mỡ thành nhiều hạt có kích thước nhỏ rất nhỏ để các men lipase tác dụng trên bề mặt các hạt mỡ đó.
 
 Hòa tan các hạt mỡ trong nước bằng cách kết hợp với muối mật tạo các hạt micelle. Trên bề mặt nhung mao ruột có một lớp dịch được gọi là lớp dịch không di động (unstirred water layer). Lớp dịch không di động này làm giảm hấp thu lipid vì lipid không tan được trong nước của lớp dịch không di động này. Muối mật là dẫn xuất của cholesterol, nhưng khác cholesterol ở chỗ là nó tan được trong nước. Muối mật là phân tử phân cực có đầu ưa nước và kỵ nước. Các hạt micelle có thể tan trong nước nhờ các nhóm ưa nước của muối mật. Cơ chế này làm tăng nồng độ các sản phẩm của lipid trong lớp nước không di động này, nhờ đó các tế bào ruột hấp thu các sản phẩm tiêu hóa lipid theo cơ chế khuếch tán thụ động. Vì muối mật có đầu kỵ nước nên đi vào màng tế bào kém, đây cũng là một đặc điểm quan trọng để đảm bảo cho việc hấp thu chất béo ở hồng tràng vì cần có một nồng độ muối mật nhất định để tạo thành hạt micelle và thường nồng độ muối mật trong ruột luôn cao hơn nồng độ muối mật cần thiết này.
 
-## 3.2.3. Tuần hoàn ruột – gan của muối mật
+## Tuần hoàn ruột – gan của muối mật
 
 Muối mật sau khi được tiết vào tá tràng, đến hồng tràng $94\%$ sẽ được tái hấp thu tích cực qua niêm mạc ruột rồi theo tĩnh mạch cửa về gan. Tại đây, toàn bộ muối mật được hấp thu vào tế bào gan và sau đó bài tiết vào mật. Số lượng nhỏ muối mật đào thải theo phân sẽ được thay thế bằng muối mật mới tiết ra ở gan. Sự tái tuần hoàn của muối mật được gọi là tuần hoàn ruột – gan.
 
@@ -7703,7 +7703,7 @@ Muối mật sau khi được tiết vào tá tràng, đến hồng tràng $94\%
 
 **Hình 23.7.** Cơ chế tạo hạt micelle của muối mật
 
-## 3.2.4. Điều hòa sự bài tiết mật
+## Điều hòa sự bài tiết mật
 
 Khi muối mật đến đoạn cuối cùng của hồi tràng, $94\%$ được tái hấp thu và bài tiết chúng trở lại vào mật. Do đó, lượng muối mật được bài tiết tùy thuộc vào lượng muối mật được hấp thu. Ngoài ra, sự bài tiết mật cũng chịu sự điều hòa của secretin. Sau ăn vài giờ, sự bài tiết mật có thể tăng gấp đôi dưới tác dụng của secretin. Tuy nhiên, secretin chỉ kích thích tế bào biểu mô ống mật bài tiết nước và thành phần ion của mật chứ không kích thích tế bào gan sản xuất mật đầu. Dây X và chủ yếu là cholecystokinin làm tăng sự co thắt của túi mật, để phóng thích mật vào tá tràng. CCK còn làm giãn cơ thắt Oddi.
 
@@ -7722,17 +7722,17 @@ Khi muối mật đến đoạn cuối cùng của hồi tràng, $94\%$ được
   1. Co bóp túi mật
   2. Giảm co thắt cơ vòng Oddi
 
-## 3.3. Sự bài tiết dịch ruột non
+## Sự bài tiết dịch ruột non
 
 [Hình: Hình 23.9. Tuyến Lieberkuhn]
 - Tế bào cổ tuyến
 - Tế bào biểu mô tuyến
 - Tế bào Paneth
 
-### 3.3.1. Sự bài tiết chất nhầy của ruột non:
+### Sự bài tiết chất nhầy của ruột non:
 các tuyến Brunner ở khu trú đoạn đầu tá tràng, từ môn vị đến bóng Vater tá tràng, có vai trò bài tiết chất nhầy để bảo vệ thành tá tràng khỏi tác dụng tiêu hóa của dịch vị. Các tuyến này bài tiết nhầy khi thức ăn kích thích niêm mạc tá tràng, kích thích bởi dây X hay secretin. Hệ giao cảm ức chế sự bài tiết của các tuyến này, nên đây là một trong những yếu tố khiến cho vùng này dễ bị loét.
 
-### 3.3.2. Sự bài tiết dịch của ruột non:
+### Sự bài tiết dịch của ruột non:
 các tuyến Lieberkuhn hiện diện trên khắp niêm mạc ruột non, là những hốc nhỏ nằm giữa các nhung mao. Các tế bào tiết một chất dịch giống dịch ngoại bào, mỗi ngày khoảng $1.800\text{ mL}$, pH khoảng $7,5-8$.
 
 Cơ chế bài tiết dịch ruột như sau: ion $\text{Cl}^-$ được bài tiết từ tế bào biểu mô vào hốc Lieberkuhn theo cơ chế vận chuyển tích cực, ion $\text{Na}^+$ khuếch tán thụ động theo ion $\text{Cl}^-$. Ion $\text{HCO}_3^-$ cũng được bài tiết tích cực từ tế bào biểu mô vào hốc Lieberkuhn. Tất cả ion này tạo ra áp lực thẩm thấu kéo nước vào trong hốc. Dịch này được hấp thu nhanh chóng bởi các nhung mao, giúp hòa tan các chất trong dưỡng trấp sẽ được hấp thu bởi nhung mao.
@@ -7772,7 +7772,7 @@ Các monosacaride sau đó sẽ được hấp thu vào khoảng gian bào bằn
 
 **Hình 23.11. Cơ chế đồng vận chuyển glucose và $\text{Na}^+$**
 
-## 4.2. Tiêu hóa và hấp thu protein
+## Tiêu hóa và hấp thu protein
 
 Protein trong thức ăn hàng ngày chủ yếu là acid amin chuỗi dài nối với nhau bằng liên kết peptid giữa nhóm carboxyl và nhóm amino. Protein là thành phần cấu trúc cơ bản của tế bào và tham gia trong mọi hoạt động chức năng của tế bào. Bên cạnh vai trò tổng hợp protein tế bào, acid amin cũng là nguồn cung cấp nitrogen quan trọng. Protein tìm thấy chủ yếu ở cơ, ngoài ra còn có ở tế bào, dịch và chất tiết của cơ thể. Các enzyme và nhiều hormon đều là protein. Protein bao gồm acid amin và có trọng lượng phân tử từ vài ngàn tới vài trăm ngàn. Có hơn 20 loại acid amin cấu tạo nên protein, trong đó có 9 loại acid amin được coi là "thiết yếu" vì được cung cấp từ thức ăn. Những acid amin không thiết yếu cũng cần cho sự tổng hợp protein nhưng cơ thể có thể tự tổng hợp chúng.
 
@@ -7797,7 +7797,7 @@ Protein phần lớn là được cung cấp bởi thức ăn gọi là protein 
 | | Serine |
 | | Tyrosine |
 
-## 4.2.1. Tiêu hóa protein
+## Tiêu hóa protein
 
 Protein được pepsin dạ dày thủy phân thành proteose, pepton và polypeptid. Các chất này được thủy phân tiếp bởi trypsin, chymotrypsin và carboxypolypeptidase của tụy thành oligopeptid, tripeptid, dipeptid và các acid amin. Các men tiêu hóa protein này ban đầu được bài tiết ở tụy dưới dạng tiền men, không hoạt động. Sau đó vào ruột non thì được enteropeptidase trên bề mặt của ruột non chuyển đổi trypsinogen thành trypsin. Trypsin được tạo ra sẽ tiếp tục làm chất xúc tác chuyển đổi các tiền men khác thành các men hoạt động.
 
@@ -7809,7 +7809,7 @@ Các sản phẩm của quá trình tiêu hóa protein bởi men tụy khi đế
 
 [Hình: Hình 23.12. Tiêu hóa protein]
 
-## 4.2.2. Hấp thu protein
+## Hấp thu protein
 
 Các acid amin được hấp thu chủ yếu qua bờ bàn chải theo cơ chế đồng vận chuyển với $\text{Na}^+$ giống như đối với glucose. Dipeptid và tripeptid sử dụng những kênh vận chuyển khác với hấp thu amino acid. Kênh vận chuyển peptid ưu tiên vận chuyển những tripeptid hay dipeptid có đuôi glycin hoặc lysin. Chỉ một số ít acid amin được chuyên chở theo cơ chế khuếch tán được hỗ trợ giống như đối với fructose. Acid amin được hấp thu chủ yếu ở phần trên ruột non. Sau khi ruột hấp thu dipeptids và tripeptids, peptidase trong tế bào chất sẽ tiếp tục thủy phân chúng thành acid amin. Sau đó, các acid amin được chuyên chở qua màng đáy bên bằng cơ chế khuếch tán được hỗ trợ, rồi từ dịch ngoại bào khuếch tán vào mao mạch.
 
@@ -7819,7 +7819,7 @@ Trong trường hợp tụy giảm tiết nặng, sự tiêu hóa protein có th
 
 Hình 23.13. Cơ chế hấp thu protein
 
-## 4.3. Tiêu hóa và hấp thu lipid
+## Tiêu hóa và hấp thu lipid
 
 Lipid có trong thức ăn chủ yếu dạng triglyceride (chiếm hơn 90%). Ngoài ra, còn có những loại lipid khác như cholesterol và phospholipid và các vitamin tan trong dầu như vitamin A, D, K và E. Chức năng của lipid là dự trữ năng lượng, thành phần cấu tạo nên màng tế bào và là phân tử tín hiệu tế bào. Triglycerid trong mô mỡ là dạng năng lượng dự trữ chính trong cơ thể. Cơ thể có thể tự tổng hợp lipid khi cần, trừ những acid béo cần thiết. Acid béo cần thiết là những acid béo mà cơ thể không thể tự tổng hợp và cần lấy từ trong nguồn thức ăn. Có ba loại acid béo cần thiết, đó là acid linoleic, acid linolenic và acid arachidonic. Acid linolenic là acid béo omega-3, trong khi acid arachidonic và acid linoleic thuộc về nhóm acid béo omega-6. Những acid béo cần thiết này có nhiều trong hải sản, hạt lanh, dầu đậu nành, dầu cải, rau có lá, quả óc chó.
 
@@ -7827,7 +7827,7 @@ Lipid có trong thức ăn chủ yếu dạng triglyceride (chiếm hơn 90%). N
 - Mỡ --> Mật + cử động nhào trộn --> Mỡ nhũ tương hóa
 - Mỡ nhũ tương hóa --> Lipase tụy --> Acid béo và 2-monoglycerid
 
-## 4.3.1. Tiêu hóa lipid
+## Tiêu hóa lipid
 
 Phần lớn sự tiêu hóa mỡ là do các men tiêu hóa mỡ của tụy: lipase, cholesterol esterase và phospholipase. Trước khi được tiêu hóa, các phân tử lipid phải được phân thành các hạt mỡ nhỏ để tăng diện tích tiếp xúc với các men. Hiện tượng này được gọi là sự nhũ tương hóa (emulsification). Dưới tác dụng cơ học của dạ dày và ruột non, các giọt mỡ được phân thành các hạt mỡ nhỏ. Muối mật và lecithin là những phân tử lưỡng cực gồm một cục ưa nước và một cục kỵ nước. Khi kết hợp với các hạt mỡ, chúng sẽ quay đầu ưa nước ra ngoài và đầu kỵ nước vào trong. Kết quả là làm giảm sức căng bề mặt của các hạt mỡ, khiến chúng không tập hợp trở lại thành các giọt mỡ. Phần lớn mỡ được tiêu hóa thành acid béo và monoglyceride.
 
@@ -7854,7 +7854,7 @@ Phần lớn sự tiêu hóa mỡ là do các men tiêu hóa mỡ của tụy: l
 - Lipid không phân cực
 - Muối mật
 
-## 4.3.2. Hấp thu lipid
+## Hấp thu lipid
 
 Lipid được hấp thu ở tá tràng và phần trên hồng tràng. Acid béo và monoglyceride được hòa tan trong phần trung tâm của các hạt micelle tạo ra bởi các muối mật và được chuyên chở dưới dạng này đến bờ bàn chải. Khi tiếp xúc với nhung mao, acid béo và monoglyceride khuếch tán ngay vào trong tế bào còn muối mật vẫn ở lại trong lòng ruột và đi đến hồi tràng để được tái hấp thu ở đây.
 
@@ -7862,11 +7862,11 @@ Trong mạng lưới nội bào nhẵn, chúng kết hợp trở lại thành tr
 
 Trong một số trường hợp lâm sàng, lipid được tiêu hóa và hấp thu giảm dẫn đến sự thiếu hụt lượng acid béo thiết yếu, loại acid béo phụ thuộc hoàn toàn vào thức ăn do cơ thể không thể tự tổng hợp được, để cơ thể có thể hoạt động bình thường. Hay một số trường hợp giảm tiết ở tuyến tụy, dẫn đến thiếu enzyme tiêu hóa mỡ gây ra tình trạng phân mỡ (steatorrhea) trong lâm sàng. Ngoài ra, những rối loạn bài tiết mật, như bệnh gan cấp hay mạn tính, làm thiếu muối mật để nhũ tương các hạt mỡ thành các hạt micelle, gây giảm hấp thu chất béo. Hay những bệnh lý gen gây thiếu hụt apoprotein lưu thông trong máu, từ đó làm hạn chế khả năng tạo thành các hạt chylomicron nên không thể vận chuyển chất béo được hấp thu gây tích tụ giọt lipid trong tế bào chất của ruột. Thêm vào đó, sự giảm hấp thu lipid sẽ kéo theo giảm hấp thu những vitamin tan trong lipid (A, D, E, K) gây thiếu hụt vitamin trong cơ thể.
 
-## 4.4. Hấp thu nước và điện giải
+## Hấp thu nước và điện giải
 
 Nước và các chất điện giải được chuyên chở theo cả hai chiều, từ lòng ruột vào mao mạch hay từ mao mạch vào lòng ruột, chủ yếu là qua các liên kết vòng bịt giữa các tế bào.
 
-### 4.4.1. Hấp thu nước
+### Hấp thu nước
 
 [Hình: Sự hấp thu nước ở ruột]
 - Nước ăn uống vào
@@ -7885,7 +7885,7 @@ Hình 23.16. Sự hấp thu nước ở ruột
 
 Sự hấp thu nước phụ thuộc vào độ chênh lệch áp suất thẩm thấu của lòng ruột và máu, nên nước có thể di chuyển ra hay vào trong đường ruột (bài tiết và hấp thu). Độ thẩm thấu của máu khoảng 300 mOsm/kg $H_2O$. Khi ăn thức ăn ưu trương vào (ví dụ khoảng 600 mOsm/kg $H_2O$) thì ban đầu nước sẽ đi ra lòng ruột theo bậc thang thẩm thấu. Nhưng sau đó, ruột non hấp thu chất dinh dưỡng và chất điện giải làm giảm độ thẩm thấu của lòng ruột xuống, từ đó nước được hấp thu vào máu. Vậy nên đối với bữa ăn ưu trương, nước chủ yếu được hấp thu ở đoạn hồi tràng và đại tràng. Theo đó, khi ăn thức ăn nhược trương (ví dụ khoảng 200 mOsm/kg $H_2O$, nước được hấp thu vào máu ngay ở tá tràng và hỗng tràng).
 
-## 4.4.2. Hấp thu $Na^+$
+## Hấp thu $Na^+$
 
 Đường tiêu hóa hấp thu một lượng lớn $Na^+$, chỉ có $0,5\%$ $Na^+$ bị mất trong phân. Hỗng tràng hấp thu hơn một nửa trong tổng số $Na^+$, hồi tràng và đại tràng hấp thu phần còn lại.
 
@@ -7895,11 +7895,11 @@ $Na^+$ được chuyên chở chủ động qua màng đáy bên vào khoảng g
 
 Ở hồi tràng và đại tràng, $Na^+$ vẫn trao đổi với $H^+$ tạo ra $H_2O$ và $CO_2$ như trên. Nhưng kênh đồng vận chuyển $Na^+$ với các monoglycerid hay acid amin giảm nhiều do các chất này hầu như đã được hấp thu ở hỗng tràng. Ngoài ra, $HCO_3^-$ được tạo ra trong tế bào ruột non sẽ trao đổi với $Cl^-$, đưa $Cl^-$ từ lòng ruột vào trong tế bào qua kênh $\text{Cl}^-$/$HCO_3^-$, sau đó qua khỏi màng đáy bên rồi kết hợp với $Na^+$ tạo muối.
 
-## 4.4.3. Hấp thu $Cl^-$
+## Hấp thu $Cl^-$
 
 Tại hỗng tràng, hấp thu $Na^+$ chủ động tạo ra sự khác biệt điện thế trong và ngoài lớp nhầy ruột non, làm $Cl^-$ theo bậc thang thẩm thấu sẽ đi vào màng đáy bên qua nút liên kết giữa các tế bào. Trong hồi tràng và đại tràng, $HCO_3^-$ được xuất chủ động vào lòng, trao đổi với $Cl^-$.
 
-## 4.4.4. Hấp thu bicarbonat
+## Hấp thu bicarbonat
 
 Khi $Na^+$ được hấp thu qua màng biểu mô ruột, $H^+$ hoán đổi với $Na^+$ và đi vào lòng ruột. Tại đây, $H^+$ kết hợp với $HCO_3^-$ để thành $H_2CO_3$, rồi phân ly thành $H_2O$ và $CO_2$. $H_2O$ ở lại trong lòng ruột, còn $CO_2$ khuếch tán từ lòng ruột vào máu, sau đó được thải ra ở phổi.
 
@@ -7931,8 +7931,8 @@ Vitamin tan trong nước B, C được hấp thu bằng cơ chế khuếch tán
 
 Vitamin $B_{12}$ có vai trò quan trọng trong việc tạo ra các tế bào hồng cầu. Vitamin $B_{12}$ được hấp thu bằng cách gắn với yếu tố nội tại ở dạ dày, đến ruột phức hợp $B_{12}$ - yếu tố nội tại gắn vào thụ thể trên tế bào hồng tràng và sau đó $B_{12}$ được đưa vào bên trong tế bào. Nếu không có yếu tố nội tại, chỉ có một ít $B_{12}$ được hấp thu theo cơ chế khuếch tán. Những người thiếu hụt vitamin $B_{12}$ do cơ thể thiếu yếu tố nội tại một thời gian dài sẽ bị thiếu máu.
 
-## 4.5.2. Hấp thu muối khoáng
-### 4.5.2.1. Hấp thu calci
+## Hấp thu muối khoáng
+### Hấp thu calci
 
 $\text{Ca}^{2+}$ trong chế độ ăn hầu hết có nguồn gốc từ thịt và sản phẩm từ sữa. Khoảng 40% $\text{Ca}^{2+}$ được hấp thu chủ yếu là ở tá tràng và hỗng tràng. Quá trình hấp thu calci diễn qua qua ba giai đoạn. Từ lòng ruột vào tế bào, có một chất chuyên chở calci ở màng tế bào biểu mô, do vitamin D hoạt hóa. Trong tế bào ruột, calci liên kết với protein tạo thành $\text{CaBP}$ ($\text{Ca}^{2+}$ binding). Từ tế bào qua màng đáy bên vào khoảng gian bào, calci khuếch tán qua bơm $\text{Ca}^{2+}$-ATPase, hay hoán đổi với $\text{Na}^+$. Lượng calci được hấp thu tăng lên theo nhu cầu của cơ thể (trẻ em đang lớn, phụ nữ mang thai hay cho con bú) và phụ thuộc vào calci lưu hành trong huyết tương. Muối mật hỗ trợ sự hấp thu calci, vì làm tăng sự hấp thu vitamin D. Khi nồng độ calci giảm, tuyến cận giáp sẽ tiết hormon chuyển đổi vitamin D (1,25-dihydroxyvitamin D3) ở thận, từ đó kích thích tổng hợp $\text{CaBP}$ và $\text{Ca}^{2+}$ ATPase tăng hấp thu $\text{Ca}^{2+}$.
 
@@ -7944,7 +7944,7 @@ $\text{Ca}^{2+}$ trong chế độ ăn hầu hết có nguồn gốc từ thịt
 
 **Hình 23.17.** Hấp thu calci
 
-### 4.5.2.2. Hấp thu sắt
+### Hấp thu sắt
 
 [Hình: Hình 23.18. Hấp thu sắt]
 - Nhãn: Mở, Tế bào ruột, Máu, Heme, Heme oxygenase, Protein vận chuyển, Fe, DMT-1, Ferritin, Transferrin, Transferrin-Fe
@@ -7987,7 +7987,7 @@ Kẽm có vai trò quan trọng trong quá trình trao đổi chất. Kẽm thư
 
 Khi trên 50% ruột non bị cắt bỏ hay nối ruột, sự hấp thu các chất dinh dưỡng và vitamin bị ảnh hưởng nghiêm trọng, gọi là hội chứng kém hấp thu. Những nguyên nhân khác cũng gây kém hấp thu là suy tụy, tăng tiết acid quá mức (làm giảm thủy phân mỡ), tăng sinh vi khuẩn (làm tăng thủy phân muối mật kết hợp).
 
-# 5. KẾT QUẢ CÁC HOẠT ĐỘNG TIÊU HÓA Ở RUỘT NON
+# KẾT QUẢ CÁC HOẠT ĐỘNG TIÊU HÓA Ở RUỘT NON
 
 Nhờ các men tiêu hóa của dịch tụy, dịch ruột và muối mật, các thức ăn là protein, lipid, glucid được tiêu hóa thành những sản phẩm có thể hấp thu được là các acid amin, monosaccharid, acid béo, glycerol. Các chất này sau đó được hấp thu qua niêm mạc ruột.
 
@@ -8069,7 +8069,7 @@ BS. Nguyễn Bình Thư, TS.BS. Đặng Huỳnh Anh Thư
 
 Ruột già gồm có manh tràng, kết tràng lên, kết tràng ngang, kết tràng xuống, kết tràng xích-ma (sigma) và trực tràng. Chức năng của kết tràng là hấp thu nước và chất điện giải từ dưỡng trấp và tích trữ phân cho đến khi phân được tống thoát.
 
-## 1. GIẢI PHẪU RUỘT GIÀ
+## GIẢI PHẪU RUỘT GIÀ
 
 Ruột già gồm có manh tràng, kết tràng lên, kết tràng ngang, kết tràng xuống, kết tràng sigma và trực tràng. Chiều dài ruột già khoảng $100\text{ cm}$. Đường kính của ruột già lớn hơn của ruột non. Các sợi của lớp cơ ngoài tập hợp thành ba dãy cơ dọc có chiều dài ngắn hơn phần còn lại của ruột, vì thế thành ruột già giữa các dãy cơ dọc có hình dạng như những túi nhỏ. Do đó, dù niêm mạc ruột già không có nhung mao, nhờ các túi nên dưỡng trấp trong lòng ruột được nhào trộn qua lại, thay đổi mặt tiếp xúc với niêm mạc. Nhờ vậy, trong $1.000\text{ mL}$ dưỡng trấp từ ruột non xuống ruột già, chỉ có $80 - 150\text{ mL}$ là không được hấp thu và được đưa ra ngoài trong phân. Van hồi manh tràng là màng ngăn giữa đại tràng và ruột non, là van một chiều chỉ cho phép dưỡng trấp đi từ hồi tràng xuống ruột già nên ngăn được sự trào ngược của phân vào ruột non. Ở manh tràng và ruột thừa có những nang bạch huyết riêng rẽ.
 
@@ -8077,16 +8077,16 @@ Ruột già gồm có manh tràng, kết tràng lên, kết tràng ngang, kết 
 
 **Hình 24.1.** Cấu trúc ruột già và vị trí van hồi manh tràng
 
-## 2. HOẠT ĐỘNG CƠ HỌC CỦA RUỘT GIÀ
+## HOẠT ĐỘNG CƠ HỌC CỦA RUỘT GIÀ
 
 Hoạt động cơ học của ruột già có vai trò làm tăng hiệu quả hấp thu nước và chất điện giải và tống thoát phân ra ngoài.
 
-## 2.1. Các cử động của ruột già
+## Các cử động của ruột già
 **2.1.1. Cử động phân đoạn:** ruột già được chia thành các đoạn giống như các túi, trong lòng ruột dưỡng trấp được nhào trộn qua lại và tiếp xúc với niêm mạc ruột già để tăng hấp thu.
 **2.1.2. Nhu động:** các sóng nhu động đẩy thức ăn về phía trực tràng. Dưỡng trấp được đẩy dọc theo ruột già với vận tốc chậm (5 cm/giờ), có khi phải mất 48 tiếng để qua hết ruột già.
 **2.1.3. Cử động toàn thể:** khoảng 3 – 4 lần trong ngày có những cử động toàn thể đẩy nhanh dưỡng trấp về phía trực tràng. Tần số co thắt của trực tràng thường cao hơn của kết tràng sigma, nên phân lại đi ngược lên kết tràng sigma, giải thích vì sao trực tràng thường trống và thuốc đặt hậu môn được đẩy lên kết tràng.
 
-## 2.2. Sự tống thoát phân
+## Sự tống thoát phân
 Trong phần lớn thời gian trực tràng không chứa phân. Khi có cử động toàn thể phân được đẩy vào trực tràng gây ra phản xạ co thắt trực tràng và giãn cơ thắt hậu môn. Cơ thắt hậu môn trong là cơ trơn, cơ thắt hậu môn ngoài là cơ vân được điều khiển tự ý. Khi phân làm căng thành trực tràng, các tín hiệu hướng tâm dẫn đến sự co thắt của kết tràng xuống, kết tràng sigma và trực tràng. Khi nhu động đi về phía hậu môn, cơ thắt hậu môn trong giãn ra, tạo cảm giác muốn đại tiện. Nếu chưa thuận tiện, cơ chế điều khiển tự ý vẫn duy trì sự co thắt của cơ thắt hậu môn ngoài. Khi đó, cơ thắt hậu môn trong sẽ trở lại và trực tràng lại giãn ra, để chứa lượng phân chưa được tống thoát. Khi thuận tiện, cả hai cơ thắt đều giãn, cơ hoành và cơ bụng co lại, làm tăng áp suất bên trong bụng nhằm tống thoát phân ra ngoài. Các hành động tự ý cũng giúp tống thoát phân như gây giãn tự ý cơ thắt hậu môn ngoài, hít vào sâu, đóng nắp thanh môn, co cơ hô hấp và cơ thành bụng để làm tăng áp suất ổ bụng.
 
 [Hình: Thần kinh chi phối cho hoạt động tổng thoát phân ở ruột già]
@@ -8102,7 +8102,7 @@ Trong phần lớn thời gian trực tràng không chứa phân. Khi có cử �
 
 **Hình 24.2.** Thần kinh chi phối cho hoạt động tổng thoát phân ở ruột già
 
-## 2.3. Các rối loạn hoạt động cơ học của ruột già
+## Các rối loạn hoạt động cơ học của ruột già
 Táo bón là tình trạng đi tiêu không thường xuyên hay khó khăn. Thông thường có từ 2 – 3 lần tống thoát phân trong một tuần. Nguyên nhân có thể là do thiếu các hạch đám rối thần kinh cơ trong kết tràng (bệnh Hirschsprung), chấn thương cột sống, chế độ ăn ít chất xơ, tổn thương hậu môn, yếu cơ thành bụng,...
 
 Tiêu chảy là tình trạng tăng số lần đi tiêu hay tăng tính chất lỏng và thể tích phân. Nguyên nhân có thể là: (1) sự hiện diện của các chất không được hấp thu trong lòng ruột, kéo theo nước vào lòng ruột do cơ chế thẩm thấu (như khi thiếu lactaz); (2) niêm mạc ruột tăng bài tiết dịch và các chất điện giải (ví dụ khi bị nhiễm vi khuẩn Escherichia coli hay do các khối u kích thích sự bài tiết) và (3) tăng nhu động ruột (như khi nối ruột).
@@ -8217,9 +8217,9 @@ BS. Nguyễn Bình Thư, TS.BS. Đặng Huỳnh Anh Thư
 5. Trình bày được chức năng chuyển hóa bilirubin của gan.
 6. Trình bày được chức năng bài tiết mật của gan.
 
-## 1. CẤU TRÚC GIẢI PHẪU VÀ MÔ HỌC CỦA GAN
+## CẤU TRÚC GIẢI PHẪU VÀ MÔ HỌC CỦA GAN
 
-### 1.1. Cấu tạo tiểu thùy gan
+### Cấu tạo tiểu thùy gan
 
 [Hình: Giải phẫu và mô học của tiểu thùy gan]
 - Nhãn hình:
@@ -8250,11 +8250,11 @@ Hình 25.1. Giải phẫu và mô học của tiểu thùy gan
 
 Ở vùng ranh giới giữa các tiểu thùy gan là đường đi của bộ ba cửa gồm: ống dẫn mật (bile duct), tiểu tĩnh mạch cửa (portal vein) và tiểu động mạch gan (hepatic artery). Các tiểu tĩnh mạch cửa và các tiểu động mạch gan đổ máu vào trong các mao mạch kiểu xoang (sinusoid), (khoảng trống giữa các bè tế bào gan), sau đó về tĩnh mạch trung tâm, cuối cùng theo ba tĩnh mạch trên gan (tĩnh mạch trên gan phải, tĩnh mạch trên gan giữa, tĩnh mạch trên gan trái) đổ vào tĩnh mạch chủ dưới. Thông thường, thời gian để máu đi từ các tiểu tĩnh mạch cửa qua các bè gan đến tĩnh mạch trung tâm mất khoảng 8,4 giây. Các mao mạch kiểu xoang được lót bởi các tế bào nội mô và các tế bào Kupffer. Lớp tế bào nội mô này nằm cách với lớp tế bào gan một khoảng, gọi là khoảng Disse hay khoảng cạnh xoang (perisunosiod space). Khoảng Disse liên hệ trực tiếp với các mạch bạch huyết.
 
-## 1.2. Các loại tế bào trong gan
+## Các loại tế bào trong gan
 
 Các tế bào trong gan có thể phân thành ba loại: (1) tế bào nhu mô (parenchymal cell) gồm tế bào gan (hepatocyte) và biểu mô đường mật (bile duct epithelia); (2) tế bào xoang (sinusoidal cell) nằm trong xoang gan, gồm tế bào nội mô xoang gan (hepatic sinusoidal endothelial cell), tế bào Kupffer và tế bào “hốc” (pit cell) và (3) tế bào quanh xoang (perisinusoidal cell) hay còn gọi là tế bào hình sao (hepatic stellate cell) nằm trong khoảng Disse. Trong đó, các tế bào gan (hepatocyte) chiếm khoảng 60% ở người trưởng thành.
 
-### 1.2.1. Tế bào nhu mô (parenchymal cell)
+### Tế bào nhu mô (parenchymal cell)
 
 1.2.1.1. Tế bào gan (hepatocyte): là những tế bào đa diện, kích thước lớn, đường kính 20 – 30 µm. Tế bào gan rất giàu các bào quan, thích ứng với hoạt động sinh tổng hợp và chuyển hóa cao. Đây là những tế bào chủ lực để thực hiện hầu hết các chức năng gan (được đề cập trong bài này). Chúng là những tế bào biểu mô phân cực, màng tế bào gồm ba vùng chuyên biệt:
 - Vùng xoang hay màng đáy bên (basolateral): chiếm 37%, tiếp xúc trực tiếp với huyết tương thông qua cửa sổ của các tế bào nội mô xoang gan. Phần này cho phép trao đổi nước cũng như các chất hòa tan giữa huyết tương và tế bào gan theo cả hai chiều.
@@ -8263,27 +8263,27 @@ Các tế bào trong gan có thể phân thành ba loại: (1) tế bào nhu mô
 
 1.2.1.2. Tế bào biểu mô đường mật (bile duct epithelia, cholangiocyte): gồm hai nhóm: tế bào biểu mô đường mật lớn (large cholangiocyte) và tế bào biểu mô đường mật nhỏ (small cholangiocyte), tương ứng với đường kính của các ống mật trong gan. Sự biểu hiện các cytochrome P450 phụ thuộc enzyme monooxygenase tạo ưu thế cho các tế bào nhỏ trong việc chống lại các chất chuyển hóa độc hại. Ví dụ, cytochrome P450 2E1 giúp các tế bào biểu mô nhỏ có khả năng kháng lại carbon tetrachloride. Ống mật không phải là ống dẫn thụ động, mà đóng vai trò chủ động trong sự bài tiết và tái hấp thu các thành phần của dịch mật.
 
-## 1.2.2. Tế bào xoang (sinusoidal cell)
+## Tế bào xoang (sinusoidal cell)
 
-### 1.2.2.1. Tế bào nội mô xoang gan (hepatic sinusoidal endothelial cell):
+### Tế bào nội mô xoang gan (hepatic sinusoidal endothelial cell):
 chiếm khoảng 20% tổng số tế bào trong gan. Trên tế bào này tồn tại nhiều cửa sổ, tạo thành hình dạng như tấm lưới lọc. Không giống như các tế bào nội mô tại mao mạch các nơi khác, chúng không có các liên kết tế bào, mà chỉ đơn giản là nằm chồng lên nhau. Sự xuất hiện của nhiều cửa sổ và vắng mặt màng nền cho phép huyết tương đi vào khoảng Disse và tiếp xúc trực tiếp với các tế bào gan. Những hạt phân tử lớn như lipoprotein chylomicron cũng có thể qua lớp nội mô dễ dàng. Tuy tính thấm của lớp tế bào nội mô cao nhưng chúng vẫn có tính chọn lọc nhất định, ví dụ như nồng độ protein lấy lấy từ khoảng Disse luôn thấp hơn trong huyết tương khoảng 10%. Điều này là do đường kính của các cửa sổ được kiểm soát bởi khung xương tế bào, đáp ứng với sự thay đổi trong môi trường hóa học.
 
-### 1.2.2.2. Tế bào Kupfer:
+### Tế bào Kupfer:
 là những đại thực bào mô chuyên biệt, chiếm 80-90% quần thể đại thực bào cố định trong cơ thể. Tế bào này có nguồn gốc từ các bạch cầu đơn nhân, chứa nhiều túi ẩm bào và thực bào, có chức năng loại bỏ các chất ngoại lai và các vi khuẩn độc hại trong máu tĩnh mạch cửa (theo dòng máu qua các mao mạch ở đường tiêu hóa). Sự hiện diện của hệ thống lysosome phong phú phản ánh vai trò nổi bật của các tế bào này trong việc thoái giáng các chất thu nhận từ dòng máu. Ngoài ra, chúng cũng có vai trò quan trọng trong việc phá hủy những thành phần không mong muốn trong cơ thể như: phức hợp fibrin – fibrinogen, các hồng cầu già, các phức hợp miễn dịch,...
 
-### 1.2.2.3. Tế bào hố (pit cell):
+### Tế bào hố (pit cell):
 chính là các tế bào NK (natural killer cell), có nguồn gốc ngoài gan, nằm chủ yếu trong lòng xoang, gần các tế bào Kupfer. Tế bào chất chứa nhiều hạt dày đặc và có các chân giả. Các hạt trong tế bào chất có hình dạng giống như các hốc (pit) dưới kính hiển vi, vì vậy mà có tên là tế bào hốc (pti cell). Chúng có đời sống ngắn và có chức năng giết các tế bào u cũng như loại bỏ các tế bào nhiễm virus trong gan. Hoạt động tiêu hủy tế bào của chúng trội hơn so với các tế bào NK trong hệ tuần hoàn. Ngoài ra, chúng còn tham gia kiểm soát sự tăng trưởng, biệt hóa của tế bào gan và trong vấn đề thải ghép gan.
 
-## 1.2.3. Tế bào quanh xoang (perisinusoidal cell) hay tế bào hình sao (stellate cell):
+## Tế bào quanh xoang (perisinusoidal cell) hay tế bào hình sao (stellate cell):
 còn được gọi là tế bào Ito, hoặc tế bào dự trữ vitamin A, hoặc tế bào dự trữ chất béo (lipocyte). Chúng thuộc hệ thống tế bào hình sao thấy trong tụy, phổi, thận, ruột non. Tế bào hình sao nằm giữa giường nội mô và nhu mô gan (khoảng Disse). Tế bào trung mô này chiếm $5-8\%$ số tế bào trong gan, có vai trò quan trọng trong sự giữ cân bằng vi môi trường tại gan. Chúng biểu hiện các thụ thể với RBP (retinol-binding protein), làm trung gian cho sự nhập bào của phức hợp RBP-retinol.
 
 Trong trường hợp tổn thương gan mạn tính, các tế bào hình sao bị hoạt hóa thành nguyên bào sợi. Chúng mất retinoid và tăng cường tổng hợp các thành phần chất nền ngoại bào như: collagen, proteoglycan, glycoprotein kết dính, dẫn đến hình thành mô sẹo. Hoạt hóa tế bào sao chính là hiện tượng trung tâm trong quá trình xơ hóa gan (hepatic fibrosis). Sự hoạt hóa bắt đầu từ hoạt động cận tiết của các tế bào bên cạnh như: nội mô xoang gan, tế bào Kupfer, tế bào gan, tiểu cầu, bạch cầu. Tế bào nội mô tạo ra fibronectin và chuyển TGF-$\beta$ thành dạng hoạt động. TGF-$\beta$ sau đó gắn lên thụ thể trên tế bào hình sao và kích hoạt tế bào này. Lipopolysaccharides (LPS) của vi khuẩn đường ruột đến gan, gắn lên thụ thể TLR-4 (Toll-like receptor 4) trên tế bào Kupfer, làm tăng cường tác động của TGF-$\beta$ trên tế bào hình sao qua hai cơ chế: (1) kích thích tế bào Kupfer tăng tiết TGF-$\beta$ và (2) hoạt hóa yếu tố NF-$\kappa$B (nuclear factor kappa B) thông qua protein điều hòa MyD88 (myeloid differentiation response protein), làm giảm số lượng thụ thể giả (pseudoreceptor) của TGF-$\beta$ Bambi (bone morphogenic protein and activin membrane-bound inhibitor), gây tăng nhạy cảm của tế bào hình sao với TGF-$\beta$.
 
-## 2. CHỨC NĂNG CỦA HỆ THỐNG TUẦN HOÀN GAN
+## CHỨC NĂNG CỦA HỆ THỐNG TUẦN HOÀN GAN
 
 Tĩnh mạch cửa cung cấp $70-80\%$ nguồn máu đến gan, động mạch gan cung cấp lượng máu còn lại. Dù phần áp oxy máu tĩnh mạch thấp nhưng do lưu lượng máu tĩnh mạch cửa cao nên oxy cung cấp cho mô vẫn ngang bằng với lượng oxy máu động mạch.
 
-### 2.1. Chức năng dự trữ máu
+### Chức năng dự trữ máu
 
 Gan có khả năng dự trữ khoảng $650\text{ mL}$ máu trong cả hệ thống động mạch, tĩnh mạch và mao mạch kiểu xoang. Bình thường, áp lực tĩnh mạch cửa là $10\text{ mmHg}$, áp lực tĩnh mạch trên gan là $5\text{ mmHg}$, trong khi đó áp lực động mạch gan lên đến khoảng $90\text{ mmHg}$. Do đó, để đảm bảo áp lực của xoang gan thấp hơn áp lực tĩnh mạch cửa, thì áp lực trong động mạch gan phải được giảm xuống đáng kể dọc theo chiều dài động mạch trước khi hợp lưu vào xoang. Việc điều chỉnh áp lực này tạo nên mối quan hệ nghịch đảo giữa dòng chảy trong động mạch gan và tĩnh mạch cửa, được giải thích theo lượng adenosine dọc theo mạch máu. Theo giả thiết, adenosine được sản xuất một lượng cố định. Khi dòng chảy tĩnh mạch cửa thấp (lúc nghỉ ngơi), adenosine ít được cuốn trôi theo mạch máu nên còn tồn đọng lại nhiều và gây giãn mạch trong gan, làm tăng thể tích máu, giúp gan dự trữ một lượng máu lớn. Ngược lại, khi dòng chảy tĩnh mạch cửa cao (trong và sau khi ăn), lượng adenosine thấp làm giảm bớt hiện tượng giãn mạch, tránh tình trạng tăng áp lực trong gan, gây thoát dịch vào khoảng kẽ theo định luật Starling.
 
@@ -8291,13 +8291,13 @@ Tính chất "đàn hồi" này của gan giúp điều hòa thể tích máu to
 
 Trong xơ gan, khi nhu mô bị phá hủy và được thay thế bằng mô sợi, các mạch máu trong gan bị cản trở lưu thông do sự chèn ép, tạo nên hiện tượng tăng áp tĩnh mạch cửa. Nếu áp suất tĩnh mạch tăng cao, dịch trong lòng mạch sẽ thấm vào khoảng kẽ và mạch bạch huyết và qua bề mặt màng bao gan thấm vào ổ bụng, gây ra tình trạng báng bụng (ascite). Đồng thời, áp lực trong các nhánh tĩnh mạch cửa ngoài gan cũng tăng lên, gây giãn các búi mạch tại lách và đường tiêu hóa (như tại thực quản, dạ dày, ruột non, ruột già), gây nhiều biến chứng nguy hiểm, nhất là vỡ giãn tĩnh mạch thực quản và cường lách.
 
-### 2.2. Chức năng đệm các chất dinh dưỡng: lớp tế bào nội mô của các mao mạch kiểu xoang có tính thấm rất cao, nên phần lớn các chất dinh dưỡng đến từ hệ tiêu hóa đều được hấp thu nhanh chóng vào khoảng gian bào trong nhu mô gan (khoảng Disse). Hiện tượng này giúp cho nồng độ các chất dinh dưỡng không tăng quá cao trong máu tuần hoàn ngay sau bữa ăn. Sau đó, gan sẽ biến đổi chúng thành những chất thích hợp hơn và phóng thích vào máu với nồng độ đã được điều chỉnh.
+### Chức năng đệm các chất dinh dưỡng: lớp tế bào nội mô của các mao mạch kiểu xoang có tính thấm rất cao, nên phần lớn các chất dinh dưỡng đến từ hệ tiêu hóa đều được hấp thu nhanh chóng vào khoảng gian bào trong nhu mô gan (khoảng Disse). Hiện tượng này giúp cho nồng độ các chất dinh dưỡng không tăng quá cao trong máu tuần hoàn ngay sau bữa ăn. Sau đó, gan sẽ biến đổi chúng thành những chất thích hợp hơn và phóng thích vào máu với nồng độ đã được điều chỉnh.
 
-### 2.3. Chức năng lọc vi khuẩn: máu từ mao mạch ruột chứa nhiều vi khuẩn, nhưng sau khi đi qua các mao mạch kiểu xoang, các vi khuẩn này bị tế bào Kupffer thực bào. Vì thế, số vi khuẩn thoát ra khỏi hàng rào lọc này hầu như không đáng kể.
+### Chức năng lọc vi khuẩn: máu từ mao mạch ruột chứa nhiều vi khuẩn, nhưng sau khi đi qua các mao mạch kiểu xoang, các vi khuẩn này bị tế bào Kupffer thực bào. Vì thế, số vi khuẩn thoát ra khỏi hàng rào lọc này hầu như không đáng kể.
 
-## 3. CHỨC NĂNG TỔNG HỢP PROTEIN CỦA GAN
+## CHỨC NĂNG TỔNG HỢP PROTEIN CỦA GAN
 
-### 3.1. Sự biểu hiện gen tại tế bào gan
+### Sự biểu hiện gen tại tế bào gan
 
 So với hầu hết các cơ quan, gan biểu hiện một lượng lớn các gen. Hơn $90\%$ protein huyết tương và khoảng $15\%$ tổng khối lượng protein trong cơ thể được sản xuất tại gan.
 
@@ -8335,35 +8335,35 @@ Các protein khác trong huyết tương được gan tổng hợp như: bổ th
 
 *(Dữ liệu từ "Katz N, Jungermam K. Metabolic heterogeneity of the liver. In: Tavoloni N, Berk PD, editors. Hepatic Transport and Bile Secretion: Physiology and Pathophysiology. New York: Raven Press; 1993" và "Putnan FW. Progress in plasma proteins. In: The Plasma Proteins: Structure, Function, and Genetic Control. Orlando: Academic Press; 1984").*
 
-## 3.2. Vai trò của thụ thể nhân (nuclear receptor) trong biểu hiện gen tại gan
+## Vai trò của thụ thể nhân (nuclear receptor) trong biểu hiện gen tại gan
 
 Sự điều biến các con đường chuyển hóa và các cơ chế khử độc trong gan đòi hỏi sự phối hợp ức chế một số gen này và tăng biểu hiện một số gen khác. Trong nhiều trường hợp, sự phối hợp này thực hiện qua trung gian các thụ thể nhân như: RXR (retinoid X receptor), LXR (liver X receptor), FXR (farnesoid X receptor), CAR (constitutive androstane receptor), PPAR (peroxisome proliferator activator receptor) và TR (thyroid hormon receptor). Ví dụ, thụ thể nhân CAR điều hòa sự biểu hiện của các protein làm trung gian cho việc thu nhận bilirubin gián tiếp vào tế bào gan, dự trữ bilirubin, glucuronic hóa bilirubin và bài tiết bilirubin trực tiếp vào đường mật.
 
 Các thụ thể nhân làm trung gian cảm ứng hoặc ức chế gen nhờ các phân tử nhỏ không phải là protein. Ví dụ, phenobarbital gắn với CAR trong tế bào chất, làm CAR di chuyển vào nhân, do đó kích thích cảm ứng nhiều gen có thành phần gắn với CAR (CAR-binding elements) trên vùng điều hòa. Tương tự, acid mật gắn với FXR, fibrate gắn với PPAR, hormon giáp (T3, T4) gắn với TR. Trong đa số các trường hợp, thụ thể nhân hoạt động bằng cách hình thành nhị phân dị hợp (heterodimer) với RXR, mặc dù một số có thể hoạt động ở dạng đơn phân di hợp (homodimer).
 
-## 3.3. Enzyme huyết tương: các protein dùng trong chẩn đoán tổn thương gan
+## Enzyme huyết tương: các protein dùng trong chẩn đoán tổn thương gan
 
 Gan là nơi tổng hợp các enzyme huyết tương như: AST (aspartat aminotransferase), ALT (alanin aminotransferase), alkalin phosphatase,...
 
-### 3.3.1. Các aminotransferase huyết thanh
+### Các aminotransferase huyết thanh
 
 Hai loại aminotransferase (còn gọi là transaminase) quan trọng nhất là ALT (hay SGPT: serum glutamic pyruvic transaminase) và AST (hay SGOT: serum glutamic oxaloacetic transaminase). Chúng có vai trò xúc tác chuyển nhóm $\alpha$-amino của alanine và L-acid aspartic tương ứng cho nhóm $\alpha$-keto của acid ketoglutamic (xem *Mục 6. Chức năng chuyển hóa acid amin của gan*). Enzyme AST hiện diện cả trong tế bào chất và ti thể, phân bố rộng khắp cơ thể; được tìm thấy trong gan, cơ tim, cơ xương, thận, não, tụy, phổi, bạch cầu và hồng cầu. Trong khi đó, enzyme ALT hầu như chỉ hiện diện trong tế bào chất, cũng được tìm thấy ở nhiều cơ quan, nhưng nồng độ cao nhất là trong gan, do đó ALT là chỉ dấu đặc hiệu hơn cho tổn thương gan. Aminotransferase huyết thanh là chất chỉ dấu nhạy cảm nhất trong tổn thương tế bào gan, được sử dụng để xác định bệnh gan từ những năm 1950. Tăng nồng độ aminotransferase tương phản ánh: (1) sự tổn thương ở những mô giàu enzyme này hoặc (2) sự thay đổi tính thấm của màng tế bào cho phép ALT và AST thoát vào huyết tương. Tuy nhiên, hoại tử tế bào gan không nhất thiết gây giải phóng aminotransferase và mức độ tăng aminotransferase cũng có thể không tương ứng với độ nặng của tổn thương gan.
 
 Aminotransferase không có chức năng trong huyết thanh. Chúng có thời gian bán hủy khoảng vài ngày, có thể bị hủy bởi các tế bào võng nội mô, trong đó AST bị hủy nhanh hơn ALT. Giá trị bình thường của aminotransferase thay đổi rất rộng giữa các phòng xét nghiệm, nhưng giá trị được thống nhất nhiều nhất là $< 30\text{ U/L}$ đối với nam và $< 19\text{ U/L}$ với nữ.
 
-### 3.3.2. Các alkaline phosphatase
+### Các alkaline phosphatase
 
 Thuật ngữ alkaline phosphatase dùng để chỉ một nhóm các isoenzyme phân bố rộng khắp cơ thể. Ở người lớn, các isoenzyme này có tầm quan trọng nhất đối với gan và xương, vì đây là nguồn chính của alkaline phosphatase trong huyết tương. Alkaline phosphatase có thời gian bán hủy khoảng 7 ngày, thường tăng trong các bệnh lý gan mật. Nồng độ của alkaline phosphatase trong huyết tương thay đổi theo tuổi. Thanh niên có nồng độ cao gấp hai lần so với người trưởng thành, tương ứng với giai đoạn phát triển xương. Sau 30 tuổi, nồng độ alkaline phosphatase có xu hướng tăng lên, ở nữ nhiều hơn ở nam, nguyên nhân chưa biết rõ. Nếu bệnh nhân có alkaline phosphatase tăng cao, GGT (gamma glutamyl transpeptidase) và 5'-nucleotidase được sử dụng để phân biệt nguồn gốc từ gan hay từ xương.
 
-#### 3.3.2.1. Gamma Glutamyl Transpeptidase (GGT)
+#### Gamma Glutamyl Transpeptidase (GGT)
 
 GGT được tìm thấy trên màng tế bào của nhiều mô trong cơ thể, gồm gan (cả tế bào nhu mô gan và tế bào biểu mô đường mật), thận, tụy, lách, tim, não. GGT huyết tương có thể thấy ở người bình thường, không khác biệt giữa nam nữ và không tăng trong thai kỳ. Tăng GGT có độ nhạy cao trong các bệnh lý gan và tắc mật, tuy nhiên do độ đặc hiệu thấp nên giá trị còn hạn chế. GTT cũng tăng trên những bệnh nhân uống rượu, độ nhạy thay đổi từ $52 - 94\%$, nhưng độ đặc hiệu cũng thấp. GGT không tăng trong bệnh xương, do đó, được dùng để xác định nguồn gốc của những trường hợp tăng alkaline phosphatase.
 
-#### 3.3.2.2. 5'-Nucleotidase (5'NT)
+#### 5'-Nucleotidase (5'NT)
 
 5'NT nằm trên màng tế bào gan ở vùng tiếp xúc với xoang gan và tiểu quản mật, chức năng chưa rõ. 5'NT cũng được tìm thấy trong ruột non, não, tim, mạch máu và tụy nội tiết. Nồng độ của 5'NT trong huyết thanh không bị ảnh hưởng bởi giới tính, chủng tộc, nhưng thay đổi theo tuổi, giá trị thấp nhất ở trẻ em, tăng dần và đạt bình nguyên ở khoảng 50 tuổi. 5'NT cũng không tăng trong bệnh xương, do vậy vai trò chính yếu là để xác định nguồn gốc những trường hợp tăng alkaline phosphatase.
 
-## 4. CHỨC NĂNG CHUYỂN HÓA CARBOHYDRATE CỦA GAN
+## CHỨC NĂNG CHUYỂN HÓA CARBOHYDRATE CỦA GAN
 
 Gan tham gia điều chỉnh sự trao đổi của nhiều chất dinh dưỡng trong cơ thể như carbohydrate, chất béo và protein; giúp đảm bảo duy trì nồng độ các chất ở mức hằng định.
 
@@ -8380,7 +8380,7 @@ Nồng độ glucose trong máu luôn được duy trì ổn định cho hoạt 
 
 **Hình 25.2.** Tổng quát về chuyển hóa carbohydrate tại tế bào gan
 
-### 4.1. Sự hấp thu và bài xuất glucose tại tế bào gan
+### Sự hấp thu và bài xuất glucose tại tế bào gan
 
 Glucose là phân tử quan trọng trong con đường chuyển hóa năng lượng, bởi vì nó có thể chuyển đổi thành các acid amin, acid béo và glycogen (chất dự trữ chính của glucose). Glucose được thu nhận vào tế bào gan qua kênh GLUT-2 (glucose transporter 2) nằm trên vùng màng tiếp xúc với xoang gan, theo kiểu khuếch tán được tạo thuận lợi. Kênh này hoạt động độc lập với tình trạng chuyển hóa và nồng độ insulin, cho phép glucose vận chuyển qua màng theo cả hai hướng. Như vậy, gan có thể thu nhận glucose khi glucose huyết tăng và phóng thích glucose vào máu khi glucose huyết giảm. Insulin không làm tăng biểu hiện kênh GLUT-2 lên bề mặt tế bào, nhưng kích thích lộ trình tín hiệu nội bào làm chuyển glucose thành G-6-P (glucose-6-phosphate) qua hoạt động của enzyme glucokinase. Chính vì vậy, sau bữa ăn, dù nồng độ glucose máu tăng cao nhưng nồng độ glucose trong tế bào gan luôn ở mức thấp, tạo nên gradient nồng độ thuận lợi cho sự vận chuyển glucose vào nội bào.
 
@@ -8395,12 +8395,12 @@ Glucose là phân tử quan trọng trong con đường chuyển hóa năng lư�
 
 **Hình 25.3. Hấp thu glucose vào tế bào gan**
 
-## 4.2. Phản ứng chuyển hóa glucose-6-phosphate (G-6-P) tại tế bào gan
-### 4.2.1. Sự tạo thành glucose-6-phosphate từ glucose
+## Phản ứng chuyển hóa glucose-6-phosphate (G-6-P) tại tế bào gan
+### Sự tạo thành glucose-6-phosphate từ glucose
 Glucose sau khi vào tế bào gan nhanh chóng được chuyển thành glucose-6-phosphate (G-6-P), giúp điều chỉnh nồng độ glucose trong gan, từ đó điều phối dòng nhập bào hay xuất bào của glucose. Sự chuyển đổi glucose thành G-6-P được xúc tác bởi hai enzyme: hexokinase và glucokinase (GK). Hexokinase có thể tham gia phản ứng với một vài cơ chất hexose khác nhau; trong khi glucokinase (còn gọi là hexokinase type 4) chỉ đặc hiệu riêng cho glucose, biểu hiện ưu thế ở gan và tụy. Glucokinase có ái lực thấp nhưng có dung lượng cao với glucose, do đó không bị ức chế bởi sản phẩm G-6-P của phản ứng. Mức độ hoạt động của glucokinase sẽ điều hòa nồng độ glucose trong tế bào gan, quyết định sự thu nhận glucose từ huyết tương. Glucokinase được hoạt hóa bởi insulin và bị ức chế bởi glucagon. Đói cũng làm giảm hoạt động của glucokinase, do đó thúc đẩy dòng glucose xuất bào từ gan. Đột biến gen glucokinase liên quan đến một số trường hợp hiếm gặp gây thể bệnh đái tháo đường ở người trưởng thành trẻ tuổi (MODY: maturity-onset diabetes of young adults).
-### 4.2.2. Sự chuyển đổi glucose-6-phosphate thành glucose
+### Sự chuyển đổi glucose-6-phosphate thành glucose
 Sự chuyển đổi G-6-P thành glucose được xúc tác bởi enzyme glucose-6-phosphatase (G-6-Pase) nằm trong lưới nội chất. Hoạt động của enzyme G-6-Pase tăng lên khi đói, làm tăng nồng độ glucose trong tế bào gan, dẫn đến dòng xuất bào của glucose vào các mao mạch xoang gan qua các kênh GLUT-2. Thiếu hụt enzyme này gây bệnh gan do ứ đọng glycogen type Ia. Sự vận chuyển G-6-P vào lưới nội chất qua trung gian một protein vận chuyển, khi thiếu hụt protein này gây bệnh gan do ứ đọng glycogen type Ib.
-## 4.3. Quá trình tổng hợp và thoái giáng glycogen tại tế bào gan
+## Quá trình tổng hợp và thoái giáng glycogen tại tế bào gan
 Sự tổng hợp và thoái giáng glycogen được điều hòa bởi hormon và các chất dinh dưỡng tại chỗ. Có hai enzyme quan trọng tham gia vào sự chuyển hóa glycogen tại gan theo hướng ngược chiều nhau: (1) **enzyme glycogen synthase**, được hoạt hóa bởi sự khử phosphoryl hóa, xúc tác phản ứng gắn UDP-glucose để kéo dài chuỗi glycogen và (2) **enzyme glycogen phosphorylase**, được hoạt hóa bởi sự phosphoryl hóa, xúc tác phản ứng thủy phân glycogen.
 
 Sau bữa ăn, glucose huyết tăng lên, glucose vào tế bào gan, được chuyển thành G-6-P (glucose-6-phosphate), rồi sau đó là G-1-P (glucose-1-phosphate) và UDP-glucose
@@ -8419,9 +8419,9 @@ Hormon insulin hoạt hóa enzyme glycogen synthase và ức chế enzyme glycog
 
 Như vậy, glycogen dự trữ trong gan (chiếm $7 - 10\%$ trọng lượng gan) là nguồn glucose sẵn có nhanh chóng để cung cấp cho các mô phụ thuộc glucose như hồng cầu, võng mạc, tủy thận và não. Nguồn glycogen trong gan đủ để cung cấp glucose đến 2 ngày, trước khi phản ứng tân tạo glucose từ lactate xảy ra. Trong khi đó, glycogen dự trữ trong cơ xương chỉ được sử dụng tại chỗ, không được đưa ra lại huyết tương như ở gan, do cơ thiếu enzyme G-6-Pase.
 
-## 4.4. Quá trình đường phân và tân tạo glucose tại tế bào gan
+## Quá trình đường phân và tân tạo glucose tại tế bào gan
 
-### 4.4.1. Quá trình đường phân (glycolysis)
+### Quá trình đường phân (glycolysis)
 
 Glucose sau khi vào tế bào gan được phosphory hóa thành G-6-P, đây là điểm nút đầu tiên để đi vào ba con đường chuyển hóa năng lượng độc lập nhau:
 
@@ -8433,7 +8433,7 @@ Glucose sau khi vào tế bào gan được phosphory hóa thành G-6-P, đây l
 
 Theo quá trình đường phân (Hình 25.5), G-6-P được đồng phân hóa thành F-6-P (fructose-6-phosphate, Dưới tác dụng của **enzyme PFK-1 (phosphofructokinase-1)**, F-6-P chuyển thành F-$1,6\text{-P}_2$ (fructose-1,6-diphosphate). Chất này tiếp tục được enzyme aldolase phân cắt thành hai phân tử đường 3 carbon (triose) là: DHAP (dihydroxy-acetone phosphate) và GADP (glyceraldehyde-3-phosphate), DHAP có thể được đồng phân hóa thành GADP. Sau đó, GADP tiếp tục trải qua 4 phản ứng liên tiếp để tạo thành PEP (phosphoenolpyruvate) và 8 phân tử ATP. Cuối cùng, PEP được enzyme PK (pyruvate kinase) chuyển thành pyruvate và hai phân tử ATP. Pyruvate là một điểm nút khác trên con đường chuyển hóa, từ đó tiếp tục tạo thành acetyl-CoA và đi vào chu kỳ acid tricarboxylic hiếu khí trong ti thể. Theo đó, pyruvate chuyển thành sản phẩm cuối cùng là nước và $CO_2$, đồng thời tạo ra 15 ATP đối với mỗi phân tử pyruvate. Các sản phẩm khác của chu kỳ acid tricarboxylic là tiền chất của acid béo (citrate) hoặc các acid amin.
 
-## 4.4.2. Quá trình tân tạo glucose (gluconeogenesis)
+## Quá trình tân tạo glucose (gluconeogenesis)
 
 **Sơ đồ: Quá trình đường phân và tân tạo glucose**
 - Đường phân
@@ -8460,7 +8460,7 @@ Tân tạo glucose là quá trình sản sinh glucose từ các nguồn không p
 
 Tân tạo glucose và đường phân (glycolysis) thực chất là hai con đường ngược chiều nhau, là hai mặt của quá trình chuyển hóa glucose trong tế bào gan (Hình 25.5). Quá trình đường phân bẻ gãy đường 6 carbon (glucose) thành hai phân tử đường 3 carbon (pyruvate) để tạo ra năng lượng cho tế bào hoạt động, trong khi quá trình tân tạo glucose tiêu dùng năng lượng để tổng hợp ngược lại glucose từ pyruvate.
 
-## 4.4.3. Sự điều hòa quá trình đường phân và tân tạo glucose tại tế bào gan
+## Sự điều hòa quá trình đường phân và tân tạo glucose tại tế bào gan
 
 **Sơ đồ:**
 - Glucose <--> Fructose 6-phosphate
@@ -8498,7 +8498,7 @@ Có hai giai đoạn điều hòa quan trọng trong sự chuyển hóa glucose 
 
 Như vậy, tùy thuộc vào nhu cầu glucose của cơ thể trong từng thời điểm, gan sẽ kích thích quá trình này và ức chế quá trình kia. Sự điều hòa hai quá trình này trong tế bào gan được thực hiện bởi nồng độ các chất dinh dưỡng tại chỗ và các tín hiệu hormon. Insulin làm tăng biểu hiện các enzyme tham gia đường phân (enzyme PFK-1, PFK-2 và PK); đồng thời ức chế biểu hiện các enzyme tham gia tân tạo glucose (enzyme F-1,6-P2ase và PEPCK). Các hormon khác như glucagon, catecholamine, GH, cortisol,... có vai trò ngược lại.
 
-## 4.5. Sự chuyển hóa galactose tại tế bào gan
+## Sự chuyển hóa galactose tại tế bào gan
 
 **Sơ đồ: Sự chuyển hóa galactose tại tế bào gan**
 - Galactose
@@ -8515,7 +8515,7 @@ Như vậy, tùy thuộc vào nhu cầu glucose của cơ thể trong từng th�
 
 Lactose, phân tử disaccharide chính trong sữa người và bò, được phân tách thành hai đơn phân là galactose và glucose trong đường tiêu hóa. Tại gan, galactose được phosphoryl hóa bởi enzyme galactokinase tạo thành Ga-1-P (galactose-1-phosphate). Chất này phản ứng với UDP-glucose (uridine diphosphate-glucose) để tạo thành UDP-galactose và G-1-P (glucose 1-phosphate) nhờ enzyme uridylyltransferase. Tiếp theo, UDP-galactose được đồng phân hóa thành UDP-glucose (do enzyme UDP-glucose-4-epimerase xúc tác), từ đó tạo ra G-1-P và G-6-P. Vì vậy, tương tự như glucose, galactose có thể tham gia vào quá trình đường phân tạo năng lượng, hoặc tổng hợp glycogen.
 
-## 4.6. Sự chuyển hóa fructose tại tế bào gan
+## Sự chuyển hóa fructose tại tế bào gan
 
 **Sơ đồ: Hình 25.8. Sự chuyển hóa fructose tại tế bào gan và mối liên hệ với chuyển hóa glucose**
 - Fructose --> Fructose (GLUT2) --> Fructose-1-P (Fructokinase) --> Aldolase --> Glyceraldehyde --> Glyceraldehyde-3-P --> Pyruvate --> AcetylCo-A --> CO₂ và Fatty acids
@@ -8529,7 +8529,7 @@ Sucrose có trong nhiều loại thức ăn, được phân tách thành hai đ�
 
 (2) Phản ứng kết hợp với GADP nhờ enzyme aldolase B tạo thành F-1,6-$P_2$ (fructose-1,6-diphosphate). Tùy thuộc nhu cầu trao đổi chất của cơ thể, F-1,6-$P_2$ có thể đi vào quá trình đường phân, hoặc tổng hợp glycogen, hoặc sử dụng cho tân tạo glucose. Khiếm khuyết enzyme aldolase B sẽ gây kháng dung nạp fructose di truyền, kết quả từ sự tạo thành quá mức F-1-P. Điều trị bằng cách tránh sử dụng sucrose trong chế độ ăn.
 
-## 4.7. Chuyển hóa carbohydrate trong xơ gan
+## Chuyển hóa carbohydrate trong xơ gan
 
 Những bệnh nhân xơ gan thường có tăng nồng độ glucose và insulin trong máu. Khi một lượng lớn các tế bào gan bình thường bị thay thế bởi mô xơ, rối loạn glucose huyết sẽ xảy ra do gan mất khả năng điều hòa chuyển hóa glycogen. Sau bữa ăn, glucose máu thường tăng kéo dài do giảm dự trữ glycogen; trong khi xa bữa ăn, glucose máu hạ thấp do giảm lượng glucose phóng thích từ gan. Cơ thể tăng tiết glucagon và catecholamine nhằm huy động acid béo FFA (free fatty acid) làm nguồn năng lượng thay thế. Nồng độ acid béo tăng cao gây đề kháng insulin tương đối như ở các bệnh nhân béo phì, dẫn đến giảm hấp thu glucose vào cơ xương, thay đổi hoạt động chất truyền tin thứ hai của insulin tại mô đích, kích thích tuyến tụy tăng tiết insulin,...
 
@@ -8537,15 +8537,15 @@ Những bệnh nhân xơ gan thường có tăng nồng độ glucose và insuli
 
 Mỡ được hấp thu từ ruột sẽ theo mạch bạch huyết đến gan. Tại đây, mỡ được thủy phân thành glycerol và acid béo tự do. Các acid béo được beta-oxy hóa để cung cấp năng lượng và acid acetoacetic. Mỡ được gan đưa trở lại vào máu dưới dạng lipoprotein để cung cấp cho các mô khác, đặc biệt là mô mỡ. Gan còn có vai trò tổng hợp cholesterol và phospholipid, là những chất cần thiết cho sự sản xuất muối mật, hormon nhóm steroid và màng tế bào.
 
-## 5.1. Oxy hóa acid béo cung cấp năng lượng
+## Oxy hóa acid béo cung cấp năng lượng
 
 Acid béo có nguồn gốc từ huyết tương được chuyển hóa tại các ti thể của tế bào gan để cung cấp năng lượng. Acid béo, qua quá trình beta-oxy hóa, được phân cắt thành các acetyl-CoA, sau đó đi vào chu trình acid citric để tổng hợp ATP, hoặc tạo ra các thể cetone.
 
 Phản ứng beta-oxy hóa cũng xảy ra tại các peroxisome trong các trường hợp sau: mạch carbon của acid béo quá dài (hơn 22 carbon), acid béo phân nhánh, một số prostaglandin và leukotriene... Các enzyme tương tự như trong ti thể cũng được sử dụng trong peroxisome để tạo ra acetyl-CoA. Đến khi octanoyl-CoA được hình thành, nghĩa là mạch carbon ngắn lại, quá trình beta-oxy hóa sẽ tiếp tục được thực hiện trong ti thể. Một sự khác biệt quan trọng với ti thể là quá trình oxy hóa trong peroxisome không dùng để tổng hợp ATP. Thay vào đó, các điện tử được chuyển sang cho $O_2$, tạo ra $H_2O_2$; sau đó, enzyme catalase biến đổi $H_2O_2$ thành nước và oxy. Quá trình beta-oxy hóa acid béo trong peroxisome diễn ra mạnh với chế độ ăn nhiều mỡ hoặc khi dùng thuốc hạ lipid máu (như nhóm fibrate).
 
-## 5.2. Tổng hợp acid béo từ cacbohydrate và acid amin: acid béo được tổng hợp từ acetyl-CoA, nên bất kỳ chất nào tạo ra được acetyl-CoA đều có thể dùng để tổng hợp acid béo.
+## Tổng hợp acid béo từ cacbohydrate và acid amin: acid béo được tổng hợp từ acetyl-CoA, nên bất kỳ chất nào tạo ra được acetyl-CoA đều có thể dùng để tổng hợp acid béo.
 
-## 5.3. Tổng hợp các lipoprotein
+## Tổng hợp các lipoprotein
 
 Bốn lớp chính của lipoprotein lưu hành trong huyết tương là: chylomicron, VLDL, LDL (lipoprotein tỉ trọng thấp) và HDL (lipoprotein tỉ trọng cao). Các lipoprotein này khác nhau chủ yếu về thành phần hóa học chứa bên trong.
 
@@ -8572,15 +8572,15 @@ Khi LDL gắn vào các thụ thể trên tế bào gan, nó được hấp thu 
 
 **Hình 25.9. Chuyển hóa lipid tại gan**
 
-## 5.4. Tổng hợp thể ceton (ketone)
+## Tổng hợp thể ceton (ketone)
 
 Trong lúc đói kéo dài, lượng glycogen dự trữ trong gan suy giảm, làm thiếu hụt các tiền chất cung cấp cho chu trình acid citric, dẫn đến việc huy động nhanh chóng acid béo từ mô mỡ. Khi đó, các acetyl-CoA (tạo ra từ sự beta-oxy hóa triglyceride) sẽ được gan chuyển thành các thể ceton (gồm acetone, acetoacetate và beta-hydroxybutyrate), cung cấp cho các cơ quan trong cơ thể sử dụng như là nguồn nhiên liệu thay thế glucose.
 
 Gan có thể sản xuất một lượng lớn thể ceton mỗi ngày. Tuy nhiên, nó không có khả năng chuyển hóa các thể ceton vì thiếu enzyme ketoacid-CoA transferase. Bình thường, mức độ thể ceton lưu hành trong máu thấp, nhưng trong đái tháo đường type 1, tế bào gan bị “đói” glucose kéo dài dẫn đến tăng tạo thể ceton. Một lượng lớn acid beta-hydroxybutyric phóng thích vào huyết tương làm giảm pH máu, gây ra biến chứng nhiễm toan ceton (ketoacidosis).
 
-# 6. CHỨC NĂNG CHUYỂN HÓA ACID AMIN CỦA GAN
+# CHỨC NĂNG CHUYỂN HÓA ACID AMIN CỦA GAN
 
-## 6.1. Tổng hợp các acid amin không thiết yếu
+## Tổng hợp các acid amin không thiết yếu
 
 Acid amin thiết yếu là các acid amin chỉ được cung cấp từ chế độ ăn uống, còn acid amin không thiết yếu có thể được tự tổng hợp trong cơ thể. Gan là nơi duy nhất có khả năng tổng hợp các acid amin không thiết yếu (non-essential aminoacids) từ các acid amin thiết yếu.
 
@@ -8629,7 +8629,7 @@ Acid glutamic và glutamin có một vị trí nhất định trong quá trình 
 
 Ở các bệnh nhân suy thận mạn chưa điều trị thay thế thận, thận giảm khả năng lọc ure ra nước tiểu, dẫn đến tình trạng ure huyết cao, gây nhiều biến chứng. Lúc này, bệnh nhân có thể áp dụng chế độ ăn giảm đạm kết hợp với liệu pháp bổ sung ketoacid hằng ngày, giúp giảm tạo ure, nhằm hạn chế tình trạng ứ đọng các sản phẩm chuyển hóa ure trong máu.
 
-# 7. CHỨC NĂNG CHUYỂN HÓA VITAMIN VÀ MUỐI KHOÁNG CỦA GAN
+# CHỨC NĂNG CHUYỂN HÓA VITAMIN VÀ MUỐI KHOÁNG CỦA GAN
 
 Gan dự trữ nhiều nhất là vitamin A, kế đến là vitamin $D_3$ và vitamin $B_{12}$. Vitamin A dự trữ đủ để phòng ngừa thiếu vitamin A trong khoảng 10 tháng, vitamin $D_3$ trong 3-4 tháng và vitamin $B_{12}$ trong ít nhất 1 năm.
 
@@ -8657,9 +8657,9 @@ Tuy nhiên, cơ thể lại không có quá trình ngăn chặn sự quá tải 
 
 **Hình 25.14.** Khả năng tiêu hủy hồng cầu già của tế bào Kuffer trong gan
 
-# 8. CHỨC NĂNG CHUYỂN HÓA BILIRUBIN CỦA GAN
+# CHỨC NĂNG CHUYỂN HÓA BILIRUBIN CỦA GAN
 
-## 8.1. Sự chuyển hóa bilirubin tại tế bào gan
+## Sự chuyển hóa bilirubin tại tế bào gan
 
 Bilirubin là sản phẩm thoái hóa của nhân hem (ferroprotoporphyrin IX). Mỗi ngày có khoảng $4\text{ mg/kg}$ cân nặng bilirubin được tạo ra, trong đó gần $80\%$ là do sự thoái giáng hemoglobin của các tế bào hồng cầu già và các hồng cầu chưa trưởng thành trong tủy xương, phần còn lại là từ các hemoprotein như myoglobin, cytochrome phân phối khắp cơ thể. Các bước đầu tiên của quá trình chuyển hóa bilirubin xảy ra trong các tế bào võng nội mô, chủ yếu là ở lách. Heme được chuyển đổi thành biliverdin bởi enzyme heme oxygenase, sau đó chuyển tiếp thành bilirubin trong tế bào chất nhờ enzyme biliverdin reductase.
 
@@ -8672,7 +8672,7 @@ Bilirubin liên hợp, còn được gọi là bilirubin trực tiếp, theo đ�
 
 **Hình 25.15.** Quá trình thoái biến hồng cầu già và chuyển hóa bilirubin tại gan
 
-## 8.2. Các rối loạn liên quan đến chuyển hóa bilirubin
+## Các rối loạn liên quan đến chuyển hóa bilirubin
 
 Khi tăng cao trong máu, bilirubin xâm nhập vào mô dưới da và niêm mạc. Nếu bilirubin tăng $> 2\text{ mg/dL}$ sẽ gây biểu hiện vàng da trên lâm sàng. Một bộ xét nghiệm bilirubin gồm: bilirubin trực tiếp (bili TT), bilirubin gián tiếp (bili GT) và bilirubin toàn phần (bili TP).
 
@@ -8688,15 +8688,15 @@ Trong lâm sàng có thể dùng chỉ số bilirubin GT/TP để chẩn đoán 
 
 Bilirubin tự do không bao giờ được tìm thấy trong nước tiểu, bởi vì nó phải được gắn với albumin trong huyết tương, do đó không thể lọc qua cầu thận được. Vì vậy, sự hiện diện của bilirubin trong nước tiểu luôn luôn phản ánh sự tăng bilirubin liên hợp trong máu (hay bili trực tiếp) do các bệnh lý gan mật.
 
-## 9. CHỨC NĂNG BÀI TIẾT MẬT CỦA GAN
+## CHỨC NĂNG BÀI TIẾT MẬT CỦA GAN
 
 Tất cả các tế bào gan đều bài tiết mật. Mật được bài tiết vào các tiểu quản mật, rồi chảy vào các ống mật lớn hơn, theo hai ống gan phải và trái, cuối cùng đổ vào ống gan chung và ống mật chủ (common bile duct). Nơi ống mật chủ đổ vào tá tràng có cơ vòng Oddi.
 
-### 9.1. Dự trữ mật trong túi mật
+### Dự trữ mật trong túi mật
 
 Mật được bài tiết $700 - 1.100\text{ mL}$ mỗi ngày, trong khi thể tích của túi mật tối đa chỉ từ $40 - 70\text{ mL}$. Tuy vậy, tối thiểu túi mật cũng dự trữ được mật được bài tiết trong khoảng 12 giờ, vì nước, $\text{Na}^+$, $\text{Cl}^-$ và các chất điện giải khác đều được tái hấp thu qua niêm mạc túi mật, làm mật được cô đặc từ $5 - 10$ lần. Khi ăn, mật được phóng thích từ túi mật vào tá tràng, do túi mật co thắt dưới tác dụng của cholecystokinin. Dây X cũng tham gia vào sự co thắt của túi mật nhưng yếu hơn. Cơ thắt Oddi khi đó cũng giãn ra để mật đi vào tá tràng. Cơ thắt này giãn là do phản xạ túi mật – cơ thắt và do nhu động của ruột non làm giãn cơ thắt tạm thời.
 
-### 9.2. Thành phần dịch mật
+### Thành phần dịch mật
 
 Các thành phần chính của dịch mật là muối mật ($50\%$), bilirubin, cholesterol, lecithin và các chất điện giải. Trong quá trình cô đặc mật tại túi mật, do nước và các chất điện giải được hấp thu, trong khi muối mật và các thành phần lipid không được tái hấp thu nên nồng độ của chúng tăng lên rất cao. Sự mất cân bằng giữa các thành phần trong dịch mật dẫn đến tạo nên sỏi mật. Hầu hết các sỏi túi mật có bản chất là cholesterol; còn sỏi gan chủ yếu là sỏi sắc tố, có nguồn gốc từ bilirubin, thường kèm theo sự nhiễm khuẩn ngược dòng trong gan.
 
@@ -8704,7 +8704,7 @@ Muối mật được tổng hợp từ cholesterol. Cholesterol được biến
 
 Mỗi ngày, ngoài muối mật, còn có khoảng $1-2\text{ gram}$ cholesterol cũng được bài tiết vào dịch mật. Cholesterol không tan trong nước, nhưng khi kết hợp với muối mật trong các hạt mixen thì sẽ tan được trong nước.
 
-## 9.3. Chức năng của muối mật
+## Chức năng của muối mật
 
 Chức năng của muối mật là nhũ tương hóa và hòa tan mỡ trong nước, hỗ trợ sự tiêu hóa và hấp thu lipid tại ruột non. Nhũ tương hóa làm tăng diện tích tiếp xúc giữa enzyme lipase tụy và các hạt mỡ. Khi đạt đến một nồng độ thích hợp trong ruột, các phân tử muối mật tập hợp thành các hạt mixen với đầu ưa nước quay ra ngoài, đầu kỵ nước quay vào trong. Các sản phẩm tiêu hóa mỡ nằm trong các hạt mixen, trở nên hòa tan trong nước và được chuyển chở đến bờ bàn chải để hấp thu. Nếu không có muối mật, lượng lipid không được hấp thu có thể lên đến 40%. Theo đó, các vitamin tan trong mỡ như A, D, E, K cũng không được hấp thu, dẫn đến các rối loạn tương ứng.
 
@@ -8723,11 +8723,11 @@ Khoảng $90-95\%$ muối mật được tái hấp thu chủ động tại ru�
 
 **Hình 25.16.** Phân tử muối mật và hạt mixen
 
-# 10. CÁC CHỨC NĂNG KHÁC CỦA GAN
+# CÁC CHỨC NĂNG KHÁC CỦA GAN
 
-## 10.1. Đông máu: gan là nơi tổng hợp tất cả các yếu tố đông máu (ngoại trừ yếu tố VIII). Ngoài ra, gan còn dự trữ vitamin K cần thiết cho sự thành lập các yếu tố II, VII, IX và X.
+## Đông máu: gan là nơi tổng hợp tất cả các yếu tố đông máu (ngoại trừ yếu tố VIII). Ngoài ra, gan còn dự trữ vitamin K cần thiết cho sự thành lập các yếu tố II, VII, IX và X.
 
-## 10.2. Khử độc (detoxification)
+## Khử độc (detoxification)
 
 Gan có thể khử các chất độc bằng hai cách: (1) phương pháp vật lý thông qua sự thực bào của tế bào Kuffer và (2) phương pháp sinh hóa thông qua enzyme cytochrome P450.
 
@@ -8851,7 +8851,7 @@ Tuyến nội tiết là những tuyến không có ống dẫn, chất tiết l
 
 **Hình 26.1.** Các tuyến nội tiết chính trong cơ thể: vùng hạ đồi, tuyến yên, tuyến giáp, tuyến thượng thận, tuyến tụy, tuyến sinh dục (tinh hoàn ở nam, buồng trứng ở nữ)
 
-## 1.2. Các tuyến nội tiết chính trong cơ thể
+## Các tuyến nội tiết chính trong cơ thể
 
 Hầu như bất kỳ cơ quan nào trong cơ thể cũng đều có chức năng nội tiết. Tuy nhiên, trong nội tiết học, người ta chỉ đề cập đến các tuyến nội tiết lớn của cơ thể, bao gồm:
 
@@ -8873,16 +8873,16 @@ Hầu như bất kỳ cơ quan nào trong cơ thể cũng đều có chức năn
 
 - Tuyến sinh dục: **(1)** tinh hoàn: tiết hormon sinh dục nam là testosterone và **(2)** buồng trứng: tiết hai hormon sinh dục nữ là estrogen và progesterone. Các hormon này có vai trò điều hòa hoạt động tạo giao tử và duy trì đặc tính sinh dục thứ phát cho toàn cơ thể.
 
-## 2. HORMON LÀ PHƯƠNG TIỆN HOẠT ĐỘNG CỦA HỆ NỘI TIẾT
-### 2.1. Khái niệm về hormon
+## HORMON LÀ PHƯƠNG TIỆN HOẠT ĐỘNG CỦA HỆ NỘI TIẾT
+### Khái niệm về hormon
 Hormon là những chất hóa học do một nhóm tế bào hoặc một tuyến nội tiết bài tiết vào máu, được hệ tuần hoàn đưa đến các tế bào hoặc các mô khác trong cơ thể và gây ra các tác dụng sinh lý đặc hiệu tại các mô đó.
 
 Khi đến mô đích (target tissue), hormon sẽ kết hợp với các chất tiếp nhận nằm tại bề mặt hoặc bên trong tế bào, gọi là thụ thể hormon (receptor). Đây là những protein có trọng lượng phân tử lớn, có tính đặc hiệu cho từng loại hormon theo nguyên tắc ổ khóa – chìa khóa. Sau khi đã tạo thành, phức hợp hormon – thụ thể sẽ dẫn đến sự thay đổi các phản ứng sinh hóa tức thì, hoặc tác động lên sự biểu hiện gen tại tế bào đích.
 
-### 2.2. Chức năng của hormon
+### Chức năng của hormon
 Chức năng của hormon là phối hợp với hệ thống thần kinh thực hiện điều hòa các hoạt động sống và hằng định nội môi trong cơ thể, có thể phân thành ba nhóm: **(1)** chuyển hóa năng lượng và trao đổi chất, **(2)** tăng trưởng và sửa chữa mô và **(3)** sinh sản và xác định giới tính.
 
-### 2.2.1. Chức năng điều hòa chuyển hóa năng lượng và trao đổi chất
+### Chức năng điều hòa chuyển hóa năng lượng và trao đổi chất
 Tất cả các hormon đều ảnh hưởng đến sự cân bằng nội môi, giúp tạo ra môi trường ổn định cho các tế bào trong cơ thể hoạt động:
 
 - Hormon giáp (T3, T4) có vai trò điều hòa hoạt động trao đổi chất cơ bản tại hầu hết mô.
@@ -8892,18 +8892,18 @@ Tất cả các hormon đều ảnh hưởng đến sự cân bằng nội môi,
 - Ba hormon PTH (parathormone) của tuyến cận giáp, calcitonin của tuyến giáp và calcitriol (còn gọi là 1,25-dihydroxycholecalciferol, dạng hoạt động của vitamin D3) cùng tham gia vào điều hòa ổn định nồng độ calci và phospho trong huyết tương.
 - Hormon ADH (còn gọi là vasopressin, AVP) có vai trò điều hòa áp suất thẩm thấu máu bằng cách tái hấp thu nước qua các kênh aquaporin-2 tại ống lượn xa và ống góp của thận.
 
-### 2.2.2. Chức năng tăng trưởng và sửa chữa mô
+### Chức năng tăng trưởng và sửa chữa mô
 Nhiều hormon trong cơ thể chịu trách nhiệm điều hòa quá trình tăng trưởng và sửa chữa mô (chống lão hóa), thông qua kích thích sự phân chia và biệt hóa nhiều loại tế bào gốc khác nhau. Có những hormon kích thích sự tăng trưởng (như hormon GH từ tuyến yên, yếu tố tăng trưởng giống insulin IGFs, yếu tố tăng trưởng biểu mô EGF, yếu tố tăng trưởng mạch máu VEGF,...), trong khi một số hormon khác (như các steroid sinh dục) lại gây cốt hóa hoàn toàn đĩa sụn nối tại đầu các xương dài, làm ngừng sự phát triển chiều cao sau tuổi dậy thì.
 
 Tầm vóc ngắn (lùn) có thể gây nên do nhiều nguyên nhân khác nhau liên quan hoạt động tăng trưởng, chẳng hạn như sự thiếu hụt hormon GH từ tuyến yên trước, suy giáp, hội chứng Cushing, dậy thì sớm, suy dinh dưỡng, bệnh mạn tính hoặc các bất thường di truyền có ảnh hưởng đến đĩa sụn tại các đầu xương. Hiểu được những tương tác nội tiết rất quan trọng trong chẩn đoán và quản lý các rối loạn tăng trưởng. Ví dụ, trì hoãn việc tiếp xúc với nồng độ cao của nhóm steroid sinh dục có thể nâng cao hiệu quả của việc điều trị với hormon GH.
 
-## 2.2.3. Chức năng sinh sinh và xác định giới tính
+## Chức năng sinh sinh và xác định giới tính
 
 Các giai đoạn của tiến trình sinh sản bao gồm: (1) xác định giới tính trong quá trình phát triển thai nhi; (2) sự trưởng thành sinh dục ở tuổi dậy thì; (3) thụ tinh, mang thai, nuôi con và cho con bú trong độ tuổi trưởng thành sinh dục và (4) chấm dứt khả năng sinh sản vào thời kỳ mãn kinh. Mỗi giai đoạn này liên quan đến sự tác động phối hợp của nhiều hormon.
 
 Một ví dụ điển hình là sự thay đổi nội tiết tố xảy ra nhịp nhàng theo chu kỳ kinh nguyệt (28 ngày) ở người phụ nữ. Trong pha phát triển nang noãn (14 ngày đầu của chu kỳ kinh), nhịp tiết của LH và FSH kích thích sự trưởng thành của nang trứng, làm nồng độ estrogen ngày càng tăng cao trong máu. Vào giữa chu kỳ, khi estrogen đạt ngưỡng cực cao sẽ tạo một điều hòa ngược dương tính lên tuyến yên, gây ra đỉnh tiết LH, dẫn đến hiện tượng rụng trứng và tạo thành hoàng thể từ phần còn lại của nang trứng rụng. Trong pha hoàng thể (14 ngày sau của chu kỳ kinh), hormon LH sẽ duy trì sự tồn tại của hoàng thể, đồng thời kích thích sự bài tiết estrogen và progesterone từ buồng trứng. Nếu không có hiện tượng thụ tinh, LH giảm nồng độ và tầng chức năng của nội mạc tử cung bong tróc ra ngoài, hoàng thể tiêu biến thành một vết sẹo gọi là bạch thể, và chu kỳ mới được khởi đầu trở lại. Nếu có thụ tinh, hoàng thể tiếp tục tồn tại và trở thành cơ quan nội tiết của bào thai.
 
-## 2.3. Phân loại hormone
+## Phân loại hormone
 
 Về mặt hóa học, hormon được phân chia thành hai nhóm:
 
@@ -8921,13 +8921,13 @@ Về mặt hóa học, hormon được phân chia thành hai nhóm:
 
 Sự phân loại hormon về mặt hóa học rất có giá trị trong vấn đề tìm hiểu cách thức sinh tổng hợp và bài tiết hormon tại các tuyến nội tiết, cũng như tác động của hormon tại mô đích.
 
-# 3. SINH TỔNG HỢP VÀ BÀI TIẾT HORMON TẠI CÁC TUYẾN NỘI TIẾT
+# SINH TỔNG HỢP VÀ BÀI TIẾT HORMON TẠI CÁC TUYẾN NỘI TIẾT
 
-## 3.1. Sinh tổng hợp và bài tiết các hormon tan trong nước
+## Sinh tổng hợp và bài tiết các hormon tan trong nước
 
 Nhóm này hầu hết là các hormon có bản chất protein hoặc các chuỗi peptid, Do đó, quá trình tổng hợp hormon bắt đầu từ các gen trên DNA nằm trong nhân của tế bào tuyến nội tiết, phiên mã tạo ra các mRNA tương ứng, rồi đến các ribosom trên mạng lưới nội chất có hạt dịch mã thành các chuỗi peptid có phân tử lớn hơn dạng hormon trưởng thành và chưa có chức năng, được gọi là preprohormon. Sau đó, chuỗi peptid lớn này được cắt ngắn đi, tạo thành phân tử nhỏ hơn và có chức năng hạn chế, gọi là prohormon. Chất này tiếp tục được vận chuyển từ mạng lưới nội chất bộ máy Golgi và được cắt ngắn bớt thành dạng hormon chính thức có chức năng thật sự. Cuối cùng, bộ máy Golgi đóng gói các phân tử hormon vào các túi bài tiết, dự trữ lại trong tế bào, cho đến khi có các kích thích đặc hiệu (từ thần kinh hay thể dịch), hormon sẽ được bài tiết vào máu. Phần lớn các hormon tan trong nước được vận chuyển trong máu đến tế bào đích ở trạng thái tự do.
 
-## 3.2. Sinh tổng hợp và bài tiết các hormon tan trong lipid
+## Sinh tổng hợp và bài tiết các hormon tan trong lipid
 
 Các hormon tan trong lipid thường không được dự trữ sẵn trong tế bào nội tiết ở trạng thái trưởng thành như đối với các hormon protein. Ngay khi có kích thích đặc hiệu, các tế bào này mới tạo ra hormon chính thức bài tiết vào máu. Điều này rất có ý nghĩa về mặt sinh học, giúp các tế bào của tuyến nội tiết tránh được tác động quá mức từ chính hormon mà chúng tiết ra.
 
@@ -8937,21 +8937,21 @@ Các hormon tan trong lipid thường không được dự trữ sẵn trong t�
 
 - Các hormon tan trong lipid được vận chuyển đến tế bào đích ở trạng thái gắn kết với các protein trong huyết tương như: albumin, prealbumin, alpha globulin, beta globulin,... chỉ có một lượng nhỏ hormon tồn tại ở trạng thái tự do. Nồng độ của các hormon trong máu tuần hoàn thường rất thấp, dao động từ vài pictogram cho tới vài µg trong 1 mL máu. Do vậy, muốn định lượng hormon trong huyết tương cần sử dụng những kỹ thuật sinh hóa khuếch đại đặc biệt như: ELISA (enzyme-linked immunosorbent assay), RIA (radioimmunoassay),... Hầu như tất cả các hormon tan trong lipid đều phải được chuyển hóa tại tế bào gan (gắn với các gốc tauric hoặc acid glucuronic), tạo thành dạng tan trong nước trước khi đào thải ra ngoài qua nước tiểu hoặc qua đường mật.
 
-## 4. CƠ CHẾ TÁC ĐỘNG CỦA HORMON TẠI CÁC MÔ ĐÍCH
+## CƠ CHẾ TÁC ĐỘNG CỦA HORMON TẠI CÁC MÔ ĐÍCH
 
 Thụ thể hormon đóng vai trò chính trong tác động của hormon tại các mô đích. Tùy theo hormon tan trong nước hay tan trong lipid, mà thụ thể dành cho hormon sẽ nằm tương ứng ở hai vị trí khác nhau trong tế bào: thụ thể màng và thụ thể nội bào. Vị trí của thụ thể dành cho hormon sẽ quyết định cách thức mà hormon đó tác động lên tế bào đích.
 
-### 4.1. Cơ chế tác động của các hormon tan trong nước
+### Cơ chế tác động của các hormon tan trong nước
 
 Các hormon tan trong nước không thể đi xuyên qua lớp phospholipid kép trên màng tế bào đích. Do vậy, thụ thể đón nhận nhóm hormon này là những phân tử protein nằm trên màng tế bào, gọi là thụ thể màng. Hormon sau khi gắn vào thụ thể màng sẽ gây ảnh hưởng tức thì lên nhiều hoạt động chức năng của tế bào đích bằng cách tác động lên các protein có sẵn (như thay đổi tính phân cực và tính thấm của màng tế bào thông qua các kênh ion, thay đổi hoạt động phân bào thông qua trung thể, thay đổi hoạt động sợi myosin, thay đổi mức độ chuyển hóa tại ti thể, thay đổi mức độ bài tiết tại lysosome,...).
 
 Có ba loại thụ thể màng thường gặp dành cho các hormon tan trong nước, bao gồm: (1) thụ thể liên kết kênh ion, (2) thụ thể liên kết protein G và (3) thụ thể liên kết enzyme.
 
-### 4.1.1. Thụ thể liên kết kênh ion (*ion-channel linked receptor*)
+### Thụ thể liên kết kênh ion (*ion-channel linked receptor*)
 
 Thụ thể này cũng đồng thời là một kênh ion. Khi tín hiệu hormon đến sẽ gây đóng hoặc mở kênh ion, làm thay đổi điện thế màng tại tế bào đích. Thụ thể liên kết kênh ion thường gặp trong hoạt động của các chất dẫn truyền thần kinh tại chỗ (*local neurotransmitters*).
 
-### 4.1.2. Thụ thể liên kết protein G (*G-protein coupled receptor*)
+### Thụ thể liên kết protein G (*G-protein coupled receptor*)
 
 Thụ thể liên kết protein G gặp trong hoạt động của hầu hết các hormon tan trong nước (bản chất protein), điển hình là các hormon của vùng hạ đồi và vùng tuyến yên như GHRH, GHIH, ACTH, FSH, LH, TSH, ADH,... Thụ thể này gắn với protein G ở mặt trong màng tế bào. Protein G được cấu tạo từ ba tiểu đơn vị: alpha ($\alpha$), beta ($\beta$) và gamma ($\gamma$). Trong đó, tiểu đơn vị $\alpha$ thường đóng vai trò là thành phần enzyme xúc tác, còn hai tiểu đơn vị $\beta\gamma$ đóng vai trò là thành phần điều hòa (ức chế thành phần $\alpha$). Khi tín hiệu hormon đến, tiểu đơn vị $\alpha$ tách ra khỏi hai tiểu đơn vị $\beta\gamma$, trở thành dạng hoạt hóa, tiếp tục kích thích lên các protein khác, tạo nên lộ trình tín hiệu nội bào (*signaling pathway*).
 
@@ -8970,11 +8970,11 @@ nằm trên màng tế bào. Enzyme này thủy phân phosphatidylinositol 4,5-b
 + Phân tử $\text{IP}_3$ (inositol 1,4,5-trisphosphate) gắn lên thụ thể tương ứng nằm trên mạng lưới nội chất không hạt hoặc nằm trên ti thể, làm mở kênh $\text{Ca}^{2+}$, giải phóng $\text{Ca}^{2+}$ từ cả hai nguồn này vào tế bào chất, dẫn đến co cơ hoặc thay đổi bài tiết ở tế bào tuyến.
 + Phân tử DAG (diacylglycerol) hoạt hóa enzyme PKC (protein kinase C), đóng vai trò quan trọng trong việc thúc đẩy quá trình phân chia và tăng sinh của tế bào.
 
-## 4.1.3. Thụ thể liên kết enzyme (enzyme-linked receptor)
+## Thụ thể liên kết enzyme (enzyme-linked receptor)
 
 Thường gặp nhất trong nhóm này là thụ thể tyrosine kinase. Thụ thể tyrosine kinase có chứa một chuỗi acid amin tyrosine ở mặt trong màng tế bào. Khi tín hiệu hormon đến sẽ gây phản ứng tự phosphoryl hóa các phân tử tyrosine, đưa thông tin từ thụ thể vào nội bào, làm thay đổi hoạt động sinh lý của tế bào đích. Các thụ thể tyrosine kinase thường gặp trong hoạt động của các yếu tố tăng trưởng (như hormon GH, hormon insulin, yếu tố tăng trưởng nội mô mạch máu VEGF, yếu tố tăng trưởng biểu mô EGF,...).
 
-## 4.2. Cơ chế tác động của các hormon tan trong lipid
+## Cơ chế tác động của các hormon tan trong lipid
 
 Một hormon tan trong lipid có thể tác động lên tế bào đích thông qua ba cách: (1) mô hình cổ điển thông qua thụ thể nội bào; (2) mô hình nhập bào (endocytosis) thông qua thụ thể màng không đặc hiệu và (3) mô hình tác động thông qua thụ thể màng đặc hiệu.
 
@@ -8992,7 +8992,7 @@ Một hormon tan trong lipid có thể tác động lên tế bào đích thông
 
 **Hình 26.3.** Thụ thể dành cho các hormon của hệ nội tiết, gồm hai nhóm lớn: thụ thể màng (gồm thụ thể liên kết kênh ion, thụ thể liên kết protein G, thụ thể tyrosine kinase) và thụ thể nhân
 
-## 4.2.1. Thụ thể nội bào (intracellular receptor)
+## Thụ thể nội bào (intracellular receptor)
 
 Năm 1960, Clever và Karlson lần đầu tiên cho thấy hormon steroid hoạt động ở mức độ gen trên côn trùng, thể hiện qua sự cảm ứng tổng hợp protein. Thụ thể nội bào của hormon steroid bắt đầu được xác định sau đó và các gen mã hóa cho các thụ thể này đã được tìm thấy trong những năm 1980 – 1990. Những phát hiện trên đặt nền móng cho sự khám phá ra mô hình hoạt động cổ điển (classical model) của nhóm hormon tan trong lipid steroid.
 
@@ -9016,11 +9016,11 @@ Năm 1960, Clever và Karlson lần đầu tiên cho thấy hormon steroid hoạ
 
 Trong mô hình này, các hormon tan trong lipid, sau khi tách khỏi protein vận chuyển trong huyết tương, sẽ khuếch tán thụ động xuyên qua lớp phospholipid kép trên màng tế bào đích một cách dễ dàng. Khi vào bên trong tế bào, hormon sẽ gắn với thụ thể nội bào và tạo thành phức hợp hormon – thụ thể. Phức hợp này đóng vai trò là một yếu tố điều hòa hoạt động phiên mã, tác động lên sự biểu hiện của một nhóm gen cấu trúc nhất định trong DNA. Các gen cấu trúc này phiên mã tạo thành các mRNA tương ứng, sau đó các mRNA di chuyển ra bào tương và tiến hành dịch mã tạo các protein mới. Như vậy, hormon sau khi gắn vào thụ thể nội bào sẽ có những ảnh hưởng lâu dài lên nhiều hoạt động chức năng của tế bào đích bằng cách tác động lên tổng hợp các protein mới (như thay đổi tính phân cực và tính thấm của màng tế bào thông qua tổng hợp các kênh ion mới, thay đổi hoạt động phân bào thông qua tổng hợp trung thể mới, tổng hợp sợi myosin mới, thay đổi mức độ chuyển hóa tại ti thể hoặc mức độ bài tiết tại lysosome thông qua tổng hợp các enzyme mới,...).
 
-## 4.2.2. Thụ thể liên kết với sự nhập bào (endocytic receptor)
+## Thụ thể liên kết với sự nhập bào (endocytic receptor)
 
 Sự khuếch tán thụ động qua màng tế bào không thể giải thích đầy đủ hoạt động của nhóm hormon tan trong lipid. Nhiều nghiên cứu cho thấy một số mô trong cơ thể biểu hiện những vị trí gắn kết cho các protein vận chuyển hormon steroid. Những phát hiện này đã gợi ý đến sự tồn tại của các thụ thể liên kết với sự nhập bào (endocytic receptor). Trong trường hợp này, các hormon tan trong lipid không tách khỏi protein vận chuyển trong huyết tương, mà phức hợp hormon – protein vận chuyển được nhập bào thông qua sự gắn kết với các thụ thể tại bề mặt màng. Sau đó, phức hợp hormon – protein vận chuyển được phân tách trong cấu trúc lysosome, hormon tự do khuếch tán vào tế bào chất, có thể tác động lên sự biểu hiện gen hoặc quá trình chuyển hóa trong tế bào.
 
-## 4.2.3. Thụ thể đặc hiệu trên bề mặt tế bào (cell-surface receptor)
+## Thụ thể đặc hiệu trên bề mặt tế bào (cell-surface receptor)
 
 Bên cạnh hai cách thức tác động như trên, hormon steroid đôi khi còn tạo ra những phản ứng cục nhanh (trong vòng vài giây đến vài phút) tại tế bào đích. Điều đó chắc chắn không thể quy cho tác dụng trên sự biểu hiện gen thông qua quá trình tổng hợp protein, vì tác dụng này diễn ra chậm và kéo dài. Vào cuối những năm 1960, Szego và cộng sự đã cho thấy sự tăng lượng AMP vòng trong tử cung chuột bởi estrogen. Vài năm sau đó, Pietras xác định các vị trí gắn đặc hiệu dành cho estrogen trên bề mặt màng của các tế bào nội mạc tử cung cô lập. Từ đó, hàng loạt tác động không liên quan đến gen của nhóm hormon tan trong lipid đã được tìm ra như làm đóng mở kênh ion, tạo chất truyền tin thứ hai, phosphoryl hóa các yếu tố phiên mã tác động lên nhân,...
 
@@ -9045,11 +9045,11 @@ Hoạt động của hầu hết các tuyến nội tiết trong cơ thể đề
 
 **Hình 26.6.** Vị trí giải phẫu của vùng hạ đồi và tuyến yên trong bộ não. Tuyến yên gồm hai phần khác biệt nhau về cấu tạo mô học và chức năng: yên trước và yên sau
 
-## 5.1. Trục hạ đồi – tuyến yên – tuyến nội tiết đích
+## Trục hạ đồi – tuyến yên – tuyến nội tiết đích
 
 Hệ nội tiết hoạt động theo ba cấp độ, tạo thành một trục dọc từ cao xuống thấp gồm có: (1) vùng hạ đồi, (2) tuyến yên trước và (3) tuyến nội tiết đích. Vùng hạ đồi giải phóng các hormon có vai trò kích thích tuyến yên trước. Những hormon tiết ra từ tuyến yên trước lại theo vòng tuần hoàn đến kích thích lên các tuyến nội tiết cấp đích như: tuyến giáp, tuyến vỏ thượng thận, tuyến sinh dục,... Như vậy, vùng hạ đồi và tuyến yên là trung tâm chỉ huy của hầu hết các hoạt động nội tiết trong cơ thể. Tuy nhiên, hai vùng này cũng chịu sự chi phối từ vòng điều hòa ngược tạo bởi hormon của các tuyến nội tiết đích bên dưới. Vòng điều hòa này giữ cho nồng độ các hormon trong máu được duy trì ở mức bình thường, không quá thừa, cũng không quá thiếu, tạo môi trường ổn định cho các tế bào của toàn cơ thể hoạt động.
 
-## 5.2. Tuyến yên (pituitary gland)
+## Tuyến yên (pituitary gland)
 
 Tuyến yên là một cấu trúc nhỏ, có đường kính khoảng $1\text{ cm}$, trọng lượng từ $0,5 - 1\text{ gram}$. Tuyến nằm trong hố yên tại nền sọ, liên hệ trực tiếp với vùng hạ đồi thông qua cuống yên.
 
@@ -9069,7 +9069,7 @@ Tuyến yên trước có chứa khoảng năm loại tế bào khác nhau, ch�
 
 (6) **Hormon PRL (prolactin)** kích thích mô tuyến vú tiết sữa trong giai đoạn cho con bú.
 
-## 5.3. Vùng hạ đồi (hypothalamus)
+## Vùng hạ đồi (hypothalamus)
 
 Một số neuron đặc biệt của vùng hạ đồi có vai trò tổng hợp và bài tiết các hormon kiểm soát tuyến yên trước. Sau khi được phóng thích, các hormon này đi vào hệ mạch cửa (portal vein) tại vùng hạ đồi – tuyến yên, nhanh chóng tới tác động lên các tế bào nội tiết của yên trước. Do đó, lượng hormon của vùng hạ đồi hầu như không có mặt trong máu ngoại vi và không thể định lượng được nồng độ của chúng khi lấy máu tĩnh mạch.
 
@@ -9099,7 +9099,7 @@ Các hormon quan trọng của vùng hạ đồi kiểm soát lên hoạt độn
 
 Ngoài vai trò điều hòa tuyến yên và hệ thống nội tiết, vùng hạ đồi còn được xem là trung tâm kiểm soát hệ thống thần kinh tự chủ (gồm các nhân đối giao cảm tại thân não và tủy cùng, các nhân giao cảm tại tủy ngực và tủy lưng). Do đó, vai trò cốt lõi của vùng hạ đồi chính là làm chủ các hoạt động không ý thức từ các cơ quan nội tạng thông qua hai con đường thần kinh (hệ tự chủ) và thể dịch (hệ nội tiết). Các hoạt động điều hòa do vùng hạ đồi đảm nhiệm có thể phân thành ba nhóm lớn, gồm thăng bằng năng lượng (energy balance), thăng bằng điện giải (electrolyte balance), và thăng bằng dịch cơ thể (fluid balance). Những quá trình thăng bằng này được duy trì ổn định theo chu kỳ thức ngủ (mức chuyển hóa cơ bản), theo bữa ăn hằng ngày, và theo đáp ứng với các stress. Hiện nay, thùy đảo (insular lobe) tại vỏ não cũng được xem là một trung tâm trên hạ đồi, tham gia vào chức năng điều hòa các tạng trong cơ thể, đặc biệt là điều hòa chuyển hóa năng lượng qua hai con đường thần kinh và thể dịch. Như vậy, thùy đảo và vùng hạ đồi có mối quan hệ mật thiết trong điều hòa các hoạt động thần kinh tự chủ (autonomic nervous system), tương tự như cách mà tân não (thùy trán, thùy đỉnh, thùy chẩm, thùy thái dương) phối hợp cùng đồi thị để điều hòa các hoạt động thần kinh có ý thức (somatic nervous system). Những vấn đề này đang được tiếp tục làm sáng tỏ.
 
-## 5.4. Cơ chế điều hòa ngược âm tính (negative feedback)
+## Cơ chế điều hòa ngược âm tính (negative feedback)
 
 Khi nồng độ hormon của tuyến nội tiết đích tăng, thì chính hormon đó sẽ quay lại ức chế lên vùng hạ đồi và tuyến yên trước, làm giảm sự bài tiết các hormon bên trên. Ngược lại, khi nồng độ hormon của tuyến nội tiết đích giảm, vùng hạ đồi và tuyến yên trước không bị ức chế, sẽ tăng bài tiết các hormon tương ứng. Cơ chế này được gọi là sự điều hòa ngược âm tính (negative feedback), nhằm duy trì các hormon luôn dao động trong giới hạn bình thường.
 
@@ -9256,9 +9256,9 @@ TRH = thyrotropin-releasing hormone; CRH = corticotropin-releasing hormone; GHRH
 
 Sự bài tiết các hormon ở vùng hạ đồi được điều hòa bởi các tín hiệu thần kinh trung ương. Ví dụ, kích thích cảm giác, căng thẳng tinh thần, cảm xúc, thay đổi nhịp sinh học hoặc chu kỳ thức ngủ, thay đổi nồng độ các hormon tuyến đích và các chất chuyển hóa trong huyết tương đều có thể tác động lên sự bài tiết của vùng hạ đồi. Tùy thuộc vào tín hiệu từ hệ thần kinh trung ương, sự bài tiết hormon tương ứng ở vùng hạ đồi có thể gây kích thích hay ức chế lên tuyến yên trước. Tuy nhiên, con đường thần kinh *(neural pathway)* liên quan đến sự dẫn truyền các tín hiệu này đến các neuron vùng hạ đồi vẫn còn chưa được biết rõ.
 
-## 2. CÁC HORMON CỦA TUYẾN YÊN SAU
+## CÁC HORMON CỦA TUYẾN YÊN SAU
 
-### 2.1. Tuyến yên sau dự trữ hai hormon AVP và OCT
+### Tuyến yên sau dự trữ hai hormon AVP và OCT
 
 Về mặt mô học, tuyến yên sau chính là phần kéo dài của các sợi trục từ các neuron thuộc hai nhân trên thị và nhân cạnh não thất ở vùng hạ đồi đi xuống. Như vậy, phần tuyến yên sau không có chức năng chế tiết, mà chỉ có vai trò dự trữ và phóng thích hormon từ vùng hạ đồi.
 
@@ -9274,7 +9274,7 @@ Gen quy định AVP và OCT đều nằm gần nhau trên nhiễm sắc thể 20
 
 **Hình 27.3.** Quá trình tách hormon AVP chính thức ra khỏi prohormon. AVP: arginine vasopressin; NP: neurophysin; GP: glycoprotein
 
-## 2.2. AVP (arginine vasopressin) làm tăng tái hấp thu nước tại thận
+## AVP (arginine vasopressin) làm tăng tái hấp thu nước tại thận
 
 Hormon AVP được tổng hợp chủ yếu từ nhân trên thị, có vai trò làm tăng tái hấp thu nước tại ống lượn xa và ống góp của các nephron trong thận, từ đó làm cô đặc nước tiểu. Khi đến các tế bào biểu mô của ống lượn xa và ống góp, hormon AVP sẽ kết hợp với thụ thể màng (thuộc nhóm thụ thể liên kết protein G), kích thích tạo cAMP, nhằm đưa các túi chứa kênh nước (kênh aquaporin-2) hòa màng để tái hấp thu nước về lại cơ thể. Đây là cơ chế tái hấp thu nước độc lập với cơ chế thẩm thấu theo sau sự tái hấp thu các chất tan từ dịch ống.
 
@@ -9286,7 +9286,7 @@ Tăng áp lực thẩm thấu (*hyperosmolality*) và giảm thể tích máu (*
 
 Trong hội chứng SIADH (syndrome of inappropriate antidiuretic hormone secretion), AVP bị tăng phóng thích không thích hợp, ngay cả khi áp lực thẩm thấu máu không đổi hoặc thấp, dẫn đến tăng tái hấp thu nước quá mức, gây nhược trương máu và hạ $\text{Na}^+$ huyết tương. Hội chứng này có thể gặp ở các bệnh nhân bị u tiết AVP lạc chỗ (u tại phổi, u tuyến ức, u tụy, u ruột non, u đường tiết niệu,...), sau phẫu thuật thần kinh, hay khi stress quá mức.
 
-## 2.3. OCT (oxytocin) làm co cơ trơn tử cung – ống dẫn sữa và tạo ra “tình yêu”
+## OCT (oxytocin) làm co cơ trơn tử cung – ống dẫn sữa và tạo ra “tình yêu”
 
 Hormon oxytocin được tổng hợp chủ yếu từ nhân cạnh não thất, có vai trò gây co cơ trơn tử cung và tuyến vú. Có hai tín hiệu sinh học kích thích bài tiết oxytocin từ vùng hạ đồi: một từ đường sinh dục nữ và một từ tuyến vú.
 
@@ -9296,7 +9296,7 @@ Hormon oxytocin được tổng hợp chủ yếu từ nhân cạnh não thất,
 
 Hiện nay, theo các quan điểm mới về nghiên cứu tiến hóa, oxytocin đã có mặt trong cơ thể của các loài động vật bậc thấp không có hiện tượng sinh con qua ngã âm đạo và cho con bú sữa mẹ. Oxytocin được xem là hormon hay chất dẫn truyền thần kinh liên quan đến một cảm xúc đặc biệt là “yêu thương”, do đó còn được gọi là “love hormone”. Đây là chất hóa học tạo nên sự gắn kết giới tính trong sinh sản, cũng như sự gắn kết xã hội giữa các cá thể với nhau, hoặc giữa một cá thể bất kỳ với những hoạt động yêu thích nào đó.
 
-## 3. CÁC HORMON CỦA TUYẾN YÊN TRƯỚC
+## CÁC HORMON CỦA TUYẾN YÊN TRƯỚC
 
 Tuyến yên trước bài tiết 6 loại hormon có kích thước nhỏ, từ 4,5 đến 29 kDa. Trong đó, có 4 loại hormon tác động lên hình thái và hoạt động của các tuyến nội tiết đích. Chúng có tên là “*tropic*”, theo tiếng Hy Lạp nghĩa là “hướng đến”; hoặc có tên khác là “*trophic*”, nghĩa là “dinh dưỡng”. Hormon ACTH duy trì kích thước và kích thích tế bào vỏ thượng thận tổng hợp hormon glucocorticoid (cortisol, corticosterone). Tương tự, hormon TSH duy trì kích thước và kích thích tế bào nang giáp tổng hợp hormon T4 (thyroxine) và T3 (triiodothyronine). Hai hormon FSH và LH được gọi chung là “gonadotropin”, tác động lên buồng trứng hoặc tinh hoàn. Hormon FSH kích thích phát triển nang noãn ở nữ và điều hòa quá trình sinh tinh ở nam. Hormon LH kích thích rụng trứng và thành lập hoàng thể từ phần còn lại của nang trứng, nhằm phục vụ sự bài tiết hormon thai là progesterone. Ở nam, hormon LH kích thích tế bào Leydig trong tinh hoàn tổng hợp hormon sinh dục là testosterone.
 
@@ -9315,9 +9315,9 @@ Hai hormon còn lại của tuyến yên trước là GH và PRL, thường khô
 
 (TSH = thyroid-stimulating hormone; ACTH = adrenocorticotropic hormone; GH = growth hormone; FSH = follicle-stimulating hormone; LH = luteinizing hormone; PRL = prolactin)
 
-## 3.1. Hormon ACTH điều hòa chức năng vỏ thượng thận
+## Hormon ACTH điều hòa chức năng vỏ thượng thận
 
-### 3.1.1. Tác dụng của hormon ACTH
+### Tác dụng của hormon ACTH
 
 Tuyến thượng thận (*adrenal glands*) nằm ngay phía bên trên của thận, nhưng hoàn toàn không tham gia vào hoạt động chức năng thận. Mỗi tuyến thượng thận gồm hai phần có chức năng khác nhau là tủy thượng thận (*medulla cortex*) và vỏ thượng thận (*adrenal cortex*). Vỏ thượng thận gồm ba lớp theo thứ tự từ ngoài vào trong: lớp cầu (*zona reticularis*), lớp bó (*zona fasciculate*), lớp lưới (*zone glomerulosa*). Các tế bào thuộc lớp bó của vỏ thượng thận sản sinh các hormon GCs (glucocorticoids) là cortisol và corticosterone, còn lớp lưới tổng hợp hormon sinh dục DHEA (dehydroepiandrosterone). Glucocorticoid làm thay đổi sự biểu hiện gen (cơ chế epigenetic) trên nhiều tế bào khác nhau, có vai trò trong điều hòa chuyển hóa cơ thể nhằm tạo ra các đáp ứng kháng stress và kháng viêm. Ngoài ra, glucocorticoid còn ức chế cả hệ miễn dịch và hỗ trợ đáp ứng của mạch máu với catecholamine. Các tế bào thuộc lớp cầu của vỏ thượng thận sản sinh các hormon MCs (mineralocorticoid) là aldosterone, có vai trò kích thích sự tái hấp thu $\text{Na}^+$ tại ống thận xa và một số cơ quan khác trong cơ thể.
 
@@ -9325,7 +9325,7 @@ Yếu tố điều hòa chủ yếu đối với sự tổng hợp và bài ti�
 
 ACTH tác dụng trên tế bào lớp bó và lớp lưới của vỏ thượng thận thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo ra chất truyền tin thứ hai là cAMP. Sau đó, cAMP hoạt hóa enzyme protein kinase A, gây phosphoryl hóa các enzyme khác trong tế bào, chuyển cholesterol thành pregnenolone, từ đó tạo ra hai hormon cortisol và DHEA.
 
-## 3.1.2. Tổng hợp hormon ACTH
+## Tổng hợp hormon ACTH
 
 ACTH được tổng hợp trong các tế bào “corticotroph” của tuyến yên trước dưới dạng một prohormon lớn hơn, khoảng $30\text{ kDa}$, có tên là **POMC** (**proopiomelanocortin**). Men chuyển **PC1** (**prohormon convertase 1**) có vai trò cắt POMC thành 3 phần: ACTH, $\beta$-lipotropin và một protein có đầu tận amino ($N\text{-termial protein}$). Sản phẩm $\beta$-lipotropin tác động trên quá trình chuyển hóa lipid, nhưng chức năng sinh lý của nó ở người còn chưa tỏ. Trên thực tế, POMC là tiền chất của nhiều peptid khác nhau, như $\beta$-endorphin, nhưng tuyến yên người chỉ tạo thành ACTH và $\beta$-lipotropin. Quá trình cắt POMC diễn ra sau khi chúng được đưa vào bên trong các hạt tiết. Do vậy, khi tế bào “corticotroph” nhận được tín hiệu kích thích, cả ACTH và $\beta$-lipotropin đều được phóng thích vào máu với tỉ lệ 1:1.
 
@@ -9341,7 +9341,7 @@ POMC cũng có thể được tổng hợp từ các tế bào thuộc phần tr
 
 [Hình: Quá trình tạo thành ACTH từ prohormon POMC (proopiomelanocortin) trong tế bào “corticotroph” tại tuyến yên trước. (ACTH: adrenocorticotropic hormone; PC1: prohormon convertase 1; $\beta$-LPH: $\beta$-lipotropin)]
 
-## 3.1.3. Điều hòa bài tiết hormon ACTH
+## Điều hòa bài tiết hormon ACTH
 
 Các yếu tố tham gia điều hòa bài tiết hormon ACTH tại tuyến yên là: hormon vùng hạ đồi (CRH và AVP), các stress về tinh thần và thể chất, chu kỳ thức ngủ hay nhịp sinh học của cơ thể, sự điều hòa ngược từ glucocorticoid (cortisol) của vỏ thượng thận.
 
@@ -9460,15 +9460,15 @@ Tương tự như ở người nam, các tế bào hạt trong nang trứng và 
 - Vùng hạ đồi --> P (-) --> Bộ não
 - Vùng hạ đồi --> E (+) --> Bộ não
 
-## 3.4. Hormon PRL điều hòa sự bài tiết sữa từ tuyến vú
+## Hormon PRL điều hòa sự bài tiết sữa từ tuyến vú
 
-### 3.4.1. Tác dụng của hormon PRL
+### Tác dụng của hormon PRL
 
 Hormon prolactin có tác dụng kích thích tuyến vú tổng hợp và bài tiết sữa (*lactogenesis*). Hoạt động này thực hiện thông qua nhóm thụ thể liên kết enzyme tyrosine kinase, dẫn đến sự kích hoạt JAK2 (*janus kinase 2*) khởi đầu cho con đường JAK-STAT; hoặc kích hoạt MAPK (*mitogen-activated protein kinase*) và Src kinase. Tuy nhiên, prolactin chỉ thật sự có chức năng khi mô tuyến vú đã phát triển đầy đủ dưới sự chuẩn bị trong một thời gian dài trước đó từ các hormon nhau thai (chủ yếu là estrogen và progesterone). Do đó, trong một chu kỳ kinh nguyệt bình thường, prolactin hầu như không có tác dụng kích thích tiết sữa. Ngoài ra, hoạt động bài tiết sữa còn cần có sự hỗ trợ phối hợp của một số hormon khác như: GH, insulin, cortisol và thyroxine. Những hormon này cần thiết để cung cấp các acid amin, acid béo, glucose và calci cho sự tạo sữa.
 
 Trong suốt thời gian cho con bú, hormon prolactin tạo nên tác dụng ức chế đối với sự bài tiết GnRH của vùng hạ đồi, kéo theo sự ức chế hai hormon hướng sinh dục của tuyến yên trước là FSH và LH, vì thế hiện tượng rụng trứng và chu kỳ kinh nguyệt sẽ không diễn ra. Vài tuần sau khi ngừng cho con bú, hormon prolactin giảm tiết, hoạt động của trục hạ đồi – tuyến yên – tuyến sinh dục lại tiếp tục.
 
-### 3.4.2. Điều hòa bài tiết hormon PRL
+### Điều hòa bài tiết hormon PRL
 
 Vùng hạ đồi bài tiết ra hormon PIH, bản chất là dopamin, có vai trò ức chế sự phóng thích prolactin từ tuyến yên. Năm 1998, PRH (*prolactin-realeasing hormone*) được xác định và được xem là một ứng viên của vùng hạ đồi chịu trách nhiệm cho sự kích thích bài tiết prolactin. Tuy nhiên cho đến nay, chức năng của nó vẫn chưa hoàn toàn sáng tỏ.
 
@@ -9480,11 +9480,11 @@ Yếu tố quan trọng thứ hai kích thích sự bài tiết prolactin là es
 
 Trong các bất thường về prolactin, rối loạn tăng tiết (hypersecretion) thường gặp hơn là rối loạn giảm tiết (hyposecretion). Nguyên nhân phổ biến nhất của rối loạn tăng tiết là khối u prolactinoma ở tuyến yên trước. Ngoài vấn đề làm tiết sữa không phù hợp (galactorrhoea), khối u này còn có thể gây phá vỡ trục hạ đồi – tuyến yên – tuyến sinh dục, ức chế sự bài tiết các hormon GnRH, FSH và LH; biểu hiện thành triệu chứng vô kinh và vô sinh ở phụ nữ, cũng như bất lực ở nam giới.
 
-## 4. HORMON GH ĐIỀU HÒA SỰ TĂNG TRƯỞNG VÀ SỬA CHỮA MÔ
+## HORMON GH ĐIỀU HÒA SỰ TĂNG TRƯỞNG VÀ SỬA CHỮA MÔ
 
 GH (growth hormone) là một phân tử protein, gồm 191 acid amin, do tuyến yên trước bài tiết, có chức năng làm phát triển hầu hết các mô trong cơ thể, đặc biệt là trên các tế bào da, cơ và xương ở thời điểm trước tuổi dậy thì. Hormon này được bài tiết nhiều nhất vào buổi tối, trong 2 giờ sau khi ngủ say. Do vậy, trên thực tế, khi dùng GH để điều trị suy tuyến yên cho trẻ em cần chú ý đến thời điểm sử dụng để đạt hiệu quả tối ưu về mặt sinh lý.
 
-### 4.1. Cơ chế hoạt động của hormon GH trên tế bào đích
+### Cơ chế hoạt động của hormon GH trên tế bào đích
 
 Lộ trình tín hiệu nội bào của hormon GH tại mô đích tương tự như hormon prolactin. Đầu tiên, hormon GH gắn với hai phân tử thụ thể, tạo ra hiện tượng “dimer hóa”. Điều này dẫn đến sự thay đổi cấu hình của thụ thể, gây kích hoạt JAK2 (Janus kinase 2) thuộc nhóm enzyme tyrosine kinase. Sau đó, JAK2 tiếp tục tự phosphoryl hóa vùng giàu tyrosine nằm trong tế bào chất của thụ thể GH, tạo ra vị trí gắn kết với các protein tín hiệu khác (**Hình 27.11**), bao gồm:
 
@@ -9500,8 +9500,8 @@ Thông qua các lộ trình tín hiệu này, GH sẽ làm giảm quá trình t�
 
 **Hình 27.11.** Thụ thể của hormon GH và lộ trình tín hiệu nội bào tại tế bào đích (Theo Herrington J, Carter-Su C 2001). (GH: growth hormone; GHR: growth hormone receptor; JAK2: Janus Kinase 2; P: phosphate; IRS: insulin receptor substrates; MAPK: mitogen-activated protein kinase; PI3×K: phosphatidylinositol 3-kinase; STATs: signal transducers and activators of transcriptions)
 
-## 4.2. Tác dụng trực tiếp và gián tiếp của hormon GH trên các mô đích
-### 4.2.1. Tác dụng trực tiếp của hormon GH trên chuyển hóa năng lượng
+## Tác dụng trực tiếp và gián tiếp của hormon GH trên các mô đích
+### Tác dụng trực tiếp của hormon GH trên chuyển hóa năng lượng
 Trong cơ thể, hormon GH có hai chức năng chính: tác động trên chuyển hóa các chất và tác động trên sự tăng trưởng tế bào mô đích (chẳng hạn như sự phát triển của xương). Tác dụng của GH trên các hoạt động chuyển hóa được đặc trưng bởi sự tăng cường dị hóa và ly giải lipid, đồng thời kích thích mạnh quá trình tổng hợp protein.
 
 (1) Trên hoạt động chuyển hóa protid: GH làm gia tăng sự tổng hợp protein trong tất cả các tế bào của cơ thể, thể hiện qua các tác dụng sau đây: tăng vận chuyển acid amin qua màng vào tế bào (tương tự như cách insulin huy động glucose qua các kênh GLUT4), tăng dịch mã mRNA để tổng hợp protein tại các ribosome trên lưới nội chất có hạt, tăng sự sao chép DNA trong nhân để tạo thành mRNA, đồng thời làm giảm sự dị hóa protein và các acid amin trong tế bào. Kết quả là GH tạo nên trạng thái cân bằng nito dương trong cơ thể.
@@ -9510,12 +9510,12 @@ Trong cơ thể, hormon GH có hai chức năng chính: tác động trên chuy�
 
 (3) Trên hoạt động chuyển hóa glucid: GH làm giảm sự chuyển hóa glucose tạo năng lượng và tăng tổng hợp glycogen dự trữ trong tế bào. Điều này là do GH kích thích sử dụng acid béo tạo năng lượng, dẫn đến tăng acetyl-CoA nội bào, gây ức chế ngược về mặt phản ứng sinh hóa lên quá trình tiêu thụ glucose. Hoạt động này của GH cần có sự phối hợp của insulin (tác dụng hiệp đồng với insulin), vì insulin góp phần làm tăng sự vận chuyển acid amin và glucose vào tế bào, cung cấp nguyên liệu cho tiến trình đồng hóa carbohydrate (anabolism).
 
-### 4.2.2. Tác dụng gián tiếp của hormon GH trên tăng trưởng và sửa chữa mô qua IGF-1
+### Tác dụng gián tiếp của hormon GH trên tăng trưởng và sửa chữa mô qua IGF-1
 Hormon GH không tác động trực tiếp lên sự tăng trưởng của các tế bào trong cơ thể, mà tác động này là gián tiếp thông qua việc kích thích gan và nhiều cơ quan khác bài tiết ra một protein có tên là somatomedin, hay còn gọi là **IGF-1** (*insulin-like growth factor 1*), với trọng lượng phân tử từ là 7.500 dalton. Protein này mới có tác dụng mạnh lên sự phát triển của xương theo chiều dài ở trước tuổi dậy thì. Nồng độ của IGF-1 trong máu được ghi nhận tương quan mật thiết với mức bài tiết GH. Thời gian bán hủy của IGF-1 là khoảng 20 giờ, chậm hơn nhiều so với hormon GH (dưới 20 phút), do đó sẽ kéo dài tác dụng kích thích tăng trưởng trong cơ thể. Thụ thể của IGF-1 tại các mô đích thuộc nhóm thụ thể tyrosine kinase (giống như insulin), có khả năng kích hoạt mạnh lên các lộ trình tín hiệu tăng trưởng PI3K/AKT/mTOR, gây ức chế sự chết theo chương trình và thúc đẩy sự phát triển tế bào, giúp tăng trưởng ở người trẻ cũng như chống lão hóa ở người trưởng thành (tác dụng thay mới và sửa chữa mô).
 
 Tuy nhiên, theo dữ liệu từ thí nghiệm gây “knock-out” gene quy định IGF-1 trên gan chuột, tác giả Sonksen P.H. (2001) đã cho thấy IGF-I trong máu nên được xem như là một chỉ dấu cho sự điều hòa ngược từ mô gan lên sự bài tiết GH tại tuyến yên, hơn là một cơ thể thể hiện gián tiếp hoạt động của GH trong cơ thể. Như vậy, vai trò quan trọng của GH trong phát triển chính là kích thích sự bài tiết IGF-1 tại chỗ trong nhiều mô đích trên toàn cơ thể, chứ không phải phụ thuộc chính yếu vào nguồn IGF-1 bài tiết từ mô gan.
 
-### 4.2.3. Tác dụng gián tiếp của hormon GH trên sự phát triển sụn và xương qua IGF-1
+### Tác dụng gián tiếp của hormon GH trên sự phát triển sụn và xương qua IGF-1
 
 Tác dụng gián tiếp rõ nhất của hormon GH thông qua IGF-1 là kích thích phát triển xương, bao gồm: (1) tăng tạo protein từ các tế bào sụn (chondrocyte) và tạo cốt bào (osteoblast); (2) tăng hoạt động sinh sản của các tế bào này và (3) chuyển mô sụn thành mô xương nhằm mục đích tạo xương mới. IGF-1 có tác dụng kích thích các xương dài phát triển theo cả hai chiều dọc và ngang. Điều này là do các xương có hai vị trí phát triển: một ở đĩa sụn nối đầu xương (đối với tế bào sụn ở xương dài) và một ở cốt mạc (đối với tạo cốt bào ở tất cả các xương).
 
@@ -9536,7 +9536,7 @@ Tác dụng gián tiếp rõ nhất của hormon GH thông qua IGF-1 là kích t
 
 Cốt mạc (*periosteum*) nằm xung quanh xương, được cấu tạo chủ yếu bởi hai nhóm tế bào: các tạo cốt bào có chức năng tạo xương mới và các hủy cốt bào có chức năng dọn dẹp xương cũ hư hỏng. Khi mức độ tạo xương lớn hơn mức độ hủy xương, chiều dày của xương sẽ tăng lên. Hormon IGF-1 cũng có tác động kích thích mạnh lên các tạo cốt bào, làm xương tiếp tục phát triển theo chiều ngang (chiều dày) suốt đời. Ví dụ, xương hàm vẫn tiếp tục phát triển, ngay cả sau tuổi trưởng thành, làm cằm và hàm dưới nhô ra trước. Tương tự, xương sọ có thể phát triển dày thêm và làm xương nhô ra trên hố mắt.
 
-## 4.3. Điều hòa sự bài tiết GH từ tuyến yên trước
+## Điều hòa sự bài tiết GH từ tuyến yên trước
 
 Trong nhiều năm, người ta nghĩ rằng GH chỉ được bài tiết trong thời kỳ cơ thể phát triển, còn sau tuổi trưởng thành nó không được sản sinh nữa. Thật ra, sau tuổi trưởng thành, sự bài tiết GH chỉ giảm đi một ít. Ở tuổi già, sự bài tiết GH giảm khoảng 25% so với lúc đang trưởng thành. Ở người giảm hay mất khả năng bài tiết GH, quá trình lão hóa (*aging*) sẽ phát triển nhanh hơn đáng kể. Ví dụ, người ở tuổi 50 nếu thiếu GH kéo dài có thể già như người 65 tuổi. Đây là kết quả từ sự giảm dự trữ protein trong phần lớn các mô của cơ thể, làm giảm khối cơ và chiều dài cơ, nhăn da (do mất collagen), cũng như suy giảm chức năng của nhiều cơ quan. Nồng độ huyết tương trung bình của GH thay đổi theo tuổi như sau: từ $5 - 20$ tuổi là $6\text{ ng/mL}$, từ $20 - 40$ tuổi là $3\text{ ng/mL}$, từ $40 - 70$ tuổi là $1,6\text{ ng/mL}$. Như vậy, lão hóa là một quá trình gắn liền với sự bài tiết giảm dần của GH từ tuyến yên trước.
 
@@ -9544,17 +9544,17 @@ Vùng hạ đồi tiết ra hai hormon điều hòa GH tại tuyến yên là GH
 
 Nồng độ huyết tương của GH có thể tăng lên trong những trường hợp như lao động, gắng sức, stress cấp, chấn thương, nhịn đói, giảm protein, hạ đường huyết, giảm nồng độ acid béo trong máu,... Trong trường hợp thiếu protein nặng như suy dinh dưỡng, mức bài tiết GH tăng lên đến $40\text{ ng/mL}$, không giảm khi bổ sung glucid, nhưng giảm nhiều khi bổ sung protein (còn $20\text{ ng/mL}$ sau 3 ngày và còn $10\text{ ng/mL}$ sau 25 ngày bổ sung protein). Tóm lại, sự điều hòa bài tiết GH diễn ra phức tạp, trong đó tác nhân điều hòa lâu dài là tình trạng dinh dưỡng, chủ yếu qua hàm lượng protein nội bào, càng thiếu protein càng kích thích bài tiết GH. Ví dụ trong tập luyện, nhu cầu protein của cơ xương tăng, kéo theo sự tăng bài tiết GH, kích thích cơ phát triển để thích nghi.
 
-## 4.4. Các bất thường bài tiết hormon GH
+## Các bất thường bài tiết hormon GH
 
 Bất thường bài tiết GH bao gồm hai nhóm: giảm tiết (suy tuyến yên) và tăng tiết (cường tuyến yên). Các rối loạn tiết hormon GH sẽ dẫn đến những hậu quả khác nhau tùy theo từng giai đoạn trong cuộc đời cả thể. Cường tuyến yên trước tuổi dậy thì sẽ dẫn đến bệnh khổng lồ (*gigantism*), trong khi xảy ra sau tuổi dậy thì sẽ dẫn đến bệnh to đầu chi (*acromegaly*). Suy tuyến yên trước tuổi dậy thì sẽ dẫn đến bệnh lùn, trong khi xảy ra sau tuổi dậy thì sẽ không làm ảnh hưởng đến chiều cao, mà thường nằm trong bệnh cảnh suy đa tuyến nội tiết (suy giáp, suy thượng thận, suy sinh dục).
 
-## 4.4.1. Suy tuyến yên
+## Suy tuyến yên
 
 Suy tuyến yên có thể xảy ra do bẩm sinh hay mắc phải. Nếu sự giảm bài tiết GH xuất hiện trong thời niên thiếu, cơ thể sẽ chậm phát triển, đứa trẻ 10 tuổi chỉ bằng đứa 4 – 5 tuổi và kích thước cơ thể năm 20 tuổi chỉ bằng đứa 7 – 10 tuổi. Đứa trẻ bị suy tuyến yên sẽ không có tuổi dậy thì, vì không bài tiết đủ hormon hướng sinh dục để phát triển chức năng sinh dục ở tuổi trưởng thành. Tuy nhiên, một phần ba trường hợp (chỉ suy giảm hormon GH đơn thuần) vẫn có khả năng sinh sản. Vấn đề điều trị suy tuyến yên trước tuổi trưởng thành gặp nhiều khó khăn, vì GH ở động vật hoàn toàn không có tác dụng trên người, còn phân lập GH từ người thì không thể thực hiện được. Tuy nhiên, hiện nay, GH người có thể được tổng hợp từ vi khuẩn *Escherichia coli*, kết quả của sự áp dụng thành công kỹ thuật tái tổ hợp DNA.
 
 Suy tuyến yên trên người lớn thường gặp do ba nguyên nhân sau: (1) phẫu thuật cắt bỏ hay phá hủy tuyến yên bằng tia xạ; (2) các u xung quanh chèn ép tuyến yên và gây phá hủy tế bào yên trước hoàn toàn hay gần hoàn toàn và (3) giảm tưới máu tuyến yên do huyết khối gây tắc mạch hay shock tuần hoàn do băng huyết sau sinh ở mẹ (hội chứng SHEEHAN). Điều này dẫn đến bệnh cảnh suy đa tuyến nội tiết do mất hoạt động của hệ trục hạ đồi – tuyến yên, gồm suy giáp (giảm tiết T3, T4), suy vỏ thượng thận (giảm tiết glucocorticoid), suy sinh dục (giảm tiết hormon sinh dục). Bệnh nhân được điều trị bằng cách bổ sung các hormon tương ứng.
 
-## 4.4.2. Cường tuyến yên
+## Cường tuyến yên
 
 Cường tuyến yên là bệnh lý hiếm gặp, thường xảy ra do u ở tế bào “somatotroph”, gây sản sinh một lượng lớn GH, làm cho các mô trong cơ thể phát triển nhanh chóng. Nếu u xuất hiện trước tuổi trưởng thành (trước dậy thì), khi các đĩa sụn nối ở đầu xương chưa đóng lại, thì cơ thể phát triển nhanh về chiều cao, có thể trên 2 m, gây bệnh khổng lồ (gigantism). Người khổng lồ thường có đường huyết tăng cao, tế bào beta của đảo tụy bị thoái hóa, dẫn đến bệnh đái tháo đường do tuyến yên (10% số bệnh nhân). Bệnh có thể được điều trị bằng phẫu thuật hay xạ trị. Nếu không được điều trị, phần lớn người khổng lồ sẽ tiến triển đến suy tuyến yên, vì u phát triển gây chèn ép phần còn lại của tuyến, hoặc bị hoại tử do thiếu máu cục bộ.
 
@@ -9646,7 +9646,7 @@ TS.BS. Lê Quốc Tuấn
 
 Tuyến giáp nằm ở vùng cổ, có chức năng bài tiết hai hormon là triiodothyronine (T3) và thyroxine (T4), giúp kiểm soát hoạt động chuyển hóa năng lượng trên toàn cơ thể. Ngoài ra, tuyến giáp còn bài tiết hormon calcitonin, cùng với hormon PTH (parathormone) của tuyến cận giáp và vitamin D3 (1,25 dihydroxycholecalciferol) tham gia điều hòa nồng độ calci máu.
 
-## 1. CẤU TRÚC GIẢI PHẪU VÀ MÔ HỌC CỦA TUYẾN GIÁP
+## CẤU TRÚC GIẢI PHẪU VÀ MÔ HỌC CỦA TUYẾN GIÁP
 
 Tuyến giáp (*thyroid gland*) là tuyến nội tiết lớn nhất trong cơ thể, nằm ở ngay dưới thanh quản, ở hai bên và phía trước khí quản. Tuyến giáp nặng khoảng 20 – 25 g, cao 6 cm, rộng 3 cm, dày 2 cm; có hình dạng giống như cánh bướm với hai thùy phải và trái, nối với nhau qua một dải hẹp ở giữa gọi là eo giáp. Tuyến giáp có hệ thống mạch máu rất phong phú (1% lưu lượng tim), tạo nên hình thể ngoài màu đỏ. Hệ mạch máu đến cung cấp cho tuyến giáp xuất phát từ hai động mạch giáp trên và giáp dưới. Các tĩnh mạch giáp trên, giáp giữa, giáp dưới mang hormon giáp ra khỏi tuyến giáp để đến mô đích.
 
@@ -9656,12 +9656,12 @@ Tuyến giáp (*thyroid gland*) là tuyến nội tiết lớn nhất trong cơ 
 
 Bên trong bao sợi, tuyến giáp được cấu tạo bởi nhiều cấu trúc hình cầu gọi là các nang giáp (*thyroid follicle*), mỗi nang có đường kính trung bình $100 - 300\text{ }\mu\text{m}$. Thành nang được tạo thành bởi các tế bào nang giáp (*follicular cell*) thuộc nhóm biểu mô vuông, giới hạn nên một lòng rỗng ở giữa chứa chất keo trong suốt gọi là thyroglobulin. Đây là một glycoprotein, có trọng lượng phân tử 335.000 dalton, chứa khoảng 70 acid amin tyrosine, cung cấp cho tổng hợp các hormon tại tuyến giáp. Các mao mạch và các tế bào cận nang (*parafollicular cell*) nằm trong vùng mô liên kết ở giữa các nang giáp. Tế bào cận nang (còn gọi là tế bào C) tiết hormon calcitonin, tham gia điều hòa nồng độ ion calci trong máu. Hormon calcitonin có tác dụng làm giảm nồng độ calci máu, là chất đối kháng với hormon cận giáp PTH (*parathormone*) có vai trò làm tăng nồng độ calci máu.
 
-## 2. NHU CẦU IOD CHO SỰ TẠO THÀNH HORMON GIÁP
+## NHU CẦU IOD CHO SỰ TẠO THÀNH HORMON GIÁP
 
 Để duy trì hoạt động tổng hợp hormon giáp cho cơ thể, mỗi người cần khoảng $50\text{ mg}$ iod được cung cấp từ đường tiêu hóa trong một năm (tương đương $1\text{ mg}$ mỗi tuần, hay $100 - 300\text{ }\mu\text{g}$ mỗi ngày). Bổ sung iod vào muối ăn với tỉ lệ NaI/NaCl khoảng $1/100.000$ là phương pháp đơn giản để phòng ngừa thiếu iod. Muối iod được hấp thu tại đường tiêu hóa theo phương thức tương tự như các muối clo, nhưng thời gian tồn tại trong máu của iod rất ngắn. Điều này là do tốc độ thanh thải của các nephron ở thận đối với iod khá cao (gấp khoảng 35 lần so với ion $\text{Cl}^-$), dẫn đến khoảng 4/5 lượng iod hấp thu mất đi qua nước tiểu, chỉ còn 1/5 lượng iod được các tế bào nang giáp sử dụng cho tổng hợp hormon.
 
-## 3. QUÁ TRÌNH SINH TỔNG HỢP VÀ BÀI TIẾT HORMON GIÁP
-### 3.1. Hormon giáp gồm hai thành phần là T3 và T4
+## QUÁ TRÌNH SINH TỔNG HỢP VÀ BÀI TIẾT HORMON GIÁP
+### Hormon giáp gồm hai thành phần là T3 và T4
 
 [Hình: Cấu trúc hóa học của hormon giáp T3 và T4]
 
@@ -9671,7 +9671,7 @@ Hormon giáp là thuật ngữ chung dùng để chỉ hai hormon riêng biệt 
 
 Tác động chính yếu của hormon giáp là duy trì hoạt động chuyển hóa cơ bản ở mức bình thường trong các tế bào. Ở trẻ em, hormon giáp có vai trò quan trọng trong sự tăng trưởng và phát triển cơ thể thông qua kích thích tuyến yên bài tiết GH. Sự sản xuất hormon giáp một cách dư thừa (cường giáp) dẫn đến tăng tốc độ chuyển hóa toàn thân, gây sụt cân, sợ nóng, tăng hoạt động các cơ quan và xuất hiện bướu giáp (tuyến giáp to ra). Ngược lại, khiếm khuyết sản sinh hormon giáp (suy giáp) sẽ dẫn đến giảm tốc độ chuyển hóa toàn thân, gây tăng cân, sợ lạnh và giảm hoạt động các cơ quan.
 
-## 3.2. Nang giáp là nơi thực hiện quá trình sinh tổng hợp hormon T3 và T4
+## Nang giáp là nơi thực hiện quá trình sinh tổng hợp hormon T3 và T4
 
 Quá trình sinh tổng hợp hormon tại nang giáp gồm hai bước chính: (1) tổng hợp và dự trữ chất keo thyroglobulin và (2) giải phóng hormon T3, T4 khỏi thyroglobulin và bài tiết vào máu.
 
@@ -9686,7 +9686,7 @@ Quá trình sinh tổng hợp hormon tại nang giáp gồm hai bước chính: 
 
 **Hình 28.3.** Các giai đoạn trong quá trình sinh tổng hợp hormon T3, T4 tại tuyến giáp
 
-### 3.2.1. Tổng hợp và dự trữ chất keo thyroglobulin
+### Tổng hợp và dự trữ chất keo thyroglobulin
 
 Trong bước đầu tiên của quá trình tổng hợp hormon giáp, tế bào nang giáp chế tiết chất keo thyroglobulin (phân tử protein chứa một lượng lớn acid amin tyrosine) theo khuôn mRNA tại lưới nội chất có hạt, sau đó đưa chất keo này vào trong lòng nang dự trữ.
 
@@ -9702,11 +9702,11 @@ Sau khi iod được oxy hóa, chúng sẽ gắn vào các gốc tyrosine trên 
 
 Thuốc kháng giáp là những chất có khả năng ức chế sự iod hóa các acid amin tyrosine trên phân tử thyroglobulin tại tuyến giáp (ức chế enzyme TPO), hoặc ức chế chuyển phân tử T4 thành T3 tại mô đích (ức chế enzyme 5’iodinase). Propylthiouracil (PTU) có đồng thời cả hai cơ chế trên, trong khi methimazole chỉ có tác dụng trung ương (ức chế enzyme TPO), chứ không có tác dụng ngoại biên (ức chế enzyme 5’iodinase).
 
-## 3.2.2. Giải phóng hormon T3, T4 khỏi thyroglobulin và bài tiết vào máu
+## Giải phóng hormon T3, T4 khỏi thyroglobulin và bài tiết vào máu
 
 Trong bước thứ hai, tế bào biểu mô nang giáp sẽ hấp thu trở lại phân tử thyroglobulin (sau khi đã được iod hóa) thông qua hình thức ẩm bào. Quá trình này diễn ra theo chiều ngược lại với sự thu nhận iod, bắt đầu từ dịch keo đi vào tế bào nang giáp và từ cực đỉnh đến cực mạch máu của tế bào. Chân giả hình thành tại các nhung mao ở phía cực đỉnh của tế bào nang giáp, tiến hành ẩm bào dịch keo tạo nên các túi chứa, rồi kết hợp với các lysosome. Bên trong lysosome, các enzyme proteinase sẽ thực hiện phản ứng thủy phân thyroglobulin tạo ra các hormon T3 và T4 chính thức. Các hormon khuếch tán về cực mạch máu để đổ vào hệ mao mạch xung quanh, một số ít đi vào ống bạch huyết. Một số tyrosine đã được iod hóa trên thyroglobulin vẫn còn ở dạng MIT và DIT. Cùng với sự phóng thích T3 và T4, các dạng này cũng được phóng thích nhưng không được tiết vào máu, mà bị khử iod bởi enzyme deiodinase. Chính những nguyên tử iod này sẽ được tái sử dụng lại trong lòng nang để tiếp tục tham gia tạo các hormon mới.
 
-## 3.3. Sự vận chuyển hormon T3 và T4 trong máu
+## Sự vận chuyển hormon T3 và T4 trong máu
 
 Khi vào máu, do tính chất kém tan trong nước, nên gần như toàn bộ T3 và T4 phải kết hợp ngay lập tức với các protein của huyết tương, chỉ có một lượng nhỏ ở trạng thái tự do. Khoảng 2/3 số hormon kết hợp với một loại glycoprotein có tên là TBG (thyroxine-binding globulin), còn lại kết hợp với các phân tử prealbumin và albumin. Vì có ái lực cao với protein huyết tương nên hormon T4 được phóng thích rất chậm, một nửa T4 giải phóng từ máu vào tế bào đích trong khoảng thời gian 6 ngày. Trong khi đó, hormon T3 có ái lực thấp hơn, nên một nửa T3 được giải phóng vào mô đích chỉ trong vòng 1 ngày.
 
@@ -9714,11 +9714,11 @@ Tổng hàm lượng T4 trong huyết tương là vào khoảng 50 – 140 nmol/
 
 Khi đến mô đích, nhờ hoạt động của enzyme 5'deiodinase, T4 sẽ bị khử bớt một iod để tạo thành T3 (mới là dạng có tác dụng chủ yếu). Thuốc chống loạn nhịp amiodarone trong tim mạch có khả năng ức chế enzyme 5'deiodinase tại các tế bào đích. Do vậy, trong bệnh cảnh nhiễm độc giáp gây ra do amiodarone AIT (amiodarone-induced thyrotoxicosis), nồng độ T4 tăng cao trong máu bệnh nhân, trong khi T3 có thể bình thường hoặc chỉ tăng nhẹ.
 
-# 4. ĐIỀU HÒA BÀI TIẾT HORMON GIÁP
+# ĐIỀU HÒA BÀI TIẾT HORMON GIÁP
 
 Hoạt động của tuyến giáp chịu sự kiểm soát từ hệ trục hạ đồi – tuyến yên. Vùng hạ đồi (hypothalamus) bài tiết hormon TRH, kích thích tuyến yên trước phóng thích ra TSH. Sau đó, TSH theo máu đến tuyến giáp, tác dụng trên tế bào biểu mô giáp thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo chất truyền tin thứ hai là cAMP. Tiếp theo, cAMP hoạt hóa enzyme protein kinase A, phosphoryl hóa các enzyme khác trong tế bào, kết quả là làm kích thích tổng hợp và bài tiết hormon giáp (T3, T4), đồng thời làm tăng kích thước và phát triển tổ chức tuyến. Nhiệt độ lạnh hoặc phản ứng xúc cảm cũng kích thích trục hạ đồi – tuyến yên giải phóng TRH và TSH, làm tăng bài tiết hormon giáp, giúp tăng chuyển hóa cơ bản và sinh nhiệt, từ đó duy trì thân nhiệt hằng định hoặc đáp ứng với stress tinh thần.
 
-# 4. ĐIỀU HÒA BÀI TIẾT HORMON GIÁP
+# ĐIỀU HÒA BÀI TIẾT HORMON GIÁP
 
 Hoạt động của tuyến giáp chịu sự kiểm soát từ hệ trục hạ đồi – tuyến yên. Vùng hạ đồi (hypothalamus) bài tiết hormon TRH, kích thích tuyến yên trước phóng thích ra TSH. Sau đó, TSH theo máu đến tuyến giáp, tác dụng trên tế bào biểu mô giáp thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo ra chất truyền tin thứ hai là cAMP. Sau đó, cAMP hoạt hóa enzyme protein kinase A, gây phosphoryl hóa các enzyme khác trong tế bào, kết quả là làm kích thích tổng hợp và bài tiết hormon giáp (T3, T4), đồng thời làm tăng kích thước và phát triển tổ chức tuyến. Lạnh hay phản ứng xúc cảm cũng kích thích gây giải phóng TRH và TSH, do đó làm tăng bài tiết hormon giáp, giúp tăng sinh thân nhiệt.
 
@@ -9732,17 +9732,17 @@ Khi nồng độ hormon giáp tăng lên trong máu, vùng hạ đồi và tuy�
 
 **Hình 28.6.** Trục hạ đồi – tuyến yên – tuyến giáp và sự điều hòa ngược âm tính
 
-## 5. HOẠT ĐỘNG CỦA HORMON GIÁP TẠI MÔ ĐÍCH
+## HOẠT ĐỘNG CỦA HORMON GIÁP TẠI MÔ ĐÍCH
 
 Hormon tuyến giáp làm tăng quá trình trao đổi chất ở hầu hết các mô trong cơ thể. Khi có một lượng lớn hormon giáp tiết ra, tốc độ các phản ứng trao đổi chất có thể tăng lên đến $60 - 100\%$ so với bình thường, các tế bào sẽ tăng cường chuyển hóa glucid và lipid để tạo năng lượng hoạt động.
 
-### 5.1. Cơ chế hoạt động của hormon giáp tại mô đích
+### Cơ chế hoạt động của hormon giáp tại mô đích
 
 Khác với các hormon steroid, tuy là một chất kém tan trong nước nhưng hormon giáp lại khó di chuyển qua màng phospholipid của tế bào đích một cách thụ động, mà cần được vận chuyển bởi các kênh chủ động thứ phát (iodothyronine transporter). Điều này là do các gốc iodine làm cho nhóm OH trong vòng phenol của phân tử tyrosine trở nên có tính acid, tạo nên một điện tích âm ở mức pH sinh lý, ngăn cản sự hòa màng lipid. Tuy vậy, các kênh vận chuyển chủ động này sẽ đảm bảo nồng độ nội bào của hormon tuyến giáp luôn cao hơn trong huyết tương hoặc dịch kẽ.
 
 Tương tự như các hormon tan trong lipid khác, hormon giáp cũng có hai cơ chế hoạt động tại các tế bào đích: (1) tác động trên gen (genomic action) diễn ra chậm từ vài giờ đến vài ngày và (2) tác động ngoài gen (non-genomic action) diễn ra nhanh tức thời.
 
-## 5.1.1. Các tác động trên gen (genomic action)
+## Các tác động trên gen (genomic action)
 
 Trong tế bào đích, enzyme 5'deiodinase sẽ chuyển T4 thành dạng T3. Chỉ có hormon ở dạng T3 mới kết hợp được với thụ thể và tác động lên tế bào đích. Tác động trên gen là nhóm tác động cổ điển của hormon tan trong lipid, thông qua các thụ thể nội bào đặc hiệu TR (thyroxine receptor). Phức hợp hormon-thụ thể sau khi tạo thành sẽ cùng với thụ thể RXR (retinoid X receptor) gắn lên vùng TRE (thyroxine receptor element) tương ứng trên DNA. Điều này làm ảnh hưởng trực tiếp lên sự biểu hiện của các gen tại vị trí gắn kết, các mRNA được phiên mã và trở thành khuôn cho việc tổng hợp những protein chức năng mới. Những protein trong trường hợp này bao gồm: kênh $\text{Na}^+\text{-K}^+\text{-ATPase}$, các enzyme tham gia vào quá trình hô hấp tế bào (đường phân, chu trình Krebs, chuỗi truyền điện tử ti thể, beta oxy hóa acid béo), thụ thể alpha và beta của nhóm hormon catecholamine (adrenaline/noradrenaline), các protein cần cho sự tăng trưởng và phát triển,... Kết quả chung là sau khi tiếp xúc với hormon giáp, các tế bào đích sẽ tăng hoạt động, tăng mức đáp ứng với catecholamine. Tùy từng tế bào cụ thể mà hormon giáp sẽ gây nên những kiểu hoạt động tương ứng. Ví dụ tại hệ tim mạch sẽ làm tăng co bóp cơ tim và tăng cung lượng tim, tại hệ hô hấp sẽ làm tăng tần số hô hấp, tại mô thần kinh sẽ làm tăng trạng thái hưng phấn,... Như vậy, các tác động trên gen của hormon giáp có vai trò quan trọng trong điều hòa hoạt động chuyển hóa cơ bản, từ đó tác động trên sự phát triển, biệt hóa và duy trì hằng định nội môi cho toàn cơ thể.
 
@@ -9798,7 +9798,7 @@ Các tác động ngoài gen của hormon giáp đã được chứng minh trong
 
 - Tác dụng trên cân nặng: do kích thích mạnh lên quá trình dị hóa trên toàn cơ thể nên tăng hormon giáp thường gây sụt cân nhanh, trong khi giảm hormon giáp lại làm tăng cân nhanh.
 
-## 5.2.3. Tác dụng trên các hệ cơ quan trong cơ thể
+## Tác dụng trên các hệ cơ quan trong cơ thể
 
 - Tác dụng trên hệ tim mạch: hormon giáp làm tăng số lượng thụ thể alpha và beta của catecholamine trên hệ tim mạch. Do đó, tim trở nên nhạy cảm với catecholamine nhiều hơn, dẫn đến: (1) tăng sức co bóp cơ tim, kéo theo tăng cung lượng tim và huyết áp tâm thu; (2) tăng nhịp tim, gây cảm giác hồi hộp, đánh trống ngực và trên ECG thường có tình trạng nhịp nhanh xoang.
 
@@ -9814,16 +9814,16 @@ Các tác động ngoài gen của hormon giáp đã được chứng minh trong
 
 - Tác dụng trên hệ sinh sản: sự hoạt động bình thường của tuyến giáp cần thiết cho sự phát triển bình thường của cơ quan sinh dục. Ở nam giới, thiếu hormon giáp gây giảm libido nhưng bài tiết nhiều cũng có thể gây bất lực. Ở nữ giới, thiếu hormon giáp gây rong kinh, đa kinh, còn thừa hormon giáp gây ít kinh, vô kinh hoặc giảm nhu cầu tình dục.
 
-## 5.2.4. Tác dụng trên sự phát triển của cơ thể
+## Tác dụng trên sự phát triển của cơ thể
 
 Hormon giáp còn có tác dụng trên sự phát triển của cơ thể, đặc biệt là bộ não. Nếu suy giáp xảy ra từ thời kỳ bào thai hoặc trong những năm đầu sau sinh, đứa bé có thể bị teo não, gây chậm phát triển cả về thể chất lẫn trí tuệ.
 
-## 6. CÁC RỐI LOẠN CHỨC NĂNG TUYẾN GIÁP
-### 6.1. Các hiệu ứng xảy ra khi thay đổi lượng iod đưa vào cơ thể
-#### 6.1.1. Giảm lượng iod đưa vào cơ thể
+## CÁC RỐI LOẠN CHỨC NĂNG TUYẾN GIÁP
+### Các hiệu ứng xảy ra khi thay đổi lượng iod đưa vào cơ thể
+#### Giảm lượng iod đưa vào cơ thể
 Trong trường hợp hệ trục hạ đồi – tuyến yên – tuyến giáp hoạt động bình thường nhưng thiếu iod trong khẩu phần ăn sẽ dẫn đến bệnh bướu cổ địa phương, còn gọi là phình giáp (có thể phình giáp nhân hay phình giáp lan tỏa). Đây là một bệnh lý lành tính, tuyến giáp to ra, nhưng không kèm theo rối loạn chức năng bài tiết hormon. Trong bệnh cảnh này, các nang giáp tăng tổng hợp thyroglobulin để bù trừ cho tình trạng thiếu iod, tạo nên hình ảnh phì đại nang tuyến với lòng nang chứa đầy chất keo dự trữ. Nếu cơ thể được cung cấp đầy đủ iod trở lại, tình trạng phình giáp sẽ ngừng tiến triển. Một số hiếm trường hợp giảm nặng lượng iod đưa vào cơ thể có thể gây giảm tổng hợp hormon và biểu hiện thành suy giáp.
 
-#### 6.1.2. Tăng lượng iod đưa vào cơ thể
+#### Tăng lượng iod đưa vào cơ thể
 Khi một lượng dư thừa iod được đưa vào cơ thể (như ăn nhiều iod, dùng cản quang chụp CT-scan, dùng amiodarone chống loạn nhịp,...) có thể đưa đến các rối loạn chức năng tuyến giáp (gây cường giáp hoặc suy giáp), nhất là trên nền bệnh nhân đã có sẵn bệnh lý tuyến giáp trước đó (như bệnh Graves, viêm giáp mạn Hashimoto,...). Tăng iod máu có thể dẫn đến một trong hai hiệu ứng sau đây: hiệu ứng Jod-Basedow gây cường giáp và hiệu ứng Wolff-Chaikoff gây suy giáp.
 
 [Hình: Cấu trúc tế bào nang giáp và các cơ chế tổng hợp hormon tuyến giáp]
@@ -9844,11 +9844,11 @@ Hai hiệu ứng trên có thể được ứng dụng để giải thích cho c
 
 **Hình 28.10.** Hiệu ứng Wolff-Chaikoff gây suy giáp sau tăng lượng iod đưa vào cơ thể
 
-## 6.2. Các rối loạn chức năng tuyến giáp
+## Các rối loạn chức năng tuyến giáp
 
 Rối loạn chức năng tuyến giáp bao gồm hai nhóm: (1) cường giáp do tăng bài tiết hormon T3, T4 và (2) suy giáp do giảm bài tiết hormon T3, T4.
 
-### 6.2.1. Cường giáp
+### Cường giáp
 
 **Biểu hiện của hội chứng cường giáp:**
 
@@ -9864,7 +9864,7 @@ Rối loạn chức năng tuyến giáp bao gồm hai nhóm: (1) cường giáp 
 
 Trong bệnh Graves, tuyến giáp tăng kích thước lan tỏa gấp từ $2 - 3$ lần, tế bào giáp tăng mức bài tiết hormon lên gấp $5 - 15$ lần so với bình thường. Bệnh Graves thường gây nên do nguyên nhân tự miễn, trong máu bệnh nhân tồn tại nhiều kháng thể có tác dụng tương tự như TSH, gọi là yếu tố TSI (*thyroid stimulating immunoglobulin*). Các kháng thể này cũng gắn lên thụ thể của TSH trên màng tế bào giáp và làm tăng phóng thích một lượng lớn hormon T3, T4. Ngoài các biểu hiện của hội chứng cường giáp, bệnh nhân còn có triệu chứng lồi mắt do nhãn cầu bị đẩy về phía trước. Điều này dẫn đến mí mắt không đóng kín được khi chớp mắt hay khi ngủ, làm bề mặt giác mạc trở nên khô và dễ bị viêm loét do nhiễm khuẩn. Một số người bị lồi mắt nặng, gây kéo căng dây thần kinh thị giác và có thể dẫn đến mù. Nguyên nhân dẫn đến lồi mắt là do phù nề các tổ chức hậu nhãn cầu, phối hợp với những thay đổi ở các cơ vận nhãn do tác động của quá trình tự miễn.
 
-### 6.2.2. Suy giáp
+### Suy giáp
 
 **Biểu hiện của hội chứng suy giáp**
 
@@ -9961,11 +9961,11 @@ TS.BS. Lê Quốc Tuấn
 
 Tuyến thượng thận nằm ở cực trên của hai thận, mỗi tuyến nặng khoảng 4 g, gồm hai phần riêng biệt là: vỏ thượng thận và tủy thượng thận. Vỏ thượng thận là phần nằm ở ngoài, tiết ra các hormon steroid gồm aldosterone, cortisol và androgen. Tủy thượng thận là phần nằm ở trung tâm, tiết ra các catecholamine (epinephrine, norepinephrine, dopamine), có chức năng tương tự như hệ thần kinh giao cảm.
 
-## 1. TUYẾN VỎ THƯỢNG THẬN
+## TUYẾN VỎ THƯỢNG THẬN
 
 Tuyến vỏ thượng thận tiết ra hai loại hormon chính là: mineralocorticoid và glucocorticoid. Ngoài ra, vỏ thượng thận còn tiết ra một lượng nhỏ hormon androgen.
 
-### 1.1. Khái quát về cấu tạo và hoạt động của tuyến vỏ thượng thận
+### Khái quát về cấu tạo và hoạt động của tuyến vỏ thượng thận
 
 Từ ngoài vào trong, vỏ thượng thận bao gồm ba lớp:
 
@@ -9995,8 +9995,8 @@ Với một chế độ ăn muối bình thường, nồng độ huyết tương
 
 Thụ thể của các hormon vỏ thượng thận chủ yếu là nhóm thụ thể nội bào, có tác dụng thúc đẩy phiên mã một số gen cấu trúc trên DNA, tổng hợp các protein mới tại tế bào đích. Sau khi tác dụng trên mô đích, aldosterone bị phá hủy trong khoảng 30 phút, còn cortisol là từ $1-2$ giờ. Các hormon vỏ thượng thận là chất tan trong lipid nên không thể thải trực tiếp qua thận, mà phải được chuyển thành dạng tan trong nước tại gan bằng cách gắn với acid glucuronic (chủ yếu), hoặc sulfate (một phần nhỏ). Quá trình này chính là chức năng khử độc của gan. Sau đó, khoảng 25% các sản phẩm chuyển hóa được bài xuất qua mật, còn lại 75% qua nước tiểu.
 
-## 1.2. Hormon mineralocorticoid (aldosterone)
-### 1.2.1. Sinh tổng hợp hormon aldosterone
+## Hormon mineralocorticoid (aldosterone)
+### Sinh tổng hợp hormon aldosterone
 
 Thuật ngữ “mineralocorticoid” xuất phát từ những khám phá ban đầu về chức năng của hormon này trong việc tái hấp thu natri tại hệ thống ống thận. Nhóm mineralocorticoid nội sinh chủ yếu trong cơ thể chính là aldosterone, ngoài ra còn bao gồm deoxycorticosterone và progesterone. Aldosterone được phân lập lần đầu tiên bởi Simpson và Tait vào năm 1953. Tên gọi “aldosterone” là để chỉ gốc “aldehyde” nằm trên carbon số 18, thay cho gốc methyl đặc trưng ở hợp chất steroid.
 
@@ -10024,7 +10024,7 @@ Thuật ngữ “mineralocorticoid” xuất phát từ những khám phá ban �
 
 Sự tổng hợp hormon steroid từ cholesterol trong tuyến vỏ thượng thận chủ yếu được xúc tác bởi các enzyme thuộc gia đình cytochrome P450 trong ti thể. Trong đó, quá trình tạo ra aldosterone và corticosterone là rất giống nhau, chỉ khác ở giai đoạn cuối cùng, nếu do enzyme aldosterone synthase xúc tác thì sẽ tạo thành aldosterone, ngược lại nếu do enzyme $11\beta\text{-hydroxylase}$ xúc tác thì sẽ tạo thành corticosterone (**Hình 29.2**). Aldosterone synthase là enzyme có khả năng thực hiện phản ứng oxy hóa tại vị trí carbon 18 trên vòng steroid, tạo ra gốc aldehyde. Enzyme này chỉ tồn tại trong tế bào lớp cầu, còn $11\beta\text{-hydroxylase}$ có thể được tìm thấy cả trong lớp cầu và lớp bó.
 
-## 1.2.2. Các tác động trên gen (genomic action)
+## Các tác động trên gen (genomic action)
 
 Chức năng sinh lý cổ điển của aldosterone thể hiện tại các cơ quan đích có nguồn gốc biểu mô như thận, đại tràng, tuyến nước bọt và tuyến mồ hôi. Trong đó, tác động quan trọng nhất của aldosterone là trên hệ thống ống lượn xa và ống góp vỏ của các nephron, bao gồm: (1) tái hấp thu chủ động $\text{Na}^+$, kéo theo sự thẩm thấu thụ động của nước, đồng thời bài tiết chủ động $\text{K}^+$ tại các tế bào chính (*principal cell*); (2) bài tiết chủ động $\text{H}^+$ qua các bơm $\text{H}^+\text{-ATPase}$ tại các tế bào xen kẽ alpha (*alpha intercalated cell*). Các tác động này được thực hiện bằng cách điều tiết biểu hiện gen trong tế bào biểu mô thông qua thụ thể nội bào MR (*mineralocorticoid receptor*). Đầu tiên, aldosterone từ máu khuếch tán qua màng tế bào, rồi kết hợp với các thụ thể đặc hiệu trong bào tương. Sau đó, phức hợp aldosterone – thụ thể đi vào nhân, cảm ứng một số vùng nhất định trên DNA, kích thích sự tổng hợp và đưa lên màng các protein trên bờ lòng ống như bơm $\text{H}^+\text{-ATPase}$, kênh $\text{K}^+$, kênh $\text{Na}^+$ biểu mô ENaC (*epithelial sodium channel*) và trên bờ màng đáy bên là bơm $\text{Na}^+\text{-K}^+\text{-ATPase}$ (**Hình 29.3**). Những kênh này có tác dụng giúp tái hấp thu ion $\text{Na}^+$ từ dịch ống về lại trong máu, đồng thời bài tiết ion $\text{K}^+$ và $\text{H}^+$ từ máu ra ngoài nước tiểu. Điều này dẫn đến hoạt động đối kháng lại với hormon ANP (*atrial natriuretic peptide*) do tâm nhĩ bài tiết, giúp cân bằng ổn định thể tích dịch ngoại bào, áp suất động mạch, $\text{pH}$ máu cũng như nồng độ $\text{K}^+$ cho các hoạt động điện (tại mô tim, mô cơ, mô thần kinh,...).
 
@@ -10042,13 +10042,13 @@ Tại tế bào biểu mô của ống lượn xa và ống góp, cả hai hormo
 
 Cơ chế tác động của aldosterone trên tuyến mồ hôi, tuyến nước bọt và đại tràng cũng diễn ra tương tự. Trong trường hợp tiết nhiều mồ hôi do trời nóng hay khi bị tiêu chảy, các cơ quan này trở nên quan trọng để duy trì dịch (gồm muối $\text{Na}^+$ và nước) lại cho cơ thể.
 
-## 1.2.3. Các tác động ngoài gen (non-genomic action)
+## Các tác động ngoài gen (non-genomic action)
 
 Trong những năm gần đây, nhiều quan sát thực nghiệm đã cho thấy aldosterone còn ảnh hưởng cả trên các cơ quan không có nguồn gốc biểu mô (*non-epithelial*) thông qua cơ chế tác động ngoài gen. Các cuộc tranh luận vẫn còn đang xoay quanh làm sáng tỏ hai vấn đề: (1) thụ thể màng của aldosterone là thụ thể nào và (2) chức năng sinh lý của các tác động này là gì.
 
 Các tác động ngoài gen của aldosterone bắt đầu được mô tả trên hồng cầu chó từ những năm 60, với điểm đặc trưng là xảy ra nhanh trong vài phút, thậm chí chỉ vài giây, đồng thời không bị ảnh hưởng bởi các yếu tố ức chế sự phiên mã và dịch mã. Sau đó, vai trò của một số lộ trình tín hiệu nội bào (như MAPK, $\text{PI3K}$, protein kinase C) đã cho thấy có liên quan đến các tác động ngoài gen của aldosterone, làm ảnh hưởng trực tiếp lên sự co cơ trơn mạch máu, gây rối loạn chức năng tế bào nội mô và bạch cầu đơn nhân, cũng như xơ hóa và phì đại cơ tim. Như vậy, tác động do dư thừa aldosterone trên hệ tim mạch đã được công nhận và là cơ sở học để giải thích cho những kết quả ấn tượng thu được từ nhóm thuốc kháng aldosterone trong các thử nghiệm lâm sàng.
 
-## 1.2.4. Điều hòa bài tiết hormon aldosterone
+## Điều hòa bài tiết hormon aldosterone
 
 Có ba nhóm yếu tố kích thích sự bài tiết aldosterone từ lớp cầu của vỏ thượng thận, lần lượt là: (1) tăng hoạt hệ thống renin-angiotensin do giảm thể tích dịch ngoại bào hoặc hạ huyết áp; (2) tăng nồng độ ion $\text{K}^+$ trong huyết tương và (3) tăng tiết hormon ACTH từ tuyến yên trước liên quan stress (tín hiệu điều hòa phụ). Ngoài ra, các yếu tố như thần kinh giao cảm hoặc thụ thể áp suất trên thành động mạch lớn (quai động mạch chủ và xoang động mạch cảnh) cũng tham gia điều hòa bài tiết aldosterone nhưng thường kém hiệu quả. Ngược lại, hormon ANP (*atrial natriuretic peptid*) do tâm nhĩ tiết ra có chức năng ức chế sự bài tiết aldosterone.
 
@@ -10073,8 +10073,8 @@ Có ba nhóm yếu tố kích thích sự bài tiết aldosterone từ lớp c�
 
 **Hình 29.4.** Sự điều hòa bài tiết hormon aldosterone tại lớp cầu tuyến vỏ thượng thận
 
-## 1.2.5. Các bất thường bài tiết hormon aldosterone
-### 1.2.5.1. Giảm tiết aldosterone (hypoaldosteronism)
+## Các bất thường bài tiết hormon aldosterone
+### Giảm tiết aldosterone (hypoaldosteronism)
 
 Tình trạng giảm tiết aldosterone thường gặp nhất là trong bệnh Addison do nguyên nhân tự miễn (chiếm 80%), ngoài ra còn có thể do lao hay u xâm lấn tế bào vỏ thượng thận. Bệnh Addison thường gây giảm tiết đồng thời cả aldosterone và cortisol trong huyết tương.
 
@@ -10084,7 +10084,7 @@ Tình trạng giảm tiết aldosterone thường gặp nhất là trong bệnh 
 
 - Tăng ACTH trong máu do mất cơ chế điều hòa ngược âm tính lên trục hạ đồi – tuyến yên. Khi đó, hormon CRH từ vùng hạ đồi sẽ kích thích yên trước tăng bài tiết cả ACTH và MSH, làm các hắc tố bào (*melanocyte*) tạo melanin, gây hiện tượng sạm da niêm, thấy rõ nhất ở môi.
 
-### 1.2.5.2. Tăng tiết aldosterone (hyperaldosteronism)
+### Tăng tiết aldosterone (hyperaldosteronism)
 
 Có hai nguyên nhân chính gây tăng tiết aldosterone là: (1) cường aldosteron nguyên phát không liên quan đến sự bài tiết renin tại thận và (2) cường aldosteron thứ phát đặc trưng bởi sự tăng hoạt hệ thống renin – angiotensin. Đo lường đồng thời nồng độ aldosterone máu PAC
 
@@ -10094,21 +10094,21 @@ Cường aldosteron thứ phát thường gặp trong giảm lưu lượng máu 
 
 Cường aldosteron nguyên phát thường gặp trong hội chứng Conn, xảy ra do u các tế bào trong lớp cầu vỏ thượng thận (*aldosterone-producing adenoma*). Triệu chứng quan trọng nhất để gợi ý chẩn đoán là tăng huyết áp kết hợp với hạ kali máu và kiềm hóa máu. Hoạt độ renin huyết tương PRA giảm do sự ức chế ngược của aldosterone và tình trạng tăng thể tích ngoại bào. Phương pháp điều trị trong trường hợp này là phẫu thuật cắt tuyến thượng thận.
 
-## 1.3. Hormon glucocorticoid (cortisol)
+## Hormon glucocorticoid (cortisol)
 
 Glucocorticoid thuộc nhóm hormon steroid, tác động lên các thụ thể GR (*glucocorticoid receptor*) tại tế bào đích. Thuật ngữ “glucocorticoid” xuất phát từ vai trò của hormon này trong việc điều hòa các quá trình chuyển hóa glucose và được tổng hợp tại vỏ thượng thận (*cortex*). Cortisol (hay hydrocortisone) là loại glucocorticoid quan trọng nhất ở người, cần cho sự điều hòa nhiều chức năng thiết yếu trong cơ thể để đáp ứng với viêm và stress như: hoạt động tuần hoàn, hoạt động chuyển hóa, hoạt động miễn dịch, cân bằng nội môi,...
 
-### 1.3.1. Sinh tổng hợp và chuyển hóa hormon cortisol
+### Sinh tổng hợp và chuyển hóa hormon cortisol
 
 Cortisol được tổng hợp từ cholesterol trong lớp bó của tuyến vỏ thượng thận. Quá trình này được kích thích bởi ACTH từ tuyến yên trước. Hormon ACTH làm gia tăng nồng độ cholesterol tại màng trong ty thể bằng cách điều hòa protein StAR (*steroidogenic acute regulatory*), đồng thời kích thích chuyển cholesterol thành pregnenolone dưới sự xúc tác của cytochrome P450SCC (*side-chain cleavage enzyme*).
 
 Tại nhiều mô trong cơ thể, cortisol được chuyển hóa bởi hệ thống các enzyme $11\beta\text{-HSD}$ (*11-beta hydroxysteroid dehydrogenase*). Hệ thống này bao gồm 2 đồng phân là $11\beta\text{-HSD1}$ và $11\beta\text{-HSD2}$. Chức năng của $11\beta\text{-HSD1}$ là phối hợp với NADPH để xúc tác chuyển đổi dạng bất hoạt cortisone thành dạng có hoạt tính sinh học cortisol. Ngược lại, chức năng của $11\beta\text{-HSD2}$ là phối hợp với $\text{NAD}^+$ để bất hoạt hormon cortisol thành cortisone. Sự thay đổi hoạt động của enzyme $11\beta\text{-HSD1}$ đóng vai trò quan trọng trong cơ chế sinh của hội chứng chuyển hóa (gồm béo phì, tăng huyết áp, rối loạn lipid máu và đề kháng insulin).
 
-### 1.3.2. Cơ chế tác động của hormon cortisol tại tế bào đích
+### Cơ chế tác động của hormon cortisol tại tế bào đích
 
 Tương tự như các hormon tan trong lipid khác, cortisol cũng có hai cơ chế hoạt động tại tế bào đích: (1) tác động trên gen (*genomic action*) diễn ra chậm qua thụ thể nội bào và (2) tác động ngoài gen (*non-genomic action*) diễn ra nhanh qua thụ thể màng.
 
-#### 1.3.2.1. Các tác động trên gen (*genomic action*)
+#### Các tác động trên gen (*genomic action*)
 
 Sau khi di chuyển thụ động qua màng tế bào, cortisol sẽ thực hiện sự “dimer hóa” các thụ thể GR (*glucocorticoid receptor*), tiếp theo hai phức hợp cortisol – thụ thể GR đi vào nhân và gắn lên vùng GRE (*glucocorticoid response element*) trên DNA, điều hòa biểu hiện một số gen mục tiêu (**Hình 29.5**). Quá trình này gọi là kích hoạt phiên mã (*transactivation*). Các protein được dịch mã tại tế bào đích gồm nhiều nhóm khác nhau, quan trọng nhất là hai nhóm sau:
 
@@ -10128,11 +10128,11 @@ Các cơ chế ngược lại gọi là ức chế phiên mã (*transrepression*
 
 Bằng chứng thuyết phục nhất cho các tác động ngoài gen của cortisol là sự ảnh hưởng trên các tế bào không nhân trong cơ thể như tiểu cầu, hồng cầu. Các tác động ngoài gen của cortisol đã được chứng minh bằng thực nghiệm là do sự tương tác giữa phức hợp cortisol – thụ thể với các protein hoặc với các mRNA trong bào tương, độc lập với sự điều hòa quá trình phiên mã trong nhân. Ví dụ, trường hợp các enzyme Src kinase (bị bất hoạt nếu gắn với thụ thể GR) sẽ được giải phóng sau khi cortisol gắn vào GR, dẫn đến giảm tạo ra các acid arachidonic – một phân tử quan trọng khởi đầu tiến trình viêm. Một số nghiên cứu gần đây cũng cho thấy cơ chế tác động của cortisol lên thể màng thông qua chất truyền tin thứ hai là ion $\text{Ca}^{2+}$. Các tác động ngoài gen của cortisol vẫn đang được tiếp tục nghiên cứu để làm sáng tỏ.
 
-## 1.3.3. Chức năng của hormon cortisol trong cơ thể
+## Chức năng của hormon cortisol trong cơ thể
 
 Hormon cortisol đảm nhiệm nhiều chức năng khác nhau trong cơ thể bao gồm: (1) tác dụng trên chuyển hóa năng lượng, (2) tác dụng trên đáp ứng stress, (3) tác dụng trên đáp ứng viêm, (4) tác dụng trên đáp ứng miễn dịch và (5) tác dụng trên sự trưởng thành phổi của thai,...
 
-### 1.3.3.1. Tác dụng của cortisol trên hoạt động chuyển hóa năng lượng (metabolic respone)
+### Tác dụng của cortisol trên hoạt động chuyển hóa năng lượng (metabolic respone)
 
 **Sơ đồ: Tác dụng của glucocorticoid trên chuyển hóa và hiện tượng đề kháng insulin qua trung gian glucocorticoid**
 - Mô xương --> Chu chuyển xương --> Osteocalcin --> Glucocorticoids
@@ -10149,7 +10149,7 @@ Hình 29.6. Tác dụng của glucocorticoid trên chuyển hóa và hiện tư�
 
 Tóm lại, cortisol làm tăng huy động glucose từ mô gan, acid béo từ mô mỡ và acid amin từ mô cơ, cung cấp cho quá trình chuyển hóa tại nhiều cơ quan (quan trọng nhất là mô thần kinh và mô cơ xương), giúp cơ thể tạo ra đáp ứng thích nghi với các stress (cả stress tinh thần lẫn stress thể chất) diễn ra hằng ngày. Theo chu kỳ sinh học, cortisol được tiết ra cao nhất vào thời điểm từ 7 – 9 giờ sáng, do đó lúc này cơ thể cảm thấy sảng khoái, tinh thần dễ chịu, làm việc đạt hiệu quả cao (mức độ gắng sức cao nhất trong ngày). Càng về chiều tối, sự bài tiết cortisol càng giảm, thấp nhất là vào giữa đêm, lúc này cơ thể cảm thấy mệt mỏi, không có đủ năng lượng để làm việc hay học tập và phải được nghỉ ngơi (*healing*). Vấn đề này cần quan tâm khi sử dụng các dạng glucocorticoid ngoại sinh, nếu dùng với liều cao cần uống một lần duy nhất vào buổi sáng, không chia nhỏ liều trong ngày, nhằm tránh gây suy thượng thận cấp do ức chế trục hạ đồi – tuyến yên – vỏ thượng thận. Khi cơ thể tiết cortisol quá mức (cường thượng thận) hoặc do bệnh nhân sử dụng glucocorticoid ngoại sinh liều cao kéo dài, những tác động liên tục của cortisol trên chuyển hóa sẽ đưa đến hiện tượng đề kháng insulin.
 
-### 1.3.3.2. Tác dụng của cortisol trên đáp ứng với stress (*stress response*)
+### Tác dụng của cortisol trên đáp ứng với stress (*stress response*)
 
 Stress (hay tình trạng căng thẳng) là một phản ứng của cơ thể đối với các kích thích từ bên trong (như lo lắng và suy nghĩ quá mức, các bệnh lý nội sinh) hay từ bên ngoài (như đói, chấn thương, viêm, nhiễm khuẩn,...), có thể ảnh hưởng một cách tích cực hoặc tiêu cực đến cả thể chất (*physical stress*) và tinh thần (*emotional stress*). Đáp ứng của cơ thể với stress bao gồm hai pha: (1) pha cấp tính (*short-term stress response*) với hoạt động chủ yếu của nhóm hormon catecholamine từ tủy thượng thận và (2) pha mạn tính (*long-term stress response*) với hoạt động chủ yếu của nhóm hormon steroid từ vỏ thượng thận (Hình 29.7).
 
@@ -10197,17 +10197,17 @@ Cơ chế chính trong tác dụng trên miễn dịch của cortisol được t
 
 Như vậy, trên thực tế, nhóm dược chất glucocorticoid được ứng dụng rất rộng rãi trong điều trị, với nhiều vai trò khác nhau như kháng stress, kháng viêm, kháng dị ứng và giảm đau. Khi dùng với liều rất cao ($1\text{ mg/kg/24 giờ}$), glucocorticoid sẽ gây ức chế hệ miễn dịch, làm giảm cả đáp ứng miễn dịch dịch thể của lympho B cũng như đáp ứng miễn dịch tế bào của lympho T. Do đó, nhóm thuốc này còn được sử dụng trong các bệnh lý tự miễn và chống thải ghép ở bệnh nhân ghép tạng. Tuy nhiên, nếu sử dụng không đúng chỉ định hoặc không kiểm soát được các tác dụng phụ, glucocorticoid có thể gây nên nhiều biến chứng nghiêm trọng như: suy giảm miễn dịch nặng nề, nhiễm trùng hệ thống, rối loạn điện giải, đái tháo đường thứ phát, tăng huyết áp thứ phát, loãng xương, xơ vữa động mạch, viêm loét dạ dày, tái phân bố mỡ, rối loạn kinh nguyệt và vô kinh,...
 
-### 1.3.3.5. Tác dụng trên sự trưởng thành phổi của thai nhi
+### Tác dụng trên sự trưởng thành phổi của thai nhi
 
 Trong thai kỳ ở người, hormon cortisol bắt đầu tăng tiết vào khoảng 30-32 tuần, khởi đầu cho quá trình tạo chất hoạt diện (*surfactant*) tại các phế bào type II (*type II alveolar cell*) trong phổi thai nhi. Cortisol tác động lên các thụ thể nội bào đặc hiệu, dẫn đến sự phiên mã các gen quy định cho các enzyme tham gia vào việc sản xuất surfactant. Đây là một chất có vai trò quan trọng để duy trì sức căng bề mặt của các phế nang, thúc đẩy sự trưởng thành phổi trước sinh. Do đó, glucocorticoid còn được ứng dụng trong những trường hợp sinh non, làm giảm thiểu tác hại của hội chứng suy hô hấp ở trẻ sơ sinh IRDS (*infant respiratory distress syndrome*).
 
-### 1.3.4. Điều hoà bài tiết hormon cortisol
+### Điều hoà bài tiết hormon cortisol
 
 Hormon CRH và AVP của hạ đồi có tác dụng kích thích yên trước bài tiết ACTH, sau đó ACTH kích thích các tế bào ở lớp bó của vỏ thượng thận tiết ra cortisol. Sự điều hoà này diễn ra nhịp nhàng hằng ngày theo chu kỳ sinh học của cơ thể (xem bài Sinh lý tuyến yên). Khi nồng độ tăng cao trong máu, cortisol có tác dụng điều hòa ngược âm tính lên hạ đồi và yên trước, làm giảm sự bài tiết tương ứng CRH và ACTH. Tác dụng điều hòa ngược giữ cho nồng độ cortisol ở một mức tương đối ổn định. Ngoài ra, stress về thể chất và tinh thần cũng tác động lên vùng hạ đồi, thông qua đó kích thích tăng tiết ACTH và cortisol.
 
-## 1.3.5. Các bất thường bài tiết hormon cortisol
+## Các bất thường bài tiết hormon cortisol
 
-### 1.3.5.1. Suy thượng thận
+### Suy thượng thận
 
 Suy thượng thận là tình trạng giảm tiết cortisol có thể kèm theo hoặc không kèm theo sự giảm tiết aldosterone tại tuyến vỏ thượng thận. Suy thượng thận được chia thành hai nhóm là suy thượng thận cấp và suy thượng thận mạn.
 
@@ -10219,7 +10219,7 @@ Suy thượng thận mạn có thể xảy ra do 2 nhóm căn nguyên:
 
 Suy thượng thận cấp là một bệnh cảnh cấp cứu nội khoa, gây nhiều biểu hiện nghiêm trọng như: hạ huyết áp, trụy tim mạch, hạ đường huyết, rối loạn điện giải (hạ $\text{Na}^+$ và $\text{K}^+$ máu),... Các nguyên nhân thường gặp là đợt cấp của bệnh Addison, stress nặng, chấn thương, huyết khối tại tuyến thượng thận, hoặc ngưng đột ngột glucocorticoid sau thời gian dài sử dụng.
 
-### 1.3.5.2. Cường thượng thận
+### Cường thượng thận
 
 Cường thượng thận có thể là do tăng tiết cortisol nội sinh mạn tính hoặc thường gặp hơn là do lạm dụng glucocorticoid ngoại sinh trong thời gian dài. Trong đó, tăng tiết cortisol nội sinh có thể xảy ra do 2 nhóm căn nguyên:
 
@@ -10229,7 +10229,7 @@ Cường thượng thận có thể là do tăng tiết cortisol nội sinh mạ
 
 Biểu hiện của tình trạng cường thượng thận là hội chứng Cushing với nhiều triệu chứng khác nhau liên quan đến hoạt động của cortisol trên chuyển hóa. Lâm sàng điển hình là hiện tượng tái phân bố mỡ và béo phì trung tâm, gây tích tụ lipid ở mặt, bụng và ngực. Cortisol có thể gây tăng glucose huyết do kích thích mạnh quá trình tân sinh glucose tại gan, thậm chí dẫn đến đái tháo đường thứ phát. Bên cạnh đó, sự dị hóa protein quá mức, đặc biệt là tại cơ xương, sẽ đưa đến yếu cơ và teo cơ. Các phân tử collagen trong mô dưới da cũng bị giảm đi, làm da mỏng và xuất hiện các vết rạn đỏ tía (nhất là ở bụng và đùi), kèm theo rậm lông, nổi mụn trứng cá. Protein trong mô xương cũng bị phân hủy, làm loãng xương diễn tiến theo chiều hướng ngày càng nghiêm trọng. Chức năng của hệ miễn dịch bị suy giảm, nên bệnh nhân dễ bị nhiễm khuẩn nặng. Ngoài ra, hầu hết các bệnh nhân Cushing đều có tăng huyết áp do tác dụng tăng tái hấp thu dịch của cortisol trên nhóm thụ thể MR tại ống thận xa và ống góp.
 
-# 2. TUYẾN TỦY THƯỢNG THẬN
+# TUYẾN TỦY THƯỢNG THẬN
 
 Tủy thượng thận bao gồm các tế bào thần kinh không có sợi trục hay các tế bào ưa chrom (*chromaffin cell*), có cùng nguồn gốc và chịu sự chi phối của hệ giao cảm, có chức năng chế tiết các hormon catecholamine là epinephrine (adrenaline), norepinephrine (noradrenaline) và dopamine. Phân tử epinephrine được phân lập lần đầu vào năm 1901 bởi Jokichi Takamine và được ứng dụng rộng rãi trong y học. Hai hormon epinephrine và norepinephrine khác nhau ở gốc methyl, epinephrine có nhóm -$\text{CH}_3$ tại vị trí của nguyên tử nito, còn norepinephrine thì không. Khoảng 80% hormon tiết ra từ tuyến tủy thượng thận là epinephrine, chỉ có 20% là norepinephrine. Ngoài ra, tủy thượng thận còn bài tiết một lượng nhỏ dopamine.
 
@@ -10240,7 +10240,7 @@ Tủy thượng thận bao gồm các tế bào thần kinh không có sợi tr�
 
 **Hình 29.10.** Cấu trúc hóa học của các hormon catecholamine do tủy thượng thận tiết ra
 
-## 2.1. Sinh tổng hợp hormon catecholamine
+## Sinh tổng hợp hormon catecholamine
 
 Các nhóm hormon catecholamin được tổng hợp chủ yếu từ tyrosine, bao gồm các bốn bước chính sau đây:
 
@@ -10281,7 +10281,7 @@ Ngoài ra, epinephrine còn có vai trò làm giãn cơ trơn của nhiều cơ 
 
 **Hình 29.12.** Cơ chế tác động của catecholamine tại mô đích thông qua các thụ thể adrenergic. Thụ thể $\alpha 1$ liên kết với protein Gq, có vai trò hoạt hóa enzyme PLC (phospholipase C), làm tăng Ca2+ nội bào, gây co cơ trơn. Thụ thể $\alpha 2$ liên kết với protein Gi, có vai trò làm giảm Ca2+ nội bào (dẫn đến giảm giải phóng các chất dẫn truyền) và ức chế enzyme AC (adenyl cyclase) gây co cơ trơn. Thụ thể $\beta$ liên kết với protein Gs, có vai trò hoạt hóa enzyme AC, làm tăng tạo cAMP, dẫn đến sự co cơ tim (đối với thụ thể $\beta 1$) và giãn cơ trơn (đối với thụ thể $\beta 2$)
 
-## 2.4. Điều hòa bài tiết hormon catecholamin
+## Điều hòa bài tiết hormon catecholamin
 
 Hoạt động của tủy thượng thận giảm khi nghỉ ngơi và khi ngủ. Yếu tố chủ yếu kích thích lên sự bài tiết catecholamin chính là hệ thần kinh giao cảm và tình trạng stress, nhất là trong pha cấp tính (**Hình 29.8**). Một số trường hợp khẩn cấp như: hạ glucose huyết, hạ huyết áp, lạnh,... cũng kích thích sự bài tiết của tủy thượng thận. Tăng tiết quá mức catecholamine gặp trong trường hợp u tủy thượng thận (*pheochromocytoma*) với đặc điểm điển hình là hiện tượng “tăng huyết áp cơn”.
 
@@ -10370,7 +10370,7 @@ TS.BS. Lê Quốc Tuấn
 5. Trình bày được sự điều hòa thăng bằng glucose máu và năng lượng theo bữa ăn.
 6. Trình bày được các rối loạn thường gặp trong hoạt động điều hòa glucose máu.
 
-## 1. CẤU TRÚC CỦA ĐẢO TỤY NỘI TIẾT LANGERHANS
+## CẤU TRÚC CỦA ĐẢO TỤY NỘI TIẾT LANGERHANS
 
 Tụy là một cơ quan nằm vắt ngang cột sống, kéo dài từ lách đến đoạn tá tràng của ruột non, ở phía sau và phía dưới so với dạ dày. Trọng lượng tụy vào khoảng $70 - 80\text{ g}$, dài $10 - 18\text{ cm}$, cao $6\text{ cm}$, dày $1 - 3\text{ cm}$. Tụy gồm có ba phần: đầu tụy, đuôi tụy và thân tụy. Đầu tụy nằm sát đoạn D2 của tá tràng và đuôi tụy kéo dài đến sát lách. Ống tụy, còn gọi là ống Wirsung, nằm dọc suốt chiều dài của tụy và đổ dịch tiêu hóa vào đoạn D2 của tá tràng. Chỗ ống tụy nối vào tá tràng gọi là bóng Vater. Ống mật chủ thường kết hợp với ống tụy gần ngay bóng Vater, có cơ vòng Oddi bao quanh. Tụy được cấp máu bởi các động mạch tá tụy, nhánh của động mạch mạc treo tràng trên; còn máu tĩnh mạch đổ về tĩnh mạch lách, rồi vào hệ tĩnh mạch cửa.
 
@@ -10441,7 +10441,7 @@ Insulin là hormon của quá trình đồng hóa (*anabolic hormone*), thúc đ
 
 Thời gian bán hủy của insulin trong vòng tuần hoàn là khoảng 5 phút. Khi đến mô đích, insulin sẽ gắn lên thụ thể đặc hiệu trên màng tế bào và khởi đầu cho lộ trình tín hiệu nội bào. Sau đó, các phân tử từ insulin - thụ thể được đưa vào tế bào bằng quá trình nhập bào và bị thoái giáng bởi các enzyme protease trong endosome. Các phân tử insulin còn lại không gắn lên thụ thể sẽ bị thoái biến tại gan bởi enzyme insulinase.
 
-## 2.3. Thụ thể của insulin tại tế bào đích
+## Thụ thể của insulin tại tế bào đích
 
 Thụ thể của insulin nằm trên màng của các tế bào đích, có trọng lượng phân tử vào khoảng 340.000 dalton, thuộc nhóm thụ thể liên kết với enzyme tyrosine kinase. Đây là một tetramer, gồm bốn tiểu đơn vị: hai tiểu đơn vị alpha ở phía ngoài màng và hai tiểu đơn vị beta xuyên màng. Cả bốn tiểu đơn vị đều được tổng hợp từ một mRNA duy nhất, sau đó được phân tách và liên kết với nhau bằng các cầu nối disulfide. Đoạn gen quy định thụ thể insulin gồm 22 exon, nằm trên nhiễm sắc thể số 19 ở người. Khi insulin đến gắn lên hai tiểu đơn vị alpha, chuỗi acid amin tyrosine nằm trên tiểu đơn vị beta sẽ bị phosporyl hóa, trở thành một enzyme protein kinase, tiếp tục hoạt hóa các enzyme khác trong tế bào. Mặc dù insulin chỉ có 3 mô đích chính là mô gan, mô cơ xương và mô mỡ; nhưng thụ thể của insulin lại được tìm thấy ở hầu như tất cả các tế bào trong cơ thể.
 
@@ -10508,13 +10508,13 @@ Glucose được đưa vào các tế bào trong cơ thể thông qua hai cách:
 - Na⁺/K⁺ pump
 - Glucose transporter
 
-## 2.6. Lộ trình tín hiệu nội bào của insulin tại tế bào đích
+## Lộ trình tín hiệu nội bào của insulin tại tế bào đích
 
-### 2.6.1. IRS là chất đóng vai trò trung tâm trong lộ trình tín hiệu của insulin
+### IRS là chất đóng vai trò trung tâm trong lộ trình tín hiệu của insulin
 
 Insulin có ba mô đích chính trong cơ thể là: mô gan, mô cơ xương và mô mỡ. Sự gắn kết của insulin lên thụ thể trên tế bào đích làm hoạt hóa chức năng tyrosine kinase trên tiểu đơn vị beta xuyên màng, khởi đầu cho các lộ trình tín hiệu nội bào *(signaling pathway)* tạo nên hiệu quả sinh học của insulin. Trong đó, **IRS (insulin receptor substrates)** là các chất trung gian quan trọng cho nhiều hiệu quả tác động của thụ thể insulin (**Hình 30.9**). Ngày nay, bên cạnh IRS, một số hệ thống phản ứng khác trong tế bào liên quan đến insulin cũng đã được tìm ra.
 
-## 2.6.2. Lộ trình tín hiệu điều hòa sự thu nhận glucose vào tế bào
+## Lộ trình tín hiệu điều hòa sự thu nhận glucose vào tế bào
 
 [Hình: Lộ trình tín hiệu nội bào của insulin]
 
@@ -10541,7 +10541,7 @@ Trên **tế bào gan**, insulin cũng làm tăng sự thu nhận glucose, nhưn
 
 **Hình 30.10.** Lộ trình hoạt động của kênh GLUT4 tại mô đích của insulin là mô mỡ và mô cơ xương
 
-## 2.6.3. Lộ trình tín hiệu điều hòa sự thu nhận $K^+$ vào tế bào
+## Lộ trình tín hiệu điều hòa sự thu nhận $K^+$ vào tế bào
 
 [Hình: Glucose, Insulin, Glucose ngoài tế bào, Kênh glucose GLUT4, Thụ thể insulin, Insulin gắn vào thụ thể làm mở kênh GLUT4, Thân tế bào, Nhân, Thân tế bào, Nhân, Glucose vào tế bào qua kênh GLUT4, Glucose trong tế bào]
 
@@ -10593,7 +10593,7 @@ Tác động sinh lý của insulin trên mô đích khá phức tạp, được
 
 **Hình 30.13.** Các hoạt động chính của insulin trên mô đích
 
-## 2.7.2. Tác dụng của insulin trên chuyển hóa glucid
+## Tác dụng của insulin trên chuyển hóa glucid
 
 Sau bữa ăn, tình trạng tăng đường huyết sẽ kích thích các tế bào beta tụy phóng thích hormon insulin. Tiếp theo, insulin theo vòng tuần hoàn đi đến hầu hết các cơ quan, trong đó có ba mô đích quan trọng nhất là gan, cơ xương và mô mỡ. Hormon insulin làm cho các mô này tăng cường thu nhận glucose vào nội bào thông qua hai cách: **(1)** tăng hoạt động của kênh GLUT4 tại cơ xương và mô mỡ và **(2)** tác động lên enzyme glucokinase chuyển glucose thành glucose-6-phosphate tại mô gan. Do đó, chỉ trong một thời gian ngắn, lượng glucose dư thừa sẽ được đưa vào dự trữ và nồng độ đường huyết nhanh chóng hạ xuống trở lại sau bữa ăn.
 
@@ -10601,7 +10601,7 @@ Sau bữa ăn, tình trạng tăng đường huyết sẽ kích thích các tế
 - Tại mô cơ xương: insulin cũng đẩy mạnh tổng hợp glycogen dự trữ.
 - Tại mô mỡ: insulin kích thích chuyển glucose thành acid béo dự trữ.
 
-## 2.7.3. Tác dụng của insulin trên chuyển hóa lipid
+## Tác dụng của insulin trên chuyển hóa lipid
 
 Tại mô gan, insulin có vai trò làm tăng sự hấp thu glucose và đẩy mạnh sự tổng hợp acid béo. Đầu tiên, glucose bị cắt thành hai phân tử pyruvate theo quá trình đường phân. Sau đó, pyruvate tiếp tục được biến đổi thành acetyl-coenzym A và tham gia tổng hợp nên acid béo. Phần lớn các acid béo sinh ra tại gan sẽ hóa hợp với glycerol thành triglyceride và được giải phóng vào máu dưới dạng các lipoprotein VLDL (*very low density lipoprotein*). Khi đến tế bào mỡ, enzyme lipoprotein lipase sẽ phân cắt triglyceride trở lại thành các acid béo, hấp thu vào tế bào để dự trữ.
 
@@ -10625,7 +10625,7 @@ Tại mô mỡ, insulin có hai tác động chính trên chuyển hóa lipid: (
 
 Trong trường hợp đói kéo dài hoặc thiếu insulin (do đái tháo đường típ 1), enzyme HSL trong tế bào mỡ trở nên hoạt động mạnh, làm phân hủy triglyceride dự trữ, giải phóng một lượng lớn acid béo tự do vào máu. Khi đến gan, các acid béo này bị beta oxy hóa thành các phân tử acetyl-CoA và đi vào quá trình tổng hợp acetoacetate. Đây là nguồn nhiên liệu thay thế glucose, cung cấp cho các tế bào trong cơ thể để tạo năng lượng. Tại các tế bào, acetoacetate được chuyển ngược lại thành acetyl-CoA, rồi đi vào chu trình Kreb và chuỗi truyền điện tử. Tuy nhiên, tại gan, một số phân tử acetoacetate dư thừa còn được chuyển thành $\beta$-hydroxybutyrate và aceton. Hai chất này cùng với acetoacetate được gọi chung là các thể ceton, tạo ra hoạt tính acid trong cơ thể. Vì vậy, tình trạng thiếu insulin tuyệt đối trong đái tháo đường típ 1 thường dẫn đến bệnh cảnh nhiễm toan máu do tích tụ quá nhiều thể ceton, có thể gây hôn mê và tử vong nếu không điều trị kịp thời.
 
-## 2.7.4. Tác dụng của insulin trên chuyển hóa protid và sự phát triển cơ thể
+## Tác dụng của insulin trên chuyển hóa protid và sự phát triển cơ thể
 
 Sau bữa ăn, insulin cũng có tác dụng kích thích sự vận chuyển các acid amin vào nội bào; làm tăng cường quá trình phiên mã và dịch mã, tổng hợp các protein mới tại ribosome; đồng thời ức chế sự thoái biến các protein trong lysosome của tế bào. Như vậy, insulin cũng có chức năng tăng trưởng như hormon GH từ tuyến yên trước, nhưng thể hiện chủ yếu trong giai đoạn phát triển thai.
 
@@ -10684,11 +10684,11 @@ Tăng cường sự tăng trưởng, phát triển của tế bào
 
 Trong ba mô đích chính của insulin, mô gan chiếm vai trò quan trọng nhất. Hormon insulin từ các đảo tụy đều đi vào máu tĩnh mạch cửa về gan. Khi qua mô gan, khoảng 50% insulin sẽ được gan bắt giữ và thanh thải trong lần thứ nhất và khoảng 25% trong lần thứ hai, nhằm thực hiện chức năng đưa glucose vào dự trữ sau bữa ăn. Đây chính là lý do giải thích vì sao insulin nội sinh không gây biến cố hạ đường huyết như khi sử dụng tiêm dưới da trong điều trị.
 
-## 2.8. Điều hòa sự bài tiết insulin
+## Điều hòa sự bài tiết insulin
 
 Có nhiều yếu tố tham gia kiểm soát sự bài tiết insulin, trong đó quan trọng nhất là tăng nồng độ đường huyết. Nồng độ acid amin huyết cũng có tác dụng kích thích bài tiết insulin nhưng yếu hơn so với glucose. Ngoài ra, do trong cơ thể chỉ có một hormon duy nhất có tác dụng làm hạ đường huyết là insulin, tất cả hormon còn lại đều có tính đối kháng với insulin, đặc biệt là glucagon, adrenaline và cortisol. Do đó, khi có sự tăng bài tiết các hormon đối kháng, thì tế bào beta tụy cũng bị kích thích tăng tiết insulin để bù trừ.
 
-### 2.8.1. Nồng độ đường huyết là yếu tố chủ yếu điều hòa bài tiết insulin
+### Nồng độ đường huyết là yếu tố chủ yếu điều hòa bài tiết insulin
 
 Theo Hiệp hội Đái tháo đường Hoa Kỳ ADA, nồng độ glucose huyết lúc đói (sau nhịn ăn 8 giờ) dao động từ $70-100\text{ mg/dL}$, khi đó sự bài tiết insulin ở mức tối thiểu là khoảng $25\text{ ng/phút/kg}$ cân nặng. Sau bữa ăn, insulin sẽ tăng tiết theo hai giai đoạn (**Hình 30.17**):
 
@@ -10747,7 +10747,7 @@ Hình 30.20. Chu trình acid citric trong hoạt động hô hấp tế bào, th
 
 Trong chu trình acid citric (**Hình 30.20**), bên cạnh glucose, các phân tử khác như: các acid amin, glycerol và acid béo cũng là nguyên liệu để hình thành nên các tiền chất cung cấp cho phản ứng tạo ATP trong ti thể. Chính vì vậy, khi tăng nồng độ của các chất trên trong nội bào, ATP cũng được tạo ra nhiều hơn, làm tăng tỉ lệ ATP/ADP và kích thích giải phóng insulin từ tế bào beta tụy.
 
-## 2.8.4. Các hoạt động nội tiết và thần kinh điều hòa bài tiết insulin
+## Các hoạt động nội tiết và thần kinh điều hòa bài tiết insulin
 
 Sau bữa ăn, hoạt động của thần kinh đối giao cảm, thông qua chất dẫn truyền acetylcholine, làm gia tăng bài tiết insulin từ tuyến tụy, nhằm giúp đưa đường huyết về lại bình thường. Bên cạnh đó, các **hormon dạ dày – ruột**, đặc biệt là **incretin** như GLP-1 (glucagon-like peptid 1) và GIP (glucose-dependent insulinotropic polypeptid hay gastric inhibitory peptid), cũng có vai trò đáng kể trong việc kích thích tiết insulin sau bữa ăn. Hiện nay, GLP-1 và GIP được xem là những yếu tố chịu trách nhiệm lên đến 70% cho lượng insulin tiết ra liên quan bữa ăn. Riêng GLP-1 còn góp phần vào chức năng ức chế sự thèm ăn thông qua sự tác động trên vùng hạ đồi, giúp kiểm soát hoạt động ăn uống và cân nặng của cơ thể.
 
@@ -10755,13 +10755,13 @@ Ngoài ra, các hormon đối kháng với insulin như glucagon, cortisol, ACTH
 
 Như vậy, hoạt động của ống tiêu hóa sau bữa ăn, cũng như tình trạng cân bằng giữa stress và healing, đều ảnh hưởng to lớn đến mô hình bài tiết insulin và điều hòa glucose huyết.
 
-# 3. HORMON GLUCAGON
+# HORMON GLUCAGON
 
-## 3.1. Khái quát về hoạt động của glucagon trong cơ thể
+## Khái quát về hoạt động của glucagon trong cơ thể
 
 Glucagon là một hormon protein, gồm 29 acid amin, với trọng lượng phân tử 3.485 dalton, do các tế bào alpha của đảo tụy bài tiết. Nồng độ bình thường của glucagon trong huyết tương dao động vào khoảng $50 - 100\text{ pg/mL}$. Mô đích chính của hormon này là mô gan và mô mỡ. Tác dụng của glucagon là làm tăng phóng thích glucose từ gan và acid béo từ mô mỡ, giúp ổn định nồng độ đường huyết và cung cấp nguyên liệu cho các tế bào tạo năng lượng lúc xa bữa ăn.
 
-## 3.2. Tác dụng của glucagon trên chuyển hóa glucid
+## Tác dụng của glucagon trên chuyển hóa glucid
 
 Tại **tế bào gan**, sau khi gắn lên nhóm thụ thể màng liên kết protein G, glucagon sẽ làm tăng tạo AMP vòng (cAMP), dẫn đến tăng phóng thích glucose vào máu bằng hai cách (**Hình 30.21**):
 
@@ -10791,8 +10791,8 @@ Như vậy, somatostatin có các vai trò chủ yếu như sau: (1) làm giảm
 
 Octreotide, một chất bắt chước giống somatostatin tự nhiên, đã được tổng hợp lần đầu tiên vào năm 1979 bởi nhà hóa học Wilfried Bauer. Trên lâm sàng, octreotide có thể được sử dụng trong điều trị các khối u nội tiết liên quan đến GH (như bệnh khổng lồ hoặc to đầu chi), hoặc giảm biến chứng của tình trạng viêm tụy cấp (do ức chế sự phóng thích các enzyme tiêu hóa từ tụy), hoặc giảm xuất huyết do vỡ giãn tĩnh mạch thực quản trong xơ gan (do làm giảm áp lực tĩnh mạch cửa). Các ứng dụng của octreotide hiện nay vẫn còn tiếp tục làm sáng tỏ.
 
-## 5. SỰ ĐIỀU HÒA NỒNG ĐỘ GLUCOSE MÁU
-### 5.1. Glucose máu là một chỉ số cần được điều hòa ổn định
+## SỰ ĐIỀU HÒA NỒNG ĐỘ GLUCOSE MÁU
+### Glucose máu là một chỉ số cần được điều hòa ổn định
 
 Nồng độ glucose máu là một chỉ số sinh học quan trọng, luôn được duy trì ở mức tối ưu cho hoạt động của cơ thể. Sự duy trì nồng độ glucose máu hằng định có tầm quan trọng đặc biệt đối với các tế bào não, võng mạc, biểu mô ống sinh tinh, hồng cầu ... vì các cơ quan này gần như chỉ sử dụng glucose là nguồn năng lượng duy nhất. Theo khuyến cáo của Hiệp hội Đái tháo đường Hoa Kỳ ADA, glucose máu lúc đói bình thường dao động trong khoảng $70 - 100\text{ mg/dL}$ và glucose máu $2$ giờ sau ăn thường phải thấp hơn mức $140\text{ mg/dL}$.
 
@@ -10807,11 +10807,11 @@ Tế bào cơ xương cũng có khả năng thu nhận glucose sau bữa ăn, t�
 
 Ngoài ra, sự điều hòa glucose máu còn chịu ảnh hưởng từ thần kinh tự chủ và các hormon khác trong cơ thể, theo chiều hướng đối kháng với hoạt động của insulin. Sau bữa ăn, sự làm đầy ống tiêu hóa sẽ kích thích tăng bài tiết các hormon dạ dày- ruột, nhất là incretin (gồm GIP và GLP-1), kéo theo kích thích tế bào beta đảo tụy bài tiết insulin và làm giảm glucose huyết. Ngược lại, tình trạng stress kích thích lên vùng hạ đồi, dẫn đến hoạt hóa hai trục quan trọng là trục SAM (sympathetic adrenal medullary axis) của giao cảm gây phóng thích adrenaline và trục HPA (hypothlamo-pituitary adrenal cortex axis) của thể dịch gây phóng thích cortisol. Cả hai trục trên có đích tác động tương ứng là tuyến tủy thượng thận và tuyến vỏ thượng thận, thông qua các hormon của tuyến này (adrenaline và cortisol) làm gan tăng thủy phân glycogen cũng như tân sinh glucose, giải phóng glucose vào máu. Các hormon khác như GH, T3, T4,... cũng được ghi nhận là có góp phần làm tăng nồng độ đường huyết.
 
-# 6. BỆNH LÝ ĐÁI THÁO ĐƯỜNG (DIABETES MELLITUS)
+# BỆNH LÝ ĐÁI THÁO ĐƯỜNG (DIABETES MELLITUS)
 
 Đái tháo đường là một bệnh lý chuyển hóa phức tạp, được đặc trưng bởi tình trạng tăng đường huyết mạn tính; kèm theo rối loạn chuyển hóa carbohydrate, protid và lipid. Nguyên nhân là do tình trạng thiếu hụt insulin, hoặc đề kháng với insulin, hoặc kết hợp cả hai.
 
-## 6.1. Tiêu chí chẩn đoán đái tháo đường theo ADA 2014
+## Tiêu chí chẩn đoán đái tháo đường theo ADA 2014
 
 Từ năm 2010, Hiệp hội Đái tháo đường Hoa Kỳ ADA (American Diabetes Association) đã công bố tiêu chí chẩn đoán mới của bệnh đái tháo đường với sự đồng thuận của Ủy ban các chuyên gia Quốc tế và Hiệp hội Nghiên cứu Đái tháo đường châu Âu (EASD).
 
@@ -10827,7 +10827,7 @@ Bệnh nhân được chẩn đoán đái tháo đường khi có một trong b�
 
 Nếu không có triệu chứng mất bù chuyển hóa cấp tính, các xét nghiệm (1), (2), (3) phải được lặp lại vào một ngày khác để xác định chẩn đoán.
 
-## 6.2. Tiêu chí chẩn đoán tiền đái tháo đường (Pre-diabetes): khi có một trong bốn tiêu chuẩn:
+## Tiêu chí chẩn đoán tiền đái tháo đường (Pre-diabetes): khi có một trong bốn tiêu chuẩn:
 
 (1) Rối loạn đường huyết đói IFG (impaired fasting glucose): đường huyết nhịn ăn 8 giờ trong khoảng $100 - 125\text{ mg/dL}$ ($5,6 - 6,9\text{ mmol/L}$).
 
@@ -10837,7 +10837,7 @@ Nếu không có triệu chứng mất bù chuyển hóa cấp tính, các xét 
 
 (4) $\text{HbA1}$ nằm trong khoảng từ $5,7 - 6,4\%$.
 
-## 6.3. Giá trị của HbA1c trong chẩn đoán và theo dõi bệnh lý đái tháo đường
+## Giá trị của HbA1c trong chẩn đoán và theo dõi bệnh lý đái tháo đường
 
 [Hình: Hemoglobin, Hemoglobin A1c, Glucose, (Schiff base), (Amadori product)]
 
@@ -10853,7 +10853,7 @@ Tuy nhiên, hiện nay, xét nghiệm HbA1c vẫn còn tồn tại một số kh
 
 **Hình 30.25.** Ưu điểm của HbA1c phản ánh lượng đường huyết trung bình trong 2 – 3 tháng, so với sự dao động hằng ngày của đường huyết đói (phụ thuộc chế độ ăn và tập luyện)
 
-## 6.4. Phân loại bệnh đái tháo đường theo ADA *(American diabetes association)*
+## Phân loại bệnh đái tháo đường theo ADA *(American diabetes association)*
 
 Hiện nay, theo ADA, bệnh đái tháo đường được chia thành bốn t́p:
 
@@ -10966,15 +10966,15 @@ TS.BS. Lê Quốc Tuấn
 4. Phân tích được sự điều hòa nồng độ phospho trong huyết tương.
 5. Phân tích được một số rối loạn cân bằng calci phospho thường gặp.
 
-## 1. KHÁI QUÁT VỀ SỰ CÂN BẰNG CALCI PHOSPHO
+## KHÁI QUÁT VỀ SỰ CÂN BẰNG CALCI PHOSPHO
 
 Trong huyết tương, calci chỉ tồn tại dưới hình thức vô cơ: khoảng 40% gắn với albumin; 15% kết hợp với citrate, sulfate, hoặc phosphate và 45% còn lại ở dạng ion $\text{Ca}^{++}$ tự do. Các phương pháp đo lường trong phòng thí nghiệm có thể phân biệt được hai dạng calci tự do và kết hợp. Ở hầu hết các trường hợp, tổng calci huyết tương toàn phần (*total plasma calcium*) luôn thay đổi song hành với nồng độ ion calci tự do. Tuy nhiên, điều này sẽ không còn đúng trên những bệnh nhân có tình trạng giảm albumin máu, rối loạn thăng bằng kiềm toan, hoặc bệnh thận mạn tính. Trong khi đó, phosphate huyết tương có thể tồn tại ở cả hai hình thức vô cơ và hữu cơ, bao gồm: phospholipid, phosphate este và phosphate vô cơ. Phosphate vô cơ lưu hành trong máu ở trạng thái ion tự do, với tỉ lệ $\text{HPO}_4^{2-}/\text{H}_2\text{PO}_4^-$ là 4:1 tại mức pH trung tính ($\text{pH} = 7,4$).
 
 Trong toàn bộ cơ thể, tuy chỉ có một lượng nhỏ ion calci tồn tại trong huyết tương, nhưng nồng độ calci huyết tương được điều hòa chặt chẽ bởi hormon, đặc biệt là PTH (*parathyroid hormone*), calcitonin và calcitriol (1,25-dihydroxycholecalciferol). Các hormon này liên quan chặt chẽ với hoạt động ở ba cơ quan: ống tiêu hóa, xương và thận. Sự cân bằng phosphate trong máu cũng chịu ảnh hưởng chủ yếu bởi hormon PTH, ngoài ra còn có yếu tố FGF-23 (*fibroblast growth factor 23*) và đồng yếu tố Klotho (cofactor). Vai trò các hormon khác (như estrogen) trong điều hòa calci phospho vẫn còn chưa được hiểu biết đầy đủ hoàn toàn.
 
-## 2. HOẠT ĐỘNG CÂN BẰNG CALCI TRONG CƠ THỂ
+## HOẠT ĐỘNG CÂN BẰNG CALCI TRONG CƠ THỂ
 
-### 2.1. Hoạt động cân bằng calci tại đường tiêu hóa (gastrointestinal calcium handling)
+### Hoạt động cân bằng calci tại đường tiêu hóa (gastrointestinal calcium handling)
 
 [Hình: Hình 31.1. Sự hấp thu ion $\text{Ca}^{++}$ tại tế bào biểu mô của ruột non theo hai cách: chủ động qua các kênh TRPV6 và thụ động nhờ các phân tử claudin-2 ở vùng kẽ giữa hai tế bào. Cả hai cơ chế hấp thu $\text{Ca}^{++}$ tại ruột non đều chịu sự kích thích từ calcitriol (vitamin D). (D: calcitriol; VDR: vitamin D receptor; TRPV6: transient receptor potential vanilloid 6; NCX: $\text{Na}^+/\text{Ca}^{++}$ exchanger; PMCA: plasma membrane $\text{Ca}^{++}$-ATPase)]
 
@@ -10982,7 +10982,7 @@ Calci trong thức ăn được hấp thu tại ruột non theo hai cơ chế: (
 
 Các chất điện giải $Na^+$, $K^+$ và $Cl^-$ trong thức ăn được hấp thu hoàn toàn tại đường tiêu hóa. Trong khi đó, sự hấp thu calci và phosphate chỉ được thực hiện một phần do phụ thuộc vào hoạt động của hormon calcitriol (vitamin D3). Ngoài ra, calci còn có thể kết hợp với một số anion trong lòng ruột non (như phosphate, oxalate) tạo thành các muối không tan, nên không được hấp thu. Một người lớn bình thường có thể tiêu thụ $1.000\text{ mg}$ calci mỗi ngày từ thức ăn, nhưng chỉ khoảng $400 - 500\text{ mg}$ được hấp thu, trong đó có $300\text{ mg}$ bị mất trở lại qua quá trình bài tiết dịch tiêu hóa. Như vậy, trong $1.000\text{ mg}$ calci đưa vào, cơ thể chỉ thật sự hấp thu được một lượng ít, khoảng $100 - 200\text{ mg}$. Tuy nhiên, ở trạng thái ổn định, lượng calci này sẽ được bài tiết hoàn toàn ra nước tiểu.
 
-## 2.2. Hoạt động cân bằng calci tại xương (*bone calcium handling*) và chu chuyển xương
+## Hoạt động cân bằng calci tại xương (*bone calcium handling*) và chu chuyển xương
 
 Hầu hết lượng calci cũng như phosphate trong cơ thể đều được trữ tại xương dưới hai dạng: tinh thể hydroxyapatite (dạng chủ yếu) với công thức $(\text{Ca}_{10}[\text{PO}_4]_6[\text{OH}]_2)$ và một lượng ít các thể vô định hình nằm trong vùng đang tạo xương. Do đó, xương có vai trò là một cơ quan đệm, làm ổn định nồng độ calci và phosphate trong huyết tương. Quá trình đệm này phụ thuộc vào hoạt động của các tạo cốt bào (*osteoblast*) và các hủy cốt bào (*osteoclast*), dưới tác dụng điều hòa từ các hormon PTH (*parathormone*), calcitriol và calcitonin. Bên cạnh các tinh thể vô cơ hydroxyapatite, xương còn được cấu tạo bởi thành phần thứ hai rất quan trọng, chính là các phân tử collagen típ 1 trong chất nền gian bào (*osteoid matrix*), một “sản phẩm” sinh ra từ chính các tạo cốt bào.
 
@@ -10992,7 +10992,7 @@ Hầu hết lượng calci cũng như phosphate trong cơ thể đều được 
 
 Quá trình huy động calci và phosphate từ xương, hay sự hủy xương (*bone resorption*), là quá trình mà các hủy cốt bào phá vỡ mô xương và chuyển các khoáng chất vào máu. Hủy cốt bào là những tế bào đa nhân (*multi-nucleated cells*) chứa nhiều ty thể và lysosome, hiện diện trên lớp ngoài của xương, ngay bên dưới cốt mạc (*periosteum*). Các hủy cốt bào tiết ra nhiều loại enzyme khác nhau, trong đó quan trọng nhất là collagenase, dẫn đến sự phóng thích các ion $\text{Ca}^{++}$, $\text{Mg}^{++}$ và phosphate vào dịch ngoại bào. Quá trình hủy “xương cũ” bởi các hủy cốt bào luôn diễn ra đan xen với quá trình tạo “xương mới” (bone remodelling) bởi các tạo cốt bào, giúp duy trì sức bền của xương, cũng như thăng bằng calci phosphate huyết tương. Trong thời kỳ phát triển và trưởng thành, sự tạo xương ưu thế hơn sự hủy xương. Tuy nhiên, ở người lớn tuổi, cân bằng sẽ diễn ra theo chiều ngược lại.
 
-## 2.3. Hoạt động cân bằng calci tại thận (renal calcium handling)
+## Hoạt động cân bằng calci tại thận (renal calcium handling)
 
 Tại các đơn vị nephron, chỉ có dạng ion Ca$^{++}$ tự do (không gắn với protein) mới được lọc qua cầu thận. Khi đi xuống hệ thống ống thận, 97 – 99% ion Ca$^{++}$ sẽ được tái hấp thu trở lại, trong đó khoảng 70% được vận chuyển kết hợp với ion Na$^+$ tại ống lượn gần. Đoạn cành dày của quai Henle sẽ tiếp tục tái hấp thu 20% ion Ca$^{++}$ trong dịch lọc nhờ các phân tử claudin-16 nằm tại khoảng kẽ giữa hai tế bào liền kề. Động lực cho vận chuyển thụ động ion Ca$^{++}$ tại quai Henle chính là dòng vận chuyển theo chiều ngược lại của các ion K$^+$ mang điện dương.
 
@@ -11002,18 +11002,18 @@ Phần ion Ca$^{++}$ còn lại trong dịch lọc (10 – 15%) sẽ được t�
 
 **Hình 31.3.** Sự tái hấp thu chủ động ion Ca$^{++}$ tại tế bào biểu mô của ống lượn xa và ống góp. (CaBP: calbindin; NCX1: $\text{Na}^+/\text{Ca}^{++}$ exchanger; PMCA1b: plasma membrane $\text{Ca}^{++}$-ATPase 1b; TRPV5: transient receptor potential vanilloid 5)
 
-# 3. ĐIỀU HÒA NỒNG ĐỘ CALCI TRONG HUYẾT TƯƠNG
+# ĐIỀU HÒA NỒNG ĐỘ CALCI TRONG HUYẾT TƯƠNG
 
 Nồng độ calci huyết tương được điều hòa bởi nhiều hormon, bao gồm: PTH (parathyroid hormone), calcitriol, FGF-23 (fibroblast growth factor 23), calcitonin và estrogen.
 
-## 3.1. Vai trò của hormon PTH (parathyroid hormone)
-### 3.1.1. Sinh tổng hợp hormon PTH
+## Vai trò của hormon PTH (parathyroid hormone)
+### Sinh tổng hợp hormon PTH
 
 PTH là một polypeptit được tiết ra bởi các tuyến cận giáp, đáp ứng với tình trạng giảm nồng độ ion Ca$^{++}$ trong huyết tương. Có bốn tuyến cận giáp trong cơ thể, nằm ngay sau tuyến giáp:
 
 hai tuyến ở cực trên và hai tuyến ở cực dưới tuyến giáp. Mỗi tuyến dài 6 mm, rộng 3 mm, dày 2 mm. Đầu tiên, PTH được tổng hợp tại các ribosome ở dạng preprohormon, là một protein có 110 acid amin. Sau đó, preprohormon được cắt ra thành prohormon có 90 acid amin, rồi được bộ máy Golgi chuyển hóa tiếp thành hormon chính thức có 84 acid amin với trọng lượng phân tử 9.500 dalton.
 
-### 3.1.2. Tác dụng của hormon PTH trên nồng độ calci huyết tương
+### Tác dụng của hormon PTH trên nồng độ calci huyết tương
 
 Hormon PTH làm tăng nồng độ calci huyết tương thông qua ba hoạt động sau đây:
 
@@ -11023,7 +11023,7 @@ Hormon PTH làm tăng nồng độ calci huyết tương thông qua ba hoạt đ
 
 *(3)* Kích thích sự hình thành calcitriol tại thận, do đó gián tiếp làm tăng biểu hiện các protein tham gia vận chuyển calci tại tế bào biểu mô của ruột non và ống thận *(xem mục 3.2)*. Như vậy, hoạt động của cả hai hormon PTH và calcitriol đều hỗ trợ cho nhau trong quá trình tái hấp thu calci tại thận.
 
-### 3.1.3. Tác dụng của hormon PTH trên hoạt động cân bằng calci tại xương
+### Tác dụng của hormon PTH trên hoạt động cân bằng calci tại xương
 
 **Sơ đồ:**
 - Phóng thích PTH ngắt quãng --> PTH --> PTH1R --> Tăng sinh tạo cốt bào
@@ -11067,11 +11067,11 @@ Calcidiol được đưa vào máu tuần hoàn, gắn với các protein vận 
 
 Calcitriol cũng có thể được tổng hợp tại đại thực bào và lympho T qua tác động trung gian của các phân tử interferon gamma. Nguồn calcitriol ngoài thận này quan trọng trong các bệnh u hạt (như sarcoidosis và lao phổi hoạt động) cũng như trong lymphoma, có thể dẫn đến tăng calci huyết và calci niệu do làm tăng sự hấp thu quá mức tại ruột non.
 
-## 3.2.2. Tác dụng của hormon calcitriol trên nồng độ calci huyết tương
+## Tác dụng của hormon calcitriol trên nồng độ calci huyết tương
 
 Calcitriol có vai trò làm tăng nồng độ calci huyết tương thông qua cơ chế tác động trên các thụ thể nội bào đặc hiệu tại các tế bào biểu mô của ruột non và ống thận (chủ yếu là ống lượn xa và ống góp). Phức hợp calcitriol-thụ thể giúp hấp thu calci vào máu bằng cách làm tăng sự biểu hiện các protein tham gia vận chuyển ion $Ca^{++}$ qua màng tế bào như: TRPV5, TRPV6, calbindin-D, NCX1 và PMCA1b. Ở người, chức năng của calcitriol trong việc huy động calci từ xương là không rõ ràng.
 
-### 3.2.3. Điều hòa bài tiết hormon calcitriol
+### Điều hòa bài tiết hormon calcitriol
 
 Calcitriol trong huyết tương được điều hòa bởi PTH, FGF-23, nồng độ calci và phosphate.
 
@@ -11092,13 +11092,13 @@ Yếu tố tăng trưởng nguyên bào sợi FGF-23, được sinh ra từ các
 
 [Hình: Ảnh hưởng của calcitriol, PTH, calcitonin trên tạo cốt bào và hủy cốt bào]
 
-## 3.3. Vai trò của hormon calcitonin
+## Vai trò của hormon calcitonin
 
 Calcitonin do các tế bào C cận nang (*parafollicular C cell*) của tuyến giáp tiết ra. Các tế bào này chỉ chiếm 0,1% thể tích tuyến giáp, nằm trong mô kẽ, giữa các nang tuyến. Cấu tạo hóa học của calcitonin là một polypeptid 32 acid amin, với trọng lượng phân tử khoảng 3.400 dalton.
 
 Chức năng chính của calcitonin là ức chế các hủy cốt bào và quá trình huy động calci từ xương (bone resorption). Ngược lại với PTH, tăng $\text{Ca}^{++}$ huyết tương có vai trò kích thích tuyến giáp bài tiết calcitonin, trong khi giảm nồng độ $\text{Ca}^{++}$ dẫn đến ức chế phóng thích calcitonin. Hoạt động điều hòa của ion $\text{Ca}^{++}$ trên các tế bào cận nang cũng do thụ thể CaSR đảm nhiệm (giống như PTH).
 
-## 3.4. Vai trò của calci huyết tương
+## Vai trò của calci huyết tương
 
 Nồng độ ion $\text{Ca}^{++}$ trong huyết tương cũng ảnh hưởng trực tiếp lên hoạt động cân bằng calci tại thận thông qua các thụ thể CaSR (*calcium-sensing receptor*) nằm trên các tế bào biểu mô ống thận.
 
@@ -11108,13 +11108,13 @@ Tại cành dày quai Henle, thụ thể CaSR làm tăng tạo 20-HETE (20-hydro
 
 Tại ống lượn xa và ống góp, kích hoạt thụ thể CaSR sẽ gây ức chế các kênh TRPV5 tại màng đỉnh và các kênh PMCA tại màng đáy, do đó làm giảm tái hấp thu $\text{Ca}^{++}$ trong nước tiểu.
 
-## 3.5. Vai trò của estrogen và bisphosphonate
+## Vai trò của estrogen và bisphosphonate
 
 Estrogen có vai trò ức chế hoạt động hủy xương, do làm giảm sản sinh các interleukin tham gia hoạt hóa và thúc đẩy sự tồn tại của hủy cốt bào. Do đó, giảm estrogen có thể đưa đến tình trạng loãng xương, như trong suy buồng trứng, phẫu thuật cắt buồng trứng, hay trong thời kỳ mãn kinh ở phụ nữ. Tuy nhiên, vấn đề bổ sung estrogen sau mãn kinh không được khuyến cáo thường quy, đặc biệt là trên các bệnh nhân có tiền sử cá nhân và gia đình liên quan đến ung thư vú, ung thư buồng trứng, hoặc ung thư nội mạc tử cung.
 
 Bisphosphonates là một chất có cấu tạo tương tự như pyrophosphate trong cơ thể. Khi được dùng ở liều cao, các chất này ức chế sự sản xuất acid ($\text{H}^+$) và các enzyme hủy xương từ hủy cốt bào. Do đó, bisphosphonates có thể được ứng dụng trong điều trị tình trạng tăng calci máu, bệnh Paget, ngăn ngừa hiện tượng gãy xương do loãng xương,...
 
-## 4. HOẠT ĐỘNG CÂN BẰNG PHOSPHO TRONG CƠ THỂ
+## HOẠT ĐỘNG CÂN BẰNG PHOSPHO TRONG CƠ THỂ
 
 Quá trình hấp thu phosphate trong thức ăn tại ruột non chịu sự điều hòa của vitamin D, xảy ra qua hai con đường: phụ thuộc $\text{Na}^+$ (chủ động) và độc lập $\text{Na}^+$ (thụ động). Đường vận chuyển phụ thuộc $\text{Na}^+$ được thực hiện qua các kênh NaPi-IIb (*sodium-phosphate cotransporters*) dưới tác động kích thích của calcitriol. Trong khi đó, con đường độc lập $\text{Na}^+$ (qua xuyên bào hoặc qua khoảng kẽ giữa hai tế bào) hầu như không được kiểm soát chặt chẽ, lý giải cho sự hấp thu mạnh mẽ phosphate ở những bệnh nhân thiếu vitamin D hoặc có bệnh thận mạn tính.
 
@@ -11126,7 +11126,7 @@ Phần lớn phosphate trong cơ thể tồn tại ở dạng hydroxyapatite ($\
 
 Tại thận, bình thường hầu hết phosphate trong dịch lọc sẽ được tái hấp thu tại ống lượn gần, chỉ có khoảng 10-20% được bài tiết ra nước tiểu. Quá trình tái hấp thu phosphate tại ống lượn gần thực hiện qua 3 nhóm kênh đồng vận chuyển với $\text{Na}^+$ (*sodium phosphate cotransporter*): NaPi-IIa (còn được gọi là SLC34A1); NaPi-IIc (còn được gọi là SLC34A3) và Pit-2 (còn được gọi là SLC20A2). Trong đó, $70 - 80\%$ phosphate được tái hấp thu là nhờ hoạt động của NaPi-IIa. Protein NHERF1 (*sodium hydrogen exchanger regulatory factor*) là yếu tố cần thiết để gắn kết các kênh NaPi-IIa vào màng đỉnh của tế bào biểu mô ống thận, cho phép sự vận chuyển phosphate diễn ra theo hướng tái hấp thu.
 
-## 5. ĐIỀU HÒA NỒNG ĐỘ PHOSPHATE TRONG HUYẾT TƯƠNG
+## ĐIỀU HÒA NỒNG ĐỘ PHOSPHATE TRONG HUYẾT TƯƠNG
 
 Ngưỡng thận đối với sự tái hấp thu phosphate tại ống lượn gần là chỉ số quan trọng nhất để xác định nồng độ phosphate trong huyết tương. Bình thường, sự tái hấp thu phosphate phụ thuộc vào các yếu tố chủ yếu sau đây: hàm lượng phosphate trong thức ăn, nồng độ phosphate huyết tương, hoạt động của hormon PTH, FGF-23 và calcitriol.
 
@@ -11134,22 +11134,22 @@ Giảm lượng phosphate thu nhận từ thức ăn hoặc hạ thấp nồng �
 
 Ngược lại, hai hormon PTH và FGF-23 lại có vai trò làm giảm sự gắn kết của các kênh NaPi-IIa với các phân tử NHERF1, dẫn đến ức chế quá trình đưa các kênh này lên màng tế bào biểu mô, làm tăng bài tiết phosphate ra nước tiểu và giảm nồng độ phosphate huyết tương. Hạ calci máu (*hypocalcemia*) là yếu tố chính kích thích giải phóng PTH từ các tuyến cận giáp, dẫn đến làm tăng phosphate niệu thứ phát (*secondary phosphaturia*).
 
-## 6. CÁC RỐI LOẠN ĐIỀU HÒA CALCI PHOSPHO THƯỜNG GẶP
-### 6.1. Rối loạn điều hòa calci huyết tương (*serum calcium disorders*)
-#### 6.1.1. Giảm calci huyết tương (*hypocalcemia*)
+## CÁC RỐI LOẠN ĐIỀU HÒA CALCI PHOSPHO THƯỜNG GẶP
+### Rối loạn điều hòa calci huyết tương (*serum calcium disorders*)
+#### Giảm calci huyết tương (*hypocalcemia*)
 
 Giảm calci huyết tương thường xảy ra trong suy tuyến cận giáp (*hypoparathyroidism*) gây giảm tiết hormon PTH, hoặc giả suy tuyến cận giáp (*pseudohypoparathyroidism*) do đề kháng với PTH. Các rối loạn này làm giảm quá trình hủy xương và giảm tạo calcitriol, dẫn đến giảm hấp thu $\text{Ca}^{++}$ qua ruột non và tăng bài tiết $\text{Ca}^{++}$ qua thận. Do đó, chiến lược điều trị sẽ bao gồm bổ sung muối $\text{Ca}^{++}$ và calcitriol (vitamin D) cho cơ thể.
 
-#### 6.1.2. Tăng calci huyết tương (*hypercalcemia*)
+#### Tăng calci huyết tương (*hypercalcemia*)
 
 Tăng calci huyết tương có thể gặp trong nhiều bệnh lý khác nhau, bao gồm: cường tuyến cận giáp nguyên phát (*primary hyperparathyroidism*), cường tuyến cận giáp thứ phát trong suy thận mãn tính (*secondary hyperparathyroidism*), u ác tính sản sinh PTHrP (*PTH-related protein*),... Tăng calci máu mức độ nhẹ ($10,5 - 11,4\text{ mg/dL}$) thường chỉ cần hạn chế $\text{Ca}^{++}$ từ thức ăn và duy trì lượng nước uống hằng ngày. Tăng calci máu mức độ vừa ($11,5 - 14\text{ mg/dL}$) cần được điều trị tích cực thông qua truyền dịch phối hợp với thuốc lợi tiểu nếu chức năng thận còn ổn định, hoặc lọc máu (*dialysis*) nếu chức năng thận suy giảm nặng. Tăng calci máu mức độ nặng ($> 14\text{ mg/dL}$) có khả năng đe dọa đến tính mạng, thường liên quan đến bệnh lý tại xương hoặc tại thận nghiêm trọng, phải được điều trị ngay lập tức bằng bisphosphonate truyền tĩnh mạch, phối hợp với duy trì thể tích dịch ngoại bào ổn định.
 
-### 6.2. Rối loạn điều hòa chu chuyển xương (*bone turnover disorders*)
-#### 6.2.1. Còi xương (*rickets*) và nhuyễn xương (*osteomalacia*)
+### Rối loạn điều hòa chu chuyển xương (*bone turnover disorders*)
+#### Còi xương (*rickets*) và nhuyễn xương (*osteomalacia*)
 
 Nhiều trường hợp gây rối loạn điều hòa chu chuyển xương, nhưng lại không làm thay đổi nồng độ ion $\text{Ca}^{++}$ và $\text{PO}_4^{3-}$ trong huyết tương. Còi xương và nhuyễn xương đều là những bệnh lý liên quan đến hiện tượng giảm sự khoáng hóa xương (*bone mineralization*). Trong đó, còi xương xảy ra ở độ tuổi phát triển, còn nhuyễn xương lại xảy ra ở người lớn tuổi. Những bệnh lý này có thể là kết quả từ chế độ ăn không đủ vitamin D, hoặc do giảm quá trình tổng hợp calcitriol tại thận; do đó điều trị bằng cách bổ sung $\text{Ca}^{++}$ và vitamin D.
 
-#### 6.2.2. Bệnh Paget
+#### Bệnh Paget
 
 Bệnh Paget đặc trưng bởi hiện tượng tiêu xương và tạo xương quá mức, dẫn đến sự tái cấu trúc bất thường, tạo nên các vùng xương bị xơ cứng (*sclerotic bone*). Nguyên nhân bệnh vẫn chưa được sáng tỏ, có sự góp phần của cả di truyền lẫn hoạt động của các virus.
 
@@ -11157,7 +11157,7 @@ Biểu hiện đầu tiên thường là tình trạng tăng cao phosphatase ki�
 
 [Hình: Hình 31.10. Sự biến dạng xương trong bệnh Paget (hình phải)]
 
-## 6.2.3. Loãng xương (*osteoporosis*)
+## Loãng xương (*osteoporosis*)
 
 Theo định nghĩa WHO 1991 (*World Health Organization*) và NIH 2001 (*National Institutes of Health*), loãng xương là một bệnh thường gặp ở nữ giới mãn kinh, đặc trưng bởi tình trạng suy giảm đồng thời **mật độ xương BMD** (*bone mineral density*) và **chất lượng xương** (*bone quality*), dẫn đến giảm sức bền của xương (*bone strength*) và tăng nguy cơ gãy xương (*fracture risk*). Mật độ xương chính là khối lượng khoáng chất trong xương; còn chất lượng xương chính là tổng hợp các yếu tố liên quan đến cấu trúc xương, chu chuyển xương (*bone turnover*), độ khoáng hóa (*mineralization*) và đặc điểm của chất keo (gồm collagen và chất nền).
 
@@ -11264,9 +11264,9 @@ D. Tăng phosphate huyết tương
 6. Giải thích được các giai đoạn phát triển của thai kỳ trong buồng tử cung.
 7. Vận dụng cơ sở sinh lý của một số phương pháp ngừa thai thường gặp/kiến thức cơ bản về sự chuyển dạ và nuôi con bằng sữa mẹ để giải thích việc sử dụng một số phương pháp ngừa thai/nuôi con bằng sữa mẹ.
 
-## 1. SỰ XÁC ĐỊNH GIỚI TÍNH VÀ PHÁT TRIỂN HỆ SINH SẢN Ở NGƯỜI
+## SỰ XÁC ĐỊNH GIỚI TÍNH VÀ PHÁT TRIỂN HỆ SINH SẢN Ở NGƯỜI
 
-### 1.1. Sự xác định giới tính sinh học ở người (*sex determination*)
+### Sự xác định giới tính sinh học ở người (*sex determination*)
 
 Ở người và nhiều động vật có vú khác, giới tính sinh học được quyết định về mặt di truyền bởi hai nhiễm sắc thể giới tính (*sex chromosomes*) trong bộ gen của hợp tử lần lượt là X và Y, các nhiễm sắc thể còn lại là nhiễm sắc thể thường (*somatic chromosomes*). Nhiễm sắc thể Y là điều kiện cần và đủ để tạo ra tinh hoàn. Thật ra, chỉ có một vùng nhỏ trên nhánh ngắn của nhiễm sắc thể Y là nơi quyết định sự hình thành tinh hoàn trong bào thai. Vùng này được gọi là vùng quyết định giới tính *SDY* (*sex determining of the Y chromosome*), chứa một loạt các gen cần cho sự biệt hóa tinh hoàn, trong đó quan trọng nhất là gen quy định yếu tố xác định tinh hoàn *TDF* (*testis-determining factor*) và hormon *AMH* (*Anti-Müllerian hormone*).
 
@@ -11279,10 +11279,10 @@ Các tế bào mầm sinh dục trong cơ thể của một người nam có c�
 
 Cặp nhiễm sắc thể giới tính có thể được nhận diện bằng cách quan sát chất nhiễm sắc chỉ thị giới tính (*sex chromatin*) trên kính hiển vi, hoặc bằng kỹ thuật nhiễm sắc thể đồ (*karyotype*). Từ thời kỳ bào thai trở về sau, một trong hai nhiễm sắc thể X của người nữ luôn ở trạng thái không hoạt động và cuộn xoắn lại. Do đó, chúng có thể quan sát được qua kính hiển vi ở một số tế bào, ví dụ như thể Barr (*Barr body*) trong các tế bào thượng bì gai (*epidermal spinous*), hay thể dùi trống (*drumstick body*) trong các tế bào bạch cầu. Thể Barr và thể dùi trống được gọi chung là chất nhiễm sắc chỉ thị giới tính.
 
-## 1.2. Sự hình thành và phát triển của các tuyến sinh dục (*gonads*) trong bào thai
+## Sự hình thành và phát triển của các tuyến sinh dục (*gonads*) trong bào thai
 Ở hầu hết động vật có vú, kể cả con người, sự khác biệt giữa giống đực và giống cái tùy thuộc vào hai thành phần: (1) cặp nhiễm sắc thể giới tính là XY hay XX và (2) tuyến sinh dục là tinh hoàn hay buồng trứng. Trong bào thai, sự biệt hóa tuyến sinh dục nguyên thủy (*primitive gonads*) thành tinh hoàn hay buồng trứng là do yếu tố di truyền quyết định. Sau khi hình thành, tinh hoàn sẽ kích thích sự biệt hóa của các cơ quan khác trên đường sinh dục nam như mào tinh, ống dẫn tinh, túi tinh, tuyến tiền liệt, dương vật và bìu. Nếu không có tinh hoàn, các cơ quan trên đường sinh dục nữ như vòi trứng, tử cung, cổ tử cung, âm đạo, âm vật, môi lớn và môi bé sẽ được tạo nên.
 
-### 1.2.1. Sự hình thành các tuyến sinh dục chưa biệt hóa (*indifferent gonad*)
+### Sự hình thành các tuyến sinh dục chưa biệt hóa (*indifferent gonad*)
 Trong bào thai, tuyến sinh dục hình thành từ lớp trung bì (*mesoderm*) nằm tại hai gờ niệu dục dọc (*longitudinal urogenital ridges*), trong đó phần giữa của các gờ này chính là gờ sinh dục (*gonadal ridges*) có nguồn gốc từ trung thận (*mesonephros*). Vào tuần thứ sáu, các tế bào mầm nguyên thủy (*primordial germ cells*) bắt đầu di chuyển từ thành của túi noãn hoàng (*yolk sac), đi qua mạc treo lưng của ruột sau (*dorsal mesentery of the hindgut*) để đến vị trí của các gò sinh dục. Sự xuất hiện của các tế bào này sẽ làm cho gò sinh dục chuyển thành các thùng sinh dục nguyên thủy (*primitive sex cords*). Ở giai đoạn này, cấu trúc các tuyến sinh dục của cả hai giới đều giống nhau, bao gồm một vùng vỏ bên ngoài và một vùng tủy bên trong. Nếu các tế bào mầm nguyên thủy không di cư được tới vùng gò sinh dục, thì các tuyến sinh dục sẽ không thể phát triển.
 
 [Hình: Sự di cư của các tế bào mầm nguyên thủy vào các gò sinh dục, hình thành nên các tuyến sinh dục chưa biệt hóa (indifferent gonad)]
@@ -11301,11 +11301,11 @@ Trong bào thai, tuyến sinh dục hình thành từ lớp trung bì (*mesoderm
 
 **Hình 32.2.** Sự di cư của các tế bào mầm nguyên thủy vào các gò sinh dục, hình thành nên các tuyến sinh dục chưa biệt hóa (*indifferent gonad*)
 
-## 1.2.2. Sự phát triển của tinh hoàn (testis)
+## Sự phát triển của tinh hoàn (testis)
 
 Trong tuần tiếp theo (tuần thứ ba và tám), các tuyến sinh dục nam và nữ bắt đầu được biệt hóa. Nếu di truyền của bào thai là nam (*genetic male*), các gen quy định giới tính trên nhiễm sắc thể Y sẽ sản sinh một protein, gọi là yếu tố xác định tinh hoàn TDF (*testis-determining factor*). Khi đó, các thừng sinh dục nguyên thủy bắt đầu tăng trưởng và thâm nhập vào vùng tủy của tuyến sinh dục, biệt hóa thành các tế bào Sertoli và các ống sinh tinh (*seminiferous tubule*), tạo ra tinh hoàn. Đồng thời, yếu tố xác định tinh hoàn cũng kích thích trung mô sinh dục (*gonadal mesenchymal cell*) biệt hóa thành các tế bào Leydig trong khoảng kẽ. Lúc này, các tế bào Sertoli bắt đầu chế tiết AMH (*Anti-Müllerian hormone*) và tương tự các tế bào Leydig cũng bắt đầu chế tiết testosterone.
 
-## 1.2.3. Sự phát triển của buồng trứng (ovary)
+## Sự phát triển của buồng trứng (ovary)
 
 Nếu di truyền của bào thai là nữ (*genetic female*), sự vắng mặt của yếu tố xác định tinh hoàn sẽ làm cho các thừng sinh dục nguyên thủy đi vào và thoái hóa trong vùng tủy của tuyến sinh dục, tạo nên mô đệm (*vascular stroma*), dẫn đến sự hình thành buồng trứng. Ngược lại với ở nam giới, lớp biểu mô bề mặt trong vùng vỏ của tuyến sinh dục nữ nguyên thủy không bị thoái triển, mà biệt hóa thành các thừng vỏ thứ phát (*second cortical cords*). Trong tháng thứ tư của thai kỳ, các thừng vỏ này biến đổi các tế bào mầm nguyên thủy (*primordial germ cells*) trở thành các tế bào mầm sinh dục nữ (*oogonia*) nằm trong các nang trứng (*ovarian follicles*). Buồng trứng của bào thai không tiết hormon như tinh hoàn ở nam giới.
 
@@ -11319,9 +11319,9 @@ Nếu di truyền của bào thai là nữ (*genetic female*), sự vắng mặt
 
 **Hình 32.3.** Sự phát triển của tinh hoàn và buồng trứng từ các tuyến sinh dục nguyên thủy
 
-## 1.3. Sự phát triển của các cơ quan từ ống sinh dục *(genital ducts)* trong bào thai
+## Sự phát triển của các cơ quan từ ống sinh dục *(genital ducts)* trong bào thai
 
-### 1.3.1. Sự phát triển của cơ quan sinh dục trong
+### Sự phát triển của cơ quan sinh dục trong
 Vào tuần thứ bảy, bào thai hiện diện đồng thời cả hai cặp ống sinh dục nam và nữ *(genital ducts)*: **(1)** các ống trung thận ở nam *(mesonephric ducts)* hay ống Wolf *(Wolffian ducts)* và **(2)** các ống cận trung thận ở nữ *(paramesonephric ducts)* hay ống Müller *(Müllerian ducts)*.
 
 Ở bào thai nam, ống trung thận mất dần chức năng đối với đường tiết niệu và được thay thế bằng cấu trúc hậu thận *(metanephros)*. Khi đó, ống trung thận sẽ tiếp tục phát triển thành mào tinh *(epididymis)* và ống dẫn tinh *(ductus deferens)*, mở vào xoang niệu sinh dục tại phần trước của ống hậu môn *(cloaca)*. Vào tuần thứ tám, hormon testosterone tiết ra từ các tế bào Leydig của tinh hoàn sẽ kích thích các ống trung thận biệt hóa thành túi tinh *(seminal vesicle)* và tuyến tiền liệt *(prostate gland)*. Cùng lúc này, sự thoái hóa của các ống cận trung thận cũng diễn ra dưới tác động gây chết theo chương trình của hormon AMH *(Anti-Müllerian hormone)*, hay còn có tên là chất MIS *(Müllerian inhibiting substance)*, do các tế bào Sertoli tiết ra.
@@ -11336,7 +11336,7 @@ Vào tuần thứ bảy, bào thai hiện diện đồng thời cả hai cặp �
 
 **Hình 32.5.** Tổng thể về sự phát triển của các cơ quan sinh dục trong và ngoài ở hai giới từ các ống sinh dục của bào thai *(genital ducts)*
 
-### 1.3.2. Sự phát triển của cơ quan sinh dục ngoài
+### Sự phát triển của cơ quan sinh dục ngoài
 
 Đến tuần thứ tám, các cơ quan sinh dục ngoài của cả hai giới đều giống nhau. Sau đó, dưới tác động của hormon testosterone, rãnh niệu đạo (*urethral groove*) biến mất dần, hình thành nên cơ quan sinh dục ngoài của nam giới, gồm chủ yếu là dương vật và bìu. Trong trường hợp ngược lại, nếu rãnh niệu đạo vẫn còn tồn tại, thì cơ quan sinh dục ngoài của nữ giới sẽ được tạo nên, gồm chủ yếu là âm vật, môi lớn và môi bé.
 
@@ -11354,7 +11354,7 @@ Vào tuần thứ bảy, bào thai hiện diện đồng thời cả hai cặp �
 - Niệu đạo
 - Bìu
 
-## 1.4. Sự thay đổi của các cơ quan sinh dục khi dậy thì (*puberty*)
+## Sự thay đổi của các cơ quan sinh dục khi dậy thì (*puberty*)
 
 Ở nam giới, trước khi sinh ra và trong giai đoạn sơ sinh có những đợt tăng tiết testosterone được ghi nhận. Tuy nhiên, kể từ đó trở đi, tế bào Leydig trở nên yên lặng. Trong khoảng thời gian tương tự, buồng trứng của nữ giới cũng không hoạt động. Sự trưởng thành của các cơ quan sinh dục và khả năng sinh sản của con người chỉ bắt đầu đạt được vào tuổi dậy thì. Đây là một giai đoạn phát triển và thay đổi nhanh chóng của toàn bộ cơ thể ở cả hai giới, kéo dài trong vòng khoảng vài năm.
 
@@ -11379,7 +11379,7 @@ còn chu kỳ tử cung phản ánh một phần hoạt động nội tiết c�
 
 Hoạt động của hệ sinh sản nam và nữ ở người trưởng thành, cũng như các thay đổi xảy ra trong chu kỳ kinh nguyệt (*menstrual cycle*) là những chủ đề rất lớn trong chương trình sinh lý sinh sản, sẽ được đề cập chi tiết trong các bài tiếp theo.
 
-## 1.6. Sự thay đổi của các cơ quan sinh sản sau mãn kinh (*menopause*)
+## Sự thay đổi của các cơ quan sinh sản sau mãn kinh (*menopause*)
 
 **Sơ đồ:**
 - c --> Tuyến yên trước
@@ -11411,7 +11411,7 @@ Tuổi mãn kinh hiện nay đã tăng lên so với trước đây, thường d
 - Mô xương bị mất ngày càng nhiều, do đảo ngược cân bằng giữa tạo và huỷ xương, dẫn đến sự tiến triển của tình trạng loãng xương và nguy cơ gãy xương ở người nữ lớn tuổi
 - Tăng LDL-c và tình trạng xơ vữa động mạch, làm tăng nguy cơ bệnh mạch vành, cũng như bệnh mạch máu não.
 
-## 2. SỰ THỤ TÌNH (FERTILIZATION)
+## SỰ THỤ TÌNH (FERTILIZATION)
 
 [Hình: Các bước trong tiến trình thụ tinh chính danh xảy ra tại vòi trứng]
 - Xuyên qua vòng tia
@@ -11450,7 +11450,7 @@ Trong lúc giao hợp (*coitus*), tinh dịch được giải phóng vào âm đ
 
 (6) **Sự hình thành hợp tử** ($zygote\ formation$): phần đầu của tinh trùng chứa hạt nhân, tách khỏi các phần còn lại, đi vào tế bào chất của trứng. Lúc này, trứng cũng chính thức hoàn thành lần phân bào giảm nhiễm thứ hai, tạo ra một tiền nhân đơn bội ($23$ nhiễm sắc thể). Sau đó, hai tiền nhân di chuyển lại gần nhau, rồi hợp nhất để tạo ra hợp tử lưỡng bội ($46$ nhiễm sắc thể).
 
-## 3. CÁC GIAI ĐOẠN PHÁT TRIỂN CỦA THAI KỲ
+## CÁC GIAI ĐOẠN PHÁT TRIỂN CỦA THAI KỲ
 Một thai kỳ đủ tháng kéo dài khoảng 40 tuần, tính từ ngày đầu tiên của lần hành kinh cuối cùng trước khi thụ tinh (gọi tắt là ngày kinh cuối), được chia thành ba tam cá nguyệt liên tiếp:
 
 (1) **Tam cá nguyệt thứ nhất**: gồm 12 tuần đầu của thai kỳ, trong đó diễn ra sự phát triển của phôi ($embryo$) và giai đoạn sớm của thai ($early\ fetus$).
@@ -11459,10 +11459,10 @@ Một thai kỳ đủ tháng kéo dài khoảng 40 tuần, tính từ ngày đ�
 
 (3) **Tam cá nguyệt thứ ba**: diễn ra từ tuần $28 - 40$ của thai kỳ.
 
-### 3.1. Tam cá nguyệt thứ nhất
+### Tam cá nguyệt thứ nhất
 Trong vòng 8 tuần đầu sau thụ tinh (hay 10 tuần kể từ ngày kinh cuối), khối tế bào sinh ra từ hợp tử gọi là “phôi” ($embryo$). Kể từ sau đó cho đến lúc sinh, phôi sẽ chuyển sang giai đoạn phát triển khác, gọi là “thai” ($fetus$). Trong tam cá nguyệt thứ nhất, hầu hết các hệ cơ quan trong cơ thể bước đầu được hình thành và phát triển. Vì vậy, đây là giai đoạn dễ dẫn đến dị tật bẩm sinh do ảnh hưởng từ các tác nhân môi trường (như độc chất, thuốc, virus,...).
 
-### 3.1.1. Giai đoạn phôi
+### Giai đoạn phôi
 Sau khi thụ tinh, hợp tử sẽ vừa tiến hành phân bào, vừa di chuyển dọc theo vòi trứng để vào tử cung. Cuộc hành trình này mất khoảng 3 ngày, với 3 lần phân chia liên tiếp tạo thành 8 tế bào ban con. Vào ngày thứ tư, phôi được gọi là phôi dâu ($morula$), tách thành hai phần riêng biệt: (1) khối tế bào bên trong sẽ phát triển thành thai nhi và (2) khối tế bào bên ngoài trở thành các nguyên bào nuôi (*trophoblast*). Hai khối tế bào trong phôi dâu tiếp tục biệt hóa tạo ra phôi nang (*blastocyst*). Trong thời gian này, nếu hợp tử không vào được tử cung, thì có thể dẫn đến hiện tượng thai ngoài tử cung (*ectopic pregnancy*), thường gặp nhất là tại các vòi trứng. Nguy cơ chủ yếu dẫn đến tình trạng này là do sẹo trên vòi trứng làm cản trở sự vận chuyển của hợp tử, gây ra bởi các bệnh nhiễm trùng lây qua đường tình dục mà không được điều trị triệt để.
 
 [Hình: 
@@ -11503,21 +11503,21 @@ Vào cuối tuần thứ tư, các cơ quan chủ chốt bắt đầu được h
 
 **Hình 32.12.** Bánh nhau tạo ra từ lớp hợp bào nuôi của phôi và nội mạc của người mẹ, là cơ quan thực hiện sự trao đổi chất trong quá trình phát triển thai kỳ
 
-### 3.1.2. Giai đoạn sớm của thai kỳ (early fetus)
+### Giai đoạn sớm của thai kỳ (early fetus)
 
 Đây là giai đoạn cuối của tam cá nguyệt thứ nhất, kéo dài từ tuần 9 – 12, với sự tăng trưởng và phát triển tiếp tục của các hệ cơ quan, nhất là hệ sinh dục sẽ được định hướng rõ ràng để biệt hóa thành cơ thể nam hay cơ thể nữ.
 
-### 3.2. Tam cá nguyệt thứ hai
+### Tam cá nguyệt thứ hai
 
 Tam cá nguyệt thứ hai diễn ra từ tuần 13 – 27 của thai kỳ. Những đặc điểm quan trọng trong giai đoạn này là: sự trưởng thành của bánh nhau, sự tăng trưởng mạnh của toàn cơ thể, nhất là sự phát triển của não bộ, sự hình thành các phản xạ và sự hoạt động của cơ xương.
 
-### 3.3. Tam cá nguyệt thứ ba
+### Tam cá nguyệt thứ ba
 
 Tam cá nguyệt thứ ba diễn ra từ tuần 28 và kéo dài cho đến thời kỳ chuyển dạ (tuần 40). Tất cả các hệ cơ quan tiếp tục tăng trưởng và phát triển; trong đó quan trọng nhất là sự trưởng thành của não, thận và phổi. Sự trưởng thành phổi do hormon cortisol đảm nhiệm, là một cột mốc đáng lưu ý trước khi các bé chào đời. Nếu sinh non trước khi quá trình này hoàn chỉnh thì em bé sẽ mắc nguy cơ suy hô hấp do bệnh màng trong. Khoảng tuần thứ 36, đầu thai nhi “lọt” vào khung chậu, bắt đầu kích thích sự hình thành các cơn gò tử cung. Lúc đầu, các cơn gò xảy ra thưa thớt, sau đó tăng dần, dẫn đến sự mở của cổ tử cung.
 
 Sau 37 tuần, thai nhi được xem là “đủ thời gian phát triển trong tử cung”, khi sự trưởng thành phổi đã đạt mức tối ưu và cân nặng dao động trong khoảng $3.000 - 3.600\text{ g}$.
 
-### 3.4. Các thay đổi về nội tiết trong thai kỳ
+### Các thay đổi về nội tiết trong thai kỳ
 
 Khi có sự thụ tinh, hoàng thể không thoái hoá, mà tiếp tục tồn tại nhờ tác dụng kích thích từ hormon hCG (*human chorionic gonadotropin*). Hormon này được tiết ra từ lớp hợp bào nuôi của bánh nhau và có chức năng tương tự như LH của tuyến yên trước. Như vậy, hoàng thể sẽ duy trì bài tiết progesterone, estrogen và relaxin. Trong đó, relaxin có tác dụng ức chế sự co thắt cơ trơn tử cung và làm mềm dây chằng khớp xương mu. Hai hormon progesterone và estrogen có tác dụng làm phát triển các cơ quan trên đường sinh dục nữ cũng như tuyến vú, giúp duy trì thai kỳ và chuẩn bị cho sự nuôi con bằng sữa sau khi sinh.
 
@@ -11527,7 +11527,7 @@ Sau tuần thứ 8, sự bài tiết hCG giảm dần đi, do đó hoạt độn
 
 Ngoài ra, lớp hợp bào nuôi của bánh nhau cũng tổng hợp một lượng lớn hormon hCS (*human chorionic somatomammotropin*), có tác dụng kích thích sinh sữa và tăng trưởng cơ thể. Sự bài tiết hCS tỉ lệ thuận với kích thước của bánh nhau. Do đó, nồng độ hCS giảm thấp có thể được xem như là một dấu chứng của tình trạng suy chức năng bánh nhau.
 
-## 4. SỰ CHUYỂN DẠ (PARTURITION)
+## SỰ CHUYỂN DẠ (PARTURITION)
 
 Sự khác biệt trong hoạt động giữa thân tử cung và cổ tử cung trở nên rõ ràng vào lúc chuyển dạ. Cổ tử cung chuyển từ trạng thái cứng và đóng kín sang trạng thái mềm và giãn ra vào những ngày gần sinh, gọi là sự mở cổ tử cung. Trong khi đó, thân tử cung lại có những đợt co thắt, tạo ra các cơn gò chuẩn bị đẩy đứa bé ra ngoài. Điều này là do hai nguyên nhân sau đây:
 
@@ -11537,7 +11537,7 @@ Sự khác biệt trong hoạt động giữa thân tử cung và cổ tử cung
 
 Khi cổ tử cung mở ra hoàn toàn (10 cm), các cơn gò diễn ra thường xuyên và kéo dài, thai nhi sẽ được đẩy xuống âm đạo, rồi thoát ra ngoài. Trong một thời gian ngắn (khoảng 5 phút sau), nhau thai cũng tách khỏi thành tử cung và được tống đi, cơ tử cung tiếp tục co hồi dưới tác động của oxytocin, giúp đóng kín các đầu mạch máu, ngăn tình trạng băng huyết sau sinh.
 
-## 5. SỰ NUÔI CON BẰNG SỮA MẸ
+## SỰ NUÔI CON BẰNG SỮA MẸ
 
 Trong lúc mang thai, mô tuyến vú tăng sinh và đạt kích thước lớn hơn do đáp ứng với nồng độ cao của estrogen, progesterone và prolactin. Nhìn chung, vai trò của estrogen là kích thích sự phát triển của các ống dẫn sữa, trong khi progesterone giúp thúc đẩy sự phát triển của các tiểu thùy vú. Tuy nhiên, cần lưu ý rằng hormon estrogen lại có tác dụng ức chế lên sự tiết sữa trong thai kỳ. Chính vì vậy, trong giai đoạn đang cho con bú, nếu người phụ nữ muốn ngừa thai thì không nên sử dụng các thuốc có chứa thành phần estrogen.
 
@@ -11547,7 +11547,7 @@ Những phụ nữ không nuôi con bằng sữa mẹ thường có kinh trở l
 
 Trong 100 mL sữa người có chứa 88 g nước; 6,8 g lactose; 1,2 g protein, 8 g chất béo và một số thành phần khác (quan trọng nhất là kháng thể). Sữa người có lượng protein thấp hơn sữa bò (khoảng 3,3 g). Tuy nhiên, hàm lượng acid linoleic lên đến 8,3% tổng chất béo ở sữa người, còn sữa bò chỉ có 1,6%. Đây là chất rất cần thiết cho sự phát triển của não bộ.
 
-## 6. CƠ SỞ SINH LÝ CỦA MỘT SỐ PHƯƠNG PHÁP NGỪA THAI
+## CƠ SỞ SINH LÝ CỦA MỘT SỐ PHƯƠNG PHÁP NGỪA THAI
 
 Có nhiều phương pháp ngừa thai khác nhau được sử dụng tùy theo từng điều kiện cụ thể và sự lựa chọn của bệnh nhân. Thông thường các phương pháp ngừa thai được phân thành hai nhóm chính: (1) phương pháp sử dụng hormon và (2) phương pháp không sử dụng hormon.
 
@@ -11635,9 +11635,9 @@ TS.BS. Lê Quốc Tuấn
 4. Phân tích được chức năng nội tiết của các tế bào kẽ Leydig trong mô tinh hoàn.
 5. Phân tích được quá trình điều hòa hoạt động của tinh hoàn và trục hạ đồi – tuyến yên.
 
-## 1. TINH HOÀN LÀ CƠ QUAN CHÍNH TRONG HỆ SINH SẢN NAM
+## TINH HOÀN LÀ CƠ QUAN CHÍNH TRONG HỆ SINH SẢN NAM
 
-### 1.1. Mô học của tinh hoàn
+### Mô học của tinh hoàn
 
 Tinh hoàn nằm trong bìu, nơi có nhiệt độ lý tưởng cho quá trình sinh tinh (thấp hơn nhiệt độ trung tâm của cơ thể từ $1 - 2^\circ\text{C}$). Khoảng một năm sau sinh, nếu tinh hoàn chưa xuống được bìu thì gọi là “tinh hoàn ẩn”, một yếu tố nguy cơ góp phần gây vô sinh và ung thư tinh hoàn cho nam giới.
 
@@ -11652,7 +11652,7 @@ Tinh hoàn nằm trong bìu, nơi có nhiệt độ lý tưởng cho quá trình
 
 Các ống sinh tinh đổ vào hệ thống lưới tinh (*rete testis*) tại rốn tinh hoàn, nối tiếp với mào tinh (*epididymis*). Từ đây tinh trùng được đưa vào ống dẫn tinh, về lại trong ổ bụng, đến phía sau bàng quang thì cùng với hai túi tinh (*seminal vesicles*) đổ vào ống phóng tinh (*ejaculatory duct*). Ống phóng tinh hợp nhất với ống niệu đạo ở bên trong tuyến tiền liệt (*prostate gland*) và đi ra ngoài qua dương vật.
 
-## 1.2. Hàng rào máu – tinh hoàn (blood-testis barrier)
+## Hàng rào máu – tinh hoàn (blood-testis barrier)
 
 Thành của các ống sinh tinh trong tinh hoàn được cấu tạo bởi hai thành phần chủ chốt là các tế bào mầm sinh dục nam (*spermatogonium*) và các tế bào Sertoli. Tế bào Sertoli là những tế bào có kích thước lớn, trải dài từ màng nền (*basal lamina*) đến lòng (*lumen*) của ống sinh tinh, bên trong có chứa các tế bào đang thực hiện quá trình phân bào giảm nhiễm. Tại màng nền, ngay vị trí bên trong của lớp tế bào mầm sinh dục nam, các tế bào Sertoli liên kết vào nhau bằng những liên kết chặt (*tight junction*), tạo thành hàng rào máu – tinh hoàn (**Hình 33.2**), hay còn gọi là “hàng rào Sertoli” (*Sertoli cell barrier*).
 
@@ -11754,11 +11754,11 @@ Sau tuổi dậy thì, tế bào Sertoli không phân chia nữa. Lúc này, m�
 - Bài tiết dịch vào lòng ống sinh tinh, hỗ trợ đưa tinh trùng mới sinh ra đến mào tinh.
 - Bài tiết hormon inhibin B vào huyết tương, điều hòa ngược lên hoạt động yên trước.
 
-## 2.4. Sự tạo tinh dịch tại đường sinh dục nam
+## Sự tạo tinh dịch tại đường sinh dục nam
 
 Ngoài tinh trùng, tinh dịch khi phóng ra ngoài còn bao gồm dịch tiết từ một số cơ quan khác như túi tinh, tuyến tiền liệt, tuyến Cowper và tuyến niệu đạo. Trong đó, dịch tiết từ tuyến tiền liệt (chiếm 40%) và túi tinh (chiếm 50%) là nhiều nhất và quan trọng nhất. Dịch tiết của tuyến tiền liệt có chứa nhiều citrate, calcium và kẽm cần cho sự cử động của tinh trùng; đồng thời có tính kiềm giúp trung hòa pH acid ở âm đạo và cổ tử cung. Dịch tiết từ túi tinh có chứa nhiều fructose cần cho phản ứng tạo năng lượng của tinh trùng, ngoài ra còn có các prostaglandin giúp kích thích tử cung và vòi trứng co thắt để đẩy tinh trùng về phía trứng.
 
-## 2.5. Khái niệm về tinh dịch đồ (semen analysis)
+## Khái niệm về tinh dịch đồ (semen analysis)
 
 Thể tích tinh dịch trung bình cho một lần phóng tinh ở người dao động từ $2,5 - 3,5\text{ mL}$, với điều kiện không có xuất tinh trước đó trong vòng $3 - 5$ ngày. Tinh dịch đồ là một phương pháp phổ biến để đánh giá tình trạng vô sinh ở nam giới (infertility), hoặc để theo dõi hiệu quả sau thắt ống dẫn tinh trong ngừa thai (vasectomy). Để có kết quả xét nghiệm một cách chính xác, mẫu tinh dịch cần quan sát ngay trong vòng 60 phút kể từ sau xuất tinh, và bệnh nhân cần kiêng giao hợp ít nhất 3 ngày trước khi làm tinh dịch đồ. Theo khuyến cáo năm 2021 của Tổ chức Y tế Thế giới (WHO), một tinh dịch đồ được xem là trong ngưỡng giới hạn bình thường khi thoả đủ các điều kiện chính sau đây:
 
@@ -11776,7 +11776,7 @@ Một tinh dịch đồ không thỏa mãn đủ các điều kiện chính bên
 
 Tinh trùng di chuyển với tốc độ $3\text{ mm/phút}$ trong đường sinh dục nữ và phải mất từ $30 - 60\text{ phút}$ mới đến được vòi trứng. Tinh trùng từ dịch phóng tinh không thể thụ tinh ngay được, mà phải chịu sự biến đổi tại đường sinh dục nữ trong thời gian từ $4 - 6\text{ giờ}$, gọi là “sự tạo khả năng” (capacitation), giúp giải phóng các enzyme nằm trên thể cực đầu có vai trò xuyên thủng màng trong suốt của trứng. Tương tự như vậy, sự thụ tinh trong ống nghiệm cũng chỉ xảy ra sau khi tinh trùng đã được rửa sạch phần tinh dịch bao quanh.
 
-## 2.6. Hiện tượng cương ở nam giới
+## Hiện tượng cương ở nam giới
 
 Dương vật được cấu tạo chủ yếu bởi mô cương, gồm một thể xốp (*corpus spongiosum penis*) và hai thể hang (*corpus cavernosum penis*) nằm song song với nhau theo chiều dài. Thể xốp có chứa niệu đạo bên trong, nằm ở phía dưới của dương vật, với đoạn cuối phình to và tạo thành quy đầu. Thể hang nằm ở phía trên của dương vật, bao gồm nhiều khoảng trống gọi là các “hang mạch máu”, được cấp máu từ hệ thống động mạch xoắn. Sự co dãn của lớp cơ trơn bao quanh thành các động mạch này giúp thực hiện nhiệm vụ bơm và chứa máu, là yếu tố quan trọng nhất quyết định 2 trạng thái cương (*erect state*) hoặc xìu (*flaccid state*) của dương vật.
 
@@ -11828,7 +11828,7 @@ Khi có một kích thích tình dục tác động trực tiếp hay gián ti�
 
 Chất trung gian dẫn truyền quan trọng nhất trong hiện tượng cương chính là NO (*nitric oxide*) hay còn gọi là phân tử NANC (*non-adrenergic-non-cholinergic*), do các đầu tận thần kinh hoặc các tế bào nội mô mạch máu tiết ra. Tác dụng của NO là làm gia tăng lượng GMP vòng trong các tế bào cơ trơn, dẫn đến giảm nồng độ ion $\text{Ca}^{++}$ nội bào và gây dãn các tiểu động mạch thể hang. Phân tử GMP vòng bị chuyển thành dạng bất hoạt dưới tác dụng của PDE-5 (*phosphodiesterase 5*), vì thế các tác nhân ức chế enzyme này thường được ứng dụng trong điều trị rối loạn cương ở nam giới.
 
-## 2.7. Hiện tượng phóng tinh ở nam giới
+## Hiện tượng phóng tinh ở nam giới
 
 Hiện tượng phóng tinh là một phản xạ xuất phát từ các bộ phận nhận cảm ở đầu dương vật, đi đến tủy sống qua thần kinh thẹn trong. Phản xạ này bao gồm hai giai đoạn: (1) giai đoạn đẩy tinh dịch vào niệu đạo và (2) giai đoạn phóng tinh thật sự. Trong giai đoạn đầu, tinh dịch được đưa xuống niệu đạo do sự co thắt của cơ trơn nằm trên ống dẫn tinh và túi tinh. Sau đó, tinh dịch tiếp tục được cơ hành hang (*bulbospongiosus muscle*) đẩy ra khỏi niệu đạo lúc người nam đạt trạng thái cực khoái trong quan hệ tình dục.
 
@@ -11845,8 +11845,8 @@ Thời gian tiềm cho phản xạ phóng tinh (*ejaculatory latency*) thường
 
 **Hình 33.9. Serotonin và phản xạ phóng tinh ở nam giới**
 
-## 3. CHỨC NĂNG NỘI TIẾT CỦA TINH HOÀN
-### 3.1. Sinh tổng hợp và chuyển hóa hormon testosterone
+## CHỨC NĂNG NỘI TIẾT CỦA TINH HOÀN
+### Sinh tổng hợp và chuyển hóa hormon testosterone
 
 Testosterone là hormon chính của tinh hoàn, được tổng hợp chủ yếu từ cholesterol trong các tế bào Leydig (hơn 95%) dưới sự kích thích của LH từ tuyến yên, đồng thời cũng được tạo ra một lượng nhỏ tại lớp lưới của vỏ thượng thận. Bước đầu tiên trong quá trình tổng hợp testosterone là phản ứng loại bỏ 6 carbon tại nhánh bên, chuyển đổi phân tử cholesterol trở thành pregnenolone. Phản ứng này được xúc tác bởi các enzyme CYP11A thuộc nhóm cytochrome P450 trong ty thể. Trong bước thứ hai, nhóm hydroxyl tại vị trí carbon số 3 bị oxy hóa bởi enzyme 3-$\beta$-HSD (3-$\beta$-hydroxysteroid dehydrogenase), tạo ra progesterone. Tiếp theo, hai nguyên tử carbon tại vị trí số 17 và 20 trải qua phản ứng hydroxyl hóa nhờ các enzyme CYP17A trong lưới nội chất, tạo nên androstenedione có 19 carbon trong phân tử. Trong bước cuối cùng, nhóm keto tại vị trí carbon số 17 bị khử bởi enzyme 17-$\beta$-HSD (17-$\beta$-hydroxysteroid dehydrogenase) và sản sinh ra testosterone.
 
@@ -11865,7 +11865,7 @@ Khoảng 7% lượng testosterone được khử thành $5\alpha$-DHT ($5\alpha$
 
 Hình 33.10. Quá trình tổng hợp và chuyển hóa hormon testosterone trong cơ thể
 
-## 3.2. Cơ chế hoạt động của hormon testosterone tại mô đích
+## Cơ chế hoạt động của hormon testosterone tại mô đích
 
 Lộ trình tín hiệu của testosterone được thực hiện chủ yếu thông qua các thụ thể nội bào AR (androgen receptor) bên trong tế bào đích. Hormon testosterone thuộc nhóm steroid, tan trong lipid, nên có thể dễ dàng đi xuyên qua lớp phospholipid kép trên màng tế bào nếu ở trạng thái tự do. Sau đó, testosterone sẽ gắn kết trực tiếp lên các thụ thể AR, hoặc có thể chuyển thành dạng $5\alpha$-DHT ($5\alpha$-dihydrotestosterone) nhờ các enzyme $5\alpha$-reductase tại tế bào đích và tác động lên thụ thể AR. Chất chuyển hóa $5\alpha$-DHT có tác dụng mạnh hơn khoảng 5 lần so với hormon testosterone ban đầu, đặc biệt là có thể gây tăng sinh và phát triển mô đích quá mức (như mô tuyến tiền liệt). Do vậy, các thuốc ức chế enzyme $5\alpha$-reductase ($5\alpha$-reductase inhibitor) đã được sử dụng rộng rãi trên lâm sàng để làm giảm kích thước bướu và cải thiện triệu chứng trong bệnh lý tăng sinh tuyến tiền liệt lành tính BHP (benign prostatic hypertrophy). Tuy nhiên, cần lưu ý phải loại trừ chẩn đoán ung thư tuyến tiền liệt trước khi áp dụng liệu pháp này cho bệnh nhân.
 
@@ -11879,7 +11879,7 @@ Trong thời gian gần đây, các thụ thể màng dành cho testosterone tr�
 
 **Hình 33.11.** Cơ chế hoạt động của hormon testosterone tại mô đích *(theo Arman Kahokehr and Peter J. Gilling. Landmarks in BPH - from aetiology to medical and surgical management. Nature Reviews Urology 11, 118-122, 2014)*. Chú thích: 5αR: 5α-reductase; AR: androgen receptor; DHEA: dehydroepiandrosterone; DHT: dihydrotestosterone
 
-## 3.3. Chức năng của hormon testosterone ở người nam
+## Chức năng của hormon testosterone ở người nam
 
 Testosterone là **hormon chính của đường sinh dục ở nam**. Cơ quan đích của testosterone bao gồm tinh hoàn, đường sinh dục nam, mô não (chủ yếu tại vùng hạ đồi – tuyến yên) và nhiều cơ quan khác. Thông qua lộ trình tín hiệu trên các thụ thể nội bào nhóm AR, hormon testosterone sẽ thực hiện các chức năng chính sau đây trong cơ thể:
 
@@ -11891,8 +11891,8 @@ Testosterone là **hormon chính của đường sinh dục ở nam**. Cơ quan 
 - Điều hoà ngược lên sự bài tiết hormon LH từ tuyến yên trước và GnRH từ hạ đồi.
 Một số trường hợp carcinoma tuyến tiền liệt phụ thuộc vào hormon androgen, do đó nếu cắt bỏ tinh hoàn hay dùng thuốc kháng GnRH có thể làm cải thiện tình trạng lâm sàng của bệnh nhân và là một biện pháp hữu ích trong điều trị.
 
-## 4. HỆ TRỤC HẠ ĐỒI – TUYẾN YÊN ĐIỀU HÒA HOẠT ĐỘNG CỦA TINH HOÀN
-### 4.1. Hoạt động của trục hạ đồi – tuyến yên trên tinh hoàn
+## HỆ TRỤC HẠ ĐỒI – TUYẾN YÊN ĐIỀU HÒA HOẠT ĐỘNG CỦA TINH HOÀN
+### Hoạt động của trục hạ đồi – tuyến yên trên tinh hoàn
 Trước tuổi dậy thì, các tế bào mầm sinh dục đều ở trạng thái yên lặng do sự tương tác giữa vùng hạ đồi – tuyến yên và tinh hoàn hầu như không diễn ra. Ở người trưởng thành, trục hạ đồi – tuyến yên có vai trò quan trọng trong điều hoà cả hai chức năng tạo tinh trùng và nội tiết của tinh hoàn.
 
 **Sơ đồ: Trục hạ đồi – tuyến yên điều hòa hoạt động của tinh hoàn**
@@ -11911,7 +11911,7 @@ Từ tuổi dậy thì, vùng hạ đồi bắt đầu gia tăng bài tiết hor
 
 (2) Hormon $LH$ có vai trò dinh dưỡng và hoạt hóa tế bào Leydig bài tiết testosterone, thông qua kích thích biểu hiện enzyme $17\text{-}\beta\text{-HSD}$ ($17\text{-}\beta\text{ - hydroxysteroid dehydrogenase}$). Sau khi tạo ra, testosterone sẽ phối hợp với hormon FSH từ tuyến yên để cùng kích hoạt tế bào Sertoli, thúc đẩy quá trình giảm phân và biệt hóa các tế bào mầm sinh dục, tạo ra giao tử đực chính thức là tinh trùng. Nếu chỉ có sụt giảm đơn thuần FSH mà không ảnh hưởng đến sự bài tiết của testosterone, thì sự sinh tinh bị giảm đáng kể về số lượng tinh trùng, tuy nhiên hình thái của các tinh trùng hầu như vẫn bình thường.
 
-## 4.2. Sự điều hòa ngược âm tính từ tinh hoàn lên trục hạ đồi – tuyến yên
+## Sự điều hòa ngược âm tính từ tinh hoàn lên trục hạ đồi – tuyến yên
 
 Khi nồng độ tăng cao trong máu, testosterone sẽ tạo ra tác dụng điều hòa ngược lên trục hạ đồi – tuyến yên, làm giảm bài tiết LH, nhưng không ảnh hưởng nhiều trên FSH. Trong khi đó, tế bào Sertoli bài tiết một hormon khác có tên là inhibin B, với vai trò chính là *ức chế phóng thích FSH từ tuyến yên trước*.
 
@@ -12017,9 +12017,9 @@ Tương tự như tinh hoàn, buồng trứng cũng có hai chức năng chính 
 
 những thời điểm khác nhau trong chu kỳ kinh nguyệt, cặp hormon estrogen và progesterone từ buồng trứng có những phản hồi ngược âm tính hoặc dương tính trở lại tuyến yên cũng như vùng hạ đồi, đưa đến mô hình phóng thích FSH và LH theo chu kỳ. Tình trạng căng thẳng (stress), các yếu tố về môi trường, tâm lý và xã hội đều có thể gây ảnh hưởng lên các hoạt động bình thường của chu kỳ kinh nguyệt.
 
-## 1. CHỨC NĂNG NGOẠI TIẾT CỦA BUỒNG TRỨNG
-### 1.1. Quá trình sinh noãn (Oogenesis)
-#### 1.1.1. Giới thiệu các tế bào tạo ra trong quá trình sinh noãn
+## CHỨC NĂNG NGOẠI TIẾT CỦA BUỒNG TRỨNG
+### Quá trình sinh noãn (Oogenesis)
+#### Giới thiệu các tế bào tạo ra trong quá trình sinh noãn
 - Tế bào mầm nguyên thủy (primordial germ cells): là các tế bào lưỡng bội, có nguồn gốc từ túi noãn hoàng (yolk sac), di cư qua ống ruột (gut) của phôi thai vào tuần thứ sáu trong thai kỳ, đến vùng các gờ sinh dục (gonadal ridges) và phát triển thành các tuyến sinh dục.
 - Tế bào mầm sinh dục nữ (oogonium, số nhiều là oogonia): là các tế bào lưỡng bội, sinh ra từ sự nguyên phân (mitosis) của các tế bào mầm nguyên thủy và tiếp tục phát triển trong thời kỳ bào thai để tạo ra các tế bào noãn sơ cấp (primary oocyte).
 - Tế bào noãn sơ cấp (primary oocyte): là các tế bào lưỡng bội, xuất hiện vào khoảng tuần 18-22 trong thai kỳ ở các bé gái, sinh ra từ quá trình nguyên phân của các tế bào mầm sinh dục nữ (oogonium), tương ứng với các tinh bào sơ cấp ở nam, có nhiệm vụ thực hiện quá trình giảm phân tạo giao tử cái.
@@ -12031,7 +12031,7 @@ những thời điểm khác nhau trong chu kỳ kinh nguyệt, cặp hormon est
 
 **Hình 34.2. Các tế bào tạo ra trong quá trình sinh noãn**
 
-### 1.1.2. Hoạt động sinh noãn
+### Hoạt động sinh noãn
 Ở nam giới, sau khi ra khỏi các ống sinh tinh, tinh trùng đã là những giao tử đực trưởng thành, hoàn tất quá trình phân bào giảm nhiễm và có bộ nhiễm sắc thể đơn bội. Ở nữ giới, quá trình sinh noãn diễn ra trong một thời gian rất dài, từ lúc còn trong bào thai cho đến khi có sự thụ tinh chính danh với tinh trùng. Toàn bộ quá trình này bao gồm ba giai đoạn liên tiếp nhau: (1) giai đoạn tạo ra các tế bào noãn sơ cấp, (2) giai đoạn phân bào giảm nhiễm tạo ra các tiền noãn bào và (3) giai đoạn biệt hóa tiền noãn bào thành noãn trưởng thành. Các giai đoạn này sẽ được trình bày cụ thể bên dưới.
 
 1.1.2.1. Giai đoạn tạo ra các tế bào noãn sơ cấp (oocytogenesis)
@@ -12066,7 +12066,7 @@ Các thể cực đều thoái hóa vào cuối giảm phân II, chỉ còn lạ
 
 **Hình 34.4.** Sự tương quan chặt chẽ giữa quá trình sinh noãn và quá trình phát triển nang trứng
 
-## 1.1.3. Cấu trúc vi thể của noãn bào (*Ovum*)
+## Cấu trúc vi thể của noãn bào (*Ovum*)
 
 Tế bào noãn trưởng thành hình cầu, có kích thước lớn với đường kính vào khoảng $0,12 - 0,15\text{ mm}$, nhìn thấy được bằng mắt thường. Trong đó, phần hạt nhân (*nucleus*) to và nằm ở phía trung tâm của noãn bào. Ở người, phần bào tương noãn (*oooplasm*) chứa một lượng rất ít dịch noãn hoàng (*yolk*) so với ở động vật, do đó chỉ có khả năng dinh dưỡng cho hợp tử trong thời gian ngắn. Phần màng của noãn bào có nhiều cấu trúc vi nhung mao (*microvilli*), giúp cho sự vận chuyển các chất đi vào hoặc ra khỏi bào tương. Bên ngoài, noãn bào được bao phủ bởi một màng trong suốt dày (*zona pellucida*) và một màng noãn mỏng (*vitelline membrane*). Các tế bào biểu mô bám lên bề mặt màng trong suốt theo hình tỏa tròn đối xứng, tạo ra cấu trúc vòng tia (*corona radiata*).
 
@@ -12080,8 +12080,8 @@ Tế bào noãn trưởng thành hình cầu, có kích thước lớn với đ�
 
 **Hình 34.5.** Cấu trúc vi thể của noãn bào (*ovum*)
 
-## 1.2. Quá trình phát triển của các nang trứng trong cơ thể
-### 1.2.1. Buồng trứng (*ovary*) cấu tạo chủ yếu bởi các nang trứng (*follicles*)
+## Quá trình phát triển của các nang trứng trong cơ thể
+### Buồng trứng (*ovary*) cấu tạo chủ yếu bởi các nang trứng (*follicles*)
 Buồng trứng nằm trong khoang bụng, ở hai bên của tử cung và được neo bởi các dây chằng. Mỗi buồng trứng trưởng thành cân nặng $8 - 12\text{ g}$, bao gồm hai vùng có ranh giới không rõ:
 - **Vùng vỏ**: ở bên ngoài, chứa các nang trứng đang ở các giai đoạn phát triển (*follicles*), thể vàng (*corpora lutea*), thể trắng (*corpora albicantia*) và các tế bào đệm (*stromal cell*).
 - **Vùng tủy**: ở bên trong, chứa mô liên kết. Hệ thống mạch máu, bạch huyết và các dây thần kinh đi vào mô tủy của buồng trứng tại vùng rốn (*hilus*).
@@ -12112,7 +12112,7 @@ Buồng trứng nằm trong khoang bụng, ở hai bên của tử cung và đư
 
 Trong giai đoạn bào thai, vào tuần lễ từ $18 - 22$, buồng trứng ở các bé gái đã tạo ra khoảng 7 triệu tế bào noãn sơ cấp (*primary oocyte*). Tuy nhiên, khi sinh ra, vùng vỏ buồng trứng của các bé gái chỉ còn lại từ $1 - 2$ triệu tế bào noãn sơ cấp, tất cả đều đang ở giai đoạn tiền kỳ của giảm phân I. Mỗi tế bào noãn sơ cấp được bao quanh bởi một lớp tế bào biểu mô dẹt, tạo thành các nang trứng nguyên thủy (*primordial follicle*). Đến tuổi dậy thì, buồng trứng còn chưa đầy 300.000 tế bào noãn sơ cấp và bắt đầu hoạt động theo chu kỳ hằng tháng. Trong mỗi chu kỳ, chỉ có một nang trứng trưởng thành và rụng đi, do đó toàn bộ thời gian hoạt động sinh sản ở người nữ chỉ sử dụng tối đa khoảng 400 nang trứng. Khi mãn kinh, buồng trứng chỉ còn sót lại xấp xỉ khoảng 1.000 tế bào noãn sơ cấp.
 
-## 1.2.2. Thoái hóa (*follicular atresia*) là số phận của đa số các nang trứng
+## Thoái hóa (*follicular atresia*) là số phận của đa số các nang trứng
 
 Các nang trứng ở người nữ có hai số phận khác nhau: (1) đa số các nang sẽ bị thoái hóa (*atresia*) trong quá trình chiêu mộ (*recruitment*), và (2) một số ít các nang sẽ trưởng thành, trải qua hiện tượng rụng trứng (*ovulation*) và đi vào chu kỳ kinh nguyệt mỗi tháng.
 
@@ -12122,7 +12122,7 @@ Ngoài ra, hiện tượng thoái hóa nang còn diễn ra rất mạnh tại ba
 
 [Hình: Trái: Nang trứng đang trưởng thành giai đoạn có hốc (antral follicle). Phải: Nang trứng đang đi vào thoái hóa (atretic follicle)]
 
-## 1.2.3. Trưởng thành (*folliculogenesis*) là số phận của một số ít các nang trứng
+## Trưởng thành (*folliculogenesis*) là số phận của một số ít các nang trứng
 
 Sau tuổi dậy thì, các nang trứng nguyên thủy bắt đầu trải qua hàng loạt các thay đổi quan trọng, cả về cấu tạo mô học lẫn chức năng bài tiết hormon. Quá trình trưởng thành của một nang trứng (*folliculogenesis*) kéo dài khoảng hơn 120 ngày. Đây là thời gian phát triển từ một nang nguyên thủy (primordial follicle) lần lượt trải qua các giai đoạn: nang sơ cấp, nang thứ cấp, nang có hốc và cuối cùng trở thành một nang tiền rụng trứng (preovulatory follicle). Hoạt động này diễn ra gối đầu liên tục, nghĩa là bất kỳ lúc nào trong buồng trứng cũng tồn tại những nang đang ở các giai đoạn khác nhau của quá trình phát triển. Khởi đầu chu trình trưởng thành của nang trứng là sự chiêu mộ một nhóm nang nguyên thủy (recruitment). Khoảng 10 ngày trước khi kết thúc chu trình trưởng thành, hầu hết các nang được chiêu mộ ban đầu đều đã đi vào tiến trình thoái hóa (atresia). Số ít các nang còn lại đang ở giai đoạn nang thứ cấp sẽ đi vào chu kỳ kinh nguyệt và cạnh tranh với nhau cho đến khi chỉ còn một nang tồn tại. Nang này phát triển thành nang tiền rụng trứng hay nang vượt trội, rồi vỡ ra và phóng thích tế bào noãn thứ cấp (secondary oocyte) vào vòi trứng. Phần còn lại của nang sau đó sẽ biệt hóa thành hoàng thể (corpus luteum).
 
@@ -12160,7 +12160,7 @@ Không giống như sự sinh tinh kéo dài vô thời hạn ở nam giới, ho
 
 Quá trình trưởng thành của nang trứng (folliculogenesis) cần phải được phân biệt rõ ràng với pha nang trứng (follicular phase) diễn ra trong 14 ngày đầu của chu kỳ kinh nguyệt. Lưu ý rằng pha nang trứng chỉ là giai đoạn cuối cùng trong quá trình trưởng thành của nang trứng, tính từ thời điểm xảy ra lần chiêu mộ thứ hai đối với các nang có hốc (dưới tác động chọn lọc của hormon FSH) cho đến khi xuất hiện nang tiền phóng noãn.
 
-### 1.2.4. Vai trò của các hormon trong quá trình trưởng thành của nang trứng
+### Vai trò của các hormon trong quá trình trưởng thành của nang trứng
 
 Toàn bộ quá trình trưởng thành của nang trứng có thể phân thành hai giai đoạn:
 
@@ -12168,7 +12168,7 @@ Toàn bộ quá trình trưởng thành của nang trứng có thể phân thàn
 
 (2) Giai đoạn có hốc (antral phase): với sự chiêu mộ nang noãn lần thứ hai, xảy ra phụ thuộc vào hormon FSH và có thể quan sát được qua siêu âm ngả âm đạo.
 
-#### 1.2.4.1. Giai đoạn chiêu mộ nang noãn độc lập với hormon FSH
+#### Giai đoạn chiêu mộ nang noãn độc lập với hormon FSH
 
 Sau tuổi dậy thì, các nang nguyên thủy (primordial follicles) tại buồng trứng liên tục đi vào giai đoạn chiêu mộ nang noãn lần thứ nhất (initial recruitment). Giai đoạn này kéo dài hơn
 
@@ -12272,15 +12272,15 @@ Bài 34. Sinh lý hệ sinh sản nữ ♦ 481
 
 Theo ghi nhận từ nhiều nghiên cứu trên thế giới, nồng độ AMH huyết tương tăng dần sau dậy thì và đạt đến mức ổn định vào khoảng 20 – 25 tuổi (2,0 – 6,8 ng/mL). Sau đó, AMH bắt đầu giảm dần trở lại theo tuổi và không thể phát hiện được trong vòng 5 năm trước mãn kinh. Như vậy, khác với inhibin B và estradiol, AMH không dao động nhiều theo sự bài tiết FSH trong chu kỳ kinh, mà gần như chỉ phụ thuộc vào số nang trứng đang trưởng thành tại buồng trứng. Do đó, trong thực hành, AMH huyết tương thường được kết hợp với phương pháp đếm nang có hốc siêu âm ngả âm đạo sau sạch kinh (antral follicle count), nhằm mục đích xác định khả năng thụ tinh và sinh con trong thời điểm hiện tại ở người nữ. Đây là test có vai trò và ý nghĩa tương tự như xét nghiệm tinh dịch đồ ở người nam.
 
-## 1.3. Chu kỳ kinh nguyệt (menstrual cycle)
+## Chu kỳ kinh nguyệt (menstrual cycle)
 
-### 1.3.1. Khái quát về chu kỳ kinh nguyệt
+### Khái quát về chu kỳ kinh nguyệt
 
 Ở người nữ trưởng thành, hình thái và chức năng của các cơ quan trên đường sinh dục thay đổi theo chu kỳ lặp đi lặp lại dưới tác động của các hormon, được gọi là chu kỳ kinh nguyệt. Điều này đặc trưng bởi sự ra huyết hằng tháng do hiện tượng bong tróc của nội mạc tử cung. Độ dài của một chu kỳ kinh dao động từ 21 – 35 ngày, thường là 28 ngày, ngày bắt đầu hành kinh được tính là ngày thứ nhất của chu kỳ.
 
 Những thay đổi trong chu kỳ kinh nguyệt diễn ra song song tại nhiều cơ quan (như buồng trứng, tử cung, cổ tử cung, âm đạo, vú,...). Trong đó, chu kỳ buồng trứng quyết định chu kỳ của các cơ quan khác thông qua tác động của các hormon sinh dục, còn chu kỳ tử cung phản ánh hoạt động nội tiết của buồng trứng và tạo nên biểu hiện chính trong kinh nguyệt.
 
-### 1.3.2. Chu kỳ buồng trứng (ovarian cycle)
+### Chu kỳ buồng trứng (ovarian cycle)
 
 Lấy mốc là thời điểm rụng trứng (ngày thứ 14), mỗi chu kỳ buồng trứng được chia thành ba pha: (1) pha nang trứng, (2) pha rụng trứng và (3) pha hoàng thể.
 
@@ -12300,9 +12300,9 @@ Các hormon sinh ra từ hoàng thể cũng có vai trò điều hòa ngược �
 
 Nếu có sự thụ tinh, hoàng thể sẽ tiếp tục chế tiết progesterone để duy trì thai kỳ trong tam cá nguyệt thứ nhất (3 tháng đầu). Trong trường hợp này, sự tồn tại của hoàng thể không phải dựa vào FSH và LH, mà là do hormon hCG (human chorionic gonadotropin) quyết định. Đây là một chất có cấu trúc rất giống với LH, do các hợp bào nuôi (syncytiotrophoblast) của phôi nang (blastocyst) hoặc lớp ngoài cùng của nhau thai (placenta) tiết ra.
 
-## 1.3.3. Chu kỳ tử cung (uterine cycle)
+## Chu kỳ tử cung (uterine cycle)
 
-### 1.3.3.1. Cấu tạo của nội mạc tử cung (endometrium)
+### Cấu tạo của nội mạc tử cung (endometrium)
 
 Nội mạc là phần nằm bên trong cùng của tử cung, được cấu tạo từ hai lớp:
 
@@ -12319,13 +12319,13 @@ Lấy mốc là thời điểm hành kinh và thời điểm rụng trứng (ngh
 - Pha tăng sinh: tương ứng pha nang trứng của buồng trứng, kéo dài từ ngày 5 đến ngày 14, là giai đoạn tái lập lại tầng chức năng của nội mạc bị mất đi trong chu kỳ kinh trước.
 - Pha xuất tiết: tương ứng pha hoàng thể của buồng trứng, kéo dài từ ngày 14 đến ngày 28, là giai đoạn chuẩn bị cho trứng đã thụ tinh làm tổ, với hoạt động của các tuyến tử cung.
 
-### 1.3.3.2. Pha hành kinh (menstrual phase)
+### Pha hành kinh (menstrual phase)
 
 Vào đầu mỗi chu kỳ kinh, tầng chức năng của lớp nội mạc sinh ra từ chu kỳ cũ sẽ bị bong tróc, tạo ra hiện tượng hành kinh kéo dài từ 3 – 5 ngày, với lượng máu mất từ 30 – 80 mL. Máu kinh chủ yếu là máu động mạch, chứa mảnh vụn mô, prostaglandin và nhiều fibrinolysin. Fibrinolysin có vai trò làm tan cục máu nên máu kinh thường không đông, trừ khi quá nhiều.
 
 Trong thực hành lâm sàng, sự phân biệt rõ hai khái niệm rong kinh và rong huyết là yếu tố rất quan trọng cho việc định hướng chẩn đoán. Rong kinh (*menorrhagia*) là tình trạng chảy máu đúng theo chu kỳ nhưng số lượng nhiều hoặc kéo dài hơn bình thường. Trong khi đó, rong huyết hay ra huyết âm đạo bất thường (*abnormal vaginal bleeding*) là tình trạng chảy máu ngoài chu kỳ kinh, có thể do nhiều bệnh lý nguy hiểm gây ra (như ung thư nội mạc).
 
-### 1.3.3.3. Pha tăng sinh của nội mạc tử cung (proliferative phase)
+### Pha tăng sinh của nội mạc tử cung (proliferative phase)
 
 Từ ngày 5 đến ngày 14 của chu kỳ kinh, dưới tác động kích thích của hormon estradiol tiết ra từ nang vượt trội, tầng chức năng của nội mạc tử cung được tái lập trở lại và ngày càng dày dần lên. Khi đó, các tuyến tử cung cũng dãn dài ra, tuy nhiên chưa có hoạt động chế tiết. Chính vì sự phát triển như vậy, nên giai đoạn này được gọi là pha tăng sinh nội mạc tử cung.
 
@@ -12356,9 +12356,9 @@ Sau khi trứng rụng, dưới tác động của hormon progesterone từ hoà
 
 Những chu kỳ kinh không rụng trứng (anovulatory cycle) thường xảy ra trong vòng $12 - 18$ tháng lúc người phụ nữ lần đầu có kinh hoặc trong giai đoạn tiền mãn kinh. Không có hiện tượng rụng trứng nghĩa là không có pha hoàng thể và cũng không có tác dụng của progesterone trên nội mạc tử cung. Do đó, một chu kỳ kinh chỉ bao gồm duy nhất thời gian của pha nang trứng, trong đó nội mạc tử cung sẽ phát triển liên tục dưới sự kích thích của hormon estradiol, đến lúc trở nên quá dày thì bong ra. Trong những tình huống này, độ dài của chu kỳ kinh rất thay đổi, nhiều trường hợp trở nên quá dài ($> 35$ ngày), hoặc quá ngắn ($< 21$ ngày).
 
-## 2. CHỨC NĂNG NỘI TIẾT CỦA BUỒNG TRỨNG
-### 2.1. Estrogen là hormon chính của đường sinh dục nữ
-#### 2.1.1. Sinh tổng hợp và sự chuyển hóa hormon estrogen
+## CHỨC NĂNG NỘI TIẾT CỦA BUỒNG TRỨNG
+### Estrogen là hormon chính của đường sinh dục nữ
+#### Sinh tổng hợp và sự chuyển hóa hormon estrogen
 
 Có ba dạng estrogen tự nhiên khác nhau trong cơ thể của người nữ lần lượt là: estrone (E1), estradiol (E2 hay $17\beta\text{-estradiol}$) và estriol (E3). Estradiol là dạng estrogen được bài tiết nhiều nhất và có tác dụng mạnh nhất, chủ yếu do các nang trứng và hoàng thể tạo ra, hiện diện ưu thế trong độ tuổi sinh sản ở người nữ. Trong khi đó, estrone là dạng estrogen yếu hơn, chủ yếu do gan và mô mỡ tạo ra, hiện diện ưu thế sau tuổi mãn kinh. Estriol là dạng estrogen có tác dụng yếu nhất, chủ yếu do nhau thai tạo ra bằng phản ứng $\alpha\text{-hydroxyl}$ hóa estrone tại vị trí carbon số $16$ trong vòng cholesterol, hiện diện ưu thế trong thai kỳ.
 
@@ -12376,9 +12376,9 @@ Như vậy, hai nhóm tế bào vỏ và hạt tại nang trứng có mối quan
 
 Mức độ tổng hợp estrogen thay đổi theo từng giai đoạn trong cuộc đời, cao nhất vào độ tuổi sinh sản và giảm dần từ thời kỳ tiền mãn kinh trở đi. Trong chu kỳ kinh nguyệt bình thường, estradiol có hai đỉnh tiết: một ở thời điểm trước rụng trứng (lúc kích thước nang trứng đạt mức cực đại), và một ở giữa pha hoàng thể (lúc hoàng thể hoạt động mạnh nhất). Nồng độ huyết tương của estradiol trong pha nang trứng vào khoảng $19 - 140\text{ pg/mL}$, ngay trước rụng trứng là $110 - 410\text{ pg/mL}$ và trong pha hoàng thể là $19 - 160\text{ pg/mL}$. Ở phụ nữ sau mãn kinh, nồng độ estradiol vào khoảng dưới $35\text{ pg/mL}$. Trong thời kỳ tiền mãn kinh, nồng độ estradiol giảm từ $85 - 90\%$ và nồng độ estrone giảm từ $65 - 75\%$ so với trước đó.
 
-## 2.1.2. Các thụ thể của hormon estrogen
+## Các thụ thể của hormon estrogen
 
-### 2.1.2.1. Thụ thể nhân $nER$ (nuclear estrogen receptor)
+### Thụ thể nhân $nER$ (nuclear estrogen receptor)
 
 Lộ trình tín hiệu của estrogen tại tế bào đích được thực hiện chủ yếu thông qua các thụ thể ER ($estrogen\ receptors$) nằm bên trong hoặc trên màng tế bào. Các thụ thể ER cổ điển là nhóm thụ thể nội bào nằm bên trong bào tương, bao gồm $\text{ER}\alpha$ và $\text{ER}\beta$, có vai trò điều phối hoạt động phiên mã của một số gen tại tế bào đích.
 
@@ -12462,9 +12462,9 @@ Estrogen là hormon chính của đường sinh dục ở nữ. Cơ quan đích 
 
 Khoảng 35% carcinoma vú (ung thư vú) ở người phụ nữ trong độ tuổi sinh sản là phụ thuộc vào hormon estrogen. Do đó, ở các trường hợp này, nếu làm giảm được estrogen trong máu thì dù bệnh không khỏi nhưng các triệu chứng cũng sẽ giảm nhiều.
 
-## 2.2. Progesterone là hormon chính của thai kỳ
+## Progesterone là hormon chính của thai kỳ
 
-### 2.2.1. Sinh tổng hợp và sự chuyển hóa hormon progesterone
+### Sinh tổng hợp và sự chuyển hóa hormon progesterone
 
 [Hình: cholesterol $\rightarrow$ 20,22-dihydroxycholesterol $\rightarrow$ pregnenolone $\rightarrow$ progesterone]
 
@@ -12480,8 +12480,8 @@ Nồng độ progesterone trong huyết tương luôn ở mức thấp đối v�
 
 **Hình 34.27.** Sơ đồ bài tiết hormon estradiol và progesterone trong một chu kỳ kinh nguyệt
 
-## 2.2.2. Các thụ thể của hormon progesterone
-### 2.2.2.1. Thụ thể nhân hPR (human progesterone receptor)
+## Các thụ thể của hormon progesterone
+### Thụ thể nhân hPR (human progesterone receptor)
 
 [Hình: Cấu trúc phân tử của hai nhóm thụ thể hPRA và hPRB. Chú thích: AF-1: activation function; AF-2: activation function 2; DBD: DNA binding domain; LBD: ligand binding domain; AF-3: activation function 3]
 
@@ -12511,7 +12511,7 @@ Các thụ thể nhân PR cũng có thể tạo ra các tác động ngoài gen 
 
 Ngoài ra, các phân tử progesterone nội sinh còn có thể tác động lên các thụ thể màng mPR (membrane progesterone receptor), một nhóm các thụ thể liên kết với protein G. Không giống như các thụ thể nhân, đây là các thụ thể nằm trên bề mặt tế bào, có thể tạo nên nhiều đáp ứng nội bào nhanh chóng thông qua các chất truyền tin thứ hai (secondary messenger). Các tác động ngoài gen như trên chịu trách nhiệm cho một số chức năng sinh lý trên đường sinh dục, hoạt động của hệ miễn dịch, bảo vệ thần kinh, cũng như làm trung gian cho cơ chế điều hòa ngược của progesterone lên trục hạ đồi – tuyến yên.
 
-## 2.2.4. Chức năng của hormon progesterone ở người nữ
+## Chức năng của hormon progesterone ở người nữ
 
 Progesterone là **hormon chính của thai kỳ**. Cơ quan đích của progesterone là tử cung, tuyến vú và mô não (chủ yếu tại vùng hạ đồi – tuyến yên). Thông qua các lộ trình tín hiệu như trên, hormon progesterone sẽ tạo nên các chức năng chính sau đây:
 
@@ -12524,11 +12524,11 @@ Progesterone là **hormon chính của thai kỳ**. Cơ quan đích của proges
 
 **Hình 34.29.** Cơ chế tác động trên gen và cơ chế tác động ngoài gen của progesterone tại mô đích. Chú thích: P4: progesterone; PGR: progesterone receptor; CoR: coregulator; TF: transcription factor; MAPK: mitogen activated protein kinase; HSP90: heat shock protein 90.
 
-# 3. HỆ TRỤC HẠ ĐỒI – TUYẾN YÊN ĐIỀU HÒA HOẠT ĐỘNG BUỒNG TRỨNG
+# HỆ TRỤC HẠ ĐỒI – TUYẾN YÊN ĐIỀU HÒA HOẠT ĐỘNG BUỒNG TRỨNG
 
 Trong điều kiện bình thường, mỗi chu kỳ kinh nguyệt kéo dài trung bình khoảng 28 ngày. Những thay đổi xảy ra trong chu kỳ là do sự tương tác giữa các hormon với các cơ quan sinh dục nữ. Hiểu theo cách khái quát nhất thì hệ sinh sản ở nữ bao gồm vùng hạ đồi (ở não), tuyến yên, buồng trứng và đường sinh dục trên (gồm vòi trứng, tử cung, cổ tử cung và âm đạo).
 
-## 3.1. Vùng hạ đồi có hai kiểu bài tiết hormon GnRH
+## Vùng hạ đồi có hai kiểu bài tiết hormon GnRH
 
 Vùng hạ đồi có vai trò tổng hợp và bài tiết GnRH (gonadotropin-releasing hormone), còn có tên khác là LHRH (luteinizing hormone-releasing hormone), chịu trách nhiệm kiểm soát sự giải phóng cặp hormon hướng sinh dục FSH và LH từ tuyến yên trước. Có hai kiểu bài tiết hormon GnRH được ghi nhận: (1) kiểu từng nhịp ngắt quãng (episodic profile), xảy ra thường xuyên trong ngày và (2) kiểu đỉnh tiết (surge profile), xảy ra ngay trước khi rụng trứng. Tương ứng với hai kiểu bài tiết như trên là hai trung tâm khác nhau của vùng hạ đồi: trung tâm hoạt động chu kỳ (cycle center) hay trung tâm nền (tonic center), và trung tâm tiền phóng noãn (preovulatory center) hay trung tâm đỉnh (surge center).
 
@@ -12549,15 +12549,15 @@ Như vậy, trong một chu kỳ kinh nguyệt bình thường, trung tâm "toni
 
 Hình 34.32. Sự phát triển của vùng hạ đổi trong bào thai ở bé gái (trái) và bé trai (phải). Chú thích: T: testosterone; E2: estradiol; αFP: alpha fetoprotein
 
-## 3.2. Tuyến yên trước bài tiết hai hormon FSH và LH
+## Tuyến yên trước bài tiết hai hormon FSH và LH
 
 Cặp hormon FSH và LH từ tuyến yên trước có vai trò kiểm soát các hoạt động của buồng trứng theo chu kỳ kinh nguyệt hằng tháng, đồng thời kích thích sự tổng hợp các hormon sinh dục nữ là estrogen và progesterone. Đến lượt mình, các hormon buồng trứng lại thực hiện hai chức năng chủ yếu là: (1) tác động lên các cơ quan đích trên đường sinh dục nữ, dẫn đến những biến đổi tương ứng xảy ra trong chu kỳ kinh nguyệt và (2) phản hồi ngược lên vùng hạ đổi – tuyến yên, góp phần điều hòa hoạt động của trục nội tiết – sinh sản trong cơ thể.
 
-### 3.2.1. FSH là hormon kích thích sự chọn lọc và phát triển nang trứng
+### FSH là hormon kích thích sự chọn lọc và phát triển nang trứng
 
 Tế bào hạt và tế bào vỏ tại các nang có hốc, được chiêu mộ vào đầu mỗi chu kỳ kinh nguyệt, sẽ phát triển các thụ thể tương ứng dành cho FSH và LH. Từ thời điểm này, sự phối hợp giữa FSH và LH là trở nên cần thiết cho hoạt động của buồng trứng, tuy nhiên, FSH chiếm vai trò ưu thế hơn trong sự chọn lọc và phát triển các nang trứng. Dưới tác động của LH, các tế bào vỏ sẽ tăng sinh và tạo ra tiền chất androstenedione cung cấp cho các tế bào hạt. Dưới tác động của FSH, các tế bào hạt cũng tăng sinh và tiến hành chuyển đổi androstenedione thành hormon estradiol. Để tồn tại, các nang được chiêu mộ sẽ cạnh tranh với nhau nguồn FSH từ tuyến yên. Cuối cùng, nang nào có nhiều thụ thể với FSH nhất sẽ phát triển thành nang tiền rụng trứng, trong khi các nang còn lại đều đi vào tiến trình thoái hóa. Chính vì điều này, FSH còn được xem là hormon giải cứu nang trứng.
 
-## 3.2.2. LH là hormon kích thích sự rụng trứng và duy trì hoàng thể
+## LH là hormon kích thích sự rụng trứng và duy trì hoàng thể
 
 Mức độ phóng thích hormon LH từ tuyến yên trước biến đổi theo từng giai đoạn trong cuộc đời người phụ nữ (Hình 34.33), và luôn có sự tương quan chặt chẽ với mô hình bài tiết GnRH tại vùng hạ đồi. Vào thời kỳ sơ sinh, LH được sản sinh với mức thấp và không có hiện tượng "phóng thích thành nhịp". Lúc này, tại buồng trứng, sự phát triển nang noãn không diễn ra và sự bài tiết estradiol cũng không đáng kể. Đến tuổi dậy thì, LH bắt đầu phóng thích thành từng nhịp ngắt quãng trong lúc ngủ, kèm theo sự gia tăng một cách không đồng bộ quá trình phát triển nang trứng và sự bài tiết estradiol. Sau đó, trong độ tuổi sinh sản, các nhịp phóng thích LH diễn ra liên tục trong suốt 24 giờ, đồng thời có sự biến thiên nồng độ LH đều đặn theo chu kỳ kinh hằng tháng, đạt đỉnh cao nhất vào thời điểm trước rụng trứng (giữa kỳ kinh). Sau tuổi mãn kinh, buồng trứng tiết ra rất ít estradiol và inhibin B, làm mất đi sự ức chế ngược lên trục hạ đồi – tuyến yên, do đó các nhịp phóng thích LH luôn được duy trì ở mức cao.
 
@@ -12567,7 +12567,7 @@ Trong mỗi chu kỳ kinh nguyệt, khi nang tiền rụng trứng xuất hiện
 
 **Hình 34.33.** Mức độ phóng thích hormon LH biến đổi theo từng giai đoạn trong cuộc đời người phụ nữ. Lưu ý sự phóng thích LH thành nhịp bắt đầu xảy ra ở tuổi dậy thì
 
-## 3.3. Sự điều hòa ngược của buồng trứng lên tuyến yên trước và vùng hạ đồi
+## Sự điều hòa ngược của buồng trứng lên tuyến yên trước và vùng hạ đồi
 
 Tương tự như tinh hoàn, các hormon steroid của buồng trứng cũng có vai trò điều hòa ngược lên sự bài tiết GnRH từ vùng hạ đồi, cũng như FSH và LH từ tuyến yên. Tuy nhiên, hoạt động này không đồng nhất như ở nam giới, mà có sự khác nhau tùy theo từng thời điểm trong chu kỳ kinh nguyệt.
 
@@ -12691,7 +12691,7 @@ ThS.BS. Bùi Diễm Khuê, PGS.TS.BS. Mai Phương Thảo
 5. Định nghĩa ngưỡng, thời gian hữu dụng và thời trị của tế bào thần kinh.
 6. Trình bày điện thế trương điện.
 
-### 1. CÁC TẾ BÀO CỦA HỆ THẦN KINH
+### CÁC TẾ BÀO CỦA HỆ THẦN KINH
 
 Hệ thần kinh là một tổ chức phức tạp gồm hơn một ngàn tỉ (trillion) tế bào thần kinh. Hệ thần kinh gồm hai loại tế bào: tế bào thần kinh (neuron) và tế bào gian thần kinh (glial cell). Neuron có chức năng truyền thông tin rất nhanh từ tế bào này sang tế bào khác, chịu trách nhiệm phối hợp giữa tiếp nhận cảm giác và vận động. Các tế bào gian thần kinh hỗ trợ, duy trì môi trường quanh neuron và giúp truyền tín hiệu nhanh.
 
@@ -12751,7 +12751,7 @@ Tế bào Purkinje của tiểu não
 
 **Hình 35.2.** Phân loại neuron theo cấu trúc
 
-## 1.1.2. Cấu trúc chuyên biệt của neuron
+## Cấu trúc chuyên biệt của neuron
 
 - **Nhân**: chứa tín hiệu di truyền cần cho sự tổng hợp các protein đặc biệt. Vì có hoạt động sao chép cao, nên chromatin của nhân ở dưới dạng phân tán trong khi ở tế bào gian thần kinh thì chromatin tụ lại quanh mặt trong màng nhân. Nhân có chứa một hay hai hạt nhân, thường gắn với các thể đậm (dense bodies). Một trong những thể đậm đi cùng với hạt nhân, ở phụ nữ là thể Barr – là chromatin cô đặc của nhiễm sắc thể X bất hoạt.
 - **Ribosome**: tổng hợp protein. Phần lớn protein do ribosome tự do tổng hợp thì ở trong tế bào, trong khi protein do ribosome gắn trên lưới nội bào tương có hạt (RER) tổng hợp thì được xuất ra ngoài. Sợi trục không chứa RER và không tổng hợp được protein. Đuôi gai có chứa ribosome và RNA, nên có thể có vai trò quan trọng trong điều hòa chức năng đuôi gai.
@@ -12763,7 +12763,7 @@ và các vi ống. Các vi sợi (microfilament) gồm actin là protein co th�
 
 - **Ti thể**: có nhiều ở đầu tận cùng, tạo ATP. Trong sợi trục, ty thể vừa cung cấp năng lượng, vừa cung cấp cơ chất (substrate) cho sự tổng hợp các chất truyền thần kinh. Ngoài ra, những men liên quan đến sự thoái hóa các chất truyền thần kinh cũng có nhiều trong lớp ngoài của ty thể.
 
-## 1.1.3. Cơ chế chuyên chở trong đuôi gai và sợi trục
+## Cơ chế chuyên chở trong đuôi gai và sợi trục
 
 Neuron là tế bào tiết chế, nhưng khác với các loại tế bào tiết chế khác ở chỗ vùng chế tiết thường nằm ở đầu tận cùng của sợi trục, nằm xa thân tế bào Các chất có thể được chuyên chở dọc theo sợi thần kinh, theo hướng từ thân tế bào đến đầu tận cùng do kinesin, là một protein liên quan với vi ống, chuyên chở các tiểu quan (organelles) và túi nhỏ qua hiện tượng thủy phân ATP.
 
@@ -12787,23 +12787,23 @@ Neuron là tế bào tiết chế, nhưng khác với các loại tế bào ti�
 
 Các chất cũng có thể được chuyên chở theo chiều từ đầu tận cùng về thân tế bào, qua trung gian của protein dynein. Trong cách chuyên chở theo hướng về thân tế bào, vật chất được mang đến thân tế bào và qua cơ chế này, thân tế bào lấy những mẫu từ môi trường bên ngoài quanh các nút tận cùng. Ở một vài neuron, sự duy trì mối liên lạc ở synapse tùy thuộc sự chuyên chở xuyên neuron của các chất dinh dưỡng, như yếu tố gây tăng trưởng thần kinh (NGF: nerve growth factor) qua synapse. Sau khi được chở đến thân tế bào, NGF hoạt hóa cơ chế tổng hợp protein.
 
-### 1.1.4. Các kênh ion tại màng tế bào thần kinh
+### Các kênh ion tại màng tế bào thần kinh
 Xung điện gây ra sự truyền thần kinh gọi là điện thế động, độc lập với đặc tính của màng sợi trục. Tại màng có 3 loại kênh ion: (1) Kênh ion thụ động: được tìm thấy ở khắp nơi trên tế bào (kênh $\text{Na}^+$, $\text{K}^+$, $\text{Ca}^{++}$, $\text{Cl}^-$); (2) Kênh ion bị kích hoạt hóa học: có trên thân tế bào và đuôi gai, những kênh này đóng bởi các “cửa” ngăn dòng ion qua màng, các chất hóa học gắn vào các vị trí trên kênh protein này và mở cửa; (3) Kênh ion bị kích hoạt bởi điện thế: có trên màng sợi trục và thân tế bào, có trách nhiệm phát sinh và làm lan truyền điện thế động.
 
-### 1.2. Các tế bào gian thần kinh
+### Các tế bào gian thần kinh
 Tế bào gian thần kinh còn gọi là tế bào thần kinh đệm, được xem như mô liên kết của hệ thần kinh trung ương. Khác với neuron, tế bào gian thần kinh vẫn tiếp tục quá trình phân bào ở giai đoạn trưởng thành và có khả năng sinh sản thêm. Có bốn loại tế bào gian thần kinh ở hệ thần kinh trung ương: tế bào ống nội tủy (ependymal cell), tế bào hình sao (astrocyte), vi tế bào đệm (microglia), tế bào ít nhánh (oligodendrocyte) và hai loại tế bào ở hệ thần kinh ngoại biên: tế bào Schwann và tế bào vệ tinh (satellite cell).
 
 Chức năng của các tế bào gian thần kinh: (1) tế bào ống nội tủy: sản xuất, lưu thông dịch não tủy; (2) tế bào hình sao: được tìm thấy ở chất xám và chất trắng, hiện diện giữa các mao mạch và não (hoặc tủy gai), tạo ra hàng rào máu – não; (3) vi tế bào đệm: là các tế bào của hệ thống miễn dịch, có vai trò thực bào, loại bỏ các mảnh vỡ tế bào do chấn thương, nhiễm trùng và bệnh lý; (4) tế bào ít nhánh: tạo thành bao myelin của sợi trục, các sợi trục được myelin hóa có màu trắng và các vùng chứa nhiều sợi trục loại này cũng có khuynh hướng màu trắng (“chất trắng”), các vùng chứa thân tế bào và/hoặc neuron không được myelin hóa thì có màu xám (“chất xám”); (5) tế bào Schwann: bao quanh sợi trục và bảo vệ sợi trục khỏi dịch gian bào xung quanh, chức năng tương tự tế bào ít nhánh (tạo bao myelin), tất cả các sợi trục đều được tế bào Schwann bảo vệ nhưng chỉ có một số sợi trục được myelin hóa và (6) tế bào vệ tinh: bao quanh các hạch (tập hợp các thân neuron) nằm ngoài hệ thần kinh trung ương.
 
-## 2. ĐẶC TÍNH SINH LÝ CỦA TẾ BÀO THẦN KINH
+## ĐẶC TÍNH SINH LÝ CỦA TẾ BÀO THẦN KINH
 
-### 2.1. Điện thế màng
+### Điện thế màng
 Điện thế màng có được do:
 - Sự khác biệt về số ion dương và âm ở hai bên màng, tạo ra độ sai biệt điện thế. Trong nhiều tế bào thần kinh, độ sai biệt điện thế $\text{E}_m$ vào khoảng $-0,070\text{ V}$ hay $-70\text{ mV}$. Sự sai biệt điện thế này làm các ion di chuyển qua màng qua các kênh ion.
 - Sự phân phối ion trong và ngoài tế bào thần kinh giống với hầu hết tế bào trong cơ thể: $\text{K}^+$ trong tế bào nhiều hơn ngoài tế bào, $\text{Na}^+$ trong tế bào thấp hơn ngoài tế bào. $\text{K}^+$ có khuynh hướng đi ra ngoài tế bào, $\text{Na}^+$ đi vào tế bào, theo độ sai biệt nồng độ, sự khuếch tán này vẫn tiếp tục cho đến khi cân bằng nồng độ. Bơm $\text{Na/K-ATPase}$ tại màng tác dụng bơm $\text{Na}^+$ ra khoảng ngoại bào và $\text{K}^+$ vào trong tế bào. Do đó, bơm $\text{Na/K}$ vẫn duy trì độ sai biệt nồng độ $\text{Na}^+$ và $\text{K}^+$ ở hai bên màng, mặc dù sự khuếch tán theo độ sai biệt nồng độ vẫn xảy ra.
 - Màng tế bào thần kinh khi nghỉ ngơi có tính thấm nhiều hơn với $\text{K}^+$.
 
-### 2.2. Điện thế động
+### Điện thế động
 Khi bị kích thích, xung điện được truyền đi trong tế bào thần kinh. Sau khi bị kích thích, có một thời gian ngắn điện thế không thay đổi, đó là thời gian tiềm tàng, tương ứng với thời gian xung đi dọc sợi trục từ điểm bị kích thích đến điện cực ghi. Thời gian tiềm tàng tỉ lệ với khoảng cách giữa hai điện cực và vận tốc dẫn truyền xung trong sợi trục. Nếu biết thời gian tiềm tàng, khoảng cách giữa hai điện cực, có thể tính được vận tốc dẫn truyền xung trong sợi trục. Điện thế màng sau khi bị kích thích, trở nên dương hơn (bị khử cực), đạt đến ngưỡng có trị số vào khoảng $-55\text{ mV}$, điện thế màng thay đổi rất nhanh đến trị số dương tối đa vào khoảng $+25\text{ mV}$ và sau đó bắt đầu *tái cực*. Khi tái cực độ 70% nhịp tái cực giảm dần và trị số điện thế trở về trị số ban đầu rất chậm: giai đoạn *khử cực chậm* hay *điện thế âm chậm*. Khi trở về trị số lúc đầu, điện thế màng còn âm hơn lúc đầu: đó là giai đoạn *tăng cực chậm* hay *điện thế dương chậm*.
 
 **Cơ chế (Hình 35.4):** sự thay đổi điện thế khi có kích thích là do sự đóng và mở các kênh ion phụ thuộc điện thế điều hòa dòng $\text{Na}^+$ đi vào tế bào và dòng $\text{K}^+$ đi ra ngoài. Khi trị số điện thế màng đạt đến ngưỡng, điện thế này cho phép mở cửa các kênh ion. Kênh $\text{Na}^+$ có ba trạng thái: **(1) trạng thái nghỉ:** cửa đóng; **(2) trạng thái bị kích hoạt:** khi điện thế màng đến ngưỡng ($-45\text{ mV}$) của kích hoạt mở, $\text{Na}^+$ vào tế bào tới khi kênh bị đóng bởi cửa bất hoạt và **(3) trạng thái bị bất hoạt:** cửa bất hoạt đóng, cửa này lệ thuộc thời gian và độc lập với cửa kích hoạt. Khi cửa kích hoạt mở, $\text{Na}^+$ vào tế bào và gây khử cực nhanh. Ngoài ra, khi điện thế đạt đến ngưỡng, kênh $\text{K}^+$ phụ thuộc điện thế cũng mở, $\text{K}^+$ ra ngoài tế bào. Kênh $\text{K}^+$ không có cửa bất hoạt. Kênh này đóng không bị lệ thuộc thời gian mà chỉ lệ thuộc điện thế. Khi màng bị khử cực, kênh $\text{K}^+$ đóng, khi màng tái cực, kênh $\text{K}^+$ mở. Sự mở các kênh $\text{Na}^+$ càng nhiều, khử cực càng nhanh. Ở điện thế động, màng có tính thấm nhiều với $\text{Na}^+$ hơn $\text{K}^+$, do đó $\text{E}_\text{m}$ gần bằng điện thế quân bình của $\text{Na}^+$ hơn $\text{K}^+$. Sau đó, kênh $\text{Na}^+$ bất hoạt và đóng, $\text{Na}^+$ không vào tế bào nữa và gây tái cực. Lúc này, tính thấm của màng đối với $\text{K}^+$ cao hơn đối với $\text{Na}^+$. Sau cùng, sự mở kênh $\text{K}^+$ gây ra dòng $\text{K}^+$ ra ngoài quá lâu, làm điện thế màng vẫn giữ tăng phân cực trước khi trở về bình thường.
@@ -12812,7 +12812,7 @@ Khi bị kích thích, xung điện được truyền đi trong tế bào thần
 
 **Hình 35.4.** Hoạt động của kênh ion phụ thuộc điện thế trong thời gian xảy ra điện thế động
 
-## 2.3. Định luật tất cả hay không có gì (all or none) – Điện thế trương điện
+## Định luật tất cả hay không có gì (all or none) – Điện thế trương điện
 
 Nếu kích thích tế bào thần kinh với cường độ dưới ngưỡng: không gây điện thế động. Kích thích với cường độ ngưỡng, gây điện thế động với biên độ tối đa, nếu ta kích thích với cường độ trên ngưỡng, thì biên độ của điện thế động cũng không tăng hơn nữa. Do đó, điện thế động là một hiện tượng tất cả hay không có gì. Kích thích với cường độ dưới ngưỡng không gây điện thế động nhưng vẫn có một sự thay đổi điện thế tại chỗ bị kích thích, gọi là điện thế trương điện (ĐTTĐ). Nếu điện cực là cathod sẽ gây một khử cực tại chỗ, gọi là điện thế trương điện âm, nếu điện cực là anode sẽ gây một sự tăng phân cực màng tại chỗ, gọi là điện thế trương điện dương (**Hình 35.5**). Điện thế trương điện là những sự thay đổi thụ động trong phân cực màng gây ra do thêm vào hay trừ đi điện bởi điện cực.
 
@@ -12822,7 +12822,7 @@ Nếu kích thích tế bào thần kinh với cường độ dưới ngưỡng:
 
 **Hình 35.5.** Điện thế trương điện và đáp ứng tại chỗ. Những thay đổi về điện thế màng của một neuron khi kích thích với cường độ gấp $0,2$; $0,4$; $0,6$; $0,8$ và $1,0$ cường độ ngưỡng. Những đáp ứng phía dưới đường ngang được ghi lại gần anod, những đáp ứng phía trên đường ngang được ghi lại gần cathod. Kích thích có cường độ ngưỡng được lặp lại hai lần. Một lần nó gây ra điện thế động lan truyền và một lần nó không gây ra
 
-## 2.4. Thời trị – Ngưỡng
+## Thời trị – Ngưỡng
 
 Đáp ứng của tế bào thần kinh tùy thuộc vào thời gian và cường độ kích thích. Trên đường cong biểu diễn tương quan giữa cường độ và thời gian kích thích, nếu thời gian kích thích quá ngắn, dù cường độ kích thích bao nhiêu, tế bào thần kinh không đáp ứng. Nếu cường độ kích thích quá yếu, dù thời gian kích thích bao nhiêu cũng không đáp ứng. *Ngưỡng* là cường độ tối thiểu của kích thích đủ gây đáp ứng. *Thời gian hữu dụng* là thời gian cần để kích thích này tạo ra một đáp ứng. *Thời trị* là thời gian để một kích thích có cường độ gấp đôi cường độ ngưỡng để gây đáp ứng. Ngưỡng và thời trị là những đặc tính của tế bào thần kinh. Điện thế trương điện dương làm tăng ngưỡng. Điện thế trương điện âm làm giảm ngưỡng.
 
@@ -12846,11 +12846,11 @@ Khi có điện thế động, nơi bị kích thích mặt ngoài màng mang đ
 
 Ở những tế bào thần kinh với sợi trục có myelin, myelin là chất cách điện, do đó hiện tượng điện học trên vẫn xảy ra nhưng nhảy vọt từ eo Ranvier này để đến eo kế tiếp. Do tính nhảy vọt này, các sợi trục có myelin dẫn truyền xung 50 lần nhanh hơn các sợi trục không có myelin. Khoảng cách giữa các eo Ranvier càng lớn, vận tốc lan truyền của điện thế động càng nhanh. Một sợi trục có thể dẫn truyền xung theo hai hướng, nếu một điểm giữa sợi trục bị kích thích, có khử cực trương điện ở hai bên vùng bị kích thích, xung lan theo hai chiều. Trong cơ thể sống, các xung thần kinh chỉ truyền một chiều từ nút tận cùng của tế bào này sang tế bào kia. Chiều ngược sợi trục khi xung đến chính thân tế bào của nó sẽ bị ngừng lại. Vận tốc dẫn truyền xung thay đổi tùy loại thần kinh. Sợi có đường kính lớn dẫn truyền nhanh hơn sợi nhỏ. Ví dụ: sợi thần kinh từ các thoi cơ dẫn truyền với vận tốc $80 - 120$ m/giây.
 
-## 3. NGUỒN GỐC NĂNG LƯỢNG VÀ CHUYỂN HÓA CỦA DÂY THẦN KINH
+## NGUỒN GỐC NĂNG LƯỢNG VÀ CHUYỂN HÓA CỦA DÂY THẦN KINH
 
 Phần lớn nhu cầu năng lượng của dây thần kinh dùng để giữ cho sự phân cực màng. Năng lượng cung cấp cho bơm $\text{Na}^+ - \text{K}^+$ là từ sự thủy phân ATP. Khi hoạt động tế bào thần kinh tăng, nhịp chuyển hóa cũng tăng, có thể tăng 100 lần hơn cơ vân. Một phần năng lượng sẽ thải ra ngoài dưới dạng nhiệt: (1) nhiệt nghỉ: khi không hoạt động, do các phản ứng chuyển hóa; (2) nhiệt ban đầu và (3) nhiệt hồi phục: sau giai đoạn hoạt động ở dây thần kinh, nhiệt hồi phục sau một xung đơn lớn hơn 30 lần so với nhiệt ban đầu.
 
-## 4. DÂY THẦN KINH PHA
+## DÂY THẦN KINH PHA
 
 Dây thần kinh ngoại biên của động vật hữu nhũ được cấu tạo bởi nhiều sợi trục gắn chung trong một bao sợi. Điện thế động ghi được từ những sợi thần kinh này gồm tổng đại số các điện thế động của nhiều sợi trục.
 
@@ -12956,11 +12956,11 @@ Synapse điện học mặc dù được tìm thấy ở nhiều vùng trong h�
 
 1.2.3. Tế bào sau synapse: nhận tín hiệu. Có nhiều cách tiếp hợp giữa neuron trước synapse và neuron sau synapse: (1) tiếp hợp hội tụ: nhiều neuron trước synapse hội tụ trên một neuron sau synapse và (2) tiếp hợp phân kỳ: một neuron trước synapse tiếp hợp với nhiều neuron sau synapse. Ở não người, có khoảng $10^{14}$ synapse. Một neuron có thể phân kỳ trên 1.000 neuron khác, hay có thể nhận 1.000 xung từ các neuron khác hội tụ trên nó. Các synapse chỉ cho xung truyền một chiều từ neuron trước synapse đến neuron sau synapse, vì các chất truyền thần kinh có nhiều ở nút tận cùng của neuron trước synapse và rất ít ở màng sau synapse, do đó một xung dẫn ngược sẽ bị tắt tại synapse trước nhất mà nó gặp.
 
-## 2. CƠ CHẾ DẪN TRUYỀN THẦN KINH QUA SYNAPSE HÓA HỌC
+## CƠ CHẾ DẪN TRUYỀN THẦN KINH QUA SYNAPSE HÓA HỌC
 
 Synapse hóa học có đặc điểm quan trọng là dẫn truyền theo một chiều, từ neuron tiết ra chất dẫn truyền thần kinh (neuron trước synapse) đến neuron tiếp nhận (neuron sau synapse), khác với dẫn truyền qua synapse điện học. Cơ chế này cho phép tín hiệu đi đến “trúng đích”, nhờ vậy mà hệ thần kinh có thể thực hiện các chức năng như cảm giác, điều khiển vận động, trí nhớ và nhiều chức năng khác.
 
-### 2.1. Cơ chế trước synapse
+### Cơ chế trước synapse
 
 Quá trình truyền thần kinh qua synapse hóa học gồm bốn giai đoạn: (1) tổng hợp chất truyền thần kinh; (2) dự trữ và phóng thích chất truyền thần kinh; (3) phản ứng giữa chất truyền thần kinh và thụ thể sau màng và (4) chấm dứt truyền qua synapse. Cơ chế sinh hóa trong quá trình tổng hợp khác nhau tùy loại chất truyền thần kinh. Nhìn chung, mỗi loại chất truyền thần kinh được đóng gói và dự trữ trong các túi và được phóng thích vào khe synapse khi có tín hiệu, do điện thế động lan truyền đến đầu tận cùng. Sự thay đổi điện thế màng kích hoạt kênh $\text{Ca}^{2+}$ phụ thuộc điện thế làm mở kênh $\text{Ca}^{2+}$ và $\text{Ca}^{2+}$ vào đầu tận cùng. Bằng một cơ chế rõ, ion $\text{Ca}^{2+}$ làm các túi chứa chất truyền thần kinh hòa màng trước synapse và phóng thích chất truyền thần kinh qua khe synapse bằng hiện tượng xuất bào. Mỗi túi phóng thích một số phân tử chất truyền thần kinh cố định. Ví dụ như túi chứa acetylcholine chứa khoảng 10.000 phân tử trong túi. Số túi hòa với màng trước synapse tùy thuộc vào nồng độ ion $\text{Ca}^{2+}$ trong đầu tận cùng, nồng độ $\text{Ca}^{2+}$ càng cao, càng nhiều túi phóng thích chất truyền hóa học vào khe synapse.
 
@@ -12968,7 +12968,7 @@ Quá trình truyền thần kinh qua synapse hóa học gồm bốn giai đoạn
 
 **Hình 36.1. Các loại synapse**
 
-### 2.2. Cơ chế sau synapse
+### Cơ chế sau synapse
 
 Sau khi được phóng thích vào khe synapse, chất truyền thần kinh sẽ gắn vào thụ thể ở màng sau synapse, làm mở kênh ion, cho phép các ion chuyên biệt qua màng. Thụ thể có thể trực tiếp kích hoạt kênh ion, hoặc gián tiếp kích hoạt các kênh ion bằng hệ thống truyền tin thứ hai như $\text{AMP}$ vòng, $\text{GMP}$ vòng hoặc $\text{IP}_3$ (inositol triphosphate). Sự di chuyển ion ra và vào màng tế bào sau synapse có thể ảnh hưởng trên điện thế màng neuron sau synapse. Sự kích hoạt kênh ion
 
@@ -13023,13 +13023,13 @@ Kênh của thụ thể nicotin mở cho tới khi Ach không gắn vào thụ t
 
 cả hai tác dụng qua protein G. Kích hoạt thụ thể $M_1$ làm giảm độ dẫn $K^+$ qua men phospholipase C, trong khi kích hoạt thụ thể $M_2$ làm tăng độ dẫn $K^+$ do ức chế men adenyl cyclase. Do đó, Ach gắn với thụ thể $M_1$ thì khử cực màng, trong khi gắn với $M_2$ thì làm tăng phân cực màng.
 
-## 3.1.2. Dopamin
+## Dopamin
 
 Được tổng hợp từ tyrosine, được biến đổi thành DOPA bởi men tysosine hydroxylase (TH), DOPA sau đó biến thành Dopamin dưới tác dụng của men DOPA decarboxylase.
 
 Có hai loại thụ thể dopamin: (1) Thụ thể $D_1$: gắn với protein $G_s$, làm kích hoạt men adenylate cyclase (Ac), gây khử cực màng; (2) Thụ thể $D_2$: gắn với protein $G_i$, làm giảm hoạt động của men Adenylate cyclase. Kích hoạt $D_2$ làm tăng phân cực màng sau synapse do tăng độ dẫn $K^+$. Sau khi không gắn với thụ thể, dopamin được lấy lại ở đầu tận cùng trước synapse và được đóng gói (80%), 20% còn lại bị hủy trong khe synapse bởi men Catechol-O-methyl transferase (COMT). Sự truyền xung gây ra bởi dopamin có thể bị ảnh hưởng bởi một số thuốc như: cocain ức chế việc lấy lại dopamin ở đầu tận cùng, amphetamine: làm tăng phóng thích dopamin ở khe synapse. Cả hai loại thuốc này làm tăng nồng độ dopamin trong khe synapse và làm kích hoạt thụ thể dopamin.
 
-## 3.1.3. Norepinephrine
+## Norepinephrine
 
 [Hình: Cấu trúc hóa học của Norepinephrine]
 
@@ -13041,19 +13041,19 @@ Là chất truyền thần kinh có trong hệ thần kinh trung ương, nơi ti
 
 Ngoài việc kích hoạt kênh ion, khi NE gắn vào $\beta_2$ sẽ kích hoạt đường chuyển hóa biến đổi ATP thành AMP vòng, $\alpha_2$ và $\beta_2$ được gọi là các auto-receptor. Khi số lượng NE trong khe synapse tăng nhiều, $\alpha_2$ autoreceptor bị kích hoạt, ức chế sự phóng thích NE vào khe, đó là quá trình ức chế ngược (feedback inhibition). Kích hoạt thụ thể $\beta_2$ làm tăng phóng thích NE; quá trình kích thích ngược (feedback excitation). Sau khi không gắn với thụ thể, 80% NE được lấy lại vào đầu tận cùng. Phần còn lại bị hủy trong khe synapse bởi COMT.
 
-## 3.1.4. Serotonin (5-hydroxytryptamine, 5-HT)
+## Serotonin (5-hydroxytryptamine, 5-HT)
 
 Tìm thấy ở não, được tổng hợp chính từ nhân đường giữa ở cầu não và hành não. 5-HT được tổng hợp từ tryptophan dưới tác dụng của men tryptophan hydroxylase, biến đổi thành 5-hydroxytryptophan (5-HTP). Sau đó, dưới tác dụng của men 5-HTP decarboxylase, 5-HTP trở thành serotonin. Sau khi được phóng thích vào khe synapse, serotonin có thể tác dụng với nhiều loại thụ thể, các loại thụ thể tốt nhất là 5HT-1A, 5HT-1C, 5HT-2 và 5HT-3. Kích hoạt hoặc 5HT-1A hoặc 5HT-1C gây IPSPs. Kích hoạt hoặc 5HT-2 hoặc 5HT-3 gây EPSPs.
 
 *Cơ chế:* kích hoạt 5HT-1A: làm tăng độ dẫn $K^+$ qua trung gian AMP vòng. Kích hoạt 5HT-1C làm tăng độ dẫn $Cl^-$ qua trung gian của $IP_3$. Kích hoạt 5HT-2 làm giảm độ dẫn $K^+$ qua trung gian của $IP_3$. Kích hoạt 5HT-3 gây tăng dòng $Na^+$ vào cùng lúc với $K^+$ đi ra. Sau khi không gắn vào thụ thể, 80% serotonin trong khe synapse được tái hấp thu ở đầu tận cùng, phần còn lại bị hủy bởi men monoamin oxidase (MAO).
 
-### 3.1.5. Glutamate
+### Glutamate
 Được tổng hợp từ $\alpha$-Ketoglutarat bởi chu trình acid citric. Glutamate là chất truyền thần kinh kích thích mạnh nhất của hệ thần kinh. Có ba loại thụ thể gắn với glutamate: (1) Kainate, (2) Quisqualate và (3) N-methyl-D-aspartate (NMDA). Kích hoạt thụ thể kainate và quisqualate gây điện thế kích thích sau synapse, do mở kênh ion làm tăng độ dẫn $\text{Na}^+$ và $\text{K}^+$. Kích hoạt NMDA làm tăng độ dẫn $\text{Ca}^{2+}$. Thụ thể này bị ức chế bởi $\text{Mg}^{2+}$ khi màng ở trạng thái nghỉ và trở nên không bị ức chế khi màng bị khử cực. Sau khi không gắn với thụ thể, phần lớn glutamate được hấp thu vào tế bào gian thần kinh, ở đây chúng được biến đổi thành glutamine bởi men glutamine synthetase. Glutamine được mang đến đầu tận cùng, ở đây chúng được biến đổi thành glutamate tự do và được đóng gói. Do đó, tế bào gian thần kinh giữ vai trò chính trong điều hòa truyền thần kinh bởi glutamate.
 
-### 3.1.6. Gamma amino butyric acid (GABA)
+### Gamma amino butyric acid (GABA)
 GABA là chất truyền thần kinh ức chế rất mạnh, được tổng hợp từ glutamate bởi men glutamic acid decarboxylase (GAD). Có hai loại thụ thể với GABA: $\text{GABA}_\text{A}$ và $\text{GABA}_\text{B}$. Kích hoạt $\text{GABA}_\text{A}$ làm tăng dòng $\text{Cl}^-$ vào tế bào gây IPSPs. Dòng $\text{Cl}^-$ được hỗ trợ bởi thuốc benzodiazepin như librium được dùng chống kinh giật và gây ngủ. Kích hoạt $\text{GABA}_\text{B}$ gây IPSPs do tăng độ dẫn $\text{K}^+$ qua kích hoạt protein G. Sau khi không gắn với thụ thể, GABA được tế bào gian thần kinh hấp thu, GABA được biến đổi thành succinic semialdehyde bởi men GABA-T. Cùng lúc, men này biến đổi $\alpha$-Ketoglutarat thành glutamate. Glutamate được chuyển thành glutamine và glutamine được mang đến đầu tận cùng, ở đây glutamine trở thành glutamate, rồi thành GABA và được đóng gói.
 
-## 3.2. Các neuropeptid
+## Các neuropeptid
 Do thân tế bào sản xuất và chuyên chở dọc sợi trục đến đầu tận cùng. Các chất này chứa những chuỗi acid amin, được đóng gói trong các túi chở đến đầu tận cùng. Một khi được phóng thích vào khe synapse, chúng tự phân hủy và không được tái hấp thu như các chất có trọng lượng phân tử thấp. Các neuropeptid có hiệu lực gấp cả ngàn lần so với các chất dẫn truyền thần kinh trọng lượng phân tử thấp.
 
 Neuropeptid được chia làm nhiều loại theo cấu trúc và chức năng:
@@ -13147,20 +13147,20 @@ ThS.BS. Bùi Diễm Khuê
 
 Trong cơ thể có nhiều loại cơ. Có những cơ lớn gắn vào xương và chịu trách nhiệm giúp ta cử động, hô hấp và di chuyển, có những cơ khác tham gia trong nhiều hoạt động cơ thể mà ta ít để ý đến. Nói chung, các cơ có cấu trúc và chức năng tương đối giống nhau.
 
-## 1. CHỨC NĂNG VÀ CÁC LOẠI CƠ
+## CHỨC NĂNG VÀ CÁC LOẠI CƠ
 
 Phạm vi hoạt động của cơ rất lớn, giúp chúng ta thực hiện nhiều công việc khác nhau.
 
-### 1.1. Cơ là một cơ quan đáp ứng
+### Cơ là một cơ quan đáp ứng
 Chức năng của hệ thần kinh trung ương và ngoại biên mang tín hiệu đến cơ và cơ đáp ứng bằng cách co lại để tạo ra các động tác thích ứng. Sự phối hợp giữa thần kinh và cơ giúp chúng ta đi, nói, tiêu hóa thức ăn, tự vệ, truyền giống,... Ngoài một số cơ chịu sự điều khiển thần kinh trung ương, một số cơ khác chịu sự chi phối của hệ thần kinh thực vật. Cơ còn là cơ quan đáp ứng của hệ nội tiết.
 
-### 1.2. Cơ là một bộ máy sinh học
+### Cơ là một bộ máy sinh học
 Cơ là một bộ máy sinh học, cơ sử dụng năng lượng, tạo ra công hữu ích và tiêu hao năng lượng dưới hình thức nhiệt, vì cơ cũng như các bộ máy khác, hiệu suất không hoàn hảo, nghĩa là cơ không thể chuyển hết năng lượng mà nó sử dụng thành công hữu ích. Nhiệt do cơ tạo ra cũng quan trọng, để duy trì nhiệt độ cơ thể.
 
-### 1.3. Cơ là một bộ máy điều hòa
+### Cơ là một bộ máy điều hòa
 Cơ có vai trò điều hòa trong nhiều chức năng của cơ thể. Cơ điều hòa sự di chuyển các chất đi qua các cấu trúc ống (như mạch máu, ruột) và đẩy các chất ra khỏi cơ thể. Huyết áp cũng được điều hòa do phản ứng giữa cơ tim (bơm máu) và cơ trơn thành mạch máu. Cơ còn có chức năng giữ tư thế và điều hòa nhiệt độ cơ thể.
 
-### 1.4. Phân loại cơ
+### Phân loại cơ
 - **Dựa theo vị trí và chức năng**: (1) hầu hết cơ trong cơ thể là cơ xương (cơ vân), lớn, có chức năng vận động và giữ vững tư thế, thường gắn với xương và làm di động các khớp. (2) Cơ ở thành cơ quan trong cơ thể (nội tạng) là cơ nội tạng, hoặc ở thành mạch máu và các cơ quan cảm giác, đó là cơ trơn. (3) Cơ tim có ở tim.
 - **Dựa theo cấu trúc**: gồm cơ vân và cơ trơn
 - **Dựa theo kiểu tác dụng và cơ chế điều hòa**: gồm cơ tự ý và cơ không tự ý. Hầu hết cơ nội tạng là không tự ý. Cơ tim cũng là cơ không tự ý. Cơ trơn đa đơn vị: được điều hòa bởi hệ thần kinh. Cơ trơn một đơn vị: một số tế bào cơ hoạt động chung như một đơn vị duy nhất, loại này ít được điều hòa bởi hệ thần kinh.
@@ -13206,7 +13206,7 @@ Cơ có vai trò điều hòa trong nhiều chức năng của cơ thể. Cơ đ
 
 Đơn vị chức năng của cơ là nhục tiết (**Hình 37.1**). Trung tâm nhục tiết là các sợi myosin (băng A) và ngoài bìa là sợi actin. Vân cơ gồm: băng sáng I, được chia đôi bằng đường Z. Băng tối A, có vùng sáng H ở giữa, giữa vùng H là đường M, đường này phối hợp cùng đoạn sáng hẹp ở mỗi bên gọi là vùng giả H. Từ đường Z này đến đường Z kế tiếp là một nhục tiết. Hàng trăm nhục tiết nối nhau gối đầu (end-to-end) tạo thành sợi tơ cơ (myofibril) chạy dọc chiều dài của tế bào cơ. Hầu hết tế bào chứa nhiều sợi tơ cơ và ty lạp thể, glycogen. Khoảng giữa các sợi tơ cơ là hệ thống màng trong cơ.
 
-## 2.1.3. Cấu trúc vi sợi cơ (myofilament) (**Hình 37.2**)
+## Cấu trúc vi sợi cơ (myofilament) (**Hình 37.2**)
 
 - Sợi myosin: được cấu tạo bởi protein lớn gọi là myosin. Một sợi myosin chứa $300 - 400$ phân tử myosin. Mỗi phân tử myosin là một que dài (gọi là đuôi) và một đầu có hai cấu trúc hình cầu. Phần đầu này có các đặc tính sinh hóa và men tham gia trong chức năng co cơ. Ở phần đầu là chuỗi protein gọi là chuỗi nhẹ (light chain). Các phân tử myosin được ghép chung nhau tạo thành sợi myosin, phần đuôi tạo thành thân sợi myosin, phần đầu tạo thành các cầu nối. Các cầu nối được sắp xếp theo dạng xoắn từng 6 phân tử myosin. Các góc giữa đầu myosin rộng khoảng 60 độ và cách xa thân khoảng $14,3\text{ nm}$. Phần đuôi ghép chung nhau ở cách đều trung tâm sợi myosin, do đó có một vùng giữa sợi myosin không có cầu nối.
 
@@ -13224,23 +13224,23 @@ Cơ có vai trò điều hòa trong nhiều chức năng của cơ thể. Cơ đ
 
 Vùng tiếp xúc gồm ống T, phần phình rộng ra của hệ võng nội bào (còn gọi là túi bên) tạo thành bộ ba (triad). Các hệ thống màng bên trong này có chức năng điều hòa co và giãn cơ.
 
-## 2.2. Cơ tim
+## Cơ tim
 
 Cơ tim có một số đặc điểm giống cơ vân, nhỏ hơn cơ vân, tế bào cơ đường kính từ $5 - 15\text{ mm}$, dài từ $20 - 30\text{ mm}$. Các tế bào xếp gối đầu (end-to-end) và cạnh nhau (side by side). Các tế bào có thể phân nhánh và tiếp xúc với tế bào khác. Nơi tiếp cận giữa các tế bào có những cấu trúc đặc biệt gọi là đĩa nối, ở nơi này khoảng gian bào gần như không có, màng hai tế bào có những cấu trúc thông thương từ tế bào này sang tế bào kia. Sự thông thương cơ học do các desmosom và thông thương điện học là do các nơi tiếp hợp hở. Đĩa nối có điện trở thấp, các trao đổi ion được thực hiện dễ dàng và dẫn xung nhanh. Tổ chức mô học của cơ tim giống cơ vân, nhưng cơ tim có nhiều ty lạp thể hơn. Hệ thống ống ngang có trọng nhiều vùng tim, các ống này to hơn và chỉ tiếp xúc với một phần của hệ võng nội bào. Cấu trúc này được gọi là dyad (bộ đôi) hơn là triad (bộ ba) như ở cơ vân.
 
-## 2.3. Cơ trơn
+## Cơ trơn
 
 Tế bào cơ trơn khá nhỏ, đường kính từ $5 - 15\text{ mm}$, dài $200 - 500\text{ mm}$ tùy thuộc loại cơ. Các tế bào này chỉ có một nhân, nằm ở trung tâm tế bào, các tế bào lân cận nhau tiếp xúc nhau qua các nexus hay nơi tiếp hợp hở, cho phép các dòng điện học đi qua dễ dàng. Trong nhiều mô, các nơi tiếp hợp hở này không ổn định, chúng có thể được thành lập, hoặc biến mất dưới tác dụng của các hormon. Một mạng lưới liên kết (collagen và elastin) bao quanh tế bào và gắn chúng lại với nhau, tạo nên sức mạnh toàn cơ. Cơ trơn tạo nên thành cơ quan như dạ dày, ruột, tử cung. Chúng được sắp xếp thành lớp, lớp cơ vòng ở trong, lớp dọc ở ngoài. Các cử động cơ học của các cơ quan này (ruột) là do sự co và giãn xen kẽ nhau của hai lớp cơ. Trong tử cung, các sợi cơ xếp theo nhiều hướng, khi co lại, chúng sẽ làm giảm thể tích tử cung rất nhiều. Cơ trơn thành mạch máu đơn giản hơn chỉ có một lớp cơ vòng. Trong nhiều mạch máu nhỏ, một tế bào cơ trơn duy nhất có thể bao vòng đủ chu vi của mạch. Cơ trơn thành mạch giữ vai trò quan trọng trong điều hòa lưu lượng và áp suất máu.
 
-## 3. CHỨC NĂNG CỦA CƠ
+## CHỨC NĂNG CỦA CƠ
 
 Cơ đáp ứng với kích thích bằng cách rút ngắn và tạo lực để nhấc vật nặng lên. Có sự tương quan giữa độ nặng của vật và mức độ nhanh của hiện tượng rút ngắn.
 
-### 3.1. Co cơ đẳng trường
+### Co cơ đẳng trường
 
 Cơ tăng lực nhưng không rút ngắn về chiều dài, chủ yếu dùng để giữ cố định một vật, hay xách một vật. Trong thực nghiệm, để khảo sát cơ đẳng trường, người ta thiết lập hệ thống như **Hình 37.4**. Một cơ cô lập được gắn vào một thiết bị đo lực và tạo tín hiệu điện học thay đổi trực tiếp theo lực co. Đầu kia của cơ được gắn vào một giá đỡ cố định, mà người làm thí nghiệm có thể điều chỉnh vị trí. Các thay đổi về lực sẽ được ghi trên giấy theo thời gian. Cơ được giữ còn sống bằng cách ngâm vào dung dịch nước muối sinh lý, chứa những ion và các chất cần thiết, kể cả oxy. Trong co cơ đẳng trường, thực tế chiều dài của cơ có rút ngắn hơn chiều dài trong cơ thể một ít. Bình thường, lực tăng tối đa ở chiều dài cơ gần bằng với chiều dài tự nhiên trong cơ thể. Chiều dài này gọi là chiều dài tối ưu ($L_0$), ứng với lực tối ưu ($F_0$).
 
-### 3.2. Co cơ đẳng trương
+### Co cơ đẳng trương
 
 Lực không thay đổi, cơ rút ngắn lại và tạo ra công, chủ yếu dùng để nâng tự do một vật. Trong thực nghiệm, để nghiên cứu về co cơ đẳng trương, một hệ thống ghi được sắp xếp như **Hình 37.4**. Một cơ cô lập với một thiết bị ghi thay đổi lực, hệ thống này giữ lực không thay đổi khi cơ co, lúc cơ co, chiều dài cơ sẽ được đo. Để giữ lực không đổi, người ta dùng hệ thống đòn bẩy: cơ được gắn ở đầu bởi một cần rất chắc và đầu kia của cần treo một tải trọng đã biết. Khi kích thích cơ, giai đoạn đầu là co cơ đẳng trường, lực phát triển càng ngày càng tăng, đến lúc đủ mạnh, cơ rút ngắn và nhấc tải trọng lên, giai đoạn này lực không thay đổi, gọi là co cơ đẳng trường. Trong hầu hết các trường hợp, ta có co cơ hỗn hợp, gồm co cơ đẳng trường trước và sau đó là co cơ đẳng trương.
 
@@ -13248,7 +13248,7 @@ Lực không thay đổi, cơ rút ngắn lại và tạo ra công, chủ yếu 
 
 **Hình 37.4.** (A) Hệ thống ghi co cơ đẳng trường. Cơ được gắn vào 1 cần ghi có thể di chuyển quanh 1 cái chốt. (B) Hệ thống ghi co cơ đẳng trương. Cơ được gắn vào 1 cảm biến điện tử đo lực của cơ khi cơ không thay đổi chiều dài
 
-### 3.3. Co cơ đơn: nhiều cơ (cơ vân và cơ tim) đáp ứng với một kích thích duy nhất bằng một cơ duy nhất, trong co cơ đơn này, có thời gian co cơ và giãn cơ.
+### Co cơ đơn: nhiều cơ (cơ vân và cơ tim) đáp ứng với một kích thích duy nhất bằng một cơ duy nhất, trong co cơ đơn này, có thời gian co cơ và giãn cơ.
 
 3.4. Cơ co từng cơn và cơ co thường trực
 
@@ -13277,7 +13277,7 @@ Hình 37.5. (A) Vị trí lúc cơ nghỉ. (B) $\text{Ca}^{2+}$ gắn vào tropo
 
 Màng cơ vân khi bị kích thích sẽ gây điện thế động. Điện thế động này sẽ được truyền sâu vào sợi cơ nhờ hệ thống ống T. Khi tín hiệu truyền đến mạng nội cơ tương sẽ gây phóng thích $\text{Ca}^{++}$ và ion $\text{Ca}^{++}$ sẽ khuếch tán vào vùng chứa các tơ cơ. $\text{Ca}^{++}$ sẽ gắn vào phần troponin C (TnC), làm bộc lộ vị trí gắn với đầu myosin (**Hình 37.5**). Khi cơ nghỉ, một phân tử ATP bị tách ra, nhưng chưa phóng thích năng lượng cho tới khi actin bộc lộ vị trí gắn với myosin, cho phép phản ứng với myosin. Cầu nối sẽ được thành lập giữa actin và myosin, với góc gắn gần $90^{\circ}$ và ion phosphat sẽ tách ra khỏi ATP, lúc ấy góc gắn chỉ còn $45^{\circ}$. Sự thay đổi góc gắn làm sợi actin bị kéo trượt lên myosin và tiến về trung tâm của nhục tiết. Chỉ khi một phân tử ATP được cung cấp gắn vào đầu myosin, cầu nối sẽ tháo gắn và sẵn sàng một chu kỳ mới. Nếu ATP được cung cấp đủ và có các ion $\text{Ca}^{++}$, các quá trình gắn, thay đổi góc gắn, gắn ATP và thủy phân, tháo gắn sẽ được thực hiện có chu kỳ, sợi actin sẽ trượt lên myosin, cơ được rút ngắn. Sự thành lập chu kỳ cầu nối càng nhanh, lực phát triển càng tăng. Khi ngưng kích thích, ion $\text{Ca}^{++}$ khuếch tán lại vào mạng nội cơ tương và cơ giãn. Nếu cung cấp ATP thiếu, các cầu nối đang gắn không tháo gắn được, cơ bị cứng và không giãn được.
 
-## 4.2. Cơ chế co cơ trơn
+## Cơ chế co cơ trơn
 
 **Sơ đồ: Cơ trơn hoạt hóa có thể ở dưới dạng phosphoryl hóa hay không phosphoryl hóa**
 - Cơ ở trạng thái nghỉ --> MLCK --> Co co và phát triển lực
@@ -13311,23 +13311,23 @@ $$\text{Acid béo tự do} \xrightarrow{\text{O}_2} \text{CO}_2 + \text{H}_2\tex
 
 Khi cơ vận động, mạch máu cơ giãn nở, lưu lượng máu tăng, cung cấp oxy cho cơ tăng. Sự tiêu thụ oxy tăng theo năng lượng tiêu dùng và năng lượng này được cung cấp từ các nguồn trong điều kiện ái khí. Trong trường hợp cơ vận động gắng sức, quá trình tái tổng hợp các nguồn năng lượng dự trữ không kịp, sự cung cấp năng lượng trong điều kiện ái khí không đủ theo nhu cầu tiêu dùng, cơ sẽ sử dụng năng lượng từ đường yếm khí, khi đó cơ sẽ sản xuất nhiều acid lactic. Acid lactic khuếch tán vào máu và có thể tích tụ trong cơ vượt quá khả năng đệm của mô, gây ức chế men trong mô và làm pH giảm. Sau một giai đoạn hoạt động gắng sức, khi cơ được nghỉ, cơ sẽ sử dụng oxy để loại các acid lactic, tái thành lập ATP và phosphorylcreatin. Lượng oxy sử dụng này tùy thuộc với mức năng lượng cần trong khi vận động gắng sức và gọi là trả nợ oxy. Lượng nợ oxy này có thể lớn gấp 6 lượng oxy cơ bản, điều này cho thấy con người có thể vận động nhiều hơn mức cơ bản 6 lần. Sự vận động gắng sức này chỉ có thể thực hiện trong một thời gian ngắn, trong khi vận động thường thì có thể thực hiện trong một thời gian dài.
 
-## 7. HIỆU SUẤT CỦA CƠ VÀ SỰ SẢN XUẤT NHIỆT
+## HIỆU SUẤT CỦA CƠ VÀ SỰ SẢN XUẤT NHIỆT
 
 Cơ khi hoạt động, một phần năng lượng sử dụng dùng tạo ra công, thành lập cầu nối phosphat để dùng về sau và một phần biến thành nhiệt. Phản ứng sinh hóa của cơ chỉ chiếm 20% còn 80% là biến thành nhiệt. Hiệu suất là 50% khi nâng vật trong suốt giai đoạn co cơ đẳng trương. Hiệu suất là 0% trong giai đoạn co cơ đẳng trường. Nhiệt sản xuất gồm: (1) nhiệt nghỉ: do hoạt động chuyển hóa cơ bản; (2) nhiệt ban đầu: khi co cơ nhiệt tạo ra nhiều hơn nhiệt nghỉ, gồm nhiệt kích hoạt khi cơ co và nhiệt rút ngắn khi cơ rút ngắn; (3) nhiệt hồi phục: sau khi co cơ, nhiệt sản xuất nhiều hơn nhiệt nghỉ và kéo dài khoảng 30 phút và (4) nhiệt giãn cơ: được sản xuất khi cơ co đẳng trương trở về vị trí lúc đầu.
 
-## 8. CÁC LOẠI SỢI CƠ
+## CÁC LOẠI SỢI CƠ
 
 Cơ thực hiện nhiều chức năng, nên cơ có hai loại chuyên biệt hóa phù hợp với chức năng đảm nhận. Ví dụ: những cơ tham gia trong việc giữ vững tư thế, cần có sức căng cơ được duy trì lâu dài với nhu cầu năng lượng thấp. Trong trường hợp chạy đua, cần co cơ nhanh, nhu cầu năng lượng tăng cao.
 
 Cơ vân có thể được chia thành loại co nhanh (type IIA: sợi đỏ và type IIB: sợi trắng) và loại co chậm (type I: sợi đỏ). Có mối tương quan giữa tốc độ co cơ và hoạt động myosin ATPase. Sợi co nhanh và co chậm không chỉ khác biệt cơ bản về hoạt động myosin ATPase mà còn khác biệt về hoạt động của men trong quá trình oxy hóa (oxidative) và chuyển hóa đường (glycotic). Trong hầu hết các sợi co nhanh, hoạt động của men glycotic cao và hoạt động của men oxy hóa chậm. Sợi co nhanh phụ thuộc chuyển hóa glycotic nên nhanh mệt. Do đó, các sợi này chỉ thỉnh thoảng được dùng và trong những giai đoạn ngắn. Ngược lại, sợi co chậm đáp ứng nhu cầu đổi chất bằng cách phosphoryl oxy hóa. Do đó, các sợi này chậm mệt hơn và được dùng trong những hoạt động có tính chịu đựng (ví dụ: duy trì tư thế). Một số sợi có cả đặc tính glycotic cao và oxy hóa cao. Các sợi này gọi là type IIA, hiện diện ở các động vật có vú nhưng không phổ biến ở người. Các sợi cơ nhận năng lượng chủ yếu từ phosphoryl oxy hóa (như sợi chậm type I và sợi nhanh type IIA) chứa nhiều ti thể và nồng độ myoglobin cao. Myoglobin có màu đỏ, nên các sợi này còn được gọi là “sợi cơ đỏ”.
 
-## 9. ĐƠN VỊ VẬN ĐỘNG
+## ĐƠN VỊ VẬN ĐỘNG
 
 Sợi trục neuron vận động chia nhiều nhánh, các nhánh đến một số sợi cơ. Neuron vận động và các sợi cơ mà nó đến tạo thành đơn vị vận động. Số lượng sợi cơ trong một đơn vị vận động khác nhau tùy theo loại cơ. Ở các cơ liên quan đến vận động chính xác, tỉ mỉ (như các cơ ở bàn tay, ở mắt), mỗi đơn vị vận động phân bố cho rất ít sợi cơ (từ 3 – 6 sợi cơ). Mặt khác, ở các cơ chân, mỗi đơn vị vận động có thể phân bố đến 600 sợi cơ.
 
 Dựa trên loại sợi cơ và thời gian co cơ, có hai loại đơn vị vận động: (1) loại chậm: sợi cơ có hoạt tính men ATPase thấp, neuron dẫn truyền chậm, nhỏ, kháng sự mệt mỏi và (2) loại nhanh: hoạt tính men ATPase cao, neuron vận động nhanh, to, dễ bị mệt. Sự hoạt hóa của các đơn vị vận động có thể được ghi lại bằng điện cơ đồ (electromyography – EMG) – ghi các thay đổi điện thế gây ra khi cơ hoạt động và nghỉ. Điện cơ đồ gồm các điện thế động nếu cơ yếu và có ít đơn vị vận động cơ, có thể ghi được hoạt tính điện học của từng đơn vị vận động, càng có nhiều sợi cơ tham gia, biên độ điện thế động càng lớn. Khi nhiều đơn vị vận động bị kích thích, điện thế động của các đơn vị vận động sẽ trùng lắp, gây hiện tượng giao thoa, trong điện cơ đồ giao thoa này, không thể tách riêng rẽ điện thế động của từng đơn vị vận động.
 
-## 10. HẬU QUẢ CỦA VIỆC MẤT THẦN KINH
+## HẬU QUẢ CỦA VIỆC MẤT THẦN KINH
 
 Khi neuron vận động bị tổn thương, cơ không thể co và sẽ bị teo lại. Tính hưng phấn của cơ cũng có thể trở nên bất thường như tăng độ nhạy cảm của cơ với acetylcholine, các sợi cơ co riêng rẽ, không đều gây rung cơ. Teo cơ cũng xảy ra khi không vận động như: khi bất động chi do bó bột, liệt, bệnh nhân phải nằm lâu trên giường bệnh, hay đứt gân cơ,... Điều này có thể xảy ra ở những giai đoạn “ngoài mùa thi đấu” của các vận động viên, hoặc ở các phi hành gia sau một thời gian dài du hành trong không gian. Khi teo cơ số lượng các sợi cơ trong bắp cơ không thay đổi, nhưng cơ tương giảm, hàm lượng protein, glycogen, ATP và các chất khác đều giảm.
 
@@ -13443,31 +13443,31 @@ ThS.BS. Bùi Diễm Khuê
 6. Giải thích được sự ức chế nội tại của cảm giác đau.
 7. Giải thích vai trò của các cấu trúc trên tủy trong sự nhận thức cảm giác đau.
 
-## 1. ĐẠI CƯƠNG VỀ HỆ THỐNG CẢM GIÁC
+## ĐẠI CƯƠNG VỀ HỆ THỐNG CẢM GIÁC
 
 Hệ thống cảm giác liên quan đến hoạt động của nhiều loại thụ thể khác nhau. Các thụ thể này đáp ứng với nhiều loại kích thích khác nhau và qua quá trình cảm biến (transduction) biến các kích thích này thành các xung động thần kinh, truyền về hệ thần kinh trung ương để cho cảm giác có ý thức, nghĩa là mang một ý nghĩa nào đó.
 
-### 1.1. Các loại thụ thể cảm giác
+### Các loại thụ thể cảm giác
 
 Có năm loại thụ thể cảm giác: **thụ thể cơ học (mechanoreceptor)**, phát hiện tình trạng chèn ép hay trạng thái căng của thụ thể hay của mô xung quanh; **(2) thụ thể nhiệt (thermoreceptor)**, phát hiện sự thay đổi của nhiệt độ; **(3) thụ thể đau (nociceptor)**, phát hiện tình trạng tổn thương mô; **(4) thụ thể điện từ (electromagnetic receptor)**, phát hiện ánh sáng chiếu vào võng mạc của mắt và **(5) thụ thể hóa học (chemoreceptor)**, phát hiện các vị ở lưỡi, các mùi ở mũi, nồng độ $\text{O}_2$ và $\text{CO}_2$ trong máu động mạch, nồng độ thẩm thấu của các dịch cơ thể.
 
 Các thụ thể cùng loại rất nhạy cảm với loại kích thích tương ứng nhưng hầu như không đáp ứng với các loại kích thích khác. Có những phương thức cảm giác khác nhau nhưng các dây thần kinh chỉ dẫn truyền xung động thần kinh, do đó cảm giác được quyết định bởi nơi nào của hệ thần kinh nhận được các xung động này. Ví dụ có nhiều loại kích thích khác nhau nhưng dây thần kinh dẫn truyền cảm giác đau chỉ cho cảm giác đau.
 
-### 1.2. Sự cảm biến kích thích
+### Sự cảm biến kích thích
 
 Tất cả các thụ thể đều có chung một đặc tính là sự thay đổi điện thế màng tế bào khi bị kích thích, gọi là điện thế cảm thụ. Có nhiều cách gây ra điện thế cảm thụ: **(1)** sự biến đổi cơ học của các thụ thể khiến màng thụ thể bị căng dãn đến mở các kênh ion; **(2)** tác dụng của chất hóa học lên màng gây mở các kênh ion; **(3)** sự thay đổi nhiệt độ của màng làm thay đổi tính thấm và **(4)** tác dụng của các sóng điện từ làm thay đổi sự di chuyển các ion qua màng.
 
 Khi điện thế cảm thụ vượt qua ngưỡng điện học nó sẽ gây ra một điện thế động trong dây thần kinh nối với thụ thể. Điện thế cảm thụ vượt ngưỡng điện học càng nhiều tần số điện thế động càng cao. Tuy nhiên, các thụ thể có tính thích nghi, nghĩa là ban đầu chúng đáp ứng với kích thích với tần số phát xung cao nhưng sau đó mặc dù kích thích vẫn tiếp tục tác dụng thì tần số phát xung lại giảm dần.
 
-## 1.3. Vùng cảm thụ của neuron cảm giác
+## Vùng cảm thụ của neuron cảm giác
 
 Vùng cảm thụ của một neuron cảm giác là một vùng mà khi bị kích thích sẽ ảnh hưởng lên sự phát xung của neuron đó. Vùng cảm thụ của một neuron trung ương rộng hơn của một thụ thể ngoại biên vì hệ thần kinh trung ương nhận thông tin từ nhiều thụ thể. Vùng cảm thụ của các thụ thể thường có tính kích thích; tuy nhiên, vùng cảm thụ của một neuron trung ương có thể có tính kích thích hoặc ức chế. Sự ức chế là do quá trình xử lý thông tin trong các vùng thần kinh và do các thần kinh ức chế đảm nhận.
 
-## 1.4. Sự mã hóa cảm giác
+## Sự mã hóa cảm giác
 
 Trong quá trình cảm biến, một hay nhiều đặc tính của kích thích phải được mã hóa để có thể được giải mã bởi hệ thần kinh trung ương. Những đặc tính được mã hóa gồm: (1) phương thức cảm giác, (2) vị trí trong không gian, (3) ngưỡng kích thích, (4) cường độ, (5) tần số và (6) thời gian kích thích. **Phương thức cảm giác** là cảm giác đã được phân loại: sờ, ép, rung, nóng, lạnh, đau, thị giác, thính giác, vị giác, khứu giác. Sự mã hóa các phương thức cảm giác là do các đường dẫn truyền cảm giác đặc biệt bao gồm tất cả các neuron chịu trách nhiệm về phương thức cảm giác đó. Sự định vị kích thích thường do sự hoạt hóa một dân số neuron đặc biệt. Để phân biệt hai kích thích kề nhau phải dựa vào sự kích thích hai dân số neuron khác nhau, có sự ức chế qua lại. **Kích thích ngưỡng**: để được phát hiện một kích thích phải gây ra một điện thế cảm thụ đủ mạnh để hoạt hóa một hay nhiều neuron hướng tâm. Số lượng neuron hướng tâm cần kích thích tùy thuộc vào sự tổng kể (summation) theo thời gian và không gian. **Cường độ** có thể được mã hóa bởi tần số trung bình của sự phát xung hay số lượng các thụ thể được hoạt hóa. Các neuron trung ương nhận thông tin từ một dân số neuron đặc biệt có thể bị hoạt hóa mạnh hơn nên cho cảm giác ý thức mạnh hơn. Kích thích với cường độ khác nhau có thể hoạt hóa các nhóm neuron khác nhau, ví dụ kích thích da nhẹ sẽ hoạt hóa thụ thể sờ còn mạnh hơn sẽ kích thích thụ thể sờ và đau. **Tần số kích thích** có thể được mã hóa bởi khoảng cách giữa các lần phát xung của neuron cảm giác. Tần số này có thể trùng với tần số kích thích hay nhanh hơn. **Thời gian kích thích** có thể được mã hóa trong các thụ thể thích nghi chậm bởi thời gian của sự tăng phát xung. Các thụ thể thích nghi nhanh có thể có các tín hiệu phát xung tạm thời lúc khởi đầu và chấm dứt kích thích.
 
-## 1.5. Các đường dẫn truyền cảm giác
+## Các đường dẫn truyền cảm giác
 
 Các dây thần kinh cảm giác thường được chia thành dây A và dây C. Dây A được phân loại thành dây A$\alpha$, A$\beta$, A$\gamma$ và A$\delta$. Dây thần kinh A có đường kính lớn và vừa, có bao myelin nên dẫn truyền cảm giác nhanh, còn dây C là những dây thần kinh nhỏ, không có bao myelin, nên dẫn truyền cảm giác chậm. Đường dẫn truyền cảm giác bao gồm một loạt neuron được sắp xếp theo thứ tự trong một đường dẫn truyền đặc biệt.
 
@@ -13479,19 +13479,19 @@ Các dây thần kinh cảm giác thường được chia thành dây A và dây
 
 - **Neuron IV**: thân tế bào ở trong vùng vỏ não tiếp nhận, xử lý thông tin ở mức cao hơn. Có thể có sự tương tác giữa vỏ não và các cấu trúc dưới vỏ, như hạch nền và tiểu não. Ở một điểm nào đó chưa xác định thông tin cảm giác sẽ thành cảm giác có ý thức.
 
-## 2. CẢM GIÁC SỜ
+## CẢM GIÁC SỜ
 
 Cảm giác sờ có ý nghĩa sinh học rất cao. Trong cuộc sống hàng ngày chúng ta luôn thể nghiệm cảm giác sờ, quá trình phát triển trẻ sơ sinh cũng phụ thuộc nhiều vào cảm giác sờ.
 
-### 2.1. Thụ thể sờ
+### Thụ thể sờ
 
 Đó là đĩa Merkel, thể Meissner, thể Ruffini và thể Pacini (**Hình 38.1**). Chúng được tìm thấy nhiều nhất ở da ngón tay và môi. Ở những vùng có lông chúng ở chung quanh các nang lông, ngoài ra còn có thụ thể nang lông; ở những vùng không có lông, chúng ở trong mô dưới da. Chúng có đặc tính là thích nghi với tình trạng kích thích.
 
-### 2.2. Kích thích sờ
+### Kích thích sờ
 
 Kích thích sờ là áp suất làm da méo đi hay làm cho lông cử động. Sự nhạy cảm thay đổi tùy theo từng vùng của cơ thể. Ở đầu mũi, môi, các ngón, áp suất này là $2 - 3\text{ g/mm}^2$ nhưng ở mặt lưng các ngón, cánh tay và mặt ngoài của đùi áp suất này phải bằng $50\text{ g/mm}^2$.
 
-### 2.3. Đường dẫn truyền cảm giác sờ
+### Đường dẫn truyền cảm giác sờ
 
 Cảm giác sờ được dẫn truyền theo hai đường (**Hình 38.2**):
 
@@ -13533,8 +13533,8 @@ Do đó, tổn thương phải rất rộng mới làm mất hết cảm giác s
 
 **Hình 38.2.** Các đường dẫn truyền cảm giác hướng lên từ thụ thể ngoại biên đến vỏ đại não. (a) bó cột sau; (b) bó tủy đồi thị trước bên
 
-## 3. CẢM GIÁC NHIỆT
-### 3.1. Thụ thể nhiệt
+## CẢM GIÁC NHIỆT
+### Thụ thể nhiệt
 Đó là những đầu thần kinh tự do, chia thành hai loại (**Hình 38.3**): (1) thụ thể nóng: đáp ứng với những nhiệt độ trong khoảng $30^\circ - 45^\circ\text{C}$; (2) thụ thể lạnh: đáp ứng với những nhiệt độ trong khoảng $10^\circ - 40^\circ\text{C}$, trùng với thụ thể nóng ở mức $30^\circ - 40^\circ\text{C}$. Thụ thể lạnh nhiều hơn thụ thể nóng từ $4 - 10$ lần. Các thụ thể nhiệt chỉ có hiện tượng thích ứng trong khoảng $20^\circ - 40^\circ\text{C}$. Dưới $15^\circ\text{C}$ và trên $45^\circ\text{C}$ ngoài cảm giác nhiệt còn có thêm cảm giác đau.
 
 [Hình: Lạnh buốt, Lạnh, Mát, Trung hòa, Ấm, Nóng, Nóng chảy]
@@ -13543,45 +13543,45 @@ Do đó, tổn thương phải rất rộng mới làm mất hết cảm giác s
 
 **Hình 38.3.** Tần số phát xung ở những nhiệt độ khác nhau của da của các dây thần kinh lạnh – đau, lạnh, ấm, nóng – đau
 
-## 3.2. Đường dẫn truyền cảm giác nhiệt
+## Đường dẫn truyền cảm giác nhiệt
 Cảm giác nhiệt được dẫn truyền trong bó gai đồi thị bên (**Hình 38.2**).
 
-# 4. CẢM GIÁC BẢN THỂ
-## 4.1. Thụ thể bản thể
+# CẢM GIÁC BẢN THỂ
+## Thụ thể bản thể
 Thụ thể bản thể có trong da, ngoài ra còn có trong khớp, dây chằng và thoi cơ. Cảm giác từ những nơi này được tổng hợp trên vỏ não, cho ý thức về vị trí cơ thể trong không gian.
 
-## 4.2. Đường cảm giác bản thể
+## Đường cảm giác bản thể
 Cảm giác bản thể được dẫn truyền trong các cột sau của tủy gai. Phần lớn neuron thứ hai tận cùng tại tiểu não, nhưng một số theo bó Reil giữa đến đồi thị và vỏ não. Bệnh của cột sau gây mất thăng bằng vì làm gián đoạn đường dẫn truyền cảm giác bản thể đến tiểu não.
 
-# 5. CẢM GIÁC ĐAU
-## 5.1. Định nghĩa
+# CẢM GIÁC ĐAU
+## Định nghĩa
 Đau là một kinh nghiệm, bao gồm cảm giác và cảm xúc khó chịu, liên quan đến tổn thương mô đang xảy ra hoặc có thể xảy ra. Cảm giác đau có mục đích bảo vệ trước khi tổn thương mô trở nên không hồi phục.
 
-## 5.2. Thụ thể và kích thích đau
+## Thụ thể và kích thích đau
 Thụ thể đau trong da là các đầu thần kinh tự do, gồm loại $A\delta$ dẫn truyền cảm giác đau nhanh và loại C dẫn truyền cảm giác đau chậm. Cảm giác đau nhanh có thể được mô tả là đau như cắt, đau nhói, đau cấp tính, đau như bị điện giật. Cảm giác đau chậm có thể được mô tả là đau âm ỉ, đau như bị đốt cháy, đau như bị thắt lại, đau mạn tính. Thụ thể $A\delta$ bị kích thích bởi các tác nhân cơ học còn thụ thể C đáp ứng với các tác nhân cơ học, hóa học, nhiệt. Kích thích đau thường gặp nhất là tổn thương mô (do chích, ép, căng, bỏng,...), tình trạng viêm hoặc thiếu máu. Một số chất hóa học kích thích các thụ thể đau là bradykinin, serotonin, histamin, $\text{K}^+$, acid, acetylcholine và các enzyme thủy phân protein. Không giống các thụ thể khác, thụ thể đau không có tính thích nghi. Điều này cho phép người ta tiếp tục chú ý đến kích thích gây tổn thương mô chừng nào nó còn tồn tại.
 
-## 5.3. Đường dẫn truyền cảm giác đau
+## Đường dẫn truyền cảm giác đau
 Đường dẫn truyền cảm giác đau tổng quát gồm ba neuron (**Hình 38.2**):
 - Neuron I: truyền cảm giác đau từ ngoại biên đến tủy gai, thân nằm tại hạch sống.
 
 - **Neuron II**: truyền cảm giác đau từ tủy gai lên đồi thị, hệ lưới và trung não; thường bắt chéo tại tủy gai, đi lên trong bó tủy đồi thị bên.
 - **Neuron III**: truyền cảm giác đau từ đồi thị, hệ lưới, hạ đồi, hệ viền đến vỏ não cảm giác.
 
-## 5.4. Vai trò của các cấu trúc trên tủy
+## Vai trò của các cấu trúc trên tủy
 
 Hệ thống đồi thị – vỏ não cảm giác có vai trò nhận biết và phân tích cảm giác đau (tính chất, cường độ, thời gian, định vị). Còn hệ thống gồm hệ lưới, vùng dưới đồi, đồi thị, hệ viền có vai trò gây chú ý đến cảm giác đau, tạo cảm xúc khó chịu, thôi thúc cơ thể phản ứng. Vì vậy, người ta hầu như không ngủ được nếu đau nhiều. Đôi khi cơn đau xảy ra không phải do kích thích các thụ thể đau ngoại biên mà xuất hiện sau tổn thương dây thần kinh ngoại biên hay các phần của hệ thần kinh trung ương liên quan đến việc dẫn truyền cảm giác đau. Ví dụ đau chi ma (phantom limb pain) sau khi bị đoạn chi.
 
-## 5.5. Điều chỉnh cảm giác đau: sự điều chỉnh cảm giác đau, có nghĩa là làm tăng hay ức chế cảm giác đau, xảy ra ở mọi cấp dẫn truyền (ngoại biên, tủy gai, trên tủy) và được thực hiện do các chất trung gian (*mediator*).
+## Điều chỉnh cảm giác đau: sự điều chỉnh cảm giác đau, có nghĩa là làm tăng hay ức chế cảm giác đau, xảy ra ở mọi cấp dẫn truyền (ngoại biên, tủy gai, trên tủy) và được thực hiện do các chất trung gian (*mediator*).
 
-### 5.5.1. Điều chỉnh cảm giác đau ở ngoại biên
+### Điều chỉnh cảm giác đau ở ngoại biên
 
 Sự tăng cảm (*hypersensitization*) của các thụ thể đau được biểu hiện bằng hiện tượng giảm ngưỡng kích thích, tăng đáp ứng về thời gian và cường độ, hoặc tự phát xung động. Sự tăng cảm xảy ra khi các thụ thể đau bị kích thích lặp đi lặp lại. Tổn thương mô (do chấn thương, viêm hay bệnh) gây ra hiện tượng tăng cảm tại vị trí tổn thương, gọi là tăng cảm giác đau nguyên phát (*primary hyperalgesia*). Sau tổn thương, cảm giác đau lan rộng ra vùng xung quanh vị trí tổn thương, gọi là tăng cảm giác đau thứ phát (*secondary hyperalgesia*). Cơ chế của sự tăng cảm liên quan đến các chất hóa học nội sinh, do mô bị tổn thương phóng thích vào dịch ngoại bào xung quanh các thụ thể đau. Các chất này bao gồm $H^+$, $K^+$, serotonin, histamin, prostaglandin, bradykinin, chất P và nhiều chất khác (**Hình 38.4**). Ngoài tác dụng trực tiếp là kích thích các thụ thể đau, chúng còn có tác dụng gián tiếp là làm thay đổi vi tuần hoàn tại chỗ. Tùy theo chất gây đau, có thể là co mạch hay giãn mạch và tăng tính thấm của mao mạch. Sự tăng tính thấm mao mạch khiến cho một số chất xuyên mạch như kinin và serotonin. Chúng lại làm thay đổi môi trường xung quanh các thụ thể đau và do đó làm tăng tính kích thích của các thụ thể đau. Trong các chất gây tăng cảm đặc biệt có chất P. Chất P được sản xuất tại thân neuron I tại hạch sống, dưới dạng tiền hormon, rồi sau đó được chuyên chở đồng thời đến đầu tận cùng các dây thần kinh ngoại biên và đến các đầu tận cùng trung ương trong sừng sau tủy gai.
 
-### 5.5.2. Điều chỉnh cảm giác đau ở ngoại biên/tủy gai: phản xạ tủy
+### Điều chỉnh cảm giác đau ở ngoại biên/tủy gai: phản xạ tủy
 
 Xung động thần kinh do tổn thương mô gây ra được dẫn truyền đến các neuron sừng trước, kích thích thần kinh vận động gây co cơ xung quanh vùng bị đau; hoặc xung động được dẫn truyền đến các neuron sừng trước ngoài, kích thích thần kinh tiền hạch giao cảm gây co mạch. Kết quả là những vòng điều hòa ngược dương tính do thay đổi trương lực cơ, vi tuần hoàn và môi trường hóa học là những nguồn kích thích đau mới.
 
-### 5.5.3. Điều chỉnh cảm giác đau bằng hệ thống đi xuống
+### Điều chỉnh cảm giác đau bằng hệ thống đi xuống
 
 Hệ thống đi xuống phát xuất từ hạ đồi, chất xám quanh cống (*periaqueductal gray*) và vùng quanh não thất (*periventricular area*) của trung não (*mesencephalon*) và phần trên cầu não (*pons*), đến nhân đường giữa (*raphe magnus nucleus*) và tận cùng tại tủy gai (**Hình 38.5**). Các chất trung gian chủ yếu là serotonin và enkephalin. Chúng ức chế sự dẫn truyền cảm giác đau của các dây $A\delta$ và C tại tủy gai. Hệ thống giảm đau nội sinh khởi động chính yếu là do yếu tố stress, có vai trò thích nghi trong một số trường hợp đặc biệt khi mà sự ức chế cảm giác đau còn có ý nghĩa sinh học lớn hơn cả sự nhận thức cảm giác đau. Ví dụ trong các trường hợp bị tấn công, sợ hãi, thi đấu, chiến đấu,... thì sự nhận thức cảm giác đau nếu trội hơn sẽ ngăn không cho thực hiện những việc cần thiết, có khi liên quan đến cả tính mạng con người. Các chất á phiện ngoại sinh (morphine) hay nội sinh (enkephalin, endorphin, dynorphin) làm giảm đau bằng cách gắn vào thụ thể á phiện của neuron sừng sau tủy gai.
 
@@ -13589,11 +13589,11 @@ Hệ thống đi xuống phát xuất từ hạ đồi, chất xám quanh cống
 
 **Hình 38.4.** Những sự kiện dẫn đến tăng cảm các đầu tận cùng các dây thần kinh đau. **(A)** Hoạt hóa trực tiếp bởi áp suất mạnh và tổn thương tế bào, dẫn đến phóng thích K+, tổng hợp prostaglandin (PG) và bradykinin (BK). PG làm tăng sự nhạy cảm của đầu tận cùng thần kinh với BK và các chất gây đau khác. **(B)** Hoạt hóa thứ phát, cho thấy các xung động sinh ra trong tận cùng thần kinh bị kích thích không chỉ lan truyền đến tủy gai mà còn đến các nhánh tận cùng khác, tại đó chúng gây phóng thích chất P. Chất P gây giãn mạch và phù do nguyên nhân thần kinh, làm bradykinin tích tụ nhiều hơn nữa và cũng làm cho histamine đi ra khỏi dưỡng bào và serotonin (5-HT) đi ra khỏi tiểu cầu. **(C)** Với sự phóng thích tiếp tục của chất P, histamine và serotonin tiếp tục tăng trong dịch ngoại bào và gián tiếp làm tăng cảm nhẹ các dây thần kinh đau kế cận
 
-## 5.6. Liên hệ lâm sàng
-### 5.6.1. Đau quy chiếu
+## Liên hệ lâm sàng
+### Đau quy chiếu
 Thông thường người ta thấy đau tại một nơi khá xa vị trí của mô gây đau, đó là hiện tượng đau quy chiếu. Ví dụ đau tạng thường biểu hiện tại một vùng ở bề mặt cơ thể. Các vùng đau quy chiếu này đóng vai trò quan trọng trong chẩn đoán lâm sàng. Cơ chế có thể là do các dây thần kinh phát xuất từ tạng và từ da tạo synapse với cùng các neuron thứ hai trong sừng sau tủy gai nên người ta có cảm giác đau phát xuất từ một vùng của da (**Hình 38.6**).
 
-### 5.6.2. Đau tạng
+### Đau tạng
 Đau tạng khác với đau ngoài da. Nếu tổn thương tạng rất khu trú sẽ ít khi gây đau nhiều, ví dụ phẫu thuật viên có thể cắt ruột của bệnh nhân mà không gây đau đáng kể. Ngược lại nếu tổn thương kích thích nhiều thụ thể đau cùng một lúc thì gây đau nhiều, thí dụ khi tắc động mạch gây thiếu máu cho một vùng lớn của ruột. Các nguyên nhân gây đau tạng gồm thiếu máu, co cứng cơ trơn của tạng rỗng, căng thành tạng rỗng quá mức, giãn mô liên kết bao quanh tạng hay bên trong tạng. Tổn thương tạng thường ảnh hưởng lên lá thành của màng bụng, màng phổi hay màng tim. Ở bề mặt của các lá thành này có nhiều dây thần kinh nên khi chúng bị kích thích sẽ gây đau. Đau tạng thường khó khu trú vì cảm giác đau được quy chiếu trên một vùng của da có khi ở xa tạng nhưng cảm giác đau của lá thành màng bụng lại ở ngay trên mô bị đau (**Hình 38.7**). Ví dụ trong viêm ruột thừa các xung động đau đi trong các dây thần kinh tạng về tủy gai; cảm giác đau này được quy chiếu tại vùng rốn. Ngoài ra, còn các xung động đau phát xuất từ lá thành màng bụng nằm trên nơi ruột thừa bị viêm, chúng gây cảm giác đau ngay phía trên nơi màng bụng bị kích thích, tức là ở hố chậu phải.
 
 [Hình: Chất xám quanh cống não, Cống não, Não thất 4, Não thất 3, Nhân quanh não thất, Trung não, Neuron enkephalin, Cầu não, Nhân đường giữa nucleus raphe magnus, Hành não, Neuron serotonergic từ nhân đường giữa, Neuron enkephalin, Neuron tiếp nhận đau, Neuron thứ II trong hệ trước bên phóng chiếu đến đồi thị]
@@ -13604,7 +13604,7 @@ Thông thường người ta thấy đau tại một nơi khá xa vị trí củ
 
 [Hình: Dây thần kinh tạng, Dây thần kinh da, 1, 2]
 
-## 38.6.3. Đau đầu
+## Đau đầu
 
 Đau đầu là một loại đau quy chiếu ra da của đầu có nguồn gốc từ những cấu trúc bên trong sọ nhưng cũng do những nguyên nhân bên ngoài. Các xoang tĩnh mạch sọ, liềm não, màng cứng, mạch máu màng não chứa các dây thần kinh đau (Hình 38.8). Cảm giác đau của liềm não quy chiếu ra đau vùng trán, còn đau của thân não và liềm tiểu não quy chiếu ra đau vùng ch̉ảm. Các nguyên nhân gây đau bên trong sọ có thể là viêm màng não, áp suất dịch não tủy thấp, migraine, uống rượu, bón,... Các nguyên nhân gây đau bên ngoài sọ có thể là co cứng cơ ở đầu, viêm xoang, điều tiết mắt, nhìn ánh sáng chói,...
 
@@ -13728,9 +13728,9 @@ ThS.BS. Bùi Diễm Khuê
 
 Thị giác là một trong những hệ thống quan trọng nhất ở người, đặc biệt là trong mối quan hệ với hệ thống bên ngoài. Để hoạt động, hệ thống thị giác bao gồm: (1) một hệ thống thấu kính để hội tụ ánh sáng trên võng mạc; (2) hệ thống nhận cảm ánh sáng và (3) hệ thống dẫn truyền thông tin từ võng mạc đến vỏ não thị giác. Kết quả là chúng ta có những cảm giác thị giác vô cùng phong phú.
 
-## 1. NHẮC LẠI GIẢI PHẪU VÀ TỔ CHỨC HỌC
+## NHẮC LẠI GIẢI PHẪU VÀ TỔ CHỨC HỌC
 
-### 1.1. Cấu trúc của mắt
+### Cấu trúc của mắt
 
 [Hình: Cấu trúc của mắt, hiển thị chi tiết các phần: Đồng tử, Mống mắt, Củng mạc, Thấu kính (thủy tinh thể), Hậu phòng, Kết mạc, Mống mắt, Giác mạc, Trục thị giác, Đồng tử, Tiền phòng, Kênh Schlemm, Thế mi, Sợi tiểu đới (zonule fiber), Cơ ngoài mắt, Võng mạc, Mạch mạc, Củng mạc, Lõm thị giác, Thần kinh thị, Đĩa thị (điểm mù), Mạch máu võng mạc]
 
@@ -13740,7 +13740,7 @@ Thành ngoài của mắt được cấu tạo bởi ba lớp (**Hình 39.1**): 
 
 Các cơ của mắt cũng tham gia vào một số chức năng của mắt. Các cơ móng mắt giúp điều chỉnh đường kính đồng tử. Cơ thể mi có thể làm thay đổi độ phồng của thủy tinh thể. Các cơ ngoài mắt điều khiển mắt quay về phía mục tiêu thị giác.
 
-## 1.2. Cấu trúc võng mạc
+## Cấu trúc võng mạc
 
 Võng mạc được cấu tạo bởi mười lớp. Lớp ngoài cùng chứa sắc tố và vitamin A. Sắc tố có vai trò ngăn cản sự phản chiếu ánh sáng trong toàn nhãn cầu, sẽ khiến cho hình ảnh sẽ bị mờ. Vitamin A rất cần thiết để thành lập quang sắc tố.
 
@@ -13773,7 +13773,7 @@ Các lớp tiếp theo được cấu tạo bởi các neuron chính sau đây (
 
 Mỗi bên mắt chứa khoảng 120 triệu tế bào nhận cảm. Tế bào lưỡng cực ít hơn nhiều và tế bào hạch chỉ có khoảng một triệu. Do đó, trong võng mạc sự hội tụ vào khoảng 100:1. Tại điểm vàng và nhất là tại lõm trung tâm, sự hội tụ chỉ là 1:1. Ở đây không có tế bào gậy và chỉ toàn tế bào nón; một tế bào nón chỉ liên hệ với một tế bào lưỡng cực và một tế bào lưỡng cực chỉ liên hệ với một tế bào hạch. Lõm trung tâm là nơi có thị lực cao nhất trong võng mạc nên khi nhìn chăm chú một vật nào đó, mắt sẽ di chuyển sao cho các tia sáng phát xuất từ vật đó sẽ rơi vào lõm trung tâm. Gai thị không có các tế bào nhận cảm nên được gọi là điểm mù.
 
-## 1.3. Cấu trúc của tế bào nhận cảm
+## Cấu trúc của tế bào nhận cảm
 
 Phía sau võng mạc
 
@@ -13783,11 +13783,11 @@ Hình 39.3. Tế bào nhận cảm ánh sáng
 
 Tế bào nhận cảm gồm ba vùng (**Hình 39.3**): đoạn ngoài, đoạn trong và vùng synapse. Đoạn ngoài chứa nhiều đĩa là những ngăn mà màng cũng là màng tế bào, bên trong màng chứa các phân tử quang sắc tố; đoạn ngoài của tế bào gậy mảnh, của tế bào nón dày hơn, hình chóp. Đoạn trong chứa nhiều ti thể. Vùng synapse tiếp xúc với tế bào ngang và tế bào lưỡng cực; chất dẫn truyền thần kinh là glutamat, được phóng thích liên tục vào khe synapse khi tế bào ở trong tối.
 
-## 1.4. Đường dẫn truyền thị giác
+## Đường dẫn truyền thị giác
 
 Sau khi rời khỏi mắt, các dây thần kinh từ phân nửa võng mạc phía mũi giao thoa tại giao thoa thị. Sau giao thoa thị là các dải thị, đến tận cùng tại thể gối ngoài. Từ thể gối ngoài các tia thị đến thùy chẩm vỏ não **(Hình 39.4)**.
 
-# 2. QUANG HỌC CỦA MẮT
+# QUANG HỌC CỦA MẮT
 
 Về mặt quang học, mắt hoạt động như một máy chụp hình, vì nó có một hệ thống thấu kính, một hệ thống có thể điều chỉnh lượng ánh sáng ra vào và võng mạc tương đương với bản phim **(Hình 39.7)**.
 
@@ -13795,7 +13795,7 @@ Về mặt quang học, mắt hoạt động như một máy chụp hình, vì n
 
 **Hình 39.4.** Đường dẫn truyền thị giác
 
-## 2.1. Sự khúc xạ ánh sáng
+## Sự khúc xạ ánh sáng
 
 Khi đi từ môi trường này sang môi trường khác có tỉ trọng khác nhau, các tia sáng sẽ bị lệch đi, trừ phi chúng đến thẳng góc với bề mặt tiếp giáp giữa hai môi trường. Sự lệch đi của tia sáng so với hướng ban đầu là hiện tượng khúc xạ. Tia sáng khi đi vào mắt sẽ bị khúc xạ tại bốn bề mặt tiếp giáp: (1) giữa không khí và mặt trước giác mạc; (2) giữa mặt sau giác mạc và thủy dịch; (3) giữa thủy dịch và mặt trước thủy tinh thể và (4) giữa mặt sau thủy tinh thể và dịch kính. Nếu gộp chung lại thành một thấu kính duy nhất, thì thấu kính này có khả năng khúc xạ là 59 đi-ốp, với điểm trung tâm cách xa võng mạc 17 mm.
 
@@ -13808,13 +13808,13 @@ Sự khúc xạ ánh sáng tùy thuộc vào:
 
 Với cùng một thấu kính hội tụ các tia sáng phân kỳ sẽ hội tụ tại một tiêu điểm cách xa thấu kính hơn là các tia sáng song song (**Hình 39.5C**). Chỉ số khúc xạ của thấu kính càng lớn (thấu kính căng phồng) thì tiêu điểm càng gần thấu kính hơn (**Hình 39.5B**).
 
-## 2.2. Cơ chế điều tiết
+## Cơ chế điều tiết
 
 Thủy tinh thể được cấu tạo bởi các sợi protein trong suốt, bao bọc trong một cái vỏ chun giãn. Khi nhìn xa, cơ thể mi giãn, các dây chằng treo thủy tinh thể ở trạng thái căng, thủy tinh thể hình dẹt; các tia song song hội tụ trên võng mạc. Khi nhìn gần các tia sáng trở nên phân kỳ; nếu thủy tinh thể vẫn dẹt, các tia sáng sẽ hội tụ ở phía sau võng mạc, hình ảnh sẽ bị mờ. Để các tia này vẫn hội tụ trên võng mạc, cơ thể mi phải co lại để dây chằng chùng xuống, thủy tinh thể phồng lên và tăng thêm độ khúc xạ. Khả năng tăng độ khúc xạ của thủy tinh thể được gọi là sự điều tiết.
 
 Vì cơ thể mi chỉ có thể co đến một giới hạn nào đó, nên sự điều tiết tối đa vào khoảng 12 đi-ốp và quá giới hạn đó hình ảnh sẽ bị mờ. Càng lớn tuổi khả năng điều tiết càng kém, do hiện tượng thoái hóa protein của thủy tinh thể, làm cho các sợi bớt chun giãn. Đó là hiện tượng lão thị, bắt đầu vào khoảng $40 - 45$ tuổi.
 
-## 2.3. Sự thay đổi đường kính đồng tử
+## Sự thay đổi đường kính đồng tử
 
 Đường kính đồng tử có thể thay đổi từ $1,5 - 8\text{ mm}$. Sự thay đổi này nhằm điều chỉnh lượng ánh sáng đi vào mắt: trong tối đồng tử giãn ra và trong ánh sáng đồng tử co lại. Sự thay đổi đường kính đồng tử còn ảnh hưởng lên chiều sâu hội tụ của mắt. Hình 6 cho thấy hai mắt hoàn toàn giống nhau, nhưng mắt A có đồng tử thu nhỏ còn mắt B có đồng tử nở lớn. Đặt hai điểm sáng phía trước hai mắt. Các tia sáng được hội tụ trên võng mạc nên cả hai mắt đều thấy rõ hai điểm sáng. Nhưng nếu võng mạc bị đẩy ra trước hay sau mặt phẳng hội tụ thì ở mắt A, kích thước của mỗi điểm sáng không thay đổi nhiều, trong khi ở mắt B kích thước của mỗi điểm sáng tăng lên nhiều tạo thành một vòng tròn mờ. Hệ thống thấu kính của mắt A được xem là có chiều sâu hội tụ tốt hơn mắt B. Chiều sâu hội tụ càng lớn thì võng mạc có bị chệch đi khỏi mặt phẳng hội tụ hay thủy tinh thể có thay đổi độ khúc xạ thì hình ảnh vẫn còn rõ. Chiều sâu hội tụ nhỏ thì chỉ cần xê dịch võng mạc một chút khỏi mặt phẳng hội tụ hình ảnh sẽ bị mờ. Chiều sâu hội tụ lớn nhất khi đường kính đồng tử nhỏ nhất vì khi đó các tia sáng sẽ đi qua trung tâm của thủy tinh thể nên ít bị khúc xạ hơn.
 
@@ -13822,7 +13822,7 @@ Vì cơ thể mi chỉ có thể co đến một giới hạn nào đó, nên s�
 
 **Hình 39.6.** Ảnh hưởng của đường kính đồng tử lên chiều sâu hội tụ. Hình A: đường kính đồng tử nhỏ. Hình B: đường kính đồng tử lớn
 
-## 2.4. Sự thành lập hình ảnh trên võng mạc
+## Sự thành lập hình ảnh trên võng mạc
 
 Trung tâm quang học của mắt là điểm nút, nằm ở giao điểm của 1/3 giữa và 1/3 sau của thủy tinh thể. Các tia sáng khi đi qua điểm nút không bị khúc xạ (**Hình 39.7**). Góc ANB được gọi là góc thị giác, bình thường bằng một phút, nếu hình ảnh trên võng mạc có kích thước là 0,004 milimét. Hình ảnh này bị đảo ngược so với vật quan sát, nhưng vỏ não đã “quen” nhìn hình ảnh theo kiểu đảo ngược này.
 
@@ -13830,14 +13830,14 @@ Trung tâm quang học của mắt là điểm nút, nằm ở giao điểm củ
 
 **Hình 39.7.** Sự giống nhau giữa quang học của mắt và của máy chụp hình
 
-## 2.5. Thị lực
+## Thị lực
 
 Thị lực là khả năng nhận thức khoảng cách nhỏ nhất giữa hai đối tượng trong không gian, cho phép phân biệt hai điểm riêng rẽ của một vật, hay thấy được một lỗ hổng nhỏ nhất trong một ảnh liền. Thị lực cao nhất ở lõm trung tâm của điểm vàng. Để thử thị lực người ta dùng những chữ cái, chữ số hoặc vòng hở. Bề dày của các vạch và các kẽ hở đã được tính sao cho chúng được nhìn dưới góc thị giác bằng năm phút. Người được đo thị lực đứng cách xa bảng chữ khoảng 6 mét. Nếu người đó có thể đọc được các chữ nhỏ nhất cần phải đọc thì thị lực là 1. Nếu phải đứng gần hơn hoặc phải đứng xa hơn so với người bình thường thì thị lực (TL) được tính bằng tỉ số:
 
 TL = khoảng cách để người đo đọc được/khoảng cách để người bình thường đọc được.
 
-## 3. SỰ NHẬN CẢM ÁNH SÁNG
-### 3.1. Quang sắc tố
+## SỰ NHẬN CẢM ÁNH SÁNG
+### Quang sắc tố
 
 **Sơ đồ:**
 - Rhodopsin 11-cis retinal --> Photon Pico giây --> N+ - Opsin H --> All-trans
@@ -13848,7 +13848,7 @@ Hình 39.8. Tác dụng của ánh sáng trên rhodopsin. Các tế bào gậy v
 
 Ở trong tối, retinal 1 của rhodopsin ở dưới dạng 11-cis, nhưng khi tiếp xúc với ánh sáng, nó chuyển sang dạng all- trans (**Hình 39.8**). Sự biến đổi này tách dần retinal 1 ra khỏi opsin, dẫn đến sự thành lập của một số chất trung gian trong đó có metarhodopsin II. Cuối cùng opsin và retinal 1 all-trans tách rời hẳn ra. Trong tối retinal 1 all-trans được biến đổi trở lại thành 11-cis nhờ men retinal isomerase và ở dạng này nó sẽ tự động kết hợp trở lại với opsin để tái lập rhodopsin. Retinal 1 11-cis cũng được thành lập từ vitamin A 1 có trong đoạn ngoài của tế bào gậy và trong lớp sắc tố võng mạc.
 
-### 3.2. Cơ chế thành lập điện thế cảm thụ
+### Cơ chế thành lập điện thế cảm thụ
 
 Điện thế cảm thụ của tế bào gậy khác với hầu hết điện thế cảm thụ của các tế bào nhận cảm khác ở chỗ nó làm tăng cực màng tế bào. Cơ chế gây tăng cực diễn ra như sau. Đoạn trong của tế bào gậy bơm liên tục $\text{Na}^+$ từ tế bào ra ngoài, nên điện thế bên trong tế bào âm tính. Tuy nhiên trong tối các kênh $\text{Na}^+$ của đoạn ngoài đều mở nên $\text{Na}^+$ đi vào trở lại trong tế bào, làm cho điện thế bớt âm tính. Bình thường điện thế này vào khoảng –40 millivolts.
 
@@ -13858,7 +13858,7 @@ Khi bị kích thích bởi ánh sáng, rhodopsin được biến đổi thành 
 
 **Hình 39.9.** (A) Dòng $\text{Na}^+$ trong tối. (B) Sự hấp thu ánh sáng. Chú thích: RH*: rhodopsin hoạt hóa, T: transducing, PDE: phosphodiesterase, GC: guanylate cyclase, CGMP: guanosine monophosphate vòng, GTP: guanosine triphosphate
 
-## 3.3. Nhìn màu sắc
+## Nhìn màu sắc
 
 [Hình: Hình 39.10. Mức độ kích thích các tế bào nón bởi các ánh sáng đơn sắc: xanh dương, xanh lá cây vàng và đỏ]
 
@@ -13866,9 +13866,9 @@ Khi bị kích thích bởi ánh sáng, rhodopsin được biến đổi thành 
 
 Tất cả các màu đều do sự phối hợp theo tỉ lệ khác nhau của ba màu căn bản: màu đỏ, màu xanh lá cây và màu xanh dương. Tương ứng với ba màu này có ba loại tế bào nón: tế bào nón đỏ, tế bào nón xanh lá cây và tế bào nón xanh dương. Ánh sáng đơn sắc sẽ được hấp thu bởi ba loại tế bào nón này với mức độ khác nhau (**Hình 39.10**). Ví dụ ánh sáng màu cam được hấp thu bởi tế bào nón đỏ tới 99%, bởi tế bào nón xanh lá cây tới 42% và không bị hấp thu bởi tế bào nón xanh dương. Như vậy tỉ lệ kích thích các tế bào nón khác nhau của ánh sáng màu cam là 99:42:0 và nó được nhận thức trên vỏ não là màu cam. Tương tự như vậy, tỉ lệ 0:0:97 tương ứng với màu xanh dương, 31:67:36 tương ứng với màu xanh lá cây. Khi cả ba loại tế bào nón đều bị kích thích như nhau chúng ta sẽ có cảm giác ánh sáng trắng.
 
-## 4. ĐÁP ỨNG CỦA TẾ BÀO HẠCH
+## ĐÁP ỨNG CỦA TẾ BÀO HẠCH
 
-### 4.1. Vùng cảm thụ
+### Vùng cảm thụ
 
 Khái niệm về vùng cảm thụ là chìa khóa để hiểu ý nghĩa của các tín hiệu thị giác, không chỉ ở võng mạc, mà còn ở những giai đoạn tiếp theo. Vùng cảm thụ của một neuron trong hệ thống thị giác là một vùng của võng mạc mà khi bị kích thích bởi ánh sáng sẽ ảnh hưởng lên hoạt động của neuron đó (**Hình 39.11**). Ví dụ: khi thay đổi sự chiếu sáng của một vùng trên võng mạc mà tần số phát xung động của một neuron trong dây thần kinh thị giác tăng hay giảm thì đó là vùng cảm thụ của neuron đó. Vùng này được chia thành những vùng riêng biệt, có vùng làm tăng và có vùng ức chế hoạt động của neuron.
 
@@ -13876,7 +13876,7 @@ Khái niệm về vùng cảm thụ là chìa khóa để hiểu ý nghĩa của
 
 **Hình 39.11.** Vùng cảm thụ của một tế bào hạch
 
-### 4.2. Vùng cảm thụ của tế bào hạch
+### Vùng cảm thụ của tế bào hạch
 
 Phần lớn các tế bào hạch đều phát xung động ở trong tối. Chiếu sáng thích hợp sẽ làm thay đổi kiểu phát xung động. Tế bào hạch cũng có hai loại vùng cảm thụ: “on-center” và “off-center”. Khi chiếu sáng trung tâm của vùng cảm thụ “on-center” tế bào đáp ứng mạnh nhất, trong khi chiếu sáng vùng ngoại vi sẽ ức chế sự phát xung. Khi không còn chiếu vùng ngoại vi, tế bào sẽ có đáp ứng tắt mạnh (“off” discharge). Khi chiếu toàn bộ trung tâm lẫn ngoại vi tế bào đáp ứng yếu (**Hình 39.12**).
 
@@ -13908,40 +13908,40 @@ Thời gian (giây)
 
 Hình 39.12. Đáp ứng thị giác của các tế bào hạch "on-center" (màu trắng) và "off-center" (màu xám). Kích thích thị giác được đánh dấu màu vàng và đáp ứng tương ứng ở bên phải
 
-## 4.3. Phân loại tế bào hạch
+## Phân loại tế bào hạch
 
 Tế bào hạch được chia thành hai loại chính, tế bào M và tế bào P. Tế bào M tận cùng tại phần magnocellular (tế bào lớn) của thể gối ngoài trong khi tế bào P tận cùng tại phần parvocellular (tế bào nhỏ) của thể gối ngoài. Tế bào P có vùng cảm thụ nhỏ, có độ phân giải cao và nhạy cảm với màu sắc. Tế bào M có vùng cảm thụ lớn hơn, nhạy cảm hơn với những khác biệt về độ tương phản và sự chuyển động và truyền xung động nhanh hơn.
 
-## 4.4. Thông tin của tế bào hạch
+## Thông tin của tế bào hạch
 
 Tế bào hạch thông tin về những khác biệt trong vùng cảm thụ bằng cách so sánh độ chiếu sáng của trung tâm và vùng ngoại vi. Như vậy, chúng ghi nhận sự tương phản, đặc biệt ở vị trí bờ giới hạn của một hình ảnh (edge).
 
-## 5. THỂ GỐI NGOÀI
+## THỂ GỐI NGOÀI
 
 Mỗi thể gối ngoài đều nhận thông tin từ hai mắt, nhưng những thông tin này được giữ tách biệt. Thể gối ngoài có sáu lớp (Hình 39.13). Các lớp 2, 3 và 5 nhận thông tin từ võng mạc phía thái dương cùng bên còn các lớp 1, 4 và 6 nhận thông tin từ võng mạc phía mũi đối bên. Các vùng tương đương của hai võng mạc liên hệ với các neuron gần như chồng lên nhau trong thể gối ngoài, trong hai lớp xếp cặp với nhau. Tuy nhiên, thể gối ngoài còn được phân chia theo một kiểu khác. Các lớp 1 và 2 nhận thông tin từ các tế bào M, dẫn truyền nhanh, nhưng chỉ cho biết hình ảnh trắng đen. Các lớp từ 3 đến 6 nhận thông tin từ các tế bào P, cho biết chi tiết và màu sắc của hình ảnh. Các tế bào thể gối ngoài cũng hoạt động theo kiểu tế bào “on-center” và “off-center” như tế bào hạch.
 
 [Hình: Cấu trúc thể gối ngoài. Các lớp P (parvocellular) (6, 5, 4, 3) và các lớp M (magnocellular) (2, 1) được ngăn cách bởi các lớp K (koniocellular)]
 
-## 6. VỎ NÃO THỊ GIÁC
-### 6.1. Cấu trúc vỏ não thị giác
+## VỎ NÃO THỊ GIÁC
+### Cấu trúc vỏ não thị giác
 Vỏ não thị giác gồm sáu lớp. Riêng lớp 4 còn chia thành các lớp phụ là A, B, C$\alpha$ và C$\beta$. Các sợi trục của tế bào thể gối ngoài tạo synapse với tế bào hạch P tận cùng tại lớp 4A và 4C$\beta$. Từ các lớp này thông tin được dẫn truyền theo chiều dọc đến các lớp khác của vỏ não.
 
 Vỏ não thị giác còn được chia thành các cột tế bào, mỗi cột là một đơn vị chức năng. Mỗi cột sẽ giúp phân tích một trong các đặc điểm của hình ảnh. Giữa các cột này có những cột chuyên nhận thức màu sắc (blob). Ngoài ra, còn có những cột ưu thế mắt (ocular dominance column), nhận thông tin chủ yếu từ một bên mắt.
 
-### 6.2. Tế bào đơn giản
+### Tế bào đơn giản
 Tế bào vỏ não thị giác được chia thành hai loại chính, tế bào đơn giản và tế bào phức tạp. Phần lớn các tế bào đơn giản được tìm thấy trong lớp 4 và lớp 6. Chúng có nhiều kiểu vùng cảm thụ. **Hình 39.14** cho ví dụ về một tế bào đơn giản với vùng cảm thụ bao gồm một vùng trung tâm dài hẹp, hai bên là những vùng đối lập. Kích thích tốt nhất đối với tế bào này là một thanh sáng che lấp hoàn toàn vùng trung tâm và có một chiều nhất định, chỉ cần chệch ra khỏi hướng này một chút cũng làm giảm hiệu quả kích thích. Kích thích các vùng hai bên sẽ ức chế hoạt động của tế bào, hay làm giảm hiệu quả kích thích vùng trung tâm.
 
 Tế bào phức tạp có nhiều trong các lớp 2, 3 và 5. Chúng giống tế bào đơn giản ở chỗ nếu chiếu toàn bộ vùng cảm thụ sẽ không hiệu quả và cần có một chiều nhất định của giới hạn sáng – tối. Tuy nhiên, vị trí của tác nhân kích thích lại không quan trọng như đối với tế bào đơn giản, miễn sao nó rơi vào vùng cảm thụ thì tế bào sẽ đáp ứng. Như vậy, tế bào đơn giản định vị một thanh sáng có một vị trí nhất định trong vùng cảm thụ, trong khi tế bào phức tạp thông tin về chiều hướng mà không cần quy về một vị trí nhất định nào đó (Hình 39.15).
 
 [Hình: Hình 39.14. Đáp ứng của một tế bào đơn giản với những điểm sáng (A) và những thanh sáng (C). Vùng cảm thụ (B) có trung tâm hẹp, hai bên là hai vùng đối lập]
 
-## 6.3. Tế bào phức tạp
+## Tế bào phức tạp
 
 [Hình: Hình 39.15. Đáp ứng của một tế bào phức tạp. (A) Chiếu sáng bên trái, bên phải để trong tối thì có đáp ứng "on" (hình đầu tiên). Chiếu sáng bên phải và bên trái để trong tối (hình thứ 5) thì có đáp ứng "off". Không phải là chiều dọc thì kém hiệu quả hơn. (B) Vị trí của bờ giới hạn sáng tối trong vùng cảm thụ không quan trọng. Chiếu toàn bộ (hình cuối) sẽ không có đáp ứng]
 
 Tóm lại nếu chiếu một hình vuông sáng như trong Hình 39.16, các tế bào hạch bị kích thích mạnh nhất là các tế bào có độ tương phản cao nhất, nghĩa là có vùng trung tâm nằm kề giới hạn giữa các vùng sáng và tối. Các neuron thể gối ngoài cũng đáp ứng tương tự. Các tế bào vỏ não nếu có vùng cảm thụ nằm hoàn toàn trong tối hay trong sáng sẽ không truyền tín hiệu. Chỉ có những tế bào có vùng cảm thụ theo cùng hướng với các bờ giới hạn ngang hay dọc của hình vuông mới bị kích thích.
 
-## 7. LIÊN HỆ LÂM SÀNG
+## LIÊN HỆ LÂM SÀNG
 
 **7.1. Tật khúc xạ (Hình 39.17):** (1) viễn thị: nhãn cầu có đường kính ngắn hơn bình thường, nên các tia song song hội tụ ở phía sau võng mạc; (2) cận thị: nhãn cầu có đường kính dài hơn bình thường nên các tia song song hội tụ ở phía trước võng mạc; (3) loạn thị: độ cong của giác mạc không đồng đều, nên những điểm hội tụ trên võng mạc khác nhau làm hình ảnh bị mờ và (4) lão thị: thủy tinh thể không còn khả năng điều tiết.
 
@@ -14080,13 +14080,13 @@ ThS.BS. Bùi Diễm Khuê
 
 Tai có hai chức năng, chức năng nghe và chức năng tiền đình. Chức năng nghe giúp chúng ta hiểu được thế giới bên ngoài và nhất là hiểu được ngôn ngữ. Chức năng tiền đình thông tin về vị trí của đầu, từ đó có những phản xạ để ổn định thị giác và thăng bằng.
 
-## 1. HỆ THỐNG THÍNH GIÁC
+## HỆ THỐNG THÍNH GIÁC
 
-### 1.1. Cấu trúc hệ thống thính giác
+### Cấu trúc hệ thống thính giác
 
 Hệ thống thính giác được chia làm tai ngoài, tai giữa và tai trong (**Hình 40.1**).
 
-#### 1.1.1. Tai ngoài: tai ngoài bao gồm vành tai, ống tai ngoài. Vành tai hướng các âm thanh vào ống tai ngoài, ống tai ngoài dẫn truyền âm thanh đến màng nhĩ.
+#### Tai ngoài: tai ngoài bao gồm vành tai, ống tai ngoài. Vành tai hướng các âm thanh vào ống tai ngoài, ống tai ngoài dẫn truyền âm thanh đến màng nhĩ.
 
 [Hình: Cấu trúc tai]
 - Xương búa
@@ -14106,9 +14106,9 @@ Hệ thống thính giác được chia làm tai ngoài, tai giữa và tai tron
 
 **Hình 40.1. Cấu trúc tai**
 
-#### 1.1.2. Tai giữa: là một khoang chứa không khí nằm trong xương thái dương, ngăn cách với tai ngoài bằng màng nhĩ. Trong tai giữa có một chuỗi xương con, gồm xương búa, xương đe, xương bàn đạp. Xương búa gắn vào mặt sau của màng nhĩ, chân xương bàn đạp gắn vào cửa sổ bầu dục, mở vào tầng tiền đình của tai trong. Tai giữa còn liên hệ với tai trong qua cửa sổ tròn.
+#### Tai giữa: là một khoang chứa không khí nằm trong xương thái dương, ngăn cách với tai ngoài bằng màng nhĩ. Trong tai giữa có một chuỗi xương con, gồm xương búa, xương đe, xương bàn đạp. Xương búa gắn vào mặt sau của màng nhĩ, chân xương bàn đạp gắn vào cửa sổ bầu dục, mở vào tầng tiền đình của tai trong. Tai giữa còn liên hệ với tai trong qua cửa sổ tròn.
 
-### 1.1.3. Tai trong
+### Tai trong
 
 [Hình: Hình 40.2. Cấu trúc ốc tai]
 - (a) Giải phẫu đại thể tai giữa và ốc tai, với ốc tai được mở một phần
@@ -14148,7 +14148,7 @@ Hệ thống thính giác được chia làm tai ngoài, tai giữa và tai tron
 
 Còn được gọi là mê đạo, gồm một hệ thống ống nằm trong xương thái dương. Mê đạo xương chứa ngoại dịch còn mê đạo màng chứa nội dịch. Mê đạo màng được chia thành cơ quan thính giác là ốc tai và cơ quan tiền đình là ống bán khuyên, soan nang và cầu nang. Ốc tai là một ống hình xoắn ốc, chia làm ba tầng do hai màng Reissner và màng nền. Màng Reissner ngăn cách tầng tiền đình và tầng giữa. Màng nền ngăn cách tầng giữa và tầng nhĩ (**Hình 40.2.a**). Tầng tiền đình có cửa sổ bầu dục, tầng nhĩ có cửa sổ tròn; cả hai tầng đều chứa ngoại dịch, thông thương với nhau ở đỉnh ốc tai qua lỗ ốc tai. Tầng giữa chứa nội dịch, không thông thương với hai tầng kia. Màng Reissner rất mỏng, không cản trở sự dẫn truyền âm thanh từ tầng tiền đình sang tầng giữa. Nhiệm vụ của nó là duy trì chất dịch đặc biệt trong tầng giữa là nội dịch, do các dải mạch sản xuất. Màng nền được cấu tạo bởi sợi nền, xuất phát từ trục xương của ốc tai. Các sợi nền cố định ở một đầu còn đầu kia tự do nên có thể rung chuyển dễ dàng. Từ đáy đến đỉnh ốc tai các sợi nền ngày càng dài hơn nhưng đường kính ngày càng nhỏ hơn. Do đó, càng gần đáy ốc tai các sợi càng ngắn và cứng hơn, có thể rung với tần số cao, còn càng gần đỉnh các sợi càng dài và mềm hơn nên chỉ rung với tần số thấp. Nằm trên màng nền là cơ quan nhận cảm âm thanh, được gọi là cơ quan Corti (**Hình 40.2.b**). Cơ quan Corti được cấu tạo bởi tế bào lông, đỉnh có các lông và đáy tiếp xúc với các dây thần kinh ốc tai. Có ba hàng tế bào lông ngoài và một hàng tế bào lông trong (**Hình 40.2.c**). Phần trên các lông đều được cố định trong màng lưới; đỉnh các lông của tế bào lông ngoài nằm ngay trong màng mái, còn đỉnh các lông tế bào lông trong chỉ đụng vào màng mái. Màng lưới được chống đỡ bởi các trụ Corti gắn với màng nền nên khi di chuyển, bộ ba màng nền, trụ Corti và màng lưới hợp thành một đơn vị duy nhất.
 
-## 1.2. Âm thanh
+## Âm thanh
 
 Âm thanh được tạo ra từ sự dồn ép và giãn nở các sóng di chuyển trong không khí hoặc trong các môi trường đàn hồi như nước. Tần số âm thanh được đo bằng số chu kỳ/giây, hay hertz (Hz). Mỗi âm đơn độc được tạo bởi một sóng hình sin ở một tần số nhất định. Ngoài tần số, mỗi âm đơn độc còn đặc trưng bởi biên độ và pha (**Hình 40.3**). Tuy nhiên, hầu hết âm thanh trong tự nhiên là hỗn hợp của các âm đơn độc. Tiếng ồn là âm thanh không mong muốn và có thể có bất kỳ thành phần nào của âm đơn độc. Âm thanh truyền trong không khí với vận tốc khoảng $335\text{ m/giây}$. Các sóng liên quan với các thay đổi áp suất nhất định, gọi là thanh áp (áp suất âm thanh). Đơn vị của thanh áp là $\text{N/m}^2$, nhưng thanh áp thường được biểu diễn dưới dạng mức thanh áp (sound pressure level). Đơn vị của mức thanh áp là decibel (dB): [Mức thanh áp = 20 log P/Pr]; với P là thanh áp, Pr là thanh áp tham khảo ($0,0002\text{ dyne/cm}^2$, ngưỡng tuyệt đối ở tần số $1.000\text{ Hz}$ với tai người). Âm thanh có cường độ lớn hơn ngưỡng 10 lần có mức thanh áp là $20\text{ dB}$, lớn hơn ngưỡng 100 lần có mức thanh áp là $40\text{ dB}$.
 
@@ -14174,11 +14174,11 @@ Khi bị sóng âm tác dụng lên, màng nhĩ hoạt động theo kiểu nhô 
 
 Hình 40.4. Tế bào lông trong ốc tai bị kích thích khi màng nền di chuyển lên xuống do sự chênh lệch áp suất của dịch giữa tầng tiền đình và tầng nhĩ. (A) Màng nền di chuyển lên, các lông của tế bào lông bị đẩy theo chiều kích thích. (B) Vào thời điểm giữa của dao động, các lông về vị trí nghỉ. (C) Màng nền di chuyển xuống các lông bị đẩy theo chiều ức chế
 
-## 1.3.3. Ốc tai
+## Ốc tai
 
 Khi cửa sổ bầu dục bị đẩy vào trong, các sợi nền ở đáy ốc tai bị đẩy về phía cửa sổ tròn và vì chúng có tính đàn hồi nên tạo ra các sóng lan truyền dọc theo màng nền. Sóng này lúc đầu thường yếu, nhưng sẽ mạnh tối đa khi cùng pha với đoạn màng nền có tần số tự nhiên tương ứng với tần số của âm thanh. Tại đây tất cả năng lượng của sóng âm đã được sử dụng nên sau khi đạt biên độ tối đa, sóng yếu dần và mất hẳn. Sóng âm có tần số cao kích thích tối đa màng nền gần đáy ốc tai, còn sóng âm có tần số thấp kích thích tối đa màng nền gần đỉnh ốc tai. Khi màng nền di chuyển lên, màng lưới di chuyển lên và vào trong. Khi màng nền di chuyển xuống, màng lưới di chuyển xuống và ra ngoài (**Hình 40.4**). Trong các chuyển động này, vì màng mái cố định, nên lông của tế bào lông bị đẩy xẹp xuống. Khi các lông bị đẩy về phía lông cao nhất các kênh ion mở ra, $K^+$ tràn vào ở đỉnh gây khử cực màng, đó là điện thế cảm thụ. Ở đáy tế bào, $Ca^{2+}$ vào nhiều hơn, kích thích sự phóng thích chất dẫn truyền trung gian vào khe synapse giữa tế bào lông và neuron thính giác. Khi các lông bị đẩy về phía ngược lại một số kênh ion đóng lại, trong khi $K^+$ vẫn được bơm liên tục ra ngoài, nên màng tế bào ở đỉnh tăng cực. Ở đáy, $Ca^{2+}$ tràn vào ít hơn, làm giảm sự phóng thích chất dẫn truyền thần kinh vào khe synapse: neuron thính giác giảm phát xung động. Mặc dù tế bào lông trong ít hơn tế bào lông ngoài nhưng 90% các neuron thính giác bị kích thích bởi tế bào lông trong. Tế bào lông ngoài có thể thay đổi chiều dài, ảnh hưởng lên sự chuyển động của màng nền qua đó kiểm soát sự nhạy cảm của tế bào lông trong đối với các âm thanh khác nhau. Các tế bào lông ngoài nhận các tín hiệu từ thân não.
 
-## 1.3.4. Sự phân biệt cường độ và tần số âm thanh
+## Sự phân biệt cường độ và tần số âm thanh
 
 [Hình: Vỏ não, Vỏ não thính giác, Đồi thị, Thể gối trong, Não giữa, Lồi não dưới, Hành não, Nhân ốc tai (Lưng), (Bụng), Thần kinh ốc tai, Nhân trám trên, Ốc tai]
 
@@ -14190,31 +14190,31 @@ Khi cửa sổ bầu dục bị đẩy vào trong, các sợi nền ở đáy �
 
 Cường độ âm thanh được phân biệt dựa trên ba yếu tố: (1) âm thanh càng lớn, sự rung chuyển màng nền càng mạnh, nên tế bào lông bị kích thích mạnh hơn, làm tăng sự phát xung động trong dây thần kinh thính giác; (2) âm thanh càng lớn càng có nhiều tế bào lông trên màng nền bị kích thích, do đó xung động được dẫn truyền qua nhiều dây thần kinh và (3) tế bào lông ngoài chỉ bị kích thích khi sự rung chuyển của màng nền đạt đến một cường độ nào đó, nên việc các tế bào này bị kích thích có nghĩa là âm thanh phải rất lớn. Sự phân biệt tần số âm thanh tùy vào nơi màng nền bị kích thích tối đa. Tần số càng cao, nơi bị kích thích tối đa càng gần đáy ốc tai, tần số càng thấp nơi bị kích thích tối đa càng gần đỉnh (Hình 40.5).
 
-## 1.4. Cơ chế thính giác trung ương
+## Cơ chế thính giác trung ương
 
-### 1.4.1. Đường dẫn truyền thính giác
+### Đường dẫn truyền thính giác
 
 Từ đáy các tế bào lông xung động được truyền về thân neuron nằm trong trụ ốc tai, rồi theo các sợi trục đến các nhân ốc tại hành não. Phần lớn các neuron thứ hai bắt chéo, tận cùng tại nhân trám trên (superior olivary nuclei) đối bên. Từ các nhân trám, các dây thần kinh đi trong dải thính giác bên, tận cùng tại lồi não dưới. Từ lồi não dưới các dây thần kinh đi đến thể gối trong và cuối cùng đến vỏ não thính giác trong thùy thái dương (Hình 40.6).
 
-### 1.4.2. Vỏ não thính giác
+### Vỏ não thính giác
 
 Vỏ não thính giác có những cột tế bào đáp ứng chuyên biệt với những tần số âm thanh khác nhau. Có một số neuron có vai trò kết hợp các tần số âm thanh khác nhau với nhau, hoặc kết hợp tần số với các đặc điểm khác của âm thanh. Vỏ não thính giác cũng cần thiết để nhận thức các kiểu âm thanh khác nhau. Con vật thí nghiệm đã được huấn luyện để đáp ứng với một kiểu âm thanh nào đó sẽ không còn khả năng này nếu bị cắt bỏ vỏ não thính giác.
 
 Để khu trú âm thanh vỏ não thính giác dựa vào hai yếu tố: (1) sự sai biệt về thời gian giữa lúc âm thanh đến một bên tai và đến tai bên kia và (2) sự sai biệt về cường độ âm thanh giữa hai bên tai.
 
-## 1.5. Liên hệ lâm sàng
+## Liên hệ lâm sàng
 
-### 1.5.1. Điếc
+### Điếc
 
 Có hai loại điếc: (1) điếc thần kinh do tổn thương ốc tai hay đường dẫn truyền thần kinh thính giác và (2) điếc dẫn truyền do cản trở sự dẫn truyền âm thanh đến ốc tai. Nguyên nhân gây điếc thần kinh có thể do dùng thuốc làm tổn thương tế bào lông như streptomycine, gentamycine, kanamycine,... hay do tiếng ồn, u thần kinh. Nguyên nhân gây điếc dẫn truyền có thể do ống tai ngoài bị bít (vật lạ, ráy tai), chuỗi xương con bị hủy, màng nhĩ dày lên, xương bàn đạp dính chặt vào cửa sổ bầu dục (xơ cứng tai).
 
-### 1.5.2. Máy đo thính lực
+### Máy đo thính lực
 
 Máy đo thính lực cho người được đo nghe những âm thanh chuẩn với những tần số khác nhau. Ở mỗi tần số ngưỡng kích thích tương ứng được ghi nhận. Đo thính lực cho phép xác định mức độ điếc và giới hạn vùng âm thanh bị ảnh hưởng nhiều nhất. Trong điếc thần kinh sự giảm dẫn truyền âm thanh qua không khí (air conduction) và qua xương (bone conduction) đều xảy ra. Trong điếc dẫn truyền sự dẫn truyền qua không khí giảm nhiều trong khi sự dẫn truyền qua xương không bị ảnh hưởng.
 
-# 2. HỆ THỐNG TIỀN ĐÌNH
+# HỆ THỐNG TIỀN ĐÌNH
 
-## 2.1. Cấu trúc hệ thống tiền đình
+## Cấu trúc hệ thống tiền đình
 
 Hệ thống tiền đình bao gồm các ống bán khuyên, soan nang và cầu nang (Hình 40.7). Ở mỗi bên tai có ba ống bán khuyên nằm thẳng góc với nhau: ống ngang, ống trước và ống sau. Ở đáy mỗi ống có một phần phình ra, gọi là bóng. Tất cả các bóng đều đổ vào soan nang. Soan nang nối với cầu nang, cầu nang nối với ốc tai, nên nội dịch sản xuất trong ốc tai có thể đến hệ thống tiền đình.
 
@@ -14245,8 +14245,8 @@ Trong bóng của ống bán khuyên có mào thính giác là biểu mô nhận
 
 **Hình 40.8. Mào bóng bên trong bóng**
 
-## 2.2. Sự nhận cảm tiền đình
-### 2.2.1. Các ống bán khuyên
+## Sự nhận cảm tiền đình
+### Các ống bán khuyên
 Các ống bán khuyên bị kích thích trong các chuyển động tròn tăng tốc của đầu. Sự kích thích xảy ra tối đa khi mặt phẳng chuyển động thẳng góc với mặt phẳng của ống bán khuyên. Trong giai đoạn tăng tốc, nội dịch di chuyển về phía ngược lại với chiều chuyển động. Vòm bị méo đi, các lông bị đẩy về một phía. Nếu các lông nổi bị đẩy về phía lông cố định, màng tế bào ở đỉnh tăng tính thấm đối với các cation và khử cực. Khi tế bào khử cực, chất dẫn truyền thần kinh được phóng thích nhiều vào khe synapse, làm tăng sự phát xung trong thần kinh tiền đình. Còn nếu các lông nổi bị đẩy xa khỏi lông cố định, mảng tế bào tăng cực, chất dẫn truyền thần kinh được phóng thích ít hơn và sự phát xung động trong thần kinh tiền đình chậm lại hay ngưng hẳn (**Hình 40.9**). Trong giai đoạn chuyển động với vận tốc ổn định, vòm không còn bị méo, trở về vị trí thẳng. Trong giai đoạn giảm tốc, vòm bị méo theo chiều ngược lại với lúc tăng tốc.
 
 **Sơ đồ: Chuyển động xoay đầu**
@@ -14257,7 +14257,7 @@ Các ống bán khuyên bị kích thích trong các chuyển động tròn tăn
 
 [Hình: Hình 40.9. Tác dụng của chuyển động xoay đầu sang trái trên sự phát xung động của các dây thần kinh tiền đình của các ống bán khuyên nằm ngang]
 
-## 2.2.2. Soan nang và cầu nang
+## Soan nang và cầu nang
 
 Tế bào lông trong vết soan nang và vết cầu nang được sắp xếp nhiều hướng khác nhau. Nếu so với một cái gờ trong vết soan nang và vết cầu nang gọi là striola, thì tế bào lông của vết soan nang đều hướng về phía striola, trong khi trong vết cầu nang tế bào lông hướng ngược lại với striola. Soan nang và cầu nang bị kích thích trong chuyển động thẳng tăng tốc. Sự tăng tốc theo chiều nào sẽ làm xê dịch sỏi tai theo chiều ngược lại. Tùy theo các lông nổi bị đẩy đến gần hay ra xa khỏi lông cố định, sự phát xung động trong các dây thần kinh giảm. Tuy nhiên, ngay cả khi đầu không chuyển động các dây thần kinh này vẫn phát xung động để giúp cơ thể điều chỉnh tư thế ở mỗi lúc. Màng sỏi tai có tỉ trọng gấp đôi tỉ trọng của nội dịch, nên các chuyển động liên quan đến trọng lực đều ảnh hưởng lên màng sỏi tai. Neuron từ các vết soan nang và vết cầu nang gia nhập với neuron từ mào thính giác tạo thành dây thần kinh tiền đình.
 
@@ -14268,22 +14268,22 @@ Tế bào lông trong vết soan nang và vết cầu nang được sắp xếp 
 
 Hình 40.10. (A) Vết cầu nang; (B) Vết soan nang
 
-### 2.2.3. Cơ chế tiền đình trung ương
+### Cơ chế tiền đình trung ương
 Từ đáy các tế bào lông xung động được dẫn truyền về thân neuron nằm trong hạch Scarpa rồi theo sợi trục đến các nhân tiền đình trong hành não và cầu não. Từ nhân tiền đình các neuron thứ hai đi tiếp đến các nhân vận nhãn, tủy gai, hệ lưới và lồi não trên để gây ra các phản xạ nhằm điều chỉnh tư thế và ổn định thị giác (Hình 40.11).
 
-### 2.2.4. Các phản xạ tiền đình
-#### 2.2.4.1. Phản xạ tiền đình mắt
+### Các phản xạ tiền đình
+#### Phản xạ tiền đình mắt
 Phản xạ này được thực hiện khi đầu xoay tròn, có vai trò ổn định thị giác trong khi đầu xoay nhanh. Lúc bắt đầu chuyển động mắt di chuyển chậm theo chiều ngược lại với chiều chuyển động. Đầu vẫn tiếp tục xoay thì đến một lúc nào đó mắt lại di chuyển nhanh cùng với chiều chuyển động của đầu. Khi có một mục tiêu thị giác mới mắt lại di chuyển chậm theo chiều ngược lại với đầu. Các cử động này của mắt được gọi là rung giật nhãn cầu. Theo quy ước chiều của rung giật nhãn cầu là chiều của chuyển động nhanh của mắt (Hình 40.12).
 
-#### 2.2.4.2. Phản xạ tiền đình sống
+#### Phản xạ tiền đình sống
 Xung động từ nhân tiền đình được dẫn truyền đến tủy gai trong các bó tiền đình sống trong và ngoài. Bó tiền đình sống trong gây co cơ cổ và bó tiền đình sống ngoài gây co cơ duỗi để chống đỡ cơ thể. Khi đầu xoay về một bên, cơ duỗi bên đó co lại để ngăn cơ thể không ngã về bên đó khi đầu tiếp tục xoay. Hoặc khi cơ thể nghiêng về phía trước các chi phía trước duỗi ra và phía sau co lại.
 
 [Hình: Hình 40.11 (trái). Liên hệ giữa các nhân tiền đình với tủy gai, mê đạo, tiểu não, hệ lưới và lồi não trên. Hình 40.12 (phải). Phản xạ tiền đình mắt. Xoay đầu sang trái sẽ gây kích thích ống bán khuyên ngang bên trái và ức chế ống ngang đối bên. Tăng xung động hướng tâm gây kích thích các tế bào chính của nhân tiền đình ở thân não, từ đó kích thích neuron vận động của cơ thẳng trong cùng bên và cơ thẳng ngoài đối bên, gây xoay mắt sang phải. Hiệu ứng này nhằm duy trì hướng nhìn vào một điểm trong không gian, ngay cả khi đầu bị lệch sang một bên]
 
-## 2.3. Liên hệ lâm sàng
-### 2.3.1. Chóng mặt (vertigo): là ảo giác về chuyển động (thường là xoay tròn) trong khi thực tế không có chuyển động nào cả. Chóng mặt thường đi kèm với triệu chứng của hệ thần kinh thực vật như buồn nôn, nôn, đổ mồ hôi, xanh xao. Cơ thể dùng ba hệ thống liên hợp để xác định vị trí của chính nó trong không gian: hệ tiền đình, cho cảm giác về vị trí và sự xoay của đầu; hệ thị giác, cung cấp thông tin không gian về môi trường bên ngoài và hệ cảm giác thân thể, cung cấp thông tin từ thụ thể khớp, da và cơ về vị trí chi. Các dạng chóng mặt phát sinh từ những rối loạn ở các hệ thống này.
-### 2.3.2. Rối loạn tiền đình: tổn thương hệ thống tiền đình gây các triệu chứng khó chịu như ù tai, chóng mặt, mất điều hòa cử động. Nguyên nhân có thể là do viêm dây thần kinh tiền đình, viêm tai giữa, rối loạn điện giải. Cảm giác say tàu xe là do hệ thống tiền đình bị kích thích quá mức. Triệu chứng bao gồm xanh xao, đổ mồ hôi, ngáp, chảy nước miếng, nôn, tiêu chảy, chóng mặt.
-### 2.3.3. Khảo sát chức năng tiền đình
+## Liên hệ lâm sàng
+### Chóng mặt (vertigo): là ảo giác về chuyển động (thường là xoay tròn) trong khi thực tế không có chuyển động nào cả. Chóng mặt thường đi kèm với triệu chứng của hệ thần kinh thực vật như buồn nôn, nôn, đổ mồ hôi, xanh xao. Cơ thể dùng ba hệ thống liên hợp để xác định vị trí của chính nó trong không gian: hệ tiền đình, cho cảm giác về vị trí và sự xoay của đầu; hệ thị giác, cung cấp thông tin không gian về môi trường bên ngoài và hệ cảm giác thân thể, cung cấp thông tin từ thụ thể khớp, da và cơ về vị trí chi. Các dạng chóng mặt phát sinh từ những rối loạn ở các hệ thống này.
+### Rối loạn tiền đình: tổn thương hệ thống tiền đình gây các triệu chứng khó chịu như ù tai, chóng mặt, mất điều hòa cử động. Nguyên nhân có thể là do viêm dây thần kinh tiền đình, viêm tai giữa, rối loạn điện giải. Cảm giác say tàu xe là do hệ thống tiền đình bị kích thích quá mức. Triệu chứng bao gồm xanh xao, đổ mồ hôi, ngáp, chảy nước miếng, nôn, tiêu chảy, chóng mặt.
+### Khảo sát chức năng tiền đình
 Các ống bán khuyên bị kích thích tối đa khi mặt phẳng chuyển động thẳng góc với mặt phẳng của ống bán khuyên. Có thể kích thích ống bán khuyên ngang bằng cách xoay tròn bệnh nhân trong tư thế ngồi thẳng hoặc làm lạnh ống bán khuyên.
 
 ## CÂU HỎI TỰ LƯỢNG GIÁ
@@ -14380,13 +14380,13 @@ ThS.BS. Bùi Diễm Khuê
 
 Vị giác và khứu giác được gọi là các giác quan hóa học, vì tác nhân kích thích là các chất hóa học có trong thức ăn, nước uống và không khí. Chúng giúp chúng ta tránh được các chất độc hại, chọn lựa những thức ăn ưa thích và góp phần kích thích quá trình tiêu hóa.
 
-## 1. VỊ GIÁC
+## VỊ GIÁC
 
-### 1.1. Các vị căn bản
+### Các vị căn bản
 
 Các vị khác nhau mà chúng ta cảm nhận được là kết quả của sự phối hợp theo những tỉ lệ khác nhau của năm vị căn bản: mặn, ngọt, chua, đắng và "umami". Vị mặn là do sự hiện diện của các muối bị ion hóa, chủ yếu là các cation. Vị ngọt do rất nhiều chất, phần lớn là chất hữu cơ (đường, rượu, glycol, aldehyde,...). Vị chua là do các acid. Vị đắng do nhiều chất gây ra, đặc biệt là các chất có chứa nitrogen và alkaloid (caffein, nicotin, strychnin,...). Vị umami là vị của các thức ăn chứa L-glutamate (bột điều vị trích từ thịt). Tiêu biểu cho các vị mặn, ngọt, chua và đắng lần lượt là muối NaCl, sucrose, acid chlorhydric và quinine.
 
-### 1.2. Nụ vị giác
+### Nụ vị giác
 
 [Hình: Nụ vị giác. S: tế bào nâng đỡ]
 - Lỗ vị giác
@@ -14404,7 +14404,7 @@ Nụ vị giác gồm chủ yếu hai loại tế bào: tế bào vị giác và
 
 **Hình 41.3** Sự phân bố các vị căn bản trên mặt lưỡi
 
-## 1.3. Kích thích vị giác
+## Kích thích vị giác
 
 Tế bào vị giác đáp ứng với kích thích vị giác bằng sự khử cực gọi là điện thế cảm thụ. Chất có vị gắn vào một thụ thể trên màng lông vị giác, làm mở các kênh ion, gây ra sự khử cực. Khi tế bào khử cực, $\text{Ca}^{++}$ tràn vào tế bào, làm tăng sự phóng thích chất dẫn truyền thần kinh, kích thích dây thần kinh vị giác. Cơ chế gây khử cực màng thay đổi tùy loại kích thích. Vị mặn được tạo ra do $\text{Na}^{+}$ đi vào tế bào qua các kênh ở đỉnh. Vị chua là do $\text{H}^{+}$ làm đóng kênh kali hay đi vào tế bào qua các kênh ion. Vị ngọt và vị đắng là do các chất ngọt và đắng gắn vào các thụ thể kết hợp với protein G, hoạt hóa hệ thống chất truyền tin thứ hai. Một số chất đắng cũng có thể gây đóng kênh kali (**Hình 41.4**). Lúc đầu sự phát xung động trong các dây thần kinh rất mạnh, nhưng trong vòng hai giây sự phát xung chậm lại và giữ nguyên như vậy trong thời gian còn tiếp xúc với chất kích thích. Ngưỡng kích thích vị giác thay đổi tùy theo chất kích thích, thấp nhất đối với vị đắng vì vị này này rất quan trọng để phát hiện các độc tố trong thức ăn. và nồng độ các chất phải thay đổi khoảng 30% thì sự khác biệt về cường độ mới được phát hiện. Vị của thức ăn chính là do sự tổng hợp của năm loại vị, nhưng còn có vai trò của các yếu tố khác như độ đặc lỏng, nhiệt độ, mùi và sự kích thích của cảm giác đau (cay).
 
@@ -14416,9 +14416,9 @@ Tế bào vị giác đáp ứng với kích thích vị giác bằng sự khử
 
 **Hình 41.4.** Cơ chế nhận cảm vị giác. Muối (A) và acid (B) đi vào tế bào qua các kênh ion hay gây đóng các kênh $K^+$. (C) Một số chất đắng gây đóng kênh $K^+$ gây khử cực. (D) Chất ngọt và acid amin (bột ngọt - umami) gắn vào các thụ thể kết hợp với protein G để hoạt hóa hệ thống chất truyền tin thứ hai
 
-## 1.4. Cơ chế vị giác trung ương
+## Cơ chế vị giác trung ương
 
-### 1.4.1. Đường thần kinh vị giác:
+### Đường thần kinh vị giác:
 Từ $2/3$ trước của lưỡi, các xung động vị giác đi trong dây thần kinh V (**Hình 41.5**) rồi theo nhánh nhĩ vào dây thần kinh VII. Từ $1/3$ sau của lưỡi chúng đi trong dây thần kinh IX. Từ đáy lưỡi và các vùng khác của hầu chúng đi trong dây thần kinh X. Tất cả các dây thần kinh vị giác đều tận cùng tại nhân bó đơn độc. Neuron II đến vùng gian não và đồi thị. Neuron III tận cùng tại hồi đỉnh lên và thùy đảo. Từ bó đơn độc, một phần lớn các xung động được truyền đến các nhân nước bọt để làm bài tiết nước bọt khi ăn.
 
 [Hình: Đường thần kinh vị giác]
@@ -14438,23 +14438,23 @@ Từ $2/3$ trước của lưỡi, các xung động vị giác đi trong dây t
 
 **Hình 41.5.** Đường thần kinh vị giác
 
-### 1.4.2. Tính thích nghi của vị giác:
+### Tính thích nghi của vị giác:
 vị giác có tính thích nghi rất nhanh, thường thực hiện chỉ trong vòng một phút. Cơ chế thích nghi này là do hệ thần kinh trung ương, nhưng nó diễn ra như thế nào thì hiện nay vẫn chưa rõ.
 
 1.5. Liên hệ lâm sàng
 
 Vị giác được khám bằng cách cho tác dụng các chất thử nghiệm lên hai phần ba trước và một phần ba sau của lưỡi ở mỗi bên. Tránh không cho chất thử nghiệm hòa tan với nước bọt vì như vậy nó có thể lan đến các vùng khác nhau của lưỡi. Các rối loạn vị giác thường gặp: mất vị giác (ageusia), giảm vị giác (hypogeusia), rối loạn vị giác (dysgeusia).
 
-# 2. KHỨU GIÁC
+# KHỨU GIÁC
 
-## 2.1. Niêm mạc khứu giác
+## Niêm mạc khứu giác
 
 Niêm mạc khứu giác nằm ở phía trên xoang mũi, có diện tích khoảng 5 $cm^2$, được cấu tạo bởi tế bào khứu giác và tế bào nâng đỡ (**Hình 41.6**). Vị trí của niêm mạc khứu giác được xem là nơi trong cơ thể mà hệ thần kinh ở gần môi trường bên ngoài nhất. Mỗi tế bào khứu giác là một neuron với một đuôi gai ngắn, dày, phình ra ở phần tận cùng, gọi là gậy khứu giác (olfactory rod). Từ các gậy này các lông khứu giác (olfactory hair) phát triển đến bề mặt niêm mạc khứu giác (**Hình 41.7**). Sợi trục của tế bào khứu giác đi qua tấm sàng đến tận cùng tại hành khứu. Niêm mạc khứu giác luôn được phủ lên bởi chất nhầy, có nhiệm vụ bảo vệ niêm mạc đối với những chất độc hại trong không khí. Các chất có mùi phải hòa tan trong chất nhầy để đến kích thích các lông khứu giác. Tế bào khứu giác được thay thế liên tục, mỗi tế bào tồn tại khoảng 1 – 2 tháng và các tế bào mới phát xuất từ màng đáy.
 
 [Hình: Hình 41.6. Niêm mạc khứu giác]
 [Hình: Hình 41.7. Tế bào khứu giác]
 
-## 2.2. Kích thích khứu giác
+## Kích thích khứu giác
 
 Chất có mùi khuếch tán vào trong chất nhầy rồi gắn vào các protein gắn mùi trên màng các lông khứu giác. Phần bên trong của thụ thể kết hợp với protein G, gồm ba tiểu đơn vị. Khi thụ thể bị kích thích tiểu đơn vị $a$ được phóng thích, hoạt hóa adenyl cyclase, làm tăng AMP vòng. AMP vòng làm mở các kênh cation, dẫn đến khử cực màng. Cơ chế khác là hoạt hóa phospholipase C, làm tăng $IP_3$, tác dụng trực tiếp trên kênh calci (**Hình 41.8**). Khi tế bào khứu giác bị khử cực, điện thế động lan truyền theo sợi trục đến hệ thần kinh trung ương.
 
@@ -14464,9 +14464,9 @@ Hình 41.8. Cơ chế nhận cảm khứu giác. PLC: phospholipase C; AC: adeny
 
 Khác với vị giác chỉ có năm vị căn bản người ta cho rằng có khoảng 100 mùi căn bản. Nồng độ của một chất có mùi phải thay đổi khoảng 30% thì sự khác biệt mới được cảm nhận. Trong mỗi chu kỳ hô hấp phần lớn không khí chỉ đi qua phần dưới xoang mũi nên muốn làm tăng khứu giác phải hít vào mạnh để làm tăng lượng không khí đến tiếp xúc với niêm mạc khứu giác. Khứu giác cũng có tính thích nghi và sự thích nghi này chuyên biệt với từng mùi.
 
-## 2.3. Cơ chế khứu giác trung ương
+## Cơ chế khứu giác trung ương
 
-### 2.3.1. Đường thần kinh khứu giác
+### Đường thần kinh khứu giác
 
 [Hình: Sơ đồ cấu trúc hành khứu với các nhãn chỉ dẫn: Tế bào hạt, Tế bào quanh cầu khứu, Tế bào mũ, Cầu khứu, Tấm sàng, Dây thần kinh khứu giác, Màng đáy, Thụ thể khứu giác, Tế bào nâng đỡ, Niêm mạc khứu giác]
 
@@ -14655,7 +14655,7 @@ Phản xạ tủy tuân theo những quy luật chung của các phản xạ kh�
 - Quy luật khuếch tán: nếu tiếp tục tăng cường độ kích thích lên nữa, thì phản xạ sẽ đi từ sau ra trước của cùng bên bị kích thích.
 - Quy luật toàn thể: nếu kích thích với cường độ quá mạnh, phản xạ sẽ lan truyền khắp cơ thể, tất cả các cơ đều co.
 
-## 2.1.2. Phân tích một cung phản xạ tủy
+## Phân tích một cung phản xạ tủy
 
 Một cung phản xạ tủy gồm năm phần (**Hình 42.1**): **(1)** bộ phận nhận cảm (da, gân, niêm mạc,...); **(2)** sợi thần kinh dẫn truyền vào là sợi cảm giác vào tủy gai qua rễ sau; **(3)** trung ương thần kinh là chất xám của tủy gai; **(4)** sợi thần kinh dẫn truyền ra là sợi vận động từ rễ trước tủy gai đi ra và **(5)** cơ quan đáp ứng (cơ, tuyến). Cung phản xạ tủy gai gồm hai hoặc ba neuron.
 
@@ -14668,15 +14668,15 @@ Một cung phản xạ tủy gồm năm phần (**Hình 42.1**): **(1)** bộ ph
 
 **Hình 42.1.** Sơ đồ cung phản xạ tủy (theo West J.B. Physiological Basis of Medical Practice, $12^{\text{th}}$ ed., Williams & Wilkins, Baltimore, USA, 1990, trang 1072)
 
-### 2.1.2.1. Loại cung phản xạ hai neuron (phản xạ một synapse):
+### Loại cung phản xạ hai neuron (phản xạ một synapse):
 thời gian tiềm tàng ngắn ($0,5 - 0,9\text{ ms}$), thường là những phản xạ bắt nguồn từ những thụ thể thoi cơ ở ngay bên trong cơ. Loại cung phản xạ này gồm: neuron cảm giác hình chữ T có đuôi gai xuất phát từ bộ phận nhận cảm, có thân nằm ở hạch gai và sợi trục đi vào sừng sau của tủy gai, đến sừng trước cùng bên thì tiếp xúc với thân neuron vận động có sợi trục đi đến cơ quan đáp ứng.
 
-### 2.1.2.2. Cung phản xạ ba neuron (phản xạ đa synapse):
+### Cung phản xạ ba neuron (phản xạ đa synapse):
 thời gian tiềm tàng của loại phản xạ này tương đối dài ($3 - 5\text{ ms}$). Các sợi thần kinh hướng tâm của loại phản xạ đa synapse là các sợi bắt nguồn chủ yếu từ các thụ thể ở gân Golgi, thụ thể nông ngoài da, thụ thể da hoặc các sợi không có myelin đi từ da và cơ.
 
-## 2.1.3. Một số phản xạ tủy
+## Một số phản xạ tủy
 
-### 2.1.3.1. Phản xạ căng cơ (muscle stretch reflex)
+### Phản xạ căng cơ (muscle stretch reflex)
 
 Phản xạ căng cơ gây ra bởi sự căng của lớp cân cơ: do tính mẫn cảm và áp lực của lớp cân cơ, nên khi gõ vào bụng cơ (thoi cơ) gây tác dụng làm căng đột ngột làm cơ co. Phản xạ căng cơ thuộc loại cung phản xạ hai neuron, do đó thời gian tiềm tàng của các phản xạ căng cơ rất ngắn. Mục đích của phản xạ căng cơ nhằm **(1)** giữ cho chiều dài của cơ không thay đổi trong suốt quá trình co và **(2)** duy trì chức năng giảm chấn của thoi cơ khi có bất kỳ thay đổi nào về độ dài cơ.
 
@@ -14845,7 +14845,7 @@ Do những nhân ở vùng dưới vỏ não như: vùng cuống đại não, h�
 
 Tất cả những đường ngoài tháp bảo đảm những cử động không tùy ý, nó điều hòa trương lực cơ, chi phối những phản xạ thăng bằng, những phản xạ tư thế và chinh thế.
 
-## 3. RỐI LOẠN DO TỦY GAI BỊ ĐỨT NGANG: HIỆN TƯỢNG CHOÁNG TỦY
+## RỐI LOẠN DO TỦY GAI BỊ ĐỨT NGANG: HIỆN TƯỢNG CHOÁNG TỦY
 
 Ngay sau khi tủy bị đứt ngang hoàn toàn ở một đoạn nào đó, lập tức phần cơ thể phía dưới chỗ tổn thương bị mất vận động hoàn toàn (liệt), bị mất cảm giác hoàn toàn (tê), các cơ mềm nhũn vì mất trương lực cơ hoàn toàn, huyết áp tụt xuống rất nhanh, tất cả các phản xạ đều mất. Người ta gọi đó là hiện tượng choáng tủy (shock tủy).
 
@@ -14930,37 +14930,37 @@ PGS.TS.BS. Mai Phương Thảo
 
 Thân não gồm: hành não, cầu não và não giữa, chứa các nhân vận động và cảm giác của vùng đầu – mặt, chạy dài từ sừng trước tủy gai đến vỏ não.
 
-## 1. HÀNH NÃO
+## HÀNH NÃO
 
 Hành não có hai chức năng: chức năng dẫn truyền và chức năng phản xạ. Đặc biệt các phản xạ của hành não rất quan trọng vì nó mang tính chất sinh mạng.
 
-### 1.1. Chức năng dẫn truyền của hành não
+### Chức năng dẫn truyền của hành não
 
 Các đường dẫn truyền lên – xuống giữa não bộ và tủy gai đều đi qua hành não: (1) hành não dẫn truyền những cảm giác từ da, mặt, niêm mạc miệng, họng, mũi, tai và mê cung, dẫn truyền các cảm giác từ khí quản, phổi, tim, động mạch chủ, xoang động mạch cảnh, dạ dày, ruột, gan và tụy; (2) hành não dẫn truyền những xung động vận động qua các dây thần kinh V, VII, X, XI, XII và (3) hành não có những nhân phát nguyên của những dây thần kinh sọ não: VI, VII, VIII, IX, X, XI, XII.
 
-### 1.2. Chức năng phản xạ của hành não
+### Chức năng phản xạ của hành não
 
-#### 1.2.1. Phản xạ điều hòa hô hấp
+#### Phản xạ điều hòa hô hấp
 ở mỗi bên hành não có các trung khu hô hấp, bảo đảm nhịp thở được điều hòa. Đó là trung khu hít vào, thở ra, trung khu kích thích hô hấp và trung khu gây ngưng thở. Giữa các trung khu này ở mỗi bên của hành não và đối bên có liên hệ với nhau. Mọi nguyên nhân làm thay đổi nhịp thở đều phải thông qua trung khu hô hấp.
 
-#### 1.2.2. Phản xạ điều hòa hệ thống tim mạch
+#### Phản xạ điều hòa hệ thống tim mạch
 ở hành não có nhân của dây thần kinh X, trực tiếp chi phối nhịp tim và sức co bóp của tim. Trung tâm vận mạch cũng nằm ở hành não.
 
-#### 1.2.3. Phản xạ điều hòa chức năng hệ thống tiêu hóa
+#### Phản xạ điều hòa chức năng hệ thống tiêu hóa
 
 Hành não là trung tâm của nhiều phản xạ về tiêu hóa như: (1) phản xạ nhai: dây hàm dưới, VII, XII; (2) phản xạ nuốt: dây V, X, XI, XII; (3) cử động dạ dày – ruột: dây X; (4) phản xạ nôn: dây hoành (đi ra) và dây X (đi vào) và (5) phản xạ bài tiết nước bọt: dây VII, X; phản xạ bài tiết dịch vị, dịch tụy, dịch mật: dây X.
 
-#### 1.2.4. Phản xạ điều hòa chức năng vận động của mắt
+#### Phản xạ điều hòa chức năng vận động của mắt
 ở hành não có: (1) phản xạ chớp mắt: dây V (đi vào) và dây VII (đi ra) và (2) phản xạ chảy nước mắt: đi vào là dây V, đi ra là các sợi thần kinh bài tiết nước mắt của dây VII. Ngoài ra, còn có các phản xạ nhằm bảo vệ cơ thể như: phản xạ ho, hắt hơi bảo vệ đường thở.
 
-#### 1.2.5. Phản xạ điều hòa trương lực cơ
+#### Phản xạ điều hòa trương lực cơ
 bình thường, nhân tiền đình trong hành não dẫn truyền những xung động làm tăng trương lực cơ xuống sừng trước tủy gai, làm cho các cơ co cứng, còn nhân đỏ nằm phía trên của cuống đại não, là trung tâm của phản xạ ức chế trương lực cơ.
 
 Do đó, nếu cắt đường liên lạc giữa nhân đỏ và tủy gai, chỉ còn lại đường bó sợi tiền đình – tủy gai, sẽ gây tăng trương lực cơ, nên các cơ lâm vào trạng thái co cứng. Hai nhân này có tác dụng đối lập nhau, nhưng thăng bằng lẫn nhau nhằm mục đích điều hòa trương lực cơ.
 
 1.2.6. Kiểm soát nhiều cử động dập khuôn (Stereotypes): các cử động rập khuôn như: uốn thân về phía trước, duỗi, quay thân, quay vòng,... kiểm soát bởi các nhân cuống não.
 
-# 2. THÂN NÃO KIỂM SOÁT VẬN ĐỘNG VÀ THĂNG BẰNG
+# THÂN NÃO KIỂM SOÁT VẬN ĐỘNG VÀ THĂNG BẰNG
 
 2.1. Chức năng phối hợp nhìn dọc: ở trung não có các trung tâm tham gia nhìn dọc ở trong hệ thống lưới trung não, ngay trên nhân dây thần kinh III.
 
@@ -14981,7 +14981,7 @@ Nhân tiền đình ở mỗi bên của hành não, chia ra bốn nhóm nhỏ. 
 
 Nhân tiền đình phối hợp với nhân lưới – cầu não kích thích cơ chống trọng lực, chủ yếu do nhân tiền đình bên truyền xung động thần kinh đến cột trước tủy gai bằng đường thần kinh tiền đình gai bên và tiền đình gai trong. Vai trò đặc biệt của nhân tiền đình là kiểm soát các tín hiệu kích thích có chọn lọc, từ bộ máy tiền đình tới các cơ duỗi chống trọng lực, để duy trì sự thăng bằng cho cơ thể.
 
-## 2.4. Vai trò của cơ quan tiền đình
+## Vai trò của cơ quan tiền đình
 
 Tiền đình là cơ quan tạo cảm giác thăng bằng, gồm: tiền đình (soan nang và cầu nang) và ba ống bán khuyên trên, sau và ngoài được xếp theo ba hướng trong không gian.
 
@@ -14996,7 +14996,7 @@ Từ nhân tiền đình và từ tiểu não có các đường ly tâm như sa
 
 Hiện tượng thích nghi của tiền đình do luyện tập. Khi lặp đi lặp lại nhiều lần tác nhân kích thích vào bộ máy tiền đình, thì các phản xạ rung giật nhãn cầu, các phản xạ thực vật sẽ dần dần giảm đi. Điều này thấy rõ ở những người có rèn luyện. Khả năng thích nghi này về cơ bản cũng giống như cơ chế thích nghi của các cơ quan phân tích khác, nó phụ thuộc vào các thụ thể, khả năng tự điều chỉnh của hệ thần kinh trung ương và vào tình trạng chung của toàn cơ thể.
 
-## 3. NÃO GIỮA
+## NÃO GIỮA
 
 Não giữa gồm cuống đại não và củ não nên sinh tư. Cuống đại não là một trung ương thần kinh gồm có những bó sợi qua lại, dẫn truyền những xung động và những nhân xám có những chức năng phản xạ đặc biệt. Cắt ngang não giữa ta thấy có hai phần rõ rệt: (1) phần trên: ở giữa có ống Sylvius, nhân phát nguyên của dây thần kinh số III, ở trong sâu có hai nhân đỏ hai bên; và (2) phần dưới: là hai cuống có những bó sợi qua lại và các nhân xám.
 
@@ -15101,7 +15101,7 @@ D. Phản xạ tự chủ quá mức gây nôn, giảm huyết áp
 
 Tiểu não là một cấu trúc thần kinh nằm ở hố sọ sau, nhận những bó thần kinh từ tủy gai, hành não, vỏ não đi đến và phát ra những bó sợi thần kinh đi đến vỏ não, hành não, cuống não và tủy gai. Chức năng cơ bản của tiểu não là điều hòa trương lực cơ. Do đó tiểu não chi phối các phản xạ tư thế, giữ thăng bằng cho cơ thể và điều hòa các động tác.
 
-## 1. SƠ LƯỢC VỀ GIẢI PHẪU
+## SƠ LƯỢC VỀ GIẢI PHẪU
 
 Tiểu não nằm bên dưới đại não, ở phía dưới và sau cầu não và cuống đại não, ở phía trên và sau hành não (**Hình 44.1**), dính vào thân não bởi ba đôi cuống tiểu não (**Hình 44.2**): hai cuống tiểu não dưới dính vào hành não, hai cuống tiểu não giữa dính vào cầu não, hai cuống tiểu não trên dính vào não giữa. Về hình dáng, tiểu não gồm ba phần: ở giữa là thùy nhộng (vermis) và hai phần phình ra hai bên gọi là hai bán cầu tiểu não (hemisphere). Khi cắt ngang tiểu não, gồm ba phần: vỏ tiểu não, chất trắng và các nhân tiểu não.
 
@@ -15113,11 +15113,11 @@ Tiểu não nằm bên dưới đại não, ở phía dưới và sau cầu não
 
 **Hình 44.2.** Các cuống tiểu não
 
-### 1.1. Vỏ tiểu não
+### Vỏ tiểu não
 
 Trên bề mặt có nhiều nếp gấp nông và sâu chia thành nhiều thùy, gồm rất nhiều neuron và có thể chia thành ba lớp (**Hình 44.3**):
 
-### 1.1.1. Lớp phân tử: bao gồm:
+### Lớp phân tử: bao gồm:
 
 - Tế bào sao ngoài và tế bào rỗ. Những tế bào này có sợi trục thần kinh ngắn, là những tế bào trung gian ức chế, gây ra ức chế ngang đối với các tế bào Purkinje bên cạnh, để làm nổi bật tín hiệu truyền đi từ tế bào Purkinje nào đó. Tế bào sao ngoài và tế bào rỗ tiếp nhận xung động hưng phấn từ các nhánh nằm ngang song song của tế bào hạt.
 
@@ -15158,7 +15158,7 @@ Các nhân tiểu não quan trọng là: **(1) nhân mái**: tiếp nhận các 
 
 Tiểu não có khoảng 30 triệu đơn vị chức năng, trong đó mỗi đơn vị chức năng gồm có một tế bào Purkinje có kích thước rất lớn và một tế bào nhân sâu.
 
-## 2. SỰ PHÂN CHIA TIỂU NÃO
+## SỰ PHÂN CHIA TIỂU NÃO
 
 Có nhiều cách phân chia các thùy của tiểu não:
 
@@ -15211,7 +15211,7 @@ Có nhiều cách phân chia các thùy của tiểu não:
 
 - Căn cứ vào bậc thang tiến hóa động vật, tiểu não người là phát triển và hoàn thiện nhất, xét mối liên quan chức năng với hệ thần kinh trung ương, người ta chia ra ba phần. (1) Tiểu não cổ: phần có sớm nhất, được tạo thành bởi thùy nhung cục và phần lân cận của thùy nhộng, có liên quan trực tiếp đến nhân tiền đình ở hành não. (2) Tiểu não cũ: tạo thành bởi phần lớn thùy nhộng gồm: thùy trước (lưỡi tiểu não, tiểu thùy trung tâm và đỉnh), phần sau của thùy sau (tháp, lưỡi gà và vùng cận tiểu thùy nhung) và vùng trung gian bán cầu tiểu não. Phần này nhận những sợi từ tủy gai đi lên: bó gai – tiểu não thẳng và bó gai – tiểu não chéo và những sợi từ nhân thon và nhân chêm trong hành não tới. Từ lưỡi tiểu não và lưỡi gà có những đường liên hệ với nhân tiền đình. Từ lưỡi tiểu não và lưỡi gà có những đường liên hệ với nhân tiền đình. (3) Tiểu não mới: gồm phần trước của thùy sau (tiểu thùy đơn, tiểu thùy cánh và tiểu thùy thon) và phần ngoài bán cầu tiểu não. Phần này liên quan đến vỏ não (đường vỏ cầu – tiểu não).
 
-## 3. CHỨC NĂNG DẪN TRUYỀN CỦA TIỂU NÃO
+## CHỨC NĂNG DẪN TRUYỀN CỦA TIỂU NÃO
 
 Những đường dẫn truyền vào và ra khỏi tiểu não đi qua cuống tiểu não. Những đường vào tận cùng trong vỏ tiểu não, những đường ra xuất phát từ các nhân của tiểu não.
 
@@ -15247,19 +15247,19 @@ Nó đi đến các nhân của thân não, từ đó đến neuron vận độn
 
 - Bó tiểu não – đồi thị – vỏ não: sợi trục đi ra bằng cuống tiểu não trên đi qua nhân đỏ đến đồi thị đối bên và cho sợi trục đi đến vỏ não thùy trán đối bên. Tiểu não chi phối cùng bên: mỗi bên tiểu não liên hệ với tủy gai cùng bên và bán cầu não đối bên, nhưng các đường vận động xuất phát từ bán cầu não lại bắt chéo hai lần nên cuối cùng tiểu não vẫn ảnh hưởng tới vận động của nửa người cùng bên với nó.
 
-## 4. CHỨC NĂNG ĐIỀU HÒA CỬ ĐỘNG CỦA TIỂU NÃO
+## CHỨC NĂNG ĐIỀU HÒA CỬ ĐỘNG CỦA TIỂU NÃO
 
 Về phương diện chức năng, tiểu não được coi là một bộ phận kiểm soát và điều chỉnh vận động, kể cả vận động chủ ý lẫn không chủ ý. Triệu chứng chính của tổn thương tiểu não là rối loạn vận động. Ngoài ra, tiểu não còn tham gia vào chức năng thực vật, nên trong trường hợp tổn thương tiểu não, các rối loạn thực vật cũng thể hiện rõ.
 
-### 4.1. Kiểm soát và điều chỉnh vận động không chủ ý: do thùy nhộng và thùy nhung.
+### Kiểm soát và điều chỉnh vận động không chủ ý: do thùy nhộng và thùy nhung.
 
 - Kiểm soát và điều chỉnh trương lực cơ: ở loài vật, thùy nhộng có vai trò ức chế trương lực cơ (cơ chống lại trọng lực) do đó khi phá hủy thùy này, trương lực cơ duỗi tăng lên. Ở người khi tổn thương tiểu não lại gây giảm trương lực cơ cùng bên. Điều cần chú ý là: hiện tượng tăng trương lực cơ của các chi và của thân là một phản xạ bắt nguồn từ các bộ phận nhận cảm ở gân, cơ, khớp, có trung khu phản xạ là thùy nhộng. Còn hiện tượng tăng trương lực cơ ở vùng cổ là phản xạ bắt nguồn từ bộ phận nhận cảm ở tiền đình và trung khu phản xạ này là tiểu não cổ. Vì thế, khi tổn thương thùy nhộng thì phản xạ tăng trương lực ở các cơ vùng cổ vẫn còn, phản xạ này mất đi khi phá bỏ mê cung (là do nhân mái chi phối).
 - Kiểm soát sự phối hợp động tác và duy trì tư thế trong không gian khi hoạt động nhanh: sự kiểm soát phối hợp các động tác (chi này duỗi, chi kia gấp,...) thuộc vai trò của thùy nhộng. Thùy nhộng tiếp nhận các xung động hướng tâm từ các bộ phận nhận cảm ở gân, cơ, khớp và từ thùy nhộng lại phát ra xung động đi tới các nhân vận động ngoại tháp để điều chỉnh sự hoạt động của các cơ, sao cho phối hợp với nhau trong một động tác nhất định, nhất là đối với các động tác liên tiếp được nhịp nhàng và trôi chảy khi thực hiện nhanh. Thùy nhộng là nơi kiểm soát vận động của thân mình, cổ, vai và hông trong khi có các sự thay đổi nhanh tư thế của cơ thể. Sự phối hợp hoạt động của các cơ có ý nghĩa trong việc duy trì một tư thế nhất định, con vật đang đứng yên thì đầu phải hướng lên cao, bốn chi phải chống xuống đất,... Nhưng khi con vật đang ăn thì đầu phải cúi xuống, hai chân trước hơi khuyu xuống, còn hai chi sau thì duỗi thẳng.
 - Kiểm soát và điều chỉnh thăng bằng cơ thể: vai trò này chủ yếu thuộc tiểu não cũ (lưỡi, lưỡi gà) và tiểu não cổ (thùy nhung). Điều chỉnh thăng bằng là một phản xạ bắt nguồn từ các bộ phận nhận cảm ở tiền đình. Khi cơ thể, chủ yếu vùng đầu bị thay đổi vị trí hoặc thay đổi tốc độ vận động theo ba hướng trong không gian, thì các bộ phận nhận cảm này bị kích thích, sẽ phát xung về tiểu não cũ và thùy nhung. Từ đây sẽ phát xung ly tâm đến các nhân vận động ngoại tháp, để điều chỉnh lại tư thế ngay tức khắc nhằm giữ thăng bằng cho cơ thể. Tiểu não đặc biệt điều hòa thăng bằng của cơ thể khi đang vận động nhanh: điều hòa sự quân bình giữa hai nhóm cơ đối kháng nhau của trục cơ thể như xương sống, hông, vai. Dù có đổi hướng vận động, tiểu não tiền đình vẫn tính toán trước được tốc độ và chiều hướng cử động sắp tới để giữ thăng bằng.
 
-### 4.2. Kiểm soát và điều chỉnh vận động chủ ý: do bán cầu tiểu não và có liên quan vỏ não.
+### Kiểm soát và điều chỉnh vận động chủ ý: do bán cầu tiểu não và có liên quan vỏ não.
 
-### 4.2.1. Chức năng kiểm soát vận động ngọn chi do vùng trung gian bán cầu tiểu não đảm nhiệm: vỏ não phát ra xung động đi theo tháp đến các neuron sừng trước tủy gai nhằm thực hiện các động tác có chủ đích đồng thời vỏ não cũng gửi xung động đến tiểu não. Khi các cơ hoạt động thì tín hiệu hoạt động đó được các bộ phận nhận cảm thông báo ngược trở lại cho tiểu não, tiểu não sẽ so sánh hai thông tin này và sau đó nhân xen gửi tín hiệu tới vỏ não và nhân đỏ
+### Chức năng kiểm soát vận động ngọn chi do vùng trung gian bán cầu tiểu não đảm nhiệm: vỏ não phát ra xung động đi theo tháp đến các neuron sừng trước tủy gai nhằm thực hiện các động tác có chủ đích đồng thời vỏ não cũng gửi xung động đến tiểu não. Khi các cơ hoạt động thì tín hiệu hoạt động đó được các bộ phận nhận cảm thông báo ngược trở lại cho tiểu não, tiểu não sẽ so sánh hai thông tin này và sau đó nhân xen gửi tín hiệu tới vỏ não và nhân đỏ
 
 để sửa cho phù hợp. Tiểu não cung cấp tín hiệu bật nhanh và mạnh cơ đồng vận vào lúc khởi đầu cử động và cơ đối vận bị ức chế, đến cuối cử động thì có hiện tượng ngược lại. Tiểu não làm giảm các cử động đi quá mức và kìm hãm lại cử động đu đưa nên làm cử động đúng tầm, đúng hướng. Các cử động nhanh của cơ thể như đánh máy, viết,... được lập kế hoạch trước nên xảy ra tự động, nhịp nhàng.
 
@@ -15267,13 +15267,13 @@ Về phương diện chức năng, tiểu não được coi là một bộ phậ
 
 **4.3. Vai trò tiểu não trong hoạt động thực vật:** trong thực tế lâm sàng, những bệnh nhân khi bị tổn thương tiểu não thường có các rối loạn thực vật kèm theo như: rối loạn dinh dưỡng, tim mạch, thân nhiệt, chuyển hóa,... Cơ chế của hiện tượng này là bình thường, tiểu não có mối liên hệ không thể tách rời về giải phẫu và chức năng với vùng hạ đồi và thể lưới, nơi có những vai trò vô cùng quan trọng trong sự điều hòa các chức năng thực vật.
 
-## 5. NHỮNG RỐI LOẠN DO TỔN THƯƠNG TIỂU NÃO
+## NHỮNG RỐI LOẠN DO TỔN THƯƠNG TIỂU NÃO
 
-### 5.1. Những rối loạn do cắt bỏ tiểu não trên động vật
+### Những rối loạn do cắt bỏ tiểu não trên động vật
 
 Cắt bỏ tiểu não ở động vật cấp cao (như chó, khỉ) sẽ gây những rối loạn có thể chia thành ba giai đoạn: (1) Giai đoạn 1: con vật bị tăng trương lực cơ như trong duỗi cứng mất não. (2) Giai đoạn 2: các rối loạn trên nhẹ đi, con vật vẫn còn cảm giác, còn vận động tùy ý, còn các phản xạ tủy – hành – cầu não. Tuy nhiên, các cử động có nhiều rối loạn: suy nhược, giảm cơ lực, rối loạn động tác (sai tầm, sai hướng, loạn nhịp, run), rối loạn về thăng bằng. Tóm lại, con vật còn vận động nhưng các động tác rối loạn, không chính xác. (3) Giai đoạn 3: sau một thời gian dài, các triệu chứng trên đi nhiều nhưng vẫn còn tồn tại. Cắt bỏ một bên tiểu não, sẽ gây đầy đủ các triệu chứng như khi cắt bỏ cả tiểu não nhưng chỉ xảy ra ở nửa bên bị cắt.
 
-### 5.2. Hội chứng tiểu não trên lâm sàng
+### Hội chứng tiểu não trên lâm sàng
 
 Trên lâm sàng, tổn thương tiểu não gây ra hội chứng tiểu não, gồm có:
 
@@ -15368,29 +15368,29 @@ PGS.TS.BS. Mai Phương Thảo
 2. Phân tích được chức năng của ba nhóm nhân của đồi thị.
 3. Nêu các rối loạn do tổn thương đồi thị.
 
-## 1. KHÁI NIỆM VỀ ĐỒI THỊ VÀ SỰ PHÂN CHIA CÁC NHÓM NHÂN
+## KHÁI NIỆM VỀ ĐỒI THỊ VÀ SỰ PHÂN CHIA CÁC NHÓM NHÂN
 
-### 1.1. Khái niệm về đồi thị (thalamus)
+### Khái niệm về đồi thị (thalamus)
 
 Đồi thị là một cấu trúc kép, có dạng hình bầu dục. Nó là phần lưng của não trung gian và tạo thành khối lượng cơ bản của phần này. Ở người trưởng thành, đồi thị có thể tích là $19\text{ cm}^3$ và bằng 1,43% thể tích của cả bán cầu. Đồi thị nhận nhiều xung động khác nhau từ ngoại vi và từ các phần khác nhau của não bộ (tiểu não, vỏ não, thể vân,...). Trong đồi thị có đủ mọi điều kiện để cho các luồng xung động thần kinh tác động lẫn nhau và thực hiện chức năng tích hợp dưới vỏ. Như vậy, đồi thị là nơi trung gian, nơi tập trung tất cả các kích thích bên ngoài, các xung động do kích thích được biến đổi tại đồi thị, sau đó được truyền đến các trung khu dưới vỏ và vỏ não, để cơ thể có thể đáp ứng và thích ứng với những điều kiện của môi trường sống. Cùng với thể vân, đồi thị hoạt động ngay từ giờ đầu khi đứa trẻ ra đời, để thực hiện các phản xạ không điều kiện. Trong quá trình phát triển cá thể, cùng với các phần não khác nhau, đồi thị ngày càng phát triển và tăng cường vai trò của nó trong các cơ chế hoạt động thần kinh cao cấp.
 
-### 1.2. Sự phân chia các nhóm nhân
+### Sự phân chia các nhóm nhân
 
 Hiện nay có nhiều cách phân chia các nhân của đồi thị: hoặc phân chia theo nguyên tắc phát triển chủng loại, hoặc phân chia theo các tiêu chuẩn giải phẫu định khu, hoặc theo các đặc điểm liên hệ giải phẫu và chức năng giữa đồi thị – vỏ não. Sau đây chúng tôi sẽ nêu lên ba cách phân chia các nhân đồi thị được sử dụng rộng rãi trong sinh lý học và thần kinh học.
 
-#### 1.2.1. Theo Hassler: trong đồi thị có gần 150 nhân phụ thuộc vào sự có hoặc không có các đường liên hệ giải phẫu giữa các nhân đồi thị với vỏ não. Tác giả đã chia các nhân của đồi thị thành hai nhóm: (1) **Nhóm 1 (nhóm Pathiothalamicus)**: có các sợi ly tâm chạy lên vỏ bán cầu đại não, gồm: nhóm nhân trước, nhóm nhân giữa, nhóm nhân bên, thể gối trong, thể gối ngoài, khối pulvinar (khối sau); (2) **Nhóm 2 (nhóm Truncothalamicus)**: không có các sợi ly tâm đến vỏ não, gồm: chất xám trung tâm, các nhân nhỏ nằm trong các thể gối và nhân lưng.
+#### Theo Hassler: trong đồi thị có gần 150 nhân phụ thuộc vào sự có hoặc không có các đường liên hệ giải phẫu giữa các nhân đồi thị với vỏ não. Tác giả đã chia các nhân của đồi thị thành hai nhóm: (1) **Nhóm 1 (nhóm Pathiothalamicus)**: có các sợi ly tâm chạy lên vỏ bán cầu đại não, gồm: nhóm nhân trước, nhóm nhân giữa, nhóm nhân bên, thể gối trong, thể gối ngoài, khối pulvinar (khối sau); (2) **Nhóm 2 (nhóm Truncothalamicus)**: không có các sợi ly tâm đến vỏ não, gồm: chất xám trung tâm, các nhân nhỏ nằm trong các thể gối và nhân lưng.
 
-#### 1.2.2. Theo nguyên tắc định khu (Topographia): theo cách phân chia này thì các nhân đồi thị có thể chia thành các nhóm sau: nhóm trước, nhóm nhân đường giữa, nhóm nhân giữa, nhóm bụng trên, nhóm sau, nhóm trước nóc.
+#### Theo nguyên tắc định khu (Topographia): theo cách phân chia này thì các nhân đồi thị có thể chia thành các nhóm sau: nhóm trước, nhóm nhân đường giữa, nhóm nhân giữa, nhóm bụng trên, nhóm sau, nhóm trước nóc.
 
 Hai cách phân chia các nhóm nhân đồi thị trình bày trên đây đều được dựa trên cơ sở hình thái giải phẫu học.
 
-#### 1.2.3. Theo chức năng: người ta có thể phân chia thành ba nhóm nhân: (1) nhóm nhân đặc hiệu (còn gọi là nhóm nhân chuyển tiếp), (2) nhóm nhân không đặc hiệu và (3) nhóm nhân liên
+#### Theo chức năng: người ta có thể phân chia thành ba nhóm nhân: (1) nhóm nhân đặc hiệu (còn gọi là nhóm nhân chuyển tiếp), (2) nhóm nhân không đặc hiệu và (3) nhóm nhân liên
 
 604 hợp. Mặc dù tất cả các nhân của đồi thị đều có cả ba chức năng là chuyển tiếp, tích hợp và biến đổi các xung động thần kinh. Tuy nhiên, mỗi nhóm có một chức năng chuyên biệt của nó. Các nhân đặc hiệu thực hiện chức năng chủ yếu của nó là chuyển tiếp các xung động thần kinh, các nhân không đặc hiệu là biến đổi và gây hoạt hóa, còn các nhân liên hợp là tích hợp. Các nhân đặc hiệu cùng với các vùng chiếu của chúng ở vỏ não tham gia vào quá trình phân tích các tín hiệu tạo ra các cảm giác. Các nhân không đặc hiệu cùng với thể lưới thân não làm biến đổi và gây hoạt hóa nhiều vùng vỏ não, tạo điều kiện cho vỏ não tiếp nhận các tín hiệu và hình thành các phản ứng đối với các kích thích. Các nhân liên hợp tham gia vào cơ chế điều hòa bên trong vào hoạt động tích hợp của các nhân đồi thị và các vùng chiếu của chúng ở vỏ não, bảo đảm cho việc tiếp nhận các kích thích một cách nguyên vẹn và đầy đủ.
 
-## 2. CHỨC NĂNG CỦA CÁC NHÓM NHÂN ĐỒI THỊ
+## CHỨC NĂNG CỦA CÁC NHÓM NHÂN ĐỒI THỊ
 
-### 2.1. Chức năng của các nhóm nhân đặc hiệu
+### Chức năng của các nhóm nhân đặc hiệu
 
 Chức năng chính của nhóm nhân đặc hiệu là truyền các xung động thần kinh từ các nơi gởi đến lên vùng chiếu vỏ não, sau khi đã diễn ra quá trình tổ chức và tích hợp các xung động một cách sơ bộ (**Hình 45.1**). Các nhân này đồng thời nhận các xung động từ các vùng chiếu vỏ não. Do đó, giữa các nhân đặc hiệu của đồi thị và các vùng chiếu của chúng ở vỏ não có sự liên hệ chức năng hai chiều dưới dạng những vòng neuron khép kín.
 
@@ -15402,11 +15402,11 @@ Các neuron thuộc các nhân đặc hiệu của đồi thị gồm: (1) các 
 
 Các nhân đặc hiệu có thể chia thành hai loại: cảm giác và không cảm giác.
 
-## 2.1.1. Các nhân chuyển tiếp các xung động thần kinh thuộc loại cảm giác
+## Các nhân chuyển tiếp các xung động thần kinh thuộc loại cảm giác
 
 Các nhân chuyển tiếp loại này nhận những luồng xung động trực tiếp từ các phần ngoại vi của các cơ quan phân tích và truyền đến các vùng chiếu của chúng trên vỏ não. Nhân chuyển tiếp nhận các xung động mang thông tin thị giác là thể gối ngoài, sau đó chiếu thẳng đến vỏ não thị giác vùng 17. Nhân chuyển tiếp nhận xung động mang thông tin thính giác là thể gối trong, chiếu thẳng lên vỏ não thính giác là vùng 41 và 42. Nhân bụng sau (n. ventralis posterior = VP) là một nhân lớn và phức tạp trong các nhân chuyển tiếp cảm giác, nằm trong phần bụng và sau của đồi thị. Nó là khâu chuyển tiếp các luồng xung động về xúc giác, nhiệt độ và đau (đau nhói khu trú), cảm giác vị giác, vận động và nội tạng. Hiện nay, nhân bụng sau được coi là một cái đích định vị quan trọng, được sử dụng để loại trừ những cơn đau nhói khu trú, hoặc loại trừ những hội chứng đau “ma”, nhưng không làm mất cảm giác xúc giác và cảm giác sau (nếu phá hủy nhân VP ở mức độ nhất định).
 
-## 2.1.2. Các nhân chuyển tiếp các xung động thần kinh không thuộc loại cảm giác
+## Các nhân chuyển tiếp các xung động thần kinh không thuộc loại cảm giác
 
 Các nhân chuyển tiếp thuộc loại này thực hiện quá trình chuyển lên vỏ não các luồng xung động từ các cấu trúc não nằm ngoài đồi thị truyền đến chúng.
 
@@ -15416,7 +15416,7 @@ Các nhân chuyển tiếp thuộc loại này thực hiện quá trình chuyể
 
 - **Nhân bụng bên** (n. ventralis lateralis = VL): nhận những sợi thần kinh từ cầu nhạt, nhân đỏ, nhân răng của tiểu não, hệ lưới thân não và từ các cơ quan phân tích thị giác thính giác khác. Các sợi ly tâm của nhân này chạy đến vỏ não vùng 4, 6. VL là khâu chuyển tiếp đặc hiệu truyền các ảnh hưởng từ tiểu não lên vỏ bán cầu đại học có tác dụng làm tăng tính hưng phấn của các neuron vỏ não. VL cũng là khâu chuyển tiếp các xung động từ hạch nền lên vỏ não. Do đó, VL là một phần quan trọng của hệ thống điều hòa cơ quan phân tích.
 
-## 2.2. Các nhân liên hợp
+## Các nhân liên hợp
 
 Các nhân liên hợp chỉ nhận các sợi hướng tâm từ các nhân khác trong phạm vi đồi thị. Còn các sợi ly tâm thì lên tới vỏ não liên hợp: xung động phát sinh từ các thụ quan, trước tiên chạy đến các nhân chuyển tiếp cảm giác và không đặc hiệu của đồi thị, rồi từ đó chúng được chuyển sang các neuron của các nhân liên hợp. Ở đây, sau khi có sự tổ chức và tích hợp với các luồng xung động từ các nơi khác đến chúng sẽ chuyển lên các vùng vỏ não liên hợp.
 
@@ -15426,7 +15426,7 @@ Các nhân liên hợp chỉ nhận các sợi hướng tâm từ các nhân kh�
 
 - **Nhân lưng giữa (n. dorsomedialis = MD)**: có kích thước lớn liên hệ chặt chẽ với vỏ não (vùng 8, 9, 10, 11, 12, 45, 46, 47). Phá hủy nhân MD cả hai bên có thể loại trừ những rối loạn cảm xúc (sợ hãi, lo lắng, căng thẳng) ở các bệnh nhân bị tâm thần phân lập, còn ở những người bị suy nhược tâm thần, thì có thể làm giảm bớt những ý nghĩ, hành động có tính chất định kiến, quấy rối. Kết quả là người bệnh trở nên dịu dàng hơn, dễ tiếp xúc với mọi người và yên tĩnh hơn, nhưng ở họ thường phát sinh hội chứng vùng trán (giảm sáng kiến, ít hoạt động, bàng quan,...) giống như ở người bị cắt bỏ vùng trán. Phá hủy MD ở cả hai bên làm người bệnh mất khả năng đánh giá thời gian, rối loạn trong hoạt động trí óc, suy giảm về cảm xúc. Như vậy, MD là một trung khu liên hợp rất quan trọng, trong đó diễn ra quá trình tích hợp các luồng xung động thần kinh từ các nguồn khác nhau và sau đó truyền trực tiếp lên vỏ não vùng trán, vỏ của hệ viền và qua các nhân liên hợp khác của đồi thị truyền đến vùng vỏ não liên hợp khác. Do đó, MD được coi là một khâu tích hợp trong các cơ chế điều hòa các phản ứng tập tính phức tạp, trong đó có các quá trình cảm xúc và có thể có các quá trình có liên quan đến quá trình ghi nhận trí nhớ.
 
-## 2.3. Các nhân không đặc hiệu
+## Các nhân không đặc hiệu
 
 Các nhân không đặc hiệu của đồi thị đóng vai trò quan trọng trong các cơ chế điều hòa hoạt động của não bộ, trong các quá trình thích nghi của cơ thể đối với các điều kiện của môi trường bên ngoài và bên trong các quá trình phục hồi, bù đắp các chức năng trong các chứng bệnh của não bộ. Các nhóm nhân không đặc hiệu gồm nhóm nhân trong lá (n. intralaminaris) và nhân lưới (n. reticularis).
 
@@ -15440,7 +15440,7 @@ nhận các sợi thần kinh chủ yếu từ các nhân bên cạnh của nó,
 
 Tóm lại, đồi thị là một trung tâm dưới vỏ của mọi cảm giác của cơ thể. Đồi thị nhận những cảm giác còn “mơ hồ” từ nửa đối lập của cơ thể chuyển lên và chiếu lên các vùng khác nhau của vỏ não. Tại vỏ não nhờ hoạt động phân tích và tổng hợp sẽ cho người ta có được những cảm giác thực sự. Đồi thị còn phối hợp với thể vân của nhân xám trung ương để tham gia điều khiển các động tác đã thành thói quen.
 
-## 3. RỐI LOẠN DO ĐỒI THỊ TỔN THƯƠNG
+## RỐI LOẠN DO ĐỒI THỊ TỔN THƯƠNG
 
 Khi đồi thị bị tổn thương sẽ đưa đến những rối loạn sau:
 
@@ -15533,7 +15533,7 @@ PGS.TS.BS. Mai Phương Thảo
 2. Trình bày các chức năng của vùng hạ đồi.
 3. Nêu các rối loạn do tổn thương vùng hạ đồi.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Vùng hạ đồi (hypothalamus), một mặt là một bộ phận của hệ thần kinh trung ương, do đó có điều kiện để tác động nhanh với các phần khác thuộc hệ thần kinh trung ương, mặt khác vùng hạ đồi có khả năng tổng hợp và tiết các loại hormon đặc hiệu, tác động đến tuyến yên và một số cơ quan của cơ thể. Như vậy, so với các cấu trúc thần kinh khác, vùng hạ đồi có một ưu thế đặc biệt là có khả năng phản ứng nhanh chóng với các luồng thần kinh hướng tâm, đồng thời có khả năng duy trì ảnh hưởng của nó trong một thời gian dài nhằm điều chỉnh những biến động diễn ra trong cơ thể, giúp cơ thể giữ được trạng thái ổn định, thích nghi với môi trường sống. Vùng hạ đồi nằm ở đáy não, tạo thành phần bụng của não trung gian. Giới hạn phía trước là mép trước chéo thị giác, giới hạn phía sau là mép sau của thể vú, phía trên giáp đáy não thất III (**Hình 46.1**).
 
@@ -15573,7 +15573,7 @@ Về mặt tổ chức, vùng hạ đồi được chia thành nhiều nhân và
 
 **1.2. Các đường ly tâm:** từ vùng hạ đồi có các sợi ly tâm chạy đến các cấu trúc khác nhau theo ba hướng: (1) các sợi đi xuống thể lưới và tủy gai; (2) các sợi từ thể vú (mamillary body) chạy đến đồi thị, là một khâu nằm trong hệ khép kín về chức năng; (3) các sợi đi đến tuyến yên: từ các nhân cạnh não thất ($10 - 20\%$) và các nhân trên thị ($80 - 90\%$) đi đến hậu yên và phần giữa tuyến yên. Xét về mối tương quan giữa vùng hạ đồi và tuyến yên, người ta thấy có hai hình thức: sự thông nối giữa vùng hạ đồi và hậu yên bằng dây thần kinh và sự thông nối giữa vùng hạ đồi và tiền yên bằng hệ thống mạch cửa.
 
-## 2. CHỨC NĂNG SINH LÝ VÙNG HẠ ĐỒI
+## CHỨC NĂNG SINH LÝ VÙNG HẠ ĐỒI
 
 **Hình 46.3. Các trung khu điều hòa của vùng hạ đồi**
 [Hình: Các trung khu điều hòa của vùng hạ đồi]
@@ -15594,13 +15594,13 @@ Về mặt tổ chức, vùng hạ đồi được chia thành nhiều nhân và
 
 Vùng hạ đồi được coi là cơ quan điều hòa hoạt động hệ nội tiết, bản thân các neuron của vùng hạ đồi cũng tiết ra các hóa chất trung gian (mediator) các chất dẫn truyền thần kinh (neurotransmitters) và các hormon kích thích hoặc ức chế (**Hình 46.3**).
 
-### 2.1. Chức năng điều hòa hoạt động nội tiết
+### Chức năng điều hòa hoạt động nội tiết
 
 Vùng hạ đồi điều hòa hoạt động nội tiết theo ba cơ chế cụ thể khác nhau: (1) cơ chế điều hòa ngược (feedback); (2) cơ chế điều hòa bằng các chất dẫn truyền thần kinh và (3) cơ chế điều hòa theo nhịp ngày đêm. Trong ba cơ chế trên, cơ chế điều hòa ngược giữ vai trò quan trọng, đặc biệt là cơ chế điều hòa ngược âm tính (negative feedback), vì nó duy trì tính hằng định nội tiết của cơ thể.
 
 Cơ chế điều hòa ngược bài tiết hormon của vùng hạ đồi được chia làm ba loại: (1) sự điều hòa ngược vòng dài (long feedback) tại vùng hạ đồi và tuyến yên: ở đây có những thụ thể (receptors) đối với hormon của tuyến đích; (2) sự điều hòa ngược vòng ngắn (short feedback): vùng hạ đồi có những thụ thể riêng đối với hormon của tuyến yên và (3) sự điều hòa ngược vòng cực ngắn (ultra short feedback): vùng hạ đồi chịu sự điều hòa của chính hormon do nó tiết ra.
 
-### 2.1.2. Vùng hạ đồi điều hòa bài tiết hormon tiền yên
+### Vùng hạ đồi điều hòa bài tiết hormon tiền yên
 
 Kích thích một số vùng nhất định của vùng hạ đồi cũng kích thích tuyến yên trước (tiền yên) tiết ra các hormon nội tiết. Tiền yên nhận nguồn cấp máu chủ yếu từ máu chảy qua phần dưới của vùng hạ đồi và các xoang mạch máu tiền yên. Khi dòng máu đi qua vùng hạ đồi trước khi đến tiền yên, các nhân của vùng hạ đồi sẽ tiết hormon đặc hiệu vào vòng tuần hoàn. Những hormon này sau đó được vận chuyển đến đến tiền yên, đóng vai trò như các tế bào tuyể kiểm soát sự phóng thích các hormon đặc hiệu của tiền yên.
 
@@ -15608,27 +15608,27 @@ Vùng hạ đồi có các neuron tổng hợp và bài tiết các chất có t
 
 (3) luliberin (LRH) gây tăng tiết LH, (4) folliberin (FRH) gây tăng tiết FSH, (5) Somatoliberin (GRH) gây tăng tiết GH, (6) melanoliberin (MRH) gây tăng tiết MSH, (6) prolactoliberin (PRH) gây tăng tiết prolactin, (7) prolastatin (PIH) ức chế sự tiết prolactin, (8) melanostatin (MIH) ức chế sự tiết MSH và (9) somatostatin (GIH) ức chế sự tiết GH.
 
-## 2.1.3. Vùng hạ đồi điều hòa bài tiết hormon hậu yên
+## Vùng hạ đồi điều hòa bài tiết hormon hậu yên
 
 Các neuron của nhân trên thị và nhân cạnh não thất tổng hợp được vasopressin (ADH: Antidiuretic Hormone) và oxytocin. Các chất này được chuyên chở theo sợi trục thần kinh đến tích trữ ở hậu yên và được phóng thích vào máu khi có nhu cầu.
 
-### 2.1.3.1. Vùng hạ đồi điều hòa bài tiết ADH
+### Vùng hạ đồi điều hòa bài tiết ADH
 
 Khi nhân trên thị và nhân cạnh não thất bị kích thích (trường hợp áp suất thẩm thấu của huyết tương tăng) sẽ tăng phát xung đến hậu yên và ADH sẽ tăng trong máu. Ngược lại, khi áp suất thẩm thấu của huyết tương giảm, thì các xung động thần kinh bị ức chế sẽ giảm ADH. Những thay đổi này do các tế bào nhận cảm áp suất thẩm thấu nằm ở phần trước vùng hạ đồi. Như vậy, sự bài tiết ADH được liên tục và bằng cơ chế điều hòa tinh vi. Sự bài tiết ADH tăng khi độ thẩm thấu của huyết tương > 280 mosm/L. Sự bài tiết ADH còn phụ thuộc vào thể tích dịch ngoại bào, nhờ các bộ phận nhận cảm luôn nhạy cảm với độ căng, phân bố ở thành mạch máu, một số hóa chất cũng ảnh hưởng đến sự bài tiết ADH như morphin, nicotin, gây tăng tiết ADH. Rượu và một số kháng chất thuốc phiện gây giảm bài tiết ADH, đau đớn, cảm xúc cũng gây tăng tiết ADH.
 
-### 2.1.3.2. Vùng hạ đồi điều hòa bài tiết oxytocin
+### Vùng hạ đồi điều hòa bài tiết oxytocin
 
 Khi các bộ phận nhạy cảm ở núm vú bị kích thích, sẽ phát xung đến nhân cạnh não thất, gây tiết oxytocin, đồng thời oxytocin từ hậu yên sẽ được phóng thích vào máu, gây co thắt tế bào cơ biểu mô ở các nang sữa, nhờ đó sữa chảy vào các ống dẫn và thoát ra ở núm vú. Vào cuối thai kỳ, một số lượng lớn oxytocin tiết ra, giúp chuyển dạ và sanh dễ dàng.
 
-## 2.2. Vùng hạ đồi điều hòa hoạt động thần kinh thực vật
+## Vùng hạ đồi điều hòa hoạt động thần kinh thực vật
 
 Vùng hạ đồi là trung khu cao cấp của hệ thần kinh thực vật. Ở vùng hạ đồi có hai trung khu đối kháng nhau về chức năng: phần sau vùng hạ đồi là trung khu giao cảm, phần trước vùng hạ đồi là trung khu đối giao cảm.
 
-### 2.2.1. Vùng hạ đồi điều hòa tuần hoàn
+### Vùng hạ đồi điều hòa tuần hoàn
 
 Kích thích vùng sau và vùng bên vùng hạ đồi gây tăng huyết áp, tăng nhịp tim, giãn đồng tử, dựng lông, run rẩy, tức là hoạt động gia tăng của thần kinh giao cảm. Trong cơ thể nguyên vẹn, kích thích này xảy ra là do cảm xúc: giận dữ, sợ hãi. Kích thích điện thế thấp vào vùng giữa lưng của vùng hạ đồi, gây giãn mạch ở cơ và co mạch ở da. Điều này chứng tỏ vùng hạ đồi là một trạm của hệ thống giao cảm giãn mạch, hoạt động bằng acetylcholine bắt nguồn từ vỏ não. Ngược lại, kích thích vùng trước thị gây tác dụng ngược lại: giảm cả huyết áp lẫn nhịp tim. Những ảnh hưởng này được truyền chủ yếu đến các trung khu kiểm soát tim mạch ở hệ lưới của hành não và cầu não.
 
-### 2.2.2. Vùng hạ đồi điều hòa thân nhiệt
+### Vùng hạ đồi điều hòa thân nhiệt
 
 Phần trước của hạ đồi, nhất là vùng trước thị có khả năng điều hòa thân nhiệt. Khi nhiệt độ của máu đến vùng này tăng, sẽ kích thích các neuron nhạy cảm với nhiệt độ ở vùng này và ngược lại. Khi nhiệt độ ở các vùng trên tăng, các mạch máu toàn cơ thể sẽ giãn để thải nhiệt và ngược lại. Do đó, phần trước của vùng hạ đồi và vùng trước thị được xem là trung khu kiểm soát nhiệt độ của cơ thể.
 
@@ -15646,11 +15646,11 @@ Vùng hạ đồi điều hòa lượng nước của cơ thể bằng hai cách
 
 Ngoài ra, người ta còn tìm thấy **trung tâm “thưởng”** nằm dọc theo bó não trước giữa, đặc biệt là vùng bên và nhân bụng giữa của vùng hạ đồi. **Trung tâm “phạt”** cũng được tìm thấy ở vùng xám trung tâm quanh kênh Sylvius ở giữa, kéo dài lên vùng quanh não thất của vùng hạ đồi và đồi thị. Trung tâm “thưởng” và “phạt” đóng vai trò quan trọng trong hành vi và tập tính, vì hầu hết những điều ta làm đều liên quan đến hiện tượng trên. Nếu ta làm điều gì được thưởng, ta sẽ tiếp tục làm và nếu bị phạt sẽ ngưng ngay. Mặt khác, hiện tượng “thưởng” và “phạt” có liên quan đến trí nhớ. Thí nghiệm cho thấy nếu những cảm giác nào mà không gây được hiệu quả “thưởng hay phạt” thì con vật sẽ hầu như không nhớ gì cả.
 
-## 3. NHỮNG RỐI LOẠN DO TỔN THƯƠNG VÙNG HẠ ĐỒI
+## NHỮNG RỐI LOẠN DO TỔN THƯƠNG VÙNG HẠ ĐỒI
 
-### 3.1. Nhược năng: do vùng hạ đồi bị tổn thương, có khối u phá hủy hay chèn ép. Trên lâm sàng sẽ gây: nhược năng tuyến thượng thận, nhược năng tuyến giáp, nhược năng sinh dục.
+### Nhược năng: do vùng hạ đồi bị tổn thương, có khối u phá hủy hay chèn ép. Trên lâm sàng sẽ gây: nhược năng tuyến thượng thận, nhược năng tuyến giáp, nhược năng sinh dục.
 
-### 3.2. Ưu năng
+### Ưu năng
 
 - Bệnh cường giáp do vùng hạ đồi tăng bài tiết TRH
 - Bệnh Cushing: ưu năng vỏ thượng thận do nguyên nhân tại vùng hạ đồi, không phải bệnh lý tại tuyến thượng thận.
@@ -15798,29 +15798,29 @@ Có bốn hệ thống chính ở người phân phối ở thân não như Hìn
 
 **Hình 47.3.** Hệ thống hormon thần kinh ở não người
 
-## 3. GIẤC NGỦ
+## GIẤC NGỦ
 
 Ngủ là tình trạng mất tri thức tạm thời và có thể được đánh thức bởi tín hiệu cảm giác hay các kích thích khác. Cần phân biệt rõ ngủ và hôn mê. Hôn mê (coma) là tình trạng bệnh nhân mất tri thức mà không thể đánh thức dậy được.
 
-### 3.1. Các giai đoạn của giấc ngủ
+### Các giai đoạn của giấc ngủ
 
 Mỗi đêm, người ta trải qua hai loại giấc ngủ luân phiên nhau là giấc ngủ cử động mắt nhanh (rapid eye movement sleep – REM) và giấc ngủ sóng chậm (slow-wave sleep, non-REM,
 
 NREM). Phần lớn giấc ngủ mỗi đêm thuộc loại giấc ngủ sóng chậm, đây là loại giấc ngủ sâu, yên tĩnh mà người ta trải qua trong giờ đầu của giấc ngủ, sau khi đã thức tỉnh nhiều giờ. Giấc ngủ cử động mắt nhanh xảy ra theo chu kỳ và chiếm 25% thời gian ngủ của người trẻ, giấc ngủ này thường lập lại sau mỗi 90 phút. Giấc ngủ này thường không được yên tĩnh và thường kèm với giấc mơ sinh động. Phần lớn giấc ngủ trong đêm là giấc ngủ sóng chậm – giấc ngủ sâu, thư giãn, diễn ra trong giờ đầu khi ngủ sau thời gian thức giấc nhiều giờ.
 
-## 3.1.1. Giấc ngủ sóng chậm
+## Giấc ngủ sóng chậm
 
 Mỗi đêm, người ta trải qua hai loại giấc ngủ luân phiên nhau là giấc ngủ cử động mắt nhanh (*rapid eye movement sleep* – REM) và giấc ngủ sóng chậm (*slow-wave sleep, non-REM, NREM*). Phần lớn giấc ngủ mỗi đêm thuộc loại giấc ngủ sóng chậm, đây là loại giấc ngủ sâu, yên tĩnh mà người ta trải qua trong giờ đầu của giấc ngủ, sau khi đã thức tỉnh nhiều giờ. Giấc ngủ cử động mắt nhanh xảy ra theo chu kỳ và chiếm 25% thời gian ngủ của người trẻ, giấc ngủ này thường lập lại sau mỗi 90 phút. Giấc ngủ này thường không được yên tĩnh và thường kèm với giấc mơ sinh động. Phần lớn giấc ngủ trong đêm là giấc ngủ sóng chậm – giấc ngủ sâu, thư giãn, diễn ra trong giờ đầu khi ngủ sau thời gian thức tỉnh nhiều giờ.
 
-## 3.1.2. Giấc ngủ cử động mắt nhanh
+## Giấc ngủ cử động mắt nhanh
 
 Trong một đêm ngủ bình thường, các đợt giấc ngủ này kéo dài từ 5 đến 30 phút và thường xuất hiện sau mỗi 90 phút. Đợt đầu tiên xảy ra sau khi ngủ được từ 80 phút đến 100 phút. Khi một người rất buồn ngủ, thời gian kéo dài của mỗi đợt rút ngắn lại và có thể không có. Ngược lại khi một người được nghỉ ngơi suốt buổi tối thì thời gian của giấc ngủ này kéo dài ra. Các đặc điểm quan trọng của giấc ngủ này là: (1) thường kèm theo giấc mơ sinh động; (2) khó đánh thức so với giấc ngủ sóng chậm, tuy nhiên ta thường hay thức dậy buổi sáng trong khi đang ở giai đoạn giấc ngủ này; (3) trương lực cơ khắp cơ thể giảm rất nhiều, chứng tỏ có sự ức chế mạnh vùng chất lưới hoạt hóa ở thân não, không cho kích thích hệ $\gamma$ đi tới tủy gai; (4) nhịp tim và nhịp thở thường không đều, đó là biểu hiện của sự đang nằm mơ; (5) mặc dù có sự ức chế mạnh các cơ ngoại biên, vẫn có một vài cử động cơ bất thường, đặc biệt là cử động nhanh của mắt và (6) não hoạt động rất mạnh và chuyển hóa năng lượng của toàn thể não bộ tăng lên 20%. Ngoài ra, điện não đồ cho thấy dạng sóng $\beta$ giống như dạng sóng ghi được khi thức, vì vậy giấc ngủ này còn gọi là giấc ngủ nghịch thường.
 
-## 3.2. Những lý thuyết cơ bản của giấc ngủ
+## Những lý thuyết cơ bản của giấc ngủ
 
 Trước đây có lý thuyết cho rằng hệ thống lưới hoạt hóa bị mệt sau một thời gian thức tỉnh vào ban ngày, do đó trở nên bất hoạt và gây ngủ, đó là lý thuyết thụ động của giấc ngủ. Một thí nghiệm quan trọng cho thấy giấc ngủ có lẽ được tạo ra nhờ cách ức chế chủ động. Cắt thân não ở vùng giữa cầu não sẽ làm con vật bị mất ngủ. Một cách khác, dường như có vài trung tâm nằm dưới vùng giữa cầu não ở thân não cần để gây ra giấc ngủ, bằng cách ức chế những vùng khác của não bộ.
 
-## 3.2.1. Các trung tâm gây ngủ – Các chất dẫn truyền gây ngủ và các cơ chế có thể tạo giấc ngủ – Vai trò đặc biệt của serotonin
+## Các trung tâm gây ngủ – Các chất dẫn truyền gây ngủ và các cơ chế có thể tạo giấc ngủ – Vai trò đặc biệt của serotonin
 
 Kích thích vài vùng đặc biệt ở não có thể tạo ra giấc ngủ giống giấc ngủ tự nhiên, đó là:
 
@@ -15830,31 +15830,31 @@ Kích thích vài vùng đặc biệt ở não có thể tạo ra giấc ngủ g
 
 (3) **Kích thích vài vùng ở não trung gian cũng gây ngủ**: vùng trước của vùng hạ đồi, (chính yếu là vùng trên chéo thị giác) và vài vùng ở các nhân rải rác của đồi thị.
 
-### 3.2.2. Hậu quả do tổn thương các trung tâm gây ngủ: tổn thương riêng biệt ở nhân đường giữa đưa tới trạng thái thức tỉnh cao độ. Bị tổn thương hai bên ở phần trước trong của phần trên chéo thị giác của vùng hạ đồi trước cũng làm cho sinh vật thức mãi. Trong cả hai trường hợp trên, nhân lưới hoạt hóa thoát khỏi sự ức chế. Thực vậy, đôi khi chấn thương ở vùng trước vùng hạ đồi có thể gây thức mãi khiến sinh vật bị kiệt sức.
+### Hậu quả do tổn thương các trung tâm gây ngủ: tổn thương riêng biệt ở nhân đường giữa đưa tới trạng thái thức tỉnh cao độ. Bị tổn thương hai bên ở phần trước trong của phần trên chéo thị giác của vùng hạ đồi trước cũng làm cho sinh vật thức mãi. Trong cả hai trường hợp trên, nhân lưới hoạt hóa thoát khỏi sự ức chế. Thực vậy, đôi khi chấn thương ở vùng trước vùng hạ đồi có thể gây thức mãi khiến sinh vật bị kiệt sức.
 
-### 3.2.3. Những chất dẫn truyền thần kinh khác có thể liên hệ tới giấc ngủ
+### Những chất dẫn truyền thần kinh khác có thể liên hệ tới giấc ngủ
 
 Thí nghiệm cho thấy ở dịch não tủy, máu, nước tiểu của những con vật bị thức tỉnh liên tục trong vòng vài ngày, có chứa một hay nhiều chất gây ngủ khi chích vào não thất của con vật khác. Một chất đã được định danh là **muramyl peptid**, có trọng lượng phân tử thấp, tích tụ ở dịch não tủy và nước tiểu của con vật thức lâu. Một **nonapeptid** được phân lập từ máu của con vật được gây ngủ bằng cách trên. Tuy nhiên, còn một yếu tố thứ ba gây ngủ cũng được phân lập từ mô thần kinh của thân não của con vật thức lâu trong vài ngày. Như vậy có thể tình trạng thức tỉnh kéo dài gây tích tụ một yếu tố ngủ, hay nhiều yếu tố ngủ ở thân não, dịch não tủy dẫn đến mất ngủ.
 
-### 3.2.4. Nguyên nhân của giấc ngủ cử động mắt nhanh
+### Nguyên nhân của giấc ngủ cử động mắt nhanh
 
 Tại sao giấc ngủ sóng chậm lại bị xen kể vào từng đợt bởi giấc ngủ cử động mắt nhanh? Câu hỏi này vẫn chưa được trả lời rõ. Tuy nhiên, những thuốc có tác dụng giống **acetylcholin** sẽ làm tăng sự xuất hiện của giấc ngủ này. Bởi vậy, người ta thừa nhận rằng những tế bào thần kinh có kích thước lớn ở phần hệ lưới hoạt hóa tiết acetylcholin, có thể qua sự phân phối rộng của các sợi thần kinh, hoạt hóa nhiều phần của não bộ: ta có điện thế động “cầu – gối – chẩm” phát xuất từ hệ lưới ở cầu não đi tới tơi gối ngoài, sau đó tới vỏ thùy chẩm gây ra giấc ngủ cử động mắt nhanh, hoạt hóa vùng hệ lưới ức chế, nên làm giảm trương lực cơ toàn cơ thể và các phản xạ cũng giảm. Ngoài ra, khi có điện thế động “cầu – gối – chẩm” thì nhân xanh và nhân đường giữa sẽ không hoạt động, nên sự thức tỉnh không xảy ra.
 
-### 3.2.5. Chu kỳ giữa tình trạng thức và ngủ
+### Chu kỳ giữa tình trạng thức và ngủ
 
 Tại sao hiện tượng thức ngủ có tính cách lặp đi lặp lại như vậy? Có thể giải thích theo cơ chế sau đây. Khi các trung tâm ngủ không được hoạt hóa, hệ lưới hoạt hóa thoát sự ức chế, sẽ tự phát hoạt động, từ đó kích thích vỏ não và hệ thần kinh ngoại biên. Kế đến, tín hiệu điều hòa ngược dương từ các vùng này làm hệ lưới hoạt hóa càng hoạt hóa hơn. Như vậy mỗi khi trạng thái thức bắt đầu, nó có khuynh hướng tự duy trì tình trạng thức nhờ các tín hiệu điều hòa ngược dương. Sau khi được hoạt hóa trong nhiều giờ, các tế bào thần kinh của hệ hoạt hóa bị mệt. Kết quả là vòng điều hòa ngược dương tính giữa hệ lưới hoạt hóa và vỏ não tắt dần và tác dụng ức chế của các trung tâm ngủ sẽ làm chuyển tiếp nhanh chóng từ thức sang ngủ. Sau đó, trong thời gian ngủ kéo dài, các tế bào thần kinh của hệ lưới hoạt hóa sẽ dần dần được kích thích trở lại sau khi được nghỉ ngơi một thời gian dài, trong khi các tế bào thần kinh ức chế của các trung tâm ngủ trở nên kém linh hoạt, vì đã hoạt động quá độ, dẫn đến chuyển sang giai đoạn thức.
 
 Lý thuyết tổng quát này có thể cắt nghĩa được sự chuyển tiếp nhanh chóng từ trạng thái ngủ sang thức và ngược lại. Lý thuyết này cũng cắt nghĩa được sự thức tỉnh không ngủ được xảy ra ở một người đang có chuyện gì lo nghĩ, tình trạng thức tỉnh do các vận động của cơ thể và nhiều tình trạng khác ảnh hưởng đến tình trạng ngủ hay thức.
 
-## 3.3. Chức năng sinh lý của giấc ngủ
+## Chức năng sinh lý của giấc ngủ
 
 Không nghi ngờ gì về tầm quan trọng của giấc ngủ. Giấc ngủ có ở tất cả các loài động vật có vú. Mặc dù các nghiên cứu về ảnh hưởng của mất ngủ trên hoạt động tinh thần và thể chất cho thấy sự cần thiết của giấc ngủ đối với cân bằng nội môi, hiểu biết của chúng ta về việc tại sao giấc ngủ là một phần của cuộc sống vẫn còn hạn chế.
 
-### 3.3.1. Ảnh hưởng trên hệ thần kinh trung ương
+### Ảnh hưởng trên hệ thần kinh trung ương
 
 Sự thức kéo dài lâu ngày thường gây ra sự bất thường về hoạt động tinh thần và đôi khi gây ra những hành vi không bình thường của hệ thần kinh trung ương. Tất cả chúng ta đều quen thuộc với tình trạng suy nghĩ chậm chạp xảy ra sau một thời gian không ngủ kéo dài. Hơn nữa, người ta còn trở nên dễ bực tức hoặc bị loạn tâm thần nếu bị bắt buộc phải thức tỉnh kéo dài. Như vậy, giấc ngủ có nhiệm vụ duy trì hoạt động bình thường và sự quân bình bình thường giữa những bộ phận khác nhau của hệ thần kinh trung ương. Nếu ở trạng thái thức tỉnh lâu dài thì sự sử dụng quá mức vài trung tâm của não bộ sẽ làm mất quân bình giữa các trung tâm này với phần còn lại của hệ thần kinh trung ương.
 
-### 3.3.2. Ảnh hưởng trên những cơ quan khác của cơ thể
+### Ảnh hưởng trên những cơ quan khác của cơ thể
 
 Tình trạng thức hay ngủ nhiều không có hại trên những cơ quan khác trong cơ thể, nhưng tình trạng kích thích thần kinh tăng lên khi thức và giảm đi khi ngủ cũng có tác dụng sinh lý vừa phải trên cơ thể. Khi thức tỉnh, có sự tăng hoạt động giao cảm, tăng xung động thần kinh tới cơ vân làm tăng trương lực cơ. Ngược lại, trong giấc ngủ sóng chậm, hoạt động giao cảm giảm, hoạt động đối giao cảm tăng, áp huyết động mạch giảm, nhịp tim giảm, mạch máu da giãn nở, hoạt động của hệ tiêu hóa đôi khi tăng, trương lực cơ vân giảm, chuyển hóa năng lượng của toàn cơ thể giảm từ 10 đến 30%.
 
@@ -15934,7 +15934,7 @@ PGS.TS.BS. Mai Phương Thảo
 
 Sự điều khiển hành vi là chức năng của hệ thần kinh. Ngay cả những phản xạ tủy gai cũng là yếu tố của hành vi. Tình trạng thức tỉnh hay ngủ là một trong những mẫu hành vi quan trọng nhất. Hệ viền lúc đầu được coi là cấu trúc viền quanh vùng nền não, nhưng ngày nay khi biết nhiều về chức năng thì hệ viền được mở rộng ra toàn bộ khu vực thần kinh điều hòa hành vi, xúc cảm và động lực thúc đẩy các hoạt động vật chất và tinh thần của não bộ.
 
-## 1. GIẢI PHẪU SINH LÝ HỆ VIỀN
+## GIẢI PHẪU SINH LÝ HỆ VIỀN
 
 Các cấu trúc quan trọng của hệ viền gồm có **(Hình 48.1)**:
 
@@ -15960,25 +15960,25 @@ Các cấu trúc quan trọng của hệ viền gồm có **(Hình 48.1)**:
 
 Nhiều chức năng hành vi bắt nguồn từ vùng hạ đồi và những cấu trúc khác của hệ viền lại qua trung gian chất lưới của thân não. Khi kích thích phần hệ lưới hoạt hóa có thể gây ra tình trạng kích thích cao độ của đại não, cũng như tăng tình trạng kích thích của các nơi tiếp hợp của tủy gai. Ngoài ra, hầu hết những tín hiệu từ vùng hạ đồi đến điều khiển hệ thần kinh thực vật cũng đều được truyền qua những nhân nằm ở thân não. Một đường thông tin giữa hệ viền và thân não rất quan trọng là bó não trước giữa, trải từ vùng vách và vùng vỏ trán thị, xuyên qua phần giữa của vùng hạ đồi tới chất lưới ở thân não. Bó này gồm các sợi dẫn truyền theo hai chiều. Một con đường thông tin thứ hai là các đường ngắn liên hệ giữa chất lưới của thân não và đồi thị, vùng hạ đồi và hầu hết các vùng lân cận khác của nền não.
 
-## 2. CHỨC NĂNG SINH LÝ CỦA HỆ VIỀN
+## CHỨC NĂNG SINH LÝ CỦA HỆ VIỀN
 
-### 2.1. Vùng hạ đồi là trung tâm điều khiển quan trọng nhất của hệ viền
+### Vùng hạ đồi là trung tâm điều khiển quan trọng nhất của hệ viền
 
 Vùng này có liên hệ cả hai chiều với tất cả các vùng khác của hệ viền. Từ vùng hạ đồi và những cấu trúc liên hệ sẽ truyền tín hiệu đi theo ba hướng: (1) hướng xuống thân não, chủ yếu qua chất lưới của não giữa, cầu não và hành não để tới hệ thần kinh thực vật; (2) hướng đi lên tới những vùng cao hơn, như não trung gian và bán cầu đại não, đặc biệt tới vùng trước của đồi thị và vỏ não viền và (3) hướng đi vào tuyến yên để điều khiển chức năng nội tiết của tuyến yên và hậu yên. Vùng hạ đồi, mặc dù chỉ chiếm 1% khối lượng não, nhưng lại là một trong những nơi quan trọng nhất của hệ viền, cho những đường điều khiển ra ngoài. Vùng hạ đồi điều hòa hầu hết những chức năng thực vật và nội tiết của thân thể, cũng như nhiều khía cạnh của hành vi, cảm xúc. Ở động vật và người, dùng yếu tố kích thích hoặc gây chấn thương vùng hạ đồi đều gây ra ảnh hưởng sâu xa tới hành vi, xúc cảm.
 
-### 2.1.1. Ảnh hưởng của kích thích các vùng khác nhau của vùng hạ đồi
+### Ảnh hưởng của kích thích các vùng khác nhau của vùng hạ đồi
 
 Kích thích vùng bên hạ đồi không những gây cảm giác khát và thèm ăn, mà còn làm tăng tính hiếu động, đôi khi đưa tới giận dữ và tấn công (kích thích mạnh). Kích thích nhân bụng giữa và vùng xung quanh, làm con vật có cảm giác no, bớt ăn và trầm lại. Kích thích một vùng mỏng của các nhân quanh não thất, sát với não thất III làm con vật sợ và có biểu hiện như bị phạt.
 
-### 2.1.2. Ảnh hưởng của chấn thương ở các vùng của vùng hạ đồi
+### Ảnh hưởng của chấn thương ở các vùng của vùng hạ đồi
 
 Chấn thương ở cả hai bên của vùng bên hạ đồi, sẽ làm giảm uống nước và mất thèm ăn, thường dẫn đến chết đói, ngoài ra còn gây sự thụ động của con vật. Chấn thương ở cả hai bên của vùng bụng giữa hạ đồi, gây ra uống và ăn quá nhiều, con vật trở nên rất hiếu động và thường xuyên hung bạo, đi kèm với những cơn giận dữ. Kích thích vài vùng đặc biệt ở phần trước nhất và phần sau nhất của vùng hạ đồi sẽ làm tăng hoạt động sinh dục của con vật.
 
-### 2.2. Các trung tâm thưởng phạt của hệ viền và ảnh hưởng đến hành vi học tập, trí nhớ
+### Các trung tâm thưởng phạt của hệ viền và ảnh hưởng đến hành vi học tập, trí nhớ
 
 **Hình 48.2** trình bày kỹ thuật dùng để định vị trí các vùng thưởng và phạt của não.
 
-### 2.2.1. Trung tâm thưởng
+### Trung tâm thưởng
 
 Một cần điều khiển được đặt ở cạnh chuồng và sắp xếp sao cho khi ấn cần thì dòng điện chạy vào điện cực kích thích. Điện cực kích thích được đặt lần lượt ở những vị trí khác nhau ở não. Bằng thí nghiệm như vậy, người ta thấy có những vị trí khi kích thích, con vật sẽ có cảm giác thích thú được thưởng, con vật sẽ ấn cần mãi, đôi khi tới 10.000 lần trong 1 giờ, nếu ta đưa thức ăn ngon cho con vật nó cũng không để ý tới, mà chỉ kích thích điện. Bằng kỹ thuật này, người ta đã phát hiện ra các trung tâm thưởng quan trọng nằm dọc theo bó não trước trong, đặc biệt là nhân bên và nhân bụng trong của vùng hạ đồi. Những trung tâm thưởng khác ít quan trọng hơn như: vùng vách, phức hợp hạnh nhân vài vùng ở đồi thị và hạch nền, kéo dài xuống vùng trần của não giữa, có lẽ là thứ phát của trung tâm chính ở vùng hạ đồi. Khi các vùng thưởng được kích thích, con vật có thái độ bình thản và thuần thục, dễ bảo.
 
@@ -15998,11 +15998,11 @@ Những trung tâm phạt quan trọng nhất được tìm thấy ở vùng xá
 
 Hầu hết những điều gì chúng ta làm đều liên quan tới hiện tượng thưởng hay phạt. Nếu chúng ta làm điều gì mà được thưởng ta sẽ tiếp tục làm và nếu bị phạt thì ta sẽ ngưng làm. Như vậy, trung khu thưởng và phạt rõ ràng là rất quan trọng trong việc điều hòa hành vi, động cơ hành động và biểu hiện xúc cảm. Khi sử dụng một loại thuốc an thần như chlorpromazin chẳng hạn, thường ức chế cả trung tâm thưởng và phạt, như vậy sẽ ức chế phản ứng tỉnh cảm của con vật.
 
-## 2.2.4. Tầm quan trọng của hiện tượng thưởng phạt trong học tập và trí nhớ
+## Tầm quan trọng của hiện tượng thưởng phạt trong học tập và trí nhớ
 
 Nhiều thí nghiệm cho thấy những cảm giác nào không gây hiệu quả thưởng hay phạt thì con vật hầu như không nhớ gì cả. Sự ghi nhận điện thế cho thấy những kích thích cảm giác mới luôn luôn kích thích những vùng rộng lớn của vỏ não. Tuy nhiên, nếu lặp lại kích thích loại này nhiều lần thì làm tắt dần đáp ứng của vỏ não, con vật trở thành quen thuộc với kích thích và sau đó không để ý nữa. Nếu kích thích cảm giác gây ra hậu quả thưởng hay phạt, thì đáp ứng của vỏ não sẽ trở nên ngày càng mạnh khi kích thích được lặp lại và phản ứng được gọi là được củng cố, con vật thành lập được dấu vết trí nhớ mạnh.
 
-## 2.3. Chức năng của hồi hải mã
+## Chức năng của hồi hải mã
 
 Hồi hải mã có nhiều liên hệ gián tiếp với nhiều vùng của vỏ não và những cấu trúc căn bản của hệ viền như phức hợp hạnh nhân, vùng hạ đồi, vùng vách và thể vú (**Hình 48.3**). Hầu như bất cứ loại cảm giác nào cũng đều hoạt hóa ít nhất là một phần của hồi hải mã, sau đó hồi hải mã sẽ phân phối nhiều tín hiệu đi ra tới vùng trước của đồi thị, vùng hạ đồi, những phần khác của hệ viền qua đường vòm não là một đường đi rất quan trọng. Vòm não nối hồi hải mã với thể vú. Từ thể vú có đường đi tới nhân trước của đồi thị. Từ nhân trước đồi thị có đường đi tới vỏ não hồi đai và từ hồi đai có đường liên lạc tới hồi hải mã, tạo thành một vòng khép kín gọi là vòng Papez.
 
@@ -16010,9 +16010,9 @@ Hồi hải mã có nhiều liên hệ gián tiếp với nhiều vùng của v�
 
 **Hình 48.3.** Những mối liên hệ chính của hệ viền. **Trái:** Hệ thống hải mã. **Phải:** Những mối liên hệ của hệ khứu giác và hạnh nhân
 
-## 2.3.1. Kích thích những vùng khác nhau của hồi hải mã có thể gây ra những mẫu hành vi khác nhau như giận dữ, thụ động và cường sinh dục. Một đặc tính khác của hồi hải mã là rất dễ bị kích thích. Chẳng hạn như kích thích điện yếu có thể gây ra động kinh cục bộ ở chính vùng hồi hải mã, kéo dài nhiều giây sau khi kích thích chấm dứt. Trong khi bị động kinh, bệnh nhân trải qua những biểu hiện tâm thần khác nhau, trong đó có các ảo giác về mùi, thị giác, thính giác, sờ mó và các loại ảo giác khác mà bệnh nhân không thể ức chế được, mặc dù không mất ý thức và biết những ảo giác này là không có thật. Có lẽ một trong những lý do giải thích tính dễ bị kích thích của hồi hải mã là nó chỉ có ba lớp tế bào thần kinh.
+## Kích thích những vùng khác nhau của hồi hải mã có thể gây ra những mẫu hành vi khác nhau như giận dữ, thụ động và cường sinh dục. Một đặc tính khác của hồi hải mã là rất dễ bị kích thích. Chẳng hạn như kích thích điện yếu có thể gây ra động kinh cục bộ ở chính vùng hồi hải mã, kéo dài nhiều giây sau khi kích thích chấm dứt. Trong khi bị động kinh, bệnh nhân trải qua những biểu hiện tâm thần khác nhau, trong đó có các ảo giác về mùi, thị giác, thính giác, sờ mó và các loại ảo giác khác mà bệnh nhân không thể ức chế được, mặc dù không mất ý thức và biết những ảo giác này là không có thật. Có lẽ một trong những lý do giải thích tính dễ bị kích thích của hồi hải mã là nó chỉ có ba lớp tế bào thần kinh.
 
-## 2.3.2. Nếu cắt hồi hải mã ở cả hai bên não để chữa bệnh động kinh, bệnh nhân có thể nhắc lại phần lớn trí nhớ đã học trước đây, tuy nhiên không thể học được những thông tin mới dựa trên căn bản lời nói, chữ viết. Thực tế họ không thể nhớ được tên của những người họ gặp hàng
+## Nếu cắt hồi hải mã ở cả hai bên não để chữa bệnh động kinh, bệnh nhân có thể nhắc lại phần lớn trí nhớ đã học trước đây, tuy nhiên không thể học được những thông tin mới dựa trên căn bản lời nói, chữ viết. Thực tế họ không thể nhớ được tên của những người họ gặp hàng
 
 ngày. Họ chỉ có trí nhớ ngắn hạn trong vòng vài giây tới 1 – 2 phút, còn khả năng thành lập trí nhớ dài hạn kéo dài hơn vài phút gần như bị mất. Đó là hiện tượng quên về sau. Phá hủy hồi hải mã cũng gây quên về trước, đặc biệt đối với quá khứ gần hiện tại.
 
@@ -16030,23 +16030,23 @@ Kích thích thể hạnh nhân gây ra các hiệu quả như kích thích vùn
 
 Ở khỉ, khi phần trước của thùy thái dương hai bên bị phá hủy, sẽ làm phá hủy luôn phức hợp hạnh nhân, gây ra hội chứng Klver-Bucy bao gồm: khuynh hướng khám phá các vật bằng miệng thái quá không biết sợ hãi, giảm tính hiếu chiến, thuần tính, thay đổi thói quen ăn uống, ví dụ như loài ăn cỏ biến thành loài ăn thịt sống, đôi khi mù tâm lý, thường tăng xu hướng tình dục thái quá. Hình ảnh tiêu biểu là một con vật không biết sợ, rất tò mò về mọi thứ, quên nhanh chóng, có khuynh hướng cho mọi thứ vào miệng, đôi khi thử ăn cả vật rắn. Hoạt động sinh dục rất mạnh, đến độ giao cấu cả với những con vật còn nhỏ, hay cùng phái, hay động vật khác loài. Mặc dù chấn thương tương tự ở loài người rất hiếm, nhưng nếu bị thì phản ứng của loài người cũng không khác nhiều so với khỉ.
 
-### 2.4.3. Chức năng tổng quát của thể hạnh nhân
+### Chức năng tổng quát của thể hạnh nhân
 
 Thể hạnh nhân dường như là vùng ý thức về hành vi, hoạt động một cách bán ý thức, phát luồng xung động đến hệ viền để biết tình trạng hiện tại của cá thể trong liên hệ với môi trường xung quanh và tư duy. Trên căn bản những thông tin này, người ta cho rằng thể hạnh nhân giúp cho hành vi của con người thích hợp với hoàn cảnh.
 
-## 2.5. Chức năng của vỏ não viền
+## Chức năng của vỏ não viền
 
 Vỏ não viền làm nhiệm vụ của vùng chuyển tiếp, qua đó các tín hiệu được truyền từ các phần còn lại của vỏ não đến hệ viền và theo chiều ngược lại. Do đó, vỏ não viền làm nhiệm vụ là vùng liên hợp của não để điều hòa hành vi.
 
-### 2.5.1. Kích thích các vùng khác nhau của vỏ não viền không cho biết rõ về chức năng của nó. Tuy nhiên cũng như các phần khác của hệ viền, tất cả các kiểu hành vi đã mô tả ở trên đều có thể gây ra được, bằng cách kích thích các phần khác nhau của vỏ não viền.
+### Kích thích các vùng khác nhau của vỏ não viền không cho biết rõ về chức năng của nó. Tuy nhiên cũng như các phần khác của hệ viền, tất cả các kiểu hành vi đã mô tả ở trên đều có thể gây ra được, bằng cách kích thích các phần khác nhau của vỏ não viền.
 
-### 2.5.2. Cắt bỏ vài vùng vỏ não viền có thể làm thay đổi vĩnh viễn hành vi của động vật như: (1) cắt bỏ vùng vỏ não thái dương trước ở hai bên, thể hạnh nhân hầu như cũng bị tổn thương, xuất hiện hội chứng Klver-Bucy; (2) cắt bỏ vùng vỏ não trán thị sau: phá hủy hai bên sẽ làm con vật mất ngủ, bứt rứt, không thể ngồi yên, mà đi qua đi lại liên tục và (3) cắt bỏ vùng hồi đai trước và hồi dưới thể chai: vùng hồi đai trước và hồi dưới thể chai là những phần của vỏ não viền, liên lạc giữa vỏ não trước trán và cấu trúc viền dưới vỏ. Khi phá hủy hai bên sẽ giải phóng những trung tâm giận ở vùng vách và vùng hạ đồi khỏi bị ức chế bởi vùng trước trán. Do đó, con vật trở thành hằn học và dễ giận hơn bình thường.
+### Cắt bỏ vài vùng vỏ não viền có thể làm thay đổi vĩnh viễn hành vi của động vật như: (1) cắt bỏ vùng vỏ não thái dương trước ở hai bên, thể hạnh nhân hầu như cũng bị tổn thương, xuất hiện hội chứng Klver-Bucy; (2) cắt bỏ vùng vỏ não trán thị sau: phá hủy hai bên sẽ làm con vật mất ngủ, bứt rứt, không thể ngồi yên, mà đi qua đi lại liên tục và (3) cắt bỏ vùng hồi đai trước và hồi dưới thể chai: vùng hồi đai trước và hồi dưới thể chai là những phần của vỏ não viền, liên lạc giữa vỏ não trước trán và cấu trúc viền dưới vỏ. Khi phá hủy hai bên sẽ giải phóng những trung tâm giận ở vùng vách và vùng hạ đồi khỏi bị ức chế bởi vùng trước trán. Do đó, con vật trở thành hằn học và dễ giận hơn bình thường.
 
 Tóm lại, vùng vỏ não viền là trung gian liên hợp giữa nhiệm vụ của phần vỏ não còn lại và nhiệm vụ của các cấu trúc của hệ viền dưới vỏ để điều hòa hành vi. Ở vỏ não thái dương trước có sự liên hợp về vị và mùi. Ở hồi cạnh hải mã, có sự liên hợp thính giác phức tạp, sự liên hợp ý nghĩ phức tạp từ vùng Wernicke của thùy thái dương sau. Ở vùng hồi đai giữa và sau, có sự liên hợp về cảm giác vận động.
 
-# 3. VAI TRÒ CỦA CHẤT DẪN TRUYỀN THẦN KINH TRONG BỆNH LOẠN TÂM THẦN VÀ SA SÚT TÂM THẦN
+# VAI TRÒ CỦA CHẤT DẪN TRUYỀN THẦN KINH TRONG BỆNH LOẠN TÂM THẦN VÀ SA SÚT TÂM THẦN
 
-## 3.1. Hệ norepinephrin và hệ serotonin trong sự tương quan với bệnh loạn tâm thần trầm cảm và bệnh loạn tâm thần hưng trầm cảm
+## Hệ norepinephrin và hệ serotonin trong sự tương quan với bệnh loạn tâm thần trầm cảm và bệnh loạn tâm thần hưng trầm cảm
 
 Một số lớn tế bào thần kinh tiết norepinephrin nằm ở thân não, đặc biệt là ở nhân xanh. Các sợi thần kinh từ nhân xanh phân bổ tới phần lớn các bộ phận của hệ viền, đồi thị và vỏ não. Còn các tế bào thần kinh tiết serotonin thì nằm ở nhân đường giữa của phần dưới cầu não và hành tủy và cho các sợi đến nhiều vùng của hệ viền và vài vùng khác của não bộ.
 
@@ -16054,13 +16054,13 @@ Bệnh nhân bị loạn tâm thần trầm cảm thường thấy buồn, khôn
 
 Ở một số bệnh nhân có triệu chứng tâm thần trầm cảm xen kẽ với tình trạng kích động dữ dội, được gọi là loạn tâm thần hưng trầm cảm và một vài bệnh nhân chỉ có tình trạng kích động dữ dội mà không có thời kỳ trầm cảm. Những thuốc làm giảm sự tạo ra hay tác động của norepinephrine và serotonin như các hợp chất lithium có thể điều trị hữu hiệu trạng thái kích động quá độ này. Do đó, người ta cho rằng hệ norepinephrine và hệ serotonin bình thường cung cấp động lực cho hệ viền, làm cho con người cảm thấy khỏe khoắn, vui vẻ, hài lòng, ăn ngon, thích hoạt động sinh dục, cân bằng tâm thần vận động. Ngoài ra, các trung tâm thưởng nhận được số lượng lớn đầu tận cùng của thần kinh từ hai hệ thống norepinephrine và serotonin.
 
-## 3.2. Hệ dopamin và tương quan với bệnh tâm thần phân liệt
+## Hệ dopamin và tương quan với bệnh tâm thần phân liệt
 
 Có nhiều lý do để tin rằng bệnh tâm thần phân liệt là do bài tiết quá nhiều dopamin ở não. Các tế bào thần kinh tiết dopamin này nằm ở phần bụng của trần não giữa, phía trong và phía trên của chất đen, thành hệ thống tiết dopamin của vùng giữa hệ viền, cho các nhánh đi tới phần giữa và phần trước của hệ viền, đặc biệt là vào hồi hải mã, thể hạnh nhân, nhân đuôi trước và những phần của thùy trước trán. Tất cả những nơi này đều là trung tâm điều khiển hành vi mạnh. Những bệnh nhân bệnh Parkinson được điều trị bằng L. DOPA, làm phóng thích dopamin ở não, đồng thời làm giảm hoạt động của một số nơi ở thùy trước trán và những vùng liên hệ khác, làm xuất hiện triệu chứng tâm thần phân liệt. Ngoài ra những thuốc điều trị hữu hiệu bệnh tâm thần phân liệt như chlorpromazin, haloperidol và thiothixen đều làm giảm tiết dopamin, hoặc làm giảm ảnh hưởng của dopamin ở tế bào thần kinh phía sau.
 
 Ngoài ra, bệnh tâm thần phân liệt là kết quả của một trong ba khả năng sau đây: (1) nhiều vùng ở thùy trước trán là nơi xuất phát của nhiều tín hiệu thần kinh bị ngưng trệ, hoặc là nơi xử lý các tín hiệu bị rối loạn chức năng; (2) sự kích thích quá mức của một nhóm tiết dopamin ở những trung tâm hành vi của não bộ như trên, bao gồm cả thùy trán và (3) do chức năng bất thường của một phần rất quan trọng của hệ viền điều hòa hành vi, tập trung xung quanh hồi hải mã. Mới đây người ta khám phá ra rằng trong tâm thần phân liệt, hồi hải mã thường bị giảm kích thước, đặc biệt ở bán cầu ưu thế. Những phần khác của hệ thống điều khiển hành vi của não có liên hệ với hồi hải mã, kể cả thùy trước trán, đều giảm chức năng.
 
-## 3.3. Hệ acetylcholin và tương quan với bệnh Alzheimer
+## Hệ acetylcholin và tương quan với bệnh Alzheimer
 
 Bệnh Alzheimer được định nghĩa là sự già cỗi sớm của não, thường bắt đầu ở tuổi trung niên và tiến triển nhanh chóng tới sự mất năng lực trí óc rất nặng, tương tự như ở tuổi rất già.
 
@@ -16149,7 +16149,7 @@ PGS.TS.BS. Mai Phương Thảo
 
 Hạch nền não giống như tiểu não là một hệ thống vận động phụ, không hoạt động riêng lẻ một mình, mà có liên hệ chặt chẽ với vỏ não và hệ thống vận động vỏ não – tủy gai.
 
-## 1. SƠ LƯỢC GIẢI PHẪU HẠCH NỀN NÃO
+## SƠ LƯỢC GIẢI PHẪU HẠCH NỀN NÃO
 
 Hạch nền não gồm có nhân đuôi, nhân bèo sẫm, nhân cầu nhạt, chất đen và nhân dưới đồi (**Hình 49.1**). Hạch nền não nằm ngoài đồi thị, chiếm phần lớn vùng sâu hơn của đại não. Hầu như tất cả những sợi thần kinh vận động và cảm giác nối vỏ não và tủy gai đều đi qua phần giữa những nhân lớn nhất của hạch nền là nhân đuôi và nhân bèo sẫm, tạo thành bao trong của não (**Hình 49.2**).
 
@@ -16180,11 +16180,11 @@ Hạch nền não gồm có nhân đuôi, nhân bèo sẫm, nhân cầu nhạt, 
 
 **Hình 49.1.** Hạch nền não
 
-## 2. CHỨC NĂNG SINH LÝ CỦA HẠCH NỀN NÃO
-### 2.1. Nhiệm vụ của hạch nền não trong việc thực hiện những kiểu mẫu vận động phức tạp: vòng nhân bèo sẫm
+## CHỨC NĂNG SINH LÝ CỦA HẠCH NỀN NÃO
+### Nhiệm vụ của hạch nền não trong việc thực hiện những kiểu mẫu vận động phức tạp: vòng nhân bèo sẫm
 Một trong những vai trò chính yếu của hạch nền não trong việc điều hòa vận động là làm nhiệm vụ kết hợp với hệ thống vỏ sống, để điều khiển những mẫu vận động phức tạp. Khi có tổn thương nặng ở hạch nền não, hệ thống vỏ gai sẽ không làm được những mẫu vận động phức tạp này nữa: chữ viết của bệnh nhân trở nên thô như là đang học viết lần đầu. Những mẫu vận động khác cần tới hạch nền là: cắt giấy bằng kéo, đóng đinh, ném bóng vào rổ, đá bóng, cử động, xúc đất bằng xẻng, phát âm, cử động điều khiển được của mắt và hầu như tất cả những cử động khéo léo của chúng ta.
 
-### 2.1.1. Vòng thần kinh của nhân bèo sẫm: được trình bày trong **Hình 49.3** để thực hiện những mẫu vận động phải học. Sợi thần kinh khởi đầu từ vỏ não, các vùng tiền vận động, vùng vận động bổ túc, vùng cảm giác I đi tới nhân bèo sẫm, sau đó tới phần trong của nhân cầu nhạt, kế tới nhân bụng trước và nhân bụng bên của đồi thị, sợi ly tâm từ hai nhân này đến vùng vận động chính của vỏ não và một phần của vùng tiền vận động và vùng vận động bổ túc có liên hệ mật thiết với vùng vận động chính, đó là vòng nhân bèo sẫm chính.
+### Vòng thần kinh của nhân bèo sẫm: được trình bày trong **Hình 49.3** để thực hiện những mẫu vận động phải học. Sợi thần kinh khởi đầu từ vỏ não, các vùng tiền vận động, vùng vận động bổ túc, vùng cảm giác I đi tới nhân bèo sẫm, sau đó tới phần trong của nhân cầu nhạt, kế tới nhân bụng trước và nhân bụng bên của đồi thị, sợi ly tâm từ hai nhân này đến vùng vận động chính của vỏ não và một phần của vùng tiền vận động và vùng vận động bổ túc có liên hệ mật thiết với vùng vận động chính, đó là vòng nhân bèo sẫm chính.
 
 [Hình: Liên quan giữa hạch nền não và các vùng khác của não]
 [Hình: Vòng thần kinh của nhân bèo sẫm]
@@ -16195,11 +16195,11 @@ Hình 49.3. Vòng thần kinh của nhân bèo sẫm
 
 Ngoài ra, còn có ba vòng bèo phụ: (1) từ nhân bèo sẫm tới phần ngoài nhân cầu nhạt, sau đó tới nhân dưới đồi, rồi tới phần trong nhân cầu nhạt và chất đen, tiếp tới nhân tiếp hợp ở đồi thị, trở lên vỏ não vận động; (2) từ nhân bèo sẫm tới phần trong của nhân cầu nhạt, sau đó tới chất đen, tiếp tới nhân tiếp hợp ở đồi thị, cuối cùng trở lại vỏ não vận động và (3) một vòng phản hồi từ phần ngoài của nhân cầu nhạt tới dưới đồi và quay trở về phần ngoài của nhân cầu nhạt.
 
-## 2.1.2. Những cử động bất thường xảy ra khi có tổn thương trong vòng nhân bèo sẫm
+## Những cử động bất thường xảy ra khi có tổn thương trong vòng nhân bèo sẫm
 
 Người ta chưa biết rõ bằng cách nào vòng nhân bèo sẫm thực hiện những kiểu mẫu vận động phức tạp trên. Nhưng bất cứ bộ phận nào của vòng nhân bèo bị tổn thương, hay bị ức chế, thì vài kiểu mẫu vận động sẽ bất thường trầm trọng. Khi có chấn thương ở nhân cầu nhạt, thường xảy ra những cử động tự phát liên tục như vòi bạch tuộc của một bàn tay, một cánh tay, cổ hay mặt, mà ta gọi là múa vờn (athetosis). Khi có chấn thương ở nhân dưới đồi (subthalamus) thường đưa tới tình trạng múa vung nửa thân (hemiballismus), có cường độ rất mạnh của nguyên một chi. Nhiều chấn thương nhỏ ở nhân bèo sẫm đưa tới tình trạng múa giật (chorea) xuất hiện ở hai bàn tay, mặt và những phần khác của cơ thể. Đó là những cử động ngoài ý muốn, phức tạp, xuất hiện một cách nhanh chóng, nhìn giống như những cử động hữu ý. Tổn thương ở chất đen gây bệnh Parkinson.
 
-## 2.2. Nhiệm vụ của hạch nền não trong việc điều khiển có nhận thức trình tự theo thời gian của các kiểu mẫu vận động: vòng thần kinh nhân đuôi (Hình 49.4)
+## Nhiệm vụ của hạch nền não trong việc điều khiển có nhận thức trình tự theo thời gian của các kiểu mẫu vận động: vòng thần kinh nhân đuôi (Hình 49.4)
 
 Đóng vai trò quan trọng trong việc điều hòa có nhận thức hoạt động vận động. Vòng nhân đuôi có những điểm khác biệt so với vòng nhân bèo ở chỗ nhân đuôi trải dài khắp các thùy của vỏ não. Hơn nữa, nhân đuôi nhận thêm tín hiệu thần kinh từ những vùng vỏ não liên hợp, có nhiệm vụ tích hợp các loại thông tin cảm giác và thông tin vận động khác nhau thành những kiểu suy nghĩ thích hợp.
 
@@ -16222,11 +16222,11 @@ Người ta chưa biết rõ bằng cách nào vòng nhân bèo sẫm thực hi�
 
 tiếp vào vùng vận động chính. Các tín hiệu đi vào các vùng vận động phụ của vỏ não có liên quan tới việc sắp xếp theo trình tự thời gian những mẫu vận động, thay vì chỉ kích thích cử động của từng bắp cơ riêng biệt. Ví dụ như khi một người nhìn thấy con sư tử đang đi tới gần, ngay lập tức sẽ có phản ứng tự vệ hay chạy trốn. Nếu không có hoạt động nhận thức, thì người ta không thể có kiến thức bản năng, để không cần nghĩ ngợi lâu quá, mà đáp ứng nhanh chóng và thích hợp được. Như vậy, sự điều khiển có nhận thức của vận động xác định một cách vô ý thức các mẫu cử động sẽ phối hợp với nhau và trình tự để đạt được một mục đích phức tạp nào đó.
 
-## 2.3. Nhiệm vụ của hạch nền trong việc thay đổi thời gian và ước tính cường độ của những cử động
+## Nhiệm vụ của hạch nền trong việc thay đổi thời gian và ước tính cường độ của những cử động
 
 Hai khả năng quan trọng của não để điều khiển các cử động: xác định phải thực hiện cử động nhanh ở mức độ nào và điều hòa cường độ của cử động. Ví dụ: người ta có thể viết chữ “a” nhanh hay chậm. Hoặc viết chữ a nhỏ trên giấy và chữ a to trên bảng với cùng tỉ lệ của chữ. Ở bệnh nhân bị tổn thương nặng vùng hạch nền, thì chức năng này kém, hoặc không còn. Hạch nền làm việc cùng với vỏ não, một vùng vỏ não đặc biệt quan trọng là hồi đỉnh sau, là nơi phối hợp trong không gian của tất cả các phần của cơ thể và mối liên hệ với môi trường xung quanh. **Hình 49.5** cho thấy một người nếu bị mất hồi đỉnh sau phía bên phải sẽ vẽ khuôn mặt của người khác như vậy: vẽ đúng tỉ lệ phần phía bên phải của khuôn mặt, nhưng hầu như không để ý tới phía bên trái của người được vẽ. Bệnh nhân này cũng tránh sử dụng cánh tay trái, bàn tay trái và những phần khác của cơ thể ở phía bên trái để hoạt động, hầu như không biết tới phần bên trái của cơ thể còn hiện diện. Vòng nhân đuôi của hạch nền đã phối hợp với vùng vỏ não liên hợp như là hồi đỉnh sau, nên đã đảm nhiệm việc tính toán thời gian và ước tính quy mô lớn nhỏ của cử động. Tuy nhiên, hiểu biết về chức năng của hạch nền não vẫn đang được tiếp tục nghiên cứu để xác nhận chắc chắn.
 
-# 3. CÁC CHẤT DẪN TRUYỀN THẦN KINH ĐẶC HIỆU CỦA HẠCH NỀN
+# CÁC CHẤT DẪN TRUYỀN THẦN KINH ĐẶC HIỆU CỦA HẠCH NỀN
 
 **Hình 49.6** cho thấy tác động qua lại giữa các chất dẫn truyền thần kinh đặc hiệu ở hạch nền.
 
@@ -16273,7 +16273,7 @@ Hai khả năng quan trọng của não để điều khiển các cử động:
 
 3.3. Glutamate: là chất kích thích, dẫn truyền: **(1)** từ vỏ não tới nhân đuôi và nhân bèo sẫm; **(2)** từ nhân dưới đồi đến phần ngoài nhân cầu nhạt và **(3)** từ đồi thị đến vỏ não.
 
-## 4. NHỮNG HỘI CHỨNG LÂM SÀNG DO TỔN THƯƠNG HẠCH NỀN
+## NHỮNG HỘI CHỨNG LÂM SÀNG DO TỔN THƯƠNG HẠCH NỀN
 
 4.1. Bệnh Parkinson: nguyên nhân do tổn thương lan rộng ở phần đặc của chất đen, nơi phát xuất của những sợi thần kinh đi tới nhân đuôi và nhân bèo sẫm, đồng thời tiết ra dopamin và có sự mất tế bào ở nhân xanh.
 
@@ -16369,7 +16369,7 @@ PGS.TS.BS. Mai Phương Thảo
 3. Nêu chức năng của thể chai.
 4. Phân tích các sóng điện não ở người bình thường và hình ảnh EEG trong động kinh.
 
-## 1. SƠ LƯỢC GIẢI PHẪU VÀ MÔ HỌC VỎ ĐẠI NÃO
+## SƠ LƯỢC GIẢI PHẪU VÀ MÔ HỌC VỎ ĐẠI NÃO
 
 Đại não gồm hai bán cầu, có nhiều rãnh, nhiều nếp chia bán cầu não thành nhiều thùy, nhiều đồi. Các rãnh lớn như rãnh trung tâm (Rolando), rãnh bên (Sylvius),... chia đại não thành nhiều thùy lớn như: thùy trán, thùy đỉnh, thùy chẩm, thùy thái dương. Vỏ não là lớp chất xám bao quanh hai bán cầu đại não, dày khoảng $2-5\text{ mm}$; diện tích là $0,25\text{ m}^2$; có khoảng 100 tỉ tế bào thần kinh. Về phương diện tiến hóa, vỏ não có ba loại: vỏ não cổ, vỏ não cũ và vỏ não mới, $10\%$ là vỏ não cũ và cổ. Vỏ não mới gồm ba loại tế bào: tế bào tháp, tế bào hạt và tế bào hình thoi (**Hình 50.1**).
 
@@ -16427,7 +16427,7 @@ Thể gối ngoài
 [Hình: Những vùng của vỏ não có liên hệ tới các phần đặc biệt của đồi thị]
 **Hình 50.3.** Những vùng của vỏ não có liên hệ tới các phần đặc biệt của đồi thị
 
-## 2. PHÂN VÙNG CHỨC NĂNG VỎ NÃO
+## PHÂN VÙNG CHỨC NĂNG VỎ NÃO
 
 Vỏ não gồm những vùng chức năng khác nhau. Brodmann phân chia vỏ não thành 52 vùng, đánh số từ 1 đến 52.
 
@@ -16457,27 +16457,27 @@ Gồm ba phân vùng: vùng vận động chính, vùng tiền vận động, v�
 
 Hình 50.5. Hình chiếu các bộ phận trong cơ thể lên vùng vận động chính
 
-## 2. Vùng cảm giác thân thể
+## Vùng cảm giác thân thể
 
 Vùng cảm giác: bao gồm cảm giác xúc giác, nóng, lạnh và đau gồm hai phân vùng: vùng cảm giác chính gồm vùng cảm giác I và vùng cảm giác II. Vùng cảm giác liên hợp có nhiệm vụ giải thích ý nghĩa của các tín hiệu đi vào vùng cảm giác chính.
 
-### 2.2.1. Vùng cảm giác I, II: tương ứng với vùng 1B, 2B, 3B, nằm ở hồi sau trung tâm. Nếu vùng này bị tổn thương thì sẽ ảnh hưởng tới cảm giác xúc giác nóng lạnh và đau ở nửa thân bên kia. Hình 6 cho thấy hình chiếu cảm giác của các phần khác nhau của cơ thể trên vỏ não cảm giác I: môi chiếm diện tích lớn nhất, sau đó là mặt và ngón cái, thân thể và chi dưới chiếm diện tích nhỏ hơn. Vùng cảm giác II nằm ở phía sau và phía dưới vùng I, hình chiếu cảm giác của các phần cơ thể lên vùng này được định vị sơ sài hơn: mặt ở phía trước, cánh tay ở chính giữa và chân ở phía sau.
+### Vùng cảm giác I, II: tương ứng với vùng 1B, 2B, 3B, nằm ở hồi sau trung tâm. Nếu vùng này bị tổn thương thì sẽ ảnh hưởng tới cảm giác xúc giác nóng lạnh và đau ở nửa thân bên kia. Hình 6 cho thấy hình chiếu cảm giác của các phần khác nhau của cơ thể trên vỏ não cảm giác I: môi chiếm diện tích lớn nhất, sau đó là mặt và ngón cái, thân thể và chi dưới chiếm diện tích nhỏ hơn. Vùng cảm giác II nằm ở phía sau và phía dưới vùng I, hình chiếu cảm giác của các phần cơ thể lên vùng này được định vị sơ sài hơn: mặt ở phía trước, cánh tay ở chính giữa và chân ở phía sau.
 
-### 2.2.2. Vùng cảm giác liên hợp: gồm vùng 5B và 7B nhận tín hiệu thần kinh tới từ vùng cảm giác I, nhân của đồi thị, vỏ não thị giác và vỏ não thính giác. Vùng cảm giác liên hợp đóng vai
+### Vùng cảm giác liên hợp: gồm vùng 5B và 7B nhận tín hiệu thần kinh tới từ vùng cảm giác I, nhân của đồi thị, vỏ não thị giác và vỏ não thính giác. Vùng cảm giác liên hợp đóng vai
 
 trò giải thích ý nghĩa của tín hiệu cảm giác đi vào vùng cảm giác I. Khi vùng cảm giác liên hợp ở một bên bị cắt đi, bệnh nhân bị mất khả năng nhận biết những vật phức tạp bằng phương pháp cảm giác ở nửa thân thể đối diện. Ngoài ra, còn bị mất hầu hết cảm giác về hình thể của nửa thân đối diện, quên luôn sự hiện diện của của nó và thường hay quên không vận động nửa thân thể này. Hơn nữa, bệnh nhân chỉ nhận biết một bên của vật thể và quên mất nửa bên kia. Sự thiếu hụt cảm giác phức tạp này được gọi là "amorphosynthesis" (không tổng hợp được hình thể).
 
-## 2.3. Các vùng giác quan
+## Các vùng giác quan
 
-### 2.3.1. Vùng thị giác: có hai vùng: (1) vùng thị giác thông thường: là vùng 17B ở thùy chẩm, cho ta cảm giác ánh sáng, cho ta nhìn thấy vật, phá hủy vùng này thì sẽ bị mù gọi là mù vỏ não; và (2) vùng thị giác nhận thức: là vùng 18B, 19B cho ta nhận thức được vật nhìn thấy, khi bị tổn thương vùng này thì vẫn nhìn thấy vật nhưng không biết là vật gì.
+### Vùng thị giác: có hai vùng: (1) vùng thị giác thông thường: là vùng 17B ở thùy chẩm, cho ta cảm giác ánh sáng, cho ta nhìn thấy vật, phá hủy vùng này thì sẽ bị mù gọi là mù vỏ não; và (2) vùng thị giác nhận thức: là vùng 18B, 19B cho ta nhận thức được vật nhìn thấy, khi bị tổn thương vùng này thì vẫn nhìn thấy vật nhưng không biết là vật gì.
 
-### 2.3.2. Vùng thính giác: vùng thính giác thông thường là vùng 41B, 42B thuộc thùy thái dương ở cả hai bên, cho ta cảm giác âm thanh, nghe được tiếng. Nếu vùng này tổn thương ở cả hai bên sẽ làm giảm đáng kể khả năng nghe, không định hướng được âm thanh tới tai. Vùng thính giác nhận thức: tương ứng với vùng 22B cho ta nhận thức được ý nghĩa của âm thanh. Nếu bị phá hủy thì vẫn nghe được tiếng, nhưng không hiểu ý nghĩa của tiếng này.
+### Vùng thính giác: vùng thính giác thông thường là vùng 41B, 42B thuộc thùy thái dương ở cả hai bên, cho ta cảm giác âm thanh, nghe được tiếng. Nếu vùng này tổn thương ở cả hai bên sẽ làm giảm đáng kể khả năng nghe, không định hướng được âm thanh tới tai. Vùng thính giác nhận thức: tương ứng với vùng 22B cho ta nhận thức được ý nghĩa của âm thanh. Nếu bị phá hủy thì vẫn nghe được tiếng, nhưng không hiểu ý nghĩa của tiếng này.
 
 [Hình: Hình 50.6. Hình chiếu cảm giác của các phần cơ thể lên vỏ não cảm giác I và II]
 
 **Hình 50.6. Hình chiếu cảm giác của các phần cơ thể lên vỏ não cảm giác I và II**
 
-### 2.3.3. Vùng khứu giác: ở người vùng này ít phát triển. Dải khứu giác khi tới vùng thủng trước ở đáy não chia thành dải khứu bên và dải khứu giữa.
+### Vùng khứu giác: ở người vùng này ít phát triển. Dải khứu giác khi tới vùng thủng trước ở đáy não chia thành dải khứu bên và dải khứu giữa.
 
 - Dải khứu bên đi vào vùng khứu giác bên gồm vùng vỏ não trước vỏ lê, vùng vỏ não quanh thể hạnh nhân và vùng vỏ lê. Vùng khứu giác bên cho nhánh tới hồi hải mã (từ vùng vỏ não
 
@@ -16512,7 +16512,7 @@ Vùng đỉnh – chẩm – thái dương phía bên bán cầu không ưu th�
 **Hình 50.8 (trái).** Các vùng chức năng chuyên biệt của vỏ não, đặc biệt là vùng Broca và vùng Wernicke.
 **Hình 50.9 (phải).** Vùng Wernicke
 
-## 2.4.2. Vùng liên hợp trước trán
+## Vùng liên hợp trước trán
 
 Phối hợp chặt chẽ với vùng vận động chính để lập kế hoạch cho những cử động vận động phức tạp và kế tiếp nhau. Vùng này nhận tín hiệu từ vùng liên hợp đỉnh – chẩm – thái dương, qua bó dưới vỏ nối hai vùng này, do đó vùng trước trán nhận được những thông tin cảm giác được phân tích trước cần thiết cho việc lập kế hoạch vận động cho có hiệu quả. Phần lớn tín hiệu từ vùng trước trán phải đi qua phần nhân đuôi của vòng phản hồi hạch nền não – đồi thị trước khi tới vùng vận động chính. Vùng trước trán cũng rất cần thiết cho việc suy nghĩ (không thể hiện ra bằng cử động) trong một thời gian dài.
 
@@ -16550,7 +16550,7 @@ vùng Wernicke để hiểu ý nghĩa được diễn tả. Vùng Wernicke còn 
 
 **Hình 50.11. Các vùng ngôn ngữ**
 
-## 3. NHIỆM VỤ CỦA THỂ CHAI VÀ MÉP TRƯỚC TRONG VIỆC LIÊN LẠC GIỮA HAI BÁN CẦU ĐẠI NÃO
+## NHIỆM VỤ CỦA THỂ CHAI VÀ MÉP TRƯỚC TRONG VIỆC LIÊN LẠC GIỮA HAI BÁN CẦU ĐẠI NÃO
 
 Các sợi thần kinh trong thể chai có chức năng nối liền các phần vỏ não tương ứng ở hai bán cầu, ngoại trừ phần trước của thùy thái dương. Những vùng thái dương này bao gồm luôn phức hợp hạnh nhân được thông nối nhờ các sợi băng qua mép trước. Một trong những nhiệm vụ của thể chai và mép trước là giúp truyền thông tin từ vỏ não một bên qua vùng tương ứng bên đối diện.
 
@@ -16562,7 +16562,7 @@ Người bị cắt thể chai chỉ có bán cầu não trái mới hiểu đư
 
 Như vậy, hai nửa bán cầu não có những khả năng độc lập về ý thức, về trí nhớ, về thông tin, về điều hòa vận động. Thể chai cần để hai bán cầu não hợp tác hoạt động. Còn mép trước giữ vai trò quan trọng trong việc thống nhất các đáp ứng cảm xúc của hai bán cầu.
 
-# 4. ĐIỆN NÃO
+# ĐIỆN NÃO
 
 Ghi những biến đổi về điện ở mặt ngoài não hay da đầu, cho thấy có hoạt động điện liên tục của não. Cường độ và kiểu mẫu của hoạt động điện não tùy thuộc nhiều yếu tố như trạng thái thức hay ngủ, tuổi, vị trí của điện cực đo, có bệnh về não như động kinh hay tâm thần không. Các dạng sóng điện não cơ bản được trình bày ở **Hình 50.12**. Tập hợp tất cả những sóng điện não ghi nhận được, gọi là điện não đồ.
 
@@ -16677,15 +16677,15 @@ PGS.TS.BS. Mai Phương Thảo
 
 Từ đầu thế kỷ XIX, các chức năng trong cơ thể được chia làm hai phần: chức năng động vật (hệ thần kinh bản thể/thân thể, somatic system) và chức năng tự chủ (hệ thần kinh tự chủ (TKTC), hệ thần kinh tự động, hệ thần kinh thực vật, autonomic system). Chức năng động vật là sự thu nhận kích thích và phản ứng cử động thực hiện nhờ hệ cơ xương. Chức năng tự chủ gồm sự trao đổi chất, sinh trưởng và sinh sản. Tương ứng với sự phân chia các chức năng đó người ta chia hệ thần kinh ra hai phần: (1) Hệ thần kinh trung ương bảo đảm các chức năng cảm giác và vận động của cơ thể, phản ứng cơ thể theo ý muốn và (2) Hệ thần kinh tự chủ bảo đảm sự phân phối thần kinh tới các cơ quan nội tạng, mạch máu và tuyến mồ hôi, phản ứng cơ thể không theo ý muốn.
 
-## 1. CẤU TRÚC CƠ BẢN CỦA HỆ THẦN KINH TỰ CHỦ (TKTC)
+## CẤU TRÚC CƠ BẢN CỦA HỆ THẦN KINH TỰ CHỦ (TKTC)
 
 Hệ TKTC được chia thành hai hệ: hệ giao cảm và hệ đối giao cảm (**Hình 51.1**).
 
-### 1.1. Hệ giao cảm (sympathetic system)
+### Hệ giao cảm (sympathetic system)
 
-#### 1.1.1. Trung khu: phân bố ở sừng bên chất xám tủy gai, từ đốt ngực 1 đến đốt thắt lưng 3.
+#### Trung khu: phân bố ở sừng bên chất xám tủy gai, từ đốt ngực 1 đến đốt thắt lưng 3.
 
-#### 1.1.2. Các hạch giao cảm: từ trung khu các thân neuron giao cảm phát ra các sợi đi tới các hạch giao cảm. Các hạch này có hai loại:
+#### Các hạch giao cảm: từ trung khu các thân neuron giao cảm phát ra các sợi đi tới các hạch giao cảm. Các hạch này có hai loại:
 
 - **Các hạch giao cảm cạnh sống**: xếp hai chuỗi ngang hai bên cột sống (hơi chếch ra trước).
   - Hạch cổ trên: nhận các sợi trước hạch từ các đốt sống đầu tiên của tủy gai; các sợi sau hạch chi phối hoạt động các cơ quan vùng đầu.
@@ -16699,11 +16699,11 @@ hạch từ đốt sống ngực V – X (đi trong thành phần dây thần ki
 
 + Hạch mạc treo tràng dưới: nằm trong đám rối mạc treo tràng dưới. Các sợi trước hạch đi từ các đốt thắt lưng và trong thành phần của dây tạng dưới. Sợi sau hạch đi tới các cơ quan vùng chậu, trong thành phần của dây tạng dưới và dây thần kinh ruột.
 
-## 1.2. Hệ đối giao cảm (parasympathetic system)
+## Hệ đối giao cảm (parasympathetic system)
 
-### 1.2.1. Trung khu: phân bố ở ba nơi: (1) não giữa: ngang củ não sinh tư trước, phát ra các sợi đi theo thành phần của dây thần kinh III tới chi phối hoạt động đồng tử; (2) hành não: phát ra các sợi đi trong thành phần của các dây thần kinh III, VII, IX, X và (3) vùng tủy cùng ($S_2, S_3, S_4$): phát ra các sợi đi trong thành phần của các dây thần kinh chậu.
+### Trung khu: phân bố ở ba nơi: (1) não giữa: ngang củ não sinh tư trước, phát ra các sợi đi theo thành phần của dây thần kinh III tới chi phối hoạt động đồng tử; (2) hành não: phát ra các sợi đi trong thành phần của các dây thần kinh III, VII, IX, X và (3) vùng tủy cùng ($S_2, S_3, S_4$): phát ra các sợi đi trong thành phần của các dây thần kinh chậu.
 
-### 1.2.2. Các hạch đối giao cảm
+### Các hạch đối giao cảm
 
 [Hình: Sơ đồ hệ thần kinh tự chủ]
 - (A) Giao cảm
@@ -16745,7 +16745,7 @@ hạch từ đốt sống ngực V – X (đi trong thành phần dây thần ki
 
 - Các hạch nằm trong thành các cơ quan: các hạch này nằm trong cơ tim, thành dạ dày, ruột (đám rối Meissner và Auerbach) và các cơ quan khác. Các sợi trước hạch tới các cơ quan này nằm trong thành phần của dây thần kinh phế vị. Ngoài ra, còn có các sợi trước hạch đi tới các đốt sống cùng, trong thành phần của dây thần kinh cậu, để chi phối hoạt động các cơ quan vùng chậu (ruột già, bàng quang, cơ quan sinh dục).
 
-## 1.3. Cung phản xạ của hệ thần kinh tự chủ
+## Cung phản xạ của hệ thần kinh tự chủ
 
 Về giải phẫu học, ta thấy cung phản xạ TKTC có những điểm giống và khác nhau so với TKTƯ (Hình 51.2). (1) Neuron cảm giác giống nhau. (2) Neuron trung gian (TKTƯ) tương ứng với neuron trước hạch (KKTC). (3) Neuron vận động sừng trước tủy gai (TKTƯ) phát ra từ trung ương, neuron vận động TKTC phát ra từ hạch ngoại biên. (4) Đường cảm giác hướng tâm là những sợi không có myelin, dẫn truyền xung động thần kinh vào trung ương nhờ dây thần kinh X, dây thần kinh nội tạng (Splanchnic), thần kinh chậu và các thần kinh giao cảm khác. Như vậy, sợi giao cảm nội tạng đi theo sợi vận động tương ứng. 4/5 số sợi của bó thần kinh X là sợi đối giao cảm. Riêng các sợi cảm giác từ mạch máu trong cơ xương và da thì dẫn truyền bằng sợi TKTƯ. Thân các tế bào cảm giác nằm ở hạch trên cảm giác thần kinh sống, hoặc ở các hạch đối giao cảm tương ứng của thần kinh sọ.
 
@@ -16775,9 +16775,9 @@ Về giải phẫu học, ta thấy cung phản xạ TKTC có những điểm gi
 
 Hình 51.2. Sơ đồ cung phản xạ thần kinh tự chủ
 
-# 2. CHỨC NĂNG CỦA HỆ THẦN KINH TỰ CHỦ
-## 2.1. Ảnh hưởng của kích thích giao cảm và đối giao cảm lên các cơ quan
-### 2.1.1. Mắt: sự co giãn con người và điều tiết thủy tinh thể được kiểm soát bởi hệ thần kinh thực vật. Kích thích giao cảm làm co các cơ tia của mống mắt làm giãn đồng tử. Kích thích đối giao
+# CHỨC NĂNG CỦA HỆ THẦN KINH TỰ CHỦ
+## Ảnh hưởng của kích thích giao cảm và đối giao cảm lên các cơ quan
+### Mắt: sự co giãn con người và điều tiết thủy tinh thể được kiểm soát bởi hệ thần kinh thực vật. Kích thích giao cảm làm co các cơ tia của mống mắt làm giãn đồng tử. Kích thích đối giao
 
 cảm làm co các cơ vòng của mống mắt, làm co đồng tử. Điều tiết thủy tinh thể được kiểm soát hoàn toàn bởi hệ đối giao cảm: kích thích đối giao cảm làm cơ mi co lại, tăng sức căng của dây chằng treo (bình thường thủy tinh thể được giữ khỏi xẹp xuống là nhờ sức căng của dây chằng treo), làm thủy tinh thể lồi hơn, giúp điều tiết khi nhìn những vật ở gần mắt.
 
@@ -16799,13 +16799,13 @@ cảm làm co các cơ vòng của mống mắt, làm co đồng tử. Điều t
 
 cơ bản và làm tăng hoạt động tinh thần. Trong giai đoạn đầu của stress, hoạt động giao cảm ức chế tụy tiết insulin. Đến giai đoạn thư giãn, hệ đối giao cảm làm tăng tiết insulin và giảm tiết glucagon.
 
-## 2.2. Ảnh hưởng của hệ thần kinh tự chủ lên chức năng tủy thượng thận
+## Ảnh hưởng của hệ thần kinh tự chủ lên chức năng tủy thượng thận
 
 Kích thích những sợi thần kinh giao cảm đến tủy thượng thận, gây phóng thích một lượng lớn epinephrin và norepinephrin vào máu tuần hoàn và kích tố này được chuyên chở đến các mô trong cơ thể. Trung bình có khoảng 75% epinephrin và 25% norepinephrin, trong những điều kiện sinh lý khác nhau, tỉ lệ này có sự thay đổi đáng kể. Norepinephrin tuần hoàn có tác dụng trên cơ quan giống như trực tiếp kích thích hệ giao cảm trên các cơ quan này, chỉ khác thời gian tác dụng kéo dài gấp 10 lần, bởi vì norepinephrin bị loại khỏi máu rất chậm: norepinephrin có tác dụng làm co mạch máu, làm tăng nhẹ hoạt động của tim, ức chế hoạt động ống tiêu hoá, giãn đồng tử,... Epinephrin cũng có tác dụng giống norepinephrin nhưng còn có những tác dụng khác biệt sau đây: (1) có tác dụng trên hoạt động của tim mạch hơn norepinephrin; (2) làm giãn các mạch máu cơ vân và cơ tim (mạch máu cơ chiếm một phần lớn các mạch máu trong cơ thể), sự khác nhau này cho thấy được tầm quan trọng là norepinephrin làm tăng đáng kể sức cản ngoại biên vì vậy nó làm tăng huyết áp rất nhiều, trong khi epinephrin làm tăng huyết áp ít hơn, nhưng nó lại làm tăng cung lượng tim đáng kể, vì nó ảnh hưởng đến hoạt động của tim và các tĩnh mạch và (3) trên chuyển hóa của mô: epinephrin làm tăng chuyển hóa cơ bản gấp vài lần norepinephrin. Vì vậy, epinephrin tiết bởi tủy thượng thận, làm tăng tỉ số chuyển hóa lên 100% trên mức bình thường, làm tăng hoạt động và kích động toàn cơ thể, đồng thời tăng chuyển hóa glycogen ở gan và phóng thích glucose vào máu.
 
-## 2.3. Liên quan giữa nhịp độ kích thích trên mức độ tác dụng của hệ thần kinh tự chủ: đối với hệ TKTC, khi kích thích với tần số thấp, cũng có tác dụng hoàn toàn trên cơ quan. Bình thường chỉ kích thích vài giây đã đủ gây tác dụng đối với hệ giao cảm và đối giao cảm và sự hoạt động hoàn toàn (tối đa) xảy ra khi các sợi thần kinh bị kích thích từ $10 - 15$ lần/giây, trong khi đối với hệ thần kinh cơ xương, muốn gây hoạt động hoàn toàn phải kích thích khoảng $75 - 200$ lần/giây.
+## Liên quan giữa nhịp độ kích thích trên mức độ tác dụng của hệ thần kinh tự chủ: đối với hệ TKTC, khi kích thích với tần số thấp, cũng có tác dụng hoàn toàn trên cơ quan. Bình thường chỉ kích thích vài giây đã đủ gây tác dụng đối với hệ giao cảm và đối giao cảm và sự hoạt động hoàn toàn (tối đa) xảy ra khi các sợi thần kinh bị kích thích từ $10 - 15$ lần/giây, trong khi đối với hệ thần kinh cơ xương, muốn gây hoạt động hoàn toàn phải kích thích khoảng $75 - 200$ lần/giây.
 
-## 2.4. Trương lực của giao cảm và đối giao cảm: hệ giao cảm và đối giao cảm hoạt động liên tục và ở mức độ cân bằng của sự hoạt động gọi là trương lực của giao cảm và đối giao cảm của hệ thần kinh. Giá trị của trương lực cho biết sự tăng hay giảm hoạt động hệ thần kinh của các cơ quan bị kích thích.
+## Trương lực của giao cảm và đối giao cảm: hệ giao cảm và đối giao cảm hoạt động liên tục và ở mức độ cân bằng của sự hoạt động gọi là trương lực của giao cảm và đối giao cảm của hệ thần kinh. Giá trị của trương lực cho biết sự tăng hay giảm hoạt động hệ thần kinh của các cơ quan bị kích thích.
 
 Bình thường trương lực giao cảm giữ hầu hết các mạch máu trong cơ thể, co bằng $\frac{1}{2}$ đường kính tối đa của nó. Nếu tăng mức độ kích thích, thì các mạch máu có thể co lại nhiều hơn nữa. Trái lại, ức chế trương lực giao cảm bình thường mạch máu có thể bị giãn. Nếu không có trương lực đối giao cảm, thì hệ giao cảm chỉ có thể gây co mạch máu.
 
@@ -16815,7 +16815,7 @@ Trương lực cơ tạo nên do norepinephrin và epinephrin của tủy thư�
 
 Ảnh hưởng sự mất trương lực giao cảm và đối giao cảm: trong trường hợp mạch máu bị cắt bỏ thần kinh giao cảm, gây sự giãn mạch tối đa. Tuy nhiên, sau một tuần, “trương lực” nội tại trong các cơ trơn mạch máu tăng, phục hồi lại sự co mạch bình thường. Bất cứ một cơ quan nào khi mất trương lực giao cảm và đối giao cảm, đều xảy ra sự bù trừ được thành lập, để đưa sự hoạt động của cơ quan đó về mức độ bình thường. Tuy nhiên, sự bù trừ này đôi khi cần thời gian dài (ví dụ: mất trương lực đối giao cảm đến tim ở chó, làm tăng nhịp đến 160 nhịp/phút và sẽ trở về 120 nhịp/phút sau 6 tháng).
 
-## 2.5. Sự nhạy cảm của cơ quan khi hệ giao cảm và đối giao cảm bị cắt bỏ
+## Sự nhạy cảm của cơ quan khi hệ giao cảm và đối giao cảm bị cắt bỏ
 
 Trong tuần lễ đầu hay lâu hơn sau khi phá hủy thần kinh giao cảm hay đối giao cảm, thì cơ quan tương ứng trở nên ngày càng nhạy cảm với norepinephrin hay acetylcholin chích vào, tác dụng này thể hiện như sau. Lưu lượng máu ở cánh tay trước khi hủy giao cảm là 200 mL/phút, thử chích một lượng norepinephrin chỉ gây ra sự giảm rất ít lưu lượng máu. Trường hợp khác, khi cắt bỏ hạch sao, trương lực giao cảm bình thường bị mất, lưu lượng máu tăng nhanh đáng kể, vì mất trương lực mạch. Nhưng sau vài ngày đến một tuần lễ, lưu lượng máu trở về gần bình thường (**Hình 51.3**), do sự tăng từ từ trương lực nội tại của mạch máu cơ. Đó là sự bù trừ khi mất trương lực. Sau đó chích một lượng norepinephrin, thì lưu lượng máu giảm nhiều hơn trước. Hiện tượng này gọi là sự nhạy cảm khi hủy thần kinh; nó xảy ra trong cả cơ quan giao cảm và đối giao cảm.
 
@@ -16825,13 +16825,13 @@ Trong tuần lễ đầu hay lâu hơn sau khi phá hủy thần kinh giao cảm
 
 Cơ chế của sự tăng tính nhạy cảm do cắt thần kinh, là do tăng số thụ thể trong màng sau synapse của các tế bào đáp ứng. Khi norepinephrin và acetylcholin lâu không được giải phóng ở các synapse nữa, khi tiêm một liều hormon vào trong máu tuần hoàn, thì phản ứng của cơ quan đáp ứng sẽ tăng lên rõ rệt.
 
-# 3. CÁC PHẢN XẠ TỰ ĐỘNG
+# CÁC PHẢN XẠ TỰ ĐỘNG
 
 Các phản xạ tự động chính là sự điều hòa các chức năng nội quan của hệ thần kinh tự chủ.
 
-## 3.1. Phản xạ tự động tim mạch**: một số phản xạ tim mạch giúp điều hòa huyết áp động mạch, cung lượng tim và nhịp tim như: áp thụ quan (Baroreceptors) nằm trong thành của các động mạch lớn (bao gồm xoang động mạch cảnh và quai động mạch chủ), khi chúng bị kích thích bởi sự tăng áp suất máu, hưng phấn được truyền đến hành não làm kích thích trung tâm dây X (ức chế tim) ở hành não làm tim đập chậm lại và huyết áp trở về bình thường. Mặt khác, các dấu hiệu được truyền tới thân não, ức chế các xung động giao cảm tới tim và mạch máu, làm áp suất động mạch giảm xuống, trở về bình thường.
+## Phản xạ tự động tim mạch**: một số phản xạ tim mạch giúp điều hòa huyết áp động mạch, cung lượng tim và nhịp tim như: áp thụ quan (Baroreceptors) nằm trong thành của các động mạch lớn (bao gồm xoang động mạch cảnh và quai động mạch chủ), khi chúng bị kích thích bởi sự tăng áp suất máu, hưng phấn được truyền đến hành não làm kích thích trung tâm dây X (ức chế tim) ở hành não làm tim đập chậm lại và huyết áp trở về bình thường. Mặt khác, các dấu hiệu được truyền tới thân não, ức chế các xung động giao cảm tới tim và mạch máu, làm áp suất động mạch giảm xuống, trở về bình thường.
 
-## 3.2. Phản xạ tự động tiêu hóa**: phần trên cùng của ống tiêu hóa và trực tràng được điều khiển chính bởi phản xạ tự động. Ngửi mùi thơm thức ăn hay có thức ăn trong miệng, kích thích từ
+## Phản xạ tự động tiêu hóa**: phần trên cùng của ống tiêu hóa và trực tràng được điều khiển chính bởi phản xạ tự động. Ngửi mùi thơm thức ăn hay có thức ăn trong miệng, kích thích từ
 
 mũi và miệng tới dây phế vị, thiệt hầu và các nhân nước bọt ở thân não, những kích thích này được truyền qua thần kinh đối giao cảm, đến các tuyến bài tiết nước bọt, dạ dày gây tiết dịch tiêu hóa, ngay cả khi thức ăn chưa đặt vào miệng. Tương tự, khi phân đầy trực tràng, ở phần cuối của ống tiêu hóa xuất phát luồng xung động cảm giác do sức căng của trực tràng, được đưa đến phần cùng của tủy gai và một tín hiệu phản xạ được đưa trở lại qua đối giao cảm đến phần xa của ruột già, gây co bóp mạnh để tống phân ra ngoài.
 
@@ -16839,11 +16839,11 @@ mũi và miệng tới dây phế vị, thiệt hầu và các nhân nước b�
 
 3.4. Đáp ứng “báo động” hay “stress” của hệ thần kinh giao cảm: khi cơ thể bị stress, phần lớn hệ giao cảm bị kích thích cùng một lúc, sẽ gây gia tăng hoạt động nhiều chức năng trong cơ thể như: tăng huyết áp, tăng lượng máu đến các cơ đang hoạt động, giảm lượng máu đến các cơ quan nội tạng và ngoại biên; tăng chuyển hóa của các tế bào cơ thể, tăng glucose huyết và tăng hoạt động tinh thần..., tức là làm cho hoạt động chức năng các cơ quan tăng ở một mức độ cực đại, để cơ thể chống lại các tác động vào cơ thể. Mục đích của giao cảm là cung cấp năng lượng lớn cho cơ thể, trong tình trạng cơ thể bị tác động mạnh. Trong tình trạng tăng hoạt động giao cảm, gọi là đáp ứng báo động hay stress. Đáp ứng này có ý nghĩa tự vệ quan trọng.
 
-# 4. SỰ DẪN TRUYỀN TRONG HỆ THẦN KINH TỰ CHỦ
-## 4.1. Cơ cấu chỗ tận cùng của hệ TKTC ở cơ trơn và cơ tim
-### 4.1.1. Cơ trơn: không có phiến tận cùng, cũng không có nhánh tận cùng đi vào một điểm rõ ràng. Có những nhánh sợi thần kinh chạy dọc theo màng tế bào cơ, làm thành các rãnh trên mặt tế bào cơ và trên rãnh có nhiều nốt phồng chứa các hạt dự trữ các chất dẫn truyền thần kinh. Chất dẫn truyền thần kinh được phóng thích ra từ các nốt phồng đó khi có kích thích. Nhờ cách sắp xếp như vậy nên một neuron có thể kích thích nhiều tế bào cơ trơn **(Hình 51.4)**.
-### 4.1.2. Cơ tim: cấu trúc tại đầu mút tận cùng ở nút xoang, nút nhĩ thất, bó His cũng tương tự.
-## 4.2. Chất dẫn truyền
+# SỰ DẪN TRUYỀN TRONG HỆ THẦN KINH TỰ CHỦ
+## Cơ cấu chỗ tận cùng của hệ TKTC ở cơ trơn và cơ tim
+### Cơ trơn: không có phiến tận cùng, cũng không có nhánh tận cùng đi vào một điểm rõ ràng. Có những nhánh sợi thần kinh chạy dọc theo màng tế bào cơ, làm thành các rãnh trên mặt tế bào cơ và trên rãnh có nhiều nốt phồng chứa các hạt dự trữ các chất dẫn truyền thần kinh. Chất dẫn truyền thần kinh được phóng thích ra từ các nốt phồng đó khi có kích thích. Nhờ cách sắp xếp như vậy nên một neuron có thể kích thích nhiều tế bào cơ trơn **(Hình 51.4)**.
+### Cơ tim: cấu trúc tại đầu mút tận cùng ở nút xoang, nút nhĩ thất, bó His cũng tương tự.
+## Chất dẫn truyền
 Cấu trúc phân tử của acetylcholin và norepinephrin:
 
 [Hình: acetylcholin (Ach), norepinephrin (NE)]
@@ -16861,13 +16861,13 @@ Acetylcholin là chất dẫn truyền thần kinh ở: **(1)** hạch giao cả
 - Đoạn giữa các nốt phồng
 - Ti thể
 
-## 4.3. Thụ thể alpha và beta
+## Thụ thể alpha và beta
 
 Đối với các chất dẫn truyền thần kinh của dây giao cảm và tủy thượng thận là epinephrin và norepinephrin, trên màng các tế bào đích có hai loại thụ thể để tiếp nhận, là thụ thể alpha và thụ thể beta. Epinephrin được tiếp nhận với cả hai loại thụ thể alpha và beta với ái lực tương đương nhau, còn norepinephrin ưu thế gắn vào thụ thể alpha hơn là thụ thể beta. Thụ thể alpha có chủ yếu ở trên màng các tế bào cơ trơn của các mạch máu ngoại biên và mạch máu các cơ quan nội tạng, khi chịu tác dụng của epinephrin và norepinephrin nó gây co mạch. Thụ thể beta có chủ yếu ở cơ tim, màng các tế bào cơ trơn của mạch vành tim, mạch các cơ xương, cơ trơn ruột, dạ con, vách bàng quang, cơ trơn phế quản, các tế bào gan và tế bào của tổ chức mỡ.
 
 $\beta$ chia hai loại: $\beta_1$ và $\beta_2$. Thụ thể $\beta_1$ phân phối ở cơ tim, các nút xoang, nút nhĩ thất. Khi hưng phấn $\beta_1$ sẽ gây tăng co bóp cơ tim, tăng tốc độ dẫn truyền, tăng nhịp tim và trương lực cơ tim. Thụ thể $\beta_2$ phân phối ở cơ trơn thành mạch vành và mạch cơ xương, cơ Reissessens tiểu phế quản và các cơ trơn ở thành ống tiêu hóa, cơ trơn tử cung và vách bàng quang. Khi $\beta_2$ hưng phấn gây giãn các cơ trơn, gây giãn mạch máu, giãn phế quản, giãn tử cung (**Bảng 51.1**). Ngoài những tác dụng trên, epinephrin còn có tác dụng trong chuyển hóa: tăng glucose huyết, tăng $\text{K}^+$ máu, tăng acid béo máu, tăng tiêu thụ oxy. Hợp chất chủ yếu làm trung gian cho các tác dụng này là AMP vòng. Thụ thể $\beta_1$ và $\beta_2$ đều gây tác dụng bằng cách hoạt hóa men adenyl cylase, nên làm tăng AMP vòng.
 
-## 4.4. Cấu trúc của $\alpha$ và $\beta$-receptor
+## Cấu trúc của $\alpha$ và $\beta$-receptor
 
 Thụ thể $\alpha$ và $\beta$ có mặt ở cả màng trước và sau sinapse. Dùng phương pháp đánh dấu các chất khác nhau và tính trọng lượng phân tử của các chất đó, người ta nhận thấy kết quả sau: các chất có trọng lượng phân tử từ 55.000 thì gắn được $\alpha$ receptor, các chất có trọng lượng phân tử từ 100.000 thì gắn được với $\beta$ receptor. Các $\alpha$ hay $\beta$ receptor đều có khả năng gắn với các chất có chuỗi $\text{C} - \text{C} - \text{N}$ (dẫn xuất alkyl). Chất epinephrin có chuỗi $\text{C} - \text{C} - \text{N}$, nên đều có thể tác dụng cả $\alpha$ và $\beta$. Tuy vậy, các chất kể trên không phải gây tác dụng giống nhau. Thụ thể $\alpha$ có khả năng kết hợp với $\text{NH}_2$ ở nhánh bên của chuỗi alkyl (tức là kết hợp với norepinephrin là chủ yếu), còn thụ thể $\beta$ thì có khả năng kết hợp với nhóm $\text{CH}_3$ ở nhánh bên (tức là kết hợp với epinephrin là chính).
 
@@ -16917,15 +16917,15 @@ Vì norepinephrin có nhóm $\text{NH}_2$ nên nó kết hợp với $\alpha$ re
 
 [Hình: Công thức hóa học của norepinephrine và epinephrine với chú thích vòng khoanh tròn $\alpha$ receptor và $\beta$ receptor]
 
-## 4.5. Thụ thể acetylcholin
+## Thụ thể acetylcholin
 
 Dựa trên tính chất dược lý có thể chia thụ thể acetylcholin thành hai loại. Mặc dù cùng là dây cholinergic, dẫn truyền bằng acetylcholin, nhưng chỗ tận cùng của neuron sau hạch cholinergic đáp ứng với muscarin, không đáp ứng với nicotin, ngược lại ở tại hạch giao cảm hay chỗ tận cùng của neuron vận động TKTƯ chỉ có sự đáp ứng với nicotin, mà không đáp ứng với muscarin. Do đó, chia làm hai loại: thụ thể muscarin và thụ thể nicotin. Thụ thể muscarinic bị ức chế bởi atropin, tác động kích thích của thụ thể muscarinic là sự phóng thích GMP vòng. Thụ thể nicotinic bị ức chế bởi curare.
 
-## 4.6. Hiện tượng điện tại thụ thể
+## Hiện tượng điện tại thụ thể
 
 Các dây adrenergic ảnh hưởng lên cơ trơn theo hai cách: (1) làm tăng tính thấm của màng đối với $\text{Na}^+$, làm cho tế bào bị khử cực từng phần, các điện thế này sẽ được cộng hưởng lại tạo điện thế kích thích tại chỗ nối, kết quả làm cơ trơn bị kích thích và (2) làm tăng tính thấm của màng tế bào đối với $\text{K}^+$, $\text{K}^+$ đi ra khỏi tế bào, làm điện thế màng tế bào càng bền vững (phân cực quá độ). Điện thế màng lúc này gọi là điện thế ức chế tại chỗ nối.
 
-# 5. ĐIỀU HÒA HOẠT ĐỘNG HỆ THẦN KINH TỰ CHỦ
+# ĐIỀU HÒA HOẠT ĐỘNG HỆ THẦN KINH TỰ CHỦ
 
 Hoạt động của hệ TKTC tuy có tính tự động, song vẫn chịu sự điều khiển xung của hệ thần kinh trung ương và một số hormon của tuyến nội tiết:
 
@@ -17027,7 +17027,7 @@ D. Có trung khu cao cấp ở vùng hạ đồi
 
 *PGS.TS.BS. Mai Phương Thảo*
 
-### 1. KHÁI NIỆM VỀ HOẠT ĐỘNG THẦN KINH CẤP CAO
+### KHÁI NIỆM VỀ HOẠT ĐỘNG THẦN KINH CẤP CAO
 
 Người và động vật cao cấp có một số hành vi và thái độ đáp ứng với sự thay đổi của môi trường mà các quy luật sinh lý thông thường không giải thích đầy đủ được. Các hoạt động chức năng này được gọi là "chức năng cao cấp của hệ thần kinh" hay "chức năng trí tuệ của hệ thần kinh" như: ngôn ngữ, học tập, trí nhớ, suy xét, ý thức, tư duy, cảm xúc, tình cảm,... Các chức năng này có mối liên quan chặt chẽ với nhau cho nên phạm vi nghiên cứu rất phức tạp. Hệ thần kinh trung ương có năm chức năng: cảm giác, vận động, giác quan, tự chủ và tư duy. Năm chức năng này của hệ thần kinh trung ương nhằm điều hòa, phối hợp chức năng của các cơ quan trong cơ thể, đồng thời bảo đảm cho cơ thể thích ứng được với những điều kiện của môi trường sống luôn biến động hay bảo đảm được mối quan hệ phức tạp giữa cơ thể với thế giới bên ngoài. Vấn đề này được I.P. Pavlov - người phát minh học thuyết phản xạ có điều kiện hay học thuyết hoạt động thần kinh cấp cao, gọi là hoạt động thần kinh cấp cao (higher functions of the nervous system) hay hoạt động tinh thần (cognitive functions). Hoạt động của hệ thần kinh trung ương nhằm điều hòa và phối hợp chức năng của các cơ quan trong cơ thể được Pavlov gọi là hoạt động thần kinh cấp thấp.
 
@@ -17039,9 +17039,9 @@ Trong hoạt động sống của động vật, có những hoạt động khô
 
 Các phản xạ có điều kiện được hình thành trên cơ sở các phản xạ không điều kiện. Để thành lập được phản xạ có điều kiện cần phải có sự trùng hợp về thời gian xuất hiện giữa sự biến đổi nào đó của môi trường bên ngoài hay sự biến đổi trạng thái bên trong cơ thể với một phản xạ không điều kiện nào đó. Ví dụ: tiếng va chạm chén đĩa, muỗng nĩa có thể làm cho ta tiết nước bọt (khi đói), vì những âm thanh này thường xuất hiện ngay trước bữa ăn. Như vậy, tiếng va chạm của chén đĩa, muỗng nĩa đã trở thành kích thích có điều kiện hay tín hiệu có điều kiện và có tác dụng gây tiết nước bọt, còn kích thích gây tiết nước bọt do thức ăn thì được gọi là kích thích không điều kiện. Kích thích bắt buộc phải đi kèm với kích thích không điều kiện để củng cố nó và từ đó giúp hình thành được phản xạ có điều kiện. Các phản xạ có điều kiện có ý nghĩa sinh học rất lớn. Chúng bảo đảm cho cơ thể thích ứng một cách hoàn thiện đối với môi trường bên ngoài. Thật vậy, các phản xạ không điều kiện như phản xạ dinh dưỡng, phản xạ tự vệ và nhiều phản xạ không điều kiện khác chỉ xảy ra khi kích thích ứng tác dụng trực tiếp lên từng nhóm thụ thể nhất định. Trong khi đó, phản xạ có điều kiện lại được gây ra do tác dụng của các tác nhân trước đó là kích thích không có liên quan gì với phản ứng được gây ra. Nhờ phối hợp với phản xạ không điều kiện mà các kích thích không liên quan (còn gọi là kích thích vô quan) đã trở thành tín hiệu báo trước phản ứng không điều kiện sắp xảy ra. Điều này cho phép con vật hay con người kịp thời chuẩn bị để thực hiện phản ứng cần thiết. Như vậy, các phản xạ có điều kiện làm cho người và động vật thuận lợi hơn trong việc tìm kiếm thức ăn, kịp thời lẫn tránh tai nạn sắp xảy ra và định hướng chính xác về không gian cũng như thời gian.
 
-## 2. KHÁI NIỆM VỀ “ĐIỀU KIỆN HÓA” (CONDITIONING)
+## KHÁI NIỆM VỀ “ĐIỀU KIỆN HÓA” (CONDITIONING)
 
-### 2.1. Thí nghiệm kinh điển của Pavlov: năm 1928, Pavlov làm thí nghiệm sau: bật đèn – sau đó cho chó ăn thịt làm chó tiết nước bọt. Lặp đi lặp lại nhiều lần chuỗi kích thích bật đèn – sau đó cho ăn thịt, kết quả là chỉ cần bật đèn cũng làm chó tiết nước bọt. Pavlov gọi đó là phản xạ có điều kiện. Sau nghiên cứu của Pavlov các nhà khoa học khác đã nghiên cứu quá trình học tập thông qua nghiên cứu quá trình thành lập phản xạ có điều kiện.
+### Thí nghiệm kinh điển của Pavlov: năm 1928, Pavlov làm thí nghiệm sau: bật đèn – sau đó cho chó ăn thịt làm chó tiết nước bọt. Lặp đi lặp lại nhiều lần chuỗi kích thích bật đèn – sau đó cho ăn thịt, kết quả là chỉ cần bật đèn cũng làm chó tiết nước bọt. Pavlov gọi đó là phản xạ có điều kiện. Sau nghiên cứu của Pavlov các nhà khoa học khác đã nghiên cứu quá trình học tập thông qua nghiên cứu quá trình thành lập phản xạ có điều kiện.
 
 2.2. Khái niệm về phản xạ: phản xạ là sự đáp ứng của cơ thể khi có sự kích thích. Phản xạ thực hiện thông qua một cung phản xạ gồm năm thành phần: (1) bộ phận nhận cảm, (2) thần kinh cảm giác truyền vào, (3) trung tâm thần kinh, (4) thần kinh vận động truyền ra và (5) cơ quan đáp ứng. Phản xạ là một hoạt động tự động, không tùy ý, xảy ra nhanh và định hình. Với khái niệm về phản xạ như trên thì thí nghiệm của Pavlov được gọi là phản xạ có điều kiện. Điều kiện ở đây là sự ghép đôi kích thích có điều kiện (ánh đèn) với kích thích không điều kiện (miếng thịt) tạo nên một phản xạ mới là ánh đèn kích thích vào bộ phận nhận cảm thị giác gây ra tiết nước bọt.
 
@@ -17073,7 +17073,7 @@ Qua các nghiên cứu của Pavlov và Skinner cho thấy: Khái niệm về ph
 
 Vì vậy, khả năng điều kiện hóa được coi là thuộc tính chung của neuron.
 
-## 2.6. Ý nghĩa của sinh lý hoạt động thần kinh cao cấp
+## Ý nghĩa của sinh lý hoạt động thần kinh cao cấp
 
 Việc phát hiện những quy luật hoạt động của não bộ trong hoạt động phản xạ có điều kiện, hay nói cách khác, sự hình thành học thuyết hoạt động thần kinh cấp cao có thể được xem như là một thành tựu vĩ đại của khoa học, sinh học, y học, giáo dục học,...
 
@@ -17094,7 +17094,7 @@ PGS.TS.BS. Mai Phương Thảo
 
 Người và các động vật cao cấp có những hoạt động, có những đáp ứng trước những kích thích, mà chúng ta không thể dùng những quy luật hoạt động của các cơ quan ra giải thích được. Ví dụ, phản xạ vẫy đuôi mừng của con chó khi chủ về nhà, hay đối với con người chỉ cần một lời nói, thái độ, một dòng chữ cũng gây ra những phản ứng phức tạp. Những phản ứng phức tạp đó ở người và động vật đã được nhiều nhà bác học, triết học, sinh lý học nghiên cứu. Cho tới đầu thế kỷ XX, Pavlov đã tìm thấy một loại phản xạ tùy thuộc điều kiện sống thay đổi, ông gọi là **phản xạ có điều kiện**. Còn các loại phản xạ mà người ta đã nghiên cứu gọi là **phản xạ không điều kiện**.
 
-## 1. PHÂN LOẠI CÁC PHẢN XẠ CÓ ĐIỀU KIỆN
+## PHÂN LOẠI CÁC PHẢN XẠ CÓ ĐIỀU KIỆN
 
 Toàn bộ các phản xạ không điều kiện theo ý nghĩa chức năng của chúng có thể chia ra thành nhiều nhóm khác nhau. Trong đó chủ yếu có các phản xạ dinh dưỡng, phản xạ tự vệ, phản xạ sinh dục, phản xạ vận động, phản xạ định hướng. Trong số các phản xạ dinh dưỡng có phản xạ nuốt, phản xạ nhai, phản xạ mút, phản xạ tiết nước bọt, tiết dịch vị, dịch tụy,... Các phản xạ tự vệ là các phản ứng tránh kích thích gây đau và có hại cho cơ thể. Trong các phản xạ sinh dục có các phản xạ liên quan với sự thực hiện động tác giao hợp, phản xạ nuôi dưỡng, chăm sóc con cái... Các phản xạ vận động là các phản ứng duy trì tư thế chỉnh thế và chuyển dời các bộ phận cũng như toàn cơ thể trong không gian. Thuộc các phản xạ duy trì trạng thái cân bằng nội môi có các phản xạ điều hòa nhiệt độ, hô hấp, tuần hoàn,...
 
@@ -17144,7 +17144,7 @@ Nếu không tuân thủ các điều kiện nói trên, thì hoặc không th�
 
 **Hình 52.2.** Sơ đồ phòng thí nghiệm nghiên cứu phản xạ có điều kiện ở chó
 
-## 2.2. Phương pháp thao tác hay cách sử dụng công cụ
+## Phương pháp thao tác hay cách sử dụng công cụ
 
 Nguyên tắc của phương pháp này là con vật phải thực hiện một động tác nào đó để sau đó nhận được sự thưởng (thức ăn, nước uống) hoặc tránh được sự phạt (điện giật). Trong phương pháp thao tác người ta thường dùng chiếc lồng (**Hình 52.3**) bên trong có để bàn đạp – dụng cụ để con vật thao tác (ví dụ, dẫm lên bàn đạp). Thí nghiệm tiến hành như sau: cho động vật thí nghiệm (chuột, chó, mèo, khỉ) vô lồng hay chuồng thí nghiệm. Khi đi lại trong lồng, con vật ngẫu nhiên dẫm lên bàn đạp, nó sẽ nhận được phần thưởng (cho ăn). Sau nhiều lần như vậy con vật sẽ nhận biết rằng dẫm lên bàn đạp sẽ được ăn. Sau đó, tùy yêu cầu nghiên cứu, người nghiệm có thể chờ cho con vật tăng số lần dẫm lên bàn đạp (2, 3 lần hoặc nhiều lần hơn) rồi mới cho con vật ăn. Khi con vật biết nó phải làm gì để có thể nhận phần thưởng, có nghĩa là ở nó đã được hình thành một phản xạ mới hay một kỹ năng mới. Khác với phương pháp hình thành phản xạ có điều kiện, trong phương pháp thao tác con vật phải thể hiện trước một động tác nào đó và sau đó sẽ được thưởng hay bị phạt, còn trong phương pháp kinh điển của Pavlov phản xạ ở con vật xuất hiện sau khi phối hợp các tín hiệu có điều kiện với kích thích không điều kiện.
 
@@ -17154,11 +17154,11 @@ Phương pháp nghiên cứu tập tính của động vật trong chuồng mê 
 
 [Hình: Sơ đồ một kiểu chuồng mê lộ. 1. Nơi xuất phát; 2. Đích. Ký hiệu chỉ ngõ cụt có mắc công tắc điện. Để cho động vật (chuột) hình thành nhanh chóng phản xạ tìm thức ăn trong mê lộ có thể nối công tắc để ngăn chuột chạy vào ngõ cụt]
 
-## 3. CƠ CHẾ THÀNH LẬP PHẢN XẠ CÓ ĐIỀU KIỆN
+## CƠ CHẾ THÀNH LẬP PHẢN XẠ CÓ ĐIỀU KIỆN
 
 Theo Pavlov, sự hình thành phản xạ có điều kiện thực chất là hình thành đường liên hệ thần kinh tạm thời. Gọi là tạm thời, vì nó có thể mất đi khi điều kiện, nguyên nhân gây ra phản xạ có điều kiện không còn nữa.
 
-### 3.1. Những biểu hiện của quá trình thành lập phản xạ có điều kiện
+### Những biểu hiện của quá trình thành lập phản xạ có điều kiện
 
 Quá trình hình thành phản xạ có điều kiện là một quá trình phức tạp được đặc trưng bằng nhiều biến đổi nối tiếp nhau diễn ra trong các cấu trúc của hệ thần kinh trung ương. Trong quá trình thành lập phản xạ có điều kiện, phản ứng xảy ra đầu tiên khi ta cho tín hiệu có điều kiện tác động là phản xạ định hướng đối với kích thích lạ (tín hiệu có điều kiện). Đây là phản ứng bẩm sinh không điều kiện. Biểu hiện của phản ứng là con vật đảo mắt (trường hợp tín hiệu là ánh sáng) hoặc vểnh tai (trường hợp tín hiệu là âm thanh) và quay đầu nhìn về phía có tín hiệu phát ra, cùng với những biến đổi về hô hấp, tuần hoàn,...
 
@@ -17166,13 +17166,13 @@ Phản xạ định hướng đóng vai trò rất quan trọng trong quá trìn
 
 Trong quá trình hình thành phản xạ có điều kiện cũng quan sát được những biến đổi điện thế trong nhiều cấu trúc của não bộ (diễn ra sớm nhất trong thể lưới thân não). Những biến đổi về tính hưng phấn và biến đổi điện thế trong các cấu trúc của não bộ tăng dần theo bước phối hợp các kích thích và đạt mức tối đa khi phản xạ có điều kiện bắt đầu xuất hiện. Khi các phản xạ có điều kiện trở nên bền vững, các biến đổi nói trên giảm dần và cuối cùng mất hẳn. Các nhà sinh lý học thần kinh cho rằng những biến đổi về tính hưng phấn và điện thế trong não bộ là sự biểu hiện động hình của phản xạ định hướng. Đó là những biến đổi ban đầu trong chức năng của các cấu trúc thần kinh tham gia vào quá trình thành lập đường liên hệ thần kinh tạm thời.
 
-### 3.2. Nơi hình thành đường liên hệ thần kinh tạm thời
+### Nơi hình thành đường liên hệ thần kinh tạm thời
 
 Từ lâu Pavlov đã nhận thấy rằng hoạt động thần kinh cấp cao hay hoạt động phản xạ có điều kiện là dạng hoạt động phổ cập ở hầu hết các loài động vật, tuy mức độ cao thấp có khác nhau. Các công trình nghiên cứu trên trẻ em mới sinh cho thấy trong vài ba tuần đầu, khi vỏ não chưa hoạt động vẫn hình thành được phản xạ có điều kiện. Ở trẻ sẽ xuất hiện động tác mút nếu trong nhiều ngày trước đó mỗi người mẹ sắp cho con bú ta cho một tác động tín hiệu nào đó, ví dụ ánh sáng hoặc âm thanh. Từ những sự kiện nêu trên có thể nhận định rằng vỏ não không phải là cấu trúc duy nhất để hình thành các đường liên hệ thần kinh tạm thời. Trong quá trình phát triển chủng loại, ở các động vật chưa có vỏ não, các chức năng cao cấp rõ ràng là được thực hiện bởi các phần khác nhau của não bộ. Đến giai đoạn xuất hiện vỏ não, một số chức năng mới, phức tạp được chuyển lên trên vỏ não mới, các cấu trúc dưới vỏ vẫn tiếp tục thực hiện một số chức năng phức tạp có từ trước. Do đó, trong quá trình hình thành các phản xạ có điều kiện nhất định phải có sự tham gia của nhiều cấu trúc khác nhau trong não bộ, trong đó có hệ limbic và thể lưới thân não.
 
 Đương nhiên, phải thấy rằng ở các động vật có tổ chức càng cao thì vai trò của các bán cầu đại não và của vỏ não càng lớn hơn trong hoạt động phản xạ có điều kiện. Các đường liên hệ thần kinh tạm thời của các phản xạ thuộc loại tập tính và thích nghi cao đối với các điều kiện sống của môi trường, đặc biệt là các phản xạ liên quan với ngôn ngữ ở người nhất định phải được hình thành trong vỏ não.
 
-## 3.3. Cơ chế hình thành các phản xạ có điều kiện
+## Cơ chế hình thành các phản xạ có điều kiện
 
 Phản xạ có điều kiện là phản xạ được thành lập trong quá trình sinh sống, tập luyện, dựa trên những điều kiện sẵn có và trong những điều kiện đặc biệt. Trong cơ thể chúng ta có rất nhiều phản xạ không điều kiện, nhưng chưa đủ đáp ứng với các kích thích của môi trường sống. Quá trình sinh sống gây cho chúng ta vô số phản xạ có điều kiện, để cơ thể có thể đáp ứng với điều kiện sống.
 
@@ -17244,15 +17244,15 @@ Những biến đổi tế bào thần kinh não theo bước hình thành đư�
 
 Từ các kết quả của nhiều thí nghiệm, người ta nhận định rằng: RNA đóng vai trò quyết định trong quá trình thành lập phản xạ có điều kiện. RNA là chất trung gian: Thông tin từ ngoài truyền đến tế bào, qua RNA chuyển thành phân tử protein đó là cơ chất giữ thông tin nhận được, còn gọi là “khuôn trí nhớ”. Tín hiệu từ ngoài truyền vào não bộ dưới dạng các xung động thần kinh với tần số nhất định. Phụ thuộc vào tần số này mà quá trình xây dựng lại mã của RNA, nghĩa là sắp xếp lại vị trí các nucleotide trong chuỗi RNA có khác nhau. Chức năng của RNA là tổng hợp các phân tử protein do đó sự thay đổi vị trí các nucleotide trong chuỗi RNA nhất định, sẽ dẫn đến hình thành các phân tử protein khác nhau, đặc trưng cho sự ghi nhớ từng loại thông tin. Quan niệm về vai trò của RNA và sự hình thành các phân tử protein giữ trí nhớ hiện nay được xem là một quan niệm hợp lý, để giải thích cơ chế đường liên lạc tạm thời trong quá trình thành lập phản xạ có điều kiện.
 
-# 4. TRÍ NHỚ
+# TRÍ NHỚ
 
-## 4.1. Khái niệm về trí nhớ
+## Khái niệm về trí nhớ
 
 Tuy đã có nhiều tiến bộ trong nghiên cứu về trí nhớ, song chưa có một định nghĩa thống nhất. Có người cho rằng trí nhớ là sự duy trì thông tin khi tín hiệu đã ngừng tác dụng. Thông tin này có thể được sử dụng để chế biến các tín hiệu tiếp theo hoặc được phục hồi đầy đủ các tính chất và đặc điểm của nó (Sokolov). Có tác giả lại cho rằng trí nhớ là sự biến đổi một cách bền vững trong cấu trúc thần kinh. Biến đổi này được duy trì trong suốt đời sống cá thể. Nó phát sinh dưới ảnh hưởng của những sự kiện có ý nghĩa sống còn đối với cơ thể, cho phép con người và động vật nhận biết được các sự vật, hiện tượng tương tự (Pettigri).
 
 Định nghĩa: Trí nhớ là khả năng lưu giữ thông tin về môi trường bên ngoài tác động lên cơ thể, các phản ứng xảy ra trong cơ thể và tái hiện lại những thông tin đã được lưu giữ, những kinh nghiệm cũ và sử dụng chúng trong lĩnh vực ý thức hoặc tập tính. Trí nhớ liên quan đến quá trình học tập giúp con người có được kỹ năng học tập, kỹ năng lao động và tiếp thu các kiến thức.
 
-## 4.2. Phân loại trí nhớ: có nhiều cách phân loại trí nhớ:
+## Phân loại trí nhớ: có nhiều cách phân loại trí nhớ:
 
 - Nhớ dương tính và nhớ âm tính: não luôn bị tràn ngập các thông tin, nếu não lưu giữ toàn bộ các thông tin này thì chỉ trong vài phút kho lưu trữ trí nhớ hết chỗ chứa. Vì vậy, não phải bỏ qua những thông tin không liên quan do ức chế quá trình dẫn truyền xung động thần kinh qua synapse tương ứng, đó là nhớ âm tính. Với các thông tin quan trọng như cảm giác đau, các kích thích gây cảm xúc dương tính,... thì làm tăng hưng phấn các “đường liên lạc tạm thời” và lưu giữ trí nhớ. Đó là nhớ dương tính, với cơ chế là tăng tính hưng phấn còn gọi là tăng nhạy hay sự thuận hóa (facilitation) truyền qua synapse. Trong hệ thần kinh, cấu trúc quan trọng có chức năng chọn lọc thông tin để tạo nhớ dương tính là hệ viền (limbic), hoạt động theo tiềm thức (subconsciousness), quyết định thông tin nào quan trọng thì thuận hóa, tạo nhớ dương tính, còn thông tin nào không quan trọng thì bỏ đi, tạo nhớ âm tính. Nhớ là quá trình đương tính lặp lại tư duy cũ nhưng phần lớn quá trình nhớ lại âm tính.
 
@@ -17284,9 +17284,9 @@ cụ thể, không phải là âm thanh, màu sắc, mà là những từ, nhữ
   Các công trình nghiên cứu gần đây cho thấy các cấu trúc có liên quan với trí nhớ là vỏ não và hệ viền. Đáng chú ý trong hệ viền là các vùng sau: hồi đai, hồi hải mã, phức hợp hạnh nhân và thể vú. Các vùng vỏ não liên quan với trí nhớ là các vùng vỏ não liên hợp, trong đó có vùng trán. Mỗi vùng nói trên có vai trò khác nhau đối với việc duy trì trí nhớ. Ví dụ, hồi đai bị tổn thương sẽ gây rối loạn quá trình phục hồi trí nhớ; thể vú bị tổn thương làm chậm quá trình hình thành trí nhớ và làm giảm trí nhớ logic; phức hợp hạnh nhân bị tổn thương sẽ làm cho thời gian duy trì trí nhớ ngắn hạn ngắn lại. Trường hợp hồi hải mã bị tổn thương ở cả hai bên các rối loạn về trí nhớ sẽ rất trầm trọng: mất trí nhớ ngắn hạn, không nhớ được những sự kiện vừa xảy ra (giống hội chứng Korsakov), giảm trí nhớ logic.
   Đối với vỏ não liên hợp, Penfield and Jasper cho thấy khi kích thích vào vùng “đỉnh – thái dương – chẩm” bệnh nhân cho biết là trước mắt họ hiện ra những hình ảnh xa xưa hoặc nghe lại được các bản nhạc mà họ đã được nghe từ lâu. Tuy nhiên, các tác giả này nhận định rằng các vùng nói trên chỉ là phần ngoài của hệ thống giữ trí nhớ. Riêng về vùng trán thì đa số tác giả cho rằng nó có chức năng duy trì các dấu vết trong trường hợp các kích thích của môi trường sống tác dụng một lần (không tham gia vào quá trình giữ trí nhớ phản xạ có điều kiện). Như vậy, trí nhớ liên quan với nhiều vùng của não bộ. Có lẽ thế, khi cắt bỏ nhiều vùng não rộng lớn (ở vật) cũng không làm mất hoàn toàn trí nhớ (Isaak).
 
-## 4.4. Cơ chế hình thành trí nhớ
+## Cơ chế hình thành trí nhớ
 
-### 4.4.1. Cơ chế hình thành trí nhớ ngắn hạn
+### Cơ chế hình thành trí nhớ ngắn hạn
 
 Đa số các nhà nghiên cứu cho rằng trí nhớ ngắn hạn liên quan với sự tuần hoàn các xung động thần kinh trong các vòng hay các chuỗi neuron và do quá trình khử cực kéo dài tại các synapse thuộc các vòng hay các chuỗi neuron đó. Các luồng xung động trong các vòng neuron dễ bị ức chế dưới ảnh hưởng của các yếu tố khác nhau. Do đó, trí nhớ ngắn hạn bị mất khi bị shock điện, não bị tổn thương, bị làm lạnh, bị tác dụng của các thuốc gây mê hoặc các hỗn hợp khí ($\text{CO}_2 + \text{N} + \text{Cl}$),... Tuần hoàn các xung động thần kinh trong các vòng neuron không bị ảnh hưởng của các chất có tác dụng ức chế sự tổng hợp $\text{ARN}$, protein và các chất trung gian hóa học. Đó là cơ sở để phân biệt cơ chế hình thành trí nhớ ngắn hạn với cơ chế hình thành trí nhớ trung hạn và dài hạn. Cơ chế của trí nhớ ngắn hạn là làm tăng cường giải phóng chất truyền đạt thần kinh và kéo dài thời gian dẫn truyền xung động qua synapse. Cơ chế này không gây biến đổi cấu trúc thần kinh.
 
@@ -17297,7 +17297,7 @@ Cơ chế phân tử của hiện tượng thuận hóa (làm tăng thời gian 
 [Hình: Cơ chế kéo dài thời gian dẫn truyền điện thế hoạt động qua synapse. * CAM: Calmodulin; PKA: Proteinkinase.]
 [Hình nhãn từ trên xuống, trái sang phải: 1, Serotonin receptor, Protein G, Serotonin, ATP, AC, ATP, PKA, PKA, K+, ADP, Ca++, 2, CAM, Ca++, 3]
 
-## 4.4.2. Cơ chế hình thành trí nhớ trung hạn
+## Cơ chế hình thành trí nhớ trung hạn
 
 Trí nhớ trung hạn được hình thành do có sự thay đổi tạm thời các quá trình lý - hóa ở các tận cùng thần kinh trước synapse cũng như ở màng sau synapse, tạo điều kiện cho sự dẫn truyền các xung động thần kinh trong thời gian dài (vài ba tháng). Điều này có thể quan sát trong thí nghiệm của Kandel và cộng sự tiến hành trên ốc sên Aplysia (**Hình 52.12**).
 
@@ -17310,7 +17310,7 @@ Thí nghiệm cho thấy, nếu chỉ kích thích sợi thần kinh cảm giác
 
 Những biến đổi các quá trình lý - hóa ở synapse thuộc sợi thần kinh truyền cảm giác diễn ra như sau. Serotonin – chất dẫn truyền xung động thần kinh qua synapse, truyền cảm giác đau có tác dụng hoạt hóa adenylatcyclase trên màng trước synapse cảm giác. Adenylat-cyclase tác động lên ATP hay GTP và tạo ra cAMP hay cGMP. Các chất này sẽ hoạt hóa các protein-kinase và gây ra quá trình phosphoryl hóa một protein là thành phần của kênh calci trên màng của tận cùng sợi thần kinh cảm giác. Kênh calci mở, các $Ca^{++}$ tiếp tục từ ngoài xuyên qua màng vào trong, ngăn chặn dòng $K^+$ qua màng, do đó quá trình phục hồi trạng thái phân cực của màng bị chậm lại. Nói cách khác, quá trình khử cực màng kéo dài, nên hưng phấn có thể tiếp tục truyền qua synapse. Các $Ca^{++}$ ngoài tác dụng nói trên, còn có tác dụng hoạt hóa proteinkinase phụ thuộc calci. Các proteinkinase này đến lượt sẽ giải phóng các receptor glutamate khỏi sự ức chế của một protein của màng là phodrin. Được giải phóng khỏi ức chế, các receptor glutamate sẽ kết hợp với chất dẫn truyền qua synapse, góp phần kéo dài quá trình dẫn truyền qua synapse. Các xung động thần kinh truyền đến còn tác động lên các neuropeptid có sẵn ở tận cùng trước synapse. Tùy thuộc vào chất dẫn truyền ở màng trước synapse mà các neuropeptid ở đây có khác nhau. Ví dụ, chất dẫn truyền ở synapse là acetylcholine thì các neuropeptid ở đây là enkephalin, luliberin và vasoimter-tinalpeptid, còn chất dẫn truyền ở synapse là serotonin thì các neuropeptid ở đây là chất P, thyreoliberin, cholecystokinin. Khi được hoạt hóa bởi các xung động truyền đến, các neuropeptid sẽ làm tăng khả năng dẫn truyền qua synapse, cũng có nghĩa là làm tăng thời gian mở đường qua synapse. Như vậy, cơ chế hình thành trí nhớ trung hạn là khử cực màng kéo dài, tạo điều kiện cho các xung động thần kinh truyền qua synapse trong thời gian dài.
 
-## 4.4.3. Cơ chế hình thành trí nhớ dài hạn
+## Cơ chế hình thành trí nhớ dài hạn
 
 Cơ chế hình thành trí nhớ dài hạn cũng gồm các quá trình biến đổi lý - hóa ở màng trước và màng sau synapse, giống như cơ chế hình thành trí nhớ trung hạn, ngoài ra còn có quá trình tạo ra các protein mới – chất giữ trí nhớ. Nhiều công trình nghiên cứu ở chuột cho thấy, sự tuần hoàn các xung động thần kinh trong các vòng neuron kéo dài khoảng 30 – 50 phút, đã có thể làm thay đổi các protein và RNA trong thân các neuron và các synapse. Nhờ đó, trí nhớ ngắn hạn được chuyển thành trí nhớ dài hạn. Quá trình chuyển trí nhớ ngắn hạn thành trí nhớ dài hạn được gọi là quá trình củng cố (consolidation). Quá trình này được hình thành trong một thời gian nhất định và phụ thuộc vào đặc điểm của phản xạ vào thời gian và cường độ của kích thích vào trạng thái chức năng của các cấu trúc liên quan với trí nhớ trong não bộ vào đặc điểm di truyền vào từng loài động vật và phụ thuộc vào phản ứng cảm xúc. Các công trình nghiên cứu của nhiều tác giả khác như Krebs, Smirnov, Morrell, Rosa,... cũng xác nhận rằng trong quá trình thành lập phản xạ có điều kiện ở động vật, có sự tăng hàm lượng ARN và protein trong các neuron và trong các neuroglia thuộc các cấu trúc của não bộ (vỏ não và hippocampus). Dùng các chất có tác dụng ức chế tổng hợp protein, cho thấy không thể hình thành được các phản xạ có điều kiện. Đây cũng là thí nghiệm cho phép đi đến kết luận rằng quá trình hình thành phản xạ có điều kiện (một dạng trí nhớ) rõ ràng là có liên quan với sự hình thành chất giữ trí nhớ, còn được gọi là engram nhớ. Các nghiên cứu về hóa – tế bào thần kinh của nhiều tác giả (Nelb, Konorski, Eccles, Ratligge, Bengalsgorf,...) còn cho thấy trong quá trình hình thành các phản xạ có điều kiện trong não động vật có sự tăng số lượng các synapse hoạt động, tăng tiết chất dẫn truyền qua synapse, tăng số lượng các gai trên các đuôi gai, tăng các nhánh ở tận cùng sợi thần kinh (để tạo thêm các synapse mới) và tăng số lượng các tế bào glia. Tất cả những biến đổi về cấu trúc này đều dẫn đến một cơ chế chung là mở đường qua synapse, tạo điều kiện cho các xung động thần kinh truyền từ neuron này đến neuron khác.
 
@@ -17413,65 +17413,65 @@ PGS.TS.BS. Mai Phương Thảo
 2. Mô tả được các dạng ngủ – Các biểu hiện khi ngủ – Chu kỳ giấc ngủ và cơ chế.
 3. Giải thích các quy luật hoạt động thần kinh cấp cao.
 
-## 1. CÁC QUÁ TRÌNH ỨC CHẾ TRONG HOẠT ĐỘNG THẦN KINH CẤP CAO
+## CÁC QUÁ TRÌNH ỨC CHẾ TRONG HOẠT ĐỘNG THẦN KINH CẤP CAO
 
 Trong hoạt động thần kinh cấp cao và cả hoạt động thần kinh cấp thấp luôn có sự tham gia của cả hai quá trình hưng phấn và ức chế. Hưng phấn và ức chế là hai mặt của một quá trình thần kinh. Chúng đối lập nhau, hạn chế lẫn nhau, nhưng trong những điều kiện nhất định chúng lại hỗ trợ cho nhau. Dựa vào điều kiện xuất hiện, Pavlov chia ức chế thành hai dạng: ức chế không điều kiện và ức chế có điều kiện.
 
-### 1.1. Ức chế không điều kiện
+### Ức chế không điều kiện
 
 Ức chế không điều kiện là ức chế bẩm sinh, không cần phải tập luyện mà có. Ức chế không điều kiện lại được chia ra hai dạng: ức chế ngoài và ức chế vượt giới hạn.
 
-#### 1.1.1. Ức chế ngoài
+#### Ức chế ngoài
 
 Gọi là ức chế ngoài vì nơi phát sinh ức chế này, theo Pavlov, không nằm trong cung phản xạ có điều kiện. Ức chế ngoài xuất hiện khi có tác dụng của kích thích lạ. Loại ức chế này rất phổ biến trong hoạt động sống của con người. Ví dụ, các em học sinh nhỏ và ngay cả người lớn cũng khó ngồi yên trong lớp để tiếp tục học tập khi bên ngoài có tiếng nô đùa, la hét,... Các kích thích mới, lạ chỉ có tác dụng kìm hãm phản xạ có điều kiện trong một vài lần xuất hiện của nó, sau đó không còn ảnh hưởng đến phản xạ đang diễn ra nữa. Ví dụ, tiếng gõ cửa phòng thí nghiệm chỉ có tác dụng làm ngừng tiết nước bọt trong một vài lần, sau đó bật ánh sáng lên nước bọt tiếp tục tiết ra như trước, mặc dù ta cứ thử tiếp tục gõ vào cửa. Ức chế kiểu như vậy gọi là **ức chế tạm thời**. Ý nghĩa của ức chế tạm thời là tạo điều kiện cho con vật có điều kiện tiếp nhận và đánh giá ý nghĩa của tín hiệu lạ để có cách xử lý cho thích hợp. Ví dụ, nếu đó là kích thích nguy hiểm đối với tính mạng, thì con vật ngừng ngay phản xạ đang diễn ra để tìm cách tránh kích thích nguy hiểm đó.
 
 Các kích thích mới, lạ luôn luôn có tác dụng kìm hãm phản xạ có điều kiện. Ví dụ, ta mắc dòng điện vào chân chó và cho tác dụng đồng thời tín hiệu có điều kiện gây tiết nước bọt là ánh sáng với dòng điện vào chân chó. Chó sẽ ngừng tiết nước bọt đối với ánh sáng mỗi khi có tác dụng của dòng điện vào chân kèm theo. Ức chế kiểu này được gọi là **ức chế thường xuyên**. Ý nghĩa của ức chế thường xuyên là tạo điều kiện cho người và động vật ngừng phản xạ đang diễn ra để có biện pháp xử lý đối với kích thích có hại. Ví dụ về ức chế thường xuyên ở con người như ta không thể tiếp tục học tập, công tác được khi có những cơn đau.
 
-#### 1.1.2. Ức chế vượt giới hạn
+#### Ức chế vượt giới hạn
 
 Ức chế vượt giới hạn phát sinh khi kích thích có cường độ quá lớn hoặc tác dụng kéo dài. Trong phòng thí nghiệm của Pavlov người ta dùng âm “mi” có cường độ trung bình làm tín hiệu có điều kiện để thành lập phản xạ tiết nước bọt có điều kiện ở chó. Sau khi phản xạ có điều kiện đã hình thành, người ta cũng dùng âm “mi”, nhưng với cường độ lớn hơn để nghiên cứu hoạt động phản xạ của não bộ. Kết quả cho thấy âm “mi” có cường độ cao hơn cường độ trung bình trước đó một ít có tác dụng gây tiết nước bọt với lượng nhiều hơn. Trong khi đó nếu dùng âm “mi” với cường độ quá lớn, thì lượng nước bọt tiết ra ít hơn so với trường hợp sử dụng âm “mi” có cường độ trung bình. Lượng nước bọt giảm thấp khi sử dụng âm thanh cường độ quá lớn không phải do sự mệt mỏi của các tế bào thần kinh, mà do sự phát triển trong chúng một quá trình được Pavlov gọi là ức chế vượt giới hạn. Nếu không thay đổi cường độ của âm thanh, mà kéo dài thời gian tác dụng của nó, ví dụ, thay vì 5 giây, ta cho âm thanh kéo dài 30 giây cũng quan sát được hiện tượng ức chế tương tự trường hợp tăng cường độ âm thanh. Ý nghĩa của ức chế vượt giới hạn là tránh cho các tế bào thần kinh khỏi bị kiệt quệ vì phải tiếp tục hoạt động trong những điều kiện không thuận lợi. Ức chế vượt giới hạn tạo điều kiện cho các tế bào thần kinh nghỉ ngơi và phục hồi chức năng. Những buổi lên lớp kéo dài vài ba tiếng đồng hồ làm cho thính giả mệt mỏi là một ví dụ về ức chế vượt giới hạn ở người. Để tránh hiện tượng này người ta chỉ tổ chức những tiết học trong vòng 45 – 50 phút và sau đó là khoảng nghỉ giải lao.
 
-## 1.2. Ức chế có điều kiện
+## Ức chế có điều kiện
 
 Ức chế có điều kiện là ức chế được hình thành trong quá trình phát triển cá thể, phải tập luyện mới được. Phụ thuộc vào điều kiện phát sinh, ức chế có điều kiện được chia thành các dạng ức chế dập tắt, ức chế phân biệt và ức chế trì hoãn.
 
-### 1.2.1. Ức chế dập tắt
+### Ức chế dập tắt
 
 Ức chế dập tắt phát sinh khi ta không củng cố tín hiệu có điều kiện bằng kích thích không điều kiện. Ví dụ, sau khi thành lập được phản xạ tiết nước bọt có điều kiện ở chó với tín hiệu là ánh sáng, ta bắt đầu cho ánh sáng tác dụng, nhưng không cho chó ăn nữa. Lặp đi lặp lại khoảng 5 – 6 lần như vậy, nước bọt ở chó sẽ ngừng tiết đối với tín hiệu có điều kiện là ánh sáng. Nói cách khác, phản xạ có điều kiện đã bị dập tắt. Ví dụ về ức chế dập tắt ở người là ta quên đi những điều học tập được nếu không ôn luyện. Ức chế dập tắt phát triển càng nhanh nếu phản xạ có điều kiện chưa được bền vững và ngược lại. Sự xuất hiện ức chế dập tắt trong những điều kiện nhất định có ý nghĩa sinh học rất lớn. Nhờ có ức chế dập tắt mà con chó đói không tiếp tục quay về nhà cũ đã vắng chủ để kiếm ăn; con mèo sẽ không tiếp tục ngồi rình mãi ở một xóm nhà, nơi mà một lần nào đó nó đã vồ được chuột. Nhờ có ức chế dập tắt mà người ta có thể bỏ được những thói quen, quan niệm, cách sinh hoạt đã lỗi thời.
 
-### 1.2.2. Ức chế phân biệt
+### Ức chế phân biệt
 
 Ức chế phân biệt phát sinh khi ta cho kích thích có điều kiện tác dụng xen kẽ với một tín hiệu gần giống nó, với điều kiện là kích thích có điều kiện luôn được củng cố, còn tín hiệu gần giống nó thì không được củng cố bằng kích thích không điều kiện. Ví dụ, ta dùng bóng điện 40 W làm tín hiệu có điều kiện và cho chó ăn để thành lập phản xạ tiết nước bọt có điều kiện. Sau khi phản xạ có điều kiện đã được bền vững, ta cho ánh sáng bóng điện 40 W xen kẽ với ánh sáng bóng điện 60 W, trong đó ánh sáng 40 W được kèm theo thức ăn, còn ánh sáng 60 W thì không cho ăn. Lúc đầu chó cũng tiết nước bọt với ánh sáng 60 W, mặc dù không được cho ăn. Về sau ở chó chỉ có phản xạ tiết nước bọt khi ánh sáng 40 W xuất hiện, còn ánh sáng 60 W không gây tiết nước bọt nữa. Ức chế phân biệt phát triển dễ dàng khi sự khác biệt giữa tín hiệu có điều kiện và tín hiệu giống nó càng lớn và ngược lại. Ức chế phân biệt có ý nghĩa rất lớn đối với động vật và con người (chúng ta dừng lại khi thấy đèn đỏ và tiếp tục đi khi thấy đèn xanh xuất hiện là một ví dụ đơn giản về ức chế hay phản xạ phân biệt).
 
-## 1.2.3. Ức chế trì hoãn
+## Ức chế trì hoãn
 
 Ức chế trì hoãn phát sinh khi tăng khoảng thời gian giữa kích thích có điều kiện và kích thích không điều kiện. Biểu hiện của ức chế này là phản xạ đối với tín hiệu có điều kiện bị chậm lại. Ức chế trì hoãn giúp cho cơ thể thực hiện các phản xạ xảy ra đúng lúc, khớp với thời điểm tác động của các kích thích.
 
-# 2. GIẤC NGỦ
+# GIẤC NGỦ
 
 Con người và các động vật bậc cao hàng ngày nhận không biết bao nhiêu loại kích thích khác nhau, nói cách khác, các tế bào thần kinh trong não bộ bị kích thích liên tục. Do đó, ở chúng nhất định phải xuất hiện quá trình ức chế, để tạo điều kiện cho các tế bào thần kinh nghỉ ngơi và phục hồi chức năng. Biểu hiện của dạng ức chế này là thay cho trạng thái thức bằng trạng thái ngủ. Ngủ là một nhu cầu bắt buộc của cơ thể người và các động vật bậc cao. Chính vì vậy mà con người đã dành cho giấc ngủ một phần ba cuộc sống của chính mình.
 
-## 2.1. Các dạng ngủ: có một số dạng ngủ khác nhau: ngủ theo chu kỳ ngày đêm, ngủ theo chu kỳ mùa (đông miên); ngủ do gây mê bởi tác dụng của các yếu tố lý – hóa học, ngủ thôi miên, ngủ bệnh lý. Hai dạng ngủ đầu là ngủ sinh lý, còn các dạng ngủ sau là do tác dụng không sinh lý lên cơ thể.
+## Các dạng ngủ: có một số dạng ngủ khác nhau: ngủ theo chu kỳ ngày đêm, ngủ theo chu kỳ mùa (đông miên); ngủ do gây mê bởi tác dụng của các yếu tố lý – hóa học, ngủ thôi miên, ngủ bệnh lý. Hai dạng ngủ đầu là ngủ sinh lý, còn các dạng ngủ sau là do tác dụng không sinh lý lên cơ thể.
 
-### 2.1.1. Ngủ chu kỳ ngày đêm: ở người trưởng thành, mỗi ngày chỉ ngủ một lần, nhưng ở một số nơi người ta có thể ngủ hai lần trong ngày (trưa và tối). Trẻ con ngủ nhiều lần trong ngày và được gọi là ngủ đa pha. Thời gian của giấc ngủ theo chu kỳ ngày đêm ở trẻ sơ sinh là 21 giờ; ở trẻ sau sinh từ 6 tháng đến 1 năm là 14 giờ; ở trẻ 4 tuổi là 12 giờ; ở trẻ 10 tuổi là 10 giờ mỗi ngày. Người trưởng thành ngủ trung bình 7 – 8 giờ mỗi ngày. Thời gian ngủ ở người cao tuổi ít hơn (khoảng 4 – 5 giờ). Khi bị mất ngủ 3 – 4 ngày liền, ta không thể chống lại cơn buồn ngủ, trừ khi có những kích thích gây đau, ví dụ châm kim vào da hay cho dòng điện giật. Bị mất ngủ khoảng 60 – 80 giờ, hoạt động tinh thần bị suy giảm, dễ bị mệt mỏi khi lao động trí óc, dễ bị nhầm lẫn, sai sót. Các chức năng thần kinh tự chủ cũng bị biến đổi mạnh khi mất ngủ kéo dài.
+### Ngủ chu kỳ ngày đêm: ở người trưởng thành, mỗi ngày chỉ ngủ một lần, nhưng ở một số nơi người ta có thể ngủ hai lần trong ngày (trưa và tối). Trẻ con ngủ nhiều lần trong ngày và được gọi là ngủ đa pha. Thời gian của giấc ngủ theo chu kỳ ngày đêm ở trẻ sơ sinh là 21 giờ; ở trẻ sau sinh từ 6 tháng đến 1 năm là 14 giờ; ở trẻ 4 tuổi là 12 giờ; ở trẻ 10 tuổi là 10 giờ mỗi ngày. Người trưởng thành ngủ trung bình 7 – 8 giờ mỗi ngày. Thời gian ngủ ở người cao tuổi ít hơn (khoảng 4 – 5 giờ). Khi bị mất ngủ 3 – 4 ngày liền, ta không thể chống lại cơn buồn ngủ, trừ khi có những kích thích gây đau, ví dụ châm kim vào da hay cho dòng điện giật. Bị mất ngủ khoảng 60 – 80 giờ, hoạt động tinh thần bị suy giảm, dễ bị mệt mỏi khi lao động trí óc, dễ bị nhầm lẫn, sai sót. Các chức năng thần kinh tự chủ cũng bị biến đổi mạnh khi mất ngủ kéo dài.
 
-### 2.1.2. Ngủ do gây mê: ngủ do gây mê có thể gây ra bằng thở không khí có lẫn ether hay chloroform, bằng các chất được đưa vào cơ thể như rượu, morphin và nhiều chất độc khác, bằng kích thích dòng điện và bằng nhiều tác động khác.
+### Ngủ do gây mê: ngủ do gây mê có thể gây ra bằng thở không khí có lẫn ether hay chloroform, bằng các chất được đưa vào cơ thể như rượu, morphin và nhiều chất độc khác, bằng kích thích dòng điện và bằng nhiều tác động khác.
 
-### 2.1.3. Ngủ bệnh lý: ngủ bệnh lý có thể do thiếu máu não, do não bị chèn ép, do các khối u trong các bán cầu đại an, do tổn thương các cấu trúc khác nhau ở thân não. Ngủ bệnh lý thường kéo dài trong nhiều ngày, nhiều tuần, nhiều tháng hoặc nhiều năm.
+### Ngủ bệnh lý: ngủ bệnh lý có thể do thiếu máu não, do não bị chèn ép, do các khối u trong các bán cầu đại an, do tổn thương các cấu trúc khác nhau ở thân não. Ngủ bệnh lý thường kéo dài trong nhiều ngày, nhiều tuần, nhiều tháng hoặc nhiều năm.
 
-### 2.1.4. Ngủ thôi miên: ngủ thôi miên là dạng ngủ đặc biệt, được nhiều người quan tâm. Ngủ thôi miên là ngủ nhân tạo, thường do người khác gây ra. Ngủ thôi miên là một trạng thái ức chế được gây ra bởi các kích thích yếu và đơn điệu. Một đốm sáng như đốm sáng từ viên bi thủy tinh hay kim loại chiếu vào mắt, sự vận động của bàn tay qua lại trước mắt, tiếng nói của người thôi miên (ra lệnh ngủ) đều có thể gây được trạng thái ngủ thôi miên. Trường hợp phối hợp tiếng nói của người thôi miên với bất cứ một kích thích nào khác (ví dụ máy gõ nhịp), thì sau đó kích thích phối hợp có thể gây ra trạng thái ngủ như khi có tiếng nói của người thôi miên.
+### Ngủ thôi miên: ngủ thôi miên là dạng ngủ đặc biệt, được nhiều người quan tâm. Ngủ thôi miên là ngủ nhân tạo, thường do người khác gây ra. Ngủ thôi miên là một trạng thái ức chế được gây ra bởi các kích thích yếu và đơn điệu. Một đốm sáng như đốm sáng từ viên bi thủy tinh hay kim loại chiếu vào mắt, sự vận động của bàn tay qua lại trước mắt, tiếng nói của người thôi miên (ra lệnh ngủ) đều có thể gây được trạng thái ngủ thôi miên. Trường hợp phối hợp tiếng nói của người thôi miên với bất cứ một kích thích nào khác (ví dụ máy gõ nhịp), thì sau đó kích thích phối hợp có thể gây ra trạng thái ngủ như khi có tiếng nói của người thôi miên.
 
 Ức chế ngủ do thôi miên gây ra không bao trùm lên toàn bộ các bán cầu đại não và võ não, trong não vẫn còn có những cứ điểm hưng phấn nhất định. Do có hiện tượng cảm ứng đồng thời, mà ức chế bao quanh các cứ điểm hưng phấn đó được tăng cường, làm cho chúng bị cách ly khỏi các phần khác còn lại của não bộ. Phụ thuộc vào nơi nào có cứ điểm hưng phấn, mà người bị thôi miên có thể tiếp nhận được kích thích từ ngoài vi và thực hiện được những động tác nhất định.
 
 Trong lâm sàng người ta thôi miên để điều trị một số bệnh. Người bị thôi miên có thể nghe và hiểu được lệnh của người làm thôi miên và thực hiện đúng theo mệnh lệnh được giao. Các cứ điểm hưng phấn bị cách ly có thể duy trì tác dụng khi người bệnh bị thôi miên đã trở lại trạng thái thức tỉnh, nhờ vậy mà thôi miên có tác dụng điều trị bệnh. Ở những người bị chứng hysteria (dễ bị kích thích) có thể tự ám thị theo cơ chế tác động kéo dài của các cứ điểm hưng phấn bị cách ly (và theo phản xạ có điều kiện). Thay cho tiếng nói của người làm thôi miên, dấu vết của hưng phấn trước đó hoặc một kích thích nào đó tác động lên các thụ thể có liên quan với trung khu hưng phấn bị cách ly, hoặc hưng phấn từ vùng dưới vỏ phát sinh cảm xúc đều có thể gây ra trạng thái ngủ thôi miên. Cứ điểm hưng phấn bị cách ly có thể quan sát được cả trong giấc ngủ tự nhiên, đó là “cứ điểm canh gác” trong não người mẹ ngủ với con nhỏ đang còn bú hay người mẹ ngủ với đứa con đang bị ốm.
 
-## 2.2. Các biểu hiện khi ngủ
+## Các biểu hiện khi ngủ
 
-### 2.2.1. Những biến đổi chức năng vận động và tự chủ
+### Những biến đổi chức năng vận động và tự chủ
 
 Dấu hiệu đặc trưng của giấc ngủ là sự giảm chức năng của hệ thần kinh, đặc biệt là vỏ bán cầu đại học, là sự ngừng liên hệ của não bộ với thế giới bên ngoài. Khi giấc ngủ phát triển sâu thì trương lực của các cơ giảm xuống, trong đó có cơ cổ. Do đó, khi ngồi ngủ đầu thường bị gục xuống, vật cầm trong tay đều bị rơi do các cơ của bàn tay không còn nhận được sự chi phối của hệ thần kinh trung ương. Khi ngủ say các phản xạ tự chủ cũng giảm: hô hấp chậm lại, chuyển hóa cơ sở giảm xuống, tim đập chậm lại, huyết áp hạ thấp, thân nhiệt cũng giảm, lượng nước tiểu do thận bài xuất cũng ít hơn so với lúc thức.
 
-### 2.2.2. Sự biến đổi các sóng điện não khi ngủ
+### Sự biến đổi các sóng điện não khi ngủ
 
 Ngoài những biến đổi nói trên, khi ngủ có những biến đổi rõ thành phần các sóng điện não đồ. Những biến đổi trên điện não đồ diễn biến theo năm giai đoạn tương ứng với các giai đoạn chuyển từ trạng thái thức sang trạng thái ngủ và độ sâu của giấc ngủ (Hình 53.1).
 
@@ -17481,13 +17481,13 @@ Ngoài những biến đổi nói trên, khi ngủ có những biến đổi rõ
 
 Trong giai đoạn I, còn gọi là giai đoạn A, điện não đồ có đặc điểm là sóng alpha chiếm ưu thế trên điện não đồ ghi từ vùng chẩm. Thực chất trong giai đoạn này người vẫn chưa ngủ, não bộ ở trạng thái nghỉ ngơi, yên tĩnh. Trong giai đoạn II, còn gọi là giai đoạn B, điện não đồ có đặc điểm là có đủ các loại sóng alpha, beta, theta và delta. Lúc này con người ở trạng thái thiu thiu ngủ và có sự đấu tranh giữa hai quá trình hưng phấn và ức chế trong não bộ. Trong giai đoạn III, còn gọi là giai đoạn C, điện não đồ có đặc điểm là có nhiều thoi ngủ – những sóng có biên độ khác nhau, nằm kế tiếp nhau giống như chiếc thoi với tần số $14 - 16\text{ Hz}$ và xen lẫn với các thoi ngủ là các sóng chậm. Lúc này con người đã ngủ, nhưng giấc ngủ chưa sâu. Trong giai đoạn IV, còn gọi là giai đoạn D, trên điện não đồ có các sóng chậm chiếm ưu thế, xen lẫn với chúng các thoi ngủ. Lúc này con người đã ngủ say. Trong giai đoạn V, còn gọi là giai đoạn E, trên điện não đồ hầu như chỉ có các sóng chậm delta với tần số $1 - 3\text{ Hz}$. Lúc này người đang ngủ rất say. Sau giai đoạn E là giai đoạn P (chữ đầu của từ Paradoxal). Đặc điểm của điện não đồ trong giai đoạn này là chỉ có các sóng beta là sóng đặc trưng cho não đang hoạt động. Lúc này người cũng đang ngủ rất say. Trạng thái ngủ đang ở mức sâu nhất (ngủ say, khó đánh thức) mà điện não đồ lại đặc trưng cho não đang hoạt động nên người ta gọi giai đoạn ngủ này là pha ngủ nghịch thường hay pha ngủ nhanh (vì điện não đồ có các sóng nhanh). Trong giai đoạn này quan sát được ở đối tượng đang ngủ những vận động nhanh của mắt. Do đó, người ta còn gọi đây là giai đoạn ngủ có những cử động nhanh của mắt (rapid eye movement sleep – REM sleep). Vì nguyên nhân gây ra trạng thái này nằm ở hành não nên còn được gọi là ngủ hành não.
 
-## 2.3. Chu kỳ ngủ và ý nghĩa của giấc ngủ
+## Chu kỳ ngủ và ý nghĩa của giấc ngủ
 
 Dựa trên sự biến đổi các sóng trên điện não đồ ghi được trong suốt giấc ngủ từ tối đến sáng, người ta chia giấc ngủ ra làm hai pha: pha ngủ chậm và pha ngủ nhanh. Gọi là pha ngủ chậm, vì trong pha này trên điện não đồ có các sóng chậm. Pha ngủ chậm được tính từ giai đoạn I đến giai đoạn V. Pha ngủ nhanh tiếp sau pha ngủ chậm, gọi là pha ngủ nhanh vì trên điện não đồ xuất hiện các sóng nhanh (sóng beta). Các pha ngủ chậm và pha ngủ nhanh xuất hiện xen kẽ nhau tạo ra chu kỳ ngủ. Như vậy, trong một chu kỳ ngủ gồm có pha ngủ chậm và pha ngủ nhanh. Pha ngủ chậm kéo dài khoảng $1\text{ giờ} - 1\text{ giờ } 30\text{ phút}$. Pha ngủ nhanh kéo dài khoảng $15 - 25\text{ phút}$. Do đó, một chu kỳ ngủ kéo dài khoảng $1\text{ giờ } 30\text{ phút}$ đến $2\text{ giờ}$ và trong một đêm có thể có đến $4$ hoặc $5$ chu kỳ ngủ. Điều đáng chú ý là càng về sáng thời nhau của pha ngủ nhanh càng kéo dài so với các pha trước đó. Người ta công nhận thấy rằng trong pha ngủ nhanh, nếu đánh thức đối tượng đang ngủ dậy, thì đa số họ (đến $90 - 95\%$) cho biết họ đang thấy chiêm bao. Các nhà thần kinh học giải thích rằng chiêm bao là kết quả hưng phấn tạm thời của các cấu trúc khác nhau trong não bộ, là sự tái hiện không toàn vẹn các dấu vết của các hiện tượng và sự vật mà các tế bào thần kinh trong não bộ đã tiếp nhận được trong hoạt động sống của mình. Sechenov, nhà sinh lý học nổi tiếng người Nga đã định nghĩa giấc chiêm bao là **“một sự kết hợp chưa hề xảy ra giữa các hiện tượng đã xảy ra”**.
 
 Về ý nghĩa của giấc ngủ, vai trò của giấc ngủ là bảo vệ các tế bào thần kinh trong não bộ khỏi bị suy kiệt vì hoạt động kéo dài. Còn ý nghĩa của pha ngủ nhanh, thì có ý kiến cho rằng nó có tác dụng: **(1)** tẩy sạch khỏi các tế bào thần kinh các chất chuyển hóa bị tích tụ trong các giai đoạn khác của chu kỳ thức – ngủ, **(2)** bảo đảm cho giai đoạn phục hồi hoạt động của các tế bào thần kinh có thể diễn ra được, **(3)** bảo đảm việc loại trừ các thông tin không cần thiết mà não bộ đã tiếp nhận, do đó điều kiện cho quá trình tiếp nhận thông tin mới được dễ dàng, **(4)** bảo đảm cho quá trình chuyển trí nhớ ngắn hạn thành trí nhớ dài hạn và **(5)** bảo đảm cho cơ chế của giấc chiêm bao, nhằm giải quyết những **“phản ứng cảm xúc đang diễn ra”** và sự thích nghi tối ưu của cơ thể với những điều kiện xung quanh trong thời gian ngủ.
 
-## 2.4. Các thuyết về giấc ngủ
+## Các thuyết về giấc ngủ
 
 Có nhiều thuyết giải thích về cơ chế bảo đảm giấc ngủ, trong đó thuyết về trung khu ngủ, thuyết độc tố gây ngủ, thuyết ức chế của Pavlov.
 
@@ -17512,7 +17512,7 @@ Có nhiều thuyết giải thích về cơ chế bảo đảm giấc ngủ, tro
 
 Do hoạt động kéo dài, các tế bào vỏ não chuyển sang trạng thái ức chế. Gây ức chế các tế bào thần kinh trong vỏ não, ngoài các luồng xung động hướng tâm, còn có các sản phẩm được tạo ra trong não do quá trình chuyển hóa các chất. Khi chuyển sang trạng thái ức chế, các tế bào thần kinh trong vỏ não, đặc biệt là các tế bào ở vùng trán, giảm dần các luồng xung động có tác dụng ức chế đối với các trung khu gây ngủ. Giải phóng khỏi ức chế, các trung khu gây ngủ bắt đầu phát các luồng xung động để ngăn chặn luồng hoá đi lên từ thể lưới thân não. Các tế bào thần kinh trong vỏ não đang bị ức chế, giờ đây lại bị mất các luồng hoạt hóa từ thể lưới, do đó trương lực của chúng càng giảm, quá trình ức chế trong chúng càng phát triển. Kết quả dẫn đến là giấc ngủ ngày càng sâu, trên điện não đồ chỉ có các sóng chậm. Trong khi ngủ, qua từng chu kỳ (khoảng 1 giờ đến 1 giờ 30 phút), từ hành cầu não lại phát ra từng loạt xung động truyền lên vùng trán và một số vùng khác của vỏ não. Chính những luồng xung động này đã gây hưng phấn các tế bào thần kinh trong vỏ não, gây ra pha ngủ nhanh, vì thế trên điện não đồ xuất hiện các sóng nhanh. Như vậy, khi não ở trạng thái ngủ, vỏ não và các luồng xung động hoạt hóa từ thể lưới lên vỏ não bị ức chế, còn các trung khu ngủ chuyển sang hoạt động. Nói cách khác, trạng thái thức – ngủ được bảo đảm bởi sự tổ chức lại hoạt động của một số cấu trúc trong não bộ, trong đó có các cấu trúc quan trọng là vỏ não, thể lưới thân não, các trung khu ngủ và cấu trúc ở hành não.
 
-## 3. QUY LUẬT HOẠT ĐỘNG THẦN KINH CẤP CAO
+## QUY LUẬT HOẠT ĐỘNG THẦN KINH CẤP CAO
 Hoạt động trung tâm của hoạt động thần kinh cao cấp là phản xạ có điều kiện. Trong hoạt động thần kinh cấp cao có hai quá trình cơ bản là hưng phấn và ức chế. Sự vận chuyển của các quá trình hưng phấn và ức chế theo một số quy luật.
 
 3.1. Quy luật tương quan giữa cường độ kích thích và cường độ đáp ứng: cường độ kích thích mạnh, cường độ đáp ứng mạnh. Nhưng chú ý: nếu cường độ kích thích dưới ngưỡng thì không có đáp ứng (không tiết nước bọt) hoặc cường độ kích thích quá cao cũng không có đáp ứng do gây ức chế vượt giới hạn.
@@ -17626,21 +17626,21 @@ PGS.TS.BS. Mai Phương Thảo
 3. Mô tả được các tiêu chuẩn phân loại và đặc điểm các loại thần kinh.
 4. Giải thích được một số rối loạn trong hoạt động thần kinh cấp cao.
 
-## 1. ĐẶC ĐIỂM HOẠT ĐỘNG THẦN KINH CẤP CẤP Ở NGƯỜI
+## ĐẶC ĐIỂM HOẠT ĐỘNG THẦN KINH CẤP CẤP Ở NGƯỜI
 
 Nhiều nghiên cứu đã đi đến nhận định rằng đặc điểm đặc trưng trong hoạt động thần kinh cấp cao ở người là sự có mặt hai hệ thống tín hiệu và sự tác động qua lại giữa chúng.
 
-### 1.1. Hệ thống tín hiệu trong hoạt động thần kinh cấp cao ở người
+### Hệ thống tín hiệu trong hoạt động thần kinh cấp cao ở người
 
 Ở người trong hoạt động thần kinh cấp cao có sự tham gia của hai hệ thống tín hiệu: một hệ thống các tín hiệu gồm các kích thích tự nhiên (lý, hóa, sinh) được Pavlov gọi là hệ thống tín hiệu thứ nhất và một hệ thống khác (tiếng nói và chữ viết) chỉ có ở người, được Pavlov gọi là hệ thống tín hiệu thứ hai.
 
-#### 1.1.1. Hệ thống tín hiệu thứ nhất: là những tín hiệu có đặc tính cụ thể: sờ, nghe, nếm, nhìn thấy, ngửi thấy được,... gồm các kích thích không điều kiện và kích thích có điều kiện. Hệ thống tín hiệu này chung cho cả người và động vật.
+#### Hệ thống tín hiệu thứ nhất: là những tín hiệu có đặc tính cụ thể: sờ, nghe, nếm, nhìn thấy, ngửi thấy được,... gồm các kích thích không điều kiện và kích thích có điều kiện. Hệ thống tín hiệu này chung cho cả người và động vật.
 
-#### 1.1.2. Hệ thống tín hiệu thứ hai: là những tín hiệu có đặc tính trừu tượng, những kích thích này sẽ tạo nên một loạt báo hiệu khác. Hiểu nghĩa của một tiếng, lời nói, tức là đã có phản xạ có điều kiện, là tín hiệu thứ hai, chữ viết cũng là tín hiệu thứ hai. Người ta gọi hệ thống tín hiệu thứ hai vì nó là tín hiệu của tín hiệu. Hệ thống tín hiệu thứ hai đặc biệt dành riêng cho loài người. Hệ thống tín hiệu thứ hai cũng mạnh như tín hiệu thứ nhất, trong nhiều trường hợp nó có thể mạnh hơn. Hệ thống tín hiệu thứ hai hơn hẳn hệ thống tín hiệu thứ nhất là, hệ thống tín hiệu có tư duy. Tư duy là ý nghĩa của tiếng nói (ngôn ngữ: chữ viết, lời nói), ngôn ngữ là hành trang cụ thể của tư duy. Do có thêm tiếng nói và chữ viết, mức độ tư duy của con người khác hẳn so với động vật. Con người qua hệ thống ngôn ngữ có thể hình dung được các sự kiện, hiện tượng của thế giới bên ngoài, mà không cần tiếp xúc trực tiếp với chúng. Nói cách khác, qua ngôn ngữ con người có khả năng tư duy trừu tượng. Trong khi đó ở động vật bậc cao cũng chỉ có khả năng tư duy cụ thể (con chó hay ăn vụng bị chủ đánh nhiều lần, sau đó chỉ cần thấy chủ cầm roi là bỏ chạy, được xem là một ví dụ về quá trình tư duy cụ thể ở động vật).
+#### Hệ thống tín hiệu thứ hai: là những tín hiệu có đặc tính trừu tượng, những kích thích này sẽ tạo nên một loạt báo hiệu khác. Hiểu nghĩa của một tiếng, lời nói, tức là đã có phản xạ có điều kiện, là tín hiệu thứ hai, chữ viết cũng là tín hiệu thứ hai. Người ta gọi hệ thống tín hiệu thứ hai vì nó là tín hiệu của tín hiệu. Hệ thống tín hiệu thứ hai đặc biệt dành riêng cho loài người. Hệ thống tín hiệu thứ hai cũng mạnh như tín hiệu thứ nhất, trong nhiều trường hợp nó có thể mạnh hơn. Hệ thống tín hiệu thứ hai hơn hẳn hệ thống tín hiệu thứ nhất là, hệ thống tín hiệu có tư duy. Tư duy là ý nghĩa của tiếng nói (ngôn ngữ: chữ viết, lời nói), ngôn ngữ là hành trang cụ thể của tư duy. Do có thêm tiếng nói và chữ viết, mức độ tư duy của con người khác hẳn so với động vật. Con người qua hệ thống ngôn ngữ có thể hình dung được các sự kiện, hiện tượng của thế giới bên ngoài, mà không cần tiếp xúc trực tiếp với chúng. Nói cách khác, qua ngôn ngữ con người có khả năng tư duy trừu tượng. Trong khi đó ở động vật bậc cao cũng chỉ có khả năng tư duy cụ thể (con chó hay ăn vụng bị chủ đánh nhiều lần, sau đó chỉ cần thấy chủ cầm roi là bỏ chạy, được xem là một ví dụ về quá trình tư duy cụ thể ở động vật).
 
-### 1.2. Đặc điểm tác dụng sinh lý của tiếng nói
+### Đặc điểm tác dụng sinh lý của tiếng nói
 
-#### 1.2.1. Tiếng nói cũng là một kích thích: theo quan điểm của các nhà sinh lý học, thì tiếng nói cũng là một kích thích. Tiếng nói được vỏ não tiếp nhận cũng bằng cách thông qua hoạt động của các cơ quan phân tích, trong đó có cơ quan phân tích thính giác, thị giác và xúc giác. Khi nói và viết lại cần có sự tham gia của cơ quan phân tích vận động. Như vậy, tiếng nói là một kích thích, một tín hiệu, nhưng không đơn giản như các tín hiệu tự nhiên như ánh sáng, âm thanh,...
+#### Tiếng nói cũng là một kích thích: theo quan điểm của các nhà sinh lý học, thì tiếng nói cũng là một kích thích. Tiếng nói được vỏ não tiếp nhận cũng bằng cách thông qua hoạt động của các cơ quan phân tích, trong đó có cơ quan phân tích thính giác, thị giác và xúc giác. Khi nói và viết lại cần có sự tham gia của cơ quan phân tích vận động. Như vậy, tiếng nói là một kích thích, một tín hiệu, nhưng không đơn giản như các tín hiệu tự nhiên như ánh sáng, âm thanh,...
 
 1.2.2. Tiếng nói tác dụng bằng nội dung và ý nghĩa của nó: đặc điểm này có thể thấy rõ qua thí nghiệm sau. Ta tiến hành thành lập phản xạ chớp mắt có điều kiện với tiếng “tốt” và củng cố nó bằng cách cho luồng không khí thổi vào mắt. Thí nghiệm được thành lập trên một em học sinh lớp 4, khoảng 10 – 11 tuổi. Sau khi phối hợp nhiều lần giữa tiếng “tốt” với dòng không khí thổi vào mắt ở em bé, sẽ xuất hiện chớp mắt có điều kiện khi ta nói “tốt”. Sau đó, ta dùng các câu nói mang ý nghĩa tốt thay cho tiếng “tốt”, ví dụ, “bài kiểm tra toán ngày hôm qua của em đạt điểm 10”. Ở đối tượng nghiên cứu của chúng ta cũng xuất hiện phản xạ chớp mắt. Điều này chứng tỏ tiếng nói không tác dụng bằng âm thanh, mà bằng nội dung của nó.
 
@@ -17664,13 +17664,13 @@ Sự hình thành tiếng nói ở người còn liên quan với sự hoàn thi
 
 Các vùng liên quan với tiếng nói phát triển chức năng rất nhanh trong thời gian từ 1 đến 5 tuổi, có lẽ do có quá trình in vết (imprinting) của tiếng nói trong các cấu trúc nói trên. Nhờ vậy, mà đến 5 tuổi các em đã nói thạo tiếng mẹ đẻ.
 
-# 2. CÁC LOẠI THẦN KINH
+# CÁC LOẠI THẦN KINH
 
 Cuộc sống hàng ngày cho ta thấy có sự khác biệt trong tập tính của những con vật khác nhau, cũng như hành vi, khả năng của từng người. Cùng một bố mẹ sinh ra, kể cả trường hợp sinh đôi cùng trứng, cùng chịu sự giáo dục giống nhau, nhưng tính tình của mỗi người một khác. Sự khác biệt này chính là biểu hiện của các loại thần kinh khác nhau.
 
-## 2.1. Các tiêu chuẩn phân loại và đặc điểm các loại thần kinh
+## Các tiêu chuẩn phân loại và đặc điểm các loại thần kinh
 
-### 2.1.1. Các tiêu chuẩn phân loại
+### Các tiêu chuẩn phân loại
 
 Đặc điểm hoạt động thần kinh cấp cao được xác định bằng tính chất của các quá trình thần kinh (hưng phấn và ức chế), bằng cường độ, bằng tương quan và tính linh hoạt của chúng. Dựa trên các tính chất cơ bản nói trên, Pavlov đã đưa ra các tiêu chuẩn để phân loại các loại thần kinh như sau:
 
@@ -17680,7 +17680,7 @@ Cuộc sống hàng ngày cho ta thấy có sự khác biệt trong tập tính 
 
 - **Tính linh hoạt của các quá trình thần kinh:** tính linh hoạt của các quá trình thần kinh được đánh giá theo sự xuất hiện cũng như sự kết thúc của các quá trình hưng phấn và ức chế nhanh hay chậm. Tính linh hoạt của các quá trình thần kinh còn được đánh giá theo khả năng chuyển từ quá trình này sang quá trình khác được thực hiện dễ dàng hay khó khăn. Ở cá thể nào các quá trình hưng phấn và ức chế diễn ra nhanh, kết thúc cũng nhanh và sự chuyển từ quá trình này sang quá trình khác thực hiện được dễ dàng, thì ở cá thể đó có hệ thần kinh linh hoạt. Ngược lại, ở cá thể nào các quá trình hưng phấn và ức chế xuất hiện chậm, kết thúc chậm và quá trình chuyển từ hưng phấn sang ức chế và ngược lại thực hiện khó khăn, thì ở cá thể đó có hệ thần kinh không linh hoạt, còn gọi là ì.
 
-## 2.1.2. Các loại thần kinh và đặc điểm của chúng
+## Các loại thần kinh và đặc điểm của chúng
 
 Trong tự nhiên có rất nhiều loại thần kinh, nhưng theo các tiêu chuẩn phân loại nêu trên có thể phân ra bốn loại thần kinh cơ bản sau: (1) loại mạnh, không cân bằng (choleric); (2) loại mạnh, cân bằng và linh hoạt (sanguinic); (3) loại mạnh, cân bằng và kém linh hoạt (phlegmatic) và (4) loại yếu (melancholic).
 
@@ -17694,7 +17694,7 @@ Trong tự nhiên có rất nhiều loại thần kinh, nhưng theo các tiêu c
 
 Các loại thần kinh là bẩm sinh. Hành vi, lối sống của con người và tập tính của động vật liên quan chặt chẽ với loại thần kinh. Tuy nhiên, tập tính của động vật và hành vi, lối sống của con người không chỉ phụ thuộc vào tính chất bẩm sinh của hệ thần kinh, mà còn phụ thuộc vào sự giáo dục và rèn luyện. Do đó, qua giáo dục, rèn luyện có thể thay đổi loại thần kinh theo hướng tốt hơn, để có thể thích nghi với những điều kiện sống tự nhiên và xã hội.
 
-### 2.1.3. Các loại hoạt động thần kinh riêng biệt ở người
+### Các loại hoạt động thần kinh riêng biệt ở người
 
 Bốn loại thần kinh cơ bản nêu trên là chung cho cả người và động vật. Bốn loại thần kinh nêu trên trùng với bốn dạng đặc tính ở người do Hyppocrat phát hiện từ lâu. Tuy nhiên, do ở người có hai hệ tín hiệu cùng hoạt động và tác động qua lại, cũng như mối tương quan giữa chúng ở từng người có khác nhau, biểu hiện và khả năng hoạt động ở từng người có khác nhau. Dựa vào sự khác nhau này Pavlov đã chia hoạt động thần kinh cấp cao ở người ra ba loại: loại nghệ sĩ, loại tư tưởng và loại trung gian.
 
@@ -17706,7 +17706,7 @@ Bốn loại thần kinh cơ bản nêu trên là chung cho cả người và đ
 
 Các đặc điểm của ba loại hoạt động thần kinh riêng biệt ở người phụ thuộc chủ yếu vào hoạt động của hai hệ thống tín hiệu. Tuy nhiên, lối sống, chế độ giáo dục và rèn luyện cũng có tác dụng nhất định đối với sự hình thành các loại hoạt động thần kinh này.
 
-### 2.1.4. Phân loại thần kinh dựa trên hai hệ thống tín hiệu và hai đặc tính bẩm sinh
+### Phân loại thần kinh dựa trên hai hệ thống tín hiệu và hai đặc tính bẩm sinh
 
 (1) Loại nghệ sĩ: hệ thống tín hiệu thứ nhất chiếm ưu thế, tâm lý loại người này thiên về cụ thể, nặng về tình cảm. Tư duy có tính chất cụ thể giàu hình ảnh (họa sĩ, nhạc sĩ,...).
 

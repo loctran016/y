@@ -264,9 +264,9 @@ BẢNG TRA TỪ ......................................... 217
 > 3. Phân tích được sự điều hòa bài tiết hormone.
 > 4. Trình bày được hoạt động của trục hạ đồi – tuyến yên – tuyến nội tiết đích.
 
-## 1. GIỚI THIỆU CHUNG VỀ HỆ NỘI TIẾT
+## GIỚI THIỆU CHUNG VỀ HỆ NỘI TIẾT
 
-### 1.1. Cấu trúc của hệ nội tiết
+### Cấu trúc của hệ nội tiết
 
 Hoạt động của các cơ quan trong cơ thể được điều hòa bởi hai hệ thống là hệ thần kinh và hệ nội tiết, trong đó hệ thần kinh điều hòa bằng các xung động dẫn truyền trên các dây thần kinh, còn hệ nội tiết thực hiện sự điều hòa thông qua các chất hóa học gọi là hormone. Hệ nội tiết không có cấu trúc liên tục về mặt giải phẫu như các hệ tuần hoàn, hô hấp, tiêu hóa,... Các tuyến nội tiết nằm rải rác ở nhiều nơi trong cơ thể, nhưng lại hoạt động trong mối liên quan chặt chẽ như một thể thống nhất.
 
@@ -285,7 +285,7 @@ Tuyến nội tiết là những tuyến không có ống dẫn, chất tiết c
 - Tinh hoàn
 - Buồng trứng
 
-## 1.2. Các tuyến nội tiết chính trong cơ thể
+## Các tuyến nội tiết chính trong cơ thể
 
 Hầu như bất kỳ cơ quan nào trong cơ thể cũng đều có chức năng nội tiết. Tuy nhiên, trong nội tiết học, người ta chỉ đề cập đến các tuyến nội tiết lớn của cơ thể, bao gồm:
 
@@ -309,23 +309,23 @@ thận: nằm phía trong, là phần thần kinh, tiết ra hormone nhóm catec
 
 - *Tuyến sinh dục*: (1) ở nam giới là tinh hoàn: tiết hormone sinh dục nam là testosterone; (2) ở nữ giới là buồng trứng: tiết hormone sinh dục nữ là estrogen và progesterone.
 
-## 2. HORMONE CỦA HỆ NỘI TIẾT
+## HORMONE CỦA HỆ NỘI TIẾT
 
-### 2.1. Khái niệm về hormone
+### Khái niệm về hormone
 
 Hormone là những chất hóa học do một nhóm tế bào hoặc một tuyến nội tiết chế tiết vào máu, được hệ tuần hoàn đưa đến các tế bào hoặc các mô khác trong cơ thể và gây ra các tác dụng sinh lý đặc hiệu tại các mô đó.
 
 Khi đến mô đích, hormone sẽ kết hợp với các chất tiếp nhận nằm tại bề mặt hoặc bên trong tế bào, gọi là thụ thể hormone. Đây là những protein có trọng lượng phân tử lớn, có tính đặc hiệu cho từng loại hormone theo nguyên tắc ổ khóa – chìa khóa. Sau khi đã tạo thành phức hợp hormone – thụ thể sẽ dẫn đến sự thay đổi các phản ứng sinh hóa tức thì hoặc tác động lên sự biểu hiện gen tại tế bào đích.
 
-### 2.2. Chức năng của hormone
+### Chức năng của hormone
 
 Các chức năng sinh lý của hormone có thể phân chia thành ba nhóm: (1) tăng trưởng, (2) duy trì sự hằng định nội môi và (3) sinh sản.
 
-#### 2.2.1. Chức năng tăng trưởng
+#### Chức năng tăng trưởng
 
 Nhiều hormone trong cơ thể chịu trách nhiệm điều tiết quá trình tăng trưởng. Có những hormone kích thích sự phát triển (như hormone tăng trưởng, growth hormone – GH từ tuyến yên, hormone T3 và T4 từ tuyến giáp); trong khi một số hormone khác (như các steroid sinh dục: testosterone, estrogen) dẫn đến sự cốt hóa hoàn toàn đĩa sụn tại đầu các xương dài, làm ngừng sự phát triển chiều cao sau tuổi dậy thì. Tầm vóc ngắn (lùn) có thể gây nên do sự thiếu hụt hormone GH từ tuyến yên, suy giáp, hội chứng Cushing, dậy thì sớm, suy dinh dưỡng, bệnh mạn tính hoặc các bất thường di truyền có ảnh hưởng đến đĩa sụn tại các đầu xương. Hiểu được những tương tác nội tiết rất quan trọng trong chẩn đoán và điều trị các rối loạn tăng trưởng. Ví dụ, trì hoãn việc tiếp xúc với nồng độ cao của nhóm steroid sinh dục có thể nâng cao hiệu quả của việc điều trị với hormone GH.
 
-#### 2.2.2. Chức năng duy trì sự hằng định nội môi
+#### Chức năng duy trì sự hằng định nội môi
 
 Tất cả các hormone đều ảnh hưởng đến sự cân bằng nội môi, giúp tạo ra môi trường ổn định cho các tế bào trong cơ thể hoạt động:
 
@@ -341,11 +341,11 @@ Tất cả các hormone đều ảnh hưởng đến sự cân bằng nội môi
 
 - Cặp hormone insulin và glucagon của tuyến tụy duy trì glucose huyết ở mức ổn định, đảm bảo cho hoạt động chuyển hóa tạo năng lượng tại các mô diễn ra bình thường.
 
-#### 2.2.3. Chức năng sinh sản
+#### Chức năng sinh sản
 
 Các giai đoạn của tiến trình sinh sản bao gồm: (1) xác định giới tính trong quá trình phát triển thai nhi; (2) sự trưởng thành sinh dục ở tuổi dậy thì; (3) thụ tinh, mang thai, nuôi con và cho con bú; (4) chấm dứt khả năng sinh sản vào thời kỳ mãn kinh. Mỗi giai đoạn này liên quan đến sự tác động phối hợp của nhiều hormone. Ví dụ điển hình là sự thay đổi nội tiết tố xảy ra nhịp nhàng theo chu kỳ kinh nguyệt (28 ngày). Trong pha phát triển nang noãn (14 ngày đầu), nhịp tiết của LH (luteinising hormone) và FSH (Follicle-stimulating hormone) kích thích sự trưởng thành của nang trứng, làm nồng độ estrogen ngày một tăng cao trong máu. Vào ngày 14 trong chu kỳ, khi estrogen đạt ngưỡng cực đại sẽ điều hòa ngược dương tính lên tuyến yên, tạo ra đỉnh tiết LH, dẫn đến hiện tượng rụng trứng từ nang trứng chín. Trong pha hoàng thể (14 ngày sau), buồng trứng bài tiết cả hai hormone estrogen và progesterone từ thể vàng (phần còn lại của nang trứng sau khi trứng rụng). Nếu không có hiện tượng thụ tinh thì tầng chức năng của nội mạc tử cung bong tróc ra ngoài và khởi đầu lại chu kỳ mới, hoàng thể tiêu biến đi thành một vết sẹo gọi là bạch thể. Nếu có thụ tinh thì hoàng thể tiếp tục tồn tại và trở thành một cơ quan nội tiết của bào thai.
 
-### 2.3. Phân loại hormone
+### Phân loại hormone
 
 Về mặt hóa học, hormone được phân chia thành hai nhóm:
 
@@ -363,13 +363,13 @@ Về mặt hóa học, hormone được phân chia thành hai nhóm:
 
 Sự phân loại hormone về mặt hóa học rất có giá trị trong vấn đề tìm hiểu cách thức sinh tổng hợp và bài tiết của hormone tại các tuyến nội tiết; cũng như tác động của hormone tại mô đích.
 
-## 3. SINH TỔNG HỢP VÀ SỰ TIẾT HORMONE TẠI CÁC TUYẾN NỘI TIẾT
+## SINH TỔNG HỢP VÀ SỰ TIẾT HORMONE TẠI CÁC TUYẾN NỘI TIẾT
 
-### 3.1. Sinh tổng hợp và sự tiết các hormone tan trong nước
+### Sinh tổng hợp và sự tiết các hormone tan trong nước
 
 Quá trình tổng hợp hormone bắt đầu từ các gen trên DNA nằm trong nhân của tế bào tuyến nội tiết, phiên mã tạo ra các mRNA tương ứng, rồi đến các ribosom trên mạng lưới nội chất có hạt dịch mã thành các chuỗi peptid có phân tử lớn hơn dạng hormone trưởng thành và chưa có chức năng, được gọi là preprohormone. Sau đó, chuỗi peptid lớn này được cắt ngắn đi, tạo thành phân tử nhỏ hơn và có chức năng hạn chế, được gọi là prohormone. Chất này tiếp tục được vận chuyển từ mạng lưới nội chất tới bộ máy Golgi và được cắt ngắn bớt thành dạng hormone chính thức có chức năng thật sự. Cuối cùng, bộ máy Golgi đóng gói các phân tử hormone vào các túi chứa hormone, dự trữ lại trong tế bào, cho đến khi có các kích thích đặc hiệu (từ thần kinh hay thể dịch), các hormone sẽ được tiết vào máu. Phần lớn các hormone tan trong nước được vận chuyển trong máu đến tế bào đích ở trạng thái tự do.
 
-### 3.2. Sinh tổng hợp và sự tiết các hormone tan trong lipid
+### Sinh tổng hợp và sự tiết các hormone tan trong lipid
 
 Các hormone tan trong lipid thường không được dự trữ sẵn trong tế bào nội tiết ở trạng thái trưởng thành như đối với các hormone protein. Ngay khi có các kích thích đặc hiệu đến, các tế bào này mới tạo ra hormone chính thức để tiết vào máu. Điều này rất có ý nghĩa về mặt sinh học, giúp các tế bào của tuyến nội tiết tránh được tác động quá mức từ chính hormone mà chúng tiết ra.
 
@@ -379,21 +379,21 @@ Các hormone tan trong lipid thường không được dự trữ sẵn trong t�
 
 Các hormone tan trong lipid được vận chuyển đến tế bào đích ở trạng thái gắn kết với các protein trong huyết tương như: albumin, prealbumin, alpha globulin, beta globulin,... chỉ có một lượng nhỏ hormone tồn tại ở trạng thái tự do. Nồng độ của các hormone trong máu tuần hoàn thường rất thấp, dao động từ vài picogram cho tới vài microgram trong 1 mL máu. Do vậy, muốn định lượng hormone trong huyết tương cần sử dụng những kỹ thuật sinh hóa khuếch đại đặc biệt như: ELISA (enzyme-linked immunosorbent assay), RIA (radioimmunoassay),... Hầu như tất cả các hormone tan trong lipid đều phải được chuyển hóa tại gan, tạo thành dạng tan trong nước trước khi đào thải ra ngoài qua nước tiểu hoặc qua đường mật.
 
-## 4. CƠ CHẾ TÁC ĐỘNG CỦA HORMONE TẠI CÁC MÔ ĐÍCH
+## CƠ CHẾ TÁC ĐỘNG CỦA HORMONE TẠI CÁC MÔ ĐÍCH
 
 Thụ thể hormone đóng vai trò chính trong tác động của hormone tại mô đích. Tùy theo hormone tan trong nước hay tan trong lipid mà thụ thể dành cho hormone sẽ nằm tương ứng ở hai vị trí khác nhau trong tế bào: thụ thể màng và thụ thể nhân. Vị trí của thụ thể dành cho hormone sẽ quyết định cách thức mà hormone đó tác động lên tế bào đích.
 
-### 4.1. Cơ chế tác động của các hormone tan trong nước
+### Cơ chế tác động của các hormone tan trong nước
 
 Các hormone tan trong nước không thể đi xuyên qua lớp phospholipid kép trên màng tế bào đích. Do vậy, thụ thể đón nhận nhóm hormone này là những phân tử protein nằm trên màng tế bào, gọi là thụ thể màng. Hormone sau khi gắn vào thụ thể màng sẽ gây ảnh hưởng tức thì lên nhiều hoạt động chức năng của tế bào đích bằng cách tác động lên các protein có sẵn (như thay đổi tính phân cực và tính thấm của màng tế bào thông qua các kênh ion, thay đổi hoạt động phân bào thông qua trung thể, thay đổi hoạt động sợi myosin, thay đổi mức độ chuyển hóa tại ty thể, thay đổi mức độ bài tiết tại lysosome,...).
 
 Có ba loại thụ thể màng thường gặp dành cho nhóm hormone tan trong nước là: (1) thụ thể liên kết kênh ion, (2) thụ thể liên kết protein G, (3) thụ thể liên kết enzyme.
 
-### 4.1.1. Thụ thể liên kết kênh ion (ion-channel linked receptor)
+### Thụ thể liên kết kênh ion (ion-channel linked receptor)
 
 Thụ thể này cũng đồng thời là một kênh ion. Khi tín hiệu hormone đến sẽ gây đóng hoặc mở kênh ion, làm thay đổi điện thế màng tại tế bào đích. Thụ thể liên kết kênh ion thường gặp trong hoạt động của các chất dẫn truyền thần kinh (neurotransmitters).
 
-### 4.1.2. Thụ thể liên kết protein G (G-protein coupled receptor)
+### Thụ thể liên kết protein G (G-protein coupled receptor)
 
 Thụ thể liên kết protein G gặp trong hoạt động của hầu hết các hormone tan trong nước (hormone protein), điển hình là các hormone của vùng hạ đồi và tuyến yên như GHRH, GHIH, ACTH, FSH, LH, TSH, ADH,... Thụ thể này gắn với protein G ở mặt trong màng tế bào. Protein G được cấu tạo từ 3 tiểu đơn vị: alpha ($\alpha$), beta ($\beta$) và gamma ($\gamma$); trong đó tiểu đơn vị $\alpha$ đóng vai trò là thành phần enzyme xúc tác, còn 2 tiểu đơn vị $\beta\gamma$ đóng vai trò là thành phần điều hòa (ức chế thành phần $\alpha$). Khi tín hiệu hormone đến, tiểu đơn vị $\alpha$ tách ra khỏi 2 tiểu đơn vị $\beta\gamma$, trở thành dạng hoạt hóa, tiếp tục kích thích lên các protein khác, tạo nên lộ trình tín hiệu nội bào (signaling pathway).
 
@@ -418,7 +418,7 @@ Trong lộ trình tín hiệu nội bào của thụ thể liên kết protein G
 
 - Phân tử DAG (diacylglycerol) hoạt hóa enzyme PKC (protein kinase C), đóng vai trò quan trọng trong việc thúc đẩy quá trình phân chia và tăng sinh của tế bào.
 
-### 4.1.3. Thụ thể liên kết enzyme (enzyme-linked receptor)
+### Thụ thể liên kết enzyme (enzyme-linked receptor)
 
 Thường gặp nhất trong nhóm này là thụ thể tyrosine kinase. Thụ thể tyrosine kinase có chứa một chuỗi acid amin tyrosine ở mặt trong màng tế bào. Khi tín hiệu hormone đến sẽ gây phản ứng phosphoryl hóa các phân tử tyrosine, đưa thông tin từ thụ thể vào nội bào, làm thay đổi hoạt động sinh lý của tế bào đích. Các thụ thể tyrosine kinase thường gặp trong hoạt động của các yếu tố tăng trưởng (như hormone GH, hormone insulin, yếu tố tăng trưởng nội mô mạch máu VEGF, yếu tố tăng trưởng biểu mô EGF,...).
 
@@ -434,11 +434,11 @@ Thường gặp nhất trong nhóm này là thụ thể tyrosine kinase. Thụ t
 
 **Hình 1.3.** Thụ thể dành cho các hormone của hệ nội tiết, gồm hai nhóm lớn: thụ thể màng (gồm thụ thể liên kết kênh ion, thụ thể liên kết protein G, thụ thể tyrosine kinase) và thụ thể nhân
 
-## 4.2. Cơ chế tác động của các hormone tan trong lipid
+## Cơ chế tác động của các hormone tan trong lipid
 
 Một hormone tan trong lipid có thể tác động lên tế bào đích thông qua ba cách: (1) mô hình cổ điển thông qua thụ thể nhân; (2) mô hình nhập bào (endocytosis) thông qua thụ thể màng không đặc hiệu; (3) mô hình tác động thông qua thụ thể màng đặc hiệu.
 
-### 4.2.1. Thụ thể nhân (nuclear receptor)
+### Thụ thể nhân (nuclear receptor)
 
 Năm 1960, Clever và Karlson lần đầu tiên cho thấy hormone steroid hoạt động ở mức độ gen trên côn trùng, thể hiện qua sự cảm ứng tổng hợp protein. Thụ thể nội bào của hormone steroid bắt đầu được xác định sau đó và các gen mã hóa cho các thụ thể này đã được tìm thấy trong những năm 1980 – 1990. Những phát hiện trên đặt nền móng cho sự khám phá ra mô hình hoạt động cổ điển của nhóm hormone tan trong lipid steroid.
 
@@ -467,7 +467,7 @@ Trong mô hình này, các hormone tan trong lipid, sau khi tách khỏi protein
 
 Sự khuếch tán thụ động qua màng tế bào không thể giải thích đầy đủ hoạt động học của nhóm hormone tan trong lipid. Nhiều nghiên cứu cho thấy một số mô trong cơ thể biểu hiện những vị trí gắn kết cho các protein vận chuyển hormone steroid. Những phát hiện này đã gợi ý đến sự tồn tại của các thụ thể liên kết với sự nhập bào (endocytic receptor). Trong trường hợp này, các hormone tan trong lipid không tách khỏi protein vận chuyển trong huyết tương, mà phức hợp hormone – protein vận chuyển được nhập bào thông qua sự gắn kết với các thụ thể tại bề mặt màng. Sau đó, phức hợp hormone – protein vận chuyển được phân tách trong lysosome, hormone tự do khuếch tán vào tế bào chất, tác động lên sự biểu hiện gen hoặc quá trình chuyển hóa trong tế bào.
 
-### 4.2.3. Thụ thể đặc hiệu trên bề mặt tế bào (cell – surface receptor)
+### Thụ thể đặc hiệu trên bề mặt tế bào (cell – surface receptor)
 
 Bên cạnh hai cách thức tác động như trên, hormone steroid đôi khi còn tạo ra những phản ứng cực nhanh (trong vòng vài giây đến vài phút) tại tế bào đích. Điều đó chắc chắn không thể quy cho tác dụng trên sự biểu hiện gen thông qua quá trình tổng hợp protein, vì tác dụng này diễn ra chậm và kéo dài. Vào cuối những năm 1960, Szego và cộng sự đã cho thấy sự tăng lượng AMP vòng trong tử cung chuột bởi estrogen. Vài năm sau đó, Pietras xác định các vị trí gắn đặc hiệu dành cho estrogen trên bề mặt màng của các tế bào nội mạc tử cung cô lập. Từ đó, hàng loạt tác động không liên quan đến gen của nhóm hormone tan trong lipid đã được tìm ra như: làm đóng mở kênh ion, tạo chất truyền tin thứ hai, phosphoryl hóa các yếu tố phiên mã,...
 
@@ -488,15 +488,15 @@ Như vậy, trong trường hợp này, các hormone tan trong lipid tách khỏ
 
 Tóm lại, hormone tan trong lipid tác động lên tế bào đích bằng cả hai cách: trên gen (genomic effect) và ngoài gen (non-genomic effect). Câu hỏi đặt ra là tại sao hormone steroid lại cần phải tương tác cả với các thụ thể màng ở bề mặt tế bào lẫn các thụ thể nhân? Szego cho rằng quá trình tổng hợp các đại phân tử protein (tức là tác động trên gen của hormone) phải được hỗ trợ trước bởi những thay đổi nhanh chóng trong môi trường nội bào để tạo ra hiệu quả “mồi” (tức là tác động ngoài gen của hormone). Những hiệu quả “mồi” có thể bao gồm: sự thay đổi dòng ion, acid amin và glucose xuất nhập bào hoặc sự phosphoryl hóa các enzyme quan trọng. Ngoài ra, trong mô hình nhập bào (endocytosis), các hormone tan trong lipid sẽ được khuếch tán tập trung vào các tế bào một cách đặc hiệu hơn so với mô hình cổ điển (chỉ là sự khuếch tán thụ động không đặc hiệu qua màng của bất kỳ tế bào nào), do đó, làm tăng hoạt động của hormone ở các mô đích xác định.
 
-## 5. SỰ ĐIỀU HÒA BÀI TIẾT HORMONE TẠI CÁC TUYẾN NỘI TIẾT
+## SỰ ĐIỀU HÒA BÀI TIẾT HORMONE TẠI CÁC TUYẾN NỘI TIẾT
 
 Hoạt động của hầu hết các tuyến nội tiết trong cơ thể đều chịu sự tác động từ hệ trục hạ đồi tuyến yên hoặc từ chính các thành phần trong nội môi mà chúng điều chỉnh (như glucose huyết tương có vai trò điều hòa sự bài tiết insulin, Na+ có vai trò điều hòa sự bài tiết aldosterone,...).
 
-### 5.1. Trục hạ đồi – tuyến yên – tuyến nội tiết đích
+### Trục hạ đồi – tuyến yên – tuyến nội tiết đích
 
 Hệ nội tiết hoạt động theo ba cấp độ, tạo thành một trục dọc từ cao xuống thấp, gồm có: (1) vùng hạ đồi, (2) tuyến yên trước và (3) các tuyến nội tiết đích. Vùng hạ đồi giải phóng các hormone có vai trò kích thích tuyến yên trước. Những hormone tiết ra từ tuyến yên trước lại theo vòng tuần hoàn đến điều khiển các tuyến nội tiết đích như: tuyến giáp, tuyến vỏ thượng thận, tuyến sinh dục,... Như vậy, vùng hạ đồi và tuyến yên là trung tâm chỉ huy của hầu hết các hoạt động nội tiết trong cơ thể. Tuy nhiên, hai vùng này cũng chịu sự chi phối từ vòng điều hòa ngược tạo bởi hormone của các tuyến nội tiết cấp dưới. Vòng điều hòa này giữ cho nồng độ của các hormone trong máu được duy trì ở mức bình thường, không quá thừa, cũng không quá thiếu, tạo môi trường ổn định cho các tế bào của toàn cơ thể hoạt động.
 
-### 5.2. Tuyến yên
+### Tuyến yên
 
 Tuyến yên là một cấu trúc nhỏ, có đường kính khoảng 1 cm, trọng lượng từ 0,5 – 1 g. Tuyến nằm trong hố yên tại nền sọ, liên hệ trực tiếp với vùng hạ đồi thông qua cuống yên.
 
@@ -515,7 +515,7 @@ Về phương diện sinh lý, tuyến yên được chia thành hai phần riê
 
 Tuyến yên trước chứa khoảng 5 loại tế bào khác nhau, chế tiết ra 6 loại hormone chính, giúp kiểm soát hoạt động của hầu hết các tuyến nội tiết cấp dưới trong cơ thể: *(1) GH (growth hormone)*: có vai trò giúp cơ thể phát triển và tăng trưởng, nhất là trong độ tuổi trước dậy thì; *(2) TSH (thyroid stimulating hormone)*: có vai trò kích thích tuyến giáp tiết hormone T3, T4; *(3) ACTH (adrenocorticotropic hormone)*: có vai trò kích thích tuyến vỏ thượng thận tiết hormone cortisol; *(4) FSH (follicle stimulating hormone)*: có vai trò chọn lọc và kích thích nang trứng phát triển trong chu kỳ kinh nguyệt ở nữ giới, kích thích quá trình sinh tinh ở nam giới; *(5) LH (luteinizing hormone)*: có vai trò kích thích rụng trứng và tạo hoàng thể trong chu kỳ kinh nguyệt ở nữ giới, kích thích tinh hoàn tiết hormone testosterone ở nam giới; *(6) Prolactin*: có vai trò kích thích tuyến vú tiết sữa.
 
-### 5.3. Vùng hạ đồi (hypothalamus)
+### Vùng hạ đồi (hypothalamus)
 
 Một số neuron đặc biệt của vùng hạ đồi có vai trò tổng hợp và bài tiết các hormone kiểm soát tuyến yên trước. Sau khi được phóng thích, các hormone này đi vào hệ mạch cửa tại vùng hạ đồi – tuyến yên, nhanh chóng tới tác động lên các tế bào nội tiết của yên trước. Do đó, lượng hormone của vùng hạ đồi hầu như không có mặt trong máu ngoại vi và không thể định lượng được nồng độ của chúng khi lấy máu tĩnh mạch.
 
@@ -531,7 +531,7 @@ Một số neuron đặc biệt của vùng hạ đồi có vai trò tổng hợ
 
 Các hormone quan trọng của vùng hạ đồi kiểm soát lên hoạt động tuyến yên trước bao gồm: *(1) Cặp hormone GHRH (Growth hormone-releasing hormone) và GHIH (Growth hormone-inhibitory hormone, somatostatin)*: GHRH có vai trò kích thích, trong khi GHIH ức chế tuyến yên trước giải phóng GH; *(2) TRH (Thyrotropin-releasing hormone)*: kích thích tuyến yên trước giải phóng TSH; *(3) CRH (Corticotropin-releasing hormone)*: kích thích tuyến yên trước giải phóng ACTH; *(4) PIH (Prolactin-inhibitory hormone, dopamine)*: ức chế tuyến yên trước giải phóng prolactin; *(5) GnRH (Gonadotropin-releasing hormone)*: kích thích tuyến yên trước giải phóng 2 hormone hướng sinh dục là FSH và LH. GnRH được vùng hạ đồi bài tiết ngắt quãng thành nhịp, kéo theo sự bài tiết thành nhịp của hormone LH; trong khi sự tiết FSH chỉ thay đổi một cách chậm chạp dưới tác động của GnRH. Chính vì sự liên quan chặt chẽ như vậy giữa GnRH và LH, nên GnRH còn được gọi bằng một tên khác là LHRH (luteinising hormone-releasing hormone).
 
-### 5.4. Cơ chế điều hòa ngược âm tính
+### Cơ chế điều hòa ngược âm tính
 
 Khi nồng độ hormone của tuyến nội tiết cấp dưới tăng, thì chính hormone đó sẽ quay lại ức chế lên vùng hạ đồi và tuyến yên trước, làm giảm bài tiết các hormone bên trên. Ngược lại, khi nồng độ hormone của tuyến nội tiết cấp dưới giảm, vùng hạ đồi và tuyến yên trước không bị ức chế, sẽ tăng bài tiết các hormone tương ứng. Cơ chế này được gọi là sự điều hòa ngược âm tính, nhằm duy trì nồng độ các hormone luôn trong giới hạn bình thường.
 
@@ -614,15 +614,15 @@ D. Triglyceride
 
 Tuyến yên (*pituitary gland, hypophysis*) là tuyến nội tiết nhô ra từ phần dưới của vùng hạ đồi, nằm trong hố yên của xương bướm. Tuyến yên gồm hai thùy khác biệt nhau về hình thái, cũng như chức năng là tuyến yên trước (*anterior pituitary*) và tuyến yên sau (*posterior pituitary*), nhưng đều kết nối với vùng hạ đồi (*hypothalamus*) qua cuống yên. Vùng hạ đồi tiết ra các yếu tố kiểm soát và kích thích tuyến yên giải phóng các hormone. Tuyến yên tiết ra các hormone peptide có vai trò quan trọng trong chức năng của toàn cơ thể, như điều hòa thể tích và các thành phần nội môi, tăng trưởng, sinh sản, đáp ứng với viêm và chấn thương,... Tác động sinh lý của các hormone tuyến yên được thực hiện trực tiếp bằng cách hoạt hóa các tế bào đích hoặc gián tiếp bằng cách kích thích các tuyến nội tiết khác tiết ra hormone tương ứng. Những kích thích gây thay đổi sự tiết hormone của tuyến yên có thể đến từ bên trong hay bên ngoài cơ thể. Não bộ tạo ra các tín hiệu thần kinh nhằm điều chỉnh tốc độ tiết hormone của tuyến yên. Vùng hạ đồi đóng vai trò trung tâm trong con đường liên hệ chức năng giữa não bộ và tuyến yên, được gọi là “trục hạ đồi – tuyến yên”.
 
-## 1. GIỚI THIỆU TRỤC HẠ ĐỒI – TUYẾN YÊN (HYPOTHALAMIC – PITUITARY AXIS)
+## GIỚI THIỆU TRỤC HẠ ĐỒI – TUYẾN YÊN (HYPOTHALAMIC – PITUITARY AXIS)
 
 Tuyến yên gồm tuyến yên trước hay còn gọi là *tuyến yên tuyến* (*adenohypophysis*) và tuyến yên sau hay còn gọi là *tuyến yên thần kinh* (*neurohypophysis*). Tuyến yên tuyến và tuyến yên thần kinh có nguồn gốc phôi học hoàn toàn khác nhau. Tuyến yên tuyến được hình thành từ túi Rathke thuộc ngoại phôi bì. Tuyến yên sau là một phần của vùng hạ đồi, hợp nhất với túi Rathke trong quá trình phát triển phôi thai. Như vậy, thùy sau của tuyến yên được cấu tạo bởi mô thần kinh và là một thành phần chức năng thuộc vùng hạ đồi.
 
-### 1.1. Các hormone của tuyến yên sau được tổng hợp từ neuron vùng hạ đồi
+### Các hormone của tuyến yên sau được tổng hợp từ neuron vùng hạ đồi
 
 Phần bên trong cuống yên gồm các sợi thần kinh không myelin, tận cùng tại giường mao mạch thùy sau. Đó là những sợi trục của các neuron thuộc hai nhân trong vùng hạ đồi: nhân trên thị (*supraoptic nuclei*) và nhân cạnh não thất (*paraventricular nuclei*). Các neuron này tổng hợp các protein tiền thân có kích thước lớn, gọi là *prohormone*. Sau đó, các prohormone được đưa vào các túi chứa để biến đổi thành hai hormone chính thức là *AVP (arginine vasopressin)* và *oxytocin*. Các túi chứa vận chuyển theo dòng bào tương sợi trục, tích lũy lại ở đầu tận thần kinh trong thùy sau tuyến yên.
 
-### 1.2. Các hormone của tuyến yên trước được tổng hợp và tiết đáp ứng với hormone vùng hạ đồi (hypothalamic – releasing hormone) qua hệ mạch cửa
+### Các hormone của tuyến yên trước được tổng hợp và tiết đáp ứng với hormone vùng hạ đồi (hypothalamic – releasing hormone) qua hệ mạch cửa
 
 Thùy trước bao gồm nhiều dòng tế bào tuyến khác biệt về mô học, có khả năng tự tổng hợp và tiết hormone vào các xoang máu, từ đó vào hệ thống tĩnh mạch cơ thể. Hiện nay, người ta đã xác định được 5 loại tế bào sản sinh ra 6 loại hormone tương ứng của tuyến yên trước, bao gồm: tế bào “corticotroph” tiết *ACTH (adrenocorticotropic hormone)* – còn có tên khác là *corticotropin*; tế bào “thyrotroph” tiết *TSH (thyroid stimulating hormone)*, tế bào “somatotroph” tiết *GH (growth hormone)*; tế bào “lactotroph” tiết *PRL (prolactin)*; tế bào “gonadotroph” tiết *FSH (follicle – stimulating hormone)* và *LH (luteinizing hormone)*. Các tế bào này không có thần kinh phân bố, do vậy, không chịu sự kiểm soát trực tiếp từ hệ thần kinh. Thay vào đó, các neuron vùng hạ đồi sẽ điều hòa hoạt động bài tiết tại tuyến yên trước bằng hình thức liên lạc thể dịch thông qua nhóm hormone điều hòa “*hypophysiotropic*”.
 
@@ -662,20 +662,20 @@ Các hormone do vùng hạ đồi tiết ra được chia thành hai nhóm: horm
 
 Sự bài tiết các hormone ở vùng hạ đồi được điều hòa bởi các tín hiệu thần kinh trung ương. Ví dụ, kích thích cảm giác, căng thẳng tinh thần, cảm xúc, thay đổi nhịp sinh học hoặc chu kỳ thức ngủ, thay đổi nồng độ các hormone và các chất chuyển hóa trong huyết tương đều tác động lên sự bài tiết của vùng hạ đồi. Tùy thuộc vào tín hiệu từ hệ thần kinh trung ương, sự bài tiết hormone tương ứng ở vùng hạ đồi có thể gây kích thích hay ức chế lên tuyến yên trước.
 
-## 2. CÁC HORMONE CỦA TUYẾN YÊN SAU
+## CÁC HORMONE CỦA TUYẾN YÊN SAU
 
 Các neuron trong nhân trên thị và nhân cạnh não thất tổng hợp hai hormone: AVP (arginine vasopressin, trước đây còn gọi là ADH – antidiuretic hormone) và oxytocin. Mỗi neuron riêng biệt chỉ tổng hợp được một trong hai loại hormone trên. Sợi trục của các neuron này tận cùng tại mạng lưới mao mạch thùy sau, phóng thích AVP và oxytocin vào tuần hoàn hệ thống. Cả AVP và oxytocin đều là những peptide nhỏ, gồm 9 acid amin. Chúng chỉ khác nhau hai acid amin về cấu tạo, nhưng chức năng lại hoàn toàn khác nhau. Tuy nhiên, hormone AVP cũng có hoạt tính nhẹ của oxytocin và ngược lại. Ở người chỉ có AVP, còn các động vật hữu nhũ khác có đến hai loại vasopressin: một loại chứa arginine và một loại chứa lysine trong phân tử.
 
 - ADH: Cys – Tyr – Phe – Gln – Asn – Cys – Pro – Arg – Gly
 - Oxytocin: Cys – Tyr – Ile – Gln – Asn – Cys – Pro – Leu – Gly
 
-### 2.1. AVP (Arginine vasopressin) làm tăng tái hấp thu nước tại thận
+### AVP (Arginine vasopressin) làm tăng tái hấp thu nước tại thận
 
 Hormone AVP được tổng hợp chủ yếu từ nhân trên thị, có vai trò làm tăng tái hấp thu nước tại ống lượn xa và ống góp của các nephron trong thận, từ đó làm cô đặc nước tiểu. Khi đến các tế bào biểu mô của ống lượn xa và ống góp, hormone AVP sẽ kết hợp với thụ thể màng (thuộc nhóm thụ thể liên kết protein G), kích thích tạo cAMP, nhằm đưa các túi chứa kênh nước (kênh aquaporin) hòa màng để tái hấp thu nước về lại cơ thể.
 
 Tăng áp lực thẩm thấu và giảm thể tích máu là hai tín hiệu sinh lý kích thích bài tiết AVP. Khi áp lực thẩm thấu máu tăng cao (nghĩa là máu bị cô đặc hay lượng nước có trong máu bị giảm đi), AVP sẽ được giải phóng. Ngược lại, khi áp lực thẩm thấu máu thấp (nghĩa là có tình trạng thừa nước và huyết tương bị hòa loãng), tốc độ bài tiết AVP giảm đi, dẫn đến tăng bài xuất nước qua thận. Các chất trung gian hóa học gây phóng thích AVP bao gồm: catecholamine, angiotensin II và ANP (atrial natriuretic peptide).
 
-### 2.2. Oxytocin kích thích co cơ trơn tử cung và tuyến vú
+### Oxytocin kích thích co cơ trơn tử cung và tuyến vú
 
 Hormone oxytocin được tổng hợp chủ yếu từ nhân cạnh não thất, có vai trò gây co cơ trơn tử cung và tuyến vú. Có hai tín hiệu sinh lý kích thích bài tiết oxytocin từ vùng hạ đồi: kích thích từ đường sinh dục nữ và kích thích từ tuyến vú.
 
@@ -683,11 +683,11 @@ Hormone oxytocin được tổng hợp chủ yếu từ nhân cạnh não thất
 
 *Thứ hai*, cho con bú gây kích thích dây cảm giác ở đầu vú, tạo xung thần kinh hướng tâm về trung ương, hoạt hóa các neuron tiết oxytocin trong vùng hạ đồi. Các neuron này hoạt động đồng bộ, làm phóng thích một lượng lớn (*bolus*) hormone vào máu. Oxytocin sau đó sẽ kích thích cơ trơn biểu mô quanh các nang sữa trong tuyến vú co lại, gây hiện tượng phóng sữa. Do đó, trong ngày đầu tiên sau sinh, người mẹ nên cho con bú càng sớm càng tốt và tránh cho dùng sữa ngoài khi không cần thiết để kích thích sự phóng sữa xảy ra.
 
-## 3. CÁC HORMONE CỦA TUYẾN YÊN TRƯỚC
+## CÁC HORMONE CỦA TUYẾN YÊN TRƯỚC
 
 Tuyến yên trước tiết ra 6 loại hormone có kích thước nhỏ, từ 4,5 – 29 kDa. Trong đó có 4 loại hormone tác động lên hình thái và hoạt động của các tuyến nội tiết khác. Chúng có tên là “*tropic*”, theo tiếng Hy Lạp nghĩa là “*hướng đến*” hoặc có tên khác là “*trophic*” có nghĩa là “*dinh dưỡng*”. ACTH duy trì kích thước và kích thích tế bào vỏ thượng thận tổng hợp, chế tiết hormone glucocorticoid (cortisol, corticosterone). Tương tự, TSH duy trì kích thước và kích thích tế bào nang giáp tổng hợp, chế tiết hormone T4 (thyroxine), T3 (triiodothyronine). Hai FSH và LH gọi chung là “*gonadotropin*” đều tác động lên buồng trứng hoặc tinh hoàn. FSH kích thích phát triển nang noãn ở nữ và điều hòa quá trình sinh tinh ở nam. LH gây rụng trứng, thành lập thể vàng từ phần còn lại của nang trứng và kích thích buồng trứng sản sinh hormone sinh dục nữ là estrogen, progesterone. Ở nam, LH kích thích tế bào Leydig trong tinh hoàn tổng hợp và chế tiết hormone sinh dục nam là testosterone. Hai hormone còn lại của tuyến yên trước là GH và PRL, thường không được xem là hormone “*tropic*” do cơ quan đích của chúng không phải là các tuyến nội tiết. Tuy vậy, hai hormone này cũng có những tác động dạng “*tropic*”. Chức năng chủ yếu của GH là kích thích sự phát triển cơ thể, còn hormone PRL cần thiết cho tuyến vú tổng hợp sữa trong thời kỳ cho con bú.
 
-### 3.1. ACTH điều hòa chức năng vỏ thượng thận
+### ACTH điều hòa chức năng vỏ thượng thận
 
 ACTH được tổng hợp trong các tế bào “corticotroph” của tuyến yên dưới dạng một prohormone lớn hơn, khoảng 30 kDa, có tên là POMC (proopiomelanocortin). Men chuyển PC1 (prohormone convertase 1) có vai trò cắt POMC, tạo thành ACTH, một protein có đầu tận amino (N-terminal protein) và β-lipotropin. Sản phẩm β-lipotropin tác động trên quá trình chuyển hóa lipid, nhưng chức năng sinh lý của nó ở người còn chưa sáng tỏ. Trên thực tế, POMC là tiền chất của nhiều peptid khác nhau, như β-endorphin, nhưng tuyến yên người chỉ tạo thành ACTH và β-lipotropin. Quá trình cắt POMC diễn ra sau khi chúng được đưa vào trong các hạt tiết. Do vậy, khi tế bào “corticotroph” nhận được tín hiệu kích thích, cả ACTH và β-lipotropin đều được phóng thích vào máu với tỉ lệ 1:1.
 
@@ -714,11 +714,11 @@ ACTH được tổng hợp trong các tế bào “corticotroph” của tuyến
 
 Tuyến thượng thận nằm ngay phía bên trên của thận, nhưng hoàn toàn không tham gia vào hoạt động chức năng thận. Mỗi tuyến thượng thận gồm hai phần có chức năng khác nhau là tủy thượng thận và vỏ thượng thận. Vỏ thượng thận gồm ba lớp theo thứ tự từ ngoài vào trong: lớp cầu (zona reticularis), lớp bó (zona fasciculata), lớp lưới (zona glomerulosa). Các tế bào thuộc lớp bó và lớp lưới của vỏ thượng thận sản sinh các hormone glucocorticoid là cortisol và corticosterone, ngoài ra còn tổng hợp hormone tính androgen, (chủ yếu là loại dehydroepiandrosterone). Yếu tố điều hòa chủ yếu đối với sự tổng hợp và bài tiết glucocorticoid chính là ACTH. Đây là hormone kích thước nhỏ nhất từ tuyến yên trước, với chuỗi peptide đơn gồm 39 acid amin (4,5 kDa). ACTH có tác dụng kích thích lớp bó và lớp lưới của vỏ thượng thận, làm tăng hoạt động bài tiết của tế bào bằng cách thúc đẩy sự biểu hiện các gen quy định các enzyme liên quan đến quá trình tổng hợp hormone steroid từ cholesterol. ACTH cũng giúp duy trì kích thước và sự tăng sinh của các tế bào trong lớp bó và lớp lưới. Ngược lại với tác động trên glucocorticoid, ACTH lại không phải là yếu tố điều hòa quan trọng trong sự tổng hợp và bài tiết mineralocorticoid tại lớp cầu.
 
-## 3.2. Hormone TSH điều hòa chức năng tuyến giáp
+## Hormone TSH điều hòa chức năng tuyến giáp
 
 TSH là một glycoprotein, có trọng lượng phân tử là 28.000 dalton. Tác dụng quan trọng nhất và nhanh nhất của TSH là kích thích tế bào giáp tiết hormone (T3, T4) bằng cách thúc đẩy sự phân giải một protein dự trữ trong tuyến giáp có tên là thyroglobulin, tách hormone giáp ra thành dạng tự do và phóng thích vào máu. Tác dụng này diễn ra trong vòng khoảng 30 phút. Ngoài ra, TSH còn kích thích tế bào giáp tăng kích thước, tăng sinh và tăng tổng hợp chất keo thyroglobulin. Tuy nhiên, các tác dụng trên cần nhiều giờ, nhiều ngày, thậm chí hàng tuần mới được phát huy đầy đủ.
 
-## 3.3. Hormone FSH, LH điều hòa chức năng sinh sản và phát triển giới tính
+## Hormone FSH, LH điều hòa chức năng sinh sản và phát triển giới tính
 
 Cả hai hormone FSH và LH đều có bản chất hóa học là glycoprotein. Chúng tác dụng trên các tuyến sinh dục (buồng trứng và tinh hoàn) thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo ra chất truyền tin thứ hai là cAMP. Sau đó, cAMP hoạt hóa enzyme protein kinase A, gây phosphoryl hóa các enzyme khác trong tế bào, kết quả là kích thích quá trình sản sinh giao tử và làm tăng bài tiết các hormone sinh dục.
 
@@ -728,13 +728,13 @@ Trên buồng trứng, trong các chu kỳ kinh nguyệt hằng tháng, hormone 
 
 Trên tinh hoàn, hormone FSH có vai trò thúc đẩy các tế bào Sertoli trên thành ống sinh tinh tăng cường sản sinh các protein gắn androgen ABPs (androgen-binding proteins). Điều này rất quan trọng trong sự khởi đầu quá trình sinh tinh, kích thích các tế bào mầm đi vào giảm phân và biệt hóa tạo thành tinh trùng. Trong khi đó, LH có vai trò kích thích các tế bào Leydig trong mô kẽ tinh hoàn bài tiết testosteron (tế bào Leydig có hoạt động tương đồng với tế bào theca ở nang trứng), vì vậy, LH còn có tên là hormone kích thích tế bào kẽ ICSH (interstitial cell-stimulating hormone).
 
-### 3.4. Prolactin điều hòa sự bài tiết sữa từ tuyến vú
+### Prolactin điều hòa sự bài tiết sữa từ tuyến vú
 
 Hormone prolactin có tác dụng kích thích tuyến vú tổng hợp và bài tiết sữa; thông qua tác động lên nhóm thụ thể liên kết enzyme tyrosine kinase, dẫn đến sự kích hoạt JAK2 (janus kinase 2), khởi đầu cho con đường JAK-STAT hoặc kích hoạt enzyme MAPK (mitogen-activated protein kinase) và Src kinase. Tuy nhiên, prolactin chỉ có chức năng thật sự khi mô tuyến vú đã phát triển đầy đủ dưới tác dụng chuẩn bị của các hormone nhau thai (chủ yếu là estrogen và progesterone). Do đó, trong một chu kỳ kinh nguyệt bình thường, prolactin hầu như không có tác dụng kích thích tiết sữa. Ngoài ra, sự bài tiết sữa còn cần có sự hỗ trợ phối hợp của một số hormone khác như: GH, insulin, cortisol và thyroxine. Những hormone này cần thiết để cung cấp các acid amin, acid béo, glucose và calci cho sự tạo sữa.
 
 Trong suốt thời gian cho con bú, prolactin tạo nên tác dụng ức chế đối với sự bài tiết GnRH của vùng hạ đồi, kéo theo sự ức chế hai hormone hướng sinh dục của tuyến yên trước là FSH và LH, vì thế, hiện tượng rụng trứng và chu kỳ kinh nguyệt sẽ không diễn ra. Vài tuần sau khi ngừng cho con bú, prolactin giảm tiết, hoạt động của trục hạ đồi – tuyến yên – tuyến sinh dục lại tiếp tục.
 
-### 3.5. Hormone tăng trưởng GH điều hòa sự phát triển của cơ thể
+### Hormone tăng trưởng GH điều hòa sự phát triển của cơ thể
 
 GH (growth hormone) là một phân tử protein, gồm 191 acid amin, do tuyến yên trước bài tiết, có chức năng làm phát triển hầu hết các mô trong cơ thể, đặc biệt là trên các tế bào da, cơ và xương ở thời điểm trước tuổi dậy thì. Hormone này được bài tiết nhiều nhất vào buổi tối, trong 2 giờ đầu sau khi ngủ say. Do vậy, trên thực tế, khi dùng GH để điều trị suy tuyến yên cho trẻ em cần chú ý đến thời điểm sử dụng để đạt hiệu quả tối ưu về mặt sinh lý.
 
@@ -788,9 +788,9 @@ liên tục. Bệnh nhân được cho làm xét nghiệm, kết quả cho thấ
 
 Hormone tăng trưởng GH (growth hormone) là một phân tử protein, bao gồm 191 acid amin với cấu tạo 4 vòng xoắn và 2 cầu nối sulfide, do các tế bào somatotroph từ tuyến yên trước tổng hợp và bài tiết. Hormone GH có chức năng làm phát triển hầu hết các mô trong cơ thể, đặc biệt là trên các tế bào da, cơ và xương ở thời điểm trước tuổi dậy thì. Hormone GH chịu tác động kích thích từ hormone GHRH (growth hormone releasing hormone) và tác động ức chế từ GHIH (hay somatostatin) của hạ đồi, thông qua hoạt động của cAMP. Hormone được bài tiết nhiều nhất vào buổi tối, trong 2 giờ đầu sau khi ngủ say. Do vậy, trên thực tế, khi dùng GH để điều trị suy tuyến yên cho trẻ em cần chú ý đến thời điểm sử dụng để đạt hiệu quả tối ưu về mặt sinh lý.
 
-## 1. HOẠT ĐỘNG CỦA HORMONE GH TRONG CƠ THỂ
+## HOẠT ĐỘNG CỦA HORMONE GH TRONG CƠ THỂ
 
-### 1.1. Cơ chế tác dụng của hormone GH trên tế bào đích
+### Cơ chế tác dụng của hormone GH trên tế bào đích
 
 Thụ thể của hormone GH tại mô đích là một glycoprotein thuộc nhóm tyrosine kinase (thụ thể liên kết với enzyme). Mỗi thụ thể bao gồm hai thành phần khác nhau, được đặt tên là GHRI và GHRII. Hai thành phần này gắn vào hai điểm đối diện nhau trên phân tử hormone GH, tạo ra sự “dimer hóa” thụ thể. Hiện tượng này dẫn đến phản ứng tự phosphoryl hóa các gốc tyrosine kinase nằm tại phần thụ thể bên trong tế bào, đưa đến khởi phát lộ trình tín hiệu nội bào liên quan đến hoạt động tăng trưởng.
 
@@ -807,7 +807,7 @@ Thụ thể của hormone GH tại mô đích là một glycoprotein thuộc nh�
 
 Lộ trình tín hiệu nội bào của hormone GH tại mô đích tương tự như hormone prolactin. Đầu tiên, hormone GH gắn với hai phân tử thụ thể, tạo ra hiện tượng “dimer hóa”. Điều này dẫn đến sự thay đổi cấu hình của thụ thể, gây kích hoạt JAK2 (Janus kinase 2) thuộc nhóm enzyme tyrosine kinase. Sau đó, JAK2 tiếp tục phosphoryl hóa chính nó và vùng giàu tyrosine nằm trong tế bào chất của thụ thể GH, tạo ra vị trí gắn kết với các protein tín hiệu, bao gồm: (1) STATs (signal transducers and activators of transcription) điều hòa quá trình phiên mã; (2) SHC kích hoạt con đường Ras-MAPK (mitogen-activated protein kinase) cũng điều hòa quá trình phiên mã và (3) IRS (insulin receptor substrate) điều hòa hoạt động chuyển hóa trong tế bào (qua sự vận chuyển glucose). Thông qua các lộ trình tín hiệu này, GH sẽ làm giảm quá trình tạo lipid (lipogenesis), tăng ly giải lipid (lipolysis) và kích thích sự tổng hợp protein trong tế bào đích.
 
-### 1.2. Tác động trực tiếp và gián tiếp của hormone GH
+### Tác động trực tiếp và gián tiếp của hormone GH
 
 Trong cơ thể, hormone GH có hai nhóm tác động chính trong cơ thể:
 
@@ -815,7 +815,7 @@ Trong cơ thể, hormone GH có hai nhóm tác động chính trong cơ thể:
 
 - *Tác động gián tiếp thông qua phân tử IGF-1:* kích thích sự tăng trưởng tại nhiều cơ quan khác nhau, trong đó quan trọng nhất là sự phát triển của xương.
 
-#### 1.2.1. Tác động trực tiếp trên chuyển hóa thông qua thụ thể GH
+#### Tác động trực tiếp trên chuyển hóa thông qua thụ thể GH
 
 Tác động trực tiếp của hormone GH trên thụ thể xảy ra tại ba mô đích chính: mô gan, mô cơ xương và mô mỡ. Tác động này đặc trưng bởi sự ly giải lipid và kích thích tổng hợp protein.
 
@@ -825,7 +825,7 @@ Tác động trực tiếp của hormone GH trên thụ thể xảy ra tại ba 
 
 *(3) Trên hoạt động chuyển hóa glucid:* GH thể hiện cả hai tính chất đối kháng và hiệp đồng với insulin. Hoạt động đối kháng insulin thực hiện trực tiếp thông qua thụ thể GH, thể hiện qua sự kích thích lên chuỗi phản ứng tân sinh glucose tại gan, đồng thời giảm sự thu nhận glucose vào các mô. Hormone GH kích thích sử dụng acid béo tạo năng lượng tại các tế bào, dẫn đến tăng nồng độ acetyl – CoA nội bào, gây tác dụng ức chế ngược lên quá trình thu nhận và chuyển hóa glucose. Hoạt động hiệp đồng với insulin thực hiện gián tiếp thông qua IGF-1, làm tăng đưa glucose vào các tế bào đích của IGF-1.
 
-#### 1.2.2. Tác động gián tiếp trên sự tăng trưởng thông qua IGF-1 (somatomedin)
+#### Tác động gián tiếp trên sự tăng trưởng thông qua IGF-1 (somatomedin)
 
 Tác động gián tiếp của hormone GH thông qua IGF-1 xảy ra chủ yếu tại mô xương, mô sụn và các cơ quan nội tạng. Hormone GH không tác động trực tiếp lên sự phát triển của các tế bào trong cơ thể, mà thông qua việc kích thích gan và một số cơ quan khác bài tiết ra một protein có tên là somatomedin, hay còn gọi là IGF-1 (insulin-like growth factor 1), với trọng lượng phân tử là 7.500 dalton. Phân tử IGF-1 tiết ra từ gan chủ yếu lưu hành trong máu, còn IGF-1 tiết ra từ các mô khác chủ yếu tác động tại chỗ. Protein IGF-1 này mới có tác dụng mạnh lên sự phát triển của xương theo chiều dài ở trước tuổi dậy thì, thông qua sự kích thích lên quá trình phân chia của các nguyên bào sụn tại đĩa sụn nối ở đầu các xương dài.
 
@@ -839,7 +839,7 @@ Cốt mạc (periosteum) nằm xung quanh xương, được cấu tạo bởi ha
 
 Ngoài ra, ở người trưởng thành, GH còn có vai trò quan trọng trong sửa chữa và tái tạo các mô, giúp chống lại tiến trình lão hóa.
 
-## 2. ĐIỀU HÒA SỰ BÀI TIẾT GH
+## ĐIỀU HÒA SỰ BÀI TIẾT GH
 
 Có hai nhóm yếu tố tham gia vào sự điều hòa bài tiết GH tại tuyến yên trước, bao gồm:
 
@@ -908,11 +908,11 @@ D. Chỉ có tác dụng kích thích tăng trưởng ở trước tuổi dậy 
 
 Tuyến thượng thận nằm ở cực trên của hai thận, mỗi tuyến nặng khoảng 4 g, gồm hai phần riêng biệt là vỏ thượng thận và tủy thượng thận. Vỏ thượng thận là phần nằm ở ngoài, tiết ra các hormone steroid gồm: aldosterone, cortisol và androgen. Tủy thượng thận là phần nằm ở trung tâm, tiết ra các hormone epinephrine và norepinephrine, có chức năng giống như hệ thần kinh giao cảm.
 
-## 1. TUYẾN VỎ THƯỢNG THẬN
+## TUYẾN VỎ THƯỢNG THẬN
 
 Tuyến vỏ thượng thận tiết ra hai loại hormone chính là mineralocorticoid và glucocorticoid. Ngoài ra, vỏ thượng thận còn tiết ra một lượng nhỏ hormone androgen.
 
-### 1.1. Khái quát về cấu tạo và hoạt động của tuyến vỏ thượng thận
+### Khái quát về cấu tạo và hoạt động của tuyến vỏ thượng thận
 
 Từ ngoài vào trong, vỏ thượng thận bao gồm ba lớp:
 
@@ -924,9 +924,9 @@ Tất cả các hormone của vỏ thượng thận đều là hợp chất ster
 
 Thụ thể của các hormone vỏ thượng thận chủ yếu là nhóm thụ thể nhân, có tác dụng thúc đẩy phiên mã một số gen cấu trúc trên DNA, tổng hợp các protein mới tại tế bào đích. Sau khi tác dụng trên mô đích, aldosterone bị phá hủy trong khoảng 30 phút, còn cortisol là từ 1 – 2 giờ. Các hormone vỏ thượng thận là chất tan trong lipid nên không thể thải trực tiếp qua thận, mà phải được chuyển thành dạng tan trong nước tại gan bằng cách gắn với acid glucuronic (chủ yếu) hoặc sulfate (một phần nhỏ). Sau đó, khoảng 25% các sản phẩm chuyển hóa được bài xuất qua mật, còn lại 75% qua nước tiểu.
 
-### 1.2. Hormone mineralocorticoid
+### Hormone mineralocorticoid
 
-#### 1.2.1. Sinh tổng hợp hormone aldosterone
+#### Sinh tổng hợp hormone aldosterone
 
 Thuật ngữ “mineralocorticoid” xuất phát từ những khám phá ban đầu về chức năng của hormone này trong việc tái hấp thu natri tại hệ thống ống thận. Nhóm mineralocorticoid nội sinh chủ yếu trong cơ thể chính là aldosterone, ngoài ra còn bao gồm deoxycorticosterone và progesterone. Aldosterone được phân lập lần đầu tiên bởi Simpson và Tait vào năm 1953. Tên gọi “aldosterone” là để chỉ gốc “aldehyde” nằm trên carbon số 18, thay cho gốc methyl đặc trưng ở hợp chất steroid.
 
@@ -956,11 +956,11 @@ Thuật ngữ “mineralocorticoid” xuất phát từ những khám phá ban �
 
 Sự tổng hợp hormone steroid từ cholesterol trong tuyến vỏ thượng thận chủ yếu được xúc tác bởi các enzyme thuộc gia đình cytochrome P450 trong ty thể. Trong đó, quá trình tạo ra aldosterone và corticosterone rất giống nhau, chỉ khác ở giai đoạn cuối cùng, nếu do enzyme aldosterone synthase xúc tác thì sẽ tạo thành aldosterone. Ngược lại, nếu do enzyme 11β-hydroxylase xúc tác thì sẽ tạo thành corticosterone. Aldosterone synthase là enzyme có khả năng thực hiện phản ứng oxy hóa tại vị trí carbon 18 trên vòng steroid, tạo ra gốc aldehyde. Enzyme này chỉ tồn tại trong tế bào lớp cầu, còn 11β-hydroxylase có thể được tìm thấy cả trong lớp cầu và lớp bó.
 
-#### 1.2.2. Các tác động của aldosterone tại mô đích
+#### Các tác động của aldosterone tại mô đích
 
 Chức năng sinh lý cổ điển của aldosterone thể hiện tại các cơ quan đích có nguồn gốc biểu mô như thận, đại tràng, tuyến nước bọt và tuyến mồ hôi. Trong đó, tác động quan trọng nhất của aldosterone là trên hệ thống ống thận của các nephron, bao gồm: (1) tái hấp thu chủ động Na⁺, kéo theo sự di chuyển thụ động của nước, đồng thời bài tiết chủ động K⁺ tại các tế bào chính (principal cell) của ống lượn xa và ống góp vỏ; (2) bài tiết chủ động H⁺ qua các bơm H⁺-ATPase tại các tế bào xen kẽ alpha (alpha intercalated cell) của ống góp. Các tác động này được thực hiện bằng cách điều tiết sự biểu hiện gen trong tế bào biểu mô thông qua thụ thể nhân MR (mineralocorticoid receptor). Đầu tiên, aldosterone từ máu khuếch tán qua màng tế bào, rồi kết hợp với các thụ thể đặc hiệu trong bào tương. Sau đó, phức hợp aldosterone – thụ thể đi vào nhân, cảm ứng một số vùng nhất định trên DNA, kích thích sự tổng hợp và đưa lên màng các protein sau đây: bơm H⁺-ATPase, kênh Na⁺, kênh K⁺ trên bờ lòng ống và bơm Na⁺-K⁺-ATPase trên bờ màng đáy. Những kênh này có tác dụng giúp tái hấp thu ion Na⁺ từ dịch ống về lại trong máu, đồng thời bài tiết ion K⁺ và H⁺ từ máu ra ngoài nước tiểu. Điều này dẫn đến hoạt động đối kháng lại với hormone ANP (atrial natriuretic peptide) do tâm nhĩ bài tiết, giúp cân bằng ổn định thể tích dịch ngoại bào, áp suất động mạch, pH máu cũng như nồng độ K⁺ cho các hoạt động điện (tại mô tim, mô cơ, mô thần kinh,...).
 
-#### 1.2.3. Điều hòa bài tiết hormone aldosterone
+#### Điều hòa bài tiết hormone aldosterone
 
 Có ba yếu tố chính kích thích sự bài tiết aldosterone từ lớp cầu của vỏ thượng thận, lần lượt là: (1) hệ thống renin – angiotensin; (2) nồng độ ion K⁺ trong huyết tương và (3) hormone ACTH từ tuyến yên trước. Ngoài ra, các yếu tố như: hệ thần kinh giao cảm, thụ thể áp suất trên thành các động mạch lớn, nồng độ Na⁺ trong huyết tương và sự phản hồi ngược của aldosterone lên vùng hạ đồi cũng tham gia điều hòa bài tiết aldosterone nhưng đóng vai trò không quan trọng. Ngược lại, hormone ANP (atrial natriuretic peptide) do tim tiết ra có chức năng ức chế sự bài tiết aldosterone.
 
@@ -978,17 +978,17 @@ Có ba yếu tố chính kích thích sự bài tiết aldosterone từ lớp c�
   - Giảm thể tích máu/huyết áp --> Tim --> ANP --> Ức chế --> Lớp cầu của vỏ thượng thận
 - Lớp cầu của vỏ thượng thận --> Tăng bài tiết aldosterone --> Ống lượn xa và ống góp --> Tăng tái hấp thu Na⁺ và bài tiết K⁺ --> Tăng thể tích máu và huyết áp
 
-### 1.3. Hormone glucocorticoid
+### Hormone glucocorticoid
 
 Glucocorticoid thuộc nhóm các hormone steroid, tác động lên các thụ thể GR (glucocorticoid receptor) tại tế bào đích. Thuật ngữ “glucocorticoid” xuất phát từ vai trò của hormone này trong việc điều hòa các quá trình chuyển hóa glucose và được tổng hợp tại vỏ thượng thận (cortex). Cortisol (hay hydrocortisone) là loại glucocorticoid quan trọng nhất ở người, cần cho sự điều hòa và hỗ trợ nhiều chức năng thiết yếu trong cơ thể như: hoạt động tuần hoàn, hoạt động chuyển hóa, hoạt động miễn dịch, cân bằng nội môi,...
 
-#### 1.3.1. Sinh tổng hợp và chuyển hóa cortisol
+#### Sinh tổng hợp và chuyển hóa cortisol
 
 Cortisol được tổng hợp từ cholesterol trong lớp bó của tuyến vỏ thượng thận. Quá trình này được kích thích bởi ACTH từ tuyến yên trước. ACTH làm tăng nồng độ cholesterol tại màng trong ty thể bằng cách điều hòa protein STAR (steroidogenic acute regulatory), đồng thời kích thích chuyển cholesterol thành pregnenolone dưới sự xúc tác của cytochrome P450SCC (side-chain cleavage enzyme).
 
 Tại nhiều mô trong cơ thể, cortisol được chuyển hóa bởi hệ thống các enzyme 11β-HSD (11-beta hydroxysteroid dehydrogenase). Hệ thống này bao gồm hai enzyme: 11β-HSD1 và 11β-HSD2. Chức năng của 11β-HSD1 là phối hợp với NADPH xúc tác chuyển đổi dạng bất hoạt cortisone thành dạng có hoạt tính sinh học cortisol. Ngược lại, chức năng của 11β-HSD2 là phối hợp với NAD⁺ để bất hoạt hormone cortisol thành cortisone. Sự thay đổi hoạt động của enzyme 11β-HSD1 đóng vai trò quan trọng trong cơ chế bệnh sinh của hội chứng chuyển hóa (gồm béo phì, tăng huyết áp và đề kháng insulin).
 
-#### 1.3.2. Cơ chế tác động của hormone cortisol tại tế bào đích
+#### Cơ chế tác động của hormone cortisol tại tế bào đích
 
 Sau khi di chuyển thụ động qua màng tế bào, cortisol sẽ thực hiện sự “dimer hóa” các thụ thể GR (glucocorticoid receptor), tiếp theo hai phức hợp cortisol – thụ thể đi vào nhân gắn lên vùng GRE (glucocorticoid response element) trên DNA, điều hòa biểu hiện một số gen mục tiêu. Quá trình này gọi là sự *kích hoạt phiên mã (transactivation)*. Các protein được dịch mã có nhiều hiệu ứng khác nhau tại tế bào đích, trong đó quan trọng nhất là hai nhóm sau đây: *(1)* các protein kháng viêm (anti-inflammatory protein) như: lipocortin 1 (còn gọi là annexin 1) có vai trò ức chế enzyme phospholipase A2 chuyển hóa lipid màng thành các prostaglandin viêm, SLPI (secretory leukocyte protease inhibitor 1) có vai trò ức chế protease bạch cầu, MAPK phosphatase (mitogen-activated protein phosphatase) có vai trò ức chế tạo ra các cytokine,... *(2)* các protein thúc đẩy quá trình tân sinh glucose (gluconeogenesis) như: G-6-Pase (glucose-6-phosphatase), PEPCK (phosphoenolpyruvate carboxykinase), tyrosine aminotransferase,...
 
@@ -1003,11 +1003,11 @@ Hình 4.3. Cơ chế tác động trên gen của cortisol tại các tế bào 
 
 Các cơ chế ngược lại gọi là *ức chế phiên mã (transrepression)*. Trong trường hợp này, theo hình thức cổ điển, phức hợp cortisol – thụ thể sẽ cạnh tranh với vị trí gắn của một yếu tố phiên mã khác trên DNA và ngăn cản sự tổng hợp protein tương ứng (thường là các protein thúc đẩy quá trình viêm). Một hình thức ức chế phiên mã mới của cortisol được khám phá gần đây là sự tương tác giữa phức hợp cortisol – thụ thể với các protein có khả năng can thiệp vào sự phiên mã, thay vì tương tác trực tiếp trên DNA như hình thức cổ điển. Cơ chế này chính là cách mà cortisol can thiệp vào hoạt động của yếu tố phiên mã NF-κB (nuclear factor kappa-light-chain-enhancer of activated B cells), một yếu tố chìa khóa trong điều hòa đáp ứng miễn dịch của cơ thể. Phức hợp cortisol – thụ thể sẽ kích hoạt các enzyme HDAC (histone deacetylase) hoặc ức chế các enzyme HAT (histone acetyltransferase), dẫn đến đóng xoắn các cấu trúc chromatin nơi NF-κB gắn vào, kết quả là ức chế hoạt động của NF-κB (Hình 4.3).
 
-#### 1.3.3. Chức năng của hormone cortisol trong cơ thể
+#### Chức năng của hormone cortisol trong cơ thể
 
 Hormone cortisol có nhiều chức năng và ứng dụng khác nhau trong cơ thể như: (1) tác dụng trên hoạt động chuyển hóa các chất, (2) tác dụng trên đáp ứng với stress, (3) tác dụng trên đáp ứng viêm và (4) tác dụng trên đáp ứng miễn dịch.
 
-##### 1.3.3.1. Tác dụng của cortisol trên hoạt động chuyển hóa
+##### Tác dụng của cortisol trên hoạt động chuyển hóa
 
 - *Trên chuyển hóa glucid:* cortisol kích thích sự biểu hiện các enzyme xúc tác cho các phản ứng tân tạo glucose (gluconeogenesis) tại gan. Đây là quá trình ngược lại với các phản ứng đường phân (glycolysis), chuyển các chất không phải là đường hexose (như các acid amin, glycerol) thành glucose, đưa vào máu, làm tăng nồng độ glucose huyết.
 
@@ -1017,11 +1017,11 @@ Hormone cortisol có nhiều chức năng và ứng dụng khác nhau trong cơ 
 
 Tóm lại, cortisol làm tăng huy động glucose từ gan, acid béo từ mô mỡ và acid amin từ các tế bào ngoài gan, cung cấp cho quá trình chuyển hóa tại nhiều cơ quan, giúp cơ thể thích nghi với các hoạt động diễn ra hằng ngày. Về mặt sinh lý, cortisol được tiết ra theo chu kỳ, cao nhất trong thời điểm từ 7 – 9 giờ sáng, lúc này cơ thể cảm thấy sảng khoái, tinh thần dễ chịu, làm việc đạt hiệu quả cao. Càng về chiều, sự bài tiết cortisol càng giảm, thấp nhất là vào giữa đêm, lúc này cơ thể cảm thấy mệt mỏi, không có đủ năng lượng để làm việc hay học tập và phải được nghỉ ngơi. Vấn đề này cần quan tâm khi sử dụng các dạng glucocorticoid ngoại sinh, nếu dùng với liều cao cần uống một lần duy nhất vào buổi sáng, không chia nhỏ liều trong ngày, nhằm tránh gây suy thượng thận cấp do ức chế trục hạ đồi – tuyến yên – vỏ thượng thận.
 
-#### 1.3.3.2. Tác dụng của cortisol trên đáp ứng với stress
+#### Tác dụng của cortisol trên đáp ứng với stress
 
 Stress (hay tình trạng căng thẳng) là một phản ứng của cơ thể đối với các kích thích từ bên trong (như lo lắng, suy nghĩ quá mức) hay từ bên ngoài (như đói, chấn thương, viêm, nhiễm khuẩn,...), có thể ảnh hưởng một cách tích cực hay tiêu cực đến cả thể chất và tinh thần của con người. Các yếu tố gây stress sẽ kích thích vùng hạ đồi – tuyến yên tăng tiết CRH và ACTH, kéo theo tăng tiết cortisol tại lớp bó của vỏ thượng thận, nhằm làm giảm bớt các tác dụng tiêu cực lên cơ thể. Cortisol sẽ nhanh chóng huy động một lượng lớn glucose, acid béo, acid amin vào máu, cung cấp cho các cơ quan trong cơ thể để tạo năng lượng thích nghi với stress, làm nguyên liệu để tổng hợp các chất mới, các tế bào mới cho vùng tổn thương. Cortisol cũng có thể gây tái phân phối các chất dự trữ từ cơ xương đến mô mỡ, chủ yếu là ở vùng bụng. Tuy nhiên, nếu tình trạng căng thẳng vẫn tiếp tục diễn ra trong một thời gian dài, chức năng miễn dịch của cơ thể sẽ dần dần suy yếu. Lúc này, cơ thể đi vào giai đoạn kiệt sức, trở nên tăng tính nhạy cảm với nhiễm trùng và ung thư.
 
-#### 1.3.3.3. Tác dụng trên đáp ứng viêm
+#### Tác dụng trên đáp ứng viêm
 
 Trong quá trình viêm, lớp màng phospholipid kép của các tế bào tại vị trí tổn thương sẽ bị chuyển thành acid arachidonic. Đây là tiền chất của nhiều hóa chất trung gian (chủ yếu là các phân tử prostaglandin và leukotriene) gây khuếch đại phản ứng viêm bằng cách giải phóng các enzyme trong lysosome, làm tăng tính thấm mao mạch, hóa ứng động bạch cầu vào vùng tổn thương và tăng hoạt hệ miễn dịch. Cortisol có vai trò làm giảm tạo acid arachidonic thông qua hai cách:
 
@@ -1031,7 +1031,7 @@ Trong quá trình viêm, lớp màng phospholipid kép của các tế bào tạ
 
 Ngoài ra, cortisol còn làm tăng huy động các acid amin, acid béo và glucose dùng để cung cấp nguyên liệu cũng như năng lượng cho quá trình tái tạo các mô bị hủy trong đáp ứng viêm.
 
-#### 1.3.3.4. Tác dụng trên đáp ứng miễn dịch
+#### Tác dụng trên đáp ứng miễn dịch
 
 Khi được bài tiết với mức độ vừa phải, cortisol sẽ tạo ra những hiệu ứng có lợi trên đáp ứng miễn dịch của cơ thể. Cortisol ức chế tạo ra IL-12 (interleukin 12), IFN-$\gamma$ (interferon gamma), IFN-$\alpha$ (interferon alpha), yếu tố hoại tử u TNF-$\alpha$ (tumor necrosis factor) từ các tế bào trình diện kháng nguyên và lympho Th1 (T helper 1). Đồng thời, cortisol làm tăng sản sinh IL-4, IL-10 và IL-13 từ các lympho Th2 (T helper 2). Điều này dẫn đến tăng đáp ứng miễn dịch bởi Th2 hơn là suy giảm miễn dịch toàn bộ. Như vậy, hoạt hóa cortisol và lympho Th2 trong bệnh nhiễm trùng được xem là một cơ chế bảo vệ ngăn chặn một đáp ứng viêm quá mức.
 
@@ -1039,11 +1039,11 @@ Tuy nhiên, khi tăng cao kéo dài, cortisol có thể làm suy yếu hoạt đ
 
 Cơ chế chính trong tác dụng trên miễn dịch của cortisol được thực hiện thông qua sự ức chế yếu tố *NF-$\kappa$B (nuclear factor kappa-light-chain-enhancer of activated B cells)*. Đây là một yếu tố phiên mã quan trọng, liên quan đến sự tổng hợp của nhiều cytokine (như IL-1, IL-2, IFN-$\gamma$) và nhiều protein tham gia vào phản ứng miễn dịch (như thụ thể của các cytokine trên, các phân tử kết dính,...). Do đó, ức chế yếu tố phiên mã này sẽ đưa đến sự áp chế gần như toàn bộ hệ miễn dịch.
 
-#### 1.3.4. Điều hòa bài tiết hormone cortisol
+#### Điều hòa bài tiết hormone cortisol
 
 CRH và AVP của vùng hạ đồi có tác dụng kích thích tuyến yên trước bài tiết ACTH, sau đó ACTH kích thích các tế bào ở lớp bó của vỏ thượng thận tiết ra cortisol. Sự điều hòa này diễn ra nhịp nhàng hằng ngày theo chu kỳ sinh học của cơ thể. Khi nồng độ tăng cao trong máu, cortisol có tác dụng điều hòa ngược âm tính lên vùng hạ đồi và tuyến yên trước, làm giảm sự bài tiết tương ứng CRH và ACTH. Tác dụng điều hòa ngược giữ cho nồng độ cortisol ở một mức tương đối ổn định. Ngoài ra, các stress về thể xác và tinh thần cũng dẫn truyền đến vùng hạ đồi, thông qua đó gây kích thích tăng tiết ACTH và cortisol.
 
-## 2. TUYẾN TỦY THƯỢNG THẬN
+## TUYẾN TỦY THƯỢNG THẬN
 
 Tủy thượng thận bao gồm các tế bào thần kinh không sợi trục hay tế bào ưa chrom (chromaffin cell), có cùng nguồn gốc và chịu sự chi phối của hệ giao cảm, có chức năng chế tiết các hormone catecholamine, chủ yếu là epinephrine (adrenaline) và norepinephrine (noradrenaline). Trong đó, epinephrine được phân lập lần đầu tiên vào năm 1901 bởi Jokichi Takamine và được ứng dụng rất rộng rãi trong y học. Hai hormone này khác nhau ở gốc methyl, epinephrine có nhóm $-\text{CH}_3$ tại vị trí của nguyên tử nitơ, còn norepinephrine thì không. Khoảng 80% hormone tiết ra là epinephrine, chỉ có 20% là norepinephrine. Ngoài ra, tủy thượng thận còn bài tiết một lượng nhỏ dopamine.
 
@@ -1055,7 +1055,7 @@ Nhãn:
 
 Hình 4.4. Cấu trúc hóa học của các hormone catecholamine do tủy thượng thận tiết ra
 
-### 2.1. Sinh tổng hợp hormone catecholamine
+### Sinh tổng hợp hormone catecholamine
 
 Các hormone catecholamin được tổng hợp chủ yếu từ tyrosine, bao gồm các bước chính:
 
@@ -1067,11 +1067,11 @@ Các hormone catecholamin được tổng hợp chủ yếu từ tyrosine, bao g
 
 (4) Norepinephrine được methyl hóa thành epinephrine. Phản ứng này được xúc tác bởi enzyme PNMT (phenylethanolamine N-methyltransferase) và sử dụng SAMe (S-Adenosylmethionine) là chất cho gốc methyl. Khoảng 80% norepinephrine được methyl hóa thành epinephrine. Sản phẩm thoái hóa cuối cùng của cả hai hormone này là VMA (vanillylmandelic acid).
 
-### 2.2. Cơ chế tác động của hormone catecholamine tại tế bào đích
+### Cơ chế tác động của hormone catecholamine tại tế bào đích
 
 Tương tự như chất dẫn truyền thần kinh của hệ giao cảm, epinephrine và norepinephrine tác dụng trên mô đích thông qua hai nhóm thụ thể adrenergic (adrenergic receptor) trên màng tế bào là thụ thể alpha (gồm $\alpha 1$, $\alpha 2$) và thụ thể beta (gồm $\beta 1$, $\beta 2$, $\beta 3$). Đây là các thụ thể liên kết với protein G (G protein-coupled receptor), hoạt hóa tế bào đích tạo ra chất truyền tin thứ hai là cAMP hoặc $\text{Ca}^{2+}$. Hormone epinephrine kích thích trên cả hai loại thụ thể alpha và beta nên có tác động mạnh hơn, trong khi norepinephrine chỉ kích thích chủ yếu lên nhóm thụ thể alpha. Hoạt động của hai hormone này trên một cơ quan đích được xác định bởi loại thụ thể catecholamine nằm trên cơ quan đó. Một số thụ thể có chức năng kích thích, trong khi một số khác lại có vai trò ức chế.
 
-### 2.3. Chức năng của hormone catecholamine trong cơ thể
+### Chức năng của hormone catecholamine trong cơ thể
 
 Kích thích thần kinh giao cảm tới tủy thượng thận gây giải phóng một lượng lớn epinephrine và norepinephrine vào máu tuần hoàn, từ đó hai hormone này đi đến tất cả các mô trong cơ thể. Hai chức năng chính của tủy thượng thận là: *(1) huy động năng lượng cho toàn cơ thể*, *(2) tái phân phối lưu lượng máu từ các cơ quan không quan trọng (non-essential organs) về tim và não*. Tác dụng này cũng giống như tác dụng của hệ giao cảm, nhưng mạnh hơn và kéo dài hơn từ 5 – 10 lần vì hai lý do chính sau đây: thứ nhất, thật sự chỉ có một lượng ít ỏi các tế bào trong cơ thể được chi phối trực tiếp bởi các sợi thần kinh giao cảm. *Thứ hai*, hệ giao cảm chỉ giải phóng được một chất dẫn truyền là norepinephrine, yếu hơn nhiều so với hormone epinephrine của tủy thượng thận.
 
@@ -1081,7 +1081,7 @@ Trên tuần hoàn, epinephrine và norepinephrine có cùng tác dụng như nh
 
 Ngoài ra, epinephrine còn có vai trò làm giãn cơ trơn của nhiều cơ quan trong cơ thể thông qua tác động lên thụ thể β2 như: cơ trơn phế quản, cơ trơn tử cung,... Vì vậy, hormone catecholamine có thể được ứng dụng rộng rãi trên nhiều lĩnh vực quan trọng trong y học như: điều trị sốc phản vệ, ngừng tim, giảm co thắt phế quản trong hen suyễn, giảm gò tử cung trong dọa sảy thai,...
 
-## 2.4. Điều hòa bài tiết hormone catecholamine
+## Điều hòa bài tiết hormone catecholamine
 
 Hoạt động của tủy thượng thận giảm khi nghỉ ngơi và khi ngủ. Yếu tố chủ yếu kích thích lên sự bài tiết catecholamin chính là hệ thần kinh giao cảm và tình trạng stress, nhất là trong pha cấp tính. Một số trường hợp khẩn cấp như hạ glucose huyết, hạ huyết áp, lạnh,... cũng kích thích sự bài tiết của tủy thượng thận.
 
@@ -1148,9 +1148,9 @@ Nhãn trong hình:
 
 Bên trong bao sợi, tuyến giáp được cấu tạo bởi nhiều cấu trúc hình cầu gọi là nang giáp (thyroid follicle), mỗi nang có đường kính trung bình 100 – 300 µm. Thành nang được tạo thành bởi các tế bào nang giáp (follicular cell) thuộc nhóm biểu mô vuông, giới hạn nên một lòng rỗng ở giữa chứa chất keo trong suốt có tên là thyroglobulin. Thyroglobulin là một glycoprotein, có trọng lượng phân tử 335.000 dalton, chứa khoảng chứa 70 acid amin nhóm tyrosine, được dùng cho dự trữ các hormone tại tuyến giáp. Các mao mạch và các tế bào cận nang (parafollicular cell) nằm trong vùng mô liên kết ở giữa các nang giáp. Tế bào cận nang (còn gọi là tế bào C) tiết hormone calcitonin, tham gia điều hòa nồng độ ion calcium trong máu. Hormone calcitonin có tác dụng làm giảm nồng độ calci máu, là chất đối kháng với hormone cận giáp PTH (parathormone) có vai trò làm tăng nồng độ calci máu.
 
-## 1. QUÁ TRÌNH SINH TỔNG HỢP VÀ BÀI TIẾT HORMONE GIÁP
+## QUÁ TRÌNH SINH TỔNG HỢP VÀ BÀI TIẾT HORMONE GIÁP
 
-### 1.1. Hormone giáp gồm hai thành phần là T3 và T4
+### Hormone giáp gồm hai thành phần là T3 và T4
 
 Hormone giáp là thuật ngữ chung dùng để chỉ 2 hormone riêng biệt là triiodothyronine (T3) và tetraiodothyronine (T4 hay thyroxine). Hormone T4 có chứa 4 nguyên tử iod và hormone T3 có chứa 3 nguyên tử iod gắn lên 2 vòng tyrosine. Khoảng 90% hormone do tuyến giáp tiết ra là thyroxine (T4) và 10% là triiodothyronine (T3). Tuy nhiên, tỉ lệ này thay đổi trong máu, cũng như tại các mô trong cơ thể. Vai trò của hai hormone này được coi là như nhau, tuy nhiên, tốc độ và cường độ tác động của chúng rất khác nhau. Nồng độ T3 trong máu thấp hơn, thời gian tồn tại ngắn hơn so với T4, nhưng cường độ ảnh hưởng và tác dụng của nó tại các mô lại lớn hơn. Khi đến tế bào đích, hormone T4 phải được chuyển thành dạng T3 (nhờ enzyme 5’iodinase) thì mới có chức năng. Như vậy, có thể xem T4 chính là dạng dự trữ của hormone giáp (prohormone) khi còn lưu hành trong huyết tương.
 
@@ -1160,7 +1160,7 @@ Nhãn trong hình:
 - Thyroxine ($\text{T}_4$) (2 tyrosine + 4 I)
 - Triiodothyronine ($\text{T}_3$) (2 tyrosine + 3 I)
 
-### 1.2. Nang giáp là nơi thực hiện quá trình sinh tổng hợp hormone T3 và T4
+### Nang giáp là nơi thực hiện quá trình sinh tổng hợp hormone T3 và T4
 
 Quá trình tổng hợp và bài tiết hormone từ nang giáp gồm hai bước chính: (1) tổng hợp và dự trữ thyroglobulin; (2) giải phóng hormone T3, T4 khỏi thyroglobulin và bài tiết vào máu.
 
@@ -1176,7 +1176,7 @@ Nhãn và chú thích trong hình:
 - 5 Enzyme nội bào cắt $\text{T}_3, \text{T}_4$ ra thành dạng hormone tự do
 - 6 Hormone $\text{T}_3, \text{T}_4$ tự do được đưa vào máu tuần hoàn
 
-#### 1.2.1. Tổng hợp và dự trữ chất keo thyroglobulin
+#### Tổng hợp và dự trữ chất keo thyroglobulin
 
 Trong bước đầu tiên của quá trình tổng hợp hormone giáp, tế bào nang giáp chế tiết chất keo thyroglobulin (phân tử protein chứa một lượng lớn acid amin tyrosine) theo khuôn mRNA tại lưới nội chất có hạt, sau đó đưa chất keo này vào trong lòng nang dự trữ.
 
@@ -1196,17 +1196,17 @@ Nhãn trong hình:
 - diiodotyrosine
 - thyroxine
 
-#### 1.2.2. Giải phóng hormone T3, T4 khỏi thyroglobulin và bài tiết vào máu
+#### Giải phóng hormone T3, T4 khỏi thyroglobulin và bài tiết vào máu
 
 Trong bước thứ hai, tế bào biểu mô nang giáp sẽ hấp thu trở lại phân tử thyroglobulin (sau khi đã được iod hóa) thông qua hình thức ẩm bào. Quá trình này diễn ra theo chiều ngược lại với sự thu nhận iod, bắt đầu từ dịch keo đi vào tế bào nang giáp và từ cực đỉnh đến cực mạch máu của tế bào. Chân giả hình thành tại các nhung mao ở phía cực đỉnh của tế bào nang giáp, tiến hành ẩm bào dịch keo tạo nên các túi chứa, rồi kết hợp với các lysosome. Bên trong lysosome, các enzyme proteinase sẽ thực hiện phản ứng thủy phân thyroglobulin tạo ra các hormone T3 và T4 chính thức. Các hormone khuếch tán về cực mạch máu để đổ vào hệ mao mạch xung quanh, một số ít đi vào ống bạch huyết. Khoảng 3/4 lượng tyrosine đã được iod hóa trên thyroglobulin vẫn còn ở dạng MIT và DIT. Cùng với sự phóng thích T3 và T4, các dạng này cũng được phóng thích nhưng không được tiết vào máu, mà bị khử iod bởi enzyme deiodinase. Chính những nguyên tử iod này sẽ được tái sử dụng lại trong lòng nang để tiếp tục tham gia tạo các hormone mới.
 
-### 1.3. Sự vận chuyển hormone T3 và T4 trong máu
+### Sự vận chuyển hormone T3 và T4 trong máu
 
 Khi vào máu, do tính chất không tan trong nước, nên gần như toàn bộ T3 và T4 phải kết hợp ngay lập tức với các protein của huyết tương, chỉ có một lượng nhỏ ở trạng thái tự do. Khoảng 2/3 lượng hormone kết hợp với một loại glycoprotein có tên là TBG (thyroxine-binding globulin), còn lại kết hợp với các phân tử prealbumin và albumin. Vì có ái lực cao với protein huyết tương nên hormone T4 được phóng thích rất chậm, mộ nửa T4 giải phóng từ máu vào tế bào đích trong khoảng thời gian 6 ngày. Trong khi đó, hormone T3 có ái lực thấp hơn, nên một nửa T3 được giải phóng vào mô đích chỉ trong vòng 1 ngày.
 
 Tổng hàm lượng T4 trong huyết tương là vào khoảng 50 – 140 nmol/L và T3 là vào khoảng 1,2 – 3,4 nmol/L. Sự chênh lệch này là do tuyến giáp phóng thích khoảng 90% hormone T4, trong khi chỉ có 10% là T3. Trên thực tế, khi đánh giá chức năng tuyến giáp, chúng ta chỉ quan tâm đến lượng hormone ở trạng thái tự do là fT3 (free T3) và fT4 (free T4), tức là dạng hormone ở trạng thái hoạt động. Nồng độ fT3 và fT4, cùng với định lượng TSH là bộ xét nghiệm thường dùng trong chẩn đoán các rối loạn chức năng tuyến giáp.
 
-## 2. ĐIỀU HÒA BÀI TIẾT HORMONE GIÁP
+## ĐIỀU HÒA BÀI TIẾT HORMONE GIÁP
 
 Hoạt động của tuyến giáp chịu sự kiểm soát từ hệ trục hạ đồi – tuyến yên. Vùng hạ đồi bài tiết hormone TRH, kích thích tuyến yên trước phóng thích ra TSH. Sau đó, TSH theo máu đến tuyến giáp, tác dụng trên tế bào biểu mô giáp thông qua nhóm thụ thể liên kết protein G, hoạt hóa enzyme adenyl cyclase tạo ra chất truyền tin thứ hai là cAMP. Sau đó, cAMP hoạt hóa enzyme protein kinase A, gây phosphoryl hóa các enzyme khác trong tế bào, kết quả là làm kích thích tổng hợp và bài tiết hormone giáp (T3, T4), đồng thời làm tăng kích thước và phát triển tổ chức tuyến. Lạnh hay phản ứng xúc cảm cũng gây giải phóng TRH và TSH, do đó làm tăng bài tiết hormone giáp, giúp tăng sinh thân nhiệt.
 
@@ -1233,17 +1233,17 @@ Hoạt động của tuyến giáp chịu sự kiểm soát từ hệ trục h�
 
 Khi nồng độ hormone giáp tăng lên trong máu, vùng hạ đồi và tuyến yên sẽ bị ức chế, dẫn đến giảm phóng thích TSH. Giảm tiết TSH tại tuyến yên sẽ kéo theo giảm bài tiết T3, T4 tại tuyến giáp, đưa hormone giáp trở về mức bình thường. Cơ chế điều hòa ngược âm tính này giúp duy trì hormone giáp luôn ở mức hằng định, đảm bảo cho hoạt động chuyển hóa ở các tế bào trong cơ thể.
 
-## 3. HOẠT ĐỘNG CỦA HORMONE GIÁP TẠI MÔ ĐÍCH
+## HOẠT ĐỘNG CỦA HORMONE GIÁP TẠI MÔ ĐÍCH
 
 Hormone tuyến giáp làm tăng quá trình trao đổi chất ở hầu hết các mô trong cơ thể. Khi có một lượng lớn hormone giáp tiết ra, tốc độ các phản ứng trao đổi chất có thể tăng lên đến 60 – 100% so với bình thường, các tế bào sẽ tăng cường chuyển hóa glucid và lipid để tạo năng lượng hoạt động.
 
-### 3.1. Cơ chế hoạt động của hormone giáp tại mô đích
+### Cơ chế hoạt động của hormone giáp tại mô đích
 
 Khác với các hormone steroid, tuy là một chất tan trong lipid nhưng hormone giáp lại không thể đi qua màng phospholipid của tế bào đích một cách thụ động, mà phải được vận chuyển bởi các kênh chủ động (iodothyronine transporter). Điều này là do các gốc iodine làm cho nhóm OH trong vòng phenol của phân tử tyrosine trở nên có tính acid, tạo nên một điện tích âm ở mức pH sinh lý, ngăn cản sự hòa màng lipid. Tuy vậy, các kênh vận chuyển này đảm bảo nồng độ nội bào của hormone tuyến giáp luôn ở mức cao hơn trong huyết tương hoặc dịch kẽ.
 
 Tương tự như các hormone tan trong lipid khác, hormone giáp cũng có hai cơ chế hoạt động tại các tế bào đích: (1) tác động trên gen (genomic action) diễn ra chậm từ vài giờ đến vài ngày và (2) tác động ngoài gen (non-genomic action) diễn ra nhanh tức thời.
 
-#### 3.1.1. Các tác động trên gen (genomic action)
+#### Các tác động trên gen (genomic action)
 
 Trong tế bào đích, enzyme 5’deiodinase sẽ chuyển T4 thành dạng T3. Chỉ có hormone ở dạng T3 mới kết hợp được với thụ thể và tác động lên tế bào đích. Tác động trên gen là nhóm tác động cổ điển của hormone tan trong lipid, thông qua các thụ thể nhân đặc hiệu. Phức hợp hormone – thụ thể sau khi tạo thành sẽ cùng với thụ thể RXR (retinoid X receptor) gắn lên vùng TRE (thyroxine receptor element) tương ứng trên DNA. Điều này làm ảnh hưởng trực tiếp lên sự biểu hiện của các gen tại vị trí gắn kết, các mRNA được phiên mã và trở thành khuôn cho việc tổng hợp những protein chức năng mới. Những protein trong trường hợp này bao gồm: kênh $\text{Na}^+$-$\text{K}^+$-ATPase, các enzyme tham gia vào quá trình hô hấp tế bào (đường phân, chu trình Krebs, chuỗi truyền điện tử ty thể, beta oxy hóa acid béo), thụ thể alpha và beta của nhóm hormone catecholamine (adrenaline/noradrenaline), các protein cần cho sự tăng trưởng và phát triển,... Kết quả chung là sau khi tiếp xúc với hormone giáp, các tế bào đích sẽ tăng hoạt động, tăng mức đáp ứng với các hormone catecholamine. Tùy từng tế bào cụ thể mà hormone giáp sẽ gây nên những kiểu tăng hoạt động tương ứng. Ví dụ tại hệ tim mạch sẽ làm tăng co bóp cơ tim, tăng cung lượng tim; tại hệ hô hấp sẽ làm tăng tần số hô hấp, tại mô thần kinh sẽ làm tăng trạng thái hưng phấn,... Như vậy, các tác động trên gen của hormone giáp có vai trò quan trọng trong sự phát triển, biệt hóa và duy trì hằng định nội môi tại mô đích.
 
@@ -1263,20 +1263,20 @@ Trong tế bào đích, enzyme 5’deiodinase sẽ chuyển T4 thành dạng T3.
 - TR RXR
 - TRE
 
-#### 3.1.2. Các tác động ngoài gen (non-genomic action)
+#### Các tác động ngoài gen (non-genomic action)
 
 Các tác động ngoài gen của hormone giáp đã được chứng minh trong những năm gần đây. Vị trí tác động của hormone có thể xảy ra trên màng tế bào, trong tế bào chất, tại bộ khung xương tế bào hoặc các bào quan (như ty thể). Nhiều tác động ngoài gen được thực hiện thông qua các chất truyền tin thứ hai như: $\text{Ca}^{2+}$, cAMP hoặc qua dòng thác tín hiệu từ enzyme protein kinase. Phân tử integrin $\alpha\text{v}\beta 5$ đã được xác định như là một thụ thể màng có ái lực cao với hormone T4, có vai trò kích hoạt lộ trình MAPK (ERK1/2), gây phosphoryl hóa thụ thể nhân, dẫn đến tăng sinh mạch và thúc đẩy phát triển tế bào. Thụ thể $\text{TR}\beta 1$ dành cho hormone T3 trong tế bào chất cũng được tìm thấy có vai trò hoạt hóa PI3K (phosphatidylinositol-3-kinase), điều hòa biểu hiện $\text{HIF-1}\alpha$ (hypoxia-inducible factor $1\alpha$), là yếu tố phiên mã đáp ứng với những thay đổi về oxy trong tế bào. Ngoài ra, T3 và T2 (diiodothyronine) cũng tác động lên chức năng của ty thể như: điều hòa tổng hợp protein hoặc gây mất cân bằng giữa hai quá trình oxy hóa và phosphoryl hóa, làm trung gian cho các đáp ứng sinh nhiệt nhanh chóng tại ty thể. Các tác động ngoài gen của hormone giáp hiện vẫn đang được tiếp tục làm sáng tỏ.
 
-## 3.2. Chức năng của hormone giáp trên các cơ quan trong cơ thể
+## Chức năng của hormone giáp trên các cơ quan trong cơ thể
 
-### 3.2.1. Tác dụng trên chuyển hóa cơ bản tại tế bào
+### Tác dụng trên chuyển hóa cơ bản tại tế bào
 
 - Tăng tiêu thụ $\text{O}_2$ ở hầu hết các mô trong cơ thể nên làm tăng chuyển hóa cơ bản.
 - Tăng kích thước và số lượng ty thể: do đó, làm tăng tạo năng lượng cho các hoạt động chức năng của cơ thể hoặc làm tăng sinh nhiệt.
 
 - Hoạt hóa bơm Na⁺-K⁺-ATPase: do đó, làm tăng sự vận chuyển ion Na⁺ và K⁺ qua màng tế bào. Quá trình này làm tiêu tốn nhiều năng lượng và sinh nhiệt, là một trong những cơ chế mà hormone giáp làm tăng mức chuyển hóa của toàn cơ thể.
 
-### 3.2.2. Tác dụng trên chuyển hóa các chất dinh dưỡng
+### Tác dụng trên chuyển hóa các chất dinh dưỡng
 
 - *Tác dụng trên chuyển hóa glucid:* hormone giáp tác dụng lên nhiều giai đoạn trong quá trình chuyển hóa glucid để tạo năng lượng tại các tế bào; đồng thời làm tăng hấp thu glucose tại ruột, tăng tân sinh glucose và phân hủy glycogen ở gan, do đó, làm tăng glucose huyết ở mức độ nhẹ.
 
@@ -1288,7 +1288,7 @@ Các tác động ngoài gen của hormone giáp đã được chứng minh tron
 
 - *Tác dụng trên cân nặng:* do kích thích mạnh lên quá trình dị hóa trên toàn cơ thể nên tăng hormone giáp thường gây sụt cân nhanh, trong khi giảm hormone giáp lại làm tăng cân nhanh.
 
-### 3.2.3. Tác dụng trên các hệ cơ quan trong cơ thể
+### Tác dụng trên các hệ cơ quan trong cơ thể
 
 - *Tác dụng trên hệ tim mạch:* hormone giáp làm tăng số lượng thụ thể alpha và beta của catecholamine trên hệ tim mạch. Do đó, tim trở nên nhạy cảm với catecholamin hơn, dẫn đến: (1) tăng sức co bóp cơ tim, kéo theo tăng cung lượng tim và huyết áp tâm thu; (2) tăng nhịp tim, gây cảm giác hồi hộp, đánh trống ngực và ECG thường có tình trạng nhịp nhanh xoang.
 
@@ -1304,7 +1304,7 @@ Các tác động ngoài gen của hormone giáp đã được chứng minh tron
 
 - *Tác dụng trên hệ sinh sản:* sự hoạt động bình thường của tuyến giáp cần thiết cho sự phát triển bình thường của cơ quan sinh dục. Ở nam giới, thiếu hormone giáp gây giảm libido nhưng bài tiết nhiều có thể gây bất lực. Ở nữ giới, thiếu hormone giáp gây rong kinh, đa kinh, còn thừa hormone giáp gây ít kinh, vô kinh hoặc giảm nhu cầu tình dục.
 
-### 3.2.4. Tác dụng trên sự phát triển của cơ thể
+### Tác dụng trên sự phát triển của cơ thể
 
 Hormone giáp còn có tác dụng trên sự phát triển của cơ thể, đặc biệt là bộ não. Nếu suy giáp xảy ra từ thời kỳ bào thai hoặc trong những năm đầu sau sinh, đứa bé có thể bị teo não, gây chậm phát triển cả về thể chất lẫn trí tuệ.
 
@@ -1354,7 +1354,7 @@ Hormone giáp còn có tác dụng trên sự phát triển của cơ thể, đ�
 2. *Phân tích được chức năng sinh lý của hormone insulin trong cơ thể.*
 3. *Phân tích được chức năng sinh lý của hormone glucagon trong cơ thể.*
 
-## 1. CẤU TRÚC CỦA ĐẢO TỤY NỘI TIẾT LANGERHANS
+## CẤU TRÚC CỦA ĐẢO TỤY NỘI TIẾT LANGERHANS
 
 Tuyến tụy gồm hai loại mô chính: *(1)* mô tụy ngoại tiết là các thể acini, chiếm khoảng 80%, tiết dịch tiêu hóa đổ vào tá tràng; *(2)* mô tụy nội tiết là các đảo Langerhans, chỉ chiếm khoảng 2%, tiết hormone đổ vào máu; còn lại là các mạch máu và ống tuyến. Tuyến tụy có khoảng 1 – 2 triệu đảo nội tiết, mỗi đảo có đường kính khoảng 0,3 mm; nằm rải rác trên toàn tuyến tụy; tuy nhiên, tập trung nhiều ở phần đuôi so với phần đầu và thân tụy. Sự cấp máu cho các đảo tụy rất dồi dào và tất cả đều được dẫn lưu vào hệ mạch cửa của gan. Điều này khác với các tuyến nội tiết khác, cho thấy mô đích quan trọng nhất của đảo tụy chính là các tế bào gan.
 
@@ -1370,11 +1370,11 @@ Hai nhóm hormone chính của tụy là insulin và glucagon, đóng vai trò c
 - Tế bào alpha (tiết glucagon)
 - Tế bào F (tiết polypeptide tụy)
 
-## 2. HORMONE INSULIN
+## HORMONE INSULIN
 
 Insulin lần đầu tiên được phân lập từ tuyến tụy vào năm 1922 bởi Banting và Best. Đây là một phân tử protein có 51 acid amin, gồm hai chuỗi polypeptide A và B liên kết với nhau bằng hai cầu nối disulfide. Thành phần acid amin của insulin có sự khác biệt nhỏ giữa các loài khác nhau. Sự khác biệt này tuy không ảnh hưởng đến hoạt động sinh học, nhưng có thể tạo nên tính sinh miễn dịch nếu insulin của loài này được tiêm cho loài khác và gây ức chế các phân tử insulin ngoại sinh tiêm vào. Hiện nay, insulin người, sản xuất từ vi khuẩn bằng công nghệ tái tổ hợp DNA, đang được sử dụng để tránh hiện tượng tạo kháng thể kháng insulin.
 
-### 2.1. Quá trình sinh tổng hợp và chuyển hóa của insulin trong cơ thể
+### Quá trình sinh tổng hợp và chuyển hóa của insulin trong cơ thể
 
 Tương tự như các hormone polypeptide khác, insulin được tổng hợp tại các ribosome của tế bào beta. Gen quy định insulin nằm trên nhánh ngắn của nhiễm sắc thể 11, gồm hai đoạn intron và ba đoạn exon. Dạng preproinsulin mới tạo thành có kích thước lớn (với trọng lượng phân tử là 11.500 dalton) và không có chức năng, chứa một đoạn peptide tín hiệu gồm 23 acid amin sẽ bị loại bỏ khi đi vào lưới nội chất. Phần còn lại sau đó được gấp nếp, tạo liên kết disulfide và hình thành nên tiền hormone proinsulin (có trọng lượng phân tử là 9.000 dalton). Đoạn peptide nối hai chuỗi A và B của phân tử insulin, còn được gọi là peptide C (connecting peptide), có vai trò tạo thuận lợi cho sự gấp nếp. Peptide C sẽ được loại bỏ tại các túi chứa (vesicle) trước khi phóng thích insulin khỏi tế bào beta qua cơ chế xuất bào (exocytosis). Bình thường, 90 – 97% sản phẩm tạo ra là insulin (cùng một lượng tương tự của peptide C), phần nhỏ còn lại là proinsulin. Nồng độ của peptide C trong máu có thể được định lượng bằng phương pháp phóng xạ (RIA), cho phép đánh giá chức năng tế bào beta mà không bị ảnh hưởng bởi insulin ngoại sinh và proinsulin.
 
@@ -1389,11 +1389,11 @@ Tương tự như các hormone polypeptide khác, insulin được tổng hợp 
 
 Thời gian bán hủy của insulin trong vòng tuần hoàn là khoảng 5 phút. Khi đến mô đích, insulin sẽ gắn lên thụ thể đặc hiệu trên màng tế bào và khởi đầu cho lộ trình tín hiệu nội bào. Sau đó, các phân tử insulin – thụ thể được đưa vào tế bào bằng quá trình nhập bào và bị thoái giáng bởi các enzyme protease trong endosome. Các phân tử insulin còn lại không gắn lên thụ thể sẽ bị thoái biến tại gan bởi enzyme insulinase.
 
-### 2.2. Thụ thể của insulin tại tế bào đích
+### Thụ thể của insulin tại tế bào đích
 
 Thụ thể của insulin nằm trên màng của các tế bào đích, có trọng lượng phân tử vào khoảng 340.000 dalton, thuộc nhóm thụ thể liên kết với enzyme tyrosine kinase. Đây là một tetramer, gồm 4 tiểu đơn vị: 2 tiểu đơn vị alpha ở phía ngoài màng và 2 tiểu đơn vị beta xuyên màng. Cả bốn tiểu đơn vị đều được tổng hợp từ một mRNA duy nhất, sau đó được phân tách và liên kết với nhau bằng các cầu nối disulfide. Đoạn gen quy định thụ thể insulin gồm 22 exon, nằm trên nhiễm sắc thể số 19 ở người. Khi insulin đến gắn lên hai tiểu đơn vị alpha, chuỗi acid amin tyrosine nằm trên tiểu đơn vị beta sẽ bị phosphoryl hóa, trở thành một enzyme protein kinase, tiếp tục hoạt hóa các enzyme khác trong tế bào. Mặc dù insulin chỉ có 3 mô đích chính là mô gan, mô cơ xương và mô mỡ nhưng thụ thể của insulin lại được tìm thấy ở hầu hết cả các tế bào trong cơ thể.
 
-### 2.3. Sự vận chuyển glucose qua màng các tế bào trong cơ thể
+### Sự vận chuyển glucose qua màng các tế bào trong cơ thể
 
 Glucose được đưa vào các tế bào trong cơ thể thông qua hai cách:
 
@@ -1401,7 +1401,7 @@ Glucose được đưa vào các tế bào trong cơ thể thông qua hai cách:
 
 *(2)* Khuếch tán được tạo thuận lợi tại hầu hết các mô trong cơ thể qua các kênh GLUT (glucose transporter), xảy ra theo chiều gradient nồng độ và không cần tiêu tốn năng lượng lượng. Cấu tạo của các kênh GLUT hoàn toàn khác với các kênh SGLT. Có khoảng 7 loại kênh GLUT đã được phát hiện trong cơ thể, được đặt tên từ GLUT 1 – 7, mỗi loại có ái lực khác nhau đối với glucose và liên quan đến một vài chức năng đặc hiệu. Trong số đó, GLUT4 (glucose transporter 4) là kênh vận chuyển glucose nhạy cảm với sự kích thích từ insulin, hiện diện chủ yếu tại hai mô đích của insulin là mô mỡ và cơ xương.
 
-## 2.4. Lộ trình tín hiệu nội bào của insulin tại tế bào đích
+## Lộ trình tín hiệu nội bào của insulin tại tế bào đích
 
 [Hình: Hình 6.3. Lộ trình tín hiệu nội bào của insulin. Kết quả của chuỗi phản ứng trên dẫn đến nhiều đáp ứng khác nhau tại mô đích của insulin như: đưa kênh GLUT4 lên màng tế bào; vận chuyển glucose, acid amin, K+ vào nội bào; tổng hợp protein, tổng hợp lipid, tổng hợp glycogen, kích thích sự phát triển của cơ thể]
 Nhãn trong hình:
@@ -1457,7 +1457,7 @@ Insulin khi gắn vào thụ thể sẽ kích hoạt chức năng tyrosine kinas
 
 Ngoài ra, insulin còn tác động lên hệ thống các enzyme của quá trình đường phân (glycolysis), tạo thuận lợi để chuyển hóa glucose (đường 6 carbon) thành hai phân tử pyruvate (đường 3 carbon), khởi đầu cho sự tổng hợp chất béo trong các tế bào. Insulin cũng kích thích quá trình tổng hợp protein, đồng thời ức chế thoái giáng protein, do đó, thúc đẩy sự tăng trưởng.
 
-## 2.5. Chức năng của insulin trong cơ thể
+## Chức năng của insulin trong cơ thể
 
 Tác động sinh lý của insulin trên mô đích khá phức tạp, được chia thành ba nhóm: các hoạt động tức thời, các hoạt động trung gian và các hoạt động kéo dài. Chức năng chuyển hóa được nhắc đến nhiều nhất của insulin là làm giảm nồng độ glucose huyết. Ngoài ra, insulin còn nhiều tác động khác trên quá trình vận chuyển acid amin, vận chuyển điện giải, hoạt hóa các enzyme nội bào và góp phần vào sự phát triển cơ thể. Nhìn chung, các hoạt động của insulin đều hướng đến tăng dự trữ carbohydrate, protein và chất béo. Do đó, insulin còn được gọi là hormone của sự đồng hóa.
 
@@ -1497,7 +1497,7 @@ Tóm lại, insulin là hormone duy nhất trong cơ thể có chức năng làm
 | Hoạt động chung trên các mô trong cơ thể |
 | Tăng cường sự tăng trưởng, phát triển của tế bào |
 
-## 2.6. Điều hòa sự tiết insulin
+## Điều hòa sự tiết insulin
 
 Có nhiều yếu tố tham gia kiểm soát sự tiết insulin, trong đó quan trọng nhất là tăng nồng độ glucose huyết. Nồng độ acid amin huyết cũng có tác dụng kích thích bài tiết insulin nhưng yếu hơn so với glucose. Ngoài ra, trong cơ thể chỉ có một hormone duy nhất có tác động làm hạ glucose huyết là insulin, tất cả các hormone còn lại đều có tính đối kháng với insulin, đặc biệt là glucagon và cortisol. Do đó, khi có sự tăng bài tiết các hormone đối kháng, thì tế bào beta tụy cũng bị kích thích tăng tiết insulin để bù trừ.
 
@@ -1556,11 +1556,11 @@ Các hormone đối kháng với insulin như glucagon, cortisol, ACTH, epinephr
 - Các túi chứa insulin
 - Tiết Insulin
 
-# 3. HORMONE GLUCAGON
+# HORMONE GLUCAGON
 
 Glucagon là một hormone protein, gồm 29 acid amin, với trọng lượng phân tử 3.485 dalton, do các tế bào alpha của đảo tụy bài tiết. Nồng độ bình thường của glucagon trong huyết tương dao động vào khoảng 50 – 100 pg/mL. Mô đích chính của hormone này là mô gan và mô mỡ. Tác dụng của glucagon là làm tăng phóng thích glucose từ gan và acid béo từ mô mỡ, cùng với insulin giúp ổn định nồng độ glucose huyết, cung cấp nhiên liệu cho cơ thể tạo năng lượng.
 
-## 3.1. Tác dụng của glucagon trên mô đích
+## Tác dụng của glucagon trên mô đích
 
 Tại tế bào gan, sau khi gắn lên nhóm thụ thể màng liên kết protein G, glucagon sẽ làm tăng tạo AMP vòng (cAMP), dẫn đến tăng phóng thích glucose vào máu bằng hai cách:
 
@@ -1582,7 +1582,7 @@ Tại vùng hạ đồi, somatostatin có vai trò ức chế sự bài tiết h
 
 Như vậy, somatostatin có các vai trò chủ yếu như sau: (1) làm giảm vận động của dạ dày, ruột và túi mật; (2) làm giảm hoạt động bài tiết enzyme tiêu hóa của tuyến tụy và chức năng hấp thu dinh dưỡng của ruột non; (3) ức chế phóng thích hormone insulin và glucagon. Điều này dẫn đến làm kéo dài thời gian hấp thu thức ăn vào máu, đồng thời làm giảm sự tiêu dùng các chất được hấp thu, giúp tiết kiệm nguồn dinh dưỡng để sử dụng trong thời gian dài hơn.
 
-## 5. SỰ ĐIỀU HÒA NỒNG ĐỘ GLUCOSE HUYẾT
+## SỰ ĐIỀU HÒA NỒNG ĐỘ GLUCOSE HUYẾT
 
 Nồng độ glucose huyết là một chỉ số sinh học quan trọng, luôn được duy trì ở mức tối ưu cho hoạt động của cơ thể. Sự duy trì nồng độ glucose huyết hằng định có tầm quan trọng đặc biệt đối với các tế bào não, võng mạc, biểu mô ống sinh tinh, hồng cầu,... vì các cơ quan này gần như chỉ sử dụng glucose là nguồn năng lượng duy nhất. Glucose huyết lúc đói (sau nhịn ăn 8 giờ) bình thường dao động trong khoảng 70 – 100 mg/dL và glucose huyết 2 giờ sau ăn thường thấp hơn mức 140 mg/dL.
 
@@ -1643,9 +1643,9 @@ Trong huyết tương, calci chỉ tồn tại dưới hình thức vô cơ: kho
 
 Trên toàn bộ cơ thể, tuy chỉ có một lượng nhỏ ion calci tồn tại trong huyết tương, nhưng nồng độ của nó lại được điều hòa chặt chẽ bởi các hormone, đặc biệt là PTH (parathyroid hormone), calcitonin và calcitriol (1,25-dihydroxycholecalciferol). Các hormone này liên quan mật thiết đến hoạt động của ba cơ quan: đường tiêu hóa, xương và thận. Sự cân bằng phosphate trong máu cũng chịu sự ảnh hưởng chủ yếu bởi hormone PTH, ngoài ra còn có yếu tố FGF-23 (fibroblast growth factor 23) và đồng yếu tố Klotho (cofactor).
 
-## 1. HOẠT ĐỘNG CÂN BẰNG CALCI TRONG CƠ THỂ
+## HOẠT ĐỘNG CÂN BẰNG CALCI TRONG CƠ THỂ
 
-### 1.1. Hoạt động cân bằng calci tại đường tiêu hóa (Gastrointestinal calcium handling)
+### Hoạt động cân bằng calci tại đường tiêu hóa (Gastrointestinal calcium handling)
 
 Calci trong thức ăn được hấp thu tại ruột non theo hai cơ chế: (1) cơ chế chủ động xuyên qua màng tế bào (transcellular transport) nhờ các kênh TRPV6 (transient receptor potential vanilloid) tại lớp biểu mô của tá tràng và đoạn đầu hỗng tràng; (2) cơ chế thụ động nhờ các phân tử claudin-2 nằm tại khoảng kẽ giữa hai tế bào liền kề (paracellular transport) trên suốt chiều dài của ruột non. Theo cơ chế chủ động, khi vào bên trong tế bào, ion Ca$^{++}$ sẽ được các protein calbindin-D9k đưa về phía màng đáy bên và hấp thu lại vào máu nhờ hoạt động của hai bơm: NCX1 (Na$^+$/Ca$^{++}$ exchanger) và PMCA1b (plasma membrane Ca$^{++}$-ATPase 1b).
 
@@ -1664,13 +1664,13 @@ Các chất điện giải Na$^+$, K$^+$ và Cl$^-$ trong thức ăn được h�
 - NCX
 - Na$^+$
 
-### 1.2. Hoạt động cân bằng calci tại xương (Bone calcium handling): chu chuyển xương
+### Hoạt động cân bằng calci tại xương (Bone calcium handling): chu chuyển xương
 
 Hầu hết lượng calci cũng như phosphate trong cơ thể đều được dự trữ tại xương dưới hai dạng: tinh thể hydroxyapatite (dạng chủ yếu) với công thức ($\text{Ca}_{10}[\text{PO}_4]_6[\text{OH}]_2$) và một lượng ít các thể vô định hình nằm trong vùng đang tạo xương. Do đó, xương có vai trò là một cơ quan đệm, làm ổn định nồng độ calci và phosphate trong huyết tương. Quá trình đệm này phụ thuộc vào hoạt động của các tạo cốt bào (osteoblast) và các hủy cốt bào (osteoclast), dưới tác dụng điều hòa từ các hormone PTH (parathormone), calcitriol và calcitonin. Bên cạnh các tinh thể vô cơ hydroxyapatite, xương còn được cấu tạo bởi thành phần thứ hai rất quan trọng, chính là các phân tử collagen tip 1 trong chất nền gian bào (osteoid matrix), một “sản phẩm” sinh ra từ các tạo cốt bào.
 
 Quá trình huy động calci và phosphat từ xương, hay sự hủy xương (bone resorption), là quá trình mà các hủy cốt bào phá vỡ mô xương và chuyển các khoáng chất vào máu. Hủy cốt bào là những tế bào đa nhân (multi-nucleated cells) chứa nhiều ty thể và lysosome, hiện diện trên lớp ngoài của xương, ngay bên dưới cốt mạc (periosteum). Các hủy cốt bào tiết ra nhiều loại enzyme khác nhau, trong đó quan trọng nhất là collagenase dẫn đến sự phóng thích các ion Ca$^{++}$, Mg$^{++}$ và phosphate vào dịch ngoại bào. Quá trình hủy xương cũ bởi các hủy cốt bào luôn diễn ra đan xen với quá trình tạo xương mới (bone remodelling) bởi các tạo cốt bào, giúp duy trì sức bền của xương, cũng như thăng bằng calci và phosphate huyết tương. Trong thời kỳ phát triển, sự tạo xương ưu thế hơn sự hủy xương; nhưng ở người lớn tuổi, cân bằng sẽ diễn ra theo chiều ngược lại.
 
-### 1.3. Hoạt động cân bằng calci tại thận (Renal calcium handling)
+### Hoạt động cân bằng calci tại thận (Renal calcium handling)
 
 Tại các đơn vị nephron, chỉ có dạng ion Ca$^{++}$ tự do (không gắn với protein) mới được lọc qua cầu thận. Khi đi xuống hệ thống ống thận, 97 – 99% ion Ca$^{++}$ sẽ được tái hấp thu trở lại, trong đó khoảng 70% được vận chuyển kết hợp với ion Na$^+$ tại ống lượn gần. Đoạn cành dày của quai Henle sẽ tiếp tục tái hấp thu 20% ion Ca$^{++}$ trong dịch lọc nhờ các phân tử claudin-16 nằm tại khoảng kẽ giữa hai tế bào liền kề. Động lực cho sự vận chuyển thụ động ion Ca$^{++}$ tại quai Henle chính là dòng vận chuyển theo chiều ngược lại của các ion K$^+$ mang điện tích dương.
 
@@ -1689,11 +1689,11 @@ Tại các đơn vị nephron, chỉ có dạng ion Ca$^{++}$ tự do (không g�
 
 Phần ion Ca$^{++}$ còn lại trong dịch lọc (10 – 15%) sẽ được tái hấp thu tại ống lượn xa và ống góp qua sự vận chuyển chủ động bởi các kênh TRPV5 (transient receptor potential vanilloid 5) nằm trên màng đỉnh của tế bào biểu mô (apical membrane). Đây là cơ chế đóng vai trò trung tâm trong điều hòa cân bằng calci cho toàn cơ thể. Tương tự như tại ruột non, khi vào bên trong tế bào, ion Ca$^{++}$ sẽ gắn lên các protein calbindin-D9k và calbindin-D28k. Các protein này có vai trò đưa ion Ca$^{++}$ về phía màng đáy bên (basolateral membrane) và hấp thu lại vào máu nhờ hai bơm: NCX1 (Na$^+$/Ca$^{++}$ exchanger) và PMCA1b (plasma membrane Ca$^{++}$-ATPase 1b).
 
-## 2. ĐIỀU HÒA NỒNG ĐỘ CALCI TRONG HUYẾT TƯƠNG
+## ĐIỀU HÒA NỒNG ĐỘ CALCI TRONG HUYẾT TƯƠNG
 
 Nồng độ calci trong huyết tương được điều hòa bởi nhiều hormone khác nhau, bao gồm: PTH, vitamin D, FGF-23, calcitonin và estrogen.
 
-### 2.1. Vai trò của hormone PTH (parathyroid hormone)
+### Vai trò của hormone PTH (parathyroid hormone)
 
 PTH là một polypeptide được tiết ra bởi các tuyến cận giáp, đáp ứng với tình trạng giảm nồng độ ion Ca$^{++}$ trong huyết tương. Có 4 tuyến cận giáp trong cơ thể, nằm ngay sau tuyến giáp: hai tuyến ở cực trên và hai tuyến ở cực dưới tuyến giáp. Mỗi tuyến dài 6 mm, rộng 3 mm, dày 2 mm. Đầu tiên, PTH được tổng hợp tại các ribosome ở dạng preprohormone, là một protein có 110 acid amin. Sau đó, preprohormone được cắt ra thành prohormone có 90 acid amin, rồi được bộ máy Golgi chuyển hóa tiếp thành hormone chính thức có 84 acid amin với trọng lượng phân tử 9.500 dalton.
 
@@ -1728,7 +1728,7 @@ Tại xương, PTH tạo ra hai hiệu ứng khác nhau tùy vào mô hình bài
 
 Giảm nồng độ Ca⁺⁺ huyết tương kích thích tuyến cận giáp bài tiết nhanh PTH trong vài phút. Ngược lại, tăng nồng độ Ca⁺⁺ huyết tương có vai trò điều hòa ngược âm tính lên sự bài tiết PTH. Điều này là do hoạt động cảm nhận của các thụ thể nhạy cảm calci CaSR (calcium-sensing receptor) trên các tế bào tuyến cận giáp. Tăng calcitriol cũng có vai trò ức chế quá trình tổng hợp và bài tiết hormone PTH.
 
-## 2.2. Vai trò của hormone calcitriol
+## Vai trò của hormone calcitriol
 
 Vitamin D3 (cholecalciferol) là một hormone steroid tan trong lipid, có thể được tổng hợp tại da từ 7-dehydrocholesterol dưới tác động của tia cực tím trong ánh sáng mặt trời. Tuy nhiên, ở con người, vitamin D được cung cấp chủ yếu qua thức ăn ở dạng D2 (ergocalciferol). Tại gan, vitamin D tiếp tục trải qua phản ứng hydroxyl hóa với sự xúc tác của enzyme 25-hydroxylase (CYP27A1 hoặc CYP2R1), dẫn đến sự tạo thành 25-hydroxyvitamin D, hay còn gọi là calcidiol.
 
@@ -1738,13 +1738,13 @@ Calcitriol có vai trò làm tăng nồng độ calci huyết tương thông qua
 
 Calcitriol trong huyết tương được điều hòa bởi PTH, FGF-23, nồng độ calci và phosphate. PTH có vai trò kích hoạt enzyme 1-alpha-hydroxylase, thúc đẩy phản ứng tổng hợp calcitriol tại thận. Ngược lại, khi được bài tiết nhiều, calcitriol sẽ có tác dụng điều hòa âm tính lên các tuyến cận giáp, làm ức chế quá trình sản xuất và phóng thích hormone PTH. Do đó, ở các bệnh nhân suy thận mạn tính, khiếm khuyết tổng hợp calcitriol (làm mất cơ chế điều hòa ngược) được xem là một yếu tố nguy cơ quan trọng gây cường cận giáp thứ phát (secondary hyperparathyroidism). Ở trẻ em, thiếu hụt calcitriol cũng có thể đưa đến tình trạng còi xương. Yếu tố tăng trưởng nguyên bào sợi FGF-23, được sinh ra từ các tế bào xương (osteocyte) cũng tham gia điều hòa quá trình chuyển hóa vitamin D. Yếu tố này ức chế các gen CYP27B1 (mã hóa cho enzyme 1-alpha-hydroxylase) và kích thích các gen CYP24A1 (mã hóa cho enzyme 24-alpha-hydroxylase), kết quả là làm giảm tạo ra calcitriol.
 
-## 2.3. Vai trò của hormone calcitonin
+## Vai trò của hormone calcitonin
 
 Calcitonin do các tế bào C cận nang (parafollicular C cell) của tuyến giáp tiết ra. Các tế bào này chỉ chiếm 0,1% thể tích tuyến giáp, nằm trong mô kẽ, giữa các nang tuyến. Cấu tạo của calcitonin là một polypeptide 32 acid amin, với trọng lượng phân tử khoảng 3.400 dalton.
 
 Chức năng chính của calcitonin là ức chế các hủy cốt bào và quá trình huy động calci từ xương (bone resorption). Ngược lại với PTH, tăng Ca⁺⁺ huyết tương có vai trò kích thích tuyến giáp bài tiết calcitonin, trong khi giảm nồng độ Ca⁺⁺ dẫn đến ức chế phóng thích calcitonin. Hoạt động điều hòa của ion Ca⁺⁺ trên các tế bào cận nang cũng do các thụ thể CaSR đảm nhiệm (giống như PTH).
 
-## 2.4. Vai trò của calci huyết tương
+## Vai trò của calci huyết tương
 
 Nồng độ ion Ca⁺⁺ trong huyết tương cũng ảnh hưởng trực tiếp lên hoạt động cân bằng calci tại thận thông qua các thụ thể CaSR (calcium-sensing receptor) nằm trên các tế bào biểu mô ống thận.
 
@@ -1754,7 +1754,7 @@ Tại ống lượn xa và ống góp, kích hoạt thụ thể CaSR sẽ gây �
 
 [Hình 7.4. Vai trò trực tiếp của ion $\text{Ca}^{++}$ lên hoạt động cân bằng calci tại cành dày quai Henle (bên trái), tại ống lượn xa và ống góp (bên phải). Dấu "-" có nghĩa là ức chế, dấu "+" có nghĩa là kích thích. (CaSR: calcium-sensing receptor; PLA2: phospholipase A2; AA: acid arachidonic; 20-HETE: acid 20-hydroxieicosatetraenoic; ROMK: renal outer medullary potassium channel; NKCC2: $\text{Na}^+$-$\text{K}^+$-$\text{Cl}^-$ cotransporter 2; PKA: protein kinase A; PLC: phospholipase C; PMCA: plasma membrane $\text{Ca}^{++}$ ATPase)]
 
-## 3. HOẠT ĐỘNG CÂN BẰNG PHOSPHATE TRONG CƠ THỂ
+## HOẠT ĐỘNG CÂN BẰNG PHOSPHATE TRONG CƠ THỂ
 
 Quá trình hấp thu phosphate trong thức ăn tại ruột non chịu sự điều hòa của vitamin D, xảy ra qua hai con đường: phụ thuộc $\text{Na}^+$ (chủ động) và độc lập với $\text{Na}^+$ (thụ động). Con đường vận chuyển phụ thuộc $\text{Na}^+$ được thực hiện thông qua các kênh NaPi-IIb (sodium – phosphate cotransporters) dưới tác động kích thích của calcitriol. Trong khi đó, con đường độc lập với $\text{Na}^+$ (thông qua xuyên bào hoặc qua khoảng kẽ giữa hai tế bào) hầu như không được kiểm soát chặt chẽ, lý giải cho sự hấp thu mạnh mẽ phosphate ở những bệnh nhân thiếu vitamin D hoặc có bệnh thận mạn tính.
 
@@ -1764,7 +1764,7 @@ Tại thận, bình thường hầu hết phosphate trong dịch lọc sẽ đư
 
 [Hình 7.5. Trái: Sự hấp thu phosphate tại ruột non diễn ra chủ động thông qua các kênh NaPi-IIb (sodium-phosphate cotransporters) hoặc thụ động qua khoảng kẽ giữa hai tế bào (paracellular). Kênh NaPi-IIb được kích thích biểu hiện bởi calcitriol. Sự vận chuyển phosphate từ tế bào biểu mô vào máu tuần hoàn qua một kênh chưa được biết rõ (2015). Phải: Sự tái hấp thu phosphate tại ống lượn gần diễn ra chủ động thông qua các kênh NaPi-IIa và NaPi-IIc. Các kênh này bị ức chế bởi hormone PTH và FGF-23]
 
-## 4. ĐIỀU HÒA NỒNG ĐỘ PHOSPHATE TRONG HUYẾT TƯƠNG
+## ĐIỀU HÒA NỒNG ĐỘ PHOSPHATE TRONG HUYẾT TƯƠNG
 
 Ngưỡng thận đối với sự tái hấp thu phosphate tại ống lượn gần là chỉ số quan trọng nhất để xác định nồng độ phosphate trong huyết tương. Bình thường, sự tái hấp thu phosphate phụ thuộc vào các yếu tố chủ yếu sau đây: hàm lượng phosphate trong thức ăn, nồng độ phosphate huyết tương, hoạt động của hormone PTH, FGF-23 và calcitriol.
 
@@ -1826,11 +1826,11 @@ Hạ calci máu (hypocalcemia) là yếu tố chính kích thích sự giải ph
 4. Giải thích được cơ chế các biểu hiện của tăng glucose huyết.
 5. Trình bày được các xét nghiệm đánh giá rối loạn glucose huyết.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Đái tháo đường là một nhóm các bệnh chuyển hóa đặc trưng bởi tình trạng tăng glucose huyết do khiếm khuyết tiết insulin, khiếm khuyết tác động của insulin hoặc cả hai. Tần suất hiện mắc của đái tháo đường trên thế giới hiện nay gia tăng nhanh. Theo Liên đoàn Đái tháo đường Quốc tế, vào năm 2019 ước tính có 463 triệu người mắc đái tháo đường và dự đoán sẽ tăng lên 578 triệu vào năm 2030 và sẽ là 700 triệu vào năm 2045.
 
-## 2. PHÂN LOẠI ĐÁI THÁO ĐƯỜNG
+## PHÂN LOẠI ĐÁI THÁO ĐƯỜNG
 
 Đái tháo đường có thể phân thành các loại như trong Bảng 8.1.
 
@@ -1896,15 +1896,15 @@ Cân bằng glucose huyết phản ánh sự cân bằng giữa khẩu phần n�
 
 Hình 8.1. Điều hòa cân bằng glucose. Các cơ quan tham gia dự trữ, sản xuất và sử dụng glucose. Nguồn: Harrison's Principles of Internal Medicine 20th edition. The McGraw-Hill Education. 2018
 
-# 4. CƠ CHẾ BỆNH SINH
+# CƠ CHẾ BỆNH SINH
 
-## 4.1. Đái tháo đường típ 1
+## Đái tháo đường típ 1
 
-### 4.1.1. Nguyên nhân
+### Nguyên nhân
 
 95% trường hợp đái tháo đường típ 1 liên quan cơ chế tự miễn (gọi là típ 1A) và dưới 5% đái tháo đường típ 1 không tìm thấy nguyên nhân (típ 1B). Bệnh sinh đái tháo đường típ 1 có sự kết hợp của yếu tố di truyền, môi trường và miễn dịch dẫn đến hậu quả phá hủy tế bào beta tụy và giảm insulin.
 
-### 4.1.2. Dấu ấn tự miễn dịch
+### Dấu ấn tự miễn dịch
 
 Lúc mới chẩn đoán, đa số bệnh nhân da trắng bị đái tháo đường típ 1 có hiện diện tự kháng thể kháng tế bào beta lưu hành trong máu như: tự kháng thể kháng tiểu đảo (ICA: islet cell antibody), kháng thể kháng GAD65 (glutamic acid decarboxylase 65), kháng thể kháng insulin (IAA: insulin autoantibodies), tyrosine phosphase IA2 và zinc transporter 8 (ZnT8) (xem Bảng 8.2). Những tự kháng thể này thường xuất hiện nhiều tháng trước khi có tăng glucose huyết. Sau chẩn đoán, nồng độ tự kháng thể sẽ giảm theo thời gian bệnh.
 
@@ -1920,7 +1920,7 @@ Khi dùng insulin thì sẽ xuất hiện IAA. Các tự kháng thể kháng t�
 | Tyrosine phosphatase IA2 | 50 – 70 | 99 |
 | zinc transporter 8 (ZnT8) | 50 – 70 | 99 |
 
-### 4.1.3. Yếu tố gen
+### Yếu tố gen
 
 Người thân của bệnh nhân đái tháo đường típ 1 cũng có nguy cơ bị đái tháo đường típ 1. Nguy cơ này là 3% nếu có mẹ bị đái tháo đường típ 1 và là 6% nếu có ba bị đái tháo đường típ 1. Với anh em sinh đôi cùng trứng tỉ lệ cùng bị đái tháo đường típ 1 là 25 – 50%, điều đó chứng tỏ ảnh hưởng di truyền không phải là tuyệt đối.
 
@@ -1928,7 +1928,7 @@ Gen của hệ thống kháng nguyên phù hợp mô hay glycoprotein HLA có �
 
 Gen DR nguy cơ cao thường liên kết không đồng đều với gen DQ, gen này cũng làm tăng nguy cơ đái tháo đường típ 1. Đặc biệt là DQA1 \*0301, DQB1\*0302 (thường liên kết với DR4) và DQA1\*0501, DQB1\*0201 (thường kết hợp với DR3). Allel DQ cũng có tác dụng bảo vệ khi liên hệ với HLA-DR2. Nhóm có tính bảo vệ cao nhất là DQA1\*0102 và DQB1\*0602.
 
-### 4.1.4. Yếu tố môi trường
+### Yếu tố môi trường
 
 Yếu tố môi trường được cho là có thể là yếu tố khởi kích quá trình tự miễn gây giảm chức năng tế bào beta gồm: virus (coxsackie virus, rubella, enterovirus), protein sữa bò, thiếu vitamin D, các hóa chất độc như vacor (thuốc diệt chuột nitrophenylurea) và các chất độc phá hủy tế bào như hydrogen cyanid từ đậu tapioca bị biến chất hoặc rễ cây sắn. Nghiên cứu dịch tễ cho thấy bú sữa mẹ trong 6 tháng đầu sau sinh có thể là yếu tố bảo vệ không mắc đái tháo đường típ 1.
 
@@ -1993,13 +1993,13 @@ Trên thực tế có thể thấy một số bệnh nhân đái tháo đường
 
 Rối loạn tiết insulin của tế bào beta: lúc chẩn đoán đái tháo đường típ 2 khả năng tiết insulin của tế bào beta đã giảm khoảng 50%, quá trình rối loạn tiết insulin này đã xảy ra nhiều năm trước khi xuất hiện đái tháo đường típ 2 và tiếp tục tiến triển theo thời gian.
 
-### 4.2.3. Đề kháng insulin và rối loạn lipid
+### Đề kháng insulin và rối loạn lipid
 
 Đề kháng insulin ở mô mỡ dẫn tới ly giải mô mỡ làm tăng lượng acid béo tự do về gan, tăng tổng hợp VLDL (very low density lipoprotein) có nhiều triglyceride. Tình trạng này gây ra rối loạn lipid máu ở đái tháo đường típ 2: tăng triglyceride, giảm HDL (high-density lipoprotein) và tăng LDL (low-density lipoprotein) đậm đặc kích thước nhỏ. Có thể kèm theo bệnh gan nhiễm mỡ không do rượu và rối loạn chức năng gan.
 
-## 5. BIỂU HIỆN LÂM SÀNG
+## BIỂU HIỆN LÂM SÀNG
 
-### 5.1. Triệu chứng cơ năng và dấu hiệu thực thể
+### Triệu chứng cơ năng và dấu hiệu thực thể
 
 *Đái tháo đường típ 1:* khởi phát thường ở trẻ em và người trẻ, tuy nhiên có thể gặp ở bất kỳ tuổi nào. Khởi đầu với triệu chứng của tăng glucose huyết xảy ra nhanh.
 
@@ -2017,9 +2017,9 @@ Tăng huyết áp cũng thường hiện diện, nhất là ở bệnh nhân bé
 
 Một số bệnh nhân có thể phát hiện đái tháo đường típ 2 do nhập viện vì chẩn đoán hôn mê tăng áp lực thẩm thấu không có nhiễm ceton.
 
-### 5.2. Xét nghiệm đánh giá glucose huyết
+### Xét nghiệm đánh giá glucose huyết
 
-#### 5.2.1. Glucose nước tiểu
+#### Glucose nước tiểu
 
 Bình thường không có glucose trong nước tiểu. Khi glucose huyết tăng cao quá ngưỡng thận của glucose, tức glucose huyết trên mức 160 tới 180 mg/dL (8,9 tới 10,0 mmol/L) có thể thấy glucose niệu (+). Hiện nay không dùng xét nghiệm này để chẩn đoán và theo dõi điều trị đái tháo đường.
 
@@ -2027,12 +2027,12 @@ Xét nghiệm glucose niệu (+) trong một số trường hợp không phải 
 - Tiểu glucose do thận
 - Thai kỳ: 50% nữ có thai có glucose niệu (+), do thai nghén làm tăng độ lọc cầu thận, tăng thải glucose đến ống thận có thể làm xuất hiện glucose trong nước tiểu.
 
-#### 5.2.2. Que thử ceton nước tiểu và ceton máu mao mạch
+#### Que thử ceton nước tiểu và ceton máu mao mạch
 
 - Xét nghiệm bằng que thử nitroprusside (ví dụ: xét nghiệm Acetest) định tính thể ceton
 - Xét nghiệm ceton máu mao mạch đo beta hydroxybutyric: bình thường ceton máu mao mạch dưới 0,6 mmol/L. Nếu ceton máu mao mạch > 3 mmol/L, kèm glucose huyết tăng trên 300 mg/dL cần nhập viện.
 
-#### 5.2.3. Glucose huyết tương
+#### Glucose huyết tương
 
 Đánh giá kết quả glucose huyết tương khi nhịn đói 8 giờ.
 
@@ -2084,18 +2084,18 @@ Một số tình trạng gây HbA1c thấp giả:
 Một số tình trạng gây HbA1c cao giả: bệnh tăng thời gian sống hồng cầu (ví dụ: cắt lách), thiếu máu thiếu sắt.
 Như vậy, phải thận trọng khi xét nghiệm HbA1c ở dân số có tần suất cao bị bệnh lý hemoglobin. Có thể thay thế bằng xét nghiệm fructosamin máu để đánh giá kiểm soát glucose huyết.
 
-### 5.2.6. Xét nghiệm fructosamin huyết thanh
+### Xét nghiệm fructosamin huyết thanh
 Fructosamin huyết thanh được tạo thành do quá trình glycat hóa protein huyết thanh (chủ yếu là albumin). Thời gian bán hủy của do albumin ngắn hơn hemoglobin, do đó, fructosamin huyết thanh phản ánh tình trạng glucose huyết thời gian 1 – 2 tuần trước khi xét nghiệm. Bệnh lý gây giảm albumin sẽ làm fructosamin huyết thanh thấp giả.
 Có thể dùng fructosamin huyết thanh trong các trường hợp: bệnh lý hemoglobin, tán huyết.
 Giá trị bình thường fructosamin huyết thanh thay đổi tùy nồng độ albumin. Bình thường là 200 – 285 µmol/L khi albumin là 5 g/dL.
 
-### 5.2.7. Tự theo dõi glucose huyết mao mạch
+### Tự theo dõi glucose huyết mao mạch
 Đây là phương pháp đánh giá glucose huyết có ích lợi nhiều trong theo dõi và điều chỉnh chế độ điều trị. Mẫu máu mao mạch có thể lấy ở đầu ngón tay. Có một số loại máy đo glucose huyết cá nhân cho phép lấy mẫu máu những nơi khác như ở da mặt trước cẳng tay. Giảm tuần hoàn tới ngón tay (bệnh Raynaud, hạ huyết áp nặng) có thể gây glucose huyết mao mạch thấp giả.
 
-### 5.2.8. Theo dõi glucose liên tục
+### Theo dõi glucose liên tục
 Máy theo dõi đường glucose liên tục có bộ phận nhận cảm được đặt vào mô dưới da và đo liên tục nồng độ glucose tại mô kẽ trong nhiều ngày, tùy loại máy có thể 3 tới 14 ngày. Một vài hệ thống có thể truyền tín hiệu glucose tới smart phone hoặc tới máy bơm insulin. Có thể đặt báo động ngưỡng glucose huyết nguy hiểm ở mức hạ glucose huyết hoặc glucose huyết cao. Kết quả theo dõi glucose dịch mô kẽ liên tục cho phép đánh giá thay đổi glucose huyết, cơn hạ glucose huyết, ảnh hưởng của chế độ ăn uống lên glucose huyết giúp điều chỉnh kế hoạch điều trị kiểm soát đái tháo đường.
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Đái tháo đường là bệnh lý rối loạn chuyển hóa có tần suất ngày càng gia tăng. Loại đái tháo đường thường gặp nhất là đái tháo đường típ 2 và đái tháo đường típ 1 có cơ chế bệnh sinh và biểu hiện lâm sàng khác nhau. Hiểu rõ đặc điểm của các loại đái tháo đường giúp chẩn đoán và điều trị thích hợp cho từng bệnh nhân.
 
@@ -2155,11 +2155,11 @@ Rối loạn chức năng tuyến giáp nguyên phát là hậu quả của bấ
 
 Rối loạn chức năng giáp thứ phát do hậu quả của những thay đổi chức năng hoặc bệnh lý ở vùng hạ đồi, tuyến yên, gồm có cường giáp hay suy giáp thứ phát (hay trung ương).
 
-## 1. NHIỄM ĐỘC GIÁP
+## NHIỄM ĐỘC GIÁP
 
 Nhiễm độc giáp (Thyrotoxicosis) là tình trạng bệnh lý gây ra bởi tăng nồng độ hormone giáp do bất kỳ nguyên nhân nào. Cường giáp (Hyperthyroidism) là tình trạng nhiễm độc giáp tố do tuyến giáp tăng hoạt động chức năng sản xuất hormone làm tăng nồng độ hormone giáp trong máu. Nguyên nhân thường gặp của nhiễm độc giáp là do cường giáp như: Basedow, bướu giáp đa nhân hóa độc, nhân độc giáp. Tuy nhiên, trong thực hành lâm sàng hai thuật ngữ này hay được sử dụng lẫn lộn.
 
-### 1.1. Nguyên nhân và cơ chế bệnh sinh
+### Nguyên nhân và cơ chế bệnh sinh
 
 **Bảng 9.1. Nguyên nhân nhiễm độc giáp tố**
 
@@ -2184,7 +2184,7 @@ Nhiễm độc giáp (Thyrotoxicosis) là tình trạng bệnh lý gây ra bởi
 | Các u tiết hCG |
 | Nhiễm độc giáp tố thai kỳ (gestational thyrotoxicosis) |
 
-#### 1.1.1. Cường giáp tại tuyến giáp
+#### Cường giáp tại tuyến giáp
 
 **Bệnh Graves (hay Basedow)** là nguyên nhân thường gặp nhất của cường giáp (chiếm 50 – 80% trường hợp cường giáp) và thường gặp ở nữ hơn nam. Mặc dù nguyên nhân của bệnh Basedow vẫn chưa rõ, yếu tố di truyền tương tác với các kích thích từ môi trường đóng vai trò quan trọng trong bệnh sinh của bệnh lý tự miễn này. Trong bệnh Basedow, tự kháng thể kháng tuyến giáp tác dụng trực tiếp lên thụ thể TSH. Tự kháng thể này được gọi là kháng thể kích thích tuyến giáp (TSI hay Thyroid Stimulating Immunoglobulins), còn gọi là thyroid stimulating antibodies [TSAbs] hay thyroid receptor antibodies [TRAbs]). TSI gắn vào thụ thể TSH và có tác dụng giống như TSH, dẫn đến tăng kích thước của tuyến giáp (bướu giáp) và tăng tổng hợp hormone giáp, đặc biệt là triiodothyronine (T3). Tăng nồng độ hormone giáp dẫn đến các triệu chứng lâm sàng của cường giáp. TSH từ tuyến yên bị ức chế thông qua con đường ức chế ngược.
 
@@ -2206,11 +2206,11 @@ TSI cũng đóng vai trò quan trọng vào hai biểu hiện lâm sàng khác c
 
 Một tỉ lệ nhỏ bệnh nhân bị Basedow có nồng độ TSI rất cao có phù niêm trước xương chày. Cơ chế là do kháng thể kháng thụ thể TSH tương tác với nguyên bào sợi và huy động lympho T dẫn đến tạo thành hyaluronic acid ở dưới da và hạ bì. Biểu hiện này đôi khi gặp ở tay tạo thành ngón tay dùi trống (thyroid acropachy).
 
-### 1.1.2. Cường giáp do nhân độc tuyến giáp
+### Cường giáp do nhân độc tuyến giáp
 
 Khi có tình trạng tăng tiết TSH xảy ra trong giai đoạn dậy thì, có thai hay thiếu hụt iod và từ các rối loạn miễn dịch, sau nhiễm virus hay di truyền, tuyến giáp đáp ứng bằng cách to ra. Sự gia tăng số lượng nang tuyến là cơ chế bù trừ cho việc tăng nồng độ TSH. Khi không còn tình trạng bệnh lý cần làm tăng hormone giáp, tiết TSH dần dần trở về bình thường và tuyến giáp nhỏ lại, trở về kích thước ban đầu. Một số nang tuyến có thể không thể quay trở lại trạng thái ban đầu mà có tự động tính, vẫn tiếp tục tự sản xuất nhiều hormone giáp. Ngược lại, một số tế bào nang tuyến có thể không còn chức năng. Sự cân bằng giữa số lượng hormone giáp được sản xuất bởi các nhân tăng tự động tính và những tế bào tuyến giáp bình thường còn lại quyết định tình trạng bình giáp hay cường giáp.
 
-### 1.1.3. Bướu giáp đa nhân độc
+### Bướu giáp đa nhân độc
 
 Xảy ra khi có nhiều nhân tăng hoạt tính dẫn đến cường giáp. Nếu chỉ có một nhân tăng hoạt tính được gọi là bướu giáp đơn nhân hóa độc. Bệnh thường gặp ở những vùng thiếu hụt iod. Đột biến thụ thể TSH được phát hiện thấy ở đa số bướu giáp đơn nhân hóa độc.
 
@@ -2218,7 +2218,7 @@ Xảy ra khi có nhiều nhân tăng hoạt tính dẫn đến cường giáp. N
 
 **Quá tải iod:** quá tải iod tăng tổng hợp hormone giáp và gây cường giáp, thường gặp ở những bệnh nhân có bướu giáp đa nhân hay bệnh Basedow tiềm ẩn trước đó.
 
-### 1.1.4. Nhiễm độc giáp tố thoáng qua
+### Nhiễm độc giáp tố thoáng qua
 
 Viêm giáp bán cấp là một tình trạng viêm tuyến giáp không do vi khuẩn gặp sau nhiễm siêu vi vùng hầu họng. Bệnh nhân thường có sốt, đau vùng cổ và tuyến giáp lớn. Quá trình viêm thường dẫn đến nhiễm độc giáp tố nhẹ do giải phóng thyroglobulin và hormone giáp ở giai đoạn đầu, theo sau bởi suy giáp thoáng qua trước khi hồi phục các tế bào tuyến giáp, dẫn đến bình giáp.
 
@@ -2226,7 +2226,7 @@ Viêm giáp không đau (hay còn gọi là viêm giáp yên lặng) thường g
 
 **Amiodarone:** có thể gây cường giáp do quá tải iod (đã đề cập trên) hoặc do gây phá hủy tuyến giáp. Amiodarone cũng có thể gây suy giáp do tác dụng ức chế tổng hợp hormone giáp của iod liều cao.
 
-### 1.1.5. Cường giáp thứ phát
+### Cường giáp thứ phát
 
 **U tuyến yên tiết TSH:** hiếm gặp, đặc trưng bởi tăng nồng độ hormone giáp và nồng độ TSH không bị ức chế (bình thường hoặc tăng), có bướu giáp lan tỏa.
 
@@ -2234,7 +2234,7 @@ Viêm giáp không đau (hay còn gọi là viêm giáp yên lặng) thường g
 
 kỳ) làm tăng gắn vào thụ thể TSH từ đó tăng tạo thành hormone giáp gây triệu chứng cường giáp.
 
-### 1.2. Triệu chứng lâm sàng
+### Triệu chứng lâm sàng
 
 Tăng nồng độ hormone giáp dẫn đến tăng hoạt động chuyển hóa, tăng thân nhiệt và tăng đáp ứng của cơ quan đích với những kích thích của hệ thần kinh giao cảm. Trong số các cơ quan bị ảnh hưởng, rõ nét nhất gồm hệ thần kinh, tim mạch, tuyến giáp, mắt, da và cơ, rối loạn chuyển hóa và điều hòa thân nhiệt (Bảng 9.2).
 
@@ -2254,11 +2254,11 @@ Tăng nồng độ hormone giáp dẫn đến tăng hoạt động chuyển hóa
 | Thần kinh | Dễ bị kích thích, không tập trung, mệt mỏi, run, mất ngủ, thèm ăn, rối loạn cảm xúc | Chưa được hiểu rõ; có những thay đổi trong chuyển hóa ở não do tăng quá mức hormone giáp |
 | Phổi | Khó thở, giảm dung tích sống | Yếu cơ hô hấp |
 
-## 2. SUY GIÁP
+## SUY GIÁP
 
 Suy giáp xảy ra khi tuyến giáp giảm tổng hợp hormone tuyến giáp. Suy giáp nguyên phát là nguyên nhân thường gặp nhất.
 
-### 2.1. Nguyên nhân và cơ chế bệnh sinh suy giáp
+### Nguyên nhân và cơ chế bệnh sinh suy giáp
 
 **Bảng 9.3. Nguyên nhân suy giáp**
 
@@ -2394,7 +2394,7 @@ MỤC TIÊU HỌC TẬP
 4. Trình bày được các hậu quả của thiếu hụt glucocorticoid.
 5. Trình bày được các hậu quả của thiếu hụt aldosterone.
 
-## 1. KHÁI NIỆM CƠ BẢN VỀ TUYẾN THƯỢNG THẬN
+## KHÁI NIỆM CƠ BẢN VỀ TUYẾN THƯỢNG THẬN
 
 Tuyến thượng thận gồm hai phần là vỏ thượng thận và tủy thượng thận, với những chức năng khác biệt. Tủy thượng thận tiết ra các catecholamine (gồm adrenaline và noradrenaline) có tác dụng chủ yếu trên hệ tim mạch, làm co mạch, tăng sức co bóp cơ tim, tăng nhịp tim và tăng huyết áp. Sự thiếu hụt các hormone tủy thượng thận không gây ảnh hưởng đến chuyển hóa của cơ thể.
 
@@ -2402,7 +2402,7 @@ Vỏ thượng thận tiết ra ba hormone: cortisol (thuộc nhóm glucocortico
 
 Tuyến yên tiết ACTH điều hòa hoạt động của vỏ thượng thận. ACTH có tác dụng kích thích vỏ thượng thận bài tiết cortisol và DHEA. Vùng hạ đồi bài tiết CRH chỉ huy sự bài tiết ACTH của tuyến yên. Aldosterone ít chịu ảnh hưởng bởi ACTH, bởi còn được điều hòa qua hệ Renin – Angiotensin – Aldosterone, nồng độ natri và kali máu.
 
-## 2. ĐỊNH NGHĨA VÀ PHÂN LOẠI
+## ĐỊNH NGHĨA VÀ PHÂN LOẠI
 
 Suy tuyến thượng thận, còn được gọi suy tuyến thượng thận vỏ, là tình trạng thiếu hụt một, hai hoặc ba hormone của vỏ thượng thận, bao gồm hormone glucocorticoid (cortisol) mineralocorticoid (aldosterone) và androgen thượng thận (DHEA). Thường gặp nhất là tình trạng thiếu cortisol, có kèm hoặc không kèm thiếu aldosterone hoặc androgen. Trường hợp thiếu đơn độc aldosterone hoặc androgen ít gặp ở người lớn. Rối loạn tổng hợp một hormone do thiếu men bẩm sinh thường gặp ở trẻ em.
 
@@ -2410,7 +2410,7 @@ Suy thượng thận nguyên phát (có tên gọi là bệnh Addison) xảy ra 
 
 Suy thượng thận thứ phát xảy ra do thiếu ACTH từ tuyến yên. Suy thượng thận thứ phát dẫn đến thiếu hụt cortisol và androgen. Aldosterone thường không bị ảnh hưởng do tế bào vỏ thượng thận còn có sự điều hòa bài tiết từ hệ Renin – Angiotensin – Aldosterone và từ nồng độ các chất điện giải (natri và kali) trong máu.
 
-## 3. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Bảng 10.1. Nguyên nhân suy thượng thận mạn
 
@@ -2537,7 +2537,7 @@ Hạ glucose huyết thường gặp hơn vì thiếu đồng thời ACTH và ho
 
 # CHẨN ĐOÁN
 
-## 5.1. Chẩn đoán suy thượng thận nguyên phát
+## Chẩn đoán suy thượng thận nguyên phát
 
 Để xác định chẩn đoán, cần đánh giá khả năng đáp ứng của tuyến thượng thận với nghiệm pháp kích thích bằng ACTH tổng hợp (cosyntropin). Nghiệm pháp này thực hiện qua các bước:
 
@@ -2547,7 +2547,7 @@ Hạ glucose huyết thường gặp hơn vì thiếu đồng thời ACTH và ho
 
 Ở người bình thường, nồng độ cortisol huyết tương sau khi tiêm cosyntropin tăng cao hơn 18 µg/dL. Bệnh nhân Addison có nồng độ cortisol huyết tương lúc 08 giờ 00 thấp (kèm ACTH tăng cao) và nồng độ cortisol máu không tăng sau khi tiêm cosyntropin.
 
-## 5.2. Chẩn đoán suy thượng thận thứ phát
+## Chẩn đoán suy thượng thận thứ phát
 
 Bước đầu tiên là loại trừ suy trục tuyến yên – thượng thận do dùng glucocorticoid bằng cách hỏi kỹ bệnh sử và khám lâm sàng tìm biểu hiện của hội chứng Cushing. Các tổn thương vùng hạ đồi – tuyến yên thường dẫn đến thiếu nhiều hormone tuyến yên và suy nhiều tuyến nội tiết ngoại biên. Thiếu LH, FSH và TSH dẫn đến suy sinh dục và suy giáp, có thể phát hiện qua các triệu chứng cơ năng và khám lâm sàng. U tuyến yên tiết GH hoặc prolactin có thể gây triệu chứng bệnh to đầu chi hoặc vô kinh – tiết sữa.
 
@@ -2705,7 +2705,7 @@ Sự tích tụ mỡ xảy ra ở cả mô dưới da và trong ổ bụng, nh�
 
 [Hình: Các sơ đồ minh họa cơ chế bệnh sinh của hội chứng Cushing]
 
-### 3.2. Thay đổi da và mô dưới da
+### Thay đổi da và mô dưới da
 
 Sự gia tăng glucocorticoid ức chế fibroblast, dẫn đến mất collagen và mô liên kết. Da mỏng hơn, bụng xuất hiện nhiều vết rạn da, dễ bầm máu và vết thương chậm lành hoặc dễ nhiễm trùng da. Teo da làm da trong suốt, được mô tả “mỏng như giấy”, da nhăn ở vùng mu tay và khuỷu tay là những dấu hiệu có thể dễ quan sát nhất.
 
@@ -2719,27 +2719,27 @@ Da dễ bị bầm, những tổn thương nhỏ có thể đưa đến bầm m�
 
 Nhiễm nấm ở da, niêm như lang ben, nấm móng, candida miệng,...
 
-## 3.3. Ảnh hưởng lên cơ
+## Ảnh hưởng lên cơ
 
 Quá nhiều cortisol có thể làm tiêu hao cơ do quá trình dị hóa protein, giảm tổng hợp protein và đề kháng insulin ở cơ. Yếu cơ gốc chi là biểu hiện thường gặp, xảy ra trong khoảng 60% các trường hợp. Thường có những biểu hiện như khó khăn khi leo thang, ngồi dậy từ ghế hoặc từ giường mà không chống đỡ; mỏi cánh tay khi chải tóc hoặc sấy tóc.
 
-## 3.4. Tăng huyết áp
+## Tăng huyết áp
 
 Xảy ra trên khoảng 75 – 85% bệnh nhân có hội chứng Cushing. Bệnh sinh của tăng huyết áp có lẽ xuất phát từ hiệu quả mineralocorticoid của nồng độ cao cortisol trong máu. Ngoài ra, có thể do tăng tiết angiostensine, vì glucocorticoid làm tăng sự tổng hợp angiotensine tại gan. Các nghiên cứu trên thực nghiệm cũng cho thấy glucocorticoid có hiệu ứng tạo thuận lợi "permissive effect" trên trương lực mạch máu qua nhiều cơ chế: tăng tiết endothelin, tăng thu nhập Calci, tăng thụ thể alpha-adrenergic trên tế bào cơ trơn mạch máu, tăng nhạy cảm catecholamines. Ngược lại, glucocorticoid làm giảm hiệu quả dãn mạch của peptide natri lợi niệu tâm nhĩ (atrial natriuretic peptide), giảm NO (nitric oxide) ở tế bào nội mạch mạch máu.
 
-## 3.5. Rối loạn sinh dục
+## Rối loạn sinh dục
 
 Thường xảy ra ở bệnh nhân hội chứng Cushing do sự tăng tiết androgen thượng thận (ở nữ giới) và coritsol (ở cả nam và nữ) từ vỏ thượng thận. Ở phụ nữ chưa mãn kinh, cường androgen gây rậm lông, mụn, vô kinh và vô sinh. Tăng cortisol máu dường như có ảnh hưởng đến sự tiết theo xung của GnRH làm ức chế sự tiết LH và FSH theo xung. Nồng độ cao của cortisol còn ức chế sự tiết của LH. Chính vì vậy, tăng cortisol máu ở nữ giới dẫn đến rối loạn kinh nguyệt như mất kinh, thiểu kinh, đa kinh; ở nam giới, giảm tiết testosterone ở tinh hoàn mà sự tăng androgen thượng thận không bù đắp được. Do đó, bệnh nhân nam bị rụng lông, giảm libido hay bất lực; tinh toàn nhỏ, mềm.
 
-## 3.6. Ảnh hưởng trên mắt
+## Ảnh hưởng trên mắt
 
 Nồng độ cao cortisol trong máu có thể làm tăng nhẹ đến trung bình áp lực nội nhãn và có thể gây glaucoma, có lẽ liên quan đến việc làm phồng to những sợi collagen trong vùng lưới bè làm ảnh hưởng đến dẫn lưu thủy dịch. Chính vì vậy, có thể đưa đến đục thủy tinh thể dưới bao sau. Ngoài ra, một số bệnh nhân có thể bị giảm thị trường nếu u tuyến yên tiết ACTH chèn ép vào giao thoa thị.
 
-## 3.7. Những biến đổi về tâm thần
+## Những biến đổi về tâm thần
 
 Quá nhiều glucocorticoid thường đưa đến các triệu chứng tâm thần như hưng phấn, tăng cảm giác thèm ăn, cáu kinh, cảm xúc bất định và giảm libido. Nhiều bệnh nhân có biểu hiện mất tập trung và giảm trí nhớ, rối loạn giấc ngủ, thức dậy sớm. Một số các bệnh lý tâm thần kinh đáng lưu ý như trầm cảm kèm lo âu, loạn thần kèm hoang tưởng hoặc ảo giác, rối loạn hành vi kiểu tăng động cũng có thể xảy ra trên 50% bệnh nhân Cushing.
 
-### 3.8. Biến đổi trên xương và chuyển hóa calci
+### Biến đổi trên xương và chuyển hóa calci
 
 Glucocorticoid làm ức chế sự tạo xương và thúc đẩy sự hủy xương. Glucocorticoid tác động trực tiếp lên tế bào điều hòa chuyển hóa xương, cụ thể là ức chế sự biệt hóa của tạo cốt bào, thúc đẩy sự chết tế bào theo chương trình trên cả tế bào xương và tạo cốt bào, trong khi đó lại kéo dài đời sống của hủy cốt bào. Glucocorticoid còn tác động trên sự phóng thích GnRH gây suy sinh dục ở cả nam và nữ như đã trình bày, từ đó làm giảm đi những tác động có lợi của hormone sinh dục trên xương.
 
@@ -2751,11 +2751,11 @@ Hoại tử xương vô mạch (không nhiễm trùng), thường ở đầu xư
 
 Nồng độ cao glucocorticoid còn làm ức chế tăng trưởng ở trẻ bằng cách ức chế tiết GH, TSH và sự sản xuất somatomedin. Ngoài ra, glucocorticoid còn ức chế sụn tiếp hợp bằng cách ức chế sản xuất mucopolysaccharide, điều này dẫn đến giảm chất nền sụn xương và sự tăng sinh của đầu xương.
 
-### 3.9. Thay đổi đáp ứng viêm, miễn dịch
+### Thay đổi đáp ứng viêm, miễn dịch
 
 Quá nhiều glucocorticoid có thể làm thay đổi đáp ứng viêm bình thường khi bị nhiễm hoặc chấn thương. Ở mức độ phân tử, glucocorticoid hoạt hóa thụ thể glucocorticoid, điều chỉnh các yếu tố chuyển mã, ví dụ như NFκB (Nuclear factor kappaB), AP1 (activator protein 1) cần thiết cho sự chuyển mã của các gen tiền viêm và các yếu tố trung gian của miễn dịch. Glucocorticoid làm giảm số lượng tế bào lympho T CD4, ức chế cytokines liên quan đến $T_H1$, ức chế hoạt động của fibroblast, làm giảm sự phá vỡ thành tế bào vi khuẩn và tác nhân gây nhiễm khác. Vì vậy, sự gia tăng cortisol máu làm bệnh nhân dễ nhiễm bệnh liên quan đến đáp ứng miễn dịch tế bào như nhiễm lao, nấm.
 
-### 3.10. Rối loạn chuyển hóa glucose
+### Rối loạn chuyển hóa glucose
 
 Tăng glucocorticoid máu có thể đưa đến bất dung nạp glucose bằng nhiều con đường khác nhau. Đầu tiên, sự gia tăng cortisol kích thích tổng hợp glucose ở gan từ amino acid phóng thích bởi protein bị dị hóa. Sự gia tăng tân sinh đường tại gan do sự hoạt hóa enzyme glucose-6-phosphatase và phosphoenolpyruvate carboxykinase. Ngoài ra, còn ghi nhận sự tăng lượng glycogen và tăng tạo thể ceton. Ở mô ngoại biên, cortisol đối kháng với tác dụng của insulin, có lẽ do cơ chế ức chế phospho hóa glucose. Đái tháo đường xảy ra trong khoảng 10 – 15% bệnh nhân có hội chứng Cushing.
 
@@ -2822,15 +2822,15 @@ TÀI LIỆU THAM KHẢO
 2. Trình bày được các đặc điểm cơ bản về dược động của các nhóm thuốc điều trị đái tháo đường.
 3. Trình bày được các đặc điểm cơ bản về dược lực của các nhóm thuốc điều trị đái tháo đường.
 
-## 1. SINH LÝ ĐIỀU HÒA GLUCOSE HUYẾT
+## SINH LÝ ĐIỀU HÒA GLUCOSE HUYẾT
 
 Tuyến tụy nội tiết gồm các tiểu đảo Langerhans. Các tiểu đảo này có các tế bào tiết ra các hormone bao gồm tế bào $\alpha$ tiết ra glucagon có vai trò làm tăng glucose huyết, tế bào $\beta$ tiết ra insulin và amylin, tế bào $\delta$ tiết ra somatostatin.
 
-### 1.1. Insulin
+### Insulin
 
 Insulin do tế bào $\beta$ của tiểu đảo Langerhans tụy tiết ra dưới dạng proinsulin. Sau đó, proinsulin được phân giải thành insulin và C-peptid. Phân tử insulin là một polypeptid gồm hai chuỗi: chuỗi A có 21 acid amin, bên trong chuỗi A có một liên kết disulfua, chuỗi B có 30 acid amin, hai chuỗi này nối với nhau bằng hai cầu nối disulfua. Trong dung dịch, insulin có thể tồn tại dưới dạng đơn phân tử (monomer), nhị phân tử (dimer) và lục phân tử (hexamer). Khi ở dạng lục phân tử thì insulin liên kết với hai phân tử $\text{Zn}^{2+}$ và đây cũng là dạng dự trữ chính của insulin bên trong tế bào beta. Insulin và peptid C được chứa trong túi dự trữ nằm ở ngay bên dưới màng bào tương. Khi có kích thích tiết insulin sẽ đồng thời phóng thích một lượng peptid C tương đương vào trong hệ tĩnh mạch cửa. Phần lớn insulin sau khi tiết ra sẽ gắn vào thụ thể của nó và chuyển hóa bước đầu tại gan, còn peptid C không bị chuyển hóa tại gan. Do đó, nồng độ peptid C trong máu có thể được dùng để đánh giá tình trạng tiết insulin nội sinh.
 
-### 1.1.1. Cơ chế tiết insulin của tế bào $\beta$ tụy
+### Cơ chế tiết insulin của tế bào $\beta$ tụy
 
 Khi glucose huyết trong máu tăng, glucose sẽ vào trong tế bào $\beta$ qua kênh vận chuyển glucose GLUT2. Glucose sẽ được chuyển hóa để tạo ATP, nồng độ ATP trong tế bào tăng lên sẽ khóa kênh $\text{K}^+$ nhạy cảm ATP. Do đó, $\text{K}^+$ tích tụ trong tế bào tạo nên hiện tượng khử cực, làm mở kênh Ca cổng điện thế. $\text{Ca}^{2+}$ sẽ vào tế bào, kết hợp với calmodulin thông qua phản ứng phosphoryl hóa. Phức hợp $\text{Ca}^{2+} - \text{calmodulin}$ sẽ đưa các hạt chế tiết insulin đến sát màng tế bào và kết quả là insulin được phóng thích vào trong máu.
 
@@ -2939,11 +2939,11 @@ Bảng 12.2. Tác dụng của các hormone trên sự cân bằng năng lượn
 | GLP-1 | Hỗng tràng | Tế bào nội tiết tụy, dạ dày, não, tim | Tăng khối lượng tế bào β và tăng tiết insulin<br>Chậm làm trống dạ dày<br>Giảm cảm giác thèm ăn và tiết glucagon |
 | Leptin | Tế bào mỡ | Hệ thần kinh trung ương (vùng hạ đồi) | Cân bằng tín hiệu dự trữ năng lượng cho cơ thể<br>Giảm cảm giác thèm ăn |
 
-## 2. CÁC NHÓM THUỐC ĐIỀU TRỊ BỆNH ĐÁI THÁO ĐƯỜNG
+## CÁC NHÓM THUỐC ĐIỀU TRỊ BỆNH ĐÁI THÁO ĐƯỜNG
 
 Dựa trên cơ chế sinh lý điều hòa glucose huyết của cơ thể và các cơ chế bệnh sinh gây ra tình trạng tăng glucose huyết ở những bệnh nhân đái tháo đường típ 2, có các nhóm thuốc để kiểm soát glucose huyết bao gồm: insulin ngoại sinh, nhóm làm tăng tiết insulin, nhóm cải thiện tình trạng đề kháng insulin ở mô ngoại biên, nhóm ức chế hấp thu glucose ở ruột, nhóm ức chế tái hấp thu đường tại ống thận gần, nhóm tác động lên các hormone thuộc hiệu ứng incretin.
 
-### 2.1. Insulin
+### Insulin
 
 Insulin có thể tồn tại ở nhiều dạng: đơn phân, nhị phân và lục phân. Tuy nhiên, chỉ có ở dạng đơn phân thì phân tử insulin mới gắn kết được vào thụ thể để có tác dụng sinh học, chỉ khi ở nồng độ thấp, sinh lý (< 0,1 µmol/L) thì insulin ở dạng đơn phân. Ở nồng độ cao hơn (0,6 mmo/L) thì insulin ở dạng đơn phân. Trong môi trường pH trung tính và có ion kẽm thì tồn tại ở dạng lục phân (như khi ở trong túi dự trữ tế bào beta). Khi thay đổi các phân tử acid amin ở đầu tận C- của chuỗi B phân tử insulin có thể làm thay đổi sự hình thành thể nhị phân từ đó thay đổi thời gian tác dụng của insulin.
 
@@ -3031,15 +3031,15 @@ Insulin dạng hít được chứa trong những thiết bị điện cảm ứ
 
 NPH: Neutral Protamine Hagedorn, NPA: Neutral Protamine Aspart, NPL: Neutral Protamine Lispro
 
-### 2.1.4. Đường dùng
+### Đường dùng
 Insulin có bản chất là chuỗi polypeptide, do đó rất dễ bị phân hủy ở dạ dày ruột khi dùng đường uống. Insulin nhanh regular thường được tiêm dưới da, trong những trường hợp tăng glucose huyết cấp tính, insulin thường có thể được tiêm tĩnh mạch. Ngoài ra, còn có loại insulin dùng đường hít hoặc bơm insulin liên tục dưới da.
 
-### 2.1.5. Chỉ định của insulin
+### Chỉ định của insulin
 - Đái tháo đường típ 1
 - Đái tháo đường thai kỳ
 - Đái tháo đường típ 2: dùng cho các trường hợp sau: có biểu hiện tăng glucose huyết rõ, tăng glucose huyết dù đã dùng tối đa các thuốc viên hạ glucose huyết, mất bù do stress, nhiễm trùng, tăng ceton máu cấp nặng, can thiệp ngoại khoa, có thai, bệnh gan, thận và không dung nạp thuốc viên hạ glucose huyết.
 
-### 2.1.6. Tác dụng ngoại ý của insulin
+### Tác dụng ngoại ý của insulin
 - Hạ glucose huyết: là tác dụng ngoại ý thường gặp nhất và nghiêm trọng nhất
 - Loạn dưỡng mô mỡ tại vị trí tiêm (thường gặp thể phì đại): có thể làm chậm thời gian bắt đầu tác dụng của insulin và gia tăng nguy cơ hạ glucose huyết do insulin tích lũy từ mô mỡ sẽ phóng thích dần vào máu
 - Phản ứng dị ứng: thường gặp là loại phản ứng da tại chỗ điều hòa bởi IgE, ít gặp hơn là những phản ứng dị ứng toàn thân đe dọa tính mạng hoặc đề kháng insulin liên quan đến kháng thể IgG.
@@ -3076,7 +3076,7 @@ Tác dụng ngoại ý: hạ glucose huyết là tác dụng ngoại ý thườn
 
 Các tác dụng ngoại ý khác bao gồm đỏ da (ở 3% trường hợp bệnh nhân), buồn nôn, nôn. Ít gặp hơn là những phản ứng huyết học như giảm bạch cầu, giảm tiểu cầu và thiếu máu tán huyết.
 
-### 2.2.2. Meglitinide
+### Meglitinide
 
 Repaglinide và nateglinide là những hợp chất meglitinide. Thuốc được hấp thu nhanh, có tác dụng hạ glucose huyết trong thời gian ngắn. Thuốc được uống trước ăn để kiểm soát glucose huyết sau ăn. Thuốc kích thích tế bào β-tụy tăng tiết insulin bằng cách ức chế kênh $K^+$ nhạy cảm ATP.
 
@@ -3108,7 +3108,7 @@ Thuốc có thể được uống trước ăn 30 phút hoặc ngay trước b�
 | Repaglinide | 1 | 1 – 16 | | |
 | Nateglinide | 60 | 60 – 180 | 1 giờ | 4 giờ |
 
-### 2.2.3. Biguanide
+### Biguanide
 
 Nhóm biguanide bao gồm metformin và phenformin. Phenformin hiện không còn sử dụng vì làm tăng nguy cơ toan chuyển hóa do acid lactic.
 
@@ -3135,7 +3135,7 @@ Bảng 12.7. Chỉ định metformin theo độ lọc cầu thận ước tính
 
 eGFR: độ thanh lọc cầu thận ước tính
 
-### 2.2.4. Thiazolidinedione (TZD)
+### Thiazolidinedione (TZD)
 
 Nhóm thiazolidinedione bao gồm trioglitazone, rosiglitazone và pioglitazone.
 
@@ -3153,7 +3153,7 @@ Pioglitazone còn có tác dụng làm giảm triglycerides và tăng HDL choles
 
 Troglitazone bị rút khỏi thị trường do có khả năng gây ra tử vong do suy gan. Mặc dù rosiglitazone và pioglitazone không được báo cáo là có khả năng gây hoại tử tế bào gan, tuy nhiên, những bệnh nhân có bệnh gan hoạt động hoặc có ALT tăng gấp 2,5 lần so với bình thường không khuyến cáo sử dụng. Chức năng gan nên được kiểm tra trước khi điều trị và định kỳ sau đó.
 
-### 2.2.5. Thuốc ức chế hấp thu glucose ở ruột non
+### Thuốc ức chế hấp thu glucose ở ruột non
 
 Thuốc ức chế hấp thu glucose ở ruột non hay thuốc ức chế men α-glucosidase bao gồm acarbose, miglitol và voglibose.
 
@@ -3174,11 +3174,11 @@ và miglitol có tác dụng ức chế men glucoamylase và α-amylase, sucrose
 | Acarbose | 50, 100 | 25 – 300 |
 | Miglitol | 25, 50, 100 | 25 – 300 |
 
-### 2.2.6. Thuốc tác động lên hiệu ứng incretin
+### Thuốc tác động lên hiệu ứng incretin
 
 Khi sử dụng cùng một lượng glucose, nhưng nếu dùng đường uống thì nồng độ insulin trong máu cao hơn so với dùng đường tĩnh mạch. Hiện tượng này xảy ra do hiệu ứng incretin, khi uống glucose sẽ kích thích tế bào ruột non tiết ra các hormone ruột gồm glucagon-like peptide-1 (GLP-1) và glucose-dependent insulinotropic peptide (GIP) có tác dụng kích thích tế bào β-tụy tiết insulin. Tác dụng của GLP-1 phụ thuộc vào glucose tức là khi glucose huyết tăng thì insulin máu tăng, khi glucose huyết bình thường thì insulin không tăng. Bên cạnh đó, GLP-1 còn có tác dụng ức chế tế bào α-tụy tiết glucagon, chậm làm trống dạ dày, làm giảm sự chết tế bào theo chương trình, làm giảm cảm giác thèm ăn. GLP-1 nhanh chóng bị bất hoạt bởi men dipeptidyl peptidase-4 (DPP-4) và các men khác như endopeptidase-24.11 và được thải trừ qua thận.
 
-### 2.2.7. Thuốc đồng vận thụ thể GLP-1
+### Thuốc đồng vận thụ thể GLP-1
 
 Thuốc đồng vận thụ thể GLP-1 có cấu trúc phân tử gần giống như phân tử GLP-1 nội sinh, nhưng không bị bất hoạt bởi men DPP-4. Thuốc đồng vận thụ thể GLP-1 bao gồm exenatide, liraglutide, albiglutide, dulaglutide. Ngoài tác dụng có lợi trên glucose huyết, thuốc đồng vận thụ thể GLP-1 còn có tác dụng giảm cân (phụ thuộc liều), giảm huyết áp, cải thiện lipid máu (giảm cholesterol toàn phần và LDL-cholesterol). Liraglutide và semaglutide trong nghiên cứu cho thấy giảm nguy cơ bị biến cố tim mạch xơ vữa trên bệnh nhân đái tháo đường típ 2 đã có bệnh tim mạch hoặc có các yếu tố nguy cơ tim mạch.
 
@@ -3196,7 +3196,7 @@ Dulaglutide gồm hai phân tử GLP-1 analog tạo liên kết cộng hóa tr�
 
 **Tác dụng ngoại ý:** tác dụng ngoại ý thường gặp là chán ăn, buồn nôn, nôn, tiêu chảy và táo bón. Tăng nguy cơ viêm tụy. Ngoài ra, còn ghi nhận vài ca suy thận và tổn thương thận cấp khi dùng exenatide. Các bệnh nhân này có tiền căn bệnh thận trước đó hay có yếu tố nguy cơ gây tổn thương thận. Thuốc cũng liên quan tới viêm tụy và ung thư giáp thể tủy (ung thư tế bào C) trên chuột. Chống chỉ định dùng thuốc trên những bệnh nhân có tiền sử gia đình hay bản thân mắc ung thư tuyến giáp dạng tủy hay hội chứng đa u tuyến nội tiết (Multiple endocrine neoplasia, MEN) típ 2. Ngoài ra, thuốc còn có tác dụng giảm cân, tác dụng này phụ thuộc liều.
 
-### 2.2.8. Thuốc ức chế men DPP-4
+### Thuốc ức chế men DPP-4
 
 Thuốc ức chế men DPP-4 bao gồm sitagliptin, saxagliptin, vildagliptin, linagliptin.
 
@@ -3244,7 +3244,7 @@ Thuốc không có tác dụng trên bệnh nhân có bệnh thận mạn. Chố
 | Dapagliflozin | Viên 5, 10 mg | 5 – 10 mg |
 | Empagliflozin | Viên 10, 25 mg | 10 – 25 mg |
 
-### 2.2.10. Amylin analog
+### Amylin analog
 
 Amylin là peptide có 27 acid amin có trong những túi tiết insulin, được tiết vào máu cùng với insulin. Amylin có tác dụng giảm tiết glucagon, chậm làm trống dạ dày và làm giảm cảm giác thèm ăn. Pramlintide là protein amylin analog. Thuốc có thể sử dụng cho bệnh nhân đái tháo đường típ 1 đang điều trị với insulin hoặc bệnh nhân đái tháo đường típ 2 chưa kiểm soát tốt glucose huyết sau ăn. Thuốc được hấp thu nhanh chóng sau tiêm dưới da, đạt nồng độ đỉnh sau 20 phút, thời gian tác dụng khoảng 150 phút. Thuốc được chuyển hóa và đào thải qua thận.
 
@@ -3301,7 +3301,7 @@ TÀI LIỆU THAM KHẢO
 
 Các thuốc glucocorticoid được tổng hợp dựa trên khuôn mẫu cấu trúc của cortisol. Cortisol là glucocorticoid nội sinh, là một hormone của vỏ thượng thận (do tế bào lớp bó, lớp lưới của vỏ thượng thận sản xuất từ tiền chất là cholesterol). Hormone này có rất nhiều vai trò trong cơ thể như ảnh hưởng đến quá trình chuyển hóa đường, đạm, mỡ, tác động lên hành vi, nhận thức, học hỏi, trí nhớ, điều hòa quá trình kháng viêm, chống dị ứng, ức chế miễn dịch,... Ở người lớn khỏe mạnh khi không có tình trạng stress, lượng cortisol tiết ra khoảng 10 – 20 mg/ngày. Cortisol tiết trong ngày chịu sự điều hòa của trục hạ đồi – tuyến yên – vỏ thượng thận, theo nhịp ngày đêm, cũng như đáp ứng với tình trạng stress.
 
-## 1. THUỐC GLUCOCORTICOID (GLUCOCORTICOID TỔNG HỢP)
+## THUỐC GLUCOCORTICOID (GLUCOCORTICOID TỔNG HỢP)
 
 Dựa trên khuôn mẫu cấu trúc của cortisol, các nhà bào chế đã thay đổi cấu trúc hóa học ban đầu để tạo nên các thuốc mới, vẫn mang đặc tính glucocorticoid như kháng viêm, kháng dị ứng, ức chế miễn dịch,... nhưng thay đổi về sự hấp thu, gắn kết với protein, tốc độ chuyển hóa, bài tiết, tính thấm qua màng và ái lực với thụ thể, từ đó làm thay đổi tính đặc hiệu và tiềm lực của thuốc. Nối đôi ở vị trí carbon 4 – 5 và nhóm keto ở vị trí carbon 3 của vòng A rất quan trọng cho hoạt tính glucocorticoid và mineralocorticoid. Nhóm hydroxyl ở vị trí carbon 11 ($11\beta$-hydroxyl) của vòng C cần thiết cho hoạt tính glucocorticoid nhưng không tạo ra hoạt tính mineralocorticoid, nhóm hydroxyl ở vị trí carbon 21 của vòng D có ở tất cả corticoisteroid tự nhiên và tổng hợp, cần thiết cho hoạt tính mineralocorticoid.
 
@@ -3374,7 +3374,7 @@ Sự hấp thu của thuốc thoa phụ thuộc vào nhiều yếu tố:
 - Vùng da mỏng hay bị tổn thương hấp thu thuốc tốt hơn vùng da bình thường
 - Tuổi của bệnh nhân: trẻ sơ sinh và trẻ nhỏ hấp thu tốt hơn do lớp sừng mỏng hơn da người lớn.
 
-## 1.3. Cơ chế tác dụng của thuốc glucocorticoid
+## Cơ chế tác dụng của thuốc glucocorticoid
 
 Thuốc glucocorticoid xâm nhập qua màng tế bào và gắn vào thụ thể của nó trong bào tương tạo thành phức hợp. Phức hợp này nhị hợp với phức hợp khác (giống nó) sau đó được vận chuyển vào nhân, gắn vào yếu tố hoạt hóa gen liên quan đến GRE (glucocorticoid response element: yếu tố đáp ứng với glucocorticoid), có vai trò ức chế hoặc hoạt hóa biểu hiện gen. Các gen đặc hiệu được biểu lộ và có sự sao chép của RNA thông tin, protein đặc hiệu được tổng hợp để phát huy tác dụng của glucocorticoid. Dù các thụ thể đối với glucocorticoid giống nhau ở nhiều mô nhưng các protein được tổng hợp thay đổi rất nhiều tùy theo mô đích và do đó phát huy các tác dụng khác nhau ở các mô khác nhau.
 
@@ -3521,7 +3521,7 @@ Những bệnh nhân sử dụng glucocorticoid có thể có loét dạ dày v�
 
 Hình 13.6. Cơ chế gây loét. Men cyclooxygenase 1 (COX1) hiện diện ở hầu hết các mô, bao gồm: tiểu cầu và dạ dày, giúp chuyển acid arachidonic thành các dẫn chất prostaglandin. Ở tiểu cầu, COX1 hoạt động để tổng hợp thromboxane và tại dạ dày: COX1 tham gia quá trình tổng hợp prostaglandin bảo vệ tế bào. Cyclooxygenase 2 (COX2) hiện diện ở não, thận và các vùng bị viêm. Do corticoid ức chế men PLA2 (men này chuyển phospholipid màng tế bào thành arachidonic acid), do đó, ức chế sự tạo thành prostaglandin bảo vệ dạ dày
 
-### 4.2.4. Bệnh cơ
+### Bệnh cơ
 
 Yếu cơ, đặc biệt là những cơ gốc chi, có thể xảy ra cho những bệnh nhân dùng glucocorticoid liều cao. Cần chú ý tác dụng gây yếu cơ của glucocorticoid khi chỉ định cho bệnh nhân hen hoặc bệnh phổi tắc nghẽn mạn tính vì có thể làm giảm thêm chức năng hô hấp của bệnh nhân.
 
@@ -3623,7 +3623,7 @@ D. Oxytocin
 3. Mô tả các đặc điểm căn bản về dược lực học.
 4. Biết cách lựa chọn thuốc điều trị trong một số tình huống lâm sàng điển hình.
 
-## 1. HORMONE TUYẾN GIÁP
+## HORMONE TUYẾN GIÁP
 
 Triiodothyronine (T3) (3,5,3'-triiodo-L-thyronine) Thyroxine (T4) (3,5,3',5'-tetraiodo-L-thyronine)
 
@@ -3631,11 +3631,11 @@ Triiodothyronine (T3) (3,5,3'-triiodo-L-thyronine) Thyroxine (T4) (3,5,3',5'-tet
 
 **Hình 14.1. Cấu trúc hóa học của hormone tuyến giáp**
 
-### 1.1. Hóa học
+### Hóa học
 
 Tất cả các phân tử hormone tuyến giáp xuất hiện trong tự nhiên đều là đồng phân levo (L). Đồng phân dextro (D) tổng hợp của thyroxine, dextrothyroxine chỉ có khoảng 4% hoạt tính sinh học so với đồng phân L, cho thấy khả năng ức chế bài tiết TSH và điều trị suy giáp kém hơn.
 
-### 1.2. Dược động học
+### Dược động học
 
 Thyroxine (T4) được hấp thu tốt nhất ở tá tràng và hồi tràng; sự hấp thu bị ảnh hưởng bởi các yếu tố bên trong lòng ruột như thức ăn, thuốc, tính acid của dạ dày và hệ vi sinh đường ruột. Sinh khả dụng đường uống của hiện tại các chế phẩm của L-thyroxine trung bình là 70 – 80%. Ngược lại, thyronine (T3) được hấp thu gần như hoàn toàn 95%. Sự hấp thu T3 và T4 không bị ảnh hưởng bởi tình trạng suy giáp nhẹ nhưng có thể bị giảm trong phù niêm hồi tràng nặng trong suy giáp nặng. Đây là các yếu tố quan trọng trong việc quyết định chuyển đổi từ đường uống sang đường tiêm và đường tiêm tĩnh mạch thường được ưa chuộng cho cả hai hormone trong trường hợp hôn mê suy giáp. Ở những bệnh nhân bị cường giáp, sự chuyển hóa, thải trừ T4 và T3 tăng nên thời gian bán hủy giảm. Ngược lại, ở bệnh nhân suy giáp thải trừ T3, T4 giảm, do đó, thời gian bán hủy tăng.
 
@@ -3682,9 +3682,9 @@ Bảng 14.1. Dược động học của hormone giáp tổng hợp
 
 F = Bioavailability: sinh khả dụng, $T_{1/2}$: thời gian bán hủy
 
-# 2. THUỐC KHÁNG GIÁP
+# THUỐC KHÁNG GIÁP
 
-## 2.1. Thioamides
+## Thioamides
 
 Các thuốc nhóm thioamides bao gồm methimazole và propylthiouracil là thuốc chủ lực điều trị cường giáp. Methimazole mạnh hơn khoảng mười lần so với propylthiouracil.
 
@@ -3695,7 +3695,7 @@ Các thuốc nhóm thioamides bao gồm methimazole và propylthiouracil là thu
 
 Hình 14.2. Cấu trúc hóa học của thioamides
 
-### 2.1.1. Dược động học
+### Dược động học
 
 Methimazole được hấp thu hoàn toàn nhưng với tốc độ thay đổi. Thuốc nhanh chóng được tích lũy trong mô tuyến giáp và có thể tích phân phối tương tự như của propylthiouracil. Bài tiết chậm hơn so với propylthiouracil; 65 – 70% của một liều được tìm thấy trong nước tiểu trong 48 giờ. Ngược lại, propylthiouracil được hấp thu nhanh chóng, đạt đến nồng độ đỉnh trong huyết thanh sau 1 giờ. Sinh khả dụng 50 – 80% có thể là do hấp thu không hoàn toàn hoặc do hiệu ứng chuyển hóa bước đầu ở gan lớn. Thể tích phân phối xấp xỉ tổng lượng nước cơ thể với tích lũy trong tuyến giáp. Hầu hết một liều uống propylthiouracil được đào thải qua thận dưới dạng glucuronide bất hoạt trong vòng 24 giờ.
 
@@ -3703,11 +3703,11 @@ Mặc dù thời gian bán hủy ngắn trong huyết tương của các thuốc
 
 Cả hai thioamide đều vượt qua hàng rào nhau thai và tập trung ở tuyến giáp thai nhi, do đó phải thận trọng khi sử dụng các thuốc này trong thai kỳ. Vì nguy cơ thai nhi suy giáp, cả hai thioamide đều được phân loại là thuộc nhóm D trong thai kỳ theo FDA. Propylthiouracil thích hợp hơn trong ba tháng đầu thai kỳ vì: (1) nó liên kết với protein mạnh hơn, do đó, khó qua nhau thai, (2) methimazole có thể liên quan đến dị tật bẩm sinh bất sản da đầu mặc dù hiếm gặp. Cả hai thioamide được tiết ra ở nồng độ thấp trong sữa mẹ, được coi là an toàn cho trẻ bú sữa mẹ.
 
-### 2.1.2. Dược lực học
+### Dược lực học
 
 Tác động chính là ngăn chặn sự tổng hợp hormone bằng cách ức chế phản ứng xúc tác của men peroxidase tuyến giáp và ngăn chặn hữu cơ hóa $I_2$. Ngoài ra, thuốc ức chế bắt cặp của iod và tyrosine. Thuốc không chặn sự hấp thu $I^-$ vào tuyến giáp. Propylthiouracil còn ức chế quá trình khử iod ngoại biên của T4 và T3, còn methimazole thì không có tác dụng này. Do thuốc ức chế lên sự tổng hợp hormone chứ không ức chế phóng thích hormone, do đó, các thuốc này khởi phát tác dụng chậm, thường cần 3 – 4 tuần để kho dự trữ của T4 dùng hết, sau đó nồng độ hormone giáp mới kiểm soát được.
 
-### 2.1.3. Tác dụng ngoại ý
+### Tác dụng ngoại ý
 
 Phản ứng bất lợi với thioamide xảy ra ở 3 – 12% người bệnh được điều trị. Hầu hết các phản ứng xảy ra sớm, đặc biệt là buồn nôn và rối loạn dạ dày ruột. Thay đổi cảm nhận về hương vị hoặc mùi có thể xảy ra với methimazole. Tác dụng phụ phổ biến nhất là nổi phát ban dát sẩn (4 – 6%), đôi khi đi kèm sốt. Tác dụng phụ hiếm gặp như nổi mề đay toàn thân, viêm mạch, phản ứng giống lupus, nổi hạch, giảm prothrombin máu, viêm da tróc, cơ viêm gan nặng, đôi khi dẫn đến tử vong, vì vậy tránh dùng ở trẻ em và người lớn trừ khi không có lựa chọn nào khác. Vàng da tắc mật là phổ biến với methimazole hơn là propylthiouracil. Có thể bị tăng mức transaminase không có triệu chứng.
 
@@ -3787,27 +3787,27 @@ Vì có thể tương tác với một số loại thực phẩm (ví dụ, cám
 
 Độc tính của levothyroxine liên quan trực tiếp đến nồng độ hormone. Ở trẻ em, dấu hiệu độc tính của levothyroxine có biểu hiện bồn chồn, mất ngủ, đẩy nhanh sự trưởng thành và tăng trưởng xương. Ở người lớn, triệu chứng ngộ độc gồm có hồi hộp, không chịu được nóng, cơn đánh trống ngực, nhịp tim nhanh hoặc giảm cân. Nếu những triệu chứng này xuất hiện, phải đo nồng độ huyết thanh TSH và FT4, sẽ giúp xác định có phải là do nồng độ thyroxine trong máu tăng quá mức hay không. Điều trị quá mức levothyroxine kéo dài, đặc biệt ở bệnh nhân cao tuổi, có thể làm tăng nguy cơ rung nhĩ và tăng loãng xương.
 
-### 3.1.1. Suy giáp và bệnh động mạch vành
+### Suy giáp và bệnh động mạch vành
 
 Vì bệnh suy giáp thường xuyên xảy ra ở người lớn tuổi, bệnh thường liên quan đến bệnh động mạch vành tiềm ẩn. Điều trị suy giáp cần thận trọng để tránh thúc đẩy xuất hiện biến cố tim mạch.
 
-### 3.1.2. Hôn mê suy giáp
+### Hôn mê suy giáp
 
 Hôn mê suy giáp là tình trạng suy giáp nặng không được điều trị; biểu hiện yếu tăng dần, choáng váng, hạ thân nhiệt, hạ glucose huyết, giảm thông khí, hạ natri máu, nhiễm độc nước, sốc và tử vong. Hôn mê suy giáp là một cấp cứu nội khoa nên được điều trị tại khoa chăm sóc đặc biệt, đặt ống nội khí quản và thông khí cơ học có thể được yêu cầu. Các bệnh lý liên quan như nhiễm trùng hoặc suy tim phải được điều trị phù hợp. Bởi vì bệnh nhân bị hôn mê suy giáp hấp thụ thuốc kém từ các đường tiêu hóa, do đó, cần điều trị levothyroxine đường tĩnh mạch. Tiêm tĩnh mạch hydrocortisone nếu bệnh nhân có kèm suy tuyến thượng thận hoặc tuyến yên.
 
-### 3.1.3. Suy giáp và thai kỳ
+### Suy giáp và thai kỳ
 
 Do nhu cầu tăng, cần tăng liều thyroxine (khoảng 25 – 30% so với trước khi có thai) để mức TSH huyết thanh bình thường trong thai kỳ. Do sự phát triển của não thai nhi phụ thuộc vào thyroxine của mẹ trong giai đoạn đầu thai kỳ, bệnh nhân suy giáp mang thai cần đảm bảo dùng liều thyroxine hàng ngày đầy đủ đảm bảo cho sự phát triển của não thai nhi. Thyroxine cũng nên được uống cách xa vitamin và calci bổ sung trong thai kỳ ít nhất 4 giờ.
 
-### 3.1.4. Suy giáp do thuốc
+### Suy giáp do thuốc
 
 Suy giáp do thuốc có thể được dùng levothyroxine nếu không thể ngưng thuốc. Trong trường hợp suy giáp do amiodarone, liệu pháp levothyroxine có thể cần thiết ngay cả sau khi ngưng thuốc vì amiodarone có thời gian bán hủy rất dài.
 
-## 3.2. Cường giáp do bệnh Graves
+## Cường giáp do bệnh Graves
 
 Dạng cường giáp phổ biến nhất là bệnh Graves (còn gọi là bệnh Basedow). Có ba phương pháp chính để kiểm soát cường giáp là điều trị bằng thuốc kháng giáp, phá hủy tuyến bằng iod phóng xạ và phẫu thuật cắt tuyến giáp. Không có phương pháp nào nói trên thay đổi cơ chế bệnh sinh của bệnh.
 
-### 3.2.1. Điều trị bằng thuốc kháng giáp
+### Điều trị bằng thuốc kháng giáp
 
 Methimazole được ưu tiên chọn hơn propylthiouracil, do propylthiouracil có cảnh báo về khả năng gây tổn thương gan nặng. Propylthiouracil chỉ được khuyến cáo sử dụng trong ba tháng đầu thai kỳ hoặc điều trị cơn bão giáp. Thuốc methimazole có thể được dùng một lần mỗi ngày, giúp cải thiện sự tuân trị.
 
@@ -3817,7 +3817,7 @@ Liều thuốc kháng giáp tổng hợp khác nhau tùy giai đoạn điều tr
 
 - Giai đoạn điều trị duy trì: ở giai đoạn này, liều thuốc giảm dần mỗi 1 – 2 tháng dựa vào sự cải thiện của các triệu chứng và xét nghiệm TSH, fT4. Tổng thời gian điều trị trung bình từ 12 – 18 tháng. Tỉ lệ tái phát đến 50 – 60%.
 
-### 3.2.2. Theo dõi tác dụng ngoại ý của thuốc kháng giáp
+### Theo dõi tác dụng ngoại ý của thuốc kháng giáp
 
 - Phát ban nhẹ thường có thể được kiểm soát bằng liệu pháp kháng histamine.
 
@@ -3825,7 +3825,7 @@ Liều thuốc kháng giáp tổng hợp khác nhau tùy giai đoạn điều tr
 
 Khi gặp các tác dụng ngoại ý nghiêm trọng như giảm bạch cầu nặng và tổn thương gan nặng, cần ngưng thuốc kháng giáp và không được dùng lại hay đổi nhóm thuốc khác.
 
-### 3.2.3. Phẫu thuật cắt tuyến giáp
+### Phẫu thuật cắt tuyến giáp
 
 Bệnh nhân được điều trị với thuốc kháng giáp cho đến khi bình giáp. Trước khi phẫu thuật, có thể cho bệnh nhân dùng ngắn ngày dung dịch lugol để làm giảm sung huyết mạch máu. Sau cắt tuyến giáp, bệnh nhân có thể bị suy giáp và cần uống bổ sung hormone tuyến giáp dài hạn.
 
@@ -3934,7 +3934,7 @@ Bài 14. Dược lý thuốc điều trị rối loạn chức năng tuyến gi�
 
 ## TUYẾN GIÁP, TUYẾN CẬN GIÁP
 
-### 1. ĐẠI CƯƠNG
+### ĐẠI CƯƠNG
 
 Tuyến giáp (Hình 15.1) là tuyến nội tiết lớn nhất cơ thể, nằm trước cổ, áp sát vào các vòng sụn khí quản mặt ngoài sụn giáp, mảnh sụn nhẫn. Tuyến giáp gồm hai thùy phải và trái, trải dài từ vòng sụn khí quản thứ 5 lên hai bên sụn giáp. Hai thùy nối nhau bởi eo tuyến giáp, thường ở ngang mức sụn khí quản thứ 2 và 3. Mỗi thùy bên tuyến giáp dài 5 – 8 cm, rộng 2 – 4 cm, dày 1,25 cm. Tuyến giáp bình thường cân nặng 20 – 25 g. Tuyến giáp phụ nữ lúc hành kinh hay lúc có thai và cho con bú lớn hơn nam giới.
 
@@ -4141,7 +4141,7 @@ Tuyến thượng thận được bao bọc chung quanh bởi mạc thận, ở 
 
 Hình 15.11. Liên quan của tuyến thượng thận 1. Tuyến thượng thận phải, 2. Tá tràng, 3. Thận phải, 4. Tĩnh mạch chủ dưới, 5. Tuyến thượng thận trái, 6. Đuôi tụy, 7. Tĩnh mạch cửa
 
-### 3. HÌNH THỂ TRONG VÀ CHỨC NĂNG
+### HÌNH THỂ TRONG VÀ CHỨC NĂNG
 
 Bổ dọc tuyến thượng thận, ta thấy có hai vùng: bên ngoài là vỏ và bên trong là tủy thượng thận. Mỗi vùng có một chức năng nội tiết riêng, nên trong mỗi tuyến thượng thận có hai tuyến nội tiết. Vỏ thượng thận tiết ra các loại kích thích tố steroid có liên quan tới sự chuyển hóa nước điện giải, chuyển hóa các chất đường, chất đạm. Tủy thượng thận tiết ra các chất epinephrine và norepinephrine, có tác dụng giống như những chất tiết ra từ đầu tận cùng của các thần kinh giao cảm.
 
@@ -4231,7 +4231,7 @@ TÀI LIỆU THAM KHẢO
 1. Mô tả được hình ảnh cộng hưởng từ bình thường của tuyến yên và hố yên.
 2. Mô tả được hình ảnh cộng hưởng từ bình thường của những cấu trúc xung quanh hố yên.
 
-## 1. HÌNH ẢNH HỐ YÊN BÌNH THƯỜNG
+## HÌNH ẢNH HỐ YÊN BÌNH THƯỜNG
 
 Hố yên nằm ở vị trí đường giữa của mặt trên thân xương bướm. Phía trước được giới hạn bởi củ yên và mỏm yên trước của cánh bé xương bướm, phía sau được giới hạn bởi lưng yên và mỏm yên sau. Sàn hố yên là phần mái của xoang bướm. Động mạch cảnh trong đoạn trong xoang hang nằm ở rãnh động mạch cảnh ở phía sau ngoài hai bên hố yên.
 
@@ -4347,7 +4347,7 @@ Xoang hang bắt thuốc tương phản mạnh đồng nhất sau tiêm thuốc 
 
 [Hình: Hình 16.9. Hình ảnh xoang hang bắt thuốc tương phản sau tiêm]
 
-### 3.3. Xoang bướm
+### Xoang bướm
 
 Xoang bướm nằm trong thân xương bướm. Kích thước, hình dạng và mức độ khí hóa của xoang bướm thay đổi theo từng người. MRI hạn chế khảo sát thành xoang bướm so với CT.
 
@@ -4411,9 +4411,9 @@ D. Cuống tuyến yên nằm trước giao thoa thị giác
 1. Nhận diện được hình ảnh của tuyến giáp bình thường trên siêu âm.
 2. Nhận diện được hình ảnh tuyến thượng thận bình thường trên siêu âm, CT-scan và MRI.
 
-## 1. TUYẾN GIÁP
+## TUYẾN GIÁP
 
-### 1.1. Kỹ thuật khảo sát
+### Kỹ thuật khảo sát
 
 - Đầu dò Linear 7,5 – 15 MHz
 - Tư thế thăm khám: bệnh nhân nằm ngửa, bộc lộ rộng vùng cổ, tháo bỏ đồ trang sức nếu có, kê đệm hoặc gối dưới cổ và vai nằm để cổ ưỡn cao
@@ -4461,22 +4461,22 @@ $$V = \text{chiều cao} \times \text{chiều dày} \times \text{chiều rộng}
 
 Theo công thức này thì: V trung bình của trẻ sơ sinh 0,4 – 1,4 cm³ (mL), tăng dần mỗi 1 – 1,3 cm³ (mL)/10 kg cân nặng. Người trưởng thành, thể tích tuyến giáp tăng trung bình khoảng từ 10 – 11 ± 3 cm³.
 
-## 2. TUYẾN THƯỢNG THẬN
+## TUYẾN THƯỢNG THẬN
 
-### 2.1. Các phương tiện chẩn đoán hình ảnh
+### Các phương tiện chẩn đoán hình ảnh
 - Siêu âm: độ nhạy kém, thường không thấy khi tuyến bình thường
 - CT-scan: là phương pháp được lựa chọn đầu tiên
 - MRI: là một trong những phương tiện đánh giá sự liên quan đến các cấu trúc lân cận
 - PET, PET/CT chỉ định chính trong phát hiện di căn.
 
-### 2.2. Giải phẫu
+### Giải phẫu
 - Tuyến thượng thận nằm sau phúc mạc, tiếp giáp với mặt trên thận
 - Tuyến thượng thận có hình tháp dài 4 cm, rộng 3 cm và dày 0,8 cm
 - Tuyến được bao bọc bởi lớp vỏ fibrin. Tuyến cấu tạo gồm hai phần: phần vỏ và phần tủy tương ứng với các tuyến nội tiết khác nhau
 - Tuyến thượng thận phải nằm sau tĩnh mạch chủ dưới và liên quan với mặt sau gan, nằm trước trụ cơ hoành phải
 - Tuyến thượng thận trái liên quan với tụy ở phía trước, lách ở phía ngoài, động mạch chủ và trụ cơ hoành ở phía trong.
 
-### 2.3. Hình ảnh tuyến thượng thận trên CT-scan
+### Hình ảnh tuyến thượng thận trên CT-scan
 - Là phương pháp được chọn lựa đầu tiên. Độ dày lát cắt là 3 – 5 mm, sử dụng thuốc cản quang đường tĩnh mạch. Chụp các phim không tiêm thuốc và phim tiêm thuốc khảo sát ở các mặt cắt Axial hoặc Coronal
 - Tuyến thượng thận có hình chữ V hay chữ Y. Ở thì động mạch tuyến bắt thuốc nhanh hơn gan, thì tĩnh mạch thải thuốc bằng với gan. Đậm độ tương đương với cơ và tăng quang ít hơn gan.
 
@@ -4484,7 +4484,7 @@ Theo công thức này thì: V trung bình của trẻ sơ sinh 0,4 – 1,4 cm³
 
 [Hình: Hình 17.4. Hình ảnh tuyến thượng thận trên CT-scan có tiêm cản quang. a: mặt cắt axial, b: mặt cắt coronal. Tuyến thượng thận tăng quang (mũi tên trắng)]
 
-## 2.4. Hình ảnh tuyến thượng thận trên MRI
+## Hình ảnh tuyến thượng thận trên MRI
 
 - Đây là phương pháp rất tốt để nghiên cứu hình về hình thái các hố thượng thận trong trường hợp u lớn, đặc biệt để khẳng định chẩn đoán nhờ nghiên cứu nhiều hướng khác nhau để thấy sự liên quan của u với các cơ quan lân cận.
 
@@ -4626,7 +4626,7 @@ Do (1) hiện tượng dày màng đáy (nhất là ở tổ chức da, cơ vân
 
 [Hình: Hình 18.4. Tổn thương cơ quan đích tại ống thận (nhuộm periodic acid-Schiff): màng đáy ống thận dày hơn hẳn (bắt màu tím hồng)]
 
-### 3.4. Bệnh thận do đái tháo đường
+### Bệnh thận do đái tháo đường
 
 Là biến chứng thứ phát sau bệnh tim mạch gồm: (1) tổn thương cầu thận (dày màng đáy, xơ hóa mô kẽ và xơ hóa nốt cầu thận) (Hình 18.5); (2) tổn thương mạch máu thận (xơ vữa) và (3) tổn thương ở viêm hoại tử tủy thận.
 
@@ -4766,7 +4766,7 @@ Hình 19.2. Lược đồ mô tả viêm giáp Hashimoto: tuyến giáp thấm n
 
 [Hình: Hình 19.4. Viêm giáp lympho bào mạn tính: tế bào túi tuyến chuyển sản phồng bào (tế bào Hurthle) (A). Có thể có hiện tượng teo đét biểu mô túi tuyến và thay thế bởi dân số tế bào viêm, có thể thấy một phần mô đệm xơ hóa (bên phải cùng) (B)]
 
-## 1.4. Ứng dụng lâm sàng
+## Ứng dụng lâm sàng
 
 Viêm giáp Hashimoto thường biểu hiện phình giáp lan tỏa kèm với biểu hiện nhược giáp ở nữ trung niên. Tuyến giáp to thường đều hai bên hoặc đôi khi một bên, gây nhầm lẫn với u tân sinh tuyến giáp. Tình trạng nhược giáp thường tiến triển chậm hoặc kèm với hội chứng phình giáp độc, tăng free T3 và T4, TSH không tăng, giảm hấp thu iodine phóng xạ. Khi có hiện tượng suy giáp rõ, T3 và T4 thấp kèm theo tăng TSH bù trừ.
 
@@ -4822,15 +4822,15 @@ Nhú trong bệnh Graves không có trục liên kết mạch máu (khác biệt
 
 [Hình: Hình 19.7. Bệnh Graves: kèm thấm nhập tế bào viêm mạn, một số có tăng sản tạo nhú không trục liên kết mạch máu (phần ½ trên của hình). Hình gắn kèm cho thấy một số tế bào túi tuyến thoái hóa có nhân tăng sắc dị dạng, hạt nhân nhỏ, nhưng không mang tính chất hóa ác hay ác tính (A) và xơ hóa ra phía ngoài cơ vân lân cận (dễ nhầm với ác tính trên lâm sàng (B)]
 
-### 3.4. Ứng dụng lâm sàng
+### Ứng dụng lâm sàng
 
 Điều trị tiền phẫu thay đổi dựa trên mô học bệnh Grave. Có thể dùng iodine để làm biểu mô túi tuyến phục hồi và tích trữ keo giáp bằng cách giảm tiết thyroglobulin. Dùng hormone kháng giáp để tăng biểu hiện phì đại giáp và tăng sản tuyến giáp qua việc kích thích tiết TSH.
 
 Có thể tăng sản mô lympho ngoài giáp trên bệnh nhân trẻ. Có thể kèm phì đại cơ tim trên bệnh nhân có bệnh mạch vành trước đó. Ở bệnh nhân có lồi mắt, tổ chức mô học nhãn cầu phù nề do hiện diện của mucopolysaccharides và có thể kèm thấm nhập lympho bào xơ hóa. Cơ nhãn cầu phù nề và xơ hóa gây nên tình trạng lồi mắt. Có thể có hiện tượng dày da bì do lắng đọng glycoaminoglycans và lympho bào.
 
-## 4. NHÓM TỔN THƯƠNG TÂN SINH LÀNH TÍNH: U TÚI TUYẾN
+## NHÓM TỔN THƯƠNG TÂN SINH LÀNH TÍNH: U TÚI TUYẾN
 
-### 4.1. Giới thiệu
+### Giới thiệu
 
 Nhóm u tân sinh của tuyến giáp có thể sờ thấy hoặc không sờ thấy (tuyến giáp vẫn như có vẻ bình thường). Các cục ở giáp cần được chẩn đoán phân biệt là phình giáp cục hay nang giáp hay viêm giáp khu trú dạng cục hay tổn thương u tân sinh thật sự. Trong đó, tỉ lệ u lành trên u ác là 10:1 và nhóm ác tính ở giáp cũng có tiên lượng khá tốt, 90% có khả năng sống trên 20 năm sau điều trị.
 
@@ -4856,7 +4856,7 @@ Vỏ bao sợi dày rõ ngăn cách với các túi tuyến giáp bình thườn
 
 Hình 19.9. U túi tuyến của tuyến giáp: mặt cắt nhuộm hematoxylin-eosin của u túi tuyến, vỏ bao sợi màu hồng còn nguyên vẹn, một phần vỏ bao méo mó vẫn giới hạn rõ, do có hiện tượng hóa nang xô lệch vào trong (A). Trên độ phóng đại lớn (20x) mô u bao gồm các túi tuyến có kích thước không đều, chú ý các túi tuyến đều chứa keo giáp hồng (B)
 
-## 4.4. Ứng dụng lâm sàng
+## Ứng dụng lâm sàng
 
 U túi tuyến thường là một khối không đau một bên thùy giáp và có khi phát hiện khi khám kiểm tra sức khỏe định kỳ. Tổn thương tăng kích thước có thể gây nên một số triệu chứng lâm sàng tại chỗ như khó nuốt. U túi tuyến không chức năng cũng hấp thu ít iod phóng xạ tương tự tuyến giáp bình thường, nên được gọi là nhân giáp lạnh. Có thể khảo sát hay đánh giá tổn thương giáp trên siêu âm hay sinh thiết kim nhỏ (fine needle aspiration, FNA).
 
@@ -4933,7 +4933,7 @@ Hình 20.1. Cấu trúc vi thể tuyến thượng thận. (Nguồn: Junqueira's
 
 217
 
-# 1. THƯỢNG THẬN VỎ
+# THƯỢNG THẬN VỎ
 
 Thượng thận vỏ tạo thành một tuyến bao bọc xung quanh thượng thận tủy.
 
@@ -4945,7 +4945,7 @@ Dưới kính hiển vi quang học, thượng thận vỏ được chia thành 
 
 Hình 20.2. Cấu trúc siêu vi tế bào thượng thận vỏ. L: giọt mỡ, M: ty thể, SER: lưới nội bào trơn, N: nhân, G: bộ Golgi. (Nguồn: Junqueira’s Basic Histology, text and atlas, 2018)
 
-## 1.1. Vùng cầu
+## Vùng cầu
 
 Nằm ngang sát vỏ xơ, chiếm 15% khối lượng của thượng thận nói chung.
 
@@ -4957,7 +4957,7 @@ Các tế bào vùng cầu tiết ra các mineralocorticoid (aldosterone sơ c�
 
 Vùng cầu cũng chịu ảnh hưởng phản hồi từ hệ thống renin – angiotensin – aldosterone. Khi huyết áp giảm hoặc lượng muối Na⁺ trong máu giảm, các tế bào cận tiểu cầu thận giải phóng renin để xúc tác quá trình chuyển đổi angiotensinogen thành angiotensin I, sau đó enzyme chuyển đổi angiotensin (angiotensin converting enzyme) ở phổi sẽ chuyển đổi angiotensin I thành angiotensin II. Angiotensin II sẽ kích thích các tế bào vùng cầu sản xuất và chế tiết aldosterone.
 
-## 1.2. Vùng bó
+## Vùng bó
 
 Vùng dày nhất, chiếm 65 – 80% khối lượng của tuyến thượng thận.
 
@@ -4967,7 +4967,7 @@ Tế bào vùng bó chủ yếu chế tiết các glucocorticoid giúp điều h
 
 Các tế bào tập trung thành các dây thẳng, có bề dày là 1 – 2 tế bào, chạy theo hướng vuông góc với vỏ xơ, từ vùng cầu vào vùng lưới. Giữa các dây tế bào là một ít mô liên kết với mao mạch kiểu xoang.
 
-## 1.3. Vùng lưới
+## Vùng lưới
 
 Là lớp trong cùng của thượng thận vỏ, nằm giữa vùng bó và thượng thận tủy.
 
@@ -4977,7 +4977,7 @@ Bào tương tế bào có khá ít giọt mỡ, nhiều hạt sắc tố lipofu
 
 Tế bào vùng lưới chủ yếu chế tiết gonadocorticoid (như adrenal androgen) và cũng được điều hòa bởi ACTH.
 
-## 2. THƯỢNG THẬN TỦY
+## THƯỢNG THẬN TỦY
 
 Thượng thận tủy có các tế bào đa diện xếp thành dải hay cụm tế bào, được nâng đỡ bởi cấu trúc lưới. Các mao mạch máu ở sâu bên trong và xen giữa các dải tế bào kế nhau, ngoài ra còn có vài tế bào hạch thần kinh hiện diện.
 

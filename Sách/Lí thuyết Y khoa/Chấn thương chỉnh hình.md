@@ -54,7 +54,7 @@ nhiễm trùng da và mô mềm ................................................
 6. Vận dụng kiến thức về chuyển hóa xương giải thích sinh bệnh học bệnh loãng xương, còi xương.
 7. Vận dụng kiến thức về chuyển hóa xương để xuất các biện pháp dự phòng/điều trị loãng xương, còi xương.
 
-## 1. TU CHỈNH VÀ TÁI TU CHỈNH
+## TU CHỈNH VÀ TÁI TU CHỈNH
 
 Xương trải qua hai quá trình tu chỉnh (modeling) và tái tu chỉnh (remodeling). Hai quá trình này xảy ra với những cơ chế riêng biệt để biệt hóa các nhóm tế bào xương giúp đạt được sự tạo thành xương và/hoặc làm mới xương. Hai quá trình này, tu chỉnh và tái tu chỉnh, phối hợp nhau trong quá trình phát triển xương để định dạng xương thích hợp, duy trì nồng độ huyết thanh của các ion, và sửa chữa các vùng cấu trúc xương bị tổn thương.
 
@@ -64,7 +64,7 @@ Không giống như tu chỉnh chỉ có hủy xương hoặc tạo xương tạ
 
 (suốt đời), với 25% lượng xương xốp và 5% lượng xương đặc có thể được thay đổi trong vòng một năm.
 
-## 1.1. Tế bào
+## Tế bào
 
 Ở bậc phân tử, xương được cấu thành từ 4 loại tế bào chính: tế bào tạo xương (osteoblast), tế bào hủy xương (osteoclast), cốt bào (osteocyte) và tế bào liên kết (lining cells). Những tế bào này tương tác với một số chất khoáng, protein, hormone, và các phân tử khác để nuôi dưỡng xương, liên tục đục bỏ xương cũ và thay bằng xương mới qua quá trình tái tu chỉnh (Bảng 1.2).
 
@@ -128,7 +128,7 @@ Nguồn: Hồ Phạm Thục Lan (2011), "Sinh lý học loãng xương", Thời 
 
 **Hình 1.2.** Mối tương tác giữa các dòng tế bào tạo xương và hủy xương Các tế bào tạo xương sản sinh ra nhiều protein, và các protein này có chức năng kiểm soát quá trình tạo xương. Một protein có tên là **macrophage colony stimulating factor (M-CSF)**, qua tương tác với thụ thể M-CSF làm tăng các tế bào tạo xương. Các tế bào hủy xương còn sản sinh ra một protein khác có tên là **receptor activator of nuclear factor kappa B ligand (RANKL)**. RANKL liên kết với một thụ thể trên tế bào hủy xương (RANK) và kích thích chúng chuyển hóa thành những tế bào hủy xương hoàn chỉnh. Mối tương tác giữa RANK/RANKL còn làm tăng mức độ hủy xương. Tế bào hủy xương còn sản sinh ra một protein khác có tên là **osteoprotegerin (OPG)**, là protein được tiết ra và liên kết với RANKL làm ngăn chặn tế bào hủy xương không cho tương tác với RANK, do đó có chức năng làm giảm số tế bào hủy xương. Các hormone và yếu tố nội tại như **hormone cận giáp (PTH)**, **calcitriol hay 1,25–dihydroxy D (1,25D)**, **prostaglandin F2 (PGF2)** và **interleukin–1 (IL-1)** tương tác với các tế bào tạo xương để gia tăng sản sinh RANKL và giảm sản sinh OPG. Sự cân đối giữa RANKL và OPG quyết định lượng xương bị mất bao nhiêu. Nguồn: Hồ Phạm Thục Lan (2011), "Sinh lý học loãng xương", Thời sự y học, số 62.
 
-## 1.2. Quá trình tái tu chỉnh
+## Quá trình tái tu chỉnh
 
 Bộ xương liên tục sửa chữa và tự làm mới trong một quá trình có tên là tái tu chỉnh (Hình 1.2). Quá trình này có chức năng duy trì mật độ xương ở mức tối ưu. Ngoài ra, quá trình tái tu chỉnh còn có chức năng sửa chữa những xương bị tổn hại, kể cả những xương bị “vi nứt” (microcrack) hay gãy xương. Tại sao xương bị suy giảm và mật độ xương bị mất? Xương bị suy giảm khi các tế bào hủy xương tạo ra những lỗ phân hủy sâu, hoặc khi các tế bào tạo xương không có khả năng lấp vào những lỗ hồng do các tế bào hủy xương để lại. Quá trình tái tu chỉnh xảy ra tại những vị trí gần trên bề mặt của xương, và ngay phía dưới các tế bào liên kết (Hình 1.2).
 
@@ -142,7 +142,7 @@ Xương cần những chất dinh dưỡng như calci, vitamin D, và phospho đ
 
 Một hệ thống phức tạp gồm các hormone có thể giúp duy trì cung ứng các chất khoáng cần thiết cho nhiều tình huống khác nhau. Những hormone này hoạt động không chỉ trên xương mà còn trên các mô khác (như ruột, thận) để cung cấp các nguyên tố cần thiết cho cơ thể. Những cơ chế này tùy thuộc vào một mạng tinh vi bao gồm các phân tử phát tín hiệu (messenger molecules).
 
-## 2. CÁC TẾ BÀO THAM GIA VÀO CHU CHUYỂN XƯƠNG
+## CÁC TẾ BÀO THAM GIA VÀO CHU CHUYỂN XƯƠNG
 
 Trong mô xương có 4 loại tế bào hoạt động (Hình 1.3):
 
@@ -158,9 +158,9 @@ Nguồn: Hồ Phạm Thục Lan (2011), "Sinh lý học loãng xương", Thời 
 
 - **Hủy cốt bào (osteoclast)**: là những tế bào lớn, nhiều nhân, lysosom và không bào. Phía tiếp xúc với chất căn bản xương, mặt hủy cốt bào có một diềm bàn chải. Hủy cốt bào thường xuất hiện ở những vùng sụn, xương đang bị phá hủy, ở trên mặt xương của các khoảng trống Howship. Chúng khử muối khoáng và làm tiêu hủy khuôn hữu cơ của chất căn bản. Sau khi hoàn thành nhiệm vụ, hủy cốt bào sẽ chết theo chương trình (apoptotic degeneration).
 
-## 3. CÁC CHẤT CHỈ DÁU (MARKERS) PHẢN ÁNH TÌNH TRẠNG CHU CHUYỂN XƯƠNG
+## CÁC CHẤT CHỈ DÁU (MARKERS) PHẢN ÁNH TÌNH TRẠNG CHU CHUYỂN XƯƠNG
 
-### 3.1. Các markers của quá trình tạo xương
+### Các markers của quá trình tạo xương
 
 Sự tạo xương được đánh giá bằng cách đo các sản phẩm bài tiết điển hình của tạo cốt bào trong máu.
 
@@ -180,9 +180,9 @@ Một phần nhỏ osteocalcin mới tổng hợp sẽ vào máu. Ở người t
 
 Đây là sản phẩm của sự phân cắt dây nối peptid ở hai đầu tận cùng có nhóm carboxyl và amino của tiền collagen ở ngoài tế bào. Tuy vậy, collagen typ I còn được tổng hợp ở da nên các dây nối peptid ở hai đầu tận cùng của tiền collagen không phải là chỉ số đặc hiệu cho sự tạo xương của tạo cốt bào.
 
-## 3.2. Các markers của quá trình tiêu xương
+## Các markers của quá trình tiêu xương
 
-### 3.2.1. Các sản phẩm thoái hóa của collagen typ I trong nước tiểu
+### Các sản phẩm thoái hóa của collagen typ I trong nước tiểu
 
 Khi hủy cốt bào hoạt động, collagen typ I bị thoái hóa, các sản phẩm được đào thải qua nước tiểu. Do vậy, đây là những chỉ số giúp đánh giá sự hủy xương.
 
@@ -204,15 +204,15 @@ Phụ nữ trước mãn kinh khỏe mạnh có nồng độ PYD và DPD là 17 
 
 Hai đầu tận cùng của chuỗi peptid (telopeptid) không có cấu trúc xoắn ba và được liên kết bởi các hợp chất hydroxypyridinium với những vùng xoắn ốc của sợi collagen liền kề. Trong quá trình thoái hóa collagen typ I, những đầu tận này được giải phóng khỏi tình trạng liên kết của chúng và có thể đo lường trong huyết thanh bằng phương pháp miễn dịch. Ngoài ra, các telopeptid cũng được giải phóng ra từ quá trình chuyển hóa da.
 
-### 3.2.2. Phosphatase acid kháng acid tartric trong máu
+### Phosphatase acid kháng acid tartric trong máu
 
 Đây là một sản phẩm của hủy cốt bào, nồng độ của nó trong máu phản ánh hoạt động tiêu xương.
 
-### 3.2.3. Sialoprotein xương
+### Sialoprotein xương
 
 Protein này là một thành phần của xương, ngà răng và khớp bị vôi hóa. Nồng độ sialoprotein xương trong huyết thanh tăng khi quá trình tiêu xương xảy ra. Tiểu cầu cũng có chứa sialoprotein do đó sự thay đổi về số lượng tiểu cầu cũng ảnh hưởng đến nồng độ sialoprotein huyết thanh.
 
-### 3.2.4. Calci niệu
+### Calci niệu
 
 Với chức năng thận bình thường và một chế độ ăn cân đối, sự bài tiết calci trong mẫu nước tiểu 24 giờ có thể được dùng như là một chất chỉ dẫn của sự tiêu xương. Calci được bài tiết qua thận thấp nhất từ 9 giờ tối đến 6 giờ sáng và cao nhất vào trước buổi trưa. Do đó, việc đo nồng độ calci, creatinin niệu vào buổi sáng lúc đói khoảng từ 8 – 10 giờ và việc sử dụng tỷ số calci/creatinin niệu đã được thừa nhận như là một chỉ số có ý nghĩa chẩn đoán đối với những trường hợp có quá trình chuyển hóa xương nhanh.
 
@@ -245,7 +245,7 @@ Riggs đã chia sự thay đổi khối lượng xương trong quá trình phát
 
 Sự mất xương sinh lý một cách rõ ràng xảy ra ở cả nam và nữ khi quá 50 tuổi, tuy nhiên phụ nữ mất xương với tốc độ nhanh hơn. Tiêu xương là hiện tượng tất yếu xảy ra ở tất cả phụ nữ mãn kinh.
 
-## 4.3. Các yếu tố ảnh hưởng đến hệ xương
+## Các yếu tố ảnh hưởng đến hệ xương
 
 [Hình: Biểu đồ MĐX theo độ tuổi với hai đường Nam và Nữ]
 
@@ -267,11 +267,11 @@ Sự mất xương sinh lý một cách rõ ràng xảy ra ở cả nam và nữ
 - Nghiện rượu và cà phê: uống rượu nhiều, nghiện cà phê làm tăng nguy cơ loãng xương do chúng có tác động làm tăng thải calci qua nước tiểu.
 - Sử dụng thuốc: một số thuốc khi dùng kéo dài có thể làm tăng nguy cơ mất xương như corticoid, T3 – T4, thuốc lợi tiểu, thuốc chống đông, tetracycline.
 
-# 5. ĐIỀU HÒA CHUYỂN HÓA XƯƠNG
-## 5.1. Các yếu tố điều hòa tại chỗ
+# ĐIỀU HÒA CHUYỂN HÓA XƯƠNG
+## Các yếu tố điều hòa tại chỗ
 Xương là một trong mô có nhiều yếu tố tăng trưởng nhất, chúng đóng vai trò điều hòa chuyển hóa của xương, liên kết tạo xương và hủy xương.
 
-### 5.1.1. Các yếu tố tăng trưởng có nguồn gốc từ các tế bào của xương
+### Các yếu tố tăng trưởng có nguồn gốc từ các tế bào của xương
 **Insulin like growth factor (IGF)**
 
 IGF hay somatomedin gồm IGFI (somatomedin C) và IGFII là một yếu tố phụ thuộc hormone tăng trưởng (GH). Bản chất hóa học là polypeptide.
@@ -337,7 +337,7 @@ Insulin được bài tiết từ tuyến tụy nội tiết. Bản chất hóa 
 
 Insulin cần cho sự tổng hợp khuôn hữu cơ của xương, tổng hợp sụn và sự khoáng hóa bình thường của xương cũng như điều hòa quá trình tiêu xương. Có thể nói insulin là một trong những hormone quan trọng nhất ảnh hưởng lên sự phát triển bình thường của xương. Insulin có thể tác động trực tiếp lên mô xương hoặc gián tiếp thông qua việc kích thích gan sản xuất IGFI, tuy nhiên khác với IGFI, insulin không làm tăng số lượng tạo cốt bào.
 
-## 5.2.2. Các hormone steroid
+## Các hormone steroid
 
 **Vitamin D**
 
@@ -475,7 +475,7 @@ Tế bào sụn cùng với sợi collagen siêu cấu trúc và ECM, hiện di�
 [Hình: A. Mặt sụn, STZ, Vùng giữa, Vùng sâu, Vùng calci hoá, Xương dưới sụn, Tế bào sụn, Dấu thủy triều; B. Mặt sụn, STZ, Vùng giữa, Vùng sâu, Vùng calci hoá, Xương dưới sụn, Dấu thủy triều, Xương xốp]
 
 **Hình 2.2.** Sơ đồ mặt cắt ngang của sụn khớp bình thường
-*A: tổ chức tế bào trong các tầng sụn khớp; B: cấu trúc sợi collagen. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009) [1].
+*A: tổ chức tế bào trong các tầng sụn khớp; B: cấu trúc sợi collagen. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009).
 
 2.1. Các tầng
 
@@ -489,7 +489,7 @@ Tầng sâu là tầng chống lại lực nén mạnh nhất, do các sợi col
 
 Dấu hiệu thùy triều giúp phân biệt giữa tầng sâu với sụn bị calci hóa. Với hàm lượng proteoglycan cao, tầng sâu chịu trách nhiệm lớn nhất trong việc chống lại lực nén. Lưu ý, các sợi collagen được bố trí vuông góc với sụn khớp. Lớp sụn bị vôi hóa đóng một vai trò không thể thiếu trong việc bảo vệ sụn và xương bằng cách neo các sợi collagen ở tầng sâu vào xương dưới sụn. Trong tầng này, số lượng tế bào rất hiếm còn tế bào sụn thì phì đại.
 
-## 2.2. Các vùng
+## Các vùng
 
 Ngoài những khác biệt cấu trúc và thành phần, chất nền ở các tầng còn khác nhau về các tế bào sụn, thành phần, đường kính và cách sắp xếp sợi collagen. ECM có thể được chia thành vùng quanh tế bào, vùng tế bào chính, và vùng giáp ranh.
 
@@ -519,13 +519,13 @@ Phần lớn nước bên trong sợi tồn tại dưới dạng gel, và hầu 
 
 Đó là sự kết hợp của kháng trở ma sát với dòng nước và áp suất nước trong chất nền tạo nên 2 cơ chế cơ bản, nhờ đó sụn khớp có khả năng chịu tải trọng đáng kể, thường gặp nhiều lần so trọng lượng cơ thể của một người.
 
-## 2.3.4. Collagen
+## Collagen
 
 Collagen là đại phân tử cấu trúc nhiều nhất trong ECM, chiếm khoảng 60% khối lượng khô của sụn. Collagen loại II chiếm 90% đến 95% collagen trong ECM, tạo thành fibril và sợi gắn với proteoglycan kết hợp. Các loại collagen I, IV, V, VI, IX, và XI cũng hiện diện nhưng chỉ với tỷ lệ nhỏ. Các collagen thiểu số giúp hình thành và ổn định mạng lưới sợi collagen loại II.
 
 Có ít nhất 15 loại collagen khác nhau chứa hơn chuỗi polypeptide. Tất cả các loại collagen đều chứa một vùng bao gồm 3 chuỗi polypeptide tạo thành một chuỗi xoắn ba. Thành phần acid amin của chuỗi polypeptide chủ yếu là glycine và proline, giúp ổn định hydroxyproline thông qua các liên kết hydro dọc theo chiều dài của phân tử. Cấu trúc xoắn ba của chuỗi polypeptide giúp sụn khớp có những đặc tính trượt và co giãn quan trọng, giúp ổn định chất nền.
 
-## 2.3.5. Proteoglycan
+## Proteoglycan
 
 Proteoglycan là các monome protein glycosolate nặng. Trong sụn khớp, proteoglycan đại diện cho một nhóm các đại phân tử lớn thứ hai trong ECM và chiếm từ 10% đến 15% trọng lượng ướt. Proteoglycans bao gồm một lõi protein với một hoặc nhiều chuỗi glycosaminoglycan đường liên kết cộng hóa trị. Các chuỗi này có thể bao gồm hơn 100 monosaccharide kéo dài ra khỏi lõi protein và tách khỏi nhau do lực đẩy tích điện. Sụn khớp có chứa nhiều proteoglycans như aggrecan, decorin, biglycan và fibromodulin, cần thiết cho những chức năng bình thường.
 
@@ -548,13 +548,13 @@ Các proteoglycan không kết hợp được đặc trưng bởi khả năng t�
 - Fibromodulin
 
 **Hình 2.3. Chất nền ngoại bào của sụn khớp**
-Hai đại phân tử chịu tải trọng chính có trong sụn khớp: collagen (chủ yếu là loại II) và proteoglycan (đặc biệt là aggrecan). Các loại phân tử nhỏ hơn như các protein không chứa collagen và các proteoglycan nhỏ hơn có số lượng ít hơn. Sự tương tác giữa các proteoglycan mang điện tích âm trong sụn và collagen II giúp mô có khả năng nén và đàn hồi. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009)[1].
+Hai đại phân tử chịu tải trọng chính có trong sụn khớp: collagen (chủ yếu là loại II) và proteoglycan (đặc biệt là aggrecan). Các loại phân tử nhỏ hơn như các protein không chứa collagen và các proteoglycan nhỏ hơn có số lượng ít hơn. Sự tương tác giữa các proteoglycan mang điện tích âm trong sụn và collagen II giúp mô có khả năng nén và đàn hồi. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009).
 
-### 2.3.6. Các protein không collagen và glycoprotein
+### Các protein không collagen và glycoprotein
 
 Mặc dù có một số protein không collagen và glycoprotein được tìm thấy trong sụn khớp nhưng các chức năng đặc trưng của chúng lại không được thể hiện đầy đủ. Một số các phân tử này (như fibronectin và CII, protein trên bề mặt tế bào sụn) có thể có vai trò trong việc tổ chức và duy trì cấu trúc đại phân tử của ECM.
 
-## 3. CHUYỂN HÓA SỤN KHỚP
+## CHUYỂN HÓA SỤN KHỚP
 
 Ở người lớn, chất nền sụn khớp được tách với vùng mạch máu dưới sụn bằng đĩa dưới sụn. Sụn khớp dinh dưỡng nhờ sự khuếch tán từ chất hoạt dịch. Chất nền sụn hạn chế các chất đi qua theo kích cỡ, điện tích và cấu trúc phân tử. Theo ước tính, kích thước lỗ lọc trung bình trong ECM khoảng 6,0 nm. Nếu không được cung cấp các chất dinh dưỡng trực tiếp từ mạch máu hoặc mạch bạch huyết thì tế bào sụn sẽ chuyển sang chuyển hóa yếm khí là chính.
 
@@ -582,7 +582,7 @@ Sụn khớp cũng có đặc tính trùn nhão và có đáp ứng co – giãn
 
 **Hình 2.4.** Biểu đồ căng - áp lực trên sụn khớp trong quá trình chịu lực căng
 
-Biểu đồ minh họa sự định hướng các sợi collagen đáp ứng với tải trọng. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009)[1].
+Biểu đồ minh họa sự định hướng các sợi collagen đáp ứng với tải trọng. Nguồn: Sophia Fox, A. J., Bedi, A., & Rodeo, S. A. (2009).
 
 Thành phần phức tạp và sự tổ chức của sụn qua tầng giữa góp phần đáng kể vào đặc tính trượt - cản. Sự kéo giãn các sợi collagen phân phối ngẫu nhiên giúp sụn đáp ứng với lực trượt (Hình 2.4). Các tính chất chống lại lực căng giãn bắt nguồn từ sự sắp xếp phân tử chính xác của các sợi collagen. Sức bền căng giãn ổn định và tối đa của sợi collagen là kết quả của những liên kết chéo giữa các phân tử và nội phân tử (Hình 2.5).
 
@@ -684,7 +684,7 @@ Vũ Xuân Thành, Lê Hoàng Trúc Phương
 2. Trình bày các đặc tính cơ sinh học dây chằng.
 3. Xác định chức năng dây chằng liên quan với cấu trúc và đặc tính cơ sinh học.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Tổn thương dây chằng là một tổn thương rất thường gặp, đặc biệt là trong thể thao.
 
@@ -692,13 +692,13 @@ Tổn thương dây chằng nếu không được điều trị đúng cách s�
 
 Hiểu được cơ sinh học, chức năng dây chằng, tổn thương và sự phục hồi dây chằng sẽ giúp chúng ta phục hồi dây chằng tổn thương về với chức năng ban đầu ngăn ngừa các hậu quả trên khớp.
 
-## 2. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 
 Dây chằng là dải ngắn mô liên kết sợi dẻo và dai nối kết 2 xương hoặc sụn tại khớp hoặc nâng đỡ một cơ quan.
 
-## 3. GIẢI PHẪU VÀ SINH LÝ BÌNH THƯỜNG
+## GIẢI PHẪU VÀ SINH LÝ BÌNH THƯỜNG
 
-### 3.1. Giải phẫu đại thể
+### Giải phẫu đại thể
 
 Có hàng trăm dây chằng trong cơ thể người, khác nhau về hình thù và kích thước. Chúng có thể xuất hiện dưới dạng các tấm mô mờ đục dài hoặc dưới dạng các dải dây ngắn trong bao khớp và có thể thay đổi kích thước, hình dạng, định hướng và vị trí. Thông thường nó là dải ngắn mô liên kết xơ chắc gắn kết xương với xương qua các khớp như các dây chằng đầu gối.
 
@@ -706,11 +706,11 @@ Mặc dù dây chằng từng được cho là cấu trúc không hoạt động
 
 Dây chằng có thể nằm ở bao khớp, ngoài bao khớp hoặc trong khớp. Các dây chằng bao khớp đơn giản chỉ là phần dày lên ở thành bao khớp, như các dây chằng ổ chảo - cánh tay. Các dây chằng ngoài bao khớp nằm ngoài khớp, như các dây chằng bên ở khớp gối. Các dây chằng trong khớp, như dây chằng chéo ở khớp gối nằm bên trong khớp.
 
-## 3.2. Nguồn nuôi dưỡng
+## Nguồn nuôi dưỡng
 
 Tổng lượng máu nuôi cung cấp cho dây chằng thay đổi. Trong trường hợp dây chằng bên của khớp gối thì máu nuôi đến từ ba nguồn: từ động mạch trong của đầu gối, từ mặt giữa dây chằng và xương và có thể từ màng hoạt dịch. Tuy nhiên, trong trường hợp dây chằng chéo trước của đầu gối, nguồn cung cấp nuôi dưỡng chính chủ yếu là đến từ dịch khớp.
 
-## 3.3. Mô học
+## Mô học
 
 Dây chằng được cấu tạo chủ yếu từ nước, collagen và các axit amin khác nhau. Trong tổng khối lượng dây chằng, khoảng hai phần ba là nước và một phần ba là chất rắn.
 
@@ -720,7 +720,7 @@ Xét về tinh vi mô của mô dây chằng, các bó sợi collagen bao gồm 
 
 Chỗ tiếp giáp dây chằng - xương là một cấu trúc đặc biệt. Nó là sự chuyển tiếp dần từ mô sợi của dây chằng đến sụn sợi, đến sụn sợi calci hóa và cuối cùng là xương. Chỗ tiếp giáp dây chằng - xương hết sức cứng và hiểm khi bị bong trước khi dây chằng bị đứt.
 
-# 4. CÁC CHỨC NĂNG CỦA DÂY CHẰNG
+# CÁC CHỨC NĂNG CỦA DÂY CHẰNG
 
 Dây chằng có nhiều chức năng:
 
@@ -740,23 +740,23 @@ Dây chằng có nhiều chức năng:
 - Kiểu xếp nếp
 
 **Hình 3.1.** Hệ thống cấu trúc của dây chằng
-*Dây chằng bao gồm các bó sợi nhỏ và nhỏ hơn. Cấu trúc cơ bản là các phân tử tropo-collagen. Nguồn: Hawkins D. (2001)[4].*
+*Dây chằng bao gồm các bó sợi nhỏ và nhỏ hơn. Cấu trúc cơ bản là các phân tử tropo-collagen. Nguồn: Hawkins D. (2001).*
 
 - Dây chằng chứa các đầu dây thần kinh nhận cảm riêng biệt, chúng cung cấp thông tin có giá trị cho đơn vị gần để duy trì tư thế.
 - Ở một vài vùng như chi dưới và cột sống, dây chằng giúp nâng đỡ bộ xương và làm cho cơ thể giữ được hình hài đặc trưng.
 
-## 5. ĐẶC ĐIỂM SINH CƠ HỌC CỦA DÂY CHẰNG
+## ĐẶC ĐIỂM SINH CƠ HỌC CỦA DÂY CHẰNG
 
-### 5.1. Đặc tính keo – đàn hồi và sức căng của dây chằng
+### Đặc tính keo – đàn hồi và sức căng của dây chằng
 
 **Hình 3.2.** Đường cong lực tải – biến dạng của một dây chằng
-*Ban đầu (gọi là vùng toe), các sợi collagen của dây chằng ở dạng lượn sóng. Sau đó, trong vùng đàn hồi (thẳng), các sợi kéo thẳng ra. Trong vùng dẻo, một số sợi collagen bị đứt rách. Nguồn: Butler D.L., Good E.S., Noyes F.R., and Zernicke R.F. (1984) [1].*
+*Ban đầu (gọi là vùng toe), các sợi collagen của dây chằng ở dạng lượn sóng. Sau đó, trong vùng đàn hồi (thẳng), các sợi kéo thẳng ra. Trong vùng dẻo, một số sợi collagen bị đứt rách. Nguồn: Butler D.L., Good E.S., Noyes F.R., and Zernicke R.F. (1984).*
 
 Lực tối đa mà một dây chằng có thể chịu được liên quan đến diện tích cắt ngang của nó. Dây chằng có đặc tính keo – đàn hồi, giúp kiểm soát sự phân tán lực và kiểm soát khả năng chấn thương. Dây chằng đáp ứng với lực tải bằng cách trở nên càng lúc càng mạnh hơn và cứng hơn. Các sợi collagen trong dây chằng được sắp xếp sao cho dây chằng có thể chịu được cả lực căng và lực xé, tuy nhiên tốt nhất vẫn là lực căng. Hình 3.2 mô tả đặc tính keo – đàn hồi của dây chằng. Các sợi collagen trong dây chằng có cấu trúc gần như song song. Khi không chịu tải, chúng có dạng lượn sóng. Với lực tải thấp, sự lượn sóng trong các sợi collagen của dây chằng biến mất. Lúc này, dây chằng đáp ứng gần như tuyến tính, hơi căng và trong giới hạn sinh lý. Với các lực lớn hơn, dây chằng rách, một phần hoặc toàn bộ. Nói chung, khi lực căng tác động vào khớp rất nhanh, dây chằng có thể phân tán lực nhanh và khả năng bị tổn thương dễ xảy ra ở xương hơn là dây chằng. Mức tải sinh lý bình thường của hầu hết các dây chằng là biến dạng căng 2 – 5%, tương đương với tải khoảng 500 N ở dây chằng chéo trước, trừ những dây chằng đòi hỏi tính đàn hồi cao như dây chằng vàng ở cột sống (có thể kéo dãn đến hơn 50% chiều dài khi nghỉ). Mức biến dạng tối đa của hầu hết các dây chằng và gân là khoảng 8 – 10%.
 
 Ở cuối tầm vận động khớp, dây chằng căng để kết thúc vận động. Các dây chằng là vật cản thụ động và chuyển lực đến xương. Bởi vì dây chằng làm vững, kiểm soát, và giới hạn vận động khớp, tổn thương dây chằng sẽ ảnh hưởng vận động khớp. Tổn thương dây chằng có thể dẫn đến mất vững khớp, do đó làm thay đổi chuyển động học của khớp, thay đổi sự phân bố lực tải và làm khớp dễ bị chấn thương.
 
-## 5.2. Dây chằng như các tổ chức cảm thụ bản thể và sự phản xạ dây chằng – cơ
+## Dây chằng như các tổ chức cảm thụ bản thể và sự phản xạ dây chằng – cơ
 
 Trong khi dây chằng chủ yếu được gọi là yếu tố giữ vững khớp, chúng cũng có một vai trò quan trọng không kém là các cơ quan cảm giác liên quan đến phản xạ dây chằng – cơ. Là cơ quan cảm giác, dây chằng có khả năng bảo vệ khớp và ngăn ngừa chấn thương khi dây chằng và khớp bị kéo căng. Các nghiên cứu mô học chứng minh rằng dây chằng có chứa các thụ thể cơ học dẫn truyền tới các đầu dây thần kinh được gọi là vi thể Pacinian, cơ quan gân Golgi và đầu Ruffini (Hình 3.3). Các thụ thể cơ học trong dây chằng của cột sống và tứ chi đáp ứng với các kích thích do lực động và cảm thụ, gây ra kích hoạt hoặc ức chế các hoạt động cơ (Sơ đồ 3.1). Phản xạ dây chằng – cơ là một phản xạ bảo vệ phát ra từ các thụ thể cảm giác trong dây chằng đến các cơ, việc truyền dẫn đường như trực tiếp hoặc gián tiếp thay đổi lực tải đặt lên dây chằng.
 
@@ -770,7 +770,7 @@ Phản xạ dây chằng – cơ đã được nghiên cứu rộng rãi nhất 
   - B: ns, ls, mf, v, rs
 
 **Hình 3.3. Mô học dây chằng thuyền nguyệt**
-*A. Phân vùng mặt lòng dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 100). Hình mặt tự do. Sợi thần kinh được myelin (N) nằm gần mạch máu (BV). Các sợi này chạy cách bề mặt dây chằng 1 khoảng cố định. B. Phân vùng mặt lòng dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 400). Thụ thể cảm giác dạng chưa phân loại ở trung tâm phân vùng mặt lòng; ns, cấu trúc thần kinh; ls, cấu trúc thần kinh dạng dài; rs, cấu trúc thần kinh dạng tròn trên lát cắt chéo ngang; mf, sợi thần kinh được myelin; v, mạch máu. C. Phân vùng gần của dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 400+). Hình thụ thể Pacinian. Bằng chứng cho thấy các mảnh đồng tâm, các lớp xếp dạng vỏ hành. Cấu trúc này được bao quanh bởi các sợi thần kinh phủ myelin. D. Cấu trúc bên trong thụ thể Pacinian (nhuộm sợi thần kinh, phóng đại 400). Nguồn: Hawkins D. (2001) [4].*
+*A. Phân vùng mặt lòng dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 100). Hình mặt tự do. Sợi thần kinh được myelin (N) nằm gần mạch máu (BV). Các sợi này chạy cách bề mặt dây chằng 1 khoảng cố định. B. Phân vùng mặt lòng dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 400). Thụ thể cảm giác dạng chưa phân loại ở trung tâm phân vùng mặt lòng; ns, cấu trúc thần kinh; ls, cấu trúc thần kinh dạng dài; rs, cấu trúc thần kinh dạng tròn trên lát cắt chéo ngang; mf, sợi thần kinh được myelin; v, mạch máu. C. Phân vùng gần của dây chằng thuyền nguyệt (nhuộm miễn dịch S – 100, phóng đại 400+). Hình thụ thể Pacinian. Bằng chứng cho thấy các mảnh đồng tâm, các lớp xếp dạng vỏ hành. Cấu trúc này được bao quanh bởi các sợi thần kinh phủ myelin. D. Cấu trúc bên trong thụ thể Pacinian (nhuộm sợi thần kinh, phóng đại 400). Nguồn: Hawkins D. (2001).*
 
 **Sơ đồ: Sơ đồ 3.1. Dây chằng như một cơ quan cảm thụ bản thể**
 - DÂY CHẰNG
@@ -865,27 +865,27 @@ D. Tăng sinh mạch máu
 4. Trình bày phân độ tổn thương dây chằng.
 5. Phân tích các nguyên tắc xử trí ban đầu và điều trị thực thụ.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Tổn thương dây chằng rất hay gặp trong thực hành y học thể thao chỉnh hình. Tổn thương khớp có lẽ hay gặp nhất và chiếm $25 - 40\%$ toàn bộ các tổn thương đầu gối. Mặc dù phần lớn là các tổn thương nhẹ, một số tổn thương nặng có thể dẫn đến tàn phế và có khi cần phải can thiệp phẫu thuật. Có một số khớp đặc biệt có nguy cơ như gối, cổ chân, khuỷu tay, vai, ngón tay cái. Mặc dù bệnh nguyên chưa hoàn toàn rõ ràng, "bong gân lưng" như người ta gọi được coi là do một số dây chằng ở lưng bị chấn thương nhiều lần.
 
-## 2. GIẢI PHẪU BỆNH VÀ SINH LÝ BỆNH
+## GIẢI PHẪU BỆNH VÀ SINH LÝ BỆNH
 
-### 2.1. Tổn thương dây chằng có nhiều loại
+### Tổn thương dây chằng có nhiều loại
 
 Ít khi dây chằng đứt khỏi với một mảng xương, gọi là bong (rứt) nơi bám. Xảy ra ở thanh thiếu niên khi bản thân dây chằng tương đối khỏe hơn xương và còn phụ thuộc vào tốc độ của lực tác động (Hình 4.1; Biểu đồ 4.1, 4.2). Đôi khi dây chằng bị giật khỏi bề mặt tiếp giáp xương - dây chằng, nhưng cũng ít gặp vì mặt tiếp giáp đó thường vững bền hơn dây chằng và như vậy hiếm khi nó lại tổn thương trước. Thường thấy nhất là đứt, rách đoạn trung gian. Chỗ rách có thể ngang hay chéo song hay gặp hơn cả là rách ở nhiều điểm dọc theo đường dây chằng. Điều đó làm cho thực tế không thể sửa chữa trực tiếp hết các sợi thớ của dây chằng.
 
-[Hình: Hình 4.1. Bong (rút) nơi bám xương tại mâm chày của dây chằng chéo trước khớp gối. Nguồn: Hawkins D. (2001) [4].]
+[Hình: Hình 4.1. Bong (rút) nơi bám xương tại mâm chày của dây chằng chéo trước khớp gối. Nguồn: Hawkins D. (2001).]
 
 [Hình: Biểu đồ 4.1. Kết quả thực nghiệm cho thấy kiểu tổn thương đặc hiệu của đơn vị xương – dây chằng – xương tùy thuộc vào tốc độ tác động của lực. Phần trăm tổn thương từ 0 đến 100 trên trục tung, Tốc độ lực (m/s) từ $10^{-6}$ đến $10^1$ trên trục hoành. Các vùng biểu diễn: Rút, Dứt, Rút và Dứt.]
 
-Khi tốc độ lực tác động chậm khả năng cao là tổn thương rút xương. Khi tốc độ lực tác động nhanh thì tổn thương tại giữa thân dây chằng. Nguồn: Crowninshield R.D. and Pope M.H. (1976) [2].
+Khi tốc độ lực tác động chậm khả năng cao là tổn thương rút xương. Khi tốc độ lực tác động nhanh thì tổn thương tại giữa thân dây chằng. Nguồn: Crowninshield R.D. and Pope M.H. (1976).
 
 [Hình: Biểu đồ 4.2. Biểu đồ giả thuyết về sự liên quan giữa sức mạnh và độ cứng của dây chằng tại giữa thân dây chằng và nơi tiếp giáp dây chằng và xương mâm chày. Sức mạnh hoặc độ cứng trên trục tung, Tuổi động vật trên trục hoành. Các nhãn trong hình: Tổn thương nơi bám, Tổn thương dây chằng, Nơi tiếp giáp dây chằng, Thân dây chằng.]
 
 **Biểu đồ 4.2.** Biểu đồ giả thuyết về sự liên quan giữa sức mạnh và độ cứng của dây chằng tại giữa thân dây chằng và nơi tiếp giáp dây chằng và xương mâm chày
 
-Sức mạnh của thân dây chằng khởi đầu sẽ tăng nhanh hơn nơi tiếp giáp dây chằng và xương. Sức mạnh nơi tiếp giáp dây chằng xương cuối cùng vượt qua sức mạnh thân dây chằng. Nguồn: Woo S.L-Y. Orlando C.A. Gomez M.A., Frank, C.B., and Akeson, W.H. (1986) [5].
+Sức mạnh của thân dây chằng khởi đầu sẽ tăng nhanh hơn nơi tiếp giáp dây chằng và xương. Sức mạnh nơi tiếp giáp dây chằng xương cuối cùng vượt qua sức mạnh thân dây chằng. Nguồn: Woo S.L-Y. Orlando C.A. Gomez M.A., Frank, C.B., and Akeson, W.H. (1986).
 
 54
 
@@ -901,7 +901,7 @@ Bắt đầu trong vòng vài phút sau chấn thương và tiếp tục trong 4
 
 Bắt đầu khi các tế bào miễn dịch giải phóng các yếu tố tăng trưởng và cytokine khác nhau. Điều này khởi động các tín hiệu tăng sinh sợi nguyên bào để xây dựng lại ma trận mô dây chằng. Các mô hình thành ban đầu xuất hiện dưới dạng mô sẹo vô tổ chức, bao gồm nhiều mạch máu, tế bào mỡ, nguyên bào sợi và tế bào viêm hơn mô dây chằng bình thường. Trong vài tuần tới, các tế bào sợi nguyên bào chứa nhiều loại collagen, proteoglycan, glycoprotein và các protein khác. Collagen trở nên thẳng hàng với trục dọc của dây chằng trong thời gian này; tuy nhiên, các sợi collagen mới hình thành là bất thường và đường kính nhỏ hơn mô dây chằng bình thường.
 
-### 2.2.3. Giai đoạn tái tạo
+### Giai đoạn tái tạo
 
 Sau một vài tuần, giai đoạn tăng sinh hợp nhất thành giai đoạn tái tạo, trong thời gian bắt đầu quá trình trưởng thành collagen, thường kéo dài trong nhiều tháng cho đến nhiều năm sau chấn thương ban đầu. Theo thời gian, khối mô bắt đầu giống với mô dây chằng bình thường; tuy nhiên, sự khác biệt quan trọng trong cấu trúc ma trận và chức năng vẫn tồn tại. Trên thực tế, bằng chứng cho thấy cấu trúc dây chằng bị tổn thương được thay thế bằng mô rất giống nhau, về mặt mô học, sinh hóa và sinh cơ học tương tự như mô sẹo. Như Frank và cộng sự có lưu ý, ngay cả khi mô sẹo đã được tái tạo hoàn toàn thì nó vẫn còn thô, khác biệt so với các mô bình thường về chức năng và vi mô.
 
@@ -910,9 +910,9 @@ Do đó, giai đoạn tái tạo dây chằng có thể tiếp tục diễn ra t
 [Hình: Biểu đồ thể hiện ba giai đoạn: Giai đoạn viêm, Giai đoạn tăng sinh, Giai đoạn tái tạo. Trục tung: Mức độ đáp ứng. Trục hoành: Thời gian. Các đường cong biểu diễn mức độ đáp ứng theo thời gian, với các mũi tên chỉ khoảng thời gian "Vài tháng" và "Vài tháng đến 1 năm"]
 
 Hình 4.2. Cường độ và khoảng thời gian trong ba giai đoạn phục hồi: giai đoạn viêm (inflammatory phase), tăng sinh (proliferative/repair phase) và tái tạo (remodeling phase) dây chằng bị tổn thương
-Nguồn: Hauser R.A. et al. (2014) [3].
+Nguồn: Hauser R.A. et al. (2014).
 
-## 2.3. Phân loại tổn thương dây chằng
+## Phân loại tổn thương dây chằng
 
 Trên lâm sàng tổn thương dây chằng được chia làm ba độ:
 - Độ I: là mức độ tổn thương nhẹ các sợi dây chằng không bị đứt.
@@ -920,7 +920,7 @@ Trên lâm sàng tổn thương dây chằng được chia làm ba độ:
 - Độ II: do sức kéo mạnh hơn làm đứt nhiều sợi collagen; ở cả hai mức tổn thương độ 1 và 2 khớp vẫn vững chắc chưa bị mất vững.
 - Độ III: nếu sức kéo căng vượt quá 20% mức biến dạng, toàn bộ dây chằng bị đứt hoàn toàn, làm khớp bị mất vững ở các mức độ khác nhau.
 
-## 2.4. Đặc điểm giải phẫu và sinh lý của dây chằng sau khi lành
+## Đặc điểm giải phẫu và sinh lý của dây chằng sau khi lành
 
 Như đã lưu ý trước đó, mô dây chằng bình thường chủ yếu bao gồm collagen loại I là protein chịu trách nhiệm cho độ cứng và sức mạnh của mô. Đó là bản chất liên kết chéo dày đặc của các sợi collagen loại I tạo nên sự vững, sức mạnh và độ cứng của dây chằng bình thường. Tuy nhiên, sau khi bị tổn thương, sợi nguyên bào chủ yếu tổng hợp collagen loại III chứ không phải collagen loại I mà nó tạo ra ở mức độ nhỏ hơn nhiều. Sự liên kết chéo bất thường của collagen và đường kính nhỏ hơn trong các sợi collagen trong mô dây chằng được tái tạo gây ra sự suy giảm cả về sức mạnh của mô và độ cứng của mô, thường tồn tại trong nhiều tháng hoặc nhiều năm sau chấn thương ban đầu. Ngoài ra, bằng chứng cho thấy rằng các sợi collagen đã tái tạo không được sắp xếp dày đặc như trong dây chằng bình thường, và mô được tái tạo dường như có chứa các vật liệu khác ngoài collagen, như mạch máu, tế bào mỡ và túi tế bào viêm, tất cả đều góp phần làm suy yếu nó (Bảng 4.1).
 
@@ -1014,7 +1014,7 @@ Bản chất không thể đoán trước trong quá trình phục hồi dây ch
 
 **Hình 4.3.** Hình ảnh siêu âm của dây chằng bên ngoài của gối (LCL)*
 
-\* Nguồn: Hauser R.A. et al. (2014) [3].
+\* Nguồn: Hauser R.A. et al. (2014).
 
 > **4. XỬ TRÍ BAN ĐẦU DÂY CHẰNG BỊ TỔN THƯƠNG – NGUYÊN TẮC RICE**
 >
@@ -1032,7 +1032,7 @@ Như đã biết, việc phục hồi dây chằng chậm và thường không h
 
 Một số chiến lược điều trị đã được thực hiện trong nhiều năm cố gắng khôi phục các đặc tính của dây chằng bị tổn thương như trước đây bao gồm: nghỉ ngơi, vận động, sử dụng thuốc kháng viêm không steroid, tiêm corticosteroid và liệu pháp tiêm tái tạo. Mặc dù mỗi phương pháp điều trị này có thể giúp giảm bớt triệu chứng chủ quan của cơn đau sau chấn thương dây chằng, nhưng chúng chưa chắc góp phần vào việc sửa chữa tế bào và chữa lành mô dây chằng. Thực tế, một số các liệu pháp này đã được chứng minh là bất lợi cho quá trình phục hồi dây chằng vì chúng ngăn cản và ức chế một số quá trình tế bào cần thiết cho việc sửa chữa mô dây chằng. Những liệu pháp khác lại được chứng minh là góp phần chữa lành thông qua kích thích một số quá trình tế bào liên quan đến việc tái tạo mô dây chằng.
 
-## 5.1. Cố định và nghỉ ngơi
+## Cố định và nghỉ ngơi
 
 Đây là phương pháp truyền thống. Các chi bị thương đã được điều trị bằng cách nghỉ ngơi bằng cách nẹp hoặc bó bột. Mặc dù việc cố định khớp bị thương đã được quy định sau khi tổn thương dây chằng, từ đó người ta đã phát hiện ra rằng dây chằng đã lành bị ảnh hưởng đáng kể bởi sự có hoặc không có chuyển động khớp. Lý thuyết cho rằng nghỉ ngơi hoặc cố định khớp giúp ngăn ngừa tổn thương mô ở khớp bằng cách hạn chế chuyển động của nó và do đó làm giảm đau và sưng. Người ta cũng nghĩ rằng nghỉ ngơi có thể giúp cải thiện thời gian phục hồi, giảm suy giảm chức năng và giảm đau lâu dài. Tuy nhiên, việc cố định khớp bị chấn thương dây chằng có thể gây ra tác dụng phụ bất lợi, chẳng hạn như dính màng hoạt dịch, tăng thoái hóa collagen và giảm tổng hợp collagen sau đó, và tỷ lệ sợi collagen vô tổ chức cao hơn. Bất chấp bằng chứng này, việc nghỉ ngơi và nguyên tắc RICE (nghỉ ngơi, chườm lạnh, băng ép, nâng cao chi) vẫn được chỉ định thường quy và là phương pháp điều trị ban đầu cho chấn thương dây chằng, gân và các chấn thương mô mềm khác.
 
@@ -1040,7 +1040,7 @@ Cố định làm cho sinh lý dây chằng thay đổi dần dần từ trạng
 
 Giảm lực tải của dây chằng làm thay đổi luân chuyển trong khối cấu trúc, do đó theo thời gian, sự thoái hóa của cấu trúc vượt quá sự hình thành, cấu trúc mới được tổng hợp trở nên kém tổ chức hơn và mô giảm độ cứng và sức mạnh. Hơn nữa, việc bất động chi kéo dài làm giảm hàm lượng nước và glycosaminoglycan trong dây chằng và làm thay đổi mức độ định hướng của các sợi collagen trong mô. Cuối cùng, điều này làm cho dây chằng có trọng lượng và sức mạnh ít hơn (Biểu đồ 4.3). Giảm lực tải dây chằng cũng có ảnh hưởng sâu sắc đến sức mạnh của mối nối dây chằng - xương (mối nối xương sợi) bởi vì việc bất động làm các nguyên bào xương dưới màng cứng tái hấp thu phần lớn các vị trí bám xương của dây chằng. Điều này gây ra sự suy giảm đáng kể về sức chịu lực kéo tại diện bám dây chằng xương. Theo các đánh giá có hệ thống gần đây nhất về nghiên cứu chấn thương mô mềm ở người, không có nghiên cứu có kiểm soát nào ủng hộ việc cố định trong điều trị chấn thương dây chằng.
 
-## 5.2. Vận động và tập thể dục
+## Vận động và tập thể dục
 
 Theo bài đánh giá có hệ thống của Kerkhoff và cộng sự, đánh giá của các tác giả về nghiên cứu chấn thương dây chằng mắt cá chân ở 2.184 người trưởng thành đã kết luận rằng điều trị chức năng liên quan đến chuyển động của khớp bị ảnh hưởng là một chiến lược có ý nghĩa thống kê để chữa lành dây chằng bị tổn thương, so với một bất động chung. Bệnh nhân điều trị chấn thương dây chằng bằng vận động có thể trở lại làm việc nhanh hơn và tiếp tục hoạt động thể thao sớm hơn so với những người cố định, và ít mất vững khách quan hơn, như thể hiện trên hình chụp X-quang động. Trong một đánh giá có hệ thống khác, vận động sớm giúp giảm đau, sưng và cứng khớp, hồi phục phạm vi chuyển động dây chằng, và giúp trở lại làm việc nhanh hơn.
 
@@ -1048,7 +1048,7 @@ Theo bài đánh giá có hệ thống của Kerkhoff và cộng sự, đánh gi
 
 Biểu đồ 4.3. Đường kính bó sợi dây chằng
 
-*Đường kính sợi collagen dây chằng được tăng lên khi tập thể dục và giảm dần khi chi bất động. Nguồn: Hauser R.A. et al. (2014) [3].*
+*Đường kính sợi collagen dây chằng được tăng lên khi tập thể dục và giảm dần khi chi bất động. Nguồn: Hauser R.A. et al. (2014).*
 
 Hơn nữa, việc hoạt động sớm có kiểm soát sau chấn thương, bao gồm chịu lực tải lặp đi lặp lại trên các cấu trúc mô mềm bị tổn thương, đã được chứng minh là có nhiều tác dụng có lợi đối với sự phục hồi của dây chằng và gân bị tổn thương và cụ thể là tăng cường cả hoạt động tổng hợp và tăng sinh của tế bào, tăng khối lượng và sức mạnh mô, cải thiện tổ chức chất nền và mức độ hàm lượng collagen bình thường hơn. Ngoài ra, vận động đã được chứng minh là có lợi cho dây chằng bị tổn thương bằng cách làm cho nó hình thành nhiều mô liên kết hơn, phát triển thành mô mạnh hơn và cứng hơn so với phương pháp cố định. Các nghiên cứu trên động vật đã có kết quả tương tự, trong đó một số nghiên cứu cho thấy sức mạnh của dây chằng được sửa chữa lớn hơn ở những động vật được tập vận động, thay vì bị buộc phải nghỉ ngơi.
 
@@ -1084,12 +1084,12 @@ Prolotherapy là một liệu pháp tiêm tái tạo mới nổi lên như một
 
 Các nghiên cứu mô học của dây chằng và gân sau khi thực hiện prolotherapy đã cho thấy phản ứng chữa lành viêm được tăng cường liên quan đến sự tăng sinh sợi nguyên bào và mao mạch, kèm với kích thích yếu tố tăng trưởng (Hình 4.4). Các yếu tố tăng trưởng, bao gồm các yếu tố cơ bản là yếu tố tăng trưởng nguyên bào sợi và yếu tố tăng trưởng có nguồn gốc tiểu cầu, làm trung gian cho các quá trình sinh học cần thiết để sửa chữa mô mềm ở cơ, gân và dây chằng sau chấn thương cấp tính hoặc chấn thương do hoạt động quá mức. Nghiên cứu trên động vật cũng đã ghi nhận rằng dây chằng được tiêm prolotherapy tăng khối lượng dây chằng, trong chất nền ngoại bào, độ dày và sức mạnh của mối nối với xương.
 
-[Hình: Hình ảnh siêu âm sau trị liệu bằng liệu pháp tăng sinh của dây chằng bên ngoài khớp gối. Hình ảnh theo chiều dọc của LCL thể hiện dây chằng có hình ảnh echo kém ít hơn được vạch ra bằng mũi tên trắng. Tổn thương/sẹo nội gân còn sót được chú thích hình mặt trời trắng. Nguồn: Hauser R.A. et al. (2014) [3].]
+[Hình: Hình ảnh siêu âm sau trị liệu bằng liệu pháp tăng sinh của dây chằng bên ngoài khớp gối. Hình ảnh theo chiều dọc của LCL thể hiện dây chằng có hình ảnh echo kém ít hơn được vạch ra bằng mũi tên trắng. Tổn thương/sẹo nội gân còn sót được chú thích hình mặt trời trắng. Nguồn: Hauser R.A. et al. (2014).]
 
 **Hình 4.4. Hình ảnh siêu âm sau trị liệu bằng liệu pháp tăng sinh của dây chằng bên ngoài khớp gối**
-*Hình ảnh theo chiều dọc của LCL thể hiện dây chằng có hình ảnh echo kém ít hơn được vạch ra bằng mũi tên trắng. Tổn thương/sẹo nội gân còn sót được chú thích hình mặt trời trắng. Nguồn: Hauser R.A. et al. (2014) [3].*
+*Hình ảnh theo chiều dọc của LCL thể hiện dây chằng có hình ảnh echo kém ít hơn được vạch ra bằng mũi tên trắng. Tổn thương/sẹo nội gân còn sót được chú thích hình mặt trời trắng. Nguồn: Hauser R.A. et al. (2014).*
 
-### 6. KẾT LUẬN VÀ ĐỊNH HƯỚNG TƯƠNG LAI
+### KẾT LUẬN VÀ ĐỊNH HƯỚNG TƯƠNG LAI
 
 Tổn thương dây chằng là một trong những nguyên nhân phổ biến nhất gây đau khớp và khuyết tật cơ xương khớp mà các bác sĩ gặp phải trong thực hành. Tổn thương dây chằng có thể dẫn đến sự mất cân bằng giữa vận động khớp và sự vững của khớp, làm dẫn truyền lực bất thường qua khớp dẫn đến tổn thương cho các cấu trúc khác trong và xung quanh khớp. Thoái hóa khớp là hậu quả lâu dài phổ biến nhất trên thế giới của tổn thương dây chằng không được phục hồi. Dây chằng được chữa lành thông qua một chuỗi các sự kiện tế bào khác nhau xảy ra trong ba giai đoạn liên tiếp: giai đoạn viêm cấp tính, giai đoạn tăng sinh và giai đoạn tái tạo mô. Sự phục hồi của dây chằng thường chậm và không hoàn toàn, cũng như sự mất vững khớp gây ra bởi tổn thương dây chằng sẽ cải thiện dần dần trong khoảng thời gian 6 tuần đến 1 năm sau chấn thương. Tuy nhiên, ngay cả tại thời điểm này, sự lỏng lẻo cơ học khách quan và sự mất vững khớp chủ quan vẫn được quan sát thấy ở một tỷ lệ lớn bệnh nhân.
 
@@ -1216,7 +1216,7 @@ Bong gân được phân độ dựa trên mức độ nghiêm trọng của t�
 - Dây chằng mác gót
 
 **Hình 5.2. Phân độ tổn thương dây chằng**
-*Nguồn: Alsheikhly, A.S., Alsheikhly, M.S., (2019) [3].*
+*Nguồn: Alsheikhly, A.S., Alsheikhly, M.S., (2019).*
 
 **Tổn thương gân cơ (strain):** là tổn thương một đơn vị gân cơ, có thể từ tổn thương nhẹ như “giãn cơ” đến rất nặng như đứt hoàn toàn gân cơ. Tương tự như bong gân, tổn thương gân cơ cũng chia làm 3 độ: độ I là rách vi thể, độ II là đứt bán phần, độ 3 là đứt hoàn toàn đơn vị gân cơ.
 
@@ -1230,9 +1230,9 @@ Bong gân được phân độ dựa trên mức độ nghiêm trọng của t�
 - Độ III
 
 **Hình 5.3. Phân độ tổn thương gân cơ**
-*Nguồn: Alsheikhly, A.S., Alsheikhly, M.S., (2019) [3].*
+*Nguồn: Alsheikhly, A.S., Alsheikhly, M.S., (2019).*
 
-## 2.1.2. Vết thương
+## Vết thương
 Vết thương là tổn thương gây rách da, lộ ra phần mềm bên dưới.
 Vết thương có thể được chia làm các loại:
 
@@ -1358,23 +1358,23 @@ Có 3 nguyên tắc điều trị xương gãy:
 - Can lệch
 - Rối loạn dinh dưỡng
 
-# 3. TIẾP CẬN BỆNH NHÂN CHẤN THƯƠNG CƠ QUAN VẬN ĐỘNG
+# TIẾP CẬN BỆNH NHÂN CHẤN THƯƠNG CƠ QUAN VẬN ĐỘNG
 
-## 3.1. Nguyên tắc khám
+## Nguyên tắc khám
 
 - Hỏi thật kỹ bệnh sử
 - Bộc lộ toàn bộ vùng cần khám
 - Khám theo trình tự để tránh bỏ sót
 
-## 3.2. Hỏi bệnh sử
+## Hỏi bệnh sử
 
 Cần hỏi thật kỹ bệnh sử cũng như tiền sử bệnh của bệnh nhân.
 
-### 3.2.1. Tiền sử bệnh
+### Tiền sử bệnh
 
 Ngoài các bệnh lý liên quan đến cơ quan vận động như tạo xương bất toàn, lỏng lẻo đa dây chằng, loãng xương, ung thư... thì cần tìm hiểu kỹ các tiền sử chấn thương như gãy xương, trật khớp trước đây.
 
-### 3.2.2. Bệnh sử
+### Bệnh sử
 
 Các yếu tố cần lưu ý:
 
@@ -1401,18 +1401,18 @@ Tóm lại, đối với bệnh nhân chấn thương cơ quan vận động, ph
 > - Các xử trí từ lúc chấn thương đến thời điểm hiện tại
 > - Phương tiện và cách thức đưa bệnh nhân đến bệnh viện
 
-## 3.3. Thăm khám cơ quan vận động
+## Thăm khám cơ quan vận động
 
 Cần khám tổng quát trước khi khám cơ quan vận động, đặc biệt ở các trường hợp chấn thương mới. Nên khám theo thứ tự các cơ quan để tránh bỏ sót tổn thương: hô hấp, tim mạch, sọ não, bụng, tiết niệu - sinh dục và sau cùng là cơ quan vận động (A: Airway, B: Bleeding, C: Cebreral, D: Digestion, E: Excretion, F: Fracture)
 
-### 3.3.1. Triệu chứng cơ năng
+### Triệu chứng cơ năng
 
 Là các triệu chứng bệnh nhân kể với bác sĩ. Đối với chấn thương cơ quan vận động thường sẽ gồm 2 nhóm chính:
 
 - Cảm giác: đau, tê, mất cảm giác, dị cảm ...
 - Vận động: giảm tầm vận động khớp (giảm cơ năng), mất vận động khớp (mất cơ năng)
 
-### 3.3.2. Khám thực thể
+### Khám thực thể
 
 Khám theo thứ tự sau để tránh bỏ sót: nhìn, sờ, gõ, đo, khám vận động, khám mạch máu, khám thần kinh, thực hiện nghiệm pháp (test).
 
@@ -1519,7 +1519,7 @@ Các test khác nhau sẽ khảo sát tổn thương cho từng vị trí, từn
 Luôn cần so sánh với bên lành.
 Ví dụ: test ngăn kéo trước dùng để khảo sát dây chằng chéo trước của khớp gối, test Mc Murray để khảo sát sụn chêm khớp gối ...
 
-# 4. CẬN LÂM SÀNG TRONG CHẤN THƯƠNG CƠ QUAN VẬN ĐỘNG
+# CẬN LÂM SÀNG TRONG CHẤN THƯƠNG CƠ QUAN VẬN ĐỘNG
 - X-quang: cơ bản nhất
 - CT scan: chủ yếu khảo sát xương, đặc biệt cần thiết trong gãy xương phức tạp vùng khớp hay cột sống
 - MRI: ưu thế khảo sát phần mềm, hiệu quả trong các tổn thương dây chằng, gân cơ, thần kinh-tủy sống ...
@@ -1647,7 +1647,7 @@ Bệnh lý đa khớp mạn tính có biểu hiện viêm bao gồm:
 
 - Viêm khớp phản ứng - Bệnh Behçet - Viêm cột sống dính khớp và bệnh lý cột sống không chuyên biệt Bệnh lý đa khớp mạn tính không có biểu hiện viêm bao gồm: - Thoái hóa khớp - Thoái hóa khớp do chấn thương - Bệnh nhiễm sắc tố sắt – Hemochromatosis - Ochronosis - Bệnh xương khớp phì đại tổn thương phổi – HPOA - Amyloidosis - To đầu chi
 
-## 4. BỆNH SỬ
+## BỆNH SỬ
 
 Chìa khóa tiếp cận ban đầu một bệnh nhân đau khớp không do chấn thương là xác định đau bên trong khớp hay ngoài khớp như túi hoạt dịch, gân, cơ, dây chằng, hoặc xương gần khớp hoặc đau do lan truyền từ cơ quan khác (đau quy chiếu) hoặc theo phân bố rễ thần kinh. Việc xác định này thường khó khăn hơn khi cơn đau ở các khớp lớn và ở gần thân mình. Ví dụ, đau khớp háng có thể khởi phát do bệnh lý thoái hóa đĩa đệm cột sống, hẹp ống sống, viêm khớp háng hoặc viêm túi hoạt dịch mấu chuyển.
 
@@ -1745,7 +1745,7 @@ Lạo xạo có thể được sờ thấy hoặc nghe trong quá trình chuyể
 
 Ba loại biến dạng khớp chính phải được phân biệt. Loại thứ nhất là hạn chế tầm vận động bình thường (ví dụ: mất duỗi khớp hoàn toàn dẫn đến biến dạng gấp). Thứ hai là lệch trục của xương liên quan đến khớp (ví dụ: biến dạng vẹo ngoài gối). Thứ ba là do thay đổi mối tương quan giữa 2 bề mặt khớp, như bán trật hoặc trật.
 
-## 5.2. Kỹ thuật khám
+## Kỹ thuật khám
 
 Các kỹ thuật được sử dụng khi thăm khám bao gồm:
 - Nhìn
@@ -1764,7 +1764,7 @@ Dấu lạo xạo được ghi nhận bằng cách sờ khớp bằng một tay 
 
 Đánh giá sự mất vững hoặc vận động bất thường bằng cách tác dụng lực lên một khớp đã thả lỏng trong các mặt phẳng ít hoặc không có chuyển động khớp. Sự mất vững của các khớp ở chi dưới (ví dụ: đầu gối hoặc mắt cổ chân) nên được đánh giá bằng cách quan sát khớp khi đứng chống chân hoặc đi bộ. Sự mất vững của khớp có thể là do sự lỏng lẻo của dây chằng hoặc do sự phá hủy của bề mặt khớp.
 
-## 6. CẬN LÂM SÀNG
+## CẬN LÂM SÀNG
 
 Các xét nghiệm hữu ích nhất cho chẩn đoán các bệnh lý gây đau khớp cụ thể như sau:
 - **Viêm khớp nhiễm trùng** – nhuộm gram và nuôi cấy dịch khớp
@@ -1773,7 +1773,7 @@ Các xét nghiệm hữu ích nhất cho chẩn đoán các bệnh lý gây đau
 - **Thoái hóa khớp** – X-quang khớp bị ảnh hưởng
 - **Lupus ban đỏ hệ thống (SLE)** – Xét nghiệm kháng thể kháng nhân (ANA); nếu kết quả dương tính, xét nghiệm tìm kháng thể Smith (anti – Sm) và kháng thể DNA chuỗi kép. Hai xét nghiệm này thường đặc hiệu hơn đối với SLE nhưng chỉ biểu hiện lần lượt là 30% và 60% ở bệnh nhân SLE.
 
-## 6.1. Xét nghiệm sàng lọc tất cả các loại bệnh khớp có viêm
+## Xét nghiệm sàng lọc tất cả các loại bệnh khớp có viêm
 
 - Tốc độ máu lắng (ESR)
 - CRP
@@ -1794,13 +1794,13 @@ Các xét nghiệm thường quy như công thức máu hoặc chức năng gan 
 
 Các xét nghiệm khác như HLA – B27 và huyết thanh bệnh Lyme nên được thực hiện khi lâm sàng nghi ngờ tinh viêm dính đốt sống và nhiễm trùng Lyme.
 
-## 6.2. Chẩn đoán hình ảnh
+## Chẩn đoán hình ảnh
 
-### 6.2.1. X–quang
+### X–quang
 
 Các bệnh nhân với bệnh sử chấn thương hoặc đau trong xương nên được chụp X–quang để loại trừ gãy xương, u, và các tổn thương hủy xương. Hình ảnh X–quang cũng giúp xác định có tràn dịch khớp hay không, đặc biệt là các khớp lớn như khớp khuỷu, khớp cổ chân, khớp háng, các khớp khó xác định trên thăm khám lâm sàng. Có thể thấy các tổn thương hủy sụn, tổn thương đóng vôi của gout, hẹp khe khớp. Calci hóa mô mềm (hoặc viêm gân calci hóa) có thể gặc ở các khớp kế cận với khớp bị ảnh hưởng.
 
-### 6.2.2. Siêu âm
+### Siêu âm
 
 Siêu âm hệ cơ xương khớp là một phương tiện đơn giản để xác định có tràn dịch khớp hay không, nhạy hơn khám lâm sàng trong việc xác định viêm hoạt dịch. Siêu âm cũng có thể hướng dẫn thủ thuật chọc dịch khớp hoặc tiêm khớp.
 
@@ -1932,11 +1932,11 @@ E. Đau quy chiếu /
 5. Xác định và biện luận các cận lâm sàng hữu ích trong đánh giá đau khớp.
 6. Nhận biết cơ chế miễn dịch trong đau khớp cấp tính và mạn tính.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Đau nhiều khớp ở người trưởng thành là vấn đề thường gặp trên lâm sàng. Nguyên nhân có thể là bệnh tự giới hạn hoặc có thể diễn tiến gây tàn phế, thậm chí chết người. Bệnh sử và thăm khám lâm sàng nhìn chung cung cấp những thông tin hữu ích nhất cho việc chẩn đoán. Những dấu hiệu này có thể là biểu hiện ban đầu của bệnh toàn thân. Mặc dù danh sách các nguyên nhân có thể khá dài nhưng đa phần chỉ có một trong số các nguyên nhân mà thôi.
 
-## 2. NGUYÊN NHÂN ĐAU NHIỀU KHỚP
+## NGUYÊN NHÂN ĐAU NHIỀU KHỚP
 
 - Viêm đa khớp
 - Viêm khớp do virus viêm khớp phản ứng/viêm khớp sau nhiễm trùng
@@ -1948,7 +1948,7 @@ E. Đau quy chiếu /
 - Bệnh xương do biến dưỡng
 - Trầm cảm
 
-## 3. BỆNH SỬ
+## BỆNH SỬ
 
 Mặc dù những thông tin từ bệnh sử hiếm khi đủ để đưa ra một chẩn đoán chuyên biệt nhưng nó giúp khu trú đáng kể các nguyên nhân gây đau. Ví dụ, viêm khớp di chuyển có sốt là đặc trưng của thấp tim, nhiễm trùng lan toả do Gonococcus và viêm khớp do virus. Một số trường hợp viêm đa khớp có khởi phát giống như viêm đơn khớp. Nếu không chẩn đoán đúng có thể gây tàn phế vĩnh viễn. Các điểm quan trọng cần chú ý trong bệnh sử là:
 - Sưng nóng khớp: gợi ý nhiễm trùng.
@@ -1975,7 +1975,7 @@ Một số manh mối từ bệnh sử:
 - Danh sách thuốc đang/đã sử dụng: lupus do thuốc
 - Tình trạng tâm thần và hệ thống trợ giúp của xã hội.
 
-# 4. THĂM KHÁM THỰC THỂ
+# THĂM KHÁM THỰC THỂ
 
 Sau khi khai thác bệnh sử đầy đủ, thăm khám lâm sàng là bước quan trọng giúp thu hẹp hơn nữa các chẩn đoán phân biệt. Ví dụ, đau cấp tính chi dưới có thể có nhiều nguyên nhân nề mô mềm, các dấu hiệu của viêm lan toả lên phía trên hoặc xuống phía dưới khớp đau thì nên nghi ngờ viêm khớp nhiễm trùng, viêm khớp do tinh thể hoặc gãy xương.
 
@@ -2004,7 +2004,7 @@ Các nốt dưới da: nốt dạng thấp hay tophi
 - Bệnh mắt: viêm màng bồ đào, viêm kết mạc, viêm củng mạc ... là những đặc điểm trong bệnh thấp.
 - Đau hoặc cứng lưng đồng thời gợi ý khả năng viêm cột sống thể trục hay viêm cột sống huyết thanh âm. Do vậy trước bệnh nhân đau nhiều khớp cần tìm xem có kèm theo đau cột sống khi ấn, biến dạng, hạn chế tầm hoạt động cột sống. Đau nhức lan toả cơ xương, ấn đau nhiều điểm trên mô mềm, có các triệu chứng bản thể nổi cộm (mệt mỏi, rối loạn nhận thức ...) đặc trưng của bệnh đau cân mạc cơ hơn là bệnh khớp.
 
-## 5. CẬN LÂM SÀNG
+## CẬN LÂM SÀNG
 
 Các xét nghiệm cận lâm sàng không phải lúc nào cũng cần thiết, thậm chí kết quả có thể dẫn đến hướng chẩn đoán không chính xác. Một số bệnh lý theo dõi diễn tiển đáng tin cậy hơn là bắt đầu từ các xét nghiệm. Các xét nghiệm cũng không cần thiết khi các vấn đề cơ học hoặc ngoài khớp khá rõ ràng. Tuy nhiên, khi khai thác bệnh sử và thăm khám tỉ mỉ lâm sàng không đủ đưa đến chẩn đoán, các xét nghiệm cận lâm sàng thích hợp sẽ hỗ trợ tích cực.
 
@@ -2030,7 +2030,7 @@ Phân tích dịch khớp có thể có giá trị chẩn đoán trong bệnh nh
 
 Số lượng và công thức bạch cầu, nhuộm Gram, cấy dịch và quan sát dưới kính hiển vi phân cực là các khảo sát có giá trị. Những dịch không do viêm thường có bạch cầu < $2000/\text{mm}^3$, bạch cầu đa nhân trung tính < 75%. Theo hướng dẫn của ACR, những dịch viêm mà không giải thích được, đặc biệt trên bệnh nhân có sốt thì nên kết luận là nhiễm trùng cho đến khi có bằng chứng ngược lại.
 
-## 6. KHẢO SÁT HÌNH ẢNH HỌC
+## KHẢO SÁT HÌNH ẢNH HỌC
 
 Khảo sát hình ảnh học thường mắc tiền và không phải là thứ cần thiết thường quy trong đánh giá bệnh nhân đau nhiều khớp. Ngay cả khi hữu ích, hiếm khi cần thiết phải chụp X-quang cho tất cả các khớp liên quan; chỉ những khớp liên quan nhiều nhất trong chẩn đoán phân biệt mới được chọn để khảo sát hình ảnh học. Ví dụ, trong trường hợp nghi ngờ viêm đa khớp dạng thấp thì tổn thương ăn mòn được thấy rõ nhất ở khớp cổ tay, bàn tay và bàn chân.
 
@@ -2044,11 +2044,11 @@ Trong RA, ăn mòn mặt khớp có giá trị chẩn đoán. MRI hoặc siêu �
 
 Bệnh khớp mạn tính có thể cũng gây sự ăn mòn mặt khớp nhưng chúng thường có viền chồi xương gợi ý những thay đổi sửa chữa giúp chẩn đoán phân biệt giữa gout và viêm đa khớp dạng thấp. Siêu âm có thể cung cấp những thông tin đặc hiệu hơn là X-quang quy ước trong chẩn đoán gout. Chụp cắt lớp điện toán xử lý năng lượng kép có độ đặc hiệu cao đối với bệnh gout nhưng không thể thực hiện trong tất cả các tình huống lâm sàng. Hơn nữa, siêu âm cũng có thể hữu ích trong đánh giá bệnh nhân với đau nhiều khớp nhờ phát hiện viêm hoạt mạc khó thấy trong viêm khớp dạng thấp và các nguyên nhân khác của viêm đa khớp có viêm, phát hiện tinh thể canxipyrophosphate trên bệnh nhân nghi ngờ bệnh CPPD. Xạ hình xương và các thủ thuật khảo sát hình ảnh học khác đôi khi hữu ích trong xác định sự liên quan của các khớp tương đối khó tiếp cận và bệnh lý xương như ác tính, nhiễm trùng hay Paget.
 
-## 7. SINH THIẾT MÔ
+## SINH THIẾT MÔ
 
 Trong một số hiếm trường hợp, chẩn đoán chính xác đòi hỏi phải sinh thiết mô. Ví dụ, sinh thiết bao hoạt dịch có thể hữu ích trong lao, nấm và bệnh Sarcoid. Sinh thiết mô khác có thể giúp ích xác định sự hiện diện nốt thấp, bệnh Whipple, viêm mạch và tình trạng lắng đọng sắt.
 
-## 8. DIỄN TIẾN BỆNH
+## DIỄN TIẾN BỆNH
 
 Mặc dù chẩn đoán xác định ở vào thời điểm bệnh nhân đến khám đầu tiên có thể không thực hiện được, diễn tiến bệnh sau đó giúp chẩn đoán xác định và tiên lượng bệnh sau đó trong những lần tái phát của bệnh.
 
@@ -2170,30 +2170,30 @@ Nguyễn Thành Nhân, Lê Viết Cần
 4. Liệt kê các dấu hiệu lâm sàng báo hiệu nguy hiểm.
 5. Thảo luận các cận lâm sàng giúp chẩn đoán xác định.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 Có khoảng 10% dân số có ít nhất một lần đau cổ trong đời. Do đó, đau cổ không do chấn thương là một triệu chứng rất thường gặp. Các nguyên nhân đau cổ thường gặp là đau cổ do căng cơ, đau cổ do nguyên nhân đĩa đệm, ... Đau cổ kèm theo các triệu chứng thần kinh thường do bệnh lý rễ cổ hoặc tủy cổ gây ra. Việc hỏi bệnh sử và thăm khám lâm sàng cẩn thận giúp chúng ta xác định được kiểu đau cổ trên lâm sàng và định hướng được các nguyên nhân gây đau cổ. Để từ đó chúng ta cần đưa ra các khảo sát hình ảnh học chẩn đoán như X-quang, MRI, CT cột sống cổ.
 
-## 2. NGUYÊN NHÂN
-### 2.1. Những yếu tố gợi ý triệu chứng đau cổ dai dẳng
+## NGUYÊN NHÂN
+### Những yếu tố gợi ý triệu chứng đau cổ dai dẳng
 Những yếu tố dự đoán đau cổ dai dẳng bao gồm lớn tuổi, có đau lưng kèm theo, chấn thương vùng cổ, đau đầu, đau lan, còn làm việc và có những đợt đau cổ trước đây.
 
-### 2.2. Hội chứng đau cổ theo trục
+### Hội chứng đau cổ theo trục
 Đau cổ có thể do nhiều nguyên nhân. Các bệnh toàn thân như viêm khớp dạng thấp, viêm cột sống dính khớp, viêm đa cơ hay di căn xương nên được xem xét trên những bệnh nhân có dấu hiệu phù hợp. Những thay đổi do thoái hóa là nguyên nhân thường gặp nhất của đau cổ theo trục. Tiếp cận chẩn đoán được đề cập bên dưới dành cho những bệnh nhân không có dấu hiệu của bệnh lý thấp, u bướu hay nguyên nhân nhiễm trùng cả bệnh sử và thăm khám lâm sàng.
 
-### 2.3. Căng cơ cổ
+### Căng cơ cổ
 Căng cơ cổ là một chẩn đoán không đặc hiệu, thường được dùng để mô tả những thương tổn của hệ thống dây chằng và cơ cạnh sống đảm nhận nhiệm vụ vận động cột sống cổ và ngực. Chẩn đoán căng cơ cổ phù hợp trên những bệnh nhân đau cổ theo trục cấp tính kèm theo đau cơ thang và loại trừ tất cả những khiếm khuyết thần kinh.
 
 Căng cơ cổ có thể do những stress cơ học trong cuộc sống thường ngày, bao gồm cả tư thế xấu và những thói quen ngủ. Bệnh thường điển hình với đau, cứng và căng phần lưng trên – vai, có thể kéo dài tới 6 tuần. Những bệnh nhân đau kéo dài hơn thời gian này không nên đưa ra một chẩn đoán không đặc hiệu như là căng cơ cổ hay đau cơ đơn độc và cũng không nên xem là đau mạn tính một cách thường quy.
 
 Những cơ chế của đau cổ mạn tính có thể là đau đĩa đệm cổ, đau diện khớp trong, bệnh lý tủy cổ do thoái hóa, đau rễ thần kinh cổ, đau cơ, bệnh lý thần kinh trung ương hoặc ngoại vi.
 
-## 2.4. Thoái hóa cột sống cổ
+## Thoái hóa cột sống cổ
 
 Khái niệm thoái hóa cột sống cổ bao gồm những thương tổn thoái hóa ở xương, đĩa đệm và mô mềm. Những thay đổi thoái hóa cột sống cổ xuất hiện trên hình ảnh học sau tuổi 30. Những bất thường bao gồm những thay đổi tuần tự của đĩa đệm với sự hình thành gai xương dọc theo thân sống, những thay đổi của mặt khớp và bản sống. Có sự tiếp nối của những thay đổi bình thường do lão hóa tới tình trạng bệnh lý rõ ràng.
 
 Không có nhiều sự tương quan giữa những thay đổi trên hình ảnh học và mức độ nặng của đau. Có nhiều trường hợp có bất thường trên X-quang nhưng lại không có triệu chứng lâm sàng, nên việc xác định rõ ràng có hay không thoái hóa cột sống cổ là khó khăn.
 
-## 2.5. Đau đĩa đệm cổ
+## Đau đĩa đệm cổ
 
 Thoái hóa đĩa đệm cổ là một chẩn đoán hình ảnh học hơn là chẩn đoán lâm sàng do nó thường được ghi nhận trên hình ảnh học của những bệnh nhân có hoặc không có triệu chứng. Trong một nghiên cứu hồi cứu 12 năm, triệu chứng thoái hóa đĩa đệm tiến triển được ghi nhận trên 81% trường hợp ban đầu không ghi nhận triệu chứng (tuổi trung bình thời điểm bắt đầu là 39). Do vậy một thuật ngữ khác được dùng để mô tả bệnh nhân đau cổ có liên quan đĩa đệm: hội chứng tổn thương bên trong đĩa đệm hay đau do đĩa đệm cổ. Đau đĩa đệm cổ có thể là nguyên nhân gây đau cổ thường gặp nhất.
 
@@ -2203,7 +2203,7 @@ Bệnh nhân đau do đĩa đệm cổ thường đau trục nhiều hơn đau c
 
 Thăm khám lâm sàng ghi nhận cảm giác đau cổ theo trục, giảm tầm vận động và những dấu hiệu thần kinh lành tính. Những thay đổi thoái hóa trên cộng hưởng từ không tương ứng với triệu chứng đau đĩa. Những thay đổi thoái hóa không triệu chứng là thường gặp.
 
-## 2.6. Hội chứng mấu khớp cột sống cổ
+## Hội chứng mấu khớp cột sống cổ
 
 Thoái hóa khối mấu khớp hay diện khớp cổ gây đau kiểu trục và có thể là nguyên nhân thường nhất gây đau đầu – cổ do tổn thương Whiplash. Bệnh nhân thường có bệnh sử chấn thương kiểu cúi ngửa đột ngột hay nghề nghiệp cần tư thế cổ duỗi lặp đi lặp lại.
 
@@ -2211,11 +2211,11 @@ Thoái hóa khối mấu khớp hay diện khớp cổ gây đau kiểu trục v
 
 Đáng tiếc là không có một bệnh sử, hình ảnh học có thể cung cấp được một chẩn đoán xác định. Tiêm một lượng nhỏ thuốc tê tại chỗ dưới hướng dẫn màn tăng sáng hay phong bế nhánh thần kinh vận động khớp giúp giảm đau được coi như một phương pháp chẩn đoán xác định.
 
-## 2.7. Đau cân cơ cổ
+## Đau cân cơ cổ
 
 Đau có liên quan tới một điểm khởi phát, nhạy cảm áp lực được gọi là đau cân cơ cổ. Đau cân cơ cổ có thể là một triệu chứng không đặc hiệu của bất kỳ tình trạng bệnh lý nào gây đau từ cổ tới vai. Đau có thể liên quan tới tính nhạy cảm của cơ, trầm cảm, lo lắng, mất ngủ hoặc có thể là một biến thể ít toàn thân hơn của đau xơ cơ. Những quá tải mạn tính hoặc chấn thương trực tiếp đóng vai trò quan trọng trong phát triển đau cân cơ.
 
-## 2.8. Vôi hóa lan tỏa
+## Vôi hóa lan tỏa
 
 Là một hội chứng có sự lắng đọng xương bất thường ở chỗ bám của gân hoặc dây chằng. Chẩn đoán được dựa trên 3 tiêu chuẩn hình ảnh học cột sống:
 
@@ -2258,11 +2258,11 @@ Chẩn đoán phân biệt của đau cổ rất nhiều. Mặc dù phần lớn
 - Thấp: viêm đa cơ, viêm cơ.
 - Thần kinh: loạn trương lực cơ cổ, đau đầu căng cơ.
 
-## 3. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 
 Bệnh sử và thăm khám lâm sàng nhằm xác định các kiểu đau cổ thường gặp và nguyên nhân của đau cổ.
 
-### 3.1. Bệnh sử
+### Bệnh sử
 
 Khai thác các đặc điểm của triệu chứng đau cổ bao gồm:
 
@@ -2295,7 +2295,7 @@ Khai thác bệnh sử giúp chúng ta nhận biết được các kiểu đau c
 | **Đau quy chiếu** | Âm ỉ, sâu, khó xác định vị trí chính xác | Do não khó xác định vị trí chính xác khi các thần kinh hướng tâm từ 2 nơi hội tụ về |
 | **Đau rễ thần kinh** | Đau chói như điện giật, lan theo vùng chi phối cảm giác của rễ thần kinh | Do chèn ép các rễ thần kinh |
 
-## 3.2. Thăm khám lâm sàng
+## Thăm khám lâm sàng
 
 Khám lâm sàng cột sống cổ bao gồm các bước sau đây:
 - Quan sát dáng đi và tư thế đầu cổ
@@ -2359,7 +2359,7 @@ Các nghiệm pháp đánh giá bệnh nhân có bệnh lý rễ thần kinh:
 | C8 | Cổ, vai, mặt trong cẳng tay, ngón IV, V bàn tay | Mặt trong cẳng tay, ngón IV, V bàn tay | Gấp các ngón tay | Không |
 | T1 | Cổ, mặt trong cánh tay | Mặt trước trong cánh tay | Dạng – khép các ngón tay | Không |
 
-## 3.3. Dấu hiệu nguy hiểm
+## Dấu hiệu nguy hiểm
 
 Các dấu hiệu sau cảnh báo có thể bệnh nhân có bệnh lý tiến triển và nặng (Bảng 8.4).
 
@@ -2375,15 +2375,15 @@ Các dấu hiệu sau cảnh báo có thể bệnh nhân có bệnh lý tiến t
 | Sử dụng corticoid lâu ngày |
 | Dấu hiệu thần kinh (yếu tay, đi đứng khó, rối loạn tiêu tiểu, dấu Babinski) |
 
-## 4. CÁC PHƯƠNG TIỆN CHẨN ĐOÁN HÌNH ẢNH
+## CÁC PHƯƠNG TIỆN CHẨN ĐOÁN HÌNH ẢNH
 
 Xét nghiệm chẩn đoán: X-quang, cộng hưởng từ hay CT, điện cơ/dẫn truyền thần kinh và xét nghiệm máu đều hữu ích cho chẩn đoán đau cổ.
 
 Bởi vì thay đổi thoái hóa có thể xảy ra trên nhiều tầng nên những dấu hiệu thần kinh cần tương ứng với những bất thường hình ảnh học. Ví dụ, triệu chứng bao gồm rễ C6 nên tương quan với sự chèn ép lỗ liên hợp tầng C5 – 6.
 
-## 4.1. Hình ảnh học
+## Hình ảnh học
 
-### 4.1.1. Chỉ định
+### Chỉ định
 
 Trên những bệnh nhân đau cổ không chấn thương, hình ảnh học (X-quang, MRI hay CT) được chỉ định trong những trường hợp sau:
 - Tuổi > 50 với những triệu chứng mới
@@ -2393,7 +2393,7 @@ Trên những bệnh nhân đau cổ không chấn thương, hình ảnh học (
 - Nguy cơ nhiễm trùng (dùng thuốc chích, ức chế miễn dịch)
 - Tiền căn ác tính
 
-### 4.1.2. X-quang thường quy
+### X-quang thường quy
 
 Được chỉ định trên bệnh nhân đau cổ không chấn thương lớn hơn 50 tuổi có triệu chứng mới.
 
@@ -2405,7 +2405,7 @@ Phim chéo dùng để xác định chèn ép trong lỗ liên hợp (gai xươn
 
 Vẹo cổ nặng có thể gây ra nghiên cột sống cổ sang bên và thường được đánh giá tốt nhất trên phim trước sau. Tư thế há miệng phù hợp với chấn thương cấp.
 
-### 4.1.3. CT hay MRI
+### CT hay MRI
 
 MRI và CT scan là thăm dò hình ảnh học nhạy hơn nhiều X-quang thường quy trong việc xác định một số tình trạng nghiêm trọng, bao gồm thoát vị đĩa đệm, chèn ép tủy, nhiễm trùng, và bệnh lý ác tính. MRI nên là khảo sát hình ảnh học đầu tiên được thực hiện của bệnh nhân có triệu chứng cơ năng và thực thể của bệnh lý thần kinh. MRI cũng nên được thực hiện nếu nghi ngờ bị nhiễm trùng hoặc ác tính. Một số chuyên gia cũng cho rằng MRI được chỉ định cho bệnh nhân đau cổ mức độ trung bình đến nặng hơn 6 tuần, ngay cả khi không phát hiện bất thường trên X-quang thường quy, mặc dù điều này không phải là tiêu chuẩn của American College of Radiology guidelines.
 
@@ -2425,15 +2425,15 @@ MRI không bị phơi nhiễm tia xạ nhưng bệnh nhân phải tiếp xúc v�
 
 Một hạn chế của MRI là các bất thường về giải phẫu như lồi đĩa đệm hoặc thoát vị đĩa đệm hiện diện ở 30% các cá nhân không có triệu chứng. Trong một nghiên cứu trên 100 bệnh nhân được chụp MRI thanh quản không có triệu chứng ở cổ, lồi đĩa đệm cổ hoặc thoát vị đã được thấy ở 20% bệnh nhân trong độ tuổi từ 45 đến 54 và 57% ở những người lớn hơn 64 tuổi.
 
-## 4.2. Các cận lâm sàng khác
+## Các cận lâm sàng khác
 
-### 4.2.1. Nghiệm pháp điện cơ chẩn đoán
+### Nghiệm pháp điện cơ chẩn đoán
 
 Đo điện cơ EMG xem xét chỉ định khi có hội chứng chèn ép thần kinh ngoại biên hoặc bệnh lý thần kinh ngoại biên là nguyên nhân có thể gây ra triệu chứng ở chi mà có thể giống như đau rễ thần kinh cổ. EMG nên được xem xét chỉ định khi bệnh nhân có đau và dị cảm nổi trội ở chi hơn là ở cổ. Ở một vài bệnh nhân, triệu chứng đau lan ngược về cổ. EMG không được chỉ định ở bệnh nhân không có nghi ngờ bệnh lý rễ cổ.
 
 Điện cơ kim là nghiệm pháp hữu ích nhất để phát hiện bệnh lý rễ cổ nhưng chỉ phát hiện rễ tổn thương và đau liên quan khi tổn thương sợi trục vận động hiện diện. Điều quan trọng là phải nhận ra rằng đau rễ cổ có thể tồn tại trong trường hợp không có tổn thương sợi trục. Kích thích các hạch rễ lưng và các sợi thần kinh cảm giác hướng tâm có thể dẫn đến đau mà không có tổn thương vận động.
 
-### 4.2.2. Xét nghiệm máu
+### Xét nghiệm máu
 
 Xét nghiệm máu không là xét nghiệm thường quy, nhưng nên được thực hiện dựa trên tiền sử và thăm khám của từng bệnh nhân, khi nghĩ nguyên nhân đau cổ không do cột sống (thí dụ, thấp khớp, nhiễm trùng, hoặc u bướu). Những chỉ số viêm như ESR (VS) và CRP sẽ bình thường ở nguyên nhân đau cổ do thoái hóa như bệnh lý rễ cổ, hẹp ống sống, bệnh lý tủy, đau do đĩa đệm, và hội chứng mấu khớp. Tuy nhiên ESR, CRP có thể tăng cao ở bệnh nhân viêm đa cơ do thấp, viêm đa khớp dạng thấp, hoặc bệnh lý nhiễm trùng như viêm đĩa đệm nhiễm trùng.
 
@@ -2505,7 +2505,7 @@ D. 5
 4. Liệt kê các dấu hiệu lâm sàng báo hiệu nguy hiểm.
 5. Xác định giá trị các phương tiện cận lâm sàng giúp chẩn đoán xác định bệnh lý vùng cột sống.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Đau lưng là bệnh phổ biến. $60-90\%$ người trưởng thành từng bị đau lưng ở một thời điểm trong đời. Tần suất tăng ở tuổi $35-55$.
 
@@ -2513,9 +2513,9 @@ D. 5
 
 Đau lưng do chèn ép rễ thần kinh tọa cần được nhận biết các dấu hiệu về cảm giác, vận động để điều trị.
 
-## 2. NGUYÊN NHÂN, TẦN SUẤT VÀ PHÂN LOẠI
+## NGUYÊN NHÂN, TẦN SUẤT VÀ PHÂN LOẠI
 
-### 2.1. Nguyên nhân
+### Nguyên nhân
 
 Đau thắt lưng có thể phát sinh từ rễ thần kinh, mặt khớp, đĩa đệm, thân đốt sống, dây chằng hoặc mô mềm. Các nhóm nguyên nhân đau lưng với tần suất phổ biến thường gặp là:
 
@@ -2553,11 +2553,11 @@ D. 5
 **Bẩm sinh**
 - Hàn đốt sống, Spina bifida
 
-## 2.2. Phân loại
+## Phân loại
 
 Dựa vào loại đau và thời gian đau.
 
-### 2.2.1. Các thể đau thắt lưng thường gặp
+### Các thể đau thắt lưng thường gặp
 
 **Đau thắt lưng cơ học:** còn gọi là đau thắt lưng “cơ xương”, là thể phổ biến nhất của đau thắt lưng. Tình trạng đau có thể do căng khối cơ cạnh sống và/hoặc dây chằng, kích thích mặt khớp ... Đặc điểm đau cột sống thắt lưng do căng dãn dây chằng quá mức: đau xuất hiện đột ngột sau bê vật nặng, sau hoạt động sai tư thế, rung xóc do đi xe đường dài, sau nhiễm lạnh hoặc sau một cử động đột ngột. Đau thường kèm theo co cứng khối cơ cạnh cột sống, tư thế cột sống bị lệch vẹo mất đường cong sinh lý, khi thầy thuốc ấn ngón tay dọc các mỏm gai sau hoặc vào khe liên đốt ở 2 bên cột sống có thể xác định được điểm đau.
 
@@ -2565,15 +2565,15 @@ Dựa vào loại đau và thời gian đau.
 
 Đau vùng thắt lưng do một bệnh toàn thân: trong trường hợp đau vùng thắt lưng là triệu chứng của một bệnh toàn thân, người bệnh thường có các triệu chứng khác kèm theo như: có sốt, dấu hiệu nhiễm trùng nếu là do nguyên nhân nhiễm khuẩn; có gầy sụt cân nhanh, đau ngày càng tăng, không đáp ứng với thuốc chống viêm giảm đau thông thường nếu có nguyên nhân là ung thư; có đau thắt lưng dữ dội ngày càng tăng kèm theo dấu hiệu shock da xanh thiếu máu nếu có nghi ngờ phình tách động mạch chủ bụng.
 
-## 2.2.2. Phân loại theo thời gian đau
+## Phân loại theo thời gian đau
 
 Các đau lưng < 1 tháng được xem như đau lưng cấp và 90% bệnh nhân đau thắt lưng sẽ cải thiện trong vòng 1 tháng mà không cần điều trị (kể cả bệnh nhân đau thần kinh tọa do thoát vị đĩa đệm). Chẩn đoán phân biệt bệnh đau thắt lưng cấp giống với chẩn đoán phân biệt bệnh lý tủy. Khoảng 85% trường hợp đau thắt lưng cấp không có chẩn đoán cụ thể, tuy nhiên, thường có thể loại trừ các tình trạng nghiêm trọng hoặc nguy hiểm một cách đáng tin cậy. Các trường hợp đau kéo dài > 3 tháng được xem như là đau lưng mạn tính.
 
-# 3. TIẾP CẬN BAN ĐẦU BỆNH NHÂN ĐAU THẮT LƯNG
+# TIẾP CẬN BAN ĐẦU BỆNH NHÂN ĐAU THẮT LƯNG
 
 Khai thác bệnh sử và thăm khám lâm sàng trong đánh giá ban đầu nhằm tập trung phát hiện các bệnh lý nặng như: gãy cột sống, u, nhiễm trùng hay hội chứng chùm đuôi ngựa.
 
-## 3.1. Bệnh sử
+## Bệnh sử
 
 Những thông tin sau đây cho thấy rất hữu ích trong việc xác định liệu bệnh nhân có các bệnh lý nghiêm trọng như ung thư hay nhiễm trùng cột sống hay không:
 - Tuổi
@@ -2614,7 +2614,7 @@ Bảng 9.1. Những dấu hiệu nguy cơ ở bệnh nhân đau thắt lưng
 | Gãy cột sống | 1. Tiền căn chấn thương nặng<br>2. Dùng steroid kéo dài<br>3. > 70 tuổi |
 | Hội chứng chùm đuôi ngựa hoặc tổn thương thần kinh trầm trọng | 1. Khởi phát đột ngột tình trạng bí tiểu hay tiểu không tự chủ<br>2. Tiêu không tự chủ hay mất trương lực cơ vòng hậu môn<br>3. Mất cảm giác vùng đáy chậu<br>4. Liệt tiến triển hay liệt hoàn toàn chi dưới |
 
-## 3.2. Khám lâm sàng có định hướng
+## Khám lâm sàng có định hướng
 
 Ít có giá trị hơn việc khai thác bệnh sử trong việc phát hiện bệnh nhân đang mang bệnh ung thư nhưng có thể hữu ích hơn trong việc phát hiện nhiễm trùng cột sống.
 
@@ -2652,7 +2652,7 @@ Có thể tìm 2 loại đau:
 [Hình: FIG. 419., FIG. 420.]
 
 **Hình 9.1. Điểm đau Valleix**
-*Nguồn: Bradley J Sandella, (2018) [5].
+*Nguồn: Bradley J Sandella, (2018).
 
 3.3.3. Các triệu chứng lan xa
 **Áp xe lan theo xương:**
@@ -2681,9 +2681,9 @@ Nếu đau rễ thần kinh tương ứng là L2 hay L3.
 | [Hình: Đĩa đệm L4-S1, rễ TK cùng 1] | Xuất phát từ trên khớp cùng chậu đến khớp háng, mặt sau ngoài đùi và cẳng chân đến gót chân | Mặt sau bắp chân, mặt ngoài gót chân, bàn ngón | Phản xạ gập lòng bàn chân và các ngón chân bị ảnh hưởng, đi trên các ngón chân khó khăn | Cơ bắp chân và cơ dép [không rõ] | Phản xạ gót chân giảm hoặc mất |
 
 Hình 9.2. Sơ đồ minh họa vị trí hướng lan đau do thoát vị đĩa đệm tương ứng
-*Nguồn: Bradley J Sandella, (2018) [5].*
+*Nguồn: Bradley J Sandella, (2018).*
 
-## 3.4. Cận lâm sàng chẩn đoán
+## Cận lâm sàng chẩn đoán
 
 Đối với bệnh nhân đau thắt lưng trong tháng đầu tiên nhưng không có các biểu hiện gợi ý tình trạng nghiêm trọng thì việc chỉ định các xét nghiệm đặc biệt là không cần thiết, có khoảng $95\%$ bệnh nhân đau thắt lưng nằm trong những trường hợp này.
 
@@ -2699,7 +2699,7 @@ Bệnh nhân được đề nghị làm hình ảnh học khi triệu chứng l�
 - Triệu chứng liên quan đến biến dạng/mất cân bằng cột sống, đặc biệt đau lưng theo tư thế tăng lên theo thời gian khi bệnh nhân đứng.
 - Những dấu hiệu nguy cơ: khám thực thể hoặc kết quả những xét nghiệm khác gợi ý tình trạng nghiêm trọng ảnh hưởng đến cột sống (ví dụ như hội chứng chùm đuôi ngựa, gãy cột sống, nhiễm trùng, khối u, khối choán chỗ khác hoặc các khiếm khuyết...).
 
-## 3.4.1. Cộng hưởng từ (MRI)
+## Cộng hưởng từ (MRI)
 
 Trong trường hợp không có chống chỉ định, MRI là lựa chọn đầu tiên để chẩn đoán thoát vị đĩa đệm và hẹp ống sống. Độ nhạy và độ đặc hiệu của MRI đối với bệnh thoát vị đĩa đệm thắt lưng tương đương với CT/Myelography nhưng tốt hơn so với Myelography đơn độc.
 
@@ -2851,9 +2851,9 @@ Gãy xương trên một xương bệnh lý: u, loãng xương, viêm nhiễm ..
 3.3. Gãy xương do mỏi (stress fracture)
 Do lực tác động lặp đi lặp lại nhiều lần. Loại gãy này thường xuất hiện ở những vận động viên thể thao chuyên nghiệp.
 
-# 4. PHÂN LOẠI GÃY XƯƠNG
-## 4.1. Gãy kín hay hở
-### 4.1.1. Đối với gãy xương kín
+# PHÂN LOẠI GÃY XƯƠNG
+## Gãy kín hay hở
+### Đối với gãy xương kín
 Ổ gãy không thông với môi trường bên ngoài.
 Phân độ chấn thương mô mềm theo AO:
 
@@ -2864,9 +2864,9 @@ Phân độ chấn thương mô mềm theo AO:
 - IC4: lóc da ngầm rộng
 - IC5: hoại tử da do đụng dập
 
-Nguồn: John H. Wilber, William M. Ricci, et al. (2018) [5].
+Nguồn: John H. Wilber, William M. Ricci, et al. (2018).
 
-### 4.1.2. Đối với gãy xương hở
+### Đối với gãy xương hở
 Ổ gãy thông với môi trường bên ngoài, có nguy cơ nhiễm trùng.
 Tổn thương phần mềm tại vùng xung quanh ổ gãy có ảnh hưởng lớn đến quá trình điều trị và tiên lượng gãy xương hở. Gustilo và Anderson chia gãy xương hở ra làm 3 độ, riêng mức độ 3 được chia thành 3 nhóm: IIIA, IIIB, IIIC.
 
@@ -2992,7 +2992,7 @@ Ví dụ: 32-B2
 Vị trí giải phẫu được gọi bằng 2 số: 1 số gọi cho xương và 1 số gọi cho vùng gãy (xương trụ và xương quay cũng như xương chày và xương mác được xem như 1 xương. Xương mắt cá (44-) là 1 ngoại lệ. Đầu gần và xa của xương dài được định nghĩa là phần hình vuông có cạnh là chiều ngang lớn nhất của đầu xương 31- và 44-).
 
 **Hình 10.2. Phân loại tên xương và các vùng trên xương theo AO**
-*Nguồn: John H. Wilber, William M. Ricci, et al. (2018) [5].*
+*Nguồn: John H. Wilber, William M. Ricci, et al. (2018).*
 
 [Hình: 41-A1, 41-A2, 41-A3, 41-B1, 41-B2, 41-B3, 41-C1, 41-C2, 41-C3, 42-A1, 42-A2, 42-A3, 42-B1, 42-B2, 42-B3, 42-C1, 42-C2, 42-C3, 43-A1, 43-A2, 43-A3, 43-B1, 43-B2, 43-B3, 43-C1, 43-C2, 43-C3]
 
@@ -3036,9 +3036,9 @@ Vị trí giải phẫu được gọi bằng 2 số: 1 số gọi cho xương v
   - 41-C3 Gãy nhiều mảnh mặt khớp
 
 **Hình 10.3. Phân loại gãy xương theo AO**
-*Nguồn: John H. Wilber, William M. Ricci, et al. (2018) [5].*
+*Nguồn: John H. Wilber, William M. Ricci, et al. (2018).*
 
-## 4.4. Các thể di lệch điển hình của gãy xương
+## Các thể di lệch điển hình của gãy xương
 
 Các đoạn xương sau gãy có thể ở yên vị trí cũ, ta gọi là không di lệch. Nhưng nếu xương gãy bị di chuyển ta gọi là di lệch. Có 5 kiểu di lệch, luôn lấy đoạn gãy gần làm chuẩn khi đọc di lệch:
 
@@ -3055,7 +3055,7 @@ Các đoạn xương sau gãy có thể ở yên vị trí cũ, ta gọi là kh�
 - Di lệch sang bên
 
 **Hình 10.4. Các kiểu di lệch trong gãy xương**
-*Nguồn: John H. Wilber, William M. Ricci, et al. (2018) [5].
+*Nguồn: John H. Wilber, William M. Ricci, et al. (2018).
 
 **5. CHẨN ĐOÁN GÃY XƯƠNG**
 
@@ -3102,7 +3102,7 @@ Cách đọc phim:
 - 2 tầng]
 
 Hình 10.5. Hình thái đường gãy xương
-Nguồn: John H. Wilber, William M. Ricci, et al. (2018) [5].
+Nguồn: John H. Wilber, William M. Ricci, et al. (2018).
 
 CT scan: trường hợp gãy xương phức tạp, đặc biệt là gãy phức tạp vùng khớp.
 MRI: ít dùng. Cần khi xem xét các tổn thương phần mềm như: sụn chêm, sụn khớp, dây chằng, mô mềm, cơ ...
@@ -3181,9 +3181,9 @@ Cách phòng chống hiệu quả:
 
 Phần bài vừa nêu ở trên nói chủ yếu về gãy xương chấn thương. Ngoài ra còn có 2 loại gãy xương khác cũng thường gặp: gãy xương không điển hình và gãy xương bệnh lý. Mặc dù nguyên tắc chẩn đoán và điều trị chung nhưng 2 loại gãy xương sau cũng có một số điểm khác biệt.
 
-# 7. GÃY XƯƠNG KHÔNG ĐIỂN HÌNH (ATYPICAL FRACTURE)
+# GÃY XƯƠNG KHÔNG ĐIỂN HÌNH (ATYPICAL FRACTURE)
 
-## 7.1. Giới thiệu
+## Giới thiệu
 
 Loãng xương là một vấn đề quan trọng, ảnh hưởng đáng kể vào tình trạng sức khỏe và tử vong trong dân số thế giới đang ngày càng già đi. Bisphosphonates (BP) là loại thuốc được sử dụng phổ biến nhất trong điều trị loãng xương và được đánh giá là rất an toàn. BP, bao gồm alendronate, risedronate, ibandronate và zoledronic acid, đã chứng minh hiệu quả trong việc giảm tỷ lệ gãy xương. Gần đây, một số nghiên cứu cho thấy có mối liên hệ giữa việc sử dụng BP kéo dài và một số trường hợp gãy xương đùi năng lượng thấp. Những gãy xương này được đặt tên là “gãy xương không điển hình” (atypical fracture – AFF) để phân biệt với “gãy xương điển hình” ở cổ xương đùi và liên mấu chuyển do năng lượng thấp ở người già hay gãy thân xương đùi do năng lượng cao ở người trẻ.
 
@@ -3249,19 +3249,19 @@ Khi đã chẩn đoán xác định AFF:
 
 Tiên lượng cho loại gãy xương này vẫn còn kém, tỷ lệ mổ lại lên đến 44% trong một số báo cáo. Thời gian lành xương từ 12 đến 60 tháng.
 
-# 8. GÃY XƯƠNG BỆNH LÝ
+# GÃY XƯƠNG BỆNH LÝ
 
-## 8.1. Giới thiệu
+## Giới thiệu
 
 Ung thư di căn là lý do phổ biến nhất cho tổn thương xương hủy hoại ở người lớn. Các loại ung thư thường di căn đến xương bao gồm: vú, phổi, tuyến giáp, thận, tuyến tiền liệt ...
 
-## 8.2. Dịch tễ học
+## Dịch tễ học
 
 Xương là vị trí phổ biến thứ ba trong bệnh di căn (sau phổi và gan). Tổn thương xương di căn thường được tìm thấy ở những bệnh nhân lớn tuổi (trên 40 tuổi)
 
 Vị trí phổ biến của tổn thương di căn xương bao gồm: cột sống, đầu gần xương đùi, xương cánh tay. Vị trí nhiều nhất của di căn cột sống là cột sống ngực.
 
-## 8.3. Chẩn đoán
+## Chẩn đoán
 
 Khi chẩn đoán cần chú ý các yếu tố sau:
 - Tuổi bệnh nhân
@@ -3284,11 +3284,11 @@ X-quang cơ bản là rất cần thiết để chẩn đoán và nên bao gồm
 
 [Hình: Các mật độ xương trên phim X-quang: thấu quang, xơ, hỗn hợp]
 Hình 10.7. Các mật độ xương trên phim X-quang: thấu quang, xơ, hỗn hợp
-Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].
+Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012).
 
 [Hình: Minh họa các kiểu hủy xương và bờ viền trên phim X-quang (a, b, c, d, e)]
 Hình 10.8. Minh họa các kiểu hủy xương và bờ viền trên phim X-quang
-Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].
+Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012).
 
 155
 
@@ -3299,7 +3299,7 @@ Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].
 [Hình: (e) thấm nhập]
 
 **Hình 10.9. Các kiểu hủy xương và bờ viền trên phim X-quang**
-*Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].*
+*Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012).*
 
 [Hình: Minh họa các kiểu phản ứng màng xương trên phim X-quang, các nhãn từ a đến i]
 
@@ -3315,12 +3315,12 @@ i. tam giác Codman
 Loại a, b, c, d: loại u không xâm lấn
 
 **Hình 10.10. Minh họa các kiểu phản ứng màng xương trên phim X-quang**
-*Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].*
+*Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012).*
 
 156
 
 [Hình: Các kiểu phản ứng màng xương trên phim X-quang]
-Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012) [6].
+Nguồn: J.S. Wu and M.G. Hochman, Bone Tumors (2012).
 
 Technetium toàn thân, kỹ thuật xạ hình xương $^{99m}\text{Tc-phosphonate}$ cũng nên được thực hiện để đánh giá toàn bộ khung xương cho các vị trí cận lâm sàng khác của di căn.
 
@@ -3330,7 +3330,7 @@ Xét nghiệm huyết thanh bao gồm: điện di protein, công thức máu to�
 
 Ở những bệnh nhân nghi ngờ mắc bệnh di căn, CT scan phần chi liên quan có thể hữu ích trong việc đánh giá mức độ liên quan đến vỏ xương và xác định nguy cơ gãy xương sắp xảy ra.
 
-## 8.4. Điều trị
+## Điều trị
 
 **Chỉ định điều trị bảo tồn:**
 Phụ thuộc kích thước, vị trí xương liên quan và thể trạng bệnh nhân: bệnh nhân có chống chỉ định phẫu thuật. Phương pháp điều trị: hóa trị, xạ trị, điều trị các rối loạn nội khoa đi kèm.
@@ -3546,9 +3546,9 @@ Chích SAT, VAT nếu không có tiền sử chủng ngừa.
 
 Kháng sinh phổ rộng. Giữ ấm cơ thể.
 
-# 3. HỘI CHỨNG TẮC MẠCH MÁU DO MỠ
+# HỘI CHỨNG TẮC MẠCH MÁU DO MỠ
 
-## 3.1. Nguyên nhân
+## Nguyên nhân
 
 Xảy ra sau một gãy xương dài, gãy khung chậu. Bệnh nhân gãy một xương dài có khả năng bị tắc mạch máu do mỡ (TMMDM) từ 1% đến 3%. Tỷ lệ này tăng theo số xương gãy và có thể đến 33% khi gãy xương đùi 2 bên. Yếu tố nguy cơ là nam giới, tuổi 20 – 30, gãy xương kín, gãy xương dài lớn chi dưới, gãy khung chậu, gãy nhiều xương.
 
@@ -3571,7 +3571,7 @@ Các nguyên nhân hiếm gặp khác của hội chứng TMMDM là:
 - Ngộ độc carbon tetraclorua
 - Viêm tủy xương
 
-## 3.2. Sinh bệnh học
+## Sinh bệnh học
 
 Một khi các hạt mỡ xâm nhập vào tuần hoàn máu, nó có thể nằm ở nhiều vị trí khác nhau trên cơ thể, phổ biến nhất là ở phổi (tới 75% các trường hợp). Tuy nhiên, nó cũng có thể đi vào não, da, mắt, thận, gan và tuần hoàn tim, gây tổn thương mao mạch và sau đó làm tổn thương nội tạng ở những khu vực này. Có hai lý thuyết mô tả sự hình thành hội chứng TMMDM:
 
@@ -3626,7 +3626,7 @@ Tiêu chuẩn của Schonfeld: chẩn đoán khi ≥ 5 điểm
 | Sốt > 38°C | 1 |
 | Nhịp thở > 30 lần/phút | 1 |
 
-### 3.5. Phòng ngừa
+### Phòng ngừa
 
 Đối với những người được điều trị bảo tồn bằng cách cố định gãy xương dài, tỷ lệ mắc hội chứng TMMDM là 22%. Cố định sớm phẫu thuật gãy xương dài có thể làm giảm tỷ lệ này đặc biệt là với việc sử dụng cố định bên trong. Bệnh nhân được điều trị kết hợp xương gãy xương dài cấp cứu có tỷ lệ hội chứng suy hô hấp cấp tính (ARDS) khi so sánh với những người kết xương sau 24 giờ (39% ARDS). Tuy nhiên, sự di chuyển của các đầu xương gãy trong quá trình cố định xương có thể gây ra gia tăng tạm thời của chất béo trong lưu thông máu. Cytokine tăng cao dai dẳng nếu gãy xương dài được điều trị bảo tồn bằng cách bó bột. Nồng độ cytokine sẽ trở lại bình thường sau khi kết xương bên trong. Mặc dù đóng đinh có khoan lòng tủy làm tăng áp lực trong khoang tủy của xương dài, nhưng nó không làm tăng tỷ lệ hội chứng TMMDM. Các phương pháp khác như khoan lỗ trên vỏ xương, rửa tủy xương trước khi cố định và sử dụng garrot để ngăn chặn thuyên tắc mỡ chưa được chứng minh làm giảm tỷ lệ biến chứng này.
 
@@ -3733,9 +3733,9 @@ Khoang là một khoảng giải phẫu kín chứa một hay nhiều cơ đư�
     - Gân gấp các ngón dài và ngắn
 
 **Hình 11.1. Các khoang thường gặp ở chi**
-*Nguồn: Michael Simms Shuler (2013) [3].*
+*Nguồn: Michael Simms Shuler (2013).*
 
-## 4.2. Cơ chế và bệnh sinh
+## Cơ chế và bệnh sinh
 
 Tăng áp lực nội sinh hay áp lực ngoại sinh (ví dụ: bột bó chặt).
 
@@ -3802,7 +3802,7 @@ Sưng:
 - Tăng dần khi theo dõi → giá trị chẩn đoán
 Đo vòng chi gợi ý mức độ sưng to.
 
-### 4.4.2. Đo áp lực khoang
+### Đo áp lực khoang
 
 Giá trị trên bệnh nhân không tỉnh táo, đã được vô cảm, bệnh nhân không thể đánh giá dựa vào triệu chứng đau, không tương xứng giữa khám sưng căng và tính chất đau.
 Không phải là biện pháp thay thế cho chẩn đoán lâm sàng.
@@ -3812,11 +3812,11 @@ Không phải là biện pháp thay thế cho chẩn đoán lâm sàng.
 Liên quan HA tâm trương: HA duy trì mức cao ít có CEK hơn HA thấp.
 Xấu hơn khi có sốc.
 
-## 4.5. Điều trị
+## Điều trị
 
 CEK: tình trạng ngoại khoa, cần rạch giải áp cân da ngay lập tức.
 
-### 4.5.1. Điều trị khởi đầu
+### Điều trị khởi đầu
 
 Khi nghi ngờ có hội chứng CEK, cần thực hiện ngay:
 - Loại bỏ các nguyên nhân có thể: nới lỏng băng gạc quấn chặt vòng chi, cắt dọc banh rộng bột ...
@@ -3824,13 +3824,13 @@ Khi nghi ngờ có hội chứng CEK, cần thực hiện ngay:
 - Điều trị sốc
 - Oxy liệu pháp để đáp ứng oxy mô
 
-### 4.5.2. Điều trị phẫu thuật
+### Điều trị phẫu thuật
 
 Chỉ định: lâm sàng có CEK thực sự, áp lực trong khoang tăng, ΔP giảm và < 30 mmHg, và kéo dài trong khoang 2 giờ.
 Rạch giải áp: không nên chậm trễ.
 Cả da và các thành phần trong khoang.
 
-### 4.5.3. Các nguyên tắc giải áp khoang
+### Các nguyên tắc giải áp khoang
 
 Thuộc giải phẫu các khoang của từng vùng chi trên cơ thể.
 Đường mổ đủ rộng.
@@ -3897,14 +3897,14 @@ Rạch mở cân mạc là cách điều trị duy nhất được công nhận.
 - Khám lại lâm sàng mỗi giờ
 - Đo lặp lại áp lực khoang
 
-# 5. TỔN THƯƠNG MẠCH MÁU
+# TỔN THƯƠNG MẠCH MÁU
 
-## 5.1. Nguyên nhân
+## Nguyên nhân
 Gãy xương, trật khớp, đụng giập, nghiền nát, tổn thương kéo căng.
 Đa phần tổn thương mạch máu liên quan đến chấn thương gần khớp như trật khớp, gãy xương vùng khớp.
 Cần chú ý những nơi tần suất tổn thương cao như tổn thương mạch khoeo trong gãy xương vùng gối hay trật khớp gối ra sau ...
 
-## 5.2. Các dạng tổn thương mạch máu
+## Các dạng tổn thương mạch máu
 - Co thắt
 - Tổn thương nội mạc
 - Huyết khối
@@ -3913,9 +3913,9 @@ Cần chú ý những nơi tần suất tổn thương cao như tổn thương m
 - Xuyên thấu
 - Thông động – tĩnh mạch
 
-## 5.3. Lâm sàng
+## Lâm sàng
 
-### 5.3.1. Dấu “cứng” (hard signs)
+### Dấu “cứng” (hard signs)
 - Máu phun theo mạch đập.
 
 Có dấu hiệu thiếu máu ngoại vi (6P: đau (pain), tím tái (pallor), mất mạch (pulselessness), dị cảm (paresthesias) và liệt (paralysis), rối loạn điều nhiệt (poikilothermia).
@@ -4076,9 +4076,9 @@ Tiếp xúc giữa các đầu của gãy xương là không nhất thiết.
 
 Tùy thuộc vào phương pháp điều trị được sử dụng và kết quả là sự vững chắc và cung cấp máu cho các đầu xương bị gãy, hai hình thức lành xương được phân biệt.
 
-# 3. SINH HỌC QUÁ TRÌNH LÀNH XƯƠNG
+# SINH HỌC QUÁ TRÌNH LÀNH XƯƠNG
 
-## 3.1. Lành xương trực tiếp (nguyên phát)
+## Lành xương trực tiếp (nguyên phát)
 
 Điều này xảy ra sau khi cố định cứng chắc (kết hợp xương) của các đầu gãy hoàn toàn thẳng trục (Hình 12.2). Các đầu xương gãy được nối với nhau bằng sự phát triển quá mức từ nhiều kênh Havers từ mảnh xương này sang mảnh xương kia. Các kênh Havers tạo thành các đơn vị xương có chứa các hủy cốt bào trong phần đầu của mối liên kết với xương đối diện để cho phép nhiều nguyên bào xương bắt đầu hình thành xương mới trong các kênh này (Hình 12.3). Sự hình thành can xương nội cốt mạc và ngoại cốt mạc không xảy ra. Các đầu xương tiếp xúc chặt chẽ và được nén bởi phương pháp đặt nẹp nén ép tạo sự vững tuyệt đối. Lành xương nguyên phát không nhìn thấy trên X-quang, và chậm hơn so với lành xương thứ phát.
 
@@ -4233,7 +4233,7 @@ Nẹp khóa với các vis khóa đặt ở cả 2 đầu của một ổ gãy n
 
 Nẹp vis với bất động tương đối chỉ nên được áp dụng trong các gãy xương nhiều mảnh và không được phép sử dụng cho các trường hợp gãy xương kiểu đơn giản vì có nguy cơ cao chậm lành xương hay không lành xương do tạo ra môi trường có sức căng cao ở ổ gãy. Nếu kiểu gãy xương là đơn giản thì phải sử dụng một kỹ thuật cố định xương đem lại sự vững chắc tuyệt đối.
 
-### 4.3.3. Cơ sinh học của lành xương gián tiếp
+### Cơ sinh học của lành xương gián tiếp
 
 Sự cử động của các mảnh gãy kích thích tạo can và là một phần của quá trình lành xương bình thường. Khi can sụn lớn dần, nó trở nên cứng chắc hơn và do đó, làm giảm cử động của các mảnh gãy đến mức thấp nhằm cho phép sự bắc cầu của can xương cứng. Trong giai đoạn đầu của lành xương khi mô mềm còn hiện diện chủ yếu ở giữa hai đầu xương, ổ gãy phải chịu sự di lệch lớn hay sức căng mô mềm lớn hơn so với giai đoạn sau khi tạo can.
 
@@ -4387,13 +4387,13 @@ Cách biện pháp để thúc đẩy lành gãy xương:
 - Các yếu tố tăng trưởng, bao gồm BMP (protein hình thái xương)
 - Chịu tải chức năng
 
-# 5. NGUYÊN TẮC ĐIỀU TRỊ GÃY XƯƠNG
-## 5.1. Giới thiệu
+# NGUYÊN TẮC ĐIỀU TRỊ GÃY XƯƠNG
+## Giới thiệu
 Mục đích của điều trị gãy xương là phục hồi chức năng theo nghĩa rộng nhất của từ này, không chỉ khả năng chịu tải của xương gãy và khả năng vận động của các khớp xung quanh mà còn giúp bệnh nhân quay trở lại hoạt động sinh hoạt hàng ngày, chẳng hạn như làm việc, sở thích và tập thể dục.
 
 Các quyết định lâm sàng phải luôn tính đến các đặc điểm của người bệnh, bao gồm: tuổi tác, nguyện vọng, bệnh đồng mắc và cả yếu tố tâm lý xã hội. Không một quyết định nào có thể thực hiện mà chỉ dựa trên hình ảnh X-quang.
 
-## 5.2. Khái niệm cơ bản về điều trị gãy xương
+## Khái niệm cơ bản về điều trị gãy xương
 Nguyên tắc điều trị xương gãy:
 - Nắn các di lệch
 - Bất động vững chắc đủ thời gian
@@ -4580,10 +4580,10 @@ Năm 2006, Trần Thanh Mỹ nghiên cứu 57 trường hợp không lành xươ
 
 Nguyễn Ngọc Long nghiên cứu 108 trường hợp không lành xương của gãy thân xương đùi đến điều trị tại bệnh viện Chấn thương chỉnh hình TP Hồ Chí Minh trong 4 năm từ 2010 đến 2013 nhận thấy: thể ít phì đại gặp nhiều nhất (chiếm 64,8%); đa số ở 1/3 giữa thân xương đùi (41,7%); chấn thương nặng là nguyên nhân thường nhất gây thiếu máu nuôi ổ gãy (77,8%), nhưng các sai sót điều trị chiếm tỷ lệ không nhỏ, như tiếp xúc mặt gãy kém 66,7%, cố định ổ gãy không vững 38%.
 
-### 1.3. Chẩn đoán
+### Chẩn đoán
 Chẩn đoán phân biệt các rối loạn lành xương với lành xương tốt dựa trên các dấu hiệu lâm sàng, X-quang và sinh hóa.
 
-#### 1.3.1. Chẩn đoán lành xương vững
+#### Chẩn đoán lành xương vững
 Các dấu hiệu lâm sàng thấy sớm nhất, biểu hiện bằng sự mất hết tất cả các dấu hiệu gãy xương. Cụ thể là:
 - Hết cử động bất thường
 - Hết tiếng lạo xạo
@@ -4595,29 +4595,29 @@ Dấu hiệu X-quang của lành xương bằng can xương có khi thấy rất
 
 Dấu hiệu sinh hóa biểu hiện bằng xét nghiệm điện di cho thấy các globulin huyết tương, nhất là alpha, bêta và gamma (tăng khi gãy xương), nay đã trở lại bình thường.
 
-#### 1.3.2. Chẩn đoán chậm lành xương
+#### Chẩn đoán chậm lành xương
 Về lâm sàng vẫn còn thấy hai dấu hiệu:
 - Cử động bất thường
 - Đau chói khi ấn hoặc khi cho chi gãy hoạt động
 X-quang cho thấy còn khe gãy và ống tủy các đầu gãy không bị bít kín lại.
 Các globulin huyết tương α2, β và γ vẫn còn cao.
 
-#### 1.3.3. Chẩn đoán không lành xương
+#### Chẩn đoán không lành xương
 Các dấu hiệu lâm sàng biểu hiện bằng:
 - Có cử động bất thường, nhưng
 - Hoàn toàn hết đau khi ấn hoặc khi vận động chi bị gãy.
 Hình ảnh X-quang cho thấy còn khe gãy và ống tủy các đoạn bị bít kín ở các mặt gãy.
 Tùy theo loại khớp giả có thể thấy các đoạn gãy bè rộng như chân voi (không lành xương thể phì đại) hoặc teo nhỏ lại (không lành xương thể teo). Các yếu tố α2, β và γ trở lại bình thường, biểu hiện sự trở lại của quá trình lành xương.
 
-#### 1.3.4. Chẩn đoán lành xương tốt
+#### Chẩn đoán lành xương tốt
 Lành xương tốt phải đạt hai tiêu chuẩn:
 - Lành xương vững
 - Hình dạng giải phẫu: phục hồi tốt hoặc chấp nhận được.
 
-### 1.4. Phân loại và nguyên tắc điều trị
+### Phân loại và nguyên tắc điều trị
 Có nhiều cách phân loại không lành xương, cách phân loại được trình bày dưới đây hướng đến việc điều trị, giúp phẫu thuật viên chọn kế hoạch điều trị thích hợp cho từng loại tổn thương.
 
-#### 1.4.1. Chậm lành xương
+#### Chậm lành xương
 Là tình trạng một xương gãy phải bất động dài hơn thời gian bất động trung bình của loại gãy xương đó mới đạt lành vững. Điều quan trọng là cần xác định sớm tình trạng chậm lành xương để từ đó tăng cường các yếu tố còn thiếu để đạt được lành xương càng nhanh càng tốt.
 
 Hướng điều trị ban đầu là không phẫu thuật. Một số trường hợp ở chi dưới cần bó bột tăng cường và giảm tì chống để giảm cử động quá mức cho phép tại ổ gãy. X-quang kiểm tra mỗi 3 – 6 tuần để đánh giá tiến triển lành xương. Nếu diễn tiến không tốt hơn thì quyết định phẫu thuật.
@@ -4695,7 +4695,7 @@ Trên lâm sàng có 4 dạng di lệch của can xương xấu:
 
 Góc lệch đo bằng độ được xác định bằng X-quang.
 
-## 2.2. Ảnh hưởng của can lệch
+## Ảnh hưởng của can lệch
 
 Can xương xấu thường gây:
 
@@ -4719,11 +4719,11 @@ Can xương xấu thường gây:
 - Ở người lớn, xương lành thế nào thì giữ y như vậy không thay đổi.
 - Ở trẻ con, tuổi càng nhỏ sức tăng trưởng càng nhiều và lâu dài, sự lành lệch của xương gãy sẽ giảm dần khi xương càng dài ra, loại can gập góc, can so le, can chồng ngắn tự điều chỉnh nhiều nhất. Tuy nhiên loại di lệch xoay không tự điều chỉnh với sự tăng trưởng của xương, cần phải điều trị đúng cách. Loại gập góc gần khớp háng của đầu trên xương đùi có tự điều chỉnh nhưng ít.
 
-## 2.3. Điều trị
+## Điều trị
 
 Phương pháp chủ yếu là kết hợp vật lý trị liệu với phẫu thuật cắt xương chỉnh trục.
 
-### 2.3.1. Vật lý trị liệu
+### Vật lý trị liệu
 
 Có vai trò quan trọng cần thiết trước và sau khi mổ để:
 
@@ -4732,7 +4732,7 @@ Có vai trò quan trọng cần thiết trước và sau khi mổ để:
 - Phục hồi tích cực tầm độ hoạt động của khớp trên và dưới của xương có can xấu.
 - Ôn định tình trạng loãng xương sau thời gian bất động.
 
-### 2.3.2. Cắt xương chỉnh trục
+### Cắt xương chỉnh trục
 
 **Cắt xương thường:** dùng đục cắt can xương, cho xương gầy dưới màng xương, sửa xương ngay lại và bất động bằng bột. Phương pháp này dùng nhiều ở trẻ con và người dưới 25 tuổi. Ở người lớn cần phải kết hợp xương bên trong.
 
@@ -4746,7 +4746,7 @@ Có vai trò quan trọng cần thiết trước và sau khi mổ để:
 
 Tóm lại, cắt xương là phương pháp chủ yếu trị can xấu, nhưng điều chú ý là một can xương bị cắt dù có ráp sát chặt cũng không dễ lành. Do đó tốt hơn là xem điều trị can xấu như điều trị không lành xương nghĩa là vừa có kết hợp xương vừa có ghép xương.
 
-### 2.3.3. Các điểm cần chú ý khi điều trị can xấu
+### Các điểm cần chú ý khi điều trị can xấu
 
 Ở thân xương dài: một biến dạng không phải lúc nào cũng cản trở chức năng tốt trong khi đó ở đầu xương (gần khớp hay phạm khớp) các biến dạng dù nhỏ cũng ảnh hưởng đến chức năng.
 
@@ -5070,19 +5070,19 @@ Hướng dẫn điều trị dự phòng uốn ván phụ thuộc vào 3 yếu t
 - Ngày tiêm chủng gần đây nhất.
 - Mức độ nghiêm trọng của vết thương.
 
-# 7. ĐIỀU TRỊ VẾT THƯƠNG VÀ XƯƠNG GÃY
+# ĐIỀU TRỊ VẾT THƯƠNG VÀ XƯƠNG GÃY
 
-## 7.1. Mục tiêu điều trị gãy xương hở
+## Mục tiêu điều trị gãy xương hở
 Ngừa/giảm biến chứng, đặc biệt nhiễm trùng.
 Lành vết thương và xương.
 Phục hồi chức năng.
 
-## 7.2. Cắt lọc vết thương
+## Cắt lọc vết thương
 Cắt lọc trong gãy hở có vai trò hết sức quan trọng. Có thể nói thành bại trong điều trị phụ thuộc rất nhiều vào việc này. Cắt lọc tốt giúp giảm thiểu nguy cơ nhiễm trùng, tạo điều kiện cho phẫu thuật kết hợp xương thành công.
 
 Thời điểm: càng sớm càng tốt. Chưa có đồng thuận về thời điểm lý tưởng. Đa số trung tâm thống nhất trong vòng 6h kể từ khi tai nạn. Có thể lặp lại sau mỗi 24 – 48h nếu cần thiết.
 
-## 7.3. Kỹ thuật cắt lọc
+## Kỹ thuật cắt lọc
 Loại bỏ bớt vấy bẩn trên bề mặt bằng nước muối sinh lý.
 Cắt lọc tuần tự từ ngoài vào trong.
 Cắt lọc cơ bị dập, chết, cắt lọc đến cơ sống nhưng bảo tồn tối đa để tránh mất chức năng theo nguyên tắc 4C: color, consistence, contraction, circulation.
@@ -5276,9 +5276,9 @@ Dựa vào hướng di lệch của chỏm hoặc hõm khớp (đầu xa) so v�
 
 Hình 15.2. Các kiểu trật khớp háng theo hướng di lệch
 
-# 4. CHẨN ĐOÁN TRẬT KHỚP
+# CHẨN ĐOÁN TRẬT KHỚP
 
-## 4.1. Bệnh sử
+## Bệnh sử
 
 Hỏi kỹ cơ chế chấn thương, thông thường trật khớp là do chấn thương gián tiếp với lực tác động kiểu đòn bẩy.
 
@@ -5594,11 +5594,11 @@ Gãy xương vùng khuỷu của trẻ em là loại gãy xương thường gặ
 
 Các loại gãy xương thường gặp nhất của vùng khuỷu ở trẻ em: gãy trên 2 lồi cầu xương cánh tay (70%), gãy lồi cầu ngoài xương cánh tay (20%), gãy mỏm trên lồi cầu trong xương cánh tay (9%), ...
 
-# 5.1. Gãy trên 2 lồi cầu xương cánh tay
+# Gãy trên 2 lồi cầu xương cánh tay
 
 Là loại gãy xương thường gặp nhất ở vùng khuỷu của trẻ em. Đường gãy nằm ở chỗ nối của hành xương và thân xương cánh tay. Tuổi thường gặp nhất: 5 – 7 tuổi.
 
-## 5.1.1. Cơ chế chấn thương
+## Cơ chế chấn thương
 
 Té chống tay khuỷu duỗi: chiếm đa số các trường hợp gãy trên 2 lồi cầu xương cánh tay (95 – 97%), đoạn gãy xa di lệch ra sau.
 
@@ -5610,7 +5610,7 @@ Té chống tay khuỷu gấp: ít gặp (3 – 5%), đoạn gãy xa di lệch r
 [Hình: Gãy trên 2 lồi cầu xương cánh tay theo cơ chế gấp khuỷu]
 Nguồn: Lynn T. Stahely (2001), Practice of Pediatric Orthopaedic.
 
-## 5.1.2. Phân loại
+## Phân loại
 
 Phân loại Gartland thường được sử dụng nhất để phân độ gãy trên 2 lồi cầu xương cánh tay kiểu duỗi:
 
@@ -5623,7 +5623,7 @@ Phân loại Gartland thường được sử dụng nhất để phân độ g�
 **Hình 16.8. Phân loại gãy trên 2 lồi cầu xương cánh tay theo Gartland**
 *Nguồn: Lynn T. Stahely (2001), Practice of Pediatric Orthopaedic.*
 
-### 5.1.3. Biến chứng
+### Biến chứng
 
 **Cấp:**
 - Tổn thương thần kinh (10 – 15%): gãy kiểu duỗi thần kinh dễ bị tổn thương nhất giảm dần theo trình tự: gian cốt trước, quay, giữa và trụ. Gãy kiểu gấp thần kinh dễ bị tổn thương nhất là thần kinh trụ.
@@ -5716,8 +5716,8 @@ VTBT có nguy cơ nhiễm khuẩn cao vì hoàn cảnh bị thương là lúc ta
 
 Bàn tay có nhiều khớp nhỏ và rất dễ bị rối loạn dinh dưỡng (hội chứng đau phức tạp vùng - CRPS, Complex Regional Pain Syndrome). Phù nề góp phần gây nên rối loạn dễ dẫn đến mất chức năng. Phù nề là yếu tố bất lợi trong phục hồi chức năng. Tình trạng phù nề kéo dài sẽ dẫn đến dính xơ và xơ hóa các gân gây ảnh hưởng chức năng của bàn tay. Thương tổn thần kinh không chỉ làm mất cảm giác mà còn gây rối loạn dinh dưỡng kéo dài.
 
-## 2. CHẨN ĐOÁN VÀ PHÂN LOẠI VẾT THƯƠNG BÀN TAY
-### 2.1. Chẩn đoán
+## CHẨN ĐOÁN VÀ PHÂN LOẠI VẾT THƯƠNG BÀN TAY
+### Chẩn đoán
 
 **Triệu chứng cơ năng:**
 Vấn đề khai thác tiền sử, bệnh sử và các triệu chứng chủ quan của bệnh nhân rất quan trọng, những thông tin cần phải biết khi tiếp xúc bệnh nhân giúp cho chẩn đoán và xử trí VTBT:
@@ -5936,7 +5936,7 @@ Cứng dính khớp, dính gân, rối loạn dinh dưỡng, can xương lệch 
 [Hình: 1. Wash amputated part with water to remove gross contaminants. 2. Wrap in moist gauze. 3. Place wrapped amputated part in dry plastic bag. 4. Place bag with ice in another plastic bag.]
 
 **Hình 17.6. Bảo quản chi đứt lìa**
-*   *Nguồn: David L. Cannon (2012) [8].*
+*   *Nguồn: David L. Cannon (2012).*
 
 - Dùng thuốc:
     + Giảm đau (đường tiêm hay uống).
@@ -5948,19 +5948,19 @@ Cứng dính khớp, dính gân, rối loạn dinh dưỡng, can xương lệch 
     + Đắp thuốc hay đặt những vật lạ vào vết thương.
     + Garo khi sơ cứu vết thương bàn tay.
 
-### 4.3. Xử trí vết thương bàn tay trong cấp cứu
+### Xử trí vết thương bàn tay trong cấp cứu
 
-#### 4.3.1. Thời điểm cắt lọc vết thương bàn tay
+#### Thời điểm cắt lọc vết thương bàn tay
 
 Về nguyên tắc, cắt lọc vết thương và chỉ được khâu kín những vết thương sạch, đến sớm trong 6 – 8 giờ đầu. Tuy nhiên, nếu các trường hợp sau 10 – 12 giờ mà vết thương gọn sạch và bệnh nhân đã dùng kháng sinh trước đó thì vẫn có thể khâu kín da sau khi cắt lọc vết thương. Nếu vết thương bẩn, tổ chức phần mềm dập nát nhiều và đến muộn sau 12 giờ thì sau khi cắt lọc vết thương, không nên khâu kín.
 
-## 4.3.2. Nguyên tắc cắt lọc vết thương bàn tay
+## Nguyên tắc cắt lọc vết thương bàn tay
 - Phải mổ sớm trong điều kiện cấp cứu.
 - Mổ cắt lọc vết thương trong điều kiện vô trùng triệt để.
 - Cắt lọc vết thương bàn ngón tay phải làm nhẹ nhàng tránh làm dập nát tổn thương thêm tổ chức lành xung quanh.
 - Sau khi cắt lọc vết thương phải đặt dẫn lưu dù khâu kín hay không khâu.
 
-## 4.3.3. Xử trí các mô tổn thương ở bàn tay
+## Xử trí các mô tổn thương ở bàn tay
 **Thương tổn da – mô dưới da:**
 Khi mổ cắt lọc phải hết sức tiết kiệm (chỉ loại bỏ mô dập nát nhiều).
 Khi cần mở rộng vết thương, phải cẩn thận chọn những đường mổ thích hợp (không để lại sẹo nơi tiếp xúc, không làm tổn thương gân, mạch máu, thần kinh).
@@ -6035,7 +6035,7 @@ Ngày nay, nhờ kỹ thuật vi phẫu người ta đã nối lại thành côn
 - Trình độ của phẫu thuật viên vi phẫu.
 Nếu không khâu nối lại được thì cắt bỏ và tạo hình mỏm cụt. Hạn chế cắt bỏ quá nhiều xương khi làm mỏm cụt. Tùy theo chức năng của từng ngón tay mà có khuynh hướng bảo tồn tối đa hoặc cho phép cắt bỏ.
 
-## 4.4. Săn sóc sau mổ vết thương bàn tay
+## Săn sóc sau mổ vết thương bàn tay
 Những yêu cầu chính khi điều trị VTBT là lành vết thương với bàn tay, ngón tay được bảo tồn, không bị nhiễm trùng và phục hồi chức năng tốt. Vì vậy, các vấn đề cần quan tâm khi chăm sóc VTBT sau mổ là:
 - Tình trạng tưới máu đầu các ngón tay
 - Nhiễm trùng vết thương
@@ -6152,7 +6152,7 @@ Biofilm là một cộng đồng có cấu trúc 3 chiều phức tạp của c�
 - Giai đoạn 5: biofilm trưởng thành giải phóng các microcolony. Các microcolony chứa các vi sinh vật sẽ di trú đến bám dính một bề mặt khác và làm nhiễm trùng lan toả.
 
 [Hình: Hình 18.1. Sự hình thành của biofilm]
-Nguồn: Suganthan Veerachamy và cộng sự (2014) [3].
+Nguồn: Suganthan Veerachamy và cộng sự (2014).
 
 EPS được cấu tạo bởi phức hợp protein, lipid, acid nucleic (extracellular – DNA) và polysaccharides. Nó giúp kết dính vững chắc biofilm vào bề mặt, bắt giữ thức ăn, cung cấp nâng đỡ cấu trúc, làm lá chắn chống lại đáp ứng miễn dịch của ký chủ và điều trị kháng sinh. EPS cũng làm cho các vi sinh vật trở nên gần nhau, tạo thuận cho việc đối thoại tế bào với tế bào và trao đổi chất liệu gen.
 
@@ -6401,7 +6401,7 @@ Cận lâm sàng:
 **Hình 18.8. Viêm xương tủy xương đường máu**
 *A: Hình ảnh lâm sàng viêm cấp tính mô mềm. B: Hình ảnh mô xương viêm và xương tù (mũi tên đỏ) và phản ứng màng xương (mũi tên xanh) tại đầu trên xương chày. C và D: Hình ảnh cộng hưởng từ mô viêm trong tủy xương, dịch mủ viêm đã tràn ra ngoài vỏ xương (mũi tên đỏ). Nguồn: tư liệu lâm sàng.*
 
-### 3.5.2. Chẩn đoán phân biệt
+### Chẩn đoán phân biệt
 
 Bệnh thấp tim: có đặc điểm đau “chạy” từ khớp này qua khớp khác và có các biểu hiện bệnh ở tim, khám kỹ xác định rõ điểm đau thấy khu trú ở khớp chứ không ở hành xương.
 
@@ -6417,7 +6417,7 @@ Gout cả viêm xương và gout đều có thể có biểu hiện viêm khớp
 
 U xương cả viêm và u đều có biểu hiện đau xương. Chẩn đoán phân biệt nhờ hình ảnh học và sinh thiết.
 
-### 3.5.3. Các thể lâm sàng
+### Các thể lâm sàng
 
 Thể nhiễm độc hay kiệt sức: có biểu hiện cực kỳ mau lẹ, kèm theo trạng thái sốc nội độc tố. Thường có biểu hiện trụy tim mạch kèm theo mất tri giác, mê sảng, sốt cao 40 – 41°C, đôi khi co giật và nôn mửa, khó thở, song không phải là bệnh cảnh của viêm phổi. Thường thấy các đốm xuất huyết dưới da, lưỡi khô và nâu, bụng chướng và đau, gan to.
 
@@ -6446,7 +6446,7 @@ Giai đoạn muộn: có mủ, có xương chết sẽ tiến hành điều tr�
 - Điều trị rối loạn nước và điện giải
 - Mổ: đục mở cửa sổ xương, tháo mủ, cắt lọc, lấy xương chết, để hở dẫn lưu hoặc tưới rửa liên tục
 
-## 3.6. Viêm xương tủy xương mạn
+## Viêm xương tủy xương mạn
 
 Nhờ các loại kháng sinh mà tử vong của viêm xương tủy đường máu còn 1% và kết quả chữa viêm khá hơn. Tuy vậy vẫn còn 15 – 25% không khỏi chuyển thành mạn tính. Nguyên nhân của điều trị thất bại thường là chẩn đoán muộn, liều lượng thuốc không đủ, ngừng kháng sinh quá sớm, dùng kháng sinh không nhạy cảm với vi khuẩn, đặc biệt là chỉ dùng kháng sinh kéo dài mà không mổ kịp thời.
 
@@ -6725,13 +6725,13 @@ Lao xương khớp thường là lao thứ phát. Lao xương khớp do vi khu�
 
 Lao khớp ngoại vi thường do lan truyền kế cận từ cốt tủy viêm bên cạnh. Do trong lao, men collagenase không sản xuất ra, nên hủy hoại khớp diễn ra chậm hơn so với viêm khớp nhiễm khuẩn.
 
-### 8.3.2. Tổn thương về giải phẫu bệnh học
+### Tổn thương về giải phẫu bệnh học
 
 Tổn thương do lao là viêm đặc hiệu, tạo thành các nang lao. Nang lao có trung tâm là hoại tử dạng bã đậu, trong đó có một hoặc nhiều tế bào khổng lồ, có hàng trăm nhân xếp lại thành một vành móng ngựa hay vành khăn gọi là tế bào Langerhans. Vùng rìa có các tế bào lympho, tế bào bán liên, tế bào sắp xếp lộn xộn hoặc thành vòng hướng tâm.
 
 Đối với viêm khớp do lao, tổn thương giải phẫu bệnh thường tiến triển từ giai đoạn viêm bao hoạt dịch đặc hiệu lao đến giai đoạn bã đậu hóa, sau đó tiến triển đến viêm xương khớp, có thể để lại các hậu quả hủy hoại khớp nghiêm trọng. Tiến triển thường chậm hơn (trong vòng 4 – 5 năm), so với các viêm khớp mủ thông thường.
 
-### 8.3.3. Lâm sàng – Cận lâm sàng lao khớp
+### Lâm sàng – Cận lâm sàng lao khớp
 
 Viêm khớp do lao là viêm khớp bán cấp hay mạn tính, thứ phát sau một nhiễm khuẩn do trực khuẩn lao. Phần lớn chỉ bị một khớp, thường gặp nhất là khớp háng và khớp gối, chiếm 50% các lao khớp ngoại vi. Lao khớp ngoại vi cũng chia làm 3 giai đoạn, cần chú ý giai đoạn sớm mặc dù các dấu hiệu khá kín đáo, nhưng nếu phát hiện được thì điều trị sớm có kết quả rất tốt, không để lại di chứng. Tiền sử lao khai thác được trong 20% các trường hợp.
 
@@ -6777,7 +6777,7 @@ Xét nghiệm huyết thanh học là phương pháp phổ biến nhất để x
 
 Phân lập virus từ dịch khớp rất hiếm khi cho kết quả dương tính. PCR định danh virus cũng là phương pháp giúp chẩn đoán tuy nhiên bộ thử chỉ cho một số trường hợp. Đây không phải là xét nghiệm dùng để tầm soát bệnh.
 
-## 8.5. Nhiễm trùng khớp do chấn thương
+## Nhiễm trùng khớp do chấn thương
 
 Tiền sử chấn thương khớp có vết thương hở hay phẫu thuật vùng khớp do chấn thương. Bệnh khởi phát có liên quan đến khớp chấn thương.
 
@@ -6785,7 +6785,7 @@ Có thể biểu hiện cấp tính sau vài ngày hay mạn tính sau nhiều t
 
 Nguyên nhân do nhiễm trùng trực tiếp vào khớp từ vết thương thấu khớp hay gần khớp. Nguyên nhân có thể do một gãy xương hở nhiễm trùng lan vào khớp kế cận. S. aureus là vi khuẩn thường gặp nhất. Thể bệnh này là một nhiễm trùng ngoại khoa cần điều trị bằng phẫu thuật
 
-## 9. ĐIỀU TRỊ
+## ĐIỀU TRỊ
 
 Nguyên tắc chung cho trường hợp viêm khớp nhiễm trùng:
 
@@ -6809,7 +6809,7 @@ Thời gian điều trị kháng sinh tùy theo thể lâm sàng và mức độ
 
 Điều trị dẫn lưu trong nhiễm trùng khớp có thể là chọc hút, phẫu thuật mổ mở hay nội soi khớp. Chỉ định phẫu thuật mở khớp dẫn lưu khi không thể dẫn lưu triệt để bằng chọc hút hay mổ nội soi, có dị vật không thể cắt lọc triệt để, tràn dịch khớp kéo dài sau điều trị chọc hút khớp.
 
-## 10. KẾT LUẬN
+## KẾT LUẬN
 
 Có sự chồng chéo về lâm sàng giữa các nguyên nhân gây viêm khớp cấp.
 
@@ -6890,7 +6890,7 @@ Da là cơ quan lớn nhất bao bọc gần như toàn bộ cơ thể với di�
 [Hình: 1: Thượng bì; 2: Bì; 3: Cân nông; 4: Mô dưới da; 5: Cân sâu; 6: Cơ]
 
 **Hình 20.1.** Da và cấu trúc các lớp mô mềm
-*Nguồn: Stephen L Kates, Oliver Borens (2017) [10].*
+*Nguồn: Stephen L Kates, Oliver Borens (2017).*
 
 3. PHÂN LOẠI
 
@@ -6936,7 +6936,7 @@ Nhiễm trùng thường theo sau một tổn thương da:
 - Lớp cơ
 
 Hình 20.2. Giải phẫu học cấu trúc các lớp mô mềm và bệnh lý nhiễm trùng liên quan
-Nguồn: Sabitha Rajan (2012) [9].
+Nguồn: Sabitha Rajan (2012).
 
 Sự liên quan giữa cấu trúc giải phẫu và chủng loại vi trùng đến loại nhiễm trùng mô mềm được thể hiện qua bảng sau:
 
@@ -6974,7 +6974,7 @@ Phân độ: Eron phân độ nặng của nhiễm trùng mô mềm theo bảng 
 | III | Dấu hiệu nhiễm độc và triệu chứng toàn thân (sốt, mạch nhanh, HA tụt, thở nhanh) | (+/-) |
 | IV | Hội chứng nhiễm trùng nhiễm độc nặng đe dọa tính mạng (sốc, trụy tim mạch, nhiễm toan, suy hô hấp, ...) | (+/-) |
 
-*Nguồn: Lucy Hedley, Manju Netto (2013) [7].*
+*Nguồn: Lucy Hedley, Manju Netto (2013).*
 
 **5.2. Cận lâm sàng**
 
@@ -7026,15 +7026,15 @@ Kháng sinh nên điều trị ngay trước khi có kết quả kháng sinh đ�
 - Mang giày hoặc dép vừa với chân.
 - Nếu da bị tổn thương, rửa sạch bằng xà bông và nước và kiểm tra thường xuyên xem tình trạng vết thương có tốt hơn trong các ngày kế tiếp không.
 
-# 8. CÁC THỂ LÂM SÀNG THƯỜNG GẶP
-## 8.1. Viêm mô tế bào
-### 8.1.1. Đại cương
+# CÁC THỂ LÂM SÀNG THƯỜNG GẶP
+## Viêm mô tế bào
+### Đại cương
 Viêm mô tế bào (VMTB) là một tình trạng viêm lan tỏa, cấp tính của tổ chức liên kết da và tổ chức dưới da gây đau, viêm tấy đỏ, phù nề ở vùng da tổn thương. VMTB hay gặp nhất là vùng da ở mặt, cẳng chân, tuy nhiên tổn thương có thể gặp ở bất cứ vùng da nào của cơ thể.
 
-### 8.1.2. Nguyên nhân
+### Nguyên nhân
 Viêm mô tế bào chủ yếu do các vi khuẩn xâm nhập qua da như liên cầu tan huyết nhóm β, *Staphylococcus aureus*. Điều kiện thuận lợi và các yếu tố nguy cơ của VMTB là các tổn thương da (vết cắn, vết cắt, eczema ...), thai nghén, đái tháo đường, xơ gan, béo phì, người cao tuổi, bệnh suy tĩnh mạch mạn tính, bệnh lý tự miễn, bệnh nhân dùng corticoid hoặc thuốc ức chế miễn dịch kéo dài ...
 
-### 8.1.3. Chẩn đoán
+### Chẩn đoán
 Triệu chứng: VMTB có thể xảy ra ở hầu hết tất cả các bộ phận của cơ thể. Những triệu chứng thường gặp nhất của viêm mô tế bào bao gồm:
 - Đỏ da
 - Những vệt đỏ kéo dài trên da hoặc những mảng đỏ lan rộng
@@ -7130,16 +7130,16 @@ Năm 1952, Wilson mô tả tình trạng viêm cân mạc hoại tử ảnh hư�
   - Cân mạc và biểu hiện sự thay đổi màu da lan rộng mà không thấy rõ giới hạn trên bề mặt
   - Nhìn từ mặt bên trong cẳng chân
 
-[Hình: Hình 20.3. Các cấu trúc mô mềm có thể bị tổn thương trong bệnh viêm cân mạc hoại tử. Nguồn: Charles Patrick Davis [3].]
+[Hình: Hình 20.3. Các cấu trúc mô mềm có thể bị tổn thương trong bệnh viêm cân mạc hoại tử. Nguồn: Charles Patrick Davis.]
 
-### 8.2.2. Tác nhân gây bệnh
+### Tác nhân gây bệnh
 Hệ thống phân loại Giuliano chia viêm cân mạc hoại tử ra làm 2 dạng:
 - Type I: nhiễm trùng kết hợp giữa vi trùng hiếu khí và kỵ khí.
 - Type II: *Streptococcus* nhóm A kết hợp với *Staphylococcus aureus* hay *Staphylococcus epidermidis*.
 
 Yếu tố thuận lợi: tần suất viêm cân hoại tử đang gia tăng do sự gia tăng các bệnh nhân suy giảm miễn dịch bị đái tháo đường, ung thư, nghiện rượu, thiếu mạch máu, ghép tạng, nhiễm HIV hoặc giảm bạch cầu.
 
-### 8.2.3. Chẩn đoán
+### Chẩn đoán
 Biểu hiện lâm sàng: đau dữ dội không tương xứng với mức độ tổn thương biểu hiện bên ngoài, xuất hiện trước các tổn thương da, nên nghi ngờ có tình trạng viêm cân mạc hoại tử, độ nhạy rất cao gần như 100%.
 
 Cận lâm sàng: siêu âm thì nhanh chóng và tiện lợi, nếu phát hiện lớp dịch ở trên bề mặt lớp cân mạc là chỉ định của phẫu thuật.
@@ -7289,7 +7289,7 @@ D. Nhiễm trùng kỵ khí
 
 *Đỗ Phước Hùng, Nguyễn Hoàng Phú*
 
-## 1. KHUYẾN CÁO ĐỐI VỚI NHIỄM TRÙNG MỦ DA VÀ MÔ MỀM
+## KHUYẾN CÁO ĐỐI VỚI NHIỄM TRÙNG MỦ DA VÀ MÔ MỀM
 
 Đánh giá và điều trị phù hợp cho nhiễm trùng mủ da và mô mềm (áp xe da, nhọt, cụm nhọt, viêm mụn bọc dạng biểu bì) là gì?
 
@@ -7766,15 +7766,15 @@ Mặc dù chăm sóc vết thương ban đầu được xem là yếu tố quan 
 3. Mô tả các triệu chứng lâm sàng và cận lâm sàng chẩn đoán thoái hóa khớp.
 4. Phân tích các nguyên tắc điều trị ban đầu thoái hóa khớp.
 
-## 1. KHÁI NIỆM
+## KHÁI NIỆM
 
 Trong quá khứ, viêm xương khớp (osteoarthritis – OA) được coi đơn giản là một quá trình "hao mòn" thoái hóa và do đó thường được gọi nhầm là bệnh thoái hóa khớp. Tuy nhiên, cơ chế bệnh sinh của viêm khớp phức tạp hơn nhiều so với chỉ hao mòn và thuật ngữ "viêm xương khớp", trong đó "-itis" biểu hiện của một quá trình viêm, thực sự đúng. Có nhiều yếu tố đóng vai trò quan trọng trong cơ chế bệnh sinh của viêm xương khớp, bao gồm các yếu tố cơ học sinh học, các chất trung gian gây viêm và protease. Bằng cách hiểu các cơ chế thúc đẩy sự phá hủy mô khớp trong viêm xương sụn khớp và xác định các yếu tố chính liên quan, các mục tiêu điều trị mới đang nổi lên hiện nay sẽ vượt ra ngoài việc giảm triệu chứng tiến đến làm chậm hoặc ngừng hẳn sự tiến triển của viêm khớp.
 
 Do thói quen, ngày nay viêm xương khớp thường được gọi là thoái hóa khớp.
 
-## 2. GIẢI PHẪU BỆNH VÀ SINH LÝ BỆNH CỦA THOÁI HÓA KHỚP
+## GIẢI PHẪU BỆNH VÀ SINH LÝ BỆNH CỦA THOÁI HÓA KHỚP
 
-### 2.1. Giải phẫu bệnh
+### Giải phẫu bệnh
 
 Thoái hóa khớp từng được xem là bệnh lý của sụn khớp trong đó sự mài mòn sụn khớp là thương tổn chủ yếu. Tuy nhiên ngày nay với hiểu biết về khái niệm đơn vị khớp (bao gồm toàn bộ cấu trúc của khớp: màng hoạt mạc, xương dưới sụn, dây chằng, hệ thống thần kinh, mạch máu ...) bệnh học của viêm xương khớp được quan sát với góc độ toàn diện hơn. Mỗi cấu trúc trong đơn vị khớp có vai trò quan trọng và độc nhất góp phần vào vận động hàng ngày của khớp: sụn khớp với bề mặt trơn láng đóng vai trò chịu lực; dịch khớp giúp giảm ma sát khi vận động; bao khớp và dây chằng cung cấp độ vững cho khớp; hệ thống cơ bao quanh khớp giảm thiểu tối đa áp lực lên khớp bằng động tác co cơ; hệ thống thần kinh cơ giúp điều hòa hoạt động của cơ và dây chằng;
 
@@ -7796,7 +7796,7 @@ Sự thay đổi của các thành phần trong đơn vị khớp khi thoái hó
 - Hệ thống cơ quanh khớp bị teo.
 - Dây chằng có thể bị tổn thương.
 
-## 2.2. Sinh lý bệnh
+## Sinh lý bệnh
 
 Sụn khớp bao gồm 2 thành phần chính: tế bào sụn và chất nền sụn. Tế bào sụn có vai trò điều hòa và cân bằng chất nền sụn thông qua việc sản xuất các thành phần trong chất nền sụn cũng như các enzyme giáng hóa chất nền, cytokine và các yếu tố tăng trưởng. Chất nền sụn với collagen týp 2 và các proteoglycan tạo nên đặc tính cơ sinh học tối ưu của sụn khớp.
 
@@ -7917,7 +7917,7 @@ Viêm xương khớp ăn mòn không phổ biến nhưng đặc biệt tiến tr
 
 Viêm khớp ăn mòn có tiên lượng xấu hơn về mặt tồn tại dai dẳng triệu chứng và suy giảm chức năng so với viêm khớp bàn tay không xói mòn. Mặc dù viêm khớp xói mòn như một thực thể lâm sàng là rất hiếm, nhưng sự xói mòn dưới sụn hiện diện trên X-quang chỉ xuất hiện ở một hoặc vài khớp, tối đa 8,5% bệnh nhân OA bàn tay có triệu chứng.
 
-## 4.4. Chẩn đoán phân biệt
+## Chẩn đoán phân biệt
 
 Viêm khớp dạng thấp – viêm khớp ở bệnh nhân trung niên trở lên thường bị nhầm lẫn nhất với viêm khớp dạng thấp (RA) khi liên quan đến khớp tay.
 
@@ -7955,7 +7955,7 @@ Corticoid đường toàn thân không được khuyến cáo cho bệnh nhân t
 
 Về mặt lý thuyết, tiêm acid hyaluronic vào khớp giúp cải thiện độ nhớt của dịch khớp và giảm thoái biến các hyaluronan của màng hoạt mạc và sụn khớp. Tuy nhiên, việc sử dụng vẫn chưa được thống nhất vì các nghiên cứu đã ghi nhận một số phản ứng tại khớp như xuất huyết, tràn dịch, sưng và đau sau tiêm acid hyaluronic.
 
-## 5.2. Phẫu thuật
+## Phẫu thuật
 
 Những bệnh nhân có triệu chứng nặng ảnh hưởng nhiều đến sinh hoạt, không đáp ứng với các phương pháp điều trị bảo tồn có thể tiến hành phẫu thuật thay khớp. Hiện nay, phẫu thuật thay khớp háng và khớp gối khá hiệu quả, tuy nhiên vẫn có tỷ lệ thất bại khoảng 1% với các biến chứng nguy hiểm như nhiễm trùng, trật khớp nhân tạo.
 
@@ -7969,7 +7969,7 @@ Các phương pháp phẫu thuật khác như cắt lọc, kích thích sụn kh
 
 Hình 22.4. Tháp điều trị thoái hóa khớp
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Thoái hóa khớp là bệnh lý ảnh hưởng đến tất cả các thành phần trong đơn vị khớp. Các yếu tố nguy cơ toàn thân và tại chỗ cùng nhau tác động gây tổn thương khớp. Chẩn đoán thoái hóa khớp chủ yếu dựa vào các triệu chứng lâm sàng. Điều trị thoái hóa khớp phải phối hợp nhiều phương thức, mức độ xâm lấn tăng dần.
 
@@ -8093,18 +8093,18 @@ Cổ chân: 50% các vận động viên chuyên nghiệp
 Yếu tố nguy cơ: bóng đá, bóng chuyền, các môn chạy ...
 Chẩn đoán phân biệt: tổn thương dây chằng, gout, viêm túi hoạt dịch gót, viêm khớp dạng thấp, gãy mỏi xương gót.
 
-# 5. ĐIỀU TRỊ
-## 5.1. Nguyên tắc
+# ĐIỀU TRỊ
+## Nguyên tắc
 Bắt đầu bằng điều trị bảo tồn.
 Chỉ định phẫu thuật khi các triệu chứng kéo dài hơn 6 tháng hay có biến chứng.
 
-## 5.2. Điều trị bảo tồn
+## Điều trị bảo tồn
 Giảm viêm, giảm đau và sưng: nghỉ ngơi, chườm lạnh, thuốc kháng viêm không steroid, corticoid.
 Phá vỡ vòng xoắn bệnh lý: nghỉ ngơi, sử dụng nẹp hỗ trợ, thay đổi thói quen và tư thế không tốt.
 Phục hồi tổng hợp collagen: tập vật lý trị liệu bài tập ly tâm, xoa bóp, dinh dưỡng hợp lý (co cơ ly tâm (eccentric) là hoạt động co cơ với chiều dài cơ dài ra).
 Phục hồi sức mạnh và chức năng gân: vật lý trị liệu.
 
-## 5.3. Phẫu thuật
+## Phẫu thuật
 Xác định thương tổn, giải phóng gân.
 Cắt lọc mô xơ, mô viêm thoái hóa.
 Làm mới kích thích lành gân.
@@ -8114,9 +8114,9 @@ Sửa chữa phục hồi trong rách, đứt gân.
 
 Thay đổi tư thế xấu trong sinh hoạt hàng ngày, ngăn ngừa vi chấn thương gân lặp đi lặp lại giúp ngăn ngừa tiến triển bệnh lý gân.
 
-# 6. CÁC THỂ BỆNH THƯỜNG GẶP
+# CÁC THỂ BỆNH THƯỜNG GẶP
 
-## 6.1. Bệnh lý gân chóp xoay
+## Bệnh lý gân chóp xoay
 
 Giải phẫu gân chóp xoay gồm: trên gai, dưới gai, dưới vai, tròn bé.
 
@@ -8132,7 +8132,7 @@ Cấn khớp vai là nguyên nhân ngoại sinh chính của bệnh lý chóp xo
 
 Cung cấp máu của gân chóp xoay được cho là yếu tố nội sinh có thể bị ảnh hưởng bởi yếu tố ngoại sinh như khi dạng vai hết mức là gân trên gai bị ép giữa khoang mỏm cùng vai dẫn đến giảm máu nuôi gân.
 
-## 6.2. Viêm gân De Quervain
+## Viêm gân De Quervain
 
 Là tình trạng viêm hẹp bao gân tại khoang gân duỗi 1 cổ tay (stenosing tenosynovitis).
 
@@ -8271,7 +8271,7 @@ Phạm Đình Ngân Thanh, Nguyễn Thế Luyến
 2. Trình bày và phân tích năm (05) nguyên tắc Phục Hồi Chức Năng.
 3. Trình bày cách tiếp cận bệnh nhân dưới góc độ Phục Hồi Chức Năng.
 
-## 1. GIỚI THIỆU PHỤC HỒI CHỨC NĂNG
+## GIỚI THIỆU PHỤC HỒI CHỨC NĂNG
 
 Phục hồi chức năng (PHCN) là tiến trình điều trị theo mục tiêu bao gồm các biện pháp y học, xã hội, hướng nghiệp giáo dục nhằm tối đa hóa sự độc lập cá nhân của người có chức năng bị tổn thương do diễn tiến của bệnh nền và các thương tật thứ cấp, tạo cho người khuyết tật có cơ hội tham gia các hoạt động để tái hòa nhập xã hội.
 
@@ -8281,7 +8281,7 @@ Chương trình PHCN cần có sự hợp tác giữa người bệnh, gia đìn
 - Thực hiện kế hoạch để người bệnh đạt chức năng tối ưu với tình trạng khiếm khuyết còn tồn tại (ngay cả khi không thể cải thiện tiến trình của bệnh lý gây ra khiếm khuyết đó).
 - Người bệnh tái hòa nhập cộng đồng.
 
-## 2. MỤC ĐÍCH PHỤC HỒI CHỨC NĂNG
+## MỤC ĐÍCH PHỤC HỒI CHỨC NĂNG
 
 Tăng sự độc lập của người bệnh (lao động, sinh hoạt cá nhân) để giảm gánh nặng gia đình và xã hội.
 
@@ -8295,7 +8295,7 @@ Cải thiện chất lượng cuộc sống.
 
 Thay đổi tích cực suy nghĩ và thái độ của xã hội (chấp nhận người tàn tật là thành viên bình đẳng) và của bản thân người bệnh (chấp nhận tàn tật của mình và thái độ của xã hội để hợp tác trong công tác PHCN).
 
-## 3. CÁC PHƯƠNG PHÁP PHỤC HỒI CHỨC NĂNG
+## CÁC PHƯƠNG PHÁP PHỤC HỒI CHỨC NĂNG
 
 Rất phong phú và đa dạng:
 
@@ -8329,7 +8329,7 @@ Nhược điểm: cán bộ chuyên khoa không đáp ứng đủ.
 
 Nhược điểm: không thực hiện được các kỹ thuật PHCN chuyên sâu và ở giai đoạn cấp tính của bệnh.
 
-## 5. CÁC NGUYÊN TẮC PHỤC HỒI CHỨC NĂNG
+## CÁC NGUYÊN TẮC PHỤC HỒI CHỨC NĂNG
 
 Điều trị bệnh nền, tạo thuận lành thương.
 
@@ -8353,7 +8353,7 @@ Cải thiện chức năng và hoạt động.
 
 Tăng cường khả năng tham gia của người bệnh.
 
-## 6. KHÁM VÀ LƯỢNG GIÁ TRONG CHUYÊN NGÀNH PHCN
+## KHÁM VÀ LƯỢNG GIÁ TRONG CHUYÊN NGÀNH PHCN
 
 Thăm khám trong chuyên ngành PHCN khác cơ bản với các ngành Y học khác, chú ý đến cả hai phạm vi thực hiện chức năng tại gia đình và cộng đồng của người bệnh. Bác sĩ không chỉ xác định tổn thương thực thể mà còn cần xác định ảnh hưởng của các tổn thương đó lên chức năng. Phát hiện những vấn đề chức năng cho phép xác định mục tiêu phục hồi chức năng là yếu tố cơ bản để phát triển, hoạch định biện pháp điều trị và phục hồi chức năng.
 
@@ -8365,7 +8365,7 @@ Thăm khám trong chuyên ngành PHCN để định được người bệnh b�
 
 **Tàn tật (handicap):** là tình trạng người bệnh do khiếm khuyết hay giảm chức năng cản trở người đó thực hiện vai trò của mình để tồn tại trong cộng đồng mà phải phụ thuộc một phần hoặc hoàn toàn vào người khác để có thể tồn tại, trong lúc các người khác cùng tuổi, giới, hoàn cảnh thực hiện được.
 
-## 7. KẾT LUẬN
+## KẾT LUẬN
 
 PHCN tham gia trong tất cả các giai đoạn của điều trị và có mặt ở tất cả các chuyên khoa, lồng ghép trong Y học điều trị và Y học dự phòng. PHCN ngày nay không phải là một công tác nhân đạo đơn thuần mà còn là một công tác có tính chất kinh tế, nhân lực và pháp lý sâu sắc. Do đó, PHCN cho người bệnh là một công tác được xã hội hóa ngày càng cao, đem lại kết quả ngày càng thiết thực với mục đích cuối cùng là giúp người bệnh tái hòa nhập cộng đồng, là nhiệm vụ không chỉ của riêng nhân viên y tế mà là của toàn xã hội.
 
@@ -8473,7 +8473,7 @@ Kiểm soát đau bằng tác nhân vật lý:
 - Gián tiếp qua giảm co thắt và co cứng cơ, giảm thiểu máu cục bộ, giảm kích thích thụ thể đau: vận động, nhiệt và lạnh, kích thích điện.
 - Tác dụng lên trạng thái cảm xúc của bệnh nhân, giảm lo âu và căng thẳng, giảm đau trên các chiều cảm xúc và nhận thức (tất cả các phương pháp).
 
-### 2.1.4. Chỉ định và chống chỉ định
+### Chỉ định và chống chỉ định
 
 **Nhiệt trị liệu (Thermotherapy):**
 Phân loại theo cơ chế tác dụng:

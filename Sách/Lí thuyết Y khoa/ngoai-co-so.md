@@ -26,37 +26,37 @@ NHÀ XUẤT BẢN Y HỌC
 # MỤC LỤC
 
 ## Phần I. MỘT SỐ VẤN ĐỀ CƠ BẢN
-### 1. NGOẠI KHOA: LỊCH SỬ VÀ TRIỂN VỌNG
+### NGOẠI KHOA: LỊCH SỬ VÀ TRIỂN VỌNG
 *Nguyễn Văn Hải, Nguyễn Đình Hối*
-### 2. NHIỄM KHUẨN NGOẠI KHOA
+### NHIỄM KHUẨN NGOẠI KHOA
 *Nguyễn Quốc Vinh, Nguyễn Cộng Hòa*
-### 3. NGOẠI KHOA VÀ CÁC BỆNH MẠN TÍNH
+### NGOẠI KHOA VÀ CÁC BỆNH MẠN TÍNH
 *Nguyễn Phúc Minh, Lê Văn Quang*
-### 4. SÓC CHẤN THƯƠNG
+### SÓC CHẤN THƯƠNG
 *Phạm Hồng Phú, Đỗ Đình Công*
-### 5. PHÒNG MỎ
+### PHÒNG MỎ
 *Trần Đức Huy*
-### 6. ĐÁNH GIÁ CHUẨN BỊ TRƯỚC PHẪU THUẬT
+### ĐÁNH GIÁ CHUẨN BỊ TRƯỚC PHẪU THUẬT
 *Đặng Trường Thái, Lê Văn Quang, Đỗ Đình Công*
-### 7. PHỤ MỎ
+### PHỤ MỎ
 *Nguyễn Tuấn Anh, Nguyễn Văn Hải*
 
 ## Phần II. TIẾP CẬN CHẨN ĐOÁN THEO VẤN ĐỀ
-### 8. BỎNG
+### BỎNG
 *Lê Tiến Đạt, Nguyễn Văn Hải*
-### 9. NÔN ÓI
+### NÔN ÓI
 *Lý Hữu Tuấn*
-### 10. NUỐT KHÓ
+### NUỐT KHÓ
 *Võ Nguyên Phong, Nguyễn Văn Hải*
-### 11. ĐAU BỤNG CẤP
+### ĐAU BỤNG CẤP
 *Hoàng Đình Tuy, Nguyễn Võ Vĩnh Lộc*
-### 12. BÍ TRUNG ĐẠI TIỆN
+### BÍ TRUNG ĐẠI TIỆN
 *Nguyễn Văn Hải, Nguyễn Vũ Tuấn Anh*
-### 13. CHẤN THƯƠNG VÀ VẾT THƯƠNG BỤNG
+### CHẤN THƯƠNG VÀ VẾT THƯƠNG BỤNG
 *Phan Minh Trí, Phạm Hữu Vàng*
-### 14. XUẤT HUYẾT TIÊU HÓA
+### XUẤT HUYẾT TIÊU HÓA
 *Vũ Quang Hưng*
-### 15. VÀNG DA
+### VÀNG DA
 *Lý Hữu Tuấn, Dương Bá Lập, Nguyễn Văn Hải*
 
 **16.KHỐI U BỤNG** ........................................................................................ 239
@@ -87,21 +87,21 @@ NHÀ XUẤT BẢN Y HỌC
 
 *Từ khóa: Ngoại khoa, nội khoa, ngoại tổng quát, phẫu thuật nội soi, vô khuẩn, hình ảnh học.*
 
-## 1. CÁC KHÁI NIỆM CHUNG VỀ NGOẠI KHOA
+## CÁC KHÁI NIỆM CHUNG VỀ NGOẠI KHOA
 
-### 1.1. Ngoại khoa
+### Ngoại khoa
 Về nguồn gốc, ngoại khoa - tiếng Anh là *Surgery*, tiếng Pháp là *Chirurgie* - vốn xuất phát từ tiếng Latinh (*Chirurgia*) và tiếng Hy Lạp (ghép lại từ *chier* và *ergon*) nghĩa là việc làm bằng tay.
 
 Ngoại khoa là một chuyên ngành chữa bệnh bằng cách dùng các thủ thuật hay phẫu thuật để sửa chữa thương tổn, khuyết tật,... của các bộ phận, các tạng trong cơ thể. Trước đây, để thực hiện được phẫu thuật, phải mở đường tiếp cận, bóc tách, để lộ tạng ra ngoài nên gọi là *ngoại khoa*. Về sau này, với tiến bộ kỹ thuật, ngoại khoa đã thay đổi nhiều về cách tiếp cận và xử lý thương tổn theo hướng xâm hại tối thiểu, tạng bị bệnh không bị phơi bày ra ngoài; tuy vậy, tên gọi chuyên ngành chữa bệnh bằng phẫu thuật này vẫn không thay đổi.
 
-### 1.2. Liên quan giữa ngoại khoa và nội khoa
+### Liên quan giữa ngoại khoa và nội khoa
 Nội khoa là chuyên ngành chữa bệnh bằng thuốc mà không cần bộc lộ các tạng bị bệnh ra ngoài. Thuốc được đưa vào cơ thể qua bằng cách uống, chích, phun khí dung...
 
 Thực tế, có nhiều bệnh chỉ được chữa hoàn toàn bằng nội khoa như viêm phổi, viêm khớp, viêm dạ dày, cao huyết áp, tiểu đường...; có một số bệnh khởi đầu bằng chữa nội khoa nhưng khi có biến chứng hay không cải thiện thì phải cần đến ngoại khoa (ví dụ: loét dạ dày tá tràng có biến chứng thủng, hẹp môn vị, xuất huyết hay không đáp ứng điều trị nội; lao ruột, Crohn hay viêm loét đại-trực tràng có biến chứng hay không đáp ứng điều trị nội; áp xe gan có biến chứng, viêm túi thừa đại tràng có biến chứng...). Ngược lại, có những bệnh chỉ có thể chữa bằng ngoại khoa (ví dụ: sỏi mật, thoát vị, ung thư dạ dày, ung thư đại tràng...); nhưng cũng có những tình huống mà can thiệp ngoại khoa bước đầu chỉ giải quyết biến chứng, sau đó phải tiếp tục chữa nội khoa bệnh nền (điều trị loét và diệt HP sau khâu thủng dạ dày, điều trị lao ruột, bệnh ruột do viêm, một số hóa trị ung thư,...). Ngoài ra, cùng một bệnh, một tình huống nhưng theo thời gian và tiến bộ của Y học, trước đây chỉ chữa nội khoa thì nay có thể can thiệp ngoại khoa (ví dụ mổ bắc cầu mạch vành cho hẹp động mạch vành, ghép thận cho suy thận, ghép gan cho xơ gan, ghép tụy cho tiểu đường,...); ngược lại có bệnh trước đây chỉ được chữa bằng phẫu thuật thì hiện nay có thể điều trị bảo tồn (ví dụ: vỡ gan, vỡ lách mức độ nhẹ) hay áp dụng các thủ thuật xâm hại tối thiểu (ví dụ: tán sỏi niệu, lấy sỏi mật qua soi tá tràng,...).
 
 Như vậy, có thể nói, giữa ngoại khoa và nội khoa có mối liên quan hỗ tương mật thiết. Phẫu thuật viên rất cần thiết phải am hiểu về nội khoa.
 
-### 1.3. Phẫu thuật viên
+### Phẫu thuật viên
 
 Phẫu thuật viên là người thực hiện các phẫu thuật. Tuy vậy, ngoại khoa không đơn thuần chỉ là mổ xẻ, do đó, phẫu thuật viên trước hết phải là một thầy thuốc.
 
@@ -113,11 +113,11 @@ Hiện nay, ở thời đại mà thông tin và khoa học cũng như Y học p
 - **Thầy thuốc tốt:** ngoài năng lực chuyên môn còn phải có trách nhiệm và đạo đức nghề nghiệp; trung thực, tận hiến, biết cảm thông; không kỳ thị dân tộc, tôn giáo; không phân biệt giàu nghèo khi đối xử với người bệnh...
 - **Người tốt:** giữ và thể hiện được tính nhân đạo trong khi tiếp tục theo đuổi ứng dụng những tiến bộ về kỹ thuật.
 
-### 1.4. Phân ngành trong ngoại khoa
+### Phân ngành trong ngoại khoa
 
 Lúc mới hình thành, ngoại khoa là ngành chung chữa các bệnh ngoại khoa thông thường, còn gọi là *Ngoại khoa tổng quát* hay *Ngoại tổng quát*. Dần dần, do nhu cầu phát triển chuyên sâu, Ngoại khoa tổng quát được phân chia thành các Ngoại chuyên khoa như: Ngoại thần kinh, Ngoại lồng ngực, Ngoại tiêu hóa, Chấn thương chỉnh hình, Niệu khoa, Ngoại nhi,... Các chuyên khoa này lại được phân chia thành các chuyên khoa sâu hơn; chẳng hạn Chấn thương chỉnh hình chia thành chi trên, chi dưới, cột sống; Ngoại tiêu hóa chia thành Phẫu thuật tiêu hóa trên, Phẫu thuật gan mật tụy, Phẫu thuật đại-trực tràng, hậu môn-trực tràng,...
 
-### 1.5. Phân loại xử trí ngoại khoa
+### Phân loại xử trí ngoại khoa
 
 Tùy tình huống, xử trí ngoại khoa được chia làm bốn loại:
 
@@ -126,9 +126,9 @@ Tùy tình huống, xử trí ngoại khoa được chia làm bốn loại:
 - **Mổ cấp cứu trì hoãn:** cần một vài ngày chuẩn bị, nâng cao thể trạng, cải thiện tình trạng toàn thân và/hay tại chỗ để mổ bệnh nhân trong tình trạng thuận lợi hơn. Ví dụ trong hẹp môn vị, trĩ sa nghẹt, sỏi ống mật, ung thư các loại.
 - **Mổ chương trình hay mổ phiên:** mổ theo lịch hẹn như bướu giáp, thoát vị bẹn, sỏi niệu, u xơ tiền liệt tuyến, trĩ không biến chứng...
 
-## 2. LỊCH SỬ NGOẠI KHOA
+## LỊCH SỬ NGOẠI KHOA
 
-### 2.1. Thời Cổ đại
+### Thời Cổ đại
 
 Không thể biết ca mổ xưa nhất được thực hiện khi nào nhưng người ta tin rằng ngoại khoa hay ít ra là những nỗ lực dính dáng đến ngoại khoa (xoa bóp để trị các khó chịu bên ngoài, lấy bỏ dị vật trong các vết thương, chích rạch các bóng nước, trị bỏng, cắt bỏ phần cơ thể bị chấn thương,...) có từ thời rất xa xưa của nhân loại.
 
@@ -148,7 +148,7 @@ Vào năm 2250 TCN, người Ai Cập cổ đã thực hiện cắt da quy đầ
 
 *Galen (130-200 SCN)* là người có ảnh hưởng đứng sau Hippocrates trong Y học thời cổ đại phương Tây, nhưng ảnh hưởng đó lại kéo dài gần 15 thế kỷ. Học trường của Hippocrates rồi các trường Y ở Hy Lạp, ông trở thành thầy thuốc cho các đấu sĩ và học nhiều về phẫu thuật thực hành, sau đó trở về La Mã giảng dạy, viết sách và trở thành thầy thuốc riêng của nhà vua. Do thời đó mổ tử thi bị cấm, Galen chỉ nghiên cứu giải phẫu học dựa trên mổ súc vật; tuy vậy, ông được coi là nhà giải phẫu lớn đầu tiên. Phẫu thuật của Galen chủ yếu dựa theo trường phái của Hippocrates và các trường Y của Hy Lạp. Ông là tác giả của hơn 400 công trình nghiên cứu về giải phẫu, sinh lý, bệnh học, nội khoa, ngoại khoa,... là người xác định mối liên quan giữa giải phẫu và chức năng từ thực nghiệm trên động vật, và vì thế, cũng được vinh danh là nhà sáng lập sinh lý học thực nghiệm. Tuy nhiên, Galen không tránh khỏi những sai lầm khi gắn toàn bộ những suy lý từ phẫu tích, thực nghiệm trên động vật vào con người; hơn nữa, ông chịu ảnh hưởng của triết học duy tâm nên có nhiều giải thích sai lệch, chẳng hạn ông cho rằng mỗi phần cơ thể là do một đấng sáng tạo thiết kế để đảm nhiệm chức năng của nó. Phái Y học tăng lữ thời cổ đại đã triệt để sử dụng những quan điểm duy tâm trong số thành quả nghiên cứu của Galen trên nhiều lĩnh vực. Do uy tín lớn, ảnh hưởng của Galen tồn tại rất dài trong lịch sử Y học phương Tây, đến hết thời kỳ trung cổ.
 
-## 2.2. Thời Trung cổ
+## Thời Trung cổ
 
 Thời trung cổ kéo dài ngót 1.000 năm (476 – 1453 SCN). Trong thời kỳ này, ở phương Tây, nhà thờ thống trị xã hội. Nhà thờ đã sử dụng những quan điểm Y học duy tâm của Galen và nghiền nát những ý kiến ngược lại. Y học bị thoái triển nghiêm trọng. Bệnh tật được cho là do sự trùng phạt của Thượng đế, khỏi bệnh là do ý Thượng đế. Mỗi phần cơ thể do một đấng sáng tạo tạo ra nên khi bị bệnh thì phải do một thánh chữa trị. Mổ xẻ không có giá trị nên phẫu thuật viên không được coi trọng. Mổ tử thi bị cấm tuyệt đối.
 
@@ -164,7 +164,7 @@ Tuy vậy, cũng trong thời kỳ này ra đời các trường đào tạo th�
 
 [Hình: Hình 5. Andreas Vesalius (1514-1564)]
 
-## 2.3. Thời Phục hưng
+## Thời Phục hưng
 
 Ở thời kỳ này, xã hội phương Tây có nhiều thay đổi theo chiều hướng tiến bộ, khoa học phát triển, ngành ngoại khoa cũng có những bước tiến quan trọng. Mổ xác trước bị cấm, giờ được cho phép, tạo điều kiện cho giải phẫu học, bệnh học,... phát triển mạnh. Có những nhà phẫu thuật đã ghi chép lại việc thực hành mổ xẻ, những chi tiết lưu ý ở bệnh nhân, rồi mổ xác để tìm nguyên nhân gây tử vong. Nhiều họa sĩ chuyển từ vẽ theo Gothic sang vẽ giải phẫu học như *Leonardo da Vinci*, *Michelangelo*... Phòng giải phẫu ở trường đại học Padua là nơi *Vesalius* giảng dạy, *Realdus Colombus* mô tả tuần hoàn phổi, *William Harvey* tham gia phẫu tích và rồi mô tả giải phẫu và sinh lý hệ tuần hoàn. Vị trí của phẫu thuật viên trong xã hội được phục hồi dần nhờ thuyết phục, tranh đấu. Những danh nhân nổi bật nhất trong thời kỳ này có thể kể đến là:
 
@@ -181,7 +181,7 @@ Thế kỷ XVIII được gọi là thời kỳ Khai sáng với sự phát tri�
 
 *William Hunter (1718-1783)* và *John Hunter (1728 – 1793)* là hai hình ảnh đáng kính của nền ngoại khoa Anh. Quyền sách nổi tiếng của anh em này là quyển *William's Anatomy of the Gravis Uterus*. Nhưng chính *John Hunter* - người mở đường cho phẫu thuật thực nghiệm để hiểu biết về sinh lý bệnh của các bệnh ngoại khoa, người có số lượng và chất lượng bài viết và nghiên cứu đáng nể - mới là người đặt ngoại khoa trên nền tảng khoa học căn cơ và hoàn tất việc nâng phẫu thuật viên từ những nghệ sĩ lên thành những nhà khoa học. Vì vậy, một số sử gia cho rằng, đóng góp của *John Hunter* với ngoại khoa là rất lớn, không ai có thể quên được.
 
-## 2.4. Thời Cận đại và Hiện đại
+## Thời Cận đại và Hiện đại
 
 Ngoại khoa có lịch sử lâu đời nhưng chỉ thực sự phát triển từ thế kỷ XIX, nhất là từ cuối thế kỷ XIX đến nay. Nhiều phát minh, tiến bộ khoa học trong thời kỳ này đã tác động gián tiếp hay trực tiếp đến sự phát triển của ngành ngoại khoa.
 
@@ -302,7 +302,7 @@ Hình 14. Christian Barnard (1922-2001)
 
 Hình 15. Tôn Thất Tùng (1912 – 1982)
 
-## 3. TRIỂN VỌNG CỦA NGOẠI KHOA
+## TRIỂN VỌNG CỦA NGOẠI KHOA
 
 Hiện tại và trong tương lai rất gần, phẫu thuật mở cổ điển có lẽ vẫn còn vai trò ở những nơi thiếu nguồn lực cho phẫu thuật xâm hại tối thiểu (trang thiết bị, con người,...), ở những giai đoạn bệnh mà phẫu thuật xâm hại tối thiểu khó hay không thể thực hiện được, ở những tình huống phải sửa chữa những biến chứng nặng của phẫu thuật xâm hại tối thiểu. Nhưng sự phát triển tiếp tục của phẫu thuật xâm hại tối thiểu (hay thường gọi là phẫu thuật nội soi) là điều chắc chắn.
 
@@ -362,17 +362,17 @@ Nguyễn Quốc Vinh, Nguyễn Cộng Hòa
 
 *Từ khóa: nhiễm khuẩn ngoại khoa, nhiễm khuẩn vết mổ, nhiễm khuẩn trong ổ bụng, nhiễm khuẩn bệnh viện, viêm mô tế bào, áp xe, nhiễm khuẩn mô mềm hoại tử, nhiễm khuẩn niệu, viêm phổi bệnh viện, dự phòng nhiễm khuẩn.*
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 
 > Nhiễm khuẩn được định nghĩa là có sự hiện diện của vi sinh vật trong mô hoặc trong máu kèm theo đáp ứng viêm của cơ thể đối với các tác nhân gây bệnh này. Hầu hết các trường hợp nhiễm khuẩn ở người có sức đề kháng tốt biểu hiện bằng các dấu hiệu tại chỗ như sưng, nóng, đỏ đau và các dấu hiệu toàn thân như sốt, nhịp tim nhanh, thở nhanh và bạch cầu tăng.
 
 Trước đây, nhiễm khuẩn ngoại khoa được xem là các nhiễm khuẩn cần được điều trị bằng phẫu thuật hoặc biến chứng của phẫu thuật, của chấn thương hay vết thương. Hiện nay, định nghĩa nhiễm khuẩn ngoại khoa được mở rộng thêm gồm những trường hợp nhiễm khuẩn trong thời gian chu phẫu làm ảnh hưởng đến phẫu thuật như nhiễm khuẩn từ đường truyền tĩnh mạch trung tâm, viêm phổi bệnh viện, nhiễm khuẩn tiết niệu.
 
-## 2. CƠ CHẾ BỆNH SINH
+## CƠ CHẾ BỆNH SINH
 
 Nhiễm khuẩn ngoại khoa là kết quả của sự mất thăng bằng giữa sức đề kháng của cơ thể và khả năng gây bệnh của vi sinh vật và có liên quan đến điều trị ngoại khoa.
 
-### 2.1. Sức đề kháng của cơ thể
+### Sức đề kháng của cơ thể
 
 Cơ thể có nhiều cơ chế đề kháng hoạt động phối hợp lẫn nhau nhằm chống lại sự xâm nhập, hạn chế tăng sinh hoặc loại trừ vi sinh vật gây bệnh. Các cơ chế này gồm cơ chế bảo vệ chuyên biệt của mô tại chỗ và các thành phần lưu thông trong máu và bạch huyết. Sự suy yếu hay hư hỏng ở một hoặc nhiều cơ chế (sử dụng thuốc ức chế miễn dịch, bệnh mạn tính, bỏng...) làm tăng nguy cơ nhiễm khuẩn.
 
@@ -388,11 +388,11 @@ Các cơ chế đề kháng tại chỗ khác có thể kể đến gồm hàng 
 
 Khi xâm nhập vào mô, vi sinh vật tiếp xúc với hàng loạt cơ chế bảo vệ của cơ thể như đại thực bào, hệ thống bổ thể và các globulin miễn dịch. Đại thực bào tại chỗ được hoạt hóa thông qua các thụ thể nhận diện các phân tử trên tác nhân gây bệnh. Sau khi hoạt hóa, chúng tiết ra nhiều hóa chất điều hòa hoạt động tế bào nhằm chiêu mộ và tăng sinh các tế bào viêm, tăng tổng hợp các cytokine đại thực bào như TNF-α, IL-1β, IL-6, IL-8, và INF-γ phụ thuộc vào mức độ đáp ứng đề kháng của cơ thể và tuần hoàn hệ thống. Cùng lúc đó, cơ chế điều hòa đối lập cũng được hoạt hóa với các yếu tố như TNF-BP, các đối vận thụ thể cytokine (IL-1ra) và các cytokine kháng viêm (IL-4, IL-10). Hệ thống bổ thể được hoạt hóa, là một cơ chế đề kháng ban đầu hiệu quả khi vi sinh vật xâm nhập vào mô. Quá trình này dẫn đến sự opsonin, thực bào và phá hủy vi sinh vật. Con đường bổ thể kinh điển và con đường nhánh được hoạt hóa bằng tiếp xúc trực tiếp hoặc thông qua gắn với các globulin miễn dịch dẫn đến sự phóng thích một lượng lớn các mảnh protein bổ thể có hoạt tính sinh học (C3a, C4a, C5a) làm tăng tính thấm mạch máu. Các túi thực bào của bạch cầu trong quá trình thực bào và giết vi khuẩn phóng thích ra các thành phần của màng tế bào và nhiều loại men. Bạch cầu đa nhân phóng thích vào máu các chất như C5a, peptide thành tế bào vi khuẩn chứa N-formyl- methionine và đại thực bào tiết ra các cytokine như IL-8 dẫn đến sự thấm nhập dịch viêm và thoát mạch các tế bào bạch cầu đa nhân tại vùng nhiễm khuẩn.
 
-## 2.2. Tác nhân gây bệnh
+## Tác nhân gây bệnh
 
 Mức độ trầm trọng của nhiễm khuẩn phụ thuộc vào số lượng, khả năng tăng sinh và độc lực của vi sinh vật gây bệnh và sức đề kháng của cơ thể. Các tác nhân nhiễm khuẩn thường gặp trong nhiễm khuẩn ngoại khoa gồm:
 
-### 2.2.1. Vi khuẩn
+### Vi khuẩn
 
 **Cầu khuẩn ái khí gram (+): Staphylococcus aureus, Staphylococcus epidermidis, Streptococcus pyogenes, Streptococcus pneumonia, Enterococcus faecium, Enterococcus faecalis.**
 
@@ -404,63 +404,63 @@ Mức độ trầm trọng của nhiễm khuẩn phụ thuộc vào số lượn
 
 **Các vi khuẩn khác: Mycobacterium avium-intracellulare, Mycobacterium tuberculosis, Nocardia asteroids, Legionella pneumophila, Listeria monocytogenes.**
 
-### 2.2.2. Nấm
+### Nấm
 
 Nhiễm nấm thường xảy ra trên bệnh nhân trong quá trình sử dụng kháng sinh kéo dài, corticoid, thuốc ức chế miễn dịch, người mắc bệnh ác tính. Các loại nấm thường gặp gồm: **Aspergillus fumigatus, Aspergillus niger, Aspergillus terreus, Aspergillus flavus, Blastomyces dermatitidis, Candida albicans, Candida glabrata, Candida parapsilosis, Candida krusei, Coccidioides immitis, Cryptococcus neoformans, Histoplasma capsulatum, Mucor/Rhizopus.**
 
-### 2.2.3. Siêu vi
+### Siêu vi
 
 **Cytomegalovirus, Epstein-Barr virus, Hepatitis A, B, C viruses, Herpes simplex virus, Human immunodeficiency virus, Varicella zoster virus.**
 
 **Vi sinh vật thuộc giới động vật: Amip.**
 
-## 2.3. Yếu tố nguy cơ của nhiễm khuẩn ngoại khoa
+## Yếu tố nguy cơ của nhiễm khuẩn ngoại khoa
 
-### 2.3.1. Nguồn lây nhiễm
+### Nguồn lây nhiễm
 
 Nhiễm khuẩn ngoại khoa thường xuất phát từ một ổ thuận lợi như mô bị dập nát, tổ chức hoại tử, những ổ tắc huyết... Ổ nhiễm khuẩn có những điều kiện gây cản trở cho sự xâm nhập và phát huy tác dụng của kháng sinh.
 
-### 2.3.2. Ngõ vào
+### Ngõ vào
 
 Tác nhân gây bệnh có mặt ở khắp nơi trong môi trường, xâm nhập vào cơ thể qua một hoặc nhiều ngõ vào như tổn thương mô trên bệnh nhân chấn thương, đường rạch khi phẫu thuật, chỗ chọc tĩnh mạch, đặt catheter.
 
-### 2.3.3. Bất thường gen
+### Bất thường gen
 
 Các đột biến trên cấu trúc nucleotide của gen liên quan đáp ứng viêm (TNF-α, IL-1, IL-6, và IL-8), đáp ứng kháng viêm (IL-10 và đối vận thụ thể IL-1), đáp ứng miễn dịch tự nhiên (Toll-like receptor 4) và hệ thống đông máu (yếu tố V và chất ức chế hoạt hoá plasminogen 1) có liên quan đến nhiễm khuẩn huyết. Tuy nhiên, do tính phức tạp của đáp ứng miễn dịch và các yếu tố ảnh hưởng đến nhiễm khuẩn nên khó xác định vai trò của gen đột biến đối với nhiễm khuẩn.
 
-### 2.3.4. Lớn tuổi
+### Lớn tuổi
 
 Người cao tuổi (trên 65 tuổi) thường kèm suy yếu hệ miễn dịch nên nhiễm khuẩn dễ xảy ra và khi xảy ra bệnh thường diễn tiến nặng hơn.
 
-### 2.3.5. Tăng đường huyết
+### Tăng đường huyết
 
 Tình trạng tăng đường huyết gây ảnh hưởng đến chức năng miễn dịch tế bào, làm tăng nguy cơ nhiễm khuẩn và ảnh hưởng xấu đến kết quả điều trị nhiễm khuẩn huyết đối với bệnh nhân đái tháo đường lẫn không đái tháo đường. Tăng đường huyết trên 200 mg/dl ở ngày hậu phẫu thứ nhất làm tăng nguy cơ nhiễm khuẩn lên 4 lần. Thậm chí tăng đường huyết tạm thời cũng tăng nguy cơ nhiễm khuẩn vết mổ và các nhiễm khuẩn bệnh viện khác làm tăng nguy cơ tử vong sau chấn thương và phẫu thuật. Truyền insulin để giữ mức đường huyết dưới 110mg/dl làm giảm 40% tử vong trong các phẫu thuật lớn, tỉ lệ nhiễm khuẩn bệnh viện thấp hơn và ít suy chức năng cơ quan hơn. Tuy nhiên, do nguy cơ hạ đường huyết khi điều trị insulin tích cực nên mục tiêu kiểm soát đường huyết được nới lỏng và chấp nhận trong khoảng 140-180 mg/dl.
 
-### 2.3.6. Hạ thân nhiệt
+### Hạ thân nhiệt
 
 Hạ thân nhiệt có thể do cơ thể không được giữ ấm phù hợp, do truyền lượng lớn dịch hoặc chế phẩm máu không được ủ ấm, mất nhiệt do bốc hơi trong quá trình bộc lộ phẫu trường, đặc biệt là các phẫu thuật mở khoang cơ thể như khoang bụng hay khoang lồng ngực. Cơ thể đáp ứng co mạch ngoại vi để bảo tồn thân nhiệt, dẫn đến giảm tuần hoàn mao mạch, mà hậu quả là gây tổn thương hệ thống miễn dịch, ảnh hưởng xấu đến chức năng tim mạch, tăng nguy cơ tử vong sau chấn thương và phẫu thuật.
 
-### 2.3.7. Giảm oxy mô
+### Giảm oxy mô
 
 Giảm oxy mô sau chấn thương có thể là hậu quả của chấn thương vùng mặt, đường thở, phổi, thành ngực làm cho đường thở không được thông thương; mất nhiều máu; tình trạng tim mạch không ổn định; tổn thương vi tuần hoàn và hội chứng suy hô hấp cấp (ARDS). Việc giảm oxy mô làm tăng nguy cơ đối với nhiễm khuẩn vết mổ.
 
-### 2.3.8. Truyền máu
+### Truyền máu
 
 Truyền máu gây ức chế miễn dịch thông qua thay đổi trình diện kháng nguyên bạch cầu và tế bào T- giúp đỡ. Claridge và cộng sự cho rằng truyền máu có liên quan đến nhiễm khuẩn ngay khi truyền chỉ với một đơn vị máu, và mối liên quan càng rõ ràng hơn khi truyền 15 đơn vị máu. Hill và cộng sự dự đoán nguy cơ nhiễm khuẩn liên quan truyền máu tăng 5 lần đối với bệnh nhân chấn thương và tăng 3 lần đối với bệnh nhân phẫu thuật. Nguy cơ nhiễm khuẩn trên các bệnh nhân bệnh nặng sẽ tăng khi có truyền máu, đặc biệt là nhiễm khuẩn từ đường truyền tĩnh mạch trung tâm hay nhiễm khuẩn do thông khí.
 
-## 3. PHÒNG NGỪA VÀ ĐIỀU TRỊ NHIỄM KHUẨN NGOẠI KHOA
+## PHÒNG NGỪA VÀ ĐIỀU TRỊ NHIỄM KHUẨN NGOẠI KHOA
 
-### 3.1. Nguyên tắc chung
+### Nguyên tắc chung
 
 - Cơ sở khám chữa bệnh phải được trang bị cơ sở vật chất (khoa phòng, phòng phẫu thuật) đủ tiêu chuẩn, và được trang bị đầy đủ thiết bị và vật tư (phương tiện sát khuẩn, hóa chất diệt khuẩn).
 - Nhân viên y tế, bệnh nhân và người nhà phải tuân thủ các qui định và qui trình phòng ngừa nhiễm khuẩn ngoại khoa.
 - Sử dụng kháng sinh phù hợp với nguy cơ nhiễm khuẩn hoặc tác nhân gây bệnh, đúng liều lượng và đủ thời gian.
 
-### 3.2. Các biện pháp phòng ngừa nhiễm khuẩn ngoại khoa
+### Các biện pháp phòng ngừa nhiễm khuẩn ngoại khoa
 
 Phòng ngừa nhiễm khuẩn ngoại khoa là áp dụng các biện pháp cơ học, hóa học và các phương pháp kháng khuẩn nhằm làm giảm thiểu sự hiện diện của vi sinh vật trước, trong và sau phẫu thuật.
 
-#### 3.2.1. Chuẩn bị người bệnh trước phẫu thuật
+#### Chuẩn bị người bệnh trước phẫu thuật
 
 **Một số yêu cầu bắt buộc:**
 
@@ -469,7 +469,7 @@ Phòng ngừa nhiễm khuẩn ngoại khoa là áp dụng các biện pháp cơ 
 - Râu, lông, tóc tại vùng phẫu thuật nếu cần loại bỏ phải do nhân viên y tế thực hiện trong vòng 1 giờ trước phẫu thuật bằng kéo hoặc máy cắt, không sử dụng dao cạo.
 - Sử dụng kháng sinh dự phòng đối với các phẫu thuật sạch hoặc sạch-nhiễm trong vòng 30 phút trước khi rạch da. Chọn kháng sinh nhạy cảm với tác nhân gây nhiễm khuẩn thường gặp đối với loại phẫu thuật thực hiện.
 
-### 3.2.2. Phòng ngừa nhiễm khuẩn trong mổ
+### Phòng ngừa nhiễm khuẩn trong mổ
 - Phải hạn chế số lượng người trong khu phẫu thuật và phòng phẫu thuật.
 - Nhân viên y tế phải mặc quần áo, mang dép dành riêng trong khu phẫu thuật, đội mũ, mang khẩu trang y tế.
 - Thành viên tham gia phẫu thuật phải rửa tay đúng qui chuẩn, mặc áo phẫu thuật, mang găng vô khuẩn, tuân thủ đầy đủ các nguyên tắc vô khuẩn trong suốt quá trình phẫu thuật.
@@ -477,19 +477,19 @@ Phòng ngừa nhiễm khuẩn ngoại khoa là áp dụng các biện pháp cơ 
 - Kỹ thuật mổ: thao tác nhẹ nhàng, hạn chế tổn thương mô không cần thiết, loại bỏ mô chết, chất ngoại lai, dẫn lưu các khoang khi cần.
 - Giữ ấm bệnh nhân trong suốt quá trình phẫu thuật.
 
-### 3.2.3. Dự phòng nhiễm khuẩn sau mổ
+### Dự phòng nhiễm khuẩn sau mổ
 - Sử dụng kháng sinh đối với trường hợp có nguy cơ nhiễm khuẩn cao (phẫu thuật nhiễm hoặc bẩn, phẫu thuật cấp cứu).
 - Vết mổ được băng bằng gạc vô khuẩn liên tục 24-48 giờ sau mổ, chỉ thay băng khi vết mổ bị thấm dịch hoặc máu hoặc cần kiểm tra vết mổ.
 - Chăm sóc vết mổ và ống dẫn lưu đúng qui trình kỹ thuật. Ống dẫn lưu cần rút sớm nhất khi có thể.
 - Sử dụng vật lý trị liệu, tập thở, vỗ lưng, xoay trở và vận động sớm.
 - Phát hiện sớm các biểu hiện bất thường như sưng, nóng, đỏ, đau, rỉ dịch bất thường vùng mổ, các biểu hiện toàn thân của hội chứng đáp ứng viêm và các triệu chứng nhiễm khuẩn ở các cơ quan khác (viêm phổi, nhiễm khuẩn niệu...).
 
-## 3.3. Điều trị
+## Điều trị
 
-### 3.3.1. Kiểm soát nguồn lây nhiễm
+### Kiểm soát nguồn lây nhiễm
 Nguyên tắc cơ bản của điều trị nhiễm khuẩn ngoại khoa là dẫn lưu mủ, lấy bỏ các dị vật, mô chết cùng với điều trị nguyên nhân nhiễm khuẩn. Ổ áp xe cần được phẫu thuật rạch tháo mủ hoặc đặt ống dẫn lưu qua da. Nguồn nhiễm đang hoạt động (ví dụ thủng ruột) cần được phẫu thuật để làm sạch và xử lý nguyên nhân. Nhiễm khuẩn mô mềm hoại tử cần được cắt cụt hoặc cắt lọc bỏ mô chết bị nhiễm khuẩn.
 
-### 3.3.2. Sử dụng kháng sinh phù hợp
+### Sử dụng kháng sinh phù hợp
 Điều trị kháng sinh đối với phẫu thuật có nguy cơ nhiễm khuẩn cao, có dây nhiễm xảy ra trong quá trình phẫu thuật, bệnh nhân bệnh trầm trọng với ổ nhiễm khuẩn đã được xác định, hoặc nhiễm khuẩn huyết hay sốc nhiễm khuẩn.
 
 Điều trị kháng sinh khác nhau tùy vào đơn nhiễm hay đa nhiễm khuẩn. Đơn nhiễm khuẩn thường là nhiễm khuẩn bệnh viện như nhiễm khuẩn đường tiết niệu, viêm phổi, nhiễm khuẩn huyết. Bệnh nhân biểu hiện triệu chứng viêm tại chỗ và đáp ứng viêm toàn thân như sốt, nhịp tim nhanh, thở nhanh, tăng số lượng bạch cầu trong máu. Điều trị kháng sinh cần thực hiện sớm với kháng sinh phổ rộng đảm bảo bao phủ hết phổ vi khuẩn thường gặp đối với vị trí nhiễm khuẩn. Sau đó chọn lựa kháng sinh phổ hẹp dựa vào đáp ứng của bệnh nhân và kết quả cấy vi khuẩn và kháng sinh đồ. Điều trị đa nhiễm khuẩn chủ yếu là kiểm soát nguồn lây nhiễm đi đôi với điều trị kháng sinh. Kết quả cấy vi khuẩn ít quan trọng hơn đơn nhiễm khuẩn vì khó xác định được tất cả vi khuẩn bị dây nhiễm; vì vậy, không nên chỉ dựa vào kết quả cấy vi khuẩn mà điều chỉnh kháng sinh, vì nó ít quan trọng bằng đáp ứng lâm sàng của bệnh nhân.
@@ -498,9 +498,9 @@ Thời gian điều trị kháng sinh nên được lên kế hoạch từ lúc 
 
 Kháng sinh được lựa chọn là kháng sinh ít độc, rẻ tiền mà nhạy cảm nhất với tác nhân gây bệnh. Các nhiễm khuẩn nặng, nhiễm khuẩn tái diễn, đặc biệt là nhiễm khuẩn đa kháng thuốc, cần phối hợp hai hay nhiều loại kháng sinh, và hạn chế chọn kháng sinh chỉ có độ nhạy trung bình. Thông thường, kháng sinh đường tĩnh mạch có thể sử dụng 1-2 tuần; sau đó, nếu cần, có thể dùng kháng sinh đường uống.
 
-# 4. CÁC DẠNG NHIỄM KHUẨN NGOẠI KHOA THƯỜNG GẶP
+# CÁC DẠNG NHIỄM KHUẨN NGOẠI KHOA THƯỜNG GẶP
 
-## 4.1. Nhiễm khuẩn vùng mổ
+## Nhiễm khuẩn vùng mổ
 Nhiễm khuẩn vùng mổ được định nghĩa là nhiễm khuẩn xảy ra gần đường mổ trong vòng 30 ngày sau phẫu thuật hay 1 năm sau phẫu thuật nếu có đặt vật liệu nhân tạo (mảnh ghép, đinh,...). Nhiễm khuẩn vùng mổ có thể là nhiễm khuẩn vết mổ hay nhiễm khuẩn tạng hoặc khoang trong cơ thể. Nhiễm khuẩn vết mổ là nhiễm khuẩn được giới hạn ở da và mô dưới da, được chia thành nhiễm khuẩn nông (da và mô dưới da nông) và nhiễm khuẩn sâu (cân, cơ). Nhiễm khuẩn tạng hay khoang trong cơ thể là nhiễm khuẩn ở các cấu trúc trong cơ thể do phẫu thuật viên bộc lộ, thao tác trong quá trình phẫu thuật.
 
 Nguy cơ nhiễm khuẩn vùng mổ liên quan ba yếu tố: (1) mức độ dây nhiễm vi khuẩn ở vết mổ trong quá trình phẫu thuật, (2) thời gian phẫu thuật và (3) yếu tố ảnh hưởng đến sức đề kháng cơ thể như đái tháo đường, suy dinh dưỡng, béo phì, suy giảm miễn dịch và bệnh mạn tính kèm theo. Vết mổ hay vết thương được phân loại dựa trên ước lượng mức độ dây nhiễm vi trùng trong lúc phẫu thuật:
@@ -509,20 +509,20 @@ Nguy cơ nhiễm khuẩn vùng mổ liên quan ba yếu tố: (1) mức độ d�
 - **Vết thương nhiễm (loại III):** gồm những vết thương hở mới xảy ra, vết mổ mà cuộc phẫu thuật có biến cố làm hỏng kỹ thuật vô trùng, vết mổ bị vấy bẩn dịch tiêu hóa hay vết mổ đi qua mô viêm không có mủ.
 - **Vết thương bẩn (loại IV):** gồm những vết thương đến muộn, có mô dập nát, dị vật hay những vết mổ ở vùng nhiễm khuẩn có mủ, vết mổ bị dây nhiễm phân hay dịch nhiều vi khuẩn từ thủng tạng rỗng.
 
-### 4.1.1. Tiêu chuẩn chẩn đoán nhiễm khuẩn vùng mổ
+### Tiêu chuẩn chẩn đoán nhiễm khuẩn vùng mổ
 - Chảy mủ từ vết mổ hay dẫn lưu.
 - Cấy dịch tiết từ vết thương có vi khuẩn.
 - Vết thương tự hở hay được phẫu thuật viên mở ra để dẫn lưu dịch trừ khi cấy âm tính.
 - Có bằng chứng tụ dịch trên hình ảnh học kèm sốt trên 38°C trừ khi cấy âm tính.
 - Phẫu thuật viên chẩn đoán nhiễm khuẩn dựa trên nghi ngờ lâm sàng.
 
-### 4.1.2. Điều trị
+### Điều trị
 
 Vết thương nhiễm khuẩn cần được để hở bằng cách cắt chỉ một phần hoặc hoàn toàn để thoát dịch và mủ. Một số trường hợp bệnh nhân cần được gây mê tại phòng mổ để mở vết thương thám sát, tưới rửa, cắt lọc mô chết và lấy bỏ dị vật. Vết thương nhiễm khuẩn cần được chăm sóc cẩn thận và thường xuyên để tiếp tục lấy bỏ mô hoại tử ở đáy vết thương và giữ ẩm cho đến khi bề mặt vết thương được phủ bằng mô hạt. Kháng sinh không cần thiết đối với vết thương nông và không có dấu hiệu nhiễm khuẩn toàn thân, chỉ cần chăm sóc tại chỗ là đủ. Kháng sinh được chỉ định khi có dấu hiệu nhiễm khuẩn lan rộng ra mô chung quanh hay nhiễm khuẩn có triệu chứng toàn thân. Vết thương sau khi điều trị ổn định có thể để lành thì hai hoặc khâu đóng lại.
 
 [Hình: Hình 1. Nhiễm khuẩn vết mổ]
 
-## 4.2. Nhiễm khuẩn trong ổ bụng (viêm phúc mạc)
+## Nhiễm khuẩn trong ổ bụng (viêm phúc mạc)
 
 Nhiễm khuẩn trong ổ bụng hay còn gọi là viêm phúc mạc là sự dây nhiễm vi khuẩn vào khoang phúc mạc. Nhiễm khuẩn trong ổ bụng được phân loại theo bệnh sinh gồm viêm phúc mạc nguyên phát và viêm phúc mạc thứ phát.
 
@@ -536,15 +536,15 @@ dùng kháng sinh. Kháng sinh thường dùng là phối hợp kháng sinh hay 
 
 Áp xe trong ổ bụng trước đây thường cần phẫu thuật để thăm dò và dẫn lưu. Ngày nay, phần lớn áp xe trong ổ bụng có thể được chẩn đoán bằng hình ảnh chụp cắt lớp vi tính (CT) và dẫn lưu qua da. Chỉ định phẫu thuật đối với áp xe trong ổ bụng là các trường hợp nhiều áp xe nhiều ổ, ổ áp xe gần các cấu trúc quan trọng mà dẫn lưu qua da có thể gây nguy hiểm hay nguồn nhiễm còn đang diễn tiến (rò tiêu hóa). Kháng sinh được chọn lựa nhằm vào diệt vi khuẩn ái khí và kỵ khí và sử dụng trong 3-7 ngày. Ống dẫn lưu thường được lưu đến khi ổ áp xe xẹp, cung lượng dưới 10-20 ml/ngày, không còn nguồn nhiễm đang tiếp diễn và diễn tiến lâm sàng bệnh nhân cải thiện.
 
-## 4.3. Nhiễm khuẩn da và mô mềm
+## Nhiễm khuẩn da và mô mềm
 
-### 4.3.1. Viêm mô tế bào
+### Viêm mô tế bào
 
 Viêm mô tế bào là tình trạng nhiễm khuẩn da nông thường do streptococci. Bệnh thường xuất phát từ ổ nhiễm khuẩn nhỏ ở vết thương/ biểu hiện lâm sàng với các triệu chứng toàn thân như sốt, lạnh run và đau tại chỗ viêm. Khám thấy vùng viêm ấm, đỏ và nhạt dần về phía da lành chung quanh.
 
 Viêm mô tế bào đáp ứng với điều trị kháng sinh penicillin và các dẫn xuất của nó. Nếu không điều trị bệnh có thể diễn tiến thành áp xe. Điều trị không đáp ứng với kháng sinh có thể là dấu hiệu của áp xe hóa bên dưới.
 
-### 4.3.2. Nhiễm khuẩn mô mềm hoại tử
+### Nhiễm khuẩn mô mềm hoại tử
 
 Nhiễm khuẩn mô mềm hoại tử là bệnh nhiễm khuẩn ít gặp, gây hoại tử da và mô mềm diễn tiến nhanh chóng. Tác nhân gây bệnh thường do phối hợp của *Streptococci* tiêu huyết beta, cầu khuẩn Gram dương kỵ khí, trực khuẩn Gram âm ái khí và dòng *Bacteroides*. Nhiễm đơn vi khuẩn hiếm khi gây viêm mô mềm hoại tử trừ *Streptococci* tiêu huyết beta nhóm A.
 
@@ -554,7 +554,7 @@ Khi đã được chẩn đoán, bệnh nhân cần được hồi sức điều
 
 [Hình: Hình 2. Nhiễm khuẩn mô mềm hoại tử]
 
-## 4.4. Áp xe nóng
+## Áp xe nóng
 
 Áp xe là một ổ mủ trong mô, tạng hay khoang kín của cơ thể. Áp xe hình thành do sự tổn thương hàng rào bảo vệ của mô do chấn thương, lan truyền từ đường máu hay sự di chuyển của vi khuẩn thường trú đến vùng vô khuẩn của cơ thể.
 
@@ -566,7 +566,7 @@ Vách của ổ áp xe chứa nhiều bạch cầu để khu trú tác nhân gâ
 
 [Hình: Hình 3. Áp xe nóng]
 
-### 4.5. Áp xe lạnh
+### Áp xe lạnh
 
 Áp xe lạnh là một ổ mủ hình thành chậm, có thể nằm ở bất kỳ nơi nào trong cơ thể nhưng thường gặp ở hạch bạch huyết và xương. Áp xe lạnh không kèm theo các dấu hiệu của phản ứng viêm như sưng, nóng, đỏ, đau. Hầu hết tác nhân gây áp xe lạnh là lao, cũng có thể do các tác nhân khác như phong (leprosy) hay vi khuẩn kỵ khí gram âm **Actinomyces**.
 
@@ -578,7 +578,7 @@ Nếu không được điều trị hoặc điều trị không tốt, ổ áp x
 
 [Hình: Hình 4. Áp xe lạnh do lao]
 
-### 4.6. Nhiễm khuẩn dụng cụ cấy ghép
+### Nhiễm khuẩn dụng cụ cấy ghép
 
 Nhiễm khuẩn dụng cụ cấy ghép như van tim, khớp giả, catheter, mảnh ghép mạch máu... khó điều trị và thường cần phải lấy ra khỏi cơ thể.
 
@@ -586,11 +586,11 @@ Dụng cụ cấy ghép làm giảm ngưỡng số lượng vi khuẩn xâm nh�
 
 Một số trường hợp nhiễm khuẩn dụng cụ cấy ghép có thể điều trị bằng cách làm sạch dụng cụ phối hợp với kháng sinh. Tuy nhiên, cách điều trị này thường tái phát nhiễm khuẩn và điều trị hiệu quả duy nhất là phải lấy chúng ra khỏi cơ thể.
 
-### 4.7. Nhiễm khuẩn bệnh viện
+### Nhiễm khuẩn bệnh viện
 
 Nhiễm khuẩn bệnh viện được định nghĩa là nhiễm khuẩn xảy ra kể từ 48 giờ sau nhập viện đến ngày thứ 3 (hay ngày thứ 30 nếu có can thiệp phẫu thuật) sau khi xuất viện. Nhiễm khuẩn bệnh viện xảy ra trên khoảng 10% bệnh nhân nhập viện làm tăng thời gian nằm viện, chi phí điều trị và tỉ lệ tử vong. Tần suất mắc phải nhiễm khuẩn bệnh viện cao nhất ở khoa hồi sức tích cực vì có nhiều yếu tố nguy cơ như thở máy, sử dụng các thủ thuật xâm lấn và tình trạng suy yếu miễn dịch của bệnh nhân. Tác nhân gây bệnh chủ yếu là các vi khuẩn cơ hội như chủng *Enterococcus* và *Pseudomonas*, *E. coli* và *S. aureus*. Vị trí nhiễm khuẩn thường gặp theo thứ tự lần lượt là: đường tiết niệu, vết mổ, đường hô hấp, da, máu, đường tiêu hoá và hệ thần kinh trung ương. Bệnh nhân suy giảm miễn dịch hay có tổn thương da niêm có nguy cơ nhiễm khuẩn cao hơn. Các nhiễm khuẩn bệnh viện thường gặp:
 
-#### 4.7.1. Nhiễm khuẩn niệu
+#### Nhiễm khuẩn niệu
 
 Nhiễm khuẩn niệu là nhiễm khuẩn bệnh viện thường gặp nhất, là hậu quả tất yếu của việc đặt thông niệu đạo trên bệnh nhân bệnh nặng hay sau phẫu thuật lớn. Nguy cơ nhiễm khuẩn niệu đối với 1 lần đặt thông niệu đạo là 5% và tăng thêm mỗi 5% cho mỗi ngày lưu ống thông.
 
@@ -600,7 +600,7 @@ Tác nhân gây bệnh có sự thay đổi trong vài thập kỷ qua với s�
 
 Sử dụng kháng sinh cho thấy trì hoãn nhiễm khuẩn niệu và nhiễm khuẩn máu hậu quả từ nhiễm khuẩn niệu. Tuy nhiên, sử dụng kháng sinh dự phòng nhiễm khuẩn niệu chỉ có hiệu quả trong vài ngày đầu và sau đó bắt đầu xuất hiện các vi khuẩn kháng thuốc.
 
-#### 4.7.2. Nhiễm khuẩn hô hấp dưới
+#### Nhiễm khuẩn hô hấp dưới
 
 Viêm phổi thường gặp thứ hai trong các nhiễm khuẩn bệnh viện nói chung và thường gặp thứ ba trên bệnh nhân phẫu thuật đứng sau nhiễm khuẩn niệu và nhiễm khuẩn vết mổ.
 
@@ -612,7 +612,7 @@ Viêm phổi bệnh viện khó chẩn đoán. Tiêu chuẩn chẩn đoán gồm
 
 Phòng ngừa viêm phổi bệnh viện gồm giảm nguy cơ hít sặc, phòng ngừa lây nhiễm chéo qua tay nhân viên y tế, khử khuẩn các dụng cụ hô hấp, dùng vaccine ngừa các nhiễm khuẩn đặc biệt và giáo dục bệnh nhân và nhân viên y tế.
 
-#### 4.7.3. Nhiễm khuẩn đường truyền tĩnh mạch
+#### Nhiễm khuẩn đường truyền tĩnh mạch
 
 Catheter mạch máu và đường truyền tĩnh mạch trung tâm được sử dụng ngày càng phổ biến trên bệnh nhân phẫu thuật và bệnh nhân bệnh nặng để theo dõi, truyền dịch, lọc máu, cung cấp dinh dưỡng và hóa trị. Do đó, xuất độ nhiễm khuẩn đường truyền tĩnh mạch cũng tăng lên.
 
@@ -672,7 +672,7 @@ D. Điều trị với kháng sinh và phải đảm bảo đường huyết dư
 
 *Từ khóa: ngoại khoa, bệnh mạn tính, rối loạn đông cầm máu, bệnh mạch vành, suy dinh dưỡng, thuyên tắc, huyết khối.*
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Bệnh mạn tính là bệnh tiến triển dần dần và kéo dài từ 3 tháng trở lên, thông thường bệnh mạn tính không thể phòng ngừa bằng tiêm ngừa hay trị khỏi bằng thuốc.
 
@@ -705,7 +705,7 @@ Linn và cộng sự đã nhận xét: “Sự hiện diện của bệnh lý t�
 
 Phần tiếp theo, chúng tôi sẽ phân nhóm bệnh mạn tính theo hệ cơ quan và các ảnh hưởng trong công tác phẫu thuật.
 
-## 2. BỆNH HỆ THẦN KINH
+## BỆNH HỆ THẦN KINH
 
 **Bảng 1. Các bệnh mạn tính của hệ thần kinh**
 
@@ -739,7 +739,7 @@ Bệnh động kinh nếu được kiểm soát thường sẽ không có tai bi
 
 Cơn động kinh xảy ra trong thời gian hậu phẫu sẽ có thể làm thiếu oxy não, chảy máu, bung vết khâu thành bụng do các cơn co giật mạnh.
 
-## 3. BỆNH HỆ TIM MẠCH
+## BỆNH HỆ TIM MẠCH
 
 **Bảng 2. Các bệnh mạn tính hệ tim mạch**
 
@@ -768,7 +768,7 @@ Cơn động kinh xảy ra trong thời gian hậu phẫu sẽ có thể làm th
   - Về phương diện ngoại khoa, tăng huyết áp có thể gây ra chảy máu trong và sau khi mổ; trong khi khởi mê và hồi tỉnh, đau trong thời kỳ hậu phẫu đều có thể góp phần làm cho huyết áp tăng vọt lên đột ngột, có thể gây ra tai biến mạch máu não, tai biến tim mạch.
   - Bệnh cao huyết áp cần được kiểm soát và ổn định trong suốt quá trình điều trị. Thực hiện phẫu thuật đối với bệnh nhân có huyết áp cao rất dễ gây chảy máu, đặc biệt khi phẫu thuật về mắt, sọ não.
 
-## 4. BỆNH GAN
+## BỆNH GAN
 
 Gan được xem như nhà máy sản xuất sinh hóa chính của cơ thể, nơi thực hiện hầu hết quy trình biến dưỡng của cơ thể; đồng thời, gan còn sản xuất prothrombin (yếu tố II), yếu tố V, VII và X, có vai trò quan trọng trong cơ chế đông máu. Đánh giá chức năng gan là công việc không thể thiếu khi phẫu thuật.
 
@@ -792,7 +792,7 @@ Trừ virus viêm gan A lây lan qua ăn uống, các virus viêm gan còn lại
 - Suy gan cấp, hôn mê gan.
 - Nhiễm trùng sau mổ.
 
-## 5. BỆNH HÔ HẤP
+## BỆNH HÔ HẤP
 
 Các bệnh hô hấp mãn tính bao gồm: bệnh phổi tắc nghẽn mãn tính (COPD), hen suyễn, bệnh phổi hạn chế, suy tim ứ huyết.
 
@@ -809,7 +809,7 @@ Hút thuốc lá là một thói quen có hại cho hoạt động trao đổi k
 - Suy hô hấp, thở máy kéo dài.
 - Biến chứng về phổi xảy ra trung bình khoảng 5-7%; tỉ lệ này tăng gấp đôi đối với các phẫu thuật về bụng, gấp 3 đối với người hút thuốc lá, và gấp 4 lần đối với người có sẵn bệnh phổi tắc nghẽn mãn tính.
 
-## 6. BỆNH THẬN
+## BỆNH THẬN
 
 Bệnh thận mãn được đặc trưng bởi sự giảm độ lọc cầu thận (GFR<60mL/phút/1,73m²) hoặc có bằng chứng tổn thương thận (tiểu đạm, tiểu máu, bất thường trên hình ảnh học, sinh thiết thận).
 
@@ -834,7 +834,7 @@ Bệnh thận mãn được đặc trưng bởi sự giảm độ lọc cầu th
 | Nhóm 5 (>6 yếu tố nguy cơ) | 8,9 |
 | Các yếu tố nguy cơ: tuổi > 56, nam, phẫu thuật cấp cứu, phẫu thuật ổ bụng, đái tháo đường, suy tim, báng bụng, THA, suy thận nhẹ hay trung bình trước mổ, creatinin/máu >1,2mg/dL | Các yếu tố nguy cơ: tuổi > 56, nam, phẫu thuật cấp cứu, phẫu thuật ổ bụng, đái tháo đường, suy tim, báng bụng, THA, suy thận nhẹ hay trung bình trước mổ, creatinin/máu >1,2mg/dL |
 
-## 7. BỆNH NỘI TIẾT
+## BỆNH NỘI TIẾT
 
 Các bệnh mãn tính thuộc hệ nội tiết bao gồm:
 - Đái tháo đường type 1 hoặc type 2.
@@ -857,7 +857,7 @@ Hoặc hiếm gặp hơn như chứng to đầu chi, pheochromocytoma.
 - Rối loạn nước điện giải.
 - Cơn bão giáp trạng xảy ra khi phẫu thuật trong tình huống chưa đưa chức năng tuyến giáp về bình thường sẽ có nguy cơ tử vong rất cao.
 
-## 8. SUY GIẢM MIỄN DỊCH
+## SUY GIẢM MIỄN DỊCH
 
 Những bệnh nhân có tình trạng suy giảm miễn dịch kéo dài thường là do: nhiễm HIV, lao, bệnh ung thư, giai đoạn hóa trị hay xạ trị bệnh ung thư, dùng thuốc ức chế miễn dịch vì các bệnh tự miễn, cấy ghép cơ quan.
 
@@ -878,7 +878,7 @@ Tương tự như siêu vi viêm gan, bệnh lây lan qua máu, tinh dịch, qua
 
 Ngoài việc có ảnh hưởng đến quá trình điều trị đối với bệnh nhân, còn có nguy cơ có thể lây nhiễm cho người chung quanh, cho nhân viên y tế tiếp xúc với người bệnh có nhiễm lao, viêm gan siêu vi, HIV.
 
-## 9. RỐI LOẠN ĐÔNG CẦM MÁU
+## RỐI LOẠN ĐÔNG CẦM MÁU
 
 Ngoại khoa là một thử thách không nhỏ trong việc kiểm soát đông cầm máu. Để đảm bảo an toàn phẫu thuật, cần đánh giá chức năng hoạt động của hệ thống đông cầm máu. Các bệnh lý gây rối loạn đông cầm máu thường gặp là:
 - Bệnh Hemophilia A, B, von Willebrand là các bệnh ưa chảy máu.
@@ -894,7 +894,7 @@ Ngoại khoa là một thử thách không nhỏ trong việc kiểm soát đôn
 - Chậm lành vết thương.
 - Huyết khối.
 
-## 10. DINH DƯỠNG
+## DINH DƯỠNG
 
 Tình trạng rối loạn về dinh dưỡng của người bệnh có thể gặp trong các tình huống sau:
 - Suy dinh dưỡng, mất cân bằng trong các thành phần dinh dưỡng.
@@ -909,7 +909,7 @@ Tình trạng rối loạn về dinh dưỡng của người bệnh có thể g�
 - Người suy dinh dưỡng chậm lành vết thương, dễ nhiễm trùng.
 - Người béo phì dễ thở máy kéo dài, các biến chứng trên hệ tim mạch, hô hấp.
 
-## 11. TUỔI TÁC
+## TUỔI TÁC
 
 Tuổi của người bệnh cũng là một yếu tố cần cân nhắc.
 Người lớn tuổi thường kèm theo sự suy kém của nhiều cơ quan bộ phận.
@@ -919,7 +919,7 @@ Người lớn tuổi thường kèm theo sự suy kém của nhiều cơ quan b
 
 Một bệnh lý xảy ra có thể khơi dậy các suy yếu của các cơ quan khác, góp phần làm nặng thêm tình trạng bệnh. Bệnh nhân lớn tuổi có thể chịu đựng được cuộc mổ tương đối bình thường, tuy nhiên họ không thể vượt qua các biến chứng một cách dễ dàng như cơ thể người trẻ.
 
-## 12. KẾT LUẬN
+## KẾT LUẬN
 
 Như vậy, cùng với sự tiến bộ của việc chăm sóc sức khỏe giúp nâng cao tuổi thọ, chất lượng cuộc sống cho người bệnh, ngành ngoại khoa sẽ càng lúc càng gặp nhiều tình huống phẫu thuật cho người bệnh có nhiều bệnh mạn tính kèm theo, đòi hỏi nhân viên y tế phải trang bị kiến thức, kỹ năng và thái độ trong việc phối hợp chăm sóc người bệnh nhằm đạt hiệu quả tối ưu.
 
@@ -972,13 +972,13 @@ D. Hôn mê tăng áp lực thẩm thấu
 
 *Từ khóa: sốc, chấn thương, sốc mất máu, FAST, toan chuyển hóa, rối loạn đông máu.*
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Chấn thương là một trong những nguyên nhân hàng đầu dẫn đến tử vong, làm tăng gánh nặng về kinh tế và xã hội. Theo Tổ chức Y Tế Thế giới, số trường hợp tử vong vì chấn thương tại Việt Nam khoảng 10,4/100000 người hàng năm và tập trung trong độ tuổi lao động.
 
 Sốc chấn thương là hậu quả của sự giảm cung cấp oxy cho các tế bào, dẫn đến tổn thương các hệ thống trong cơ thể. Bệnh nhân tử vong do suy đa tạng trong 24 giờ đầu nếu tình trạng sốc không được phát hiện, tử vong muộn hơn từ vài ngày đến vài tuần nếu điều trị chậm trễ. Do đó, chẩn đoán sớm sốc chấn thương là vấn đề quan trọng nhằm giảm tỉ lệ biến chứng và tử vong. Tuy nhiên, chỉ số huyết áp tâm thu thấp, nhỏ hơn 90 mmHg, không thể giúp chúng ta chẩn đoán sớm sốc chấn thương, vì ở giai đoạn đầu, cơ chế bù trừ của cơ thể sẽ duy trì mức huyết áp tương đối bình thường. Khi huyết áp đo được thấp nghĩa là cơ thể đã rơi vào tình trạng mất bù nghiêm trọng. Muốn chẩn đoán sớm sốc chấn thương, phải căn cứ thêm những dữ kiện quan trọng như cơ chế chấn thương, toàn trạng bệnh nhân, sinh hiệu, tri giác, tình trạng tưới máu ngoại biên và lượng nước tiểu. Những xét nghiệm về tình trạng thiếu oxy mô nên được thực hiện cùng lúc như nồng độ lactate máu và khí máu động mạch...
 
-## 2. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Nguyên nhân của sốc chấn thương được chia làm hai nhóm, dựa trên liên quan đến có chảy máu hay không.
 
@@ -992,7 +992,7 @@ Nguyên nhân của sốc chấn thương được chia làm hai nhóm, dựa tr
 | Tổn thương ngoài phúc mạc (gãy xương chậu, chấn thương thận..). | Chấn thương hoặc tổn thương cắt ngang dây thần kinh tủy sống. |
 | Gãy xương dài. | Những vấn đề y khoa xảy ra đồng thời (ví dụ: vấn đề tim mạch, chảy máu đường tiêu hóa, những thuốc co mạch). |
 
-## 3. SINH LÝ BỆNH
+## SINH LÝ BỆNH
 
 Theo hướng dẫn tiếp cận hệ thống đối với bệnh nhân chấn thương (Advanced Trauma Life Support - ATLS) của Hiệp hội Phẫu thuật Hoa kỳ (American College of Surgeons), dựa trên mức độ mất máu và dấu hiệu sinh tồn, sốc chấn thương được chia thành 5 giai đoạn chính, bao gồm:
 
@@ -1009,7 +1009,7 @@ Theo hướng dẫn tiếp cận hệ thống đối với bệnh nhân chấn t
   - Đường D: Giai đoạn không phục hồi bán cấp (bệnh nhân tử vong do suy đa tạng).
   - Đường E: Giai đoạn không phục hồi cấp tính (bệnh nhân tử vong do chảy máu và suy tuần hoàn).
 
-### 3.1. Sốc mất máu
+### Sốc mất máu
 
 Chảy máu là nguyên nhân thường gặp nhất trong sốc chấn thương, chiếm 80% trường hợp tử vong sớm trong 24 giờ đầu. Khi tình trạng chảy máu kéo dài và không được điều trị sẽ gây nên tình trạng rối loạn đông máu, toan chuyển hóa và hạ thân nhiệt, hay còn gọi là “tam giác chết”, dẫn đến giai đoạn sốc không phục hồi cấp tính.
 
@@ -1029,33 +1029,33 @@ lượng nhiều gây ra thiếu hụt các yếu tố đông máu và thúc đ�
 
   + Hạ thân nhiệt và toan chuyển hóa làm giảm chức năng tiểu cầu và các yếu tố đông máu.
 
-### 3.2. Sốc thần kinh
+### Sốc thần kinh
 
 Sốc thần kinh là hậu quả của tổn thương bán cầu não và cột sống từ đốt sống ngực T6 trở lên, dẫn đến mất cơ chế giao cảm co mạch hệ thống, gây ra hạ huyết áp, chậm nhịp tim, giảm kháng trở mạch máu hệ thống, giảm áp lực tĩnh mạch trung tâm và động mạch phổi. Tuy nhiên, cung lượng tim có thể thấp, bình thường hoặc tăng. Tình trạng rối loạn huyết động này có thể phức tạp hơn khi bệnh nhân có nhiều cơ chế chấn thương kèm theo, đặc biệt là sốc mất máu.
 
-### 3.3. Sốc tim
+### Sốc tim
 
 Nguyên nhân thường gặp nhất của sốc tim là thiếu máu cơ tim cấp, xuất hiện khi 35-40% khối cơ tâm thất trái bị thiếu máu, đặc biệt ở người lớn tuổi. Ngoài ra, chèn ép tim cấp cũng dẫn đến tình trạng sốc tim. Sốc tim gây giảm cung lượng tim, biểu hiện bằng hạ huyết áp nặng, dẫn đến giảm tưới máu mạch vành và làm tăng vùng thiếu máu cơ tim. Do đó, bệnh nhân suy tim cấp sau chấn thương là những trường hợp cấp cứu nặng và đối mặt với nguy cơ tử vong cao.
 
-### 3.4. Sốc nhiễm khuẩn
+### Sốc nhiễm khuẩn
 
 Sốc nhiễm khuẩn đơn thuần không thường gặp ngay lập tức sau chấn thương, ngoại trừ trường hợp kèm theo vết thương hở lớn và nhiễm khuẩn. Nhiễm khuẩn huyết thúc đẩy quá trình giải phóng các chất giãn mạch như histamin và bradykinin, dẫn đến ứ máu ngoại biên và thoát huyết tương vào khoang thứ ba, làm giảm lượng máu về tim và gây ra hạ huyết áp. Cơ thể sẽ điều chỉnh bằng kích thích thần kinh giao cảm. Tuy nhiên, cơ chế bù trừ này sẽ không còn hiệu quả khi xuất hiện tình trạng thiếu máu cơ tim do hạ huyết áp kéo dài.
 
-## 4. LÂM SÀNG
+## LÂM SÀNG
 
 Khi tiến hành thăm khám, bệnh nhân cần ở tư thế nằm ngửa, không nên ngồi hay đứng, và phải được bất động. Theo Hiệp hội Phẫu thuật Hoa Kỳ, cần đánh giá ban đầu và kiểm soát các chức năng sống theo trình tự ABCDE như sau:
 
-### 4.1. Đường thở (Airway)
+### Đường thở (Airway)
 
 **Làm thông thoáng đường thở:** Lấy bỏ dị vật và hút đờm dãi vùng hầu họng, kéo hàm nâng cằm, không được ngửa đầu vì làm nặng thêm tổn thương cột sống cổ (nếu có).
 
 **Bất động cột sống cổ thẳng trục** bằng đai nẹp hoặc đặt túi cát hai bên cổ. Khoảng 1-3% trường hợp có tổn thương cột sống cổ, đặc biệt trong trường hợp chấn thương đầu cổ, mất ý thức, có triệu chứng thần kinh trung ương (liệt vận động, rối loạn tiêu tiểu,...), có chấn thương từ vùng vai trở lên hay ngạt nước.
 
-### 4.2. Thông khí (Breathing)
+### Thông khí (Breathing)
 
 Sau khi làm thông thoáng đường thở, nhanh chóng đánh giá tình trạng thông khí của bệnh nhân: quan sát di động lồng ngực theo nhịp thở, đếm tần số thở, nghe phổi, đo độ bão hòa oxy (tốt nhất là $\text{SpO}_2 > 95\%$) nếu có điều kiện, phát hiện sớm và xử trí ngay các tổn thương gây chèn ép trong khoang ngực.
 
-### 4.3. Huyết động và tuần hoàn (Circulation)
+### Huyết động và tuần hoàn (Circulation)
 
 Mất máu là nguyên nhân thường gặp trong sốc chấn thương, do đó, theo dõi sinh hiệu và tri giác phải được thực hiện liên tục.
 
@@ -1073,7 +1073,7 @@ Mất máu là nguyên nhân thường gặp trong sốc chấn thương, do đ�
 
 Đánh giá thời gian tái tưới máu mao mạch và da niêm (hồng ấm, lạnh ẩm hay tái nhạt).
 
-### 4.4. Thần kinh (Disability)
+### Thần kinh (Disability)
 
 Đánh giá nhanh tình trạng thần kinh bằng thang điểm AVPU, ngay sau kiểm soát được đường thở, thông khí và tuần hoàn.
 - Alert: Tinh.
@@ -1120,7 +1120,7 @@ Khám đồng tử: đánh giá kích thước và phản xạ của đồng t�
 
 Tăng áp lực nội sọ: thăm khám tìm các dấu hiệu như nôn vọt, giãn đồng tử một hoặc hai bên, tam chứng Cushing (tăng huyết áp, chậm nhịp tim và suy hô hấp).
 
-### 4.5. Thăm khám toàn thân (Exposure)
+### Thăm khám toàn thân (Exposure)
 
 Khi các chức năng sống đang hoặc đã được kiểm soát, nhanh chóng khai thác bệnh sử theo trình tự AMPLE từ bệnh nhân hoặc người thân và người chứng kiến, nếu bệnh nhân có rối loạn ý thức.
 - **Allergies:** tiền căn dị ứng thuốc, thực phẩm, ....
@@ -1133,7 +1133,7 @@ Cởi bỏ quần áo nhằm thăm khám dễ dàng nhưng vẫn phải giữ c�
 
 Thăm khám toàn thân một cách hệ thống tránh bỏ sót tổn thương vùng phía sau. Khi nghiêng người bệnh phải có ba người, một giữ phần thân, một giữ hai chân và một người giữ đầu, tất cả đều thực hiện đồng bộ để nghiêng người bệnh theo hiệu lệnh người thăm khám.
 
-### 4.6. Khám từng vùng
+### Khám từng vùng
 
 - **Đầu, mặt, cổ:** dấu hiệu nứt xương sọ, chảy máu hoặc dịch từ tai, mũi.
 - **Ngực:** dấu hiệu gãy xương sườn, mảng sườn di động, lồng ngực nhô cao và khoang sườn giãn rộng trong tràn khí màng phổi.
@@ -1144,9 +1144,9 @@ Thăm khám toàn thân một cách hệ thống tránh bỏ sót tổn thương
 > - Cần theo dõi tri giác và sinh hiệu cho đến khi bệnh nhân ổn định. Nên theo dõi sinh hiệu bằng monitor, điện tim và đo nồng độ oxy trong máu. Mỗi 15-30 phút đo lượng nước tiểu, cần duy trì ≥ 1ml/kg/giờ.
 > - Khi thăm khám các vết thương, phải xác định có tạng thoát vị hay đang chảy máu không, cần nhanh chóng rửa vết thương, băng lại nhằm cầm máu và hạn chế tình trạng nhiễm khuẩn. Nếu có tạng thoát vị, ví dụ như ruột, dùng băng gạc ẩm hoặc đồ vật (như tô, chén) che chắn tạm thời.
 
-# 5. CẬN LÂM SÀNG
+# CẬN LÂM SÀNG
 
-## 5.1. Xét nghiệm máu
+## Xét nghiệm máu
 
 - **Xác định nhóm máu.**
 - **Công thức máu:**
@@ -1159,9 +1159,9 @@ Thăm khám toàn thân một cách hệ thống tránh bỏ sót tổn thương
 - **Khí máu động mạch:** toan chuyển hóa.
 - **Các xét nghiệm khác:** đường huyết, đo nồng độ rượu trong máu, men tim (Troponin T, CK-MB).
 
-## 5.2. Chẩn đoán hình ảnh
+## Chẩn đoán hình ảnh
 
-### 5.2.1. Siêu âm có trọng điểm trong chấn thương (Focused Assessment with Sonography in Trauma - FAST)
+### Siêu âm có trọng điểm trong chấn thương (Focused Assessment with Sonography in Trauma - FAST)
 
 FAST là phương pháp chẩn đoán hình ảnh không xâm lấn, giúp đánh giá nhanh dịch tự do màng ngoài tim và khoang bụng ở bệnh nhân chấn thương một cách dễ dàng và không có chống chỉ định. Độ nhạy và độ đặc hiệu lần lượt là 80-82% và 95-100%, với tỉ lệ dương tính giả là 5,3%.
 
@@ -1172,23 +1172,23 @@ Có bốn vùng (four Ps) cần phải được khảo sát bằng FAST, bao g�
 - **Pelvic:** vùng chậu. *Vị trí:* cách xương mu 4 cm. *Khảo sát:* bàng quang, túi cùng Douglas (là vị trí thường gặp thứ hai của dịch tự do trong xoang bụng).
 
 [Hình: Gan, Dịch, Thận phải (B); Túi cùng Douglas, Tử cung, Dịch (C)]
-**Hình 2.** Siêu âm có trọng điểm (FAST): Bốn vùng phải được khảo sát (A), Dịch tự do trong xoang bụng tại rãnh Morison (B) và túi cùng Douglas (C) *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{[8]})*
+**Hình 2.** Siêu âm có trọng điểm (FAST): Bốn vùng phải được khảo sát (A), Dịch tự do trong xoang bụng tại rãnh Morison (B) và túi cùng Douglas (C) *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{})*
 
-### 5.2.2. X-quang
+### X-quang
 
 Chụp X-quang giúp đánh giá nhanh tổn thương vùng cột sống cổ, lồng ngực, vùng bụng-chậu và các chấn thương xương khớp các chi. Độ nhạy của X-quang bị ảnh hưởng nếu tư thế chụp của bệnh nhân không đúng (do bị đè ép hoặc đau khi thay đổi tư thế để chụp...), bệnh nhân không hợp tác (tri giác kích thích, hôn mê,...), các thiết bị y tế (các điện cực do điện tim trước ngực,...) hoặc quần áo của bệnh nhân. Đối với chấn thương sọ não, X-quang chỉ đánh giá được nứt xương sọ, không đánh giá được tổn thương nhu mô não. Chụp X-quang nên được thực hiện tại giường, hạn chế di chuyển bệnh nhân, trừ những trường hợp có thể đi lại được.
 
 [Hình: A, B, C]
-**Hình 3.** Gãy xương sườn bên trái (A); Gãy xương đùi bên phải (B); Gãy xương chậu (C) *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{[8]})*
+**Hình 3.** Gãy xương sườn bên trái (A); Gãy xương đùi bên phải (B); Gãy xương chậu (C) *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{})*
 
-### 5.2.3. Chụp cắt lớp vi tính (CT)
+### Chụp cắt lớp vi tính (CT)
 
 Chụp CT là phương pháp chẩn đoán hình ảnh có độ nhạy và đặc hiệu cao trong đánh giá tổn thương, đặc biệt những trường hợp tổn thương nhiều tạng. Ngoài ra, CT còn giúp theo dõi trong bảo tồn vỡ tạng đặc. Do đó, khi các chức năng sống đang hoặc đã được kiểm soát, nên chụp CT để đánh giá diễn tiến điều trị. Tuy nhiên, đây là phương tiện chẩn đoán đắt tiền, không thực hiện được khi huyết động không ổn định, và có thể bỏ sót tổn thương tạng rỗng.
 
 Thuốc cản quang có thể được sử dụng hoặc không, phụ thuộc vị trí tổn thương và tình trạng bệnh nhân tại thời điểm cần khảo sát. Ví dụ, CT khảo sát chấn thương sọ não có thể không cần dùng chất cản quang. Tuy nhiên, nếu cần khảo sát tổn thương mạch máu hoặc chảy máu phải tiêm chất cản quang.
 
 [Hình: A, B, C]
-**Hình 4:** Phim chụp CT (A) Xuất huyết não (không thuốc cản quang), (B) vỡ gan và (C) vỡ lách có dấu thoát mạch (mũi tên) (có thuốc cản quang). *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{[8]})*
+**Hình 4:** Phim chụp CT (A) Xuất huyết não (không thuốc cản quang), (B) vỡ gan và (C) vỡ lách có dấu thoát mạch (mũi tên) (có thuốc cản quang). *(nguồn hình: Asensio JA. Current Therapy of Trauma and Surgical Critical Care, 2016^{})*
 
 Một số chống chỉ định của tiêm thuốc cản quang bao gồm:
 - Dị ứng chất cản quang và iốt.
@@ -1196,17 +1196,17 @@ Một số chống chỉ định của tiêm thuốc cản quang bao gồm:
 - Suy thận: chuẩn bị kế hoạch chạy thận nhân tạo sau chụp CT.
 - Suy gan, hen suyễn, đái tháo đường phụ thuộc insulin, tăng huyết áp, cường giáp.
 
-### 5.2.4. Chụp cộng hưởng từ
+### Chụp cộng hưởng từ
 
 Chụp cộng hưởng từ (MRI) ít được sử dụng trong chẩn đoán ban đầu các trường hợp chấn thương vì thời gian chụp MRI kéo dài hơn CT, bệnh nhân không được có kim loại trong người, cần sự hợp tác của bệnh nhân khi chụp và phải có bác sĩ chuyên về hình ảnh MRI. Tuy nhiên, MRI đánh giá tổn thương mô mềm tốt hơn CT nên thường dùng để đánh giá trong quá trình điều trị những tổn thương mô mềm, ví dụ dập não sau chấn thương sọ não.
 
-## 6. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 
-### 6.1. Chẩn đoán xác định
+### Chẩn đoán xác định
 
 Bệnh nhân sau chấn thương qua thăm khám có tình trạng rối loạn tri giác, hạ huyết áp và mạch nhanh hoặc chậm được chẩn đoán ban đầu là sốc chấn thương. Cần loại trừ hạ đường huyết, đang sử dụng rượu bia, thuốc gây nghiện và thuốc hướng thần.
 
-### 6.2. Chẩn đoán nguyên nhân
+### Chẩn đoán nguyên nhân
 
 Dựa vào thăm khám toàn thân, cơ chế chấn thương, xét nghiệm máu và chẩn đoán hình ảnh giúp chúng ta phán đoán được nguyên nhân của sốc chấn thương để nhanh chóng xử trí:
 
@@ -1215,7 +1215,7 @@ Dựa vào thăm khám toàn thân, cơ chế chấn thương, xét nghiệm má
 - **Tim mạch:** thăm khám ghi nhận mạch nhanh hoặc chậm, hạ huyết áp. Điện tâm đồ có rối loạn nhịp tim. Siêu âm phát hiện tràn dịch màng ngoài tim hay X-quang phát hiện tràn khí hoặc tràn dịch màng phổi lượng nhiều gợi ý chèn ép tim cấp.
 - **Nhiễm khuẩn:** thường xảy ra nhiều ngày sau chấn thương, thăm khám ghi nhận mạch nhanh, hạ huyết áp, vẻ mặt nhiễm khuẩn, sốt từng đợt hoặc liên tục. Vị trí ổ nhiễm được phát hiện qua thăm khám có vết thương hở nhiễm khuẩn hoặc viêm mô tế bào tại vị trí đụng dập. Siêu âm hay CT phát hiện ổ áp xe, chụp X-quang phát hiện viêm phổi ở bệnh nhân hít sặc hoặc nằm viện kéo dài.
 
-### 6.3. Những điều quan trọng trong chẩn đoán và kiểm soát ban đầu sốc chấn thương
+### Những điều quan trọng trong chẩn đoán và kiểm soát ban đầu sốc chấn thương
 
 Chẩn đoán và kiểm soát ban đầu một bệnh nhân chấn thương nghiêm trọng tại hiện trường khi có giới hạn nguồn lực hỗ trợ luôn là một thử thách rất lớn đối với nhân viên y tế. Do đó, họ phải vận dụng hiệu quả nhất những nguồn lực sẵn có (bảng 5) nhằm nhanh chóng thiết lập quy trình chẩn đoán sớm và kiểm soát được tình trạng sốc chấn thương (sơ đồ 1).
 
@@ -1238,9 +1238,9 @@ Chẩn đoán và kiểm soát ban đầu một bệnh nhân chấn thương ngh
 
 *(nguồn: Gibbs MA. High-Risk Scenarios In Blunt Trauma: An EvidenceBased Approach - EM Critical Care (2011)⁽⁶⁾)*
 
-## 7. NGUYÊN TẮC ĐIỀU TRỊ
+## NGUYÊN TẮC ĐIỀU TRỊ
 
-### 7.1. Điều trị nội khoa
+### Điều trị nội khoa
 
 - **Hỗ trợ hô hấp:**
   - **+** **Thở oxy 100% qua mặt nạ.**
@@ -1256,7 +1256,7 @@ Chẩn đoán và kiểm soát ban đầu một bệnh nhân chấn thương ngh
 
 - **Thông tiểu:** theo dõi lượng nước tiểu, đánh giá đáp ứng điều trị. Tuy nhiên, không được đặt thông tiểu ở những trường hợp chảy máu ở lỗ tiểu, tụ máu vùng dương vật - tầng sinh môn hoặc gãy xương chậu cho đến khi xác định không có đứt niệu đạo.
 
-### 7.2. Điều trị ngoại khoa
+### Điều trị ngoại khoa
 
 **Chỉ định can thiệp phẫu thuật - thủ thuật đối với các trường hợp sốc chấn thương khi:**
 - **Sốc mất máu không đáp ứng với điều trị nội khoa: phẫu thuật cầm máu.**
@@ -1265,7 +1265,7 @@ Chẩn đoán và kiểm soát ban đầu một bệnh nhân chấn thương ngh
 - **Tràn khí/dịch màng phổi gây chèn ép tim cấp: dẫn lưu màng phổi.**
 - **Sốc nhiễm khuẩn do ổ áp xe: dẫn lưu ổ áp xe.**
 
-### 7.3. Vận chuyển bệnh nhân
+### Vận chuyển bệnh nhân
 
 Trong giai đoạn đầu điều trị, nếu nhận thấy việc điều trị không thể thực hiện tốt tại cơ sở hiện tại, cần vừa tiến hành hồi sức vừa chuyển bệnh nhân tới cơ sở cấp cứu ngoại phù hợp gần nhất. Không mất thời gian vào chẩn đoán và không kéo dài phẫu thuật.
 
@@ -1332,14 +1332,14 @@ Trần Đức Huy
 3. *Biết được một số vật dụng cơ bản trong phòng mổ.*
 4. *Thực hiện đúng các quy định cơ bản trong phòng mổ.*
 
-## 1. NGUYÊN TẮC THIẾT KẾ KHOA PHẪU THUẬT
+## NGUYÊN TẮC THIẾT KẾ KHOA PHẪU THUẬT
 
 Khoa phẫu thuật được thiết kế nhằm đảm bảo môi trường an toàn và hiệu quả cho cả bệnh nhân lẫn nhân viên y tế. Có rất nhiều kiểu kết cấu khác nhau, nhưng hầu hết phải đáp ứng được các mục tiêu sau đây:
 - Kiểm soát nhiễm khuẩn.
 - An toàn.
 - Sử dụng hiệu quả (không gian, thời gian, kho vật liệu, nhân sự).
 
-### 1.1. Kiểm soát nhiễm khuẩn
+### Kiểm soát nhiễm khuẩn
 
 Kiểm soát nhiễm khuẩn là một tiến trình đòi hỏi sự phối hợp của nhiều lĩnh vực khác nhau. Có 2 nguyên tắc về kiểm soát nhiễm khuẩn:
 - Sự tách biệt giữa môi trường mổ và các nguồn lây nhiễm.
@@ -1349,19 +1349,19 @@ Như vậy, khoa phẫu thuật (phòng mổ) cần nằm ở một vị trí ri
 
 Ngoài ra, các vật dụng nhiễm bẩn (kể cả vật dụng cá nhân) khi mang vào khoa phẫu thuật phải được cất giữ tại khu vực định sẵn riêng biệt.
 
-### 1.2. Môi trường an toàn
+### Môi trường an toàn
 
 Môi trường khoa phẫu thuật khá phức tạp và luôn ẩn chứa nhiều nguồn gây nguy hiểm tiềm tàng. Có thể kể được rất nhiều nguồn nguy hiểm như: hệ thống oxy, các máy cắt đốt sử dụng năng lượng như đốt điện, laser, các hóa chất tẩy rửa, các hệ thống hấp tiệt trùng nhiệt độ cao, các bình khí nén áp lực cao...
 
 Vì vậy, các thiết kế môi trường phòng mổ phải tuân theo các tiêu chuẩn quốc gia về từng hạng mục. Điều này giúp bảo vệ bệnh nhân và nhân viên khỏi các tai nạn nguy hiểm như cháy nổ, điện giật...
 
-### 1.3. Sử dụng hiệu quả
+### Sử dụng hiệu quả
 
 Ý nghĩa của việc này là giúp tiết kiệm thời gian, nguồn vật liệu, và loại bỏ các quy trình không cần thiết. Công việc trong phòng mổ luôn áp lực và căng thẳng, vì vậy một thiết kế thông minh giúp giảm bớt sự di chuyển, tiết kiệm không gian, thời gian, giúp tăng chất lượng và số lượng (số ca mổ) công việc.
 
-## 2. CÁC HỆ THỐNG KIỂM SOÁT TRONG PHÒNG MỔ
+## CÁC HỆ THỐNG KIỂM SOÁT TRONG PHÒNG MỔ
 
-### 2.1. Thông khí
+### Thông khí
 
 Trong khoa phẫu thuật, dòng khí lưu thông luôn di chuyển từ nơi sạch sang nơi nhiễm để giảm thiểu nhiễm trùng. Để đảm bảo việc này, cần duy trì:
 - Áp suất khí trong phòng mổ được duy trì cao hơn 10% so với những khu vực ít giới hạn ở xung quanh.
@@ -1371,23 +1371,23 @@ Trong khoa phẫu thuật, dòng khí lưu thông luôn di chuyển từ nơi s�
 [Hình: Hình 1. Mô hình thông khí trong phòng mổ (HEPA: High-efciency particulate air) (Nguồn: Surgical Technology: Principles and Practice, Joanna Katcher Fuller)]
 - HEPA filters
 
-### 2.2. Nhiệt độ và độ ẩm
+### Nhiệt độ và độ ẩm
 
 Độ ẩm cần được giữ ổn định trong phòng mổ, lí tưởng là 30-60%. Khi độ ẩm cao làm tăng khả năng sinh trưởng của vi khuẩn và nấm mốc. Độ ẩm thấp gây ra hiện tượng tĩnh điện, có thể tạo ra cháy nổ khi có thêm sự hiện diện của các chất dễ cháy và Oxy.
 
 Nhiệt độ cũng là yếu tố quan trọng trong khoa phẫu thuật. Mặc dù nhiệt độ càng thấp càng giảm nguy cơ sinh trưởng của vi sinh vật, nhưng có thể làm ảnh hưởng đến an toàn bệnh nhân. Vì vậy nhiệt độ lí tưởng trong phòng mổ nên duy trì từ 20-23 độ C. Một số bệnh nhân như bệnh bỏng, trẻ em, người già cần kết hợp thêm máy sưởi để tránh nhiễm lạnh (hạ thân nhiệt).
 
-### 2.3. Hệ thống ánh sáng
+### Hệ thống ánh sáng
 
 Có khá nhiều hệ thống chiếu sáng trong phòng mổ: đèn nền, đèn phẫu thuật, các màn hình, ống nội soi (sợi cáp quang). Đèn phẫu thuật hiện nay chủ yếu dùng công nghệ đèn LED (light-emitting diode) hoặc halogen. Ưu điểm của đèn LED là ít sinh nhiệt và tiết kiệm năng lượng. Ngược lại đèn halogen đỡ gây cảm giác mỏi mắt.
 
-### 2.4. Hệ thống khí nén và hút
+### Hệ thống khí nén và hút
 
 Có rất nhiều hệ thống khí nén trong phòng mổ vừa phục vụ gây mê, vừa dùng trong phẫu thuật (nội soi), vừa dùng chống cháy nổ như oxy, khí nén tự nhiên, nitric oxit, nitơ. Các hệ thống khí này được tạo từ các trung tâm bên ngoài khoa phẫu thuật (hoặc bên ngoài khuôn viên bệnh viện) và được dẫn vào phòng mổ trực tiếp bằng các hệ thống ống dẫn.
 
 Phòng mổ cũng cần trang bị hệ thống hút (áp lực âm). Có hai dạng sử dụng là máy hút rời hoặc hệ thống hút trung tâm. Hệ thống hút trung tâm được thiết kế tương tự hệ thống cấp khí nén, và khuyến cáo sử dụng vì tiết kiệm không gian cũng như an toàn hơn.
 
-## 3. CÁC KHU VỰC TRONG KHOA PHẪU THUẬT
+## CÁC KHU VỰC TRONG KHOA PHẪU THUẬT
 
 Không có tiêu chuẩn nhất định cho các khu vực trong phòng mổ về kích thước cũng như cách bố trí, ngoại trừ một nguyên tắc chung cho mọi trường hợp là bố trí tách biệt giữa các vùng sạch với vùng nhiễm để giảm thiểu nhiễm trùng. Khi vào khoa phẫu thuật, học viên cần hiểu rõ đây là khu vực gì, sử dụng mục đích gì, mức độ sạch – nhiễm ra sao, tư trang – thiết bị nào được phép sử dụng. Dưới đây xin giới thiệu một số khu vực để học viên cần nắm khi đi thực tập khoa phẫu thuật.
 
@@ -1395,11 +1395,11 @@ Theo cấp độ sạch nhiễm, có thể chia khoa phẫu thuật thành 3 m�
 
 Phòng mổ chính là khu vực giới hạn hoàn toàn và là đơn vị chính yếu của khoa sẽ được trình bày riêng.
 
-### 3.1. Văn phòng
+### Văn phòng
 
 Có thể là phòng, hoặc một quầy riêng. Mục đích để liên lạc giữa khoa phẫu thuật với bên ngoài. Đây là phòng bạn thường phải liên lạc trước tiên mỗi khi đến khoa phẫu thuật. Văn phòng thường được bố trí ngay trước khoa phẫu thuật.
 
-### 3.2. Phòng thay đồ
+### Phòng thay đồ
 
 Đây là khu vực đầu tiên của khoa phẫu thuật. Mục đích để nhân viên thay đổi trang phục cá nhân sang trang phục sạch riêng cho khoa phẫu thuật. Trong phòng thường có thêm tủ giữ đồ, phòng tắm, nhà vệ sinh, vì vậy đây là khu vực không giới hạn. Đồng phục phòng mổ đầy đủ gồm quần áo, dép, nón, khẩu trang và được cất ở khu vực sạch riêng.
 
@@ -1407,7 +1407,7 @@ Có thể là phòng, hoặc một quầy riêng. Mục đích để liên lạc
 
 [Hình: Hình 2. Phòng thay đồ]
 
-### 3.3. Phòng tiền phẫu
+### Phòng tiền phẫu
 
 Đây là khu vực tiếp nhận bệnh nhân chuẩn bị phẫu thuật từ các khoa khác. Bệnh nhân thường được di chuyển bằng băng ca hoặc xe lăn.
 
@@ -1415,7 +1415,7 @@ Bên cạnh mục đích cho bệnh nhân nằm chờ trước phẫu thuật, p
 
 Một số trường hợp mổ khẩn đòi hỏi thời gian vàng, bệnh nhân có thể được chuyển trực tiếp vào phòng mổ mà không cần qua khu vực tiền phẫu.
 
-### 3.4. Khu vực rửa tay
+### Khu vực rửa tay
 
 Khu vực rửa tay được đặt bên ngoài và cạnh phòng mổ để nhân viên y tế có thể dễ dàng đi vào sau khi đã rửa tay ngoại khoa. Khu vực đi kèm hệ thống cung cấp nước đã qua khử khuẩn, bàn chải vô trùng, xà bông rửa tay phẫu thuật, và một số vật dụng có thể đi kèm như tạp dề, khẩu trang, mặt nạ, mắt kính.
 
@@ -1423,62 +1423,62 @@ Xung quanh khu vực rửa tay cần được lau chùi thường xuyên để t
 
 [Hình: Hình 3. Khu vực rửa tay]
 
-## 3.5. Khu vực vệ sinh dụng cụ và thanh trùng
+## Khu vực vệ sinh dụng cụ và thanh trùng
 
 Đây là khu vực riêng dùng để rửa và vệ sinh dụng cụ sau phẫu thuật. Khu vực này không đòi hỏi giới hạn. Dụng cụ sau khi vệ sinh sẽ được kiểm tra về số lượng (loại gì, bao nhiêu cái), chất lượng (còn sử dụng được/hỏng) trước khi bao bọc trong các túi, hộp chuyên dụng để chuyển qua khu vực thanh trùng.
 
 Khu vực thanh trùng có thể nằm trong khoa phẫu thuật hoặc tại đơn vị riêng. Tại đây dụng cụ sẽ được xử lí tiệt khuẩn để chuẩn bị cho ca mổ kế tiếp.
 
-## 3.6. Kho dụng cụ
+## Kho dụng cụ
 
 Dùng để dự trữ các đồ dùng trong phẫu thuật đã được vô trùng như dụng cụ, áo mổ, khăn trải bàn mổ...Có rất nhiều dụng cụ dùng trong phẫu thuật, vì vậy kho luôn được sắp xếp rất khoa học. Ngoài ra nhân viên cần am hiểu về tất cả các loại dụng cụ có trong kho để cất giữ và bảo quản hợp lí tránh hỏng hóc.
 
-## 3.7. Phòng hồi tỉnh
+## Phòng hồi tỉnh
 
 Bệnh nhân vừa tỉnh sau khi được gây mê vẫn còn đối diện với nhiều nguy cơ bệnh học khác nhau như tắc nghẽn đường thở, chảy máu sau mổ, trụy tim, hạ thân nhiệt...Vì vậy bệnh nhân cần được săn sóc đặc biệt tại phòng hồi tỉnh (Post anesthesia care unit-PACU).
 
 Bác sĩ và điều dưỡng tại đây sẽ đánh giá, theo dõi, ghi nhận diễn tiến về quá trình hồi phục của bệnh nhân từ sau mổ cho đến khi được chuyển lên khoa lâm sàng hoặc xuất viện (phẫu thuật trong ngày).
 
-## 3.8. Khu vực chờ cho thân nhân
+## Khu vực chờ cho thân nhân
 
 Đây là nơi để dành cho thân nhân ngồi chờ trong khi bệnh nhân vào khoa phẫu thuật. Khu vực này thực ra tách biệt với khoa phẫu thuật. Tùy từng điều kiện bệnh viện mà có cách bố trí khác nhau nhưng thường kế bên phòng mổ để ê-kip mổ có thể liên lạc kịp thời trong tình huống khẩn cấp. Đây tất nhiên là khu vực không giới hạn.
 
-## 3.9. Phòng mổ chính
+## Phòng mổ chính
 
 [Hình: Hình 4. Phòng mổ tiêu chuẩn. (1) Đèn trần; (2) Đèn mổ; (3) Tủ thuốc gây mê; (4) Hệ thống khí nén – hút trung tâm; (5) Máy thở; (6) Máy đốt; (7) Bàn mổ.]
 
-### 3.9.1. Vật dụng – dụng cụ cơ bản
+### Vật dụng – dụng cụ cơ bản
 
-#### 3.9.1.1. Bàn mổ
+#### Bàn mổ
 
 Đây là loại bàn được thiết kế có thể thay đổi chiều cao, độ nghiêng bao gồm nghiêng trái/phải, đầu cao/thấp, chân cao/thấp. Bên cạnh đó còn có thêm một số phụ kiện như kê tay, kê chân, kê vai, kê hông...giúp hỗ trợ cho nhiều tư thế mổ khác nhau (được đề cập mục 4.3). Phần đầu và phần chân lại có thể tháo rời trong những trường hợp cần thiết.
 
-#### 3.9.1.2. Đèn mổ
+#### Đèn mổ
 
 Đèn mổ sử dụng nguồn sáng lạnh, tia hội tụ. Đồng thời đèn được thiết kế gắn với trục xoay ngay trên bàn mổ để có thể xoay tất cả các hướng. Thường có 2 đèn trên 2 trục xoay khác nhau. Mỗi đèn có tay chụp vô khuẩn đi kèm để ê-kíp phẫu thuật có thể tự điều chỉnh theo ý muốn.
 
-#### 3.9.1.3. Bàn Mayo
+#### Bàn Mayo
 
 Loại bàn đứng thiết kế khá đặc biệt. dùng để đặt các dụng cụ thường xuyên sử dụng trong ca phẫu thuật. Bàn có thể di chuyển và cũng được phủ bởi khăn vô khuẩn. Bàn thường được đặt về phía chân bệnh nhân để dụng cụ viên có thể dễ dàng chuyển dụng cụ cho bác sĩ phẫu thuật.
 
 [Hình: Hình 5. Bàn Mayo (trái) và bàn dụng cụ (phải)]
 
-#### 3.9.1.4. Bàn dụng cụ (back table)
+#### Bàn dụng cụ (back table)
 
 Dạng bàn kim loại có bánh xe đẩy. Bàn được phủ bởi khăn vô khuẩn trong mỗi ca mổ, trên đó đặt các dụng cụ thêm vào hoặc ít sử dụng trong ca phẫu thuật.
 
-#### 3.9.1.5. Một số hệ thống máy khác
+#### Một số hệ thống máy khác
 
 Các hệ thống máy thường gặp trong phòng mổ:
 - Hệ thống máy phẫu thuật nội soi: gồm màn hình, đầu thu tín hiệu, máy bơm khí CO₂, nguồn sáng,...
 - Hệ thống kính vi phẫu: dùng trong các phẫu thuật mạch máu, thần kinh.
 - Hệ thống máy đốt: như máy đốt đơn cực/lưỡng cực, máy phát năng lượng sóng siêu âm...
 
-#### 3.9.1.6. Hệ thống máy và dụng cụ gây mê
+#### Hệ thống máy và dụng cụ gây mê
 
 Các máy móc, dụng cụ trong gây mê như máy thở, màn hình theo dõi sinh hiệu, các máy đo chỉ số sinh hiệu, tủ thuốc và dụng cụ...được để chung tại khu vực gây mê trong phòng mổ, thường là về phía đầu của bàn mổ. Trong ca mổ, khu vực gây mê được cách ly “tạm thời” với phẫu trường mổ bằng các khăn vô khuẩn treo trên giá đỡ.
 
-### 3.9.2. Nhân sự trong phòng mổ
+### Nhân sự trong phòng mổ
 
 Toàn bộ ê-kip phẫu thuật gồm
 - Bác sĩ phẫu thuật chính và phụ (2-5 bác sĩ tùy mức độ khó của phẫu thuật): đứng xung quanh trường mổ chính.
@@ -1486,15 +1486,15 @@ Toàn bộ ê-kip phẫu thuật gồm
 - Dụng cụ viên vòng ngoài (để hỗ trợ lấy thêm dụng cụ, liên hệ thông tin, tinh chỉnh các thiết bị...).
 - Bác sĩ gây mê hồi sức và kỹ thuật viên hỗ trợ: đứng về phía đầu của bệnh nhân hỗ trợ gây mê, theo dõi và điều chỉnh các biến động bất thường của bệnh nhân trong ca phẫu thuật.
 
-### 3.9.3. Các tư thế kê bệnh mổ thường gặp
+### Các tư thế kê bệnh mổ thường gặp
 
-#### 3.9.3.1. Tư thế nằm ngửa
+#### Tư thế nằm ngửa
 
 Có thể nằm ngửa bình thường, đầu thấp (Trendelenburg), đầu cao (Reverse-Trendelenburg). Ngoài ra có thể nghiêng bàn sang trái, phải kết hợp tùy từng trường hợp. Tư thế nằm ngửa phổ biến trong hầu hết phẫu thuật vùng bụng.
 
 [Hình: Hình 6. Tư thế mổ nằm ngửa đầu thấp (hình trên)/cao (hình dưới).]
 
-#### 3.9.3.2. Tư thế nằm nghiêng
+#### Tư thế nằm nghiêng
 
 Nghiêng phải hoặc trái giúp bộc lộ các vùng phẫu thuật từ hông hoặc sau lưng. Tư thế này phổ biến trong phẫu thuật lồng ngực, các phẫu thuật thận và tạng sau phúc mạc.
 
@@ -1504,19 +1504,19 @@ Các nhãn trong hình:
 - 12
 - 5
 
-#### 3.9.3.3. Tư thế nằm sấp
+#### Tư thế nằm sấp
 
 Tư thế nằm sấp đòi hỏi hỗ trợ thật tốt từ gây mê hồi sức. Tư thế này phổ biến trong các phẫu thuật cột sống.
 
 [Hình: Hình 8. Tư thế mổ nằm sấp]
 
-#### 3.9.3.4. Tư thế kê cao chân (Lithotomy)
+#### Tư thế kê cao chân (Lithotomy)
 
 Đây là tư thế nhằm bộc lộ vùng chậu, giúp dễ dàng tiếp cận trong phẫu thuật hậu môn trực tràng, phẫu thuật ngả âm đạo, hoặc các thủ thuật về niệu.
 
 [Hình: Hình 9. Tư thế mổ kê cao chân (tư thế sản phụ khoa)]
 
-#### 3.9.3.5. Tư thế gối ngực (Knee-chest)
+#### Tư thế gối ngực (Knee-chest)
 
 Tư thế này cũng nhằm bộc lộ vùng chậu đặc biệt trong phẫu thuật hậu môn trực tràng và vùng cùng cụt. Tư thế này ít được sử dụng hơn tư thế sản phụ khoa.
 
@@ -1524,13 +1524,13 @@ Tư thế này cũng nhằm bộc lộ vùng chậu đặc biệt trong phẫu t
 
 **Hình 10. Tư thế mổ phủ phục – hay tư thế gối-ngực**
 
-## 4. CÁC QUY ĐỊNH CƠ BẢN TRONG KHOA PHẪU THUẬT
+## CÁC QUY ĐỊNH CƠ BẢN TRONG KHOA PHẪU THUẬT
 
-### 4.1. Về trang phục
+### Về trang phục
 
 Khi bước vào khoa phẫu thuật, nhân viên cần thay đổi trang phục sạch đã giặt sẵn trong khoa, thay dép, mang theo nón và khẩu trang. Ngoại trừ di chuyển trong các khu vực không giới hạn như phòng ăn, nhà vệ sinh, phòng chờ, phòng họp...các khu vực còn lại luôn phải đội nón, đeo khẩu trang.
 
-### 4.2. Di chuyển trong khoa phẫu thuật
+### Di chuyển trong khoa phẫu thuật
 
 Hạn chế ra vào các khu vực giới hạn hoàn toàn như phòng mổ.
 Khi di chuyển trong phòng mổ, cần lưu ý:
@@ -1555,7 +1555,7 @@ Khi di chuyển trong phòng mổ, cần lưu ý:
 
 ***Từ khóa:** đánh giá trước mổ, chuẩn bị trước mổ, đồng thuận, phiếu đồng thuận, kháng sinh dự phòng, chuẩn bị ruột (đại tràng).*
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Thành công trong điều trị ngoại khoa phụ thuộc nhiều yếu tố: chẩn đoán đúng, chỉ định phẫu thuật chính xác, kịp thời; áp dụng phương pháp phẫu thuật, phương pháp vô cảm hợp lý. Một phần quan trọng không kém nữa là chuẩn bị trước phẫu thuật. Bệnh nhân đến với thầy thuốc thường vì một bệnh lý cụ thể và nổi bật nhất, nhưng đồng thời người bệnh còn có thể mang sẵn trong người một hay nhiều bệnh khác. Việc phát hiện và điều trị ổn định các bệnh lý này cho phép đạt kết quả điều trị ngoại khoa cao nhất.
 
@@ -1565,17 +1565,17 @@ Linn và cộng sự đã nhận xét: *“Sự hiện diện của bệnh lý t
 
 Chuẩn bị trước mổ đầy đủ giúp cuộc phẫu thuật được tiến hành trong điều kiện tối ưu, sức khỏe người bệnh được hồi phục nhanh nhất, kể cả việc lành vết mổ, giảm các biến chứng, giảm thời gian thở máy,... Khác với tình huống cấp cứu, cần chuẩn bị (trước mổ) cho người bệnh được mổ chương trình (theo kế hoạch) một cách cẩn thận, đó là yêu cầu bắt buộc. Chuẩn bị trước mổ còn bao gồm việc tư vấn để bệnh nhân chấp nhận được phẫu thuật.
 
-## 2. TƯ VẤN TRƯỚC MỔ VÀ CHẤP NHẬN PHẪU THUẬT
+## TƯ VẤN TRƯỚC MỔ VÀ CHẤP NHẬN PHẪU THUẬT
 
 Phẫu thuật là nỗi lo sợ, ám ảnh đối với người bệnh và những người liên quan. Bản thân phẫu thuật cũng gây ra sang chấn về tâm lý, thể xác cho bệnh nhân và gia đình họ. Thiếu thông tin rõ ràng về bệnh tật, quá trình phẫu thuật và diễn tiến sau mổ..., cũng như kỳ vọng quá nhiều vào kết quả hoàn hảo của điều trị, tạo nên phản ứng quá mức từ phía người bệnh khi xảy ra bất kỳ tình huống không mong muốn. Để thể hiện rõ quyền của người bệnh, *Đồng thuận điều trị* hay *Đồng thuận được phẫu thuật* đã dần thay cho *Cam kết phẫu thuật*, đôi khi còn được gọi gọn là *Đồng thuận (consent)*. Cần nhiều lần tiếp xúc, trao đổi thông tin giữa phẫu thuật viên, nhân viên y tế với người bệnh hay người được người bệnh ủy quyền; kết quả được thể hiện trên giấy, bảo đảm mọi người đã tiếp nhận thông tin đầy đủ để tránh những xung đột có thể xảy ra về sau. Để đạt được đồng thuận bắt buộc người bệnh phải nhận thông tin rõ ràng.
 
-### 2.1. Tư vấn trước mổ
+### Tư vấn trước mổ
 
 Tư vấn trước mổ được hiểu là cung cấp thông tin bệnh tật, điều trị và chăm sóc ... để giải đáp thắc mắc, để giải tỏa lo lắng cho người bệnh, đôi khi cả cho người thân người bệnh. Một cách tổng quát, tư vấn bao gồm 4 nội dung chính: lợi ích, nguy cơ có thể xảy ra, các phương pháp điều trị có thể áp dụng (hay thay thế), điều trị như thế nào nếu từ chối. Trong điều kiện ở Việt Nam, người bệnh có thể còn những thắc mắc khác cần được trao đổi. Cung cấp thông tin cho bệnh nhân và gia đình, vừa có ý nghĩa đạo đức, ý nghĩa pháp lý, vừa có ý nghĩa thực hành để tạo sự tin tưởng, hợp tác đầy đủ từ người bệnh.
 
 Tư vấn trước mổ có 2 phần: tư vấn của phẫu thuật viên với bệnh nhân và/hoặc thân nhân, tư vấn của bác sĩ gây mê – hồi sức. Tại nhiều trung tâm phẫu thuật chuyên sâu còn có tư vấn của nhóm bác sĩ, điều dưỡng hồi tỉnh-hồi sức. Tư vấn liên quan đến gây mê-hồi sức có thể được thực hiện khi người bệnh được khám tiền mê. Khi cuộc mổ phức tạp, người bệnh lớn tuổi hay bị nhiều bệnh kèm theo; bác sĩ gây mê cần khám tiền mê trước, tiếp theo hội chẩn chuyên khoa, sau đó mới thực hiện tư vấn gây mê-hồi sức.
 
-### 2.2. Chấp nhận được mổ
+### Chấp nhận được mổ
 
 Chấp nhận được mổ trong giai đoạn này là đồng thuận để được chăm sóc và điều trị, thể hiện sự đồng ý để thầy thuốc (phẫu thuật viên, bác sĩ gây mê_hồi sức, nhân viên y tế khác) thực hiện phẫu thuật, thủ thuật trên người bệnh.
 
@@ -1594,11 +1594,11 @@ Những tình huống sau đây là các ngoại lệ, không cần đến sự 
 - Tình huống khẩn cấp: cứu mạng sống người bệnh, ngăn ngừa những tác động xấu đến sức khỏe người bệnh, tránh cho người bệnh phải chịu đựng sự đau đớn quá nhiều.
 - Khi người bệnh không còn năng lực ra quyết định, cần sự chấp thuận của người đại diện hợp pháp.
 
-## 3. CHUẨN BỊ TRƯỚC MỔ
+## CHUẨN BỊ TRƯỚC MỔ
 
 Chuẩn bị trước mổ nhằm điều chỉnh đưa về tình trạng ổn định của các bất thường và hoặc nhằm chuẩn bị cho cơ thể bệnh nhân ở trong tình trạng sẵn sàng tốt nhất để có thể đáp ứng cho cuộc mổ.
 
-### 3.1. Đánh giá toàn thân
+### Đánh giá toàn thân
 
 Đánh giá sức khỏe toàn thân nhằm xác định tình trạng sức khỏe chung, toàn trạng của người bệnh. Cần khám một cách hệ thống, ghi nhận tất cả những than phiền từ người bệnh, những dấu hiệu lâm sàng khám được hay những bất thường về xét nghiệm. Người bệnh cần được đánh giá tất cả các hệ thống các cơ quan của cơ thể cụ thể là: dinh dưỡng, tuổi tác, huyết học - đông cầm máu, hô hấp, tim mạch, gan, thận, thần kinh, nội tiết, miễn dịch và bệnh lây nhiễm.
 
@@ -1612,7 +1612,7 @@ Một số chỉ số thường dùng trong đánh giá tình trạng sức kh�
   + ASA 5. có nguy cơ tử vong trong vòng 24 giờ
   + Tỉ lệ tử vong thay đổi từ 0,01% (loại 1) đến 18% (loại 4).
 
-### 3.2. Đánh giá dinh dưỡng
+### Đánh giá dinh dưỡng
 
 Tình trạng dinh dưỡng ảnh hưởng đến chức năng miễn dịch, chức năng cơ..., sự phục hồi của người bệnh sau phẫu thuật. Suy dinh dưỡng làm tăng nguy cơ nhiễm khuẩn, kéo dài thời gian thở máy, chậm lành các vết thương, bung vết mổ, kéo dài thời gian nằm viện, hoặc xì rò sau phẫu thuật đường tiêu hóa.
 
@@ -1625,11 +1625,11 @@ Nhiều phương pháp khảo sát tình trạng dinh dưỡng bệnh nhân đan
 
 Theo Hiệp hội dinh dưỡng lâm sàng châu Âu (ESPEN), những bệnh nhân sẽ được mổ lớn mà có nguy cơ cao suy dinh dưỡng cần được hỗ trợ dinh dưỡng trước mổ chương trình tối thiểu 7-10 ngày. Tùy theo mức độ và khả năng hấp thu, có thể hỗ trợ dinh dưỡng đường tiêu hóa hoặc đường tĩnh mạch. Nhiều nghiên cứu đã chứng minh chúng giúp giảm tỉ lệ biến chứng sau mổ từ 30 đến 40%.
 
-### 3.3. Tuổi tác
+### Tuổi tác
 
 Người lớn tuổi thường kèm theo sự suy kém của nhiều cơ quan và chức năng trong cơ thể. Một bệnh lý xảy ra có thể khơi dậy sự suy yếu của các cơ quan khác, góp phần làm nặng thêm tình trạng bệnh. Bệnh nhân lớn tuổi có thể chịu đựng được cuộc mổ tương đối bình thường, tuy nhiên họ không thể vượt qua các biến chứng một cách dễ dàng như cơ thể người trẻ tuổi. Ngay cả khi hậu phẫu ổn định, người cao tuổi cũng cần có thời gian phục hồi dài hơn, cần nằm viện và chăm sóc lâu hơn.
 
-### 3.4. Huyết học
+### Huyết học
 
 Cầm máu là vấn đề thiết yếu của bất kỳ can thiệp ngoại khoa nào để tránh nguy cơ chảy máu sau mổ. Cần khai thác kỹ tiền sử chảy máu của bệnh nhân khi có vết thương, khi nhổ răng, các vết bầm trên cơ thể... Đó có thể là biểu hiện của bệnh lý về máu.
 
@@ -1641,7 +1641,7 @@ Xét nghiệm thường qui đánh giá về huyết học: _**Tổng phân tíc
 
 Với những trường hợp có khả năng mất máu nhiều trong mổ (hơn 500 mL), đặc biệt ở bệnh nhân có nhóm máu hiếm, cần dự trù máu trước mổ.
 
-### 3.5. Hô hấp
+### Hô hấp
 
 Hầu hết các thuốc mê hiện nay dùng qua đường hô hấp. Ngoài ra trong thời gian hậu phẫu, người bệnh thường hay nằm lâu trên giường, ít hoạt động dễ gây ứ đọng đờm nhớt trong đường thở.
 
@@ -1655,7 +1655,7 @@ Xét nghiệm thường quy cho hô hấp:
 - **X-quang ngực thẳng.**
 - **Đo chức năng hô hấp:** cho những bệnh nhân trên 60 tuổi, có nhiều bệnh nền nội khoa, hút thuốc lá hay có triệu chứng tắc nghẽn của phổi.
 
-### 3.6. Tim mạch
+### Tim mạch
 
 Chẩn đoán sàng lọc các bệnh tim mạch dựa vào tiền sử, các triệu chứng lâm sàng, điện tâm đồ (ECG), siêu âm tim. Gần đây, nhờ nhiều phương tiện chẩn đoán hiện đại hơn như siêu âm tim gắng sức, xạ hình tim, chụp mạch vành... người ta có thể khảo sát hoạt động của cơ tim rõ ràng hơn, nhìn được chính xác tình trạng cơ tim để có biện pháp điều trị trước mổ sao cho tim được an toàn khi chịu đựng cuộc phẫu thuật. Những bệnh tim mạch cần đánh giá gồm: bệnh mạch vành, suy tim, tăng huyết áp, rối loạn nhịp tim, bệnh van tim.
 
@@ -1670,7 +1670,7 @@ Về phương diện ngoại khoa, tăng huyết áp có thể gây ra chảy m�
 
 Xét nghiệm thường quy tim mạch: điện tâm đồ. Siêu âm tim cần thực hiện ở bệnh nhân lớn hơn 60 tuổi hoặc có tiền sử bệnh tim.
 
-### 3.7. Thận
+### Thận
 
 Bệnh nhân suy thận mạn thường chán ăn, mệt mỏi, huyết áp cao, phù nhiều nơi (phần mềm, phổi, não...), thiếu máu (do thiếu erythropoietin và thiếu dinh dưỡng), dễ bị nhiễm trùng do giảm số lượng bạch cầu, rối loạn nước - điện giải. Tất cả những biểu hiện này đều có ảnh hưởng đến việc sử dụng thuốc, gây mê hồi sức và sự lành vết thương. Đồng thời, các thuốc được sử dụng cho người bệnh, các kháng sinh phòng ngừa hay điều trị nhiễm trùng sau mổ (nếu có)... cũng làm cho tình trạng suy thận nặng thêm lên.
 
@@ -1680,11 +1680,11 @@ Với những bệnh nhân cần chạy thận nhân tạo cần được chạy
 
 Xét nghiệm thường quy đánh giá chức năng thận: định lượng urê (hoặc BUN), creatinin/máu, ion đồ, tổng phân tích nước tiểu.
 
-### 3.8. Gan mật
+### Gan mật
 
 Tất cả các thuốc gây mê, dược phẩm dùng trong điều trị đều được biến dưỡng tại gan. Đánh giá chức năng gan trước mổ bao gồm tầm soát các bệnh gan qua bệnh sử, khám lâm sàng và các xét nghiệm chức năng như men gan (AST, ALT), albumin máu, chức năng đông máu (PT, aPTT, fibrinogen). Đôi khi cần làm thêm các xét nghiệm bilirubin, lactate dehydrogenase, phosphatase kiềm hoặc huyết thanh chẩn đoán viêm gan siêu vi khi nghi ngờ chức năng gan suy giảm. Đối với bệnh nhân xơ gan, người ta đánh giá phân loại chức năng gan bằng bảng điểm Child-Pugh.
 
-### 3.9. Thần kinh
+### Thần kinh
 
 Các bệnh gây ra do tắc nghẽn mạch máu não thường hay xảy ra ở người già. Đối với những bệnh nhân này, huyết áp tụt thấp, thiếu oxy脑 (oxy não), tăng độ quánh của máu có thể làm nặng thêm tình trạng thiếu máu sẵn có của não và gây nên đột quỵ trong thời kỳ hậu phẫu. Do đó, tìm kiếm và đánh giá các bệnh mạch máu brain (mạch máu brain) sẵn có sẽ giúp làm giảm nguy cơ xảy ra tai biến mạch máu brain (mạch máu brain) sau mổ. Mảng xơ vữa của động mạch cảnh là nguyên nhân hay gặp. Tiền sử có cơn co thắt mạch brain (mạch brain) thoáng qua là một yếu tố nguy cơ cao, 30% trong số này sẽ bị đột quỵ sau mổ. Tai biến mạch máu brain (mạch máu brain) mới xảy ra, cần 6-8 tuần để hồi phục ổn định tuần hoàn brain (tuần hoàn brain) tại vùng tổn thương, do vậy chống chỉ định phẫu thuật trong thời gian này.
 
@@ -1692,7 +1692,7 @@ Cơn động kinh xảy ra trong thời gian hậu phẫu sẽ có thể làm th
 
 Ngày nay nhờ các phương tiện chẩn đoán hiện đại (chụp cắt lớp điện toán, cộng hưởng từ, xạ hình brain...), người ta có thể đánh giá chính xác hơn về vị trí, mức độ tổn thương của brain, từ đó có hướng can thiệp hiệu quả hơn.
 
-### 3.10. Nội tiết
+### Nội tiết
 
 Những bệnh cần tầm soát trước mổ là đái tháo đường và cường giáp.
 
@@ -1704,7 +1704,7 @@ Phẫu thuật trên bệnh nhân cường giáp có thể gây ra cơn bão gi�
 
 Xét nghiệm thường quy: đường huyết. Khi có tiền căn đái tháo đường cần làm thêm HbA1c. *Khi nghi ngờ cường giáp: TSH, FT3, FT4*
 
-### 3.11. Miễn dịch
+### Miễn dịch
 
 Cần xét nghiệm viêm gan siêu vi B, C ở những bệnh nhân vàng da hoặc có men gan tăng cao. Nhân viên y tế có thể bị lây lan qua các vết thương gây ra do các dụng cụ sắc nhọn có dính máu người mang virus, khoảng 15% sẽ bị nhiễm sau khi bị thương tích.
 
@@ -1716,18 +1716,18 @@ Xét nghiệm: HBsAg, Anti HBsAg, Anti HCV, test nhanh HIV (ELISA)
 
 Cận lâm sàng thường quy được thực hiện nhằm đánh giá tình trạng chung của các hệ cơ quan trong cơ thể. Tùy theo từng trường hợp, một số xét nghiệm chuyên sâu cần thiết khác nhằm đánh giá chi tiết, cụ thể hơn cũng cần thực hiện trước mổ.
 
-## 4. DỰ PHÒNG NHIỄM KHUẨN
+## DỰ PHÒNG NHIỄM KHUẨN
 
 Kiểm soát nhiễm khuẩn trong ngoại khoa rất quan trọng, và được ưu tiên hàng đầu. Do vậy, chuẩn bị về vô khuẩn, tiệt khuẩn trước mổ cũng được nhấn mạnh, vì góp phần phòng ngừa nhiễm khuẩn sau mổ.
 
-### 4.1. Vệ sinh và sát khuẩn trước mổ
+### Vệ sinh và sát khuẩn trước mổ
 
 Ngoài những quy định chung về vô khuẩn cho phòng mổ, dụng cụ mổ và vệ sinh bệnh phòng, cần chuẩn bị cho người bệnh trước phẫu thuật:
 
 - **Vệ sinh da:** thường được bắt đầu vào chiều hay tối ngày trước mổ. Bệnh nhân cần tắm, rửa bằng xà phòng để bảo đảm da được sạch. Nên tắm bằng vòi sen. Xà phòng sử dụng là loại sát khuẩn yếu, không gây kích ứng da, đặc biệt khi cần chà rửa *(hoặc có thể sử dụng xà phòng diệt khuẩn chuyên dụng nếu cần phẫu thuật thật vô khuẩn như mổ tim, kết hợp xương, ghép tạng...)*. Những trường hợp mổ chương trình ở vùng da có nhiều vi khuẩn trú ngụ hay dễ kích ứng bởi chất sát khuẩn mạnh như chi dưới, tầng sinh môn..., có thể vệ sinh da bằng dung dịch *chlorexidine gluconate* và yêu cầu bệnh nhân rửa vùng da nhiều lần trong ngày với dung dịch đã cho trong vòng 3-5 ngày trước ngày mổ dự kiến.
 - *Việc cạo lông trên da* vào ngày hôm trước hoặc vài giờ trước khi mổ được chứng minh là có thể gây vết thương và làm gia tăng các vi khuẩn trên da. Do đó, nếu thật cần thiết, chỉ nên cạo lông ngay trước khi mổ, tốt nhất là ở khu vực tiền mê. Không cần cạo lông nếu vùng mổ chỉ có ít lông mỏng, vì không gây tăng tỉ lệ nhiễm trùng.
 
-### 4.2. Kháng sinh dự phòng trước mổ
+### Kháng sinh dự phòng trước mổ
 
 Sử dụng kháng sinh dự phòng tùy thuộc vào tác nhân gây bệnh có thể gặp trong mổ. Bảng phân loại phẫu thuật rất thuận tiện cho việc quyết định nên dùng phổ kháng sinh nào trước mổ.
 
@@ -1746,7 +1746,7 @@ Sử dụng kháng sinh dự phòng tùy thuộc vào tác nhân gây bệnh có
 - Bệnh nhân được làm các phẫu thuật sạch-nhiễm *(nhóm II)* thì chỉ cần dùng một liều kháng sinh dự phòng duy nhất trước khi rạch da. Đối với những phẫu thuật trong ổ bụng (gan mật tụy, tiêu hóa), Cefazolin là thuốc thường được sử dụng.
 - Những trường hợp mổ nhiễm, bẩn *(nhóm III)*, rất cần được chuẩn bị ruột và dùng kháng sinh đường tĩnh mạch, chọn kháng sinh có phổ tác động cả nhóm vi trùng hiếu khí và kị khí. Những cách dùng này có thể áp dụng trong phẫu thuật bụng cấp cứu ví dụ như nghi viêm ruột thừa hay các trường hợp chấn thương. Những trường hợp mổ bẩn hay đang có nhiễm trùng, có thể sử dụng cùng phổ kháng sinh trên nhưng sử dụng kéo dài qua thời kỳ hậu phẫu.
 
-# 5. CHUẨN BỊ CHUNG CHO CÁC LOẠI PHẪU THUẬT
+# CHUẨN BỊ CHUNG CHO CÁC LOẠI PHẪU THUẬT
 
 Hầu hết các cuộc mổ đều cần một số chuẩn bị cơ bản tương tự:
 
@@ -1758,7 +1758,7 @@ Hầu hết các cuộc mổ đều cần một số chuẩn bị cơ bản tư�
 - Một số các chuẩn bị khác tùy theo loại phẫu thuật như cạo tóc trong phẫu thuật sọ não, chuẩn bị máu và các chế phẩm, chuẩn bị phương tiện mổ...
 - Thuốc an thần, một vài thuốc cần thiết phải dùng trước mổ tùy loại phẫu thuật.
 
-## 5.1. Chế độ ăn uống trước phẫu thuật
+## Chế độ ăn uống trước phẫu thuật
 
 Đối với các trường hợp phẫu thuật được thực hiện tại phòng mổ và theo kế hoạch, nói chung cần có chế độ tiết chế về ăn uống theo qui định chung:
 
@@ -1768,7 +1768,7 @@ Hầu hết các cuộc mổ đều cần một số chuẩn bị cơ bản tư�
 - Ngưng các chất kích thích, không hút thuốc lá trong vòng 2 tuần trước mổ, trên thực tế việc này thường khó thực hiện, và sẽ ảnh hưởng đến quá trình gây mê, hồi sức sau mổ.
 - Đối với các phẫu thuật trên đường tiêu hóa, vùng chậu, hậu môn - trực tràng, cần có qui trình chuẩn bị và tiết chế riêng.
 
-### 5.1.1. Phẫu thuật đường tiêu hóa
+### Phẫu thuật đường tiêu hóa
 
 Ống tiêu hóa xẹp, không chứa dịch tiêu hóa sẽ giúp cuộc mổ thuận lợi và an toàn. Đối với đường tiêu hóa trên *(thực quản, dạ dày, tá tràng)* chỉ cần nhịn ăn là đủ. Trừ trường hợp hẹp môn vị phải được rửa dạ dày để lấy bỏ đồ ăn cũ và dịch ứ đọng, rồi đặt lưu ống thông mũi dạ dày để giải áp, làm cho dạ dày bớt giãn, bớt phù nề.
 
@@ -1804,7 +1804,7 @@ Hiện nay, chương trình hồi phục sớm sau mổ (ERAS) không còn đặ
 
 *Kháng sinh diệt khuẩn đường ruột:* dùng qua đường uống, sử dụng loại kháng sinh ít hấp thu qua đường tiêu hóa như kháng sinh nhóm Sulfamide, Aminoglicoside (Bactrim, Neomycin). Chỉ nên sử dụng ngắn ngày trước mổ để phòng ngừa gây loạn khuẩn đường ruột, mà biến chứng nặng nhất là viêm ruột giả mạc do tụ cầu.
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Đánh giá và chuẩn bị trước mổ là bước không thể thiếu trước mọi phẫu thuật. Đánh giá đúng tình trạng người bệnh, chuẩn bị trước mổ chu đáo giúp cho cuộc mổ diễn ra an toàn và việc điều trị hậu phẫu được thuận lợi. Phẫu thuật luôn tiềm ẩn nhiều rủi ro, chuẩn bị trước mổ tốt không đơn thuần là vấn đề chuyên môn mà còn liên quan đến pháp lý, nhằm bảo vệ người bệnh và cả thầy thuốc trong quá trình hành nghề. Nắm được ý nghĩa, nguyên tắc và cách thức chuẩn bị trước mổ đúng là yêu cầu bắt buộc của mọi phẫu thuật viên.
 
@@ -1839,7 +1839,7 @@ B. Không cần làm xét nghiệm, nếu tiền sử khỏe mạnh
 C. Để không bỏ sót bệnh, làm tất cả xét nghiệm từ cơ bản đến chuyên sâu
 D. Cần khám một cách hệ thống, ghi nhận tất cả những than phiền từ người bệnh, những dấu hiệu lâm sàng khám được hay những bất thường về xét nghiệm.
 
-### 5. Chế độ ăn uống trước phẫu thuật:
+### Chế độ ăn uống trước phẫu thuật:
 A. **Bệnh nhân mổ dạ dày:** chiều tối ngày trước mổ bắt đầu nhịn ăn chỉ uống nước lọc hoặc các loại nước không có chất bã. Sáng ngày đi mổ nhịn ăn uống
 B. **Bệnh nhân hẹp môn vị:** nhịn ăn, đặt thông mũi-dạ dày bơm rửa dạ dày, nuôi dưỡng qua đường tĩnh mạch vài ngày trước mổ
 C. **Bệnh nhân mổ ruột non:** thụt tháo đại tràng một lần đêm trước mổ. Có thể thay thế bằng các loại thuốc xổ bơm qua ngả hậu môn
@@ -1860,9 +1860,9 @@ Bất chấp sự thay đổi liên tục về cấu trúc và hệ thống y t�
 
 Về phương diện phẫu thuật, phẫu thuật viên phụ cần phải được đào tạo tốt để không chỉ quen thuộc với các dụng cụ và kỹ thuật của phòng mổ mà còn phải có kỹ năng để hỗ trợ thật tốt cho phẫu thuật viên chính. Phẫu thuật viên phụ giỏi có thể giúp bộc lộ được đúng các mặt phẳng phẫu thuật, tạo được phẫu trường tốt nhất, sử dụng các thao tác cần thiết để giúp phẫu thuật viên chính thực hiện hoàn hảo các thì mổ; ngoài ra còn có thể cung cấp các thông tin hữu ích cho phẫu thuật viên chính trong quá trình mổ cũng như hướng dẫn cho học viên hoặc các bác sĩ trẻ. Bài viết này cung cấp một số hướng dẫn cho các học viên, các bác sĩ mới vào nghề, khi tiếp cận với môi trường phòng mổ để: (1) hiểu được vai trò, trách nhiệm của người phụ mổ; (2) nắm được những điều cần có và các nguyên tắc khi phụ mổ; (3) trau dồi, hoàn thiện những kỹ năng cần thiết của người phụ nhằm giúp cuộc mổ đạt được hiệu suất thành công cao nhất.
 
-## 1. MỘT SỐ VẤN ĐỀ CẦN LƯU Ý KHI LÀM VIỆC TRONG PHÒNG MỔ
+## MỘT SỐ VẤN ĐỀ CẦN LƯU Ý KHI LÀM VIỆC TRONG PHÒNG MỔ
 
-### 1.1. Mối quan hệ trong phòng mổ
+### Mối quan hệ trong phòng mổ
 
 Cũng giống như ở tất cả môi trường làm việc khác, mối quan hệ bên trong phòng mổ vẫn chính yếu là giữa người với người. Lẽ thường tình là khi ta tử tế với mọi người thì mọi người sẽ giúp lại ta trong công việc. Nhân viên phòng mổ sẽ chỉ cho học viên hay bác sĩ nội trú những việc mà ngay cả phẫu thuật viên cũng không thể biết, và đôi khi chỉ có họ mới có thể giải thích được những hoạt động hoặc những ký tự riêng trong phòng mổ.
 
@@ -1878,15 +1878,15 @@ Không hiếm khi ca mổ có thể phải bắt đầu muộn hơn so với th�
 
 Khi đang thực hiện phẫu thuật, thường ít có sự khác biệt giữa các phẫu thuật viên với nhau. Dù vậy, một vài phẫu thuật viên chính có thói quen hơi khác so với các phẫu thuật viên khác. Nếu người phụ mổ làm không đúng ý của phẫu thuật viên chính thì họ sẽ không hài lòng, thậm chí nổi nóng, la mắng, khiến người phụ cảm thấy phẫu thuật viên chính thật khó chịu. Trong trường hợp này, tốt nhất là người phụ mổ hãy chấp nhận nó, bởi vì thói quen đó của phẫu thuật viên chính đã hình thành từ lâu và họ cảm thấy an toàn hơn khi người phụ làm theo như vậy. Vì thế, để việc học và phụ mổ thuận lợi hơn, phẫu thuật viên phụ và học viên nên ghi nhớ luôn cả thói quen của từng phẫu thuật viên chính.
 
-### 1.2. Chủ động và thụ động
+### Chủ động và thụ động
 
 Khi đang phụ mổ, thay vì chỉ thụ động đóng vai trò là người kéo banh, chờ phẫu thuật viên chính bảo làm gì thì mới làm theo như vậy, người phụ phải tự chủ động quan sát, hỗ trợ phẫu thuật viên chính thực hiện các thao tác như nâng mạc treo, vén tạng, hút dịch.... để phẫu thuật viên chính cảm thấy người phụ đang cố gắng để hỗ trợ họ. Thậm chí, với những người phụ mổ có kinh nghiệm và được phẫu thuật viên chính tin tưởng, khi chỉ nhìn qua, người ta có thể khó nhận ra được ai là phẫu thuật viên chính, ai là người phụ mổ. Việc hướng từ thụ động phụ mổ sang chủ động phụ mổ lúc đầu sẽ khó khăn, nhưng tham gia phụ mổ nhiều sẽ tích lũy kinh nghiệm, giúp cho người phụ thành thạo và ngày càng được tin cậy.
 
-### 1.3. Thích ứng với stress
+### Thích ứng với stress
 
 Hiển nhiên, phòng mổ thường là nơi làm việc căng thẳng, không phải chỉ vì đây là nơi người bị bệnh gởi gắm tính mạng mà còn là do tính chất công việc ở đây (thể hiện rõ nhất là trong các cấp cứu thảm họa, chiến trường, tai nạn hàng loạt,...). Thích ứng được với stress đòi hỏi cả sức khỏe thể chất lẫn tinh thần, sự từng trải, niềm đam mê… Các nhà tâm lý học cho rằng chúng ta chỉ làm việc đạt được hiệu quả nhất khi không cảm thấy quá stress cũng như không cảm thấy quá chán. Vì vậy hãy luôn giữ bản thân chúng ta giữa 2 mức này. Điều này cần thiết không chỉ cho nhân viên phòng mổ mà còn cho phẫu thuật viên và cả bệnh nhân. Hãy nhớ rằng phẫu thuật là công việc thường ngày, có thể là một việc nhỏ đối với nhân viên y tế nhưng đối với bệnh nhân thì không phải là việc nhỏ.
 
-### 1.4. Nói chuyện trong lúc mổ
+### Nói chuyện trong lúc mổ
 
 Có thể chúng ta nghĩ đây là vấn đề nhỏ nhưng thực ra không phải vậy. Ấn tượng chúng ta tạo ra cho mọi người có lẽ phụ thuộc nhiều vào những gì ta nói và làm. Nếu phẫu thuật viên phụ cứ nói liên tục trong một cuộc mổ khó thì sẽ gây nhiều phiền toái, kể cả với những phẫu thuật viên chính dễ tính nhất. Ngược lại, nếu phẫu thuật viên phụ không nói gì thì lại khiến mọi người cho là nhút nhát, không hòa đồng hay miễn cưỡng phụ mổ.
 
@@ -1894,29 +1894,29 @@ Khi nào nên nói, khi nào không nên nói thường phụ thuộc nhiều y�
 
 Nếu thấy cần phải nói trong lúc mổ, nên sắp đặt các vấn đề theo thứ tự quan trọng từ nhiều đến ít sẵn trong đầu; rồi theo thứ tự ưu tiên, lựa chọn thời điểm thích hợp trong lúc mổ để nói hay hỏi.
 
-### 1.5. Điện thoại di động
+### Điện thoại di động
 
 Các thiết bị này chắc chắn sẽ gây nên sự xáo trộn, phân tâm trong cuộc mổ. Vì vậy, không nên mang điện thoại di động vào phòng mổ mà nên để nó bên ngoài phòng mổ, hoặc tắt máy. Trong một số trường hợp đặc biệt như phẫu thuật viên đang trong ca trực cấp cứu, cần chỉ đạo hay tham vấn ca bệnh khó thì mới có thể sử dụng điện thoại di động (nhờ nhân viên vòng ngoài cầm máy) để giải quyết vấn đề; còn ngoài ra, không nên lạm dụng điện thoại di động trong mổ để điều hành hay giải quyết công việc thường nhật, việc cá nhân. Người phụ mổ càng không nên tùy tiện sử dụng điện thoại di động trong khi phẫu thuật viên chính không sử dụng.
 
-### 1.6. Thức ăn và nước uống
+### Thức ăn và nước uống
 
 Không được mang đồ ăn và thức uống vào phòng mổ, nếu thực sự cần thì để ở phòng chờ mổ của bác sĩ. Tốt nhất nên ăn uống đầy đủ trước khi vào phòng mổ, chú ý đi vệ sinh trước khi mổ vì cuộc mổ có thể kéo dài. Nếu không có nhiều thời gian, nên tranh thủ ăn một ít thức ăn nhẹ thay vì cố nhịn đói.
 
-### 1.7. Khi cảm thấy quá mệt mỏi
+### Khi cảm thấy quá mệt mỏi
 
 Quá mệt mỏi cũng thường gặp trong quá trình mổ, nhất là khi ca mổ kéo dài. Lý do có lẽ là do bị tụt huyết áp khi đứng lâu và tập trung quá mức vào phẫu trường. Khi cảm thấy quá mệt mỏi, nên xin phép phẫu thuật viên chính để ngồi xuống ghế hay thậm chí xin thay người để ra ngoài nghỉ ngơi một chút. Không nên quá gắng sức vì có thể ngất xỉu hay té ngã vào phẫu trường.
 
 Để hạn chế mệt mỏi, tốt nhất bạn hãy ăn một chút trước khi vào cuộc mổ; thỉnh thoảng gấp đuôi cẳng chân nhằm giảm ứ trệ tĩnh mạch chi dưới, mặc quần áo mổ phù hợp, không quá chật, không quá nóng, nhẹ nhàng, thoải mái và mang dép rộng rãi.
 
-## 2. TRANG PHỤC KHI VÀO PHÒNG MỎ
+## TRANG PHỤC KHI VÀO PHÒNG MỎ
 
-### 2.1. Trang phục phòng mổ (scrubs)
+### Trang phục phòng mổ (scrubs)
 
 Trang phục phòng mổ (thường gồm quần và áo) - như tên gọi - chỉ được mặc trong phạm vi phòng mổ. Vì phòng mổ là khu vực sạch, vô trùng nên trước khi bước vào phòng mổ phải thay trang phục phòng mổ để hạn chế đưa vi trùng từ ngoài vào, từ đó, hạn chế nhiễm trùng cho phòng mổ và cả bệnh nhân. Trang phục phòng mổ được để sẵn tại khu vực phòng thay đồ. Phải thay hết quần áo trên người (ngoại trừ quần áo lót), không được mặc lồng quần áo phòng mổ lên quần áo thường nhật của bạn. Một số phòng mổ có vạch vàng trên sàn nhà để qui định chỉ được bước qua vạch này để vào phòng mổ sau khi đã mặc trang phục và thay dép của phòng mổ.
 
 Trang phục phòng mổ thường có màu xanh vì màu này mắt nhìn sẽ cảm thấy dễ chịu hơn. Màu áo và quần không khác nhau và cũng có nhiều kích cỡ khác nhau để dễ chọn lựa. Sau khi mổ xong, trang phục phòng mổ phải được thay ra, bỏ vào đúng nơi quy định trước khi rời phòng mổ.
 
-### 2.2. Nón phẫu thuật viên
+### Nón phẫu thuật viên
 
 Có nhiều kiểu nón khác nhau: loại nửa đầu, loại nguyên đầu và loại có dây quấn cổ (hình 1).
 
@@ -1924,21 +1924,21 @@ Có nhiều kiểu nón khác nhau: loại nửa đầu, loại nguyên đầu v
 
 Chất liệu thường được làm bằng vải hay giấy. Đối với loại giấy chỉ sử dụng 1 lần duy nhất. Lựa chọn loại nón nào phụ thuộc vào sở thích của phẫu thuật viên. Đối với phẫu thuật viên nữ, nên chọn loại nón trùm đầu để che phủ hết tóc, hạn chế rụng tóc vào phẫu trường. Loại nón có dây quấn cổ thường sử dụng trong phẫu thuật tim hở. Không nên đội nón quá lỗ tai sẽ gây nóng và khó chịu.
 
-### 2.3. Khẩu trang
+### Khẩu trang
 
 Việc đeo khẩu trang có làm giảm tỷ lệ nhiễm trùng vết mổ hay không thật sự cũng chưa rõ ràng. Tuy nhiên chúng ta đã có bằng chứng rõ ràng là đeo khẩu trang sẽ làm giảm lượng vi khuẩn trong không khí, ngăn ngừa máu và dịch tiết của người bệnh văng lên mặt, vì thế nên đeo khẩu trang. Loại bằng giấy thì chỉ sử dụng 1 lần, bằng vải thì có thể giặt và tái sử dụng lại. Khẩu trang được thiết kế bằng 2 cặp dây cột phía trên và dưới. Khi đeo thì cặp dây dưới được cột vào phía sau cổ, cặp dây trên được kéo lên phía trên đầu (hình 2). Khẩu trang được cột chặt vừa phải, che phủ qua vùng mũi, đảm bảo không bị tụt xuống khỏi mũi khi bạn nói, không siết quá chặt gây khó thở và khoảng cách giữa khẩu trang và nón vừa đủ để không cản trở tầm nhìn.
 
 [Hình: Hình 2. Cách cột khẩu trang (nguồn hình: Whalan (1))]
 
-### 2.4. Đồng hồ và trang sức
+### Đồng hồ và trang sức
 
 Khi vào phòng mổ, phải tháo bỏ hết tất cả đồng hồ và trang sức như nhẫn, khoen tai hay khoen mũi... đặc biệt là khoen tai vì có thể rơi vào phẫu trường. Tuy nhiên, một vài nghiên cứu cho rằng tháo khoen tai hay khoen mũi có thể làm tăng số lượng vi khuẩn hơn nên tốt nhất là nên đeo khẩu trang và nón che phủ nó lại thay vì tháo nó ra.
 
 Nên tẩy sạch sơn móng tay vì bên dưới lớp sơn là nơi vi khuẩn sinh sống. Móng tay cũng nên được cắt ngắn để hạn chế nhiễm khuẩn và hạn chế rách găng tay.
 
-## 3. VIỆC CẦN LÀM VÀ NHỮNG NGUYÊN TẮC CỦA NGƯỜI PHỤ MỎ
+## VIỆC CẦN LÀM VÀ NHỮNG NGUYÊN TẮC CỦA NGƯỜI PHỤ MỎ
 
-### 3.1. Trước mổ
+### Trước mổ
 
 Tập làm quen với bệnh nhân, nắm được những than phiền của bệnh nhân, khám lâm sàng xem có bất thường ở đâu, có bệnh lý nội khoa kèm theo hay không, chẩn đoán trước mổ, phương pháp điều trị là gì?... Nếu chỉ xem qua hồ sơ bệnh án thì có thể sẽ bỏ sót một số bất thường khác chưa được ghi nhận trong bệnh án; trong khi nói chuyện trực tiếp với bệnh nhân có thể giúp thu được nhiều thông tin hơn nữa. Nắm thông tin về nghề nghiệp, tính chất công việc nặng nhẹ, sống độc thân hay đã có gia đình, hoàn cảnh kinh tế... để thấu hiểu hơn về bản thân người bệnh.
 
@@ -1960,38 +1960,38 @@ Phẫu thuật viên phụ và dụng cụ viên rửa tay, mặc áo mổ, mang
 
 phẫu thuật viên phụ phải cùng toàn bộ ê kíp mổ thực hiện đúng việc tổng soát lần cuối (time-out) trước khi rạch da.
 
-### 3.2. Trong mổ
+### Trong mổ
 
 Trong khi mổ, những nguyên tắc mà người phụ mổ cần phải làm theo là:
 
-#### 3.2.1. Tập trung vào cuộc mổ và nhiệm vụ của mình
+#### Tập trung vào cuộc mổ và nhiệm vụ của mình
 
 Tập trung làm tốt nhiệm vụ của mình và tránh làm bất cứ việc gì có thể đánh lạc hướng phẫu thuật viên chính.
 
 Thực tế thì cường độ tập trung cao trong mổ cũng không đòi hỏi phải liên tục mà có thể thay đổi tùy thời điểm. Chẳng hạn trong một cuộc mổ, ngoài những thời điểm gặp khó khăn, thỉnh thoảng phẫu thuật viên chính và phụ có thể nói chuyện với nhau về vài vấn đề không liên quan đến cuộc mổ miễn là không được xao lãng nhiệm vụ chính của mình. Tương tự như lúc lái xe, ta có thể nói chuyện với người cạnh bên nhưng hai tay không quên nhiệm vụ cầm vô lăng và mắt vẫn quan sát đường phía trước. Nhưng nếu đang phụ phẫu thuật viên chính đối phó với tình huống máu chảy ồ ạt hoặc những tình huống khó khăn khác, người phụ phải thật bình tĩnh và loại bỏ ngay những xao lãng khỏi đầu, tập trung tối đa và tích cực hỗ trợ phẫu thuật viên giải quyết vấn đề.
 
-#### 3.2.2. Trợ giúp mà không cản trở (*assist, don't inhibit*) hay gây mất an toàn
+#### Trợ giúp mà không cản trở (*assist, don't inhibit*) hay gây mất an toàn
 
 Trợ giúp hiệu quả đòi hỏi phải tập luyện để thành thạo các kỹ năng cơ bản từ cầm giữ các dụng cụ, kéo banh, mở và đóng vết mổ, đến cột chỉ, vén tạng, phối hợp với phẫu thuật viên chính bóc tách, cầm máu, cắt bỏ, khâu nối... Người phụ giỏi còn là người không có động tác thừa; sử dụng hết cả hai bàn tay trong phụ mổ; biết quan sát, nghe ngóng,... để giúp phẫu thuật viên phát hiện nguy cơ hay diễn biến bất thường trong mổ.
 
 Người phụ phải tránh để dụng cụ cản trở tầm nhìn của phẫu thuật viên chính, tránh cầm dụng cụ đưa qua đưa lại làm vướng phẫu trường, tránh va chạm vào tay của phẫu thuật viên chính khi đang trong các thì mổ. Khi đưa các dụng cụ sắc nhọn phải đúng cách, đảm bảo an toàn cho phẫu thuật viên; không đưa dụng cụ vòng ra sau lưng phẫu thuật viên.
 
-#### 3.2.3. Đoán trước được việc sắp làm
+#### Đoán trước được việc sắp làm
 
 Người phụ có kinh nghiệm là người sẽ đoán trước được việc mà phẫu thuật viên chính sẽ làm tiếp theo. Có nghĩa là khi phẫu thuật viên chính đang làm bước này, người phụ biết bước tiếp theo sẽ làm những gì để chủ động hỗ trợ hay yêu cầu dụng cụ viên chuẩn bị sẵn dụng cụ, tránh mất thời gian chờ đợi vì chờ đợi lâu có thể rất dễ dẫn đến bực bội, đôi khi gây căng thẳng trong lúc mổ. Ví dụ:
 
 - Trong phẫu thuật điều trị thoát vị, phẫu thuật viên chính cần phẫu tích túi thoát vị, do đó thường xuyên thay đổi vị trí bóc tách. Người phụ phải đoán được phẫu thuật viên sẽ bóc tách tiếp theo hướng nào để chủ động thay đổi vị trí kéo banh bộc lộ rõ phẫu trường, không chờ đến khi phẫu thuật viên chính yêu cầu (hình 3).
 - Khi phẫu thuật viên đang cột chỉ, người phụ phải nghĩ ngay đến việc cầm kéo để chuẩn bị cắt chỉ sau khi phẫu thuật viên cột xong....
 
-[Hình: Hình 3. Thao tác kéo banh linh động theo thao tác của phẫu thuật viên (✓) thay vì cố định một chỗ (X) (nguồn hình: Whalan [1])]
+[Hình: Hình 3. Thao tác kéo banh linh động theo thao tác của phẫu thuật viên (✓) thay vì cố định một chỗ (X) (nguồn hình: Whalan)]
 
 Với những ca mổ khó hoặc hiếm, phẫu thuật viên phụ nên đọc hay xem trước những bước phẫu thuật trong sách hay băng video, ghi nhớ nó hay hình dung sẵn trong đầu. Khi phụ mổ sẽ đỡ lạ lẫm, lúng túng.
 
-### 3.2.4. Làm việc trên tinh thần đồng đội
+### Làm việc trên tinh thần đồng đội
 
 Một ê-kíp làm việc trong ca mổ chẳng khác nào ngồi chung một con thuyền. Một người chểnh mảng có thể làm con thuyền tiến chậm, đòi hỏi những người khác phải dốc sức. Một người làm sai có thể làm đắm con thuyền, gây hiểm họa đến toàn bộ ê-kíp. Vậy nên, người phụ mổ phải nghĩ và làm trên tinh thần đồng đội, chia sẻ trách nhiệm chung, mỗi người làm tốt vai trò của mình cũng như hỗ trợ, bảo vệ cho nhau. Thành công là của cả ê-kíp mổ.
 
-### 3.2.5. Biết được hạn chế của mình
+### Biết được hạn chế của mình
 
 Không có ai hoàn hảo mọi thứ. Người mới vào nghề càng ít kinh nghiệm: cột chỉ chưa thạo, kẹp cầm máu chưa nhanh, bối rối trước tình huống khó khăn, phức tạp... Nếu thấy không đủ kinh nghiệm, có thể gợi ý hay xin phép phẫu thuật viên chính gợi thêm người phụ có kinh nghiệm hơn vào giúp. Bản thân mình vẫn không rời cuộc mổ, bước lùi xuống một chút, làm người phụ thứ 2, vừa trợ giúp trong khả năng mình, vừa quan sát và học tập thêm ở người có kinh nghiệm hơn mình.
 
@@ -2019,7 +2019,7 @@ Sau đây là tóm lược các bước thông thường một cuộc mổ:
 17. Gây tê vùng sau mổ (nếu cần).
 18. Chuyển bệnh sang giường và chuyển sang phòng hồi sức sau mổ (người phụ nên giúp chuyển bệnh, nhất là khi có nhiều ống dẫn lưu quan trọng, cho đến khi bệnh nhân đã ổn định vị trí tại phòng hồi sức).
 
-## 4. PHỤ MỔ TRONG PHẪU THUẬT NỘI SOI Ô BỤNG
+## PHỤ MỔ TRONG PHẪU THUẬT NỘI SOI Ô BỤNG
 
 Phẫu thuật nội soi bắt đầu xuất hiện từ cuối những năm 1980 và ngày càng phát triển mạnh mẽ trong nhiều chuyên ngành phẫu thuật trên thế giới. Tại Việt Nam, phẫu thuật nội soi được áp dụng từ đầu những năm 1990 và hiện đã phổ biến từ bệnh viện tuyến trung ương đến cơ sở. Vì thế, bên cạnh việc học cách phụ mổ mở, cần phải biết thêm về cách phụ mổ trong phẫu thuật nội soi. Những nguyên tắc chung khi tham gia phụ phẫu thuật nội soi cơ bản cũng giống như phụ mổ mở đã trình bày ở trên. Phần tiếp theo sẽ nói về một vài điểm khác biệt mà người phụ cần biết, chủ yếu là việc kiểm tra, lắp đặt dụng cụ, sắp đặt màn hình, đặt tư thế bệnh nhân, và nhất là cầm và điều khiển camera để có phẫu trường tốt nhất.
 
@@ -2036,43 +2036,43 @@ Bên cạnh dàn máy mổ nội soi là các dụng cụ, thiết bị khác nh
 
 Sau đây là những điều tối thiểu mà người phụ mổ nội soi cần biết để thao tác thích hợp:
 
-### 4.1. Hệ thống camera
+### Hệ thống camera
 
 Hệ thống này là dây dẫn gồm 2 đầu: 1 đầu sẽ gắn vào nguồn camera để ghi hình và nguồn camera sẽ xuất hình ảnh lên màn hình. Đầu còn lại là nơi gắn với ống soi, được thiết kế có kích thước phù hợp với tay người cầm và là nơi chúng ta gắn ống soi vào. Dây này không vô trùng nên cần lồng vào trong bao camera (bao vô trùng), sau đó mới được đặt lên vùng mổ.
 
 **Hình 4. Dàn máy nội soi (trái), dây camera (giữa), bao dây camera (phải).**
 
-## 4.2. Ống kính soi
+## Ống kính soi
 Gồm hệ thống thấu kính đặt trong cấu trúc ống kim loại, đường kính và chiều dài nhiều cỡ. Đầu ống soi thường được thiết kế 3 kiểu: nhìn thẳng ($0^0$), nhìn chếch $30^0$, và nhìn chếch $45^0$. Đuôi ống soi là nơi gắn vào đầu dây dẫn camera.
 
 Cách gắn: tùy thuộc vào thiết kế của nhà sản xuất, thường là xoay vòng tròn của dây gắn camera sang trái/phải hoặc ấn vòng này xuống dưới, sau đó đưa ống soi vào và buông vòng tròn này ra để cố định ống soi. Sau khi gắn, cần kiểm tra lại nơi cố định, đảm bảo không bị lỏng. Dùng băng dính cố định dây bao camera bên ngoài để đảm bảo vô trùng. Tiếp theo, gắn dây sáng vào ống soi ở vị trí mũi tên (hình 5).
 
 **Hình 5. Dây sáng và vị trí gắn dây sáng vào ống soi**
 
-## 4.3. Nguồn sáng
+## Nguồn sáng
 Hầu hết thế hệ máy nội soi hiện nay đều có nguồn sáng là hệ thống bóng đèn LED cho ánh sáng trắng, bên cạnh đó còn có bóng Halogen dự phòng khi bóng LED bị hư hoặc hết thời gian sử dụng. Nguồn sáng sau khi mở thường có thể điều chỉnh từ 30-50%, nếu không đủ sáng thì tăng độ nguồn sáng lên cao. Nếu vẫn không thấy đủ sáng, kiểm tra lại hệ thống đèn LED, dây dẫn sáng có quá cũ hay bị đứt và cuối cùng là ống soi có bị mờ, bị vỡ hay quá cũ.
 
-## 4.4. Hệ thống bơm khí CO₂
+## Hệ thống bơm khí CO₂
 Gồm bình nén đựng khí $\text{CO}_2$, dây dẫn vào máy bơm, máy bơm có thể điều chỉnh áp lực, dây dẫn vào van trên trocar. Phải luôn kiểm tra lượng khí còn lại trong bình trước khi mổ, hạn chế tình trạng hết $\text{CO}_2$ trong lúc mổ, gây mất thời gian chờ đợi.
 
 Một số phòng mổ có hệ thống $\text{CO}_2$ trung tâm. Khi đó chỉ cần kết nối máy bơm với van $\text{CO}_2$ âm tường.
 
-## 4.5. Cân bằng trắng (White balance)
+## Cân bằng trắng (White balance)
 Sau khi gắn dây sáng vào ống soi, bật nguồn sáng và bắt đầu thực hiện cân bằng trắng. Mục đích của việc này nhằm đưa màu sắc hiển thị trên màn hình về gần đúng với màu sắc của vật thể thực nhất. Tùy theo thiết kế nhà sản xuất mà nút cân bằng trắng này có thể nằm trên dây camera hoặc trên nguồn camera.
 
 Thực hiện: chiếu ống soi vào vật trắng (gạc, khăn mổ) cách khoảng vài cm, sau đó ấn và giữ nút cân bằng trắng và nhìn trên màn hình cho đến khi máy báo là hoàn thành.
 
-## 4.6. Chuẩn bị dụng cụ mổ nội soi
+## Chuẩn bị dụng cụ mổ nội soi
 Mỗi cuộc mổ đều cần có dụng cụ nội soi. Bộ dụng cụ cơ bản thường sử dụng như kềm phẫu tích, kẹp ruột, dụng cụ cầm giữ, kéo, móc đốt điện đơn cực, đốt lưỡng cực, ống hút, kẹp mang kim...Nhiều trường hợp mổ lớn cần phải sử dụng thêm dao cắt siêu âm (Harmonic scapel), Ligasure,...
 
 Tùy theo phương pháp mổ là gì, chúng ta sẽ sắp xếp vị trí các dụng cụ cho phù hợp. Ví dụ: trong phẫu thuật nội soi cắt ruột thừa, bộ ba gồm: dây sáng, ống dẫn $\text{CO}_2$, dây camera sẽ được đặt phía trên rốn; trong khi dây đốt điện, dây hút sẽ đặt phía dưới rốn. Đối với phẫu thuật nội soi cắt túi mật, bộ ba này sẽ đặt dưới rốn; dây hút và dây đốt điện lại được đặt trên rốn.
 
-### 4.6.1. Vị trí đặt máy và tư thế bệnh nhân
+### Vị trí đặt máy và tư thế bệnh nhân
 Thông thường lựa chọn vị trí đặt dàn máy nội soi cùng bên với tạng cần được phẫu thuật. Mổ cắt ruột thừa và túi mật nội soi thì đặt dàn máy ở ngang hông lưng phải của BN, trong khi mổ cắt dạ dày thì thường đặt bên trái hướng lên phía đầu, mổ cắt đại tràng chậu hông hay trực tràng đặt bên trái hướng xuống phía chân. Tuy nhiên, mổ thoát vị bẹn nội soi thì bất kể bên phải hay trái đều đặt dàn máy ngay phía dưới chân.
 
 Tư thế bệnh nhân trong phẫu thuật nội soi vô cùng quan trọng, chuẩn bị tư thế tốt sẽ giúp cuộc mổ diễn ra nhanh hơn. Tư thế bệnh nhân thay đổi tùy phương pháp mổ và từng thì mổ. Khi kê tư thế, cần lưu ý các vị trí đặt trocar thao tác và vị trí đứng của phẫu thuật viên chính, phẫu thuật viên phụ. Tránh kê bàn quá cao hoặc để góc dạng chân, dạng tay quá hẹp gây đụng chạm hay hạn chế biên độ cử động của tay phẫu thuật viên.
 
-### 4.6.2. Điều khiển camera
+### Điều khiển camera
 Điều khiển camera dường như là bước đầu tiên trong đường cong huấn luyện về phẫu thuật nội soi. Nên nhớ rằng, vai trò của người điều khiển camera cực kì quan trọng vì đó chính là con mắt nhìn của phẫu thuật viên. Vậy nên chúng ta cần hiểu rõ một số nguyên tắc khi điều khiển camera:
 
 - Di chuyển camera và ống soi nhẹ nhàng, chính xác, không va quẹt lên nội tạng hay dịch trong bụng, sẽ gây mờ camera, thậm chí gây tổn thương tạng (đặc biệt là tử cung ở phụ nữ có thai, đụng chạm mạnh vào tử cung gây tăng nguy cơ sẩy thai). Hướng di chuyển phải theo hướng tay phẫu thuật viên, thực hiện chậm rãi để phẫu thuật viên còn quan sát thấy dụng cụ thao tác của mình.
@@ -2098,9 +2098,9 @@ Lê Tiến Đạt, Nguyễn Văn Hải
 
 **Từ khóa:** bỏng, sốc bỏng.
 
-## 1. ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC
+## ĐỊNH NGHĨA VÀ DỊCH TỄ HỌC
 
-Bỏng là tình trạng tổn thương của da hoặc các mô hữu cơ khác do nhiệt gây ra. Bỏng xảy ra khi một vài hoặc tất cả các tế bào trong da hoặc các mô khác bị phá hủy bởi chất lỏng nóng (bỏng nước), các chất rắn nóng (bỏng tiếp xúc), hoặc ngọn lửa (bỏng do lửa). Ngoài ra các thương tích khác do bức xạ, phóng xạ, điện, ma sát hoặc tiếp xúc với hóa chất cũng được coi là bỏng <sup>[2]</sup>.
+Bỏng là tình trạng tổn thương của da hoặc các mô hữu cơ khác do nhiệt gây ra. Bỏng xảy ra khi một vài hoặc tất cả các tế bào trong da hoặc các mô khác bị phá hủy bởi chất lỏng nóng (bỏng nước), các chất rắn nóng (bỏng tiếp xúc), hoặc ngọn lửa (bỏng do lửa). Ngoài ra các thương tích khác do bức xạ, phóng xạ, điện, ma sát hoặc tiếp xúc với hóa chất cũng được coi là bỏng <sup></sup>.
 
 Bỏng là tổn thương phức tạp cần điều trị đa chuyên khoa và theo dõi liên tục vì những hậu quả của bỏng có thể gây sẹo nặng, hạn chế di chuyển, đôi khi phải cắt cụt chân hay tay thậm chí đe dọa đến tính mạng.
 
@@ -2118,15 +2118,15 @@ Bỏng có thể gặp ở mọi lứa tuổi nhưng nhiều nhất là ở tr�
 *Chú thích LMIC: các quốc gia thu nhập thấp và trung bình; HIC: các quốc gia thu nhập cao*
 *(Nguồn: WHO (2008) – Gánh nặng bệnh tật toàn cầu: cập nhật 2004).*
 
-Theo ước tính Gánh nặng Bệnh tật toàn cầu của Tổ chức Y Tế Thế giới, năm 2004 có 310.000 người tử vong vì bỏng do lửa, trong đó có 30% trường hợp dưới 20 tuổi. Bỏng liên quan đến lửa là nguyên nhân thứ 7 của tử vong trẻ em nhóm tuổi 5-14 tuổi. Trẻ em có nguy cơ tử vong do bỏng cao với tỷ lệ là 3,9 người chết/100.000 dân. Trẻ càng nhỏ thì nguy cơ tử vong càng cao, tỷ lệ này giảm dần theo độ tuổi nhưng tăng trở lại ở những người cao tuổi. Năm 2004, toàn thế giới ước tính có 95.772 người dưới 20 tuổi bị tử vong vì bỏng do lửa. Tỷ lệ tử vong ở các quốc gia có thu nhập thấp và trung bình cao gấp 9 lần so với các quốc gia có thu nhập cao. Phần lớn các trường hợp tử vong xảy ra tại những khu vực nghèo hơn trên thế giới, bao gồm cả Châu Phi và Đông Nam Á và các quốc gia thu nhập thấp và trung bình ở Địa Trung Hải <sup>[2]</sup>.
+Theo ước tính Gánh nặng Bệnh tật toàn cầu của Tổ chức Y Tế Thế giới, năm 2004 có 310.000 người tử vong vì bỏng do lửa, trong đó có 30% trường hợp dưới 20 tuổi. Bỏng liên quan đến lửa là nguyên nhân thứ 7 của tử vong trẻ em nhóm tuổi 5-14 tuổi. Trẻ em có nguy cơ tử vong do bỏng cao với tỷ lệ là 3,9 người chết/100.000 dân. Trẻ càng nhỏ thì nguy cơ tử vong càng cao, tỷ lệ này giảm dần theo độ tuổi nhưng tăng trở lại ở những người cao tuổi. Năm 2004, toàn thế giới ước tính có 95.772 người dưới 20 tuổi bị tử vong vì bỏng do lửa. Tỷ lệ tử vong ở các quốc gia có thu nhập thấp và trung bình cao gấp 9 lần so với các quốc gia có thu nhập cao. Phần lớn các trường hợp tử vong xảy ra tại những khu vực nghèo hơn trên thế giới, bao gồm cả Châu Phi và Đông Nam Á và các quốc gia thu nhập thấp và trung bình ở Địa Trung Hải <sup></sup>.
 
-## 2. PHÂN LOẠI BỎNG
+## PHÂN LOẠI BỎNG
 
 Việc hỏi bệnh sử cẩn thận giúp phân loại bỏng một cách chính xác.
 
-### 2.1. Theo nguyên nhân
+### Theo nguyên nhân
 
-#### 2.1.1. Bỏng do nhiệt
+#### Bỏng do nhiệt
 
 **Bỏng nước (scald burn):** do chất lỏng hoặc hơi nước gây ra. Đa số các trường hợp bỏng do nước thường ở phần thân và các bộ phận phía trên của cơ thể.
 
@@ -2138,13 +2138,13 @@ Việc hỏi bệnh sử cẩn thận giúp phân loại bỏng một cách chí
 
 **Bỏng điện:** đây là loại bỏng do dòng điện truyền qua cơ thể. Mức độ nặng phụ thuộc vào dạng dòng điện (xoay chiều hoặc một chiều), hiệu điện thế, cường độ dòng điện, điện trở của mô, hướng đi của dòng điện và thời gian tiếp xúc. Trong cơ thể điện trở tăng dần theo thứ tự như sau: mô thần kinh, mạch máu, cơ, da, gân, mô mỡ và xương.
 
-#### 2.1.2. Bỏng do hít (inhalation burn)
+#### Bỏng do hít (inhalation burn)
 
 Bỏng do hít là hậu quả của việc hít thở khí, hơi nước, chất lỏng nóng hoặc các sản phẩm độc hại cháy chưa hết gây ra. Chúng gây ra thương tích về nhiệt hoặc hóa chất cho khí quản và phổi. Loại bỏng này thường kèm theo bỏng da khoảng 20 – 35%. Bỏng hít là nguyên nhân tử vong phổ biến nhất trong số những trường hợp bị bỏng liên quan đến lửa.
 
 Theo nhiều báo cáo bỏng do nước, bỏng tiếp xúc ít nghiêm trọng hơn so với bỏng liên quan đến lửa. Tổn thương phổi do hít thường là nguyên nhân tử vong hàng đầu.
 
-## 2.2. Theo độ sâu
+## Theo độ sâu
 
 [Hình: Giải phẫu học lớp da
 - Lớp thượng bì
@@ -2186,7 +2186,7 @@ Hình 4. Bỏng độ 3
 
 Hình 5. Bỏng độ 4
 
-Đặc điểm nhận diện cũng như tiên lượng các độ bỏng được tóm tắt như sau <sup>[3]</sup>.
+Đặc điểm nhận diện cũng như tiên lượng các độ bỏng được tóm tắt như sau <sup></sup>.
 
 **Bảng 2. So sánh đặc điểm thương tổn bỏng theo độ sâu**
 
@@ -2198,11 +2198,11 @@ Hình 5. Bỏng độ 4
 | Bỏng độ 3 | Trắng nâu | Khô, dai | Mất cảm giác | Ghép da | Có |
 | Bỏng độ 4 | Nâu, than cháy | Khô | Mất cảm giác | Ghép da | Có |
 
-Đa số các tổn thương bỏng không đồng nhất về độ sâu. Các vùng khác nhau có độ sâu khác nhau. Đánh giá độ sâu của thương tổn bỏng lúc tiếp cận ban đầu thường không chính xác đặc biệt là bỏng độ 2 nông và độ 2 sâu <sup>[3, 4]</sup>.
+Đa số các tổn thương bỏng không đồng nhất về độ sâu. Các vùng khác nhau có độ sâu khác nhau. Đánh giá độ sâu của thương tổn bỏng lúc tiếp cận ban đầu thường không chính xác đặc biệt là bỏng độ 2 nông và độ 2 sâu <sup></sup>.
 
-## 2.3. Theo độ rộng hay diện tích
+## Theo độ rộng hay diện tích
 
-Diện tích của vết bỏng được tính là toàn bộ bề mặt bị bỏng, nghĩa là phần trăm của cơ thể bị bỏng. Phương pháp phổ biến nhất để xác định diện tích bỏng là quy tắc số 9. Quy tắc này quy định 9% đối với vùng đầu và cổ, 9% đối với cánh tay (bao gồm cả bàn tay), 18% đối với chân (bao gồm cả bàn chân) và 18% cho thân người (ngực bụng) và 18% cho hông lưng. Quy tắc số 9 được sử dụng cho người lớn và trẻ em trên 10 tuổi.<sup>[3-5]</sup>
+Diện tích của vết bỏng được tính là toàn bộ bề mặt bị bỏng, nghĩa là phần trăm của cơ thể bị bỏng. Phương pháp phổ biến nhất để xác định diện tích bỏng là quy tắc số 9. Quy tắc này quy định 9% đối với vùng đầu và cổ, 9% đối với cánh tay (bao gồm cả bàn tay), 18% đối với chân (bao gồm cả bàn chân) và 18% cho thân người (ngực bụng) và 18% cho hông lưng. Quy tắc số 9 được sử dụng cho người lớn và trẻ em trên 10 tuổi.<sup></sup>
 
 [Hình: Hình 5. Tính diện tích bỏng theo qui tắc số 9 cho người lớn và trẻ > 10 tuổi]
 - Đầu và cổ 9%
@@ -2237,7 +2237,7 @@ Tổng diện tích bề mặt của cơ thể bị ảnh hưởng phụ thuộc
 
 Việc ước tính diện tích của tổn thương bỏng rất quan trọng vì dựa trên diện tích này các nhà lâm sàng sẽ tính toán lượng dịch để bồi hoàn cho cơ thể và đây cũng là tiêu chuẩn để chuyển bệnh nhân đến khoa bỏng khi cần thiết.
 
-## 3. ĐÁNH GIÁ ĐỘ NẶNG CỦA BỎNG
+## ĐÁNH GIÁ ĐỘ NẶNG CỦA BỎNG
 
 Đánh giá độ nặng của bỏng chính xác sẽ cho quyết định điều trị đúng đắn và thích hợp. Có nhiều yếu tố ảnh hưởng đến độ nặng của bỏng.
 
@@ -2257,7 +2257,7 @@ Dựa vào việc hỏi bệnh sử có thể biết được tác nhân gây b�
 | --- | --- | --- |
 | Diện tích bỏng < 5%<br>Bỏng độ 4 < 2% | Diện tích bỏng 5-10%<br>Bỏng độ 4 # 2-5%<br>Bỏng điện thế cao<br>Nghi ngờ bỏng hít<br>Bỏng vòng quanh chi, thân<br>Có bệnh kèm theo (đái tháo đường...) | Diện tích bỏng > 10%<br>Bỏng độ 4 > 5%<br>Bỏng điện thế cao<br>Bỏng hít<br>Vùng bỏng là mặt, mắt, tai, cơ quan sinh dục, khớp<br>Chấn thương kèm theo |
 
-## 4. SINH LÝ BỆNH
+## SINH LÝ BỆNH
 
 Lớp da bao gồm 2 lớp chính là lớp thượng bì và lớp bì có các thành phần như: lông, tóc, móng, tuyến mồ hôi (Hình 1). Mặc dù lớp da chỉ dày vài milimet nhưng da là cơ quan rộng nhất trong cơ thể. Mỗi lớp trong cấu trúc của da đều có chức năng cụ thể (Bảng 5).
 
@@ -2303,13 +2303,13 @@ Mỗi giai đoạn cần được can thiệp đúng và đủ để hạn chế
     - Giảm máu đến thận --> Suy thận cấp --> Sốc bỏng
     - Giảm máu đến não --> Rối loạn tri giác --> Sốc bỏng
 
-## 5. XỬ TRÍ
+## XỬ TRÍ
 
 Bỏng có thể xảy ra trong cuộc sống lao động và sinh hoạt hằng ngày. Thương tổn thay đổi từ rất nhẹ, có thể tự hồi phục, đến những thương tổn nặng nề ảnh hưởng đến tính mạng của nạn nhân.
 
-Khi gặp tình huống bỏng cần phải nhanh chóng sơ cứu ban đầu, chuyển nạn nhân đến cơ sở y tế gần nhất.^{[3, 7-12]}
+Khi gặp tình huống bỏng cần phải nhanh chóng sơ cứu ban đầu, chuyển nạn nhân đến cơ sở y tế gần nhất.^{}
 
-### 5.1. Tại hiện trường
+### Tại hiện trường
 
 **Xử trí ban đầu gồm:**
 - Mau chóng cách ly nạn nhân ra khỏi tác nhân gây bỏng.
@@ -2325,7 +2325,7 @@ Khi gặp tình huống bỏng cần phải nhanh chóng sơ cứu ban đầu, c
   + Cởi bỏ trang sức và quần áo chặt.
   + Để tránh nhiễm trùng và mất dịch có thể che phủ vết bỏng bằng miếng vải sạch.
 
-### 5.2. Tại bệnh viện
+### Tại bệnh viện
 
 Những trường hợp bỏng nhẹ có thể điều trị ngoại trú
 - Vết bỏng: rửa sạch, cố gắng bảo tồn các bóng nước nếu được, băng kín với pommade Silverin (Sulfadiazine bạc) hay pommade betadin hay gạc mỡ betadin. Nếu bỏng vùng mặt, dùng pommade có kháng sinh Neomycin. Thay băng mỗi ngày, mỗi 2 ngày hay sau 7 ngày tùy điều kiện vết bỏng.
@@ -2338,7 +2338,7 @@ Những trường hợp bỏng nhẹ có thể điều trị ngoại trú
 - Đặt thông niệu đạo để theo dõi lượng nước tiểu.
 - Phát hiện các thương tổn do hít để xử lý kịp thời. Biểu hiện lâm sàng bao gồm: bỏng mặt, lông mũi cháy xém, đờm có than, khó thở, khò khè, phổi có ran, giảm oxy máu. X-quang ngực phát hiện tổn thương trên phim hay nội soi phế quản phát hiện than muội, viêm phù nề hoặc hoại tử niêm mạc.
 
-#### 5.2.1. Hồi sức tuần hoàn và bù dịch
+#### Hồi sức tuần hoàn và bù dịch
 
 Những thương tổn bỏng nhỏ có diện tích bỏng < 20% ở người lớn và < 10-15% ở trẻ em có thể bù dịch bằng đường uống.
 
@@ -2356,11 +2356,11 @@ Những thương tổn bỏng lớn hơn cần phải bù dịch đường tĩnh
 | Monafo | Dung dịch chứa đựng 250 mEq Na⁺, 150 mEq lactate, 100 mEq Cl⁻, tổng thể tích điều chỉnh theo lưu lượng nước tiểu | Dung dịch được chuẩn độ bằng 1/3 dung dịch muối đẳng trương, thể tích theo lưu lượng nước tiểu |
 | Galventon | Ringerlactate với thể tích 5000 ml/diện tích bỏng cộng với 2000 ml/diện tích da toàn bộ cơ thể, ½ thể tích trong 8 giờ đầu tiên | 3750 ml/diện tích bỏng cộng với 1500 diện tích da toàn bộ cơ thể |
 
-#### 5.2.2. Kháng sinh
+#### Kháng sinh
 
 Đối với những trường hợp bỏng nhẹ có thể dùng kháng sinh đường uống như Bactrim hay Cephalosporin thế hệ I hoặc II. Những trường hợp bỏng trung bình đến nặng cần phải phối hợp Cephalosporin thế hệ III với nhóm Aminoglycoside.
 
-#### 5.2.3. Điều trị đau
+#### Điều trị đau
 
 Đối với người lớn: tiêm tĩnh mạch morphine liều 2,5 – 10 mg. Đối với trẻ em liều morphine 0,1 – 0,2 mg/kg.
 
@@ -2368,7 +2368,7 @@ Những thương tổn bỏng lớn hơn cần phải bù dịch đường tĩnh
 
 Thuốc an thần đường uống, thuốc kháng Histamin có thể sử dụng trong 1 vài trường hợp bệnh nhân kích thích hay ngứa nhiều.
 
-### 5.2.4. Điều trị biến chứng
+### Điều trị biến chứng
 - Nhiễm trùng và nhiễm trùng huyết.
 - Xuất huyết tiêu hóa.
 - Tăng huyết áp.
@@ -2385,7 +2385,7 @@ Thuốc an thần đường uống, thuốc kháng Histamin có thể sử dụn
 - Các rối loạn hóa học tồn tại trước có thể gây khó khăn cho việc xử lý bỏng, phục hồi chậm và ảnh hưởng đến sự sống còn.
 - Chấn thương đi kèm, trong trường hợp thương tích đặt ra nguy cơ tử vong và thương tật lớn hơn.
 
-## 6. PHÒNG NGỪA BỎNG VÀ GIÁO DỤC KỸ NĂNG SƠ CỨU BAN ĐẦU
+## PHÒNG NGỪA BỎNG VÀ GIÁO DỤC KỸ NĂNG SƠ CỨU BAN ĐẦU
 
 ### Phòng ngừa bỏng
 - Sử dụng các thiết bị điện, nhiệt trong sinh hoạt phải tuân thủ các qui tắc an toàn. Kiểm tra, thay thế ngay khi thấy mất an toàn.
@@ -2396,7 +2396,7 @@ Thuốc an thần đường uống, thuốc kháng Histamin có thể sử dụn
 - Giáo dục cho người dân kiến thức và kỹ năng sống khi có tình huống cháy nổ.
 
 ### Sơ cứu ban đầu
-Nguyên tắc là làm mát bề mặt bỏng mà không gây sang chấn hay nhiễm bẩn thêm. Làm mát là một trong những phương pháp lâu đời nhất trong điều trị cấp cứu bỏng. Tại Việt Nam, một nghiên cứu so sánh các trẻ em được làm mát tức thì bằng nước sau bỏng với những trẻ không được làm mát sau bỏng cho thấy trẻ em được sơ cứu đúng cách thì tỷ lệ phải ghép da ít hơn 32%. Sau đây là những việc không nên làm và những việc phải làm trong sơ cứu bỏng [2, 3, 8, 10].
+Nguyên tắc là làm mát bề mặt bỏng mà không gây sang chấn hay nhiễm bẩn thêm. Làm mát là một trong những phương pháp lâu đời nhất trong điều trị cấp cứu bỏng. Tại Việt Nam, một nghiên cứu so sánh các trẻ em được làm mát tức thì bằng nước sau bỏng với những trẻ không được làm mát sau bỏng cho thấy trẻ em được sơ cứu đúng cách thì tỷ lệ phải ghép da ít hơn 32%. Sau đây là những việc không nên làm và những việc phải làm trong sơ cứu bỏng.
 
 | Những việc không được làm | Những việc phải làm |
 | --- | --- |
@@ -2494,12 +2494,12 @@ D. 144 mL
 
 *Từ khóa: rối loạn nước và điện giải, hội chứng tắc nghẽn đường thoát dạ dày, tắc ruột cơ học.*
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 Nôn ói là tình trạng các chất trong dạ dày bị đẩy ra ngoài do sự co bóp cùng một lúc của cơ hoành, cơ thành bụng và cơ trơn của dạ dày. Chất nôn có thể là thức ăn, dịch vị, dịch mật, thậm chí là máu. Trong phạm vi bài viết này, chúng tôi không đề cập đến trường hợp nôn ra máu *(xem thêm bài “chảy máu tiêu hóa”)*. Trường hợp bệnh nhân bị tắc nghẽn ở thực quản (ví dụ ung thư thực quản), thức ăn và dịch không xuống được dạ dày mà ứ đọng ở thực quản, khi quá đầy bệnh nhân sẽ trớ ra (hay còn gọi là ợe ra), không được xem là nôn ói do không có sự tham gia của các cơ bụng, cơ trơn dạ dày.
 
 Buồn nôn là trạng thái khó chịu ở dạ dày, thôi thúc muốn nôn ra. Buồn nôn thường xuất hiện trước nôn, tuy nhiên cũng có khi hai triệu chứng này xuất hiện riêng lẻ. Nôn vọt được định nghĩa là khi nôn ói một cách bất ngờ, không kiểm soát được, không kèm triệu chứng buồn nôn báo trước.
 
-## 2. SINH LÝ BỆNH
+## SINH LÝ BỆNH
 Chức năng bình thường của đường tiêu hóa trên liên quan đến sự tương tác giữa dạ dày-ruột và hệ thống thần kinh trung ương. Chức năng vận động của dạ dày-ruột được kiểm soát bởi ba cấp độ chính: hệ thần kinh giao cảm và phó giao cảm, tế bào thần kinh não-ruột, các tế bào cơ trơn. Khi có rối loạn của một trong các thành phần này sẽ dẫn đến rối loạn vận động dạ dày-ruột.
 
 Nôn ói với số lượng ít thường không để lại hậu quả nghiêm trọng. Tuy nhiên khi nôn ói với lượng nhiều, một số biến chứng có thể xảy ra:
@@ -2510,12 +2510,12 @@ Nôn ói với số lượng ít thường không để lại hậu quả nghiê
 - **Viêm phổi hít:** hay gặp ở bệnh nhân lớn tuổi, tri giác kém, nằm liệt giường. Tiên lượng của viêm phổi hít rất xấu, tỉ lệ tử vong cao.
 - **Hội chứng Mallory Weiss:** khi bệnh nhân nôn ói nhiều lần, áp lực tại vùng thực quản-tâm vị tăng cao, gây xước, rách niêm mạc vùng này. Tình trạng điển hình là bệnh nhân sau nhiều lần nôn ói ra thức ăn, dịch tiêu hóa thì xuất hiện triệu chứng nôn ra máu, thường là đỏ tươi.
 
-## 3. BIỂU HIỆN LÂM SÀNG
+## BIỂU HIỆN LÂM SÀNG
 Một số tác giả phân biệt nôn ói cấp tính và mạn tính dựa vào thời gian biểu hiện triệu chứng. Nôn ói cấp tính là khi triệu chứng diễn ra trong vòng ≤ 1 tuần, và thường liên quan đến các nguyên nhân cấp tính như tắc ruột, ngộ độc, nhiễm trùng, tăng áp lực nội sọ...
 
 Bệnh nhân hiếm khi chỉ có triệu chứng nôn ói đơn thuần mà thường kèm những triệu chứng bất thường khác, và có thể có những rối loạn toàn thân. Khai thác bệnh sử và thăm khám đầy đủ sẽ giúp chẩn đoán nguyên nhân và tiên lượng độ nặng chính xác hơn.
 
-### 3.1. Nôn ói
+### Nôn ói
 Cần khai thác đầy đủ những tính chất của nôn ói như:
 - **Số lần nôn ói, ước lượng thể tích một lần nôn.** Không cần chính xác tuyệt đối, nhưng đây là những thông tin giúp tiên lượng độ nặng của nôn ói.
 - **Trước khi nôn** có cảm giác ợ nóng, buồn nôn, đầy bụng, khó chịu hay không?
@@ -2523,9 +2523,9 @@ Cần khai thác đầy đủ những tính chất của nôn ói như:
 - **Thời điểm nôn:** nôn ói thường xuất hiện vào thời điểm nào trong ngày? và đặc biệt là có liên quan gì đến bữa ăn hay không? Nôn xuất hiện sau bữa ăn (có thể ngay sau ăn, hoặc 1-2 giờ sau ăn) cũng giúp dự đoán khả năng có tắc nghẽn ống tiêu hóa.
 - **Chất nôn:** nôn ra thức ăn cũ, dịch vị (cảm giác chua miệng), dịch mật (cảm giác đắng miệng), dịch giống dịch phân (màu nâu đục, có mùi hôi), hoặc có máu hay không?
 
-### 3.2. Rối loạn toàn thân của nôn ói
+### Rối loạn toàn thân của nôn ói
 
-#### 3.2.1. Mất nước
+#### Mất nước
 
 Mức độ mất nước có thể từ nhẹ đến nặng, và đôi khi là hậu quả của nhiều vấn đề chứ không phải chỉ của nôn ói. Ví dụ như bệnh nhân tắc ruột có thể nôn ói 1, 2 lần nhưng mức độ mất nước nặng là do thay đổi tính thẩm thành mạch của ruột. Mức độ nặng nhất của mất nước là sốc giảm thể tích.
 
@@ -2541,7 +2541,7 @@ Mức độ mất nước có thể từ nhẹ đến nặng, và đôi khi là 
 | Nếp véo da* | Mất nhanh | Mất chậm < 2" | Rất chậm > 2" |
 | Chẩn đoán | Không mất nước | Có 2 dấu hiệu trở lên, ít nhất 1 dấu hiệu *: Mất nước nhẹ, trung bình | Có 2 dấu hiệu trở lên, ít nhất 1 dấu hiệu *: Mất nước nặng |
 
-#### 3.2.2. Mất điện giải
+#### Mất điện giải
 
 **Hạ Natri máu:** hạ Natri máu là một nguyên nhân gây nôn ói, ngược lại, nó cũng là hậu quả của nôn ói. Hầu hết các trường hợp hạ Natri máu đều không xuất hiện triệu chứng lâm sàng, trừ trường hợp Natri máu giảm dưới 120 mEq/l. Nếu giảm Natri nhanh, dù nồng độ Natri huyết tương > 120 mEq/l vẫn xuất hiện các triệu chứng tổn thương thần kinh trung ương với triệu chứng: đau đầu, buồn nôn, nôn, cảm giác mệt mỏi khó chịu, kích thích vật vã, rối loạn tri giác, co giật...
 
@@ -2549,27 +2549,27 @@ Mức độ mất nước có thể từ nhẹ đến nặng, và đôi khi là 
 
 **Kiềm chuyển hóa:** thường đi kèm và làm nặng thêm tình trạng hạ Kali máu do kiềm chuyển hóa làm di chuyển Kali từ máu vào tế bào. Ngoài ra còn gây giảm Calci máu, giảm thông khí phế nang (toan hô hấp) bù trừ gây thiếu oxy máu, co thắt tiểu động mạch gây giảm lưu lượng máu não và động mạch vành.
 
-### 3.3. Một số triệu chứng kèm theo thường gặp
+### Một số triệu chứng kèm theo thường gặp
 
-#### 3.3.1. Đau bụng
+#### Đau bụng
 
 Trong các triệu chứng đi kèm nôn ói, đau bụng là triệu chứng có tần suất thường gặp nhất, và là triệu chứng giúp nghi ngờ nôn ói có liên quan đến hệ tiêu hóa. Đau quặn cơn, xảy ra khi tạng rỗng bị căng dãn, co thắt, thường gặp hơn đau liên tục. Trong những trường hợp đau quặn cơn như giai đoạn đầu của viêm ruột thừa, cơn đau quặn mật, nôn ói được xem như phản ứng của cơ thể khi thần kinh đối giao cảm bị kích thích quá mức. Một số trường hợp nôn ói nhiều lần cũng gây đau bụng do co cơ thẳng bụng quá mức.
 
-#### 3.3.2. Hội chứng tắc nghẽn đường thoát dạ dày (Gastric Outlet Obstruction)
+#### Hội chứng tắc nghẽn đường thoát dạ dày (Gastric Outlet Obstruction)
 
 Hẹp môn vị và tắc tá tràng thường được gộp chung lại gọi là hội chứng tắc nghẽn đường thoát dạ dày. Hội chứng này giai đoạn đầu biểu hiện mơ hồ với ăn không tiêu, đầy bụng, ợ hơi, ợ chua sau ăn, cảm giác buồn nôn sau ăn. Đến khi tắc nghẽn rõ ràng hơn, bệnh nhân khó chịu, buồn nôn thường xuyên sau ăn, nôn ra thức ăn cũ không tiêu hóa được (có thể xảy ra muộn, sau ăn 2-4 giờ). Bệnh nhân có xu hướng tự móc họng để nôn ra cho dễ chịu. Đối với tắc nghẽn vùng môn vị hoặc tá tràng phía trên bóng Vater, bệnh nhân không thấy đắng miệng do chất nôn không có dịch mật. Đây cũng là đặc điểm để phân biệt với tắc nghẽn ở vị trí thấp hơn.
 
-#### 3.3.3. Hội chứng tắc ruột
+#### Hội chứng tắc ruột
 
 Hội chứng tắc ruột xảy ra khi có tắc nghẽn ở ruột non hoặc ruột già. Tứ chứng kinh điển của tắc ruột bao gồm đau bụng quặn cơn, nôn ói, bí trung đại tiện và trướng bụng. Tắc ruột càng cao thì triệu chứng nôn ói càng rõ rệt. Đối với tắc ruột thấp hoặc tắc ruột đến muộn, bệnh nhân có thể nôn ói ra dịch giống dịch phân.
 
-#### 3.3.4. Rối loạn tri giác
+#### Rối loạn tri giác
 
 Bất cứ bệnh nhân nào nôn ói có kèm rối loạn tri giác hoặc dấu thần kinh định vị, co giật... đều phải nghĩ đến nguyên nhân liên quan đến thần kinh trung ương. Tăng áp lực nội sọ do bất kỳ nguyên nhân nào cũng có thể gây nôn ói với tính chất đặc trưng là nôn vọt. Một số nguyên nhân khác liên quan đến thần kinh như sử dụng thuốc gây nghiện, say rượu, hôn mê gan...
 
 Một số triệu chứng khác cũng có thể gặp ở bệnh nhân nôn ói giúp gợi ý nguyên nhân như: mệt, hồi hộp đánh trống ngực (cường giáp); cảm giác nghén, trễ kinh (thai kỳ); phù, tiểu ít (hội chứng urê huyết cao)...
 
-# 4. NGUYÊN NHÂN GÂY NÔN ÓI
+# NGUYÊN NHÂN GÂY NÔN ÓI
 
 Có rất nhiều nguyên nhân gây nôn ói, từ những nguyên nhân liên quan đến hệ tiêu hóa, hệ thần kinh trung ương, đến những rối loạn chuyển hóa toàn thân. Một số nguyên nhân thường gặp được tóm tắt trong bảng sau:
 
@@ -2597,7 +2597,7 @@ Có rất nhiều nguyên nhân gây nôn ói, từ những nguyên nhân liên 
 | **Liên quan đến thuốc và độc chất** | Một số thuốc: kháng sinh, nhóm thuốc phiện, thuốc tránh thai, thuốc điều trị rối loạn nhịp tim, thuốc hóa trị...<br>Một số độc chất: rượu, khí CO, kim loại nặng... | Tiền căn sử dụng thuốc, hóa trị, có uống rượu, hoặc tiếp xúc độc chất. |
 | **Nhóm nguyên nhân khác** | Nhồi máu cơ tim cấp<br>Suy tim sung huyết<br>Xạ trị | Có triệu chứng của nhồi máu cơ tim hay suy tim<br>Đang xạ trị |
 
-## 5. TIẾP CẬN CHẨN ĐOÁN LÂM SÀNG
+## TIẾP CẬN CHẨN ĐOÁN LÂM SÀNG
 
 **Nôn ói là một triệu chứng rất không đặc hiệu do có rất nhiều nguyên nhân có thể gây ra nôn ói. Chính vì vậy trong thực tế lâm sàng, để tiếp cận chẩn đoán, thông thường ta lựa chọn những triệu chứng khác đặc hiệu hơn để biện luận (nếu có), như đau bụng, vàng da, bí trung đại tiện...**
 
@@ -2616,9 +2616,9 @@ Dưới đây là một cách tiếp cận nôn ói có thể được áp dụn
 
 (*): *đau bụng trước hoặc cùng lúc nôn, trừ những trường hợp đau cơ bụng do nôn ói quá nhiều*
 
-## 6. MỘT SỐ CẬN LÂM SÀNG LIÊN QUAN
+## MỘT SỐ CẬN LÂM SÀNG LIÊN QUAN
 
-### 6.1. Xét nghiệm
+### Xét nghiệm
 Xét nghiệm sinh hóa máu khá quan trọng đối với bệnh nhân nôn ói trong việc phát hiện ra những rối loạn toàn thân.
 - **Mất nước:** tăng các chỉ số Hct, Hgb (cô đặc máu); tăng các chỉ số Ure, Creatinine (suy thận cấp trước thận).
 - **Mất điện giải:** giảm Natri, Kali, Clo và Calci máu.
@@ -2626,7 +2626,7 @@ Xét nghiệm sinh hóa máu khá quan trọng đối với bệnh nhân nôn ó
 
 Ngoài ra, một số xét nghiệm sinh hóa giúp chẩn đoán nguyên nhân nôn ói: Amylase/Lipase trong viêm tụy cấp, $\text{NH}_3$ trong trường hợp nôn ói do rượu, đường huyết, hormon tuyến giáp, hormon Beta HCG...
 
-### 6.2. Nội soi dạ dày và X-quang dạ dày cản quang
+### Nội soi dạ dày và X-quang dạ dày cản quang
 Đối với nôn ói do tắc đường thoát dạ dày (hẹp môn vị, tắc tá tràng), nội soi dạ dày là tiêu chuẩn vàng để chẩn đoán. Nội soi dạ dày giúp chẩn đoán xác định tắc nghẽn, chẩn đoán nguyên nhân, can thiệp giải áp (nong, đặt stent). **Tuy nhiên nếu là tắc ruột, nội soi dạ dày lại là chống chỉ định** do việc bơm hơi khi nội soi sẽ làm tăng tình trạng trướng các quai ruột ở dưới.
 
 Tương tự nội soi, X-quang dạ dày có uống cản quang (Barit hoặc cản quang tan trong nước) cũng chống chỉ định trong trường hợp tắc ruột hoàn toàn. Trước khi nội soi dạ dày phát triển, X-quang dạ dày được xem như tiêu chuẩn vàng trong chẩn đoán tắc đường thoát dạ dày. Nhược điểm của X-quang dạ dày là chỉ thấy chỗ hẹp nhưng khó xác định được bản chất sang thương (lành tính hay ác tính), không can thiệp được.
@@ -2635,7 +2635,7 @@ Tương tự nội soi, X-quang dạ dày có uống cản quang (Barit hoặc c
 
 [Hình: Hình ảnh hẹp môn vị do ung thư trên X quang dạ dày]
 
-### 6.3. Phương tiện hình ảnh học khác
+### Phương tiện hình ảnh học khác
 X-quang bụng đứng không sửa soạn được chỉ định trên bệnh nhân nôn ói nghi ngờ có hội chứng tắc ruột. Hình ảnh điển hình của tắc ruột cơ học trên phim X-quang là các quai ruột giãn và có những mực nước hơi chênh nhau. Tuy nhiên một phim X-quang bình thường cũng không thể loại trừ tắc ruột cơ học. Trong trường hợp viêm tụy cấp, một số trường hợp có thể thấy hình ảnh quai ruột canh gác trên phim X-quang. Đối với tắc nghẽn đường thoát dạ dày, phim X-quang bụng đứng không sửa soạn có thể cho thấy hình ảnh bóng dạ dày giãn to.
 
 [Hình: Mức nước hơi trong tắc ruột]
@@ -2650,7 +2650,7 @@ Chụp cắt lớp vi tính (MSCT) vùng bụng chậu là một phương tiện
 
 [Hình: MSCT một trường hợp hẹp môn vị]
 
-## 7. KẾT LUẬN
+## KẾT LUẬN
 
 Trong thực hành lâm sàng, nôn ói là một triệu chứng thường gặp và có thể do rất nhiều nguyên nhân khác nhau gây nên, từ đường tiêu hóa cũng như ngoài đường tiêu hóa. Nôn ói có thể là triệu chứng chính của bệnh, như hẹp môn vị do loét dạ dày, và cũng có thể chỉ là triệu chứng phụ của một tình trạng nguy hiểm hơn nhiều, như thiếu máu mạc treo ruột hay xuất huyết não. Hiểu được sinh lý bệnh của nôn ói và nhớ những nhóm nguyên nhân gây nôn ói giúp ta có hướng tiếp cận chẩn đoán chính xác và phát hiện sớm những biến chứng.
 
@@ -2736,36 +2736,36 @@ D. U ruột non
 
 *Từ khóa: nuốt khó, nuốt đau, áp lực thực quản, hẹp thực quản, co thắt tâm vị, ung thư thực quản.*
 
-### 1. ĐỊNH NGHĨA
+### ĐỊNH NGHĨA
 
-Nuốt khó là cảm giác khó khăn hay chậm trễ trong quá trình nuốt thức ăn (đặc hay lỏng), xảy ra ngay trong những giây đầu tiên khi bệnh nhân bắt đầu động tác nuốt <sup>[1]</sup>. Nuốt khó được chia thành hai nhóm nguyên nhân chính bao gồm nuốt khó hầu họng và nuốt khó thực quản:
+Nuốt khó là cảm giác khó khăn hay chậm trễ trong quá trình nuốt thức ăn (đặc hay lỏng), xảy ra ngay trong những giây đầu tiên khi bệnh nhân bắt đầu động tác nuốt <sup></sup>. Nuốt khó được chia thành hai nhóm nguyên nhân chính bao gồm nuốt khó hầu họng và nuốt khó thực quản:
 
 - **Nuốt khó hầu họng:** người bệnh cảm thấy khó khăn ngay từ khi bắt đầu nuốt thức ăn.
 - **Nuốt khó thực quản:** người bệnh mô tả có cảm giác thức ăn như bị “tắc” hay “treo” ở vùng giữa ngực.
 
 Ngoài ra, trên lâm sàng cần phải phân biệt giữa nuốt khó và nuốt đau. **Nuốt đau là cảm giác nóng rát hay đau vùng sau xương ức khi thức ăn hay chất lỏng đi qua thực quản.**
 
-### 2. DỊCH TỄ HỌC
+### DỊCH TỄ HỌC
 
-Nuốt khó là một than phiền thường gặp, Eslick trong một nghiên cứu vào năm 2008 đã phỏng vấn 672 cá nhân ngẫu nhiên, ghi nhận có đến 16% người được khảo sát có biểu hiện nuốt khó trong cuộc sống hàng ngày <sup>[2]</sup>.
+Nuốt khó là một than phiền thường gặp, Eslick trong một nghiên cứu vào năm 2008 đã phỏng vấn 672 cá nhân ngẫu nhiên, ghi nhận có đến 16% người được khảo sát có biểu hiện nuốt khó trong cuộc sống hàng ngày <sup></sup>.
 
-Chen nhận thấy ở độ tuổi trên 65, tỉ lệ nuốt khó nhìn chung chiếm khoảng 15% dân số, và hơn phân nửa trong các trường hợp đó, nuốt khó ảnh hưởng nghiêm trọng đến chất lượng cuộc sống <sup>[3]</sup>. Và như vậy, trong bối cảnh bùng nổ dân số hiện nay, triệu chứng nuốt khó ngày càng trở nên thường gặp hơn.
+Chen nhận thấy ở độ tuổi trên 65, tỉ lệ nuốt khó nhìn chung chiếm khoảng 15% dân số, và hơn phân nửa trong các trường hợp đó, nuốt khó ảnh hưởng nghiêm trọng đến chất lượng cuộc sống <sup></sup>. Và như vậy, trong bối cảnh bùng nổ dân số hiện nay, triệu chứng nuốt khó ngày càng trở nên thường gặp hơn.
 
-### 3. SƠ LƯỢC GIẢI PHẪU
+### SƠ LƯỢC GIẢI PHẪU
 
 Các cơ quan thành phần chính tham gia quá trình nuốt gồm ổ miệng, hầu và thực quản:
 
-#### 3.1. Ổ miệng
+#### Ổ miệng
 
 Phía trước ổ miệng thông với bên ngoài qua khe miệng, phía sau thông với hầu qua eo họng, phía trên gồm khẩu cái cứng và khẩu cái mềm, phía dưới gồm xương hàm dưới, lưỡi và vùng dưới lưỡi, hai bên ổ miệng được giới hạn bởi má và môi.
 
-#### 3.2. Hầu
+#### Hầu
 
 Hầu là ngã tư của đường hô hấp và đường tiêu hóa đi từ nền sọ đến bờ dưới sụn nhẫn (ngang mức đốt sống cổ C6), dẹt từ trước ra sau, hẹp dần từ trên xuống.
 
 Hầu được chia làm ba phần chính: phần mũi, phần miệng và phần thanh quản; trong ba phần, phần miệng đóng vai trò quan trọng trong quá trình nuốt.
 
-#### 3.3. Thực quản
+#### Thực quản
 
 Thực quản tiếp nối hầu ở vùng cổ, đi qua trung thất trên và trung thất sau rồi chui qua lỗ thực quản của cơ hoành để nối với dạ dày qua lỗ tâm vị. Thực quản dài trung bình 25 cm, bình thường có dạng dẹt, khi đang nuốt thức ăn thì có dạng hình ống. Thực quản gồm ba lớp từ ngoài vào: lớp cơ (co dọc ở nông và cơ vòng ở sâu), lớp dưới niêm và lớp niêm mạc. Thần kinh lang thang chi phối nhu động thực quản thông qua đám rối thần kinh thực quản.
 
@@ -2782,7 +2782,7 @@ Thực quản tiếp nối hầu ở vùng cổ, đi qua trung thất trên và 
 - Phần thanh hầu
 - Thực quản
 
-## 4. CƠ CHẾ BỆNH SINH
+## CƠ CHẾ BỆNH SINH
 
 Quá trình nuốt bao gồm một chuỗi các động tác nối tiếp nhau nhằm mục đích đưa viên thức ăn đi từ miệng qua vùng hạ hầu rồi xuống thực quản. Động tác nuốt được chia thành ba giai đoạn riêng biệt và bất kì sự xáo trộn xảy ra ở giai đoạn nào cũng đều có thể dẫn đến nuốt khó.
 
@@ -2800,7 +2800,7 @@ Như vậy, nuốt khó dù ở vùng hầu họng hay thực quản đều là 
 - C
 - D
 
-## 5. PHÂN BIỆT NUỐT KHÓ HẦU HỌNG VÀ NUỐT KHÓ THỰC QUẢN
+## PHÂN BIỆT NUỐT KHÓ HẦU HỌNG VÀ NUỐT KHÓ THỰC QUẢN
 
 Trên lâm sàng, cần phải phối hợp nhiều triệu chứng để có thể phân biệt được giữa nuốt khó hầu họng và nuốt khó thực quản (Bảng 1). Ví dụ, người bệnh có biểu hiện ngạt thở hay ho ngay khi bắt đầu nuốt thức ăn có thể gợi ý nuốt khó hầu họng, và ngược lại người bệnh cảm thấy thức ăn như bị “treo” giữa ngực, ợ nóng hay nôn ói có thể gợi ý nhiều đến nuốt khó thực quản.
 
@@ -2816,7 +2816,7 @@ Trên lâm sàng, cần phải phối hợp nhiều triệu chứng để có th
 | Biểu hiện khó phát âm, nói giọng mũi | |
 | Hơi thở có mùi hôi/tiếng óc ách | |
 
-## 6. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Nguyên nhân gây nuốt khó và nuốt đau được trình bày trong bảng sau:
 
@@ -2864,9 +2864,9 @@ Nguyên nhân gây nuốt khó và nuốt đau được trình bày trong bảng
 | Hội chứng ngoại tháp | | |
 | Guillain - Barré | | |
 
-## 7. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 
-### 7.1. Bệnh sử
+### Bệnh sử
 
 Đối với bệnh nhân nuốt khó, việc hỏi bệnh sử chi tiết có thể giúp dự đoán chẩn đoán trong hầu hết các trường hợp. Bệnh sử cần khai thác các vấn đề:
 - Nuốt khó có liên quan đến thức ăn đặc, lỏng hay cả hai?
@@ -2877,7 +2877,7 @@ Nguyên nhân gây nuốt khó và nuốt đau được trình bày trong bảng
 - Có tiền sử phẫu thuật hay xạ trị (ví dụ phẫu thuật Nissen)?
 - Có bị sụt cân hay không?
 
-Người bệnh thường mô tả không chính xác vị trí nuốt khó. Bệnh nhân có thể than phiền cảm thấy thức ăn vướng ở vùng cổ hay giữa ngực nhưng nguyên nhân gây nuốt khó thường không phải nằm ở ngay vùng này mà nguyên nhân nuốt khó ở thực quản chiếm đến 80% trong những trường hợp này [4].
+Người bệnh thường mô tả không chính xác vị trí nuốt khó. Bệnh nhân có thể than phiền cảm thấy thức ăn vướng ở vùng cổ hay giữa ngực nhưng nguyên nhân gây nuốt khó thường không phải nằm ở ngay vùng này mà nguyên nhân nuốt khó ở thực quản chiếm đến 80% trong những trường hợp này.
 
 Nếu biết được bệnh nhân nuốt khó có liên quan đến loại thức ăn gì sẽ rất hữu ích trong chẩn đoán. Ví dụ, nuốt khó chỉ xuất hiện khi dùng thức ăn đặc gợi ý đến tắc nghẽn cơ học. Nuốt khó cả thức ăn đặc lẫn chất lỏng gợi ý nhiều đến các bệnh liên quan đến nhu động bất thường của thực quản (co thắt tâm vị...). Nuốt khó thức ăn đặc diễn tiến ngày càng tăng đi kèm với sụt cân có thể là dấu hiệu báo hiệu một bệnh lí ác tính.
 
@@ -2889,13 +2889,13 @@ Bệnh nhân có tiền căn ung thư đã được xạ trị vùng hầu họn
 
 Tiền căn sử dụng thuốc của bệnh nhân cũng đóng vai trò rất quan trọng vì các thuốc này có thể ảnh hưởng đến dẫn truyền thần kinh cơ ở trung ương hay ngoại biên, chức năng thần kinh, chức năng cơ hay sự tiết nuốt bọt...mà những nguyên nhân này đều có thể dẫn đến nuốt khó ⁽⁵⁾. Ví dụ, một thuốc có tác động đối vận dopamin trung ương (phenothiazide, metoclopramide) có thể dẫn đến triệu chứng ngoại tháp gây nuốt khó. Các thuốc như kháng sinh, kháng viêm không steroid, biphosphonate, sắt sulfat có thể gây tổn thương trực tiếp đến niêm mạc thực quản dẫn đến nuốt khó (Bảng 3).
 
-### 7.2. Khám lâm sàng
+### Khám lâm sàng
 
 Đối với bệnh nhân nuốt khó, cần khám kỹ khoang miệng, đầu cổ, hạch bạch huyết, tuyến giáp cũng như khám thần kinh một cách đầy đủ. Các dấu hiệu của các bệnh hệ thống (bệnh mô liên kết hay bệnh chuyển hóa) cần phải được ghi nhận.
 
 Đối với bệnh nhân nghi ngờ nuốt khó hầu họng, có thể cho bệnh nhân uống nước ngay tại giường bệnh để đánh giá. Những bệnh nhân này sẽ được cho uống 30ml nước ở tư thế đứng thẳng. Người thầy thuốc sau đó sẽ quan sát quá trình nuốt của bệnh nhân có bị khó khăn không, có bị trào nước ra mũi, ho ngay khi nuốt (hay trong khoảng 1 phút kể từ bắt đầu nuốt), và đồng thời **kiểm tra vấn đề phát âm để xem xét có phải nuốt khó có phải do nguyên nhân thần kinh hay không.**
 
-### 7.3. Hình ảnh học
+### Hình ảnh học
 
 **Chụp X - quang nuốt ba - rít (barium swallow)** rất hữu ích trong đánh giá bệnh nhân nuốt khó vì có thể khảo sát được mức độ làm trống thực quản, loại thoát vị qua khe hoành, các dạng chít hẹp, vòng nhẫn thực quản, viêm thực quản cũng như nhu động và mức độ trào ngược thực quản. Có thể cho bệnh nhân nuốt viên ba - rít (loại
 
@@ -2928,7 +2928,7 @@ Tiền căn sử dụng thuốc của bệnh nhân cũng đóng vai trò rất q
       - Bất thường nơ ron vận động --> Nội soi ống soi mềm đánh giá quá trình nuốt - Đo áp lực hầu họng thực quản
       - Bất thường cấu trúc/niêm mạc --> Nội soi ống soi mềm khoang mũi- Hội chẩn bác sĩ tai mũi họng
 
-## 8. CHẨN ĐOÁN PHÂN BIỆT
+## CHẨN ĐOÁN PHÂN BIỆT
 
 Trên lâm sàng, có thể nhận biết được một số bệnh thường gặp có biểu hiện nuốt khó [8]:
 
@@ -3011,7 +3011,7 @@ Hoàng Đình Tuy, Nguyễn Võ Vĩnh Lộc
 5. Xử trí ban đầu cho bệnh nhân đau bụng cấp.
 **Từ khoá:** đau bụng cấp, bụng ngoại khoa.
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 
 Đau bụng cấp là tình trạng đau ở vùng bụng xuất hiện trong vòng 7 ngày, không liên quan đến chấn thương và cần được chăm sóc khẩn cấp.
 
@@ -3023,7 +3023,7 @@ Hoàng Đình Tuy, Nguyễn Võ Vĩnh Lộc
 - Đau không thuộc 2 phân loại trên thì gọi là **đau bán cấp** và cần chẩn đoán phân biệt với các nguyên nhân đau bụng cấp và mạn tính.
 - Đau bụng ở người đau bụng mạn tính với tình trạng toàn thân không ổn định nên được xem là đau bụng cấp vì đây có thể do sự trở nặng của nguyên nhân mạn tính hay nguyên nhân mới.
 
-## 2. TIẾP CẬN BỆNH NHÂN ĐAU BỤNG CẤP
+## TIẾP CẬN BỆNH NHÂN ĐAU BỤNG CẤP
 
 Việc quan trọng nhất của nhân viên y tế chăm sóc ban đầu là cần xác định bệnh nhân có cần can thiệp ngoại khoa khẩn cấp hay không.
 
@@ -3044,7 +3044,7 @@ Bệnh nhân ít khẩn cấp sẽ được gửi đến bác sĩ chuyên khoa s
 
 Khi tình trạng bệnh nhân ổn định hay ổn định sau xử trí ban đầu thì các chẩn đoán phân biệt sẽ được xác định dựa vào các nhóm triệu chứng hay hội chứng để đưa ra cận lâm sàng thích hợp.
 
-## 2.1. Các dấu hiệu nguy hiểm
+## Các dấu hiệu nguy hiểm
 
 Cần phải chuyển ngay tới phòng cấp cứu đối với bệnh nhân đau bụng cấp có các biểu hiện nguy kịch tính mạng như sau:
 - Sinh hiệu không ổn định.
@@ -3055,21 +3055,21 @@ Những trường hợp này có thể cần dùng giảm đau, ngay cả khi đ
 
 Những chẩn đoán đầu tiên phải nghĩ đến ở bệnh nhân đau bụng cấp là các nguyên nhân cần can thiệp ngoại khoa khẩn cấp.
 
-## 2.2. Các hội chứng thường gặp
+## Các hội chứng thường gặp
 
 Bụng ngoại khoa được định nghĩa là những trường hợp sẽ diễn tiến nặng nhanh chóng nếu không được can thiệp ngoại khoa. Ba hội chứng cần can thiệp ngoại khoa khẩn đó là chảy máu ổ bụng, tắc ruột và viêm phúc mạc.
 
-### 2.2.1. Chảy máu ổ bụng
+### Chảy máu ổ bụng
 
 **Vỡ phình động mạch chủ bụng:** Thường gặp nam giới >65 tuổi, đau thượng vị hoặc quanh rốn lan sau lưng có thể kèm sốc. Khám có thể không còn sờ thấy khối phồng lớn, đập theo mạch như khi khối phồng chưa vỡ, thay vào đó là các dấu hiệu kích thích phúc mạc hay khối máu tụ lan rộng.
 
 **Thai ngoài tử cung vỡ:** Nữ trong độ tuổi sinh sản, trễ kinh, có thể ra máu âm đạo, đau bụng hạ vị có thể kèm sốc.
 
-### 2.2.2. Tắc ruột
+### Tắc ruột
 
 Điển hình với tứ chứng đau, nôn, bí, trướng. Khám lâm sàng có thể thấy vết mổ cũ, trướng bụng, dấu rắn bò, quai ruột nổi, nhu động ruột tăng hoặc mất hẳn, gõ vang hoặc sờ thấy u.
 
-### 2.2.3. Viêm phúc mạc
+### Viêm phúc mạc
 
 Bệnh nhân có vẻ mặt nhiễm trùng, đừ, nằm im, ít di chuyển vì đau, mạch nhanh nhỏ, sốt. Các dấu hiệu viêm phúc mạc từ nhẹ đến nặng theo thứ tự phản ứng dội, đề kháng thành bụng, co cứng thành bụng, cảm ứng phúc mạc.
 
@@ -3079,7 +3079,7 @@ Vị trí và diễn tiến của triệu chứng giúp thu hẹp chẩn đoán 
 
 Chỉ khi loại trừ hẳn tình trạng bụng ngoại khoa thì mới xem xét tới các chẩn đoán khác. Bệnh nhân được nhịn ăn uống trong quá trình xác định có tình trạng bụng ngoại khoa hay không.
 
-## 2.3. Hỏi bệnh
+## Hỏi bệnh
 
 Bệnh sử cần được hỏi đầy đủ và theo đúng trình tự để tránh bỏ sót thông tin, đây là nền tảng để hướng tới chẩn đoán chính xác. Bệnh sử gồm các tính chất của đau bụng và các triệu chứng đi kèm. Ngoài ra tiền sử bệnh nội khoa, ngoại khoa và thói quen là các yếu tố cần khai thác.
 
@@ -3097,21 +3097,21 @@ Các câu hỏi cho bệnh nhân bao gồm:
 - Tiền căn bệnh nội hay ngoại khoa, nhất là nguy cơ tim mạch và phẫu thuật ổ bụng trước đó, các thuốc dùng thường xuyên (acetaminophen, aspirin, NSAID, corticoid, kháng đông,...).
 - Chu kì kinh nguyệt, cách tránh thai đối với bệnh nhân nữ.
 
-## 2.4. Thăm khám
+## Thăm khám
 
 Trình tự cấp cứu theo A,B,C cũng được áp dụng cho bệnh nhân đau bụng cấp. Có thể bệnh nhân đau bụng cấp cần can thiệp cấp cứu ban đầu ở đường thở, hô hấp, tuần hoàn (đặc biệt các bệnh nhân sốc nhiễm trùng). Đa số bệnh nhân yêu cầu được dùng thuốc giảm đau, tuy nhiên cần sử dụng thuốc hợp lý để tránh che lấp các dấu hiệu viêm phúc mạc.
 
 Quan sát khả năng xoay trở của bệnh nhân, kiểu thở, tư thế nằm, kiểu nằm và nét mặt bệnh nhân. Một bệnh nhân nằm im trên giường bệnh trong tư thế bào thai và hạn chế vận động hay nói chuyện với nét mặt lừ đừ gần như là biểu hiện của viêm phúc mạc. Một bệnh nhân đau quặn quại và thường xuyên thay đổi tư thế, có kiểu đau tạng rõ thường gặp trong tắc ruột hay viêm dạ dày ruột. Thở nhanh có thể là dấu hiệu của toan chuyển hóa do sốc. Rung nhĩ khi khám lâm sàng hoặc trên điện tim có thể gợi ý huyết khối động mạch mạc treo. Tất cả các bệnh nhân cần được thăm khám cẩn thận, toàn diện bất kể bệnh sử ra sao.
 
-### 2.4.1. Khám bụng
+### Khám bụng
 
 Khám bụng là chính yếu trong đánh giá bệnh nhân đau bụng cấp và nên được bắt đầu bằng nhìn. Cần bộc lộ toàn bộ ổ bụng, từ núm vú đến đùi. Những bệnh nhân béo nên được hỏi xem bụng có lồi hay trướng hơn bình thường không. Đánh giá âm ruột và tính chất của chúng nên được thực hiện trước khi sờ và gõ bụng. Để kết luận không nghe được âm ruột, người khám cần nghe ít nhất 2 phút và cần ít nhất ở 2 vị trí phần tư của ổ bụng. Người khám sờ bụng đồng thời quan sát biểu hiện trên mặt bệnh nhân, nếu có phản ứng đau, nên tìm bằng chứng của viêm phúc mạc (xem thêm bài Viêm phúc mạc).
 
-### 2.4.2. Khám sinh dục, trực tràng và khung chậu
+### Khám sinh dục, trực tràng và khung chậu
 
 Nên khám các cơ quan vùng chậu và sinh dục ngoài ở những bệnh nhân đau bụng cấp. Thăm trực tràng và âm đạo cung cấp thêm các ngả tiếp cận để sờ các tạng vùng chậu. Cần loại trừ các bệnh phụ khoa ở bệnh nhân nữ đau bụng cấp.
 
-## 2.5. Các xét nghiệm ban đầu
+## Các xét nghiệm ban đầu
 
 - Công thức máu.
 - Điện giải đồ, BUN, Creatinine/máu, đường/máu.
@@ -3123,7 +3123,7 @@ Nên khám các cơ quan vùng chậu và sinh dục ngoài ở những bệnh n
 
 Các xét nghiệm ban đầu không giúp xác định tình trạng bụng ngoại khoa. Bụng ngoại khoa phải được chẩn đoán dựa vào lâm sàng.
 
-## 2.6. Chẩn đoán hình ảnh
+## Chẩn đoán hình ảnh
 
 Với thăm khám và các xét nghiệm ban đầu thì có thể chưa đưa ra được nguyên nhân gây nên tình trạng bụng ngoại khoa. Nếu bệnh nhân nặng, sốc hoặc dọa sốc thì cần hồi sức tích cực và tiến hành phẫu thuật ngay để chẩn đoán và xử trí tổn thương.
 
@@ -3137,11 +3137,11 @@ Các trường hợp còn lại nên được chẩn đoán xác định nguyên
 
 Đôi khi nội soi ổ bụng chẩn đoán được sử dụng sau khi các xét nghiệm không xác định được nguyên nhân của bụng ngoại khoa.
 
-## 2.7. Tiếp cận theo vị trí đau
+## Tiếp cận theo vị trí đau
 
 Chẩn đoán đau bụng cấp phụ thuộc vào vị trí đau, điều này giúp thu hẹp các chẩn đoán phân biệt.
 
-### 2.7.1. Đau hạ sườn phải
+### Đau hạ sườn phải
 
 Đau ¼ trên phải thường liên quan đến gan và đường mật.
 
@@ -3182,7 +3182,7 @@ Hình 1. Lưu đồ chẩn đoán đau bụng ở ¼ trên phải
 - Đau từ phổi hay vùng đáy màng phổi gồm các bệnh: viêm phổi, viêm mủ màng phổi, thuyên tắc phổi, nhồi máu phổi. Khám phổi có gõ đục, rale phổi, đông đặc phổi, tiếng cọ màng phổi. Nên cho xét nghiệm đánh giá tình trạng viêm (bạch cầu, CRP,...), chụp X-quang ngực, nếu cần chụp CT ngực.
 - Viêm các dây thần kinh liên sườn trong bệnh Herpes cũng có thể biểu hiện bằng đau bụng cấp.
 
-### 2.7.2. Đau thượng vị
+### Đau thượng vị
 
 Dựa vào bệnh sử nếu đau khởi phát đột ngột thì thường liên quan đến biến chứng thủng loét dạ dày-tá tràng, đến nguyên nhân từ đường mật hay tụy; nếu đau khởi phát từ từ thì khó chẩn đoán hơn.
 
@@ -3207,7 +3207,7 @@ Lưu ý:
 
 *Các nguyên nhân ngoài ổ bụng:* tương tự như trong phần nguyên nhân đau ¼ trên phải, lưu ý nhồi máu cơ tim.
 
-### 2.7.3. Đau hạ sườn trái
+### Đau hạ sườn trái
 
 Đa số đau hạ sườn trái thường do các nguyên nhân gây đau vùng thượng vị (như đã nói phần trên) gây ra hơn là nguyên nhân từ lách.
 
@@ -3218,7 +3218,7 @@ Lưu ý:
 - Áp xe lách: đau nhiều khi thăm khám, có thể đề kháng thành bụng kèm sốt. Hiếm gặp, thường kèm nhồi máu lách.
 - Nhồi máu lách: đau dữ dội, có thể kèm bệnh lý tăng đông, rối loạn nhịp nhĩ, lách to. Chẩn đoán dựa vào siêu âm bụng và chụp CT scan bụng.
 
-### 2.7.4. Đau hông lưng
+### Đau hông lưng
 
 *Nguyên nhân từ đường tiết niệu:*
 - Nhiễm trùng đường tiểu hay viêm đài bể thận: nhiễm trùng tiểu dưới thường có triệu chứng khó chịu vùng trên xương mu kèm tiểu gắt, lắt nhắt, buốt. Sốt (>38°C), đau hông lưng, buồn nôn hay nôn thì gợi ý nhiễm trùng tiểu trên.
@@ -3226,7 +3226,7 @@ Lưu ý:
 
 Các xét nghiệm gồm công thức máu, phân tích nước tiểu, siêu âm bụng, CT scan bụng chậu có cản quang tĩnh mạch.
 
-### 2.7.5. Đau bụng chung vùng quanh rốn
+### Đau bụng chung vùng quanh rốn
 
 Bệnh nhân nhập viện vì đau bụng cấp luôn cần được loại trừ tình trạng bụng ngoại khoa trước khi tiến hành các bước chẩn đoán khác. Có nhiều nguyên nhân gây đau bụng quanh rốn, một trong những nguyên nhân quan trọng cần loại trừ là **thiếu máu, hoại tử ruột do tắc mạch mạc treo**.
 
@@ -3234,7 +3234,7 @@ Trong tắc mạch mạc treo, bệnh nhân **đau nhiều, liên tục kèm nh�
 
 Sau đó, bệnh cảnh thiếu máu ruột rõ dần lên. Bệnh nhân có bạch cầu tăng, sốt, và tiêu chảy máu, khám bụng có dấu hiệu viêm phúc mạc hay liệt ruột. Tiền căn bệnh nhân có thể có xơ vữa mạch máu, suy tim ứ huyết, nhồi máu cơ tim, huyết áp thấp, giảm thể tích tuần hoàn, nhiễm trùng, phẫu thuật tim, rối loạn nhịp (rung nhĩ), có lọc máu hoặc có tiền sử bản thân hay gia đình mắc bệnh tăng đông hay huyết khối tĩnh mạch. CT scan bụng ban đầu thấy dày thành ruột, thiếu máu nuôi ruột, dấu hiệu huyết khối hay thuyên tắc mạch mạc treo ruột; ở giai đoạn trễ sẽ có mất tưới máu ruột, hơi trong thành ruột hay trong tĩnh mạch cửa.
 
-### 2.7.6. Đau hố chậu phải
+### Đau hố chậu phải
 
 *Nguyên nhân từ đường ruột:* viêm ruột thừa, viêm túi thừa, viêm hạch mạc treo, thiếu máu ruột....Viêm ruột thừa là chẩn đoán thường gặp nhất, cần phân biệt với viêm túi thừa vùng manh tràng và đại tràng lên. Bên cạnh các xét nghiệm ban đầu thì cần thêm siêu âm bụng và/hoặc CT scan bụng.
 
@@ -3249,7 +3249,7 @@ Sau đó, bệnh cảnh thiếu máu ruột rõ dần lên. Bệnh nhân có b�
     - Dương tính --> Thực hiện CT bụng có tiêm thuốc cản quang tĩnh mạch
     - Âm tính --> Kiểm tra nước tiểu, đại tràng và khung chậu
 
-### 2.7.7. Đau hố chậu trái và hạ vị
+### Đau hố chậu trái và hạ vị
 
 Đau hố chậu trái và hạ vị thường do các bệnh tiết niệu, sinh dục gây nên. Ngoài ra cũng nên chú ý đến viêm túi thừa và ung thư đại trực tràng, nguyên nhân thoát vị và các bệnh khớp háng. Viêm đại tràng tiết nhầy (một thể của hội chứng ruột kích thích) cũng có thể biểu hiện bằng đau bụng chủ yếu ở hố chậu phải hoặc trái. Ở bệnh nhân trên 40 tuổi, viêm túi thừa đại tràng và ung thư đại trực tràng là nguyên nhân hàng đầu gây đau hạ vị. Đau bụng cấp ở hố chậu trái và hạ vị ít khi có nguyên nhân cần can thiệp ngoại khoa cấp cứu.
 
@@ -3260,9 +3260,9 @@ Sau đó, bệnh cảnh thiếu máu ruột rõ dần lên. Bệnh nhân có b�
     - Có --> Thực hiện CT bụng có uống thuốc cản quang và tiêm cản quang tĩnh mạch hoặc điều trị thử bệnh lý túi thừa
     - Không --> Tìm các bệnh lý tiết niệu hoặc phụ khoa
 
-## 2.8. Tiếp cận đau bụng cấp ở một số đối tượng bệnh nhân đặc biệt
+## Tiếp cận đau bụng cấp ở một số đối tượng bệnh nhân đặc biệt
 
-### 2.8.1. Bệnh nhân nữ trong độ tuổi sinh sản và người già
+### Bệnh nhân nữ trong độ tuổi sinh sản và người già
 
 **Sơ đồ: Hình 4. Lưu đồ chẩn đoán đau bụng ở một số đối tượng bệnh nhân đặc biệt**
 - Phụ nữ đang trong độ tuổi sinh sản --> Thực hiện test thử thai
@@ -3278,11 +3278,11 @@ Sau đó, bệnh cảnh thiếu máu ruột rõ dần lên. Bệnh nhân có b�
 
 Chẩn đoán đau bụng ở người lớn tuổi thật sự là một thách thức. Tần suất bệnh và độ nặng cũng gia tăng ở độ tuổi này (ví dụ nguy cơ cao nhiễm trùng tiểu và bệnh lý liên quan túi thừa). Các trường hợp nhiễm trùng tiểu không triệu chứng, thủng tạng rỗng và thiếu máu ruột thường xuyên bị bỏ sót và chẩn đoán muộn ở bệnh nhân lớn tuổi với lý do biểu hiện lâm sàng không điển hình, bệnh nhân khó khai thác bệnh sử, dấu hiệu nặng của bệnh không rõ ràng. Vì vậy các bệnh lý có thể ảnh hưởng tính mạng, cần đặc biệt chú ý tránh bỏ sót hoặc chẩn đoán muộn ở nhóm bệnh nhân lớn tuổi kèm đau bụng là nhiễm trùng tiểu, thủng tạng rỗng và thiếu máu ruột.
 
-### 2.8.2. Bệnh nhân nhiễm HIV
+### Bệnh nhân nhiễm HIV
 
 Ngoài các nguyên nhân thường gặp (như viêm ruột thừa, viêm túi thừa...), cần chú ý một số nguyên nhân liên quan đến tình trạng suy giảm miễn dịch biểu hiện bởi giảm tế bào CD4 (nhất là khi CD4 < 100 tế bào/µL) như nhiễm trùng cơ hội gây viêm ruột hay viêm hạch mạc treo (do cytomegalovirus hay viết tắt là CMV, do *Mycobacterium avium* complex hay viết tắt là MAC, do cryptosporidium) và các u tân sinh (Kaposi sarcoma, lymphoma).
 
-# 3. TÓM TẮT
+# TÓM TẮT
 
 Đau bụng là triệu chứng thường gặp trong cấp cứu. Hầu hết bệnh lý là lành tính và tự hồi phục. Mục đích tiếp cận bệnh nhân đau bụng cấp nhằm xác định trường hợp nào cần ưu tiên can thiệp ngoại khoa khẩn để cứu mạng, trường hợp nào có thể làm chẩn đoán tỉ mỉ hơn để xử trí thích hợp theo nguyên nhân. Bệnh nhân đau bụng cấp kèm thay đổi sinh hiệu, nhất là huyết động, cần được nhanh chóng hồi sức, chẩn đoán và xử trí.
 
@@ -3348,7 +3348,7 @@ D. Chụp MRI ổ bụng
 
 **Từ khóa:** tắc ruột cơ học, tắc ruột thắt nghẹt, liệt ruột, giả tắc đại tràng cấp tính.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Bí trung đại tiện là hậu quả của tình trạng bế tắc hoặc ứ trệ lưu thông của ruột mà biểu hiện là hơi và phân không được tống ra ngoài qua hậu môn. Đây là triệu chứng hay lý do vào viện thường gặp trong cấp cứu bụng. Nhưng thực tế, ít khi bệnh nhân chỉ có đơn độc triệu chứng này mà thường đi kèm những triệu chứng khác như đau bụng, buồn nôn và nôn, trướng bụng tạo thành tứ chứng kinh điển của hội chứng tắc ruột. Cũng có khi bí trung đại tiện chỉ đi kèm với trướng bụng là chính trong mối liên hệ nhân quả: hễ bí đường ra thì phải ứ đọng ở trên dòng; các triệu chứng khác ít biểu hiện hoặc không rõ.
 
@@ -3356,9 +3356,9 @@ Bí trung đại tiện, như vậy, vừa là biểu hiện của tắc ruột 
 
 Tiếp cận chẩn đoán ở một bệnh nhân bí trung đại tiện đòi hỏi phải nắm vững chức năng sinh lý bình thường của ruột, sinh lý bệnh của trở ngại lưu thông ruột, khai thác kỹ bệnh sử và tiền sử, thăm khám đúng cách và cuối cùng là phân tích được mối liên liên quan giữa các triệu chứng, dấu hiệu,...ở từng người bệnh.
 
-## 2. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
-### 2.1. Tắc ruột cơ học
+### Tắc ruột cơ học
 
 Chia làm 3 loại theo cơ chế tắc: tắc ruột đơn thuần (chỉ có tắc lòng ruột), tắc ruột thắt nghẹt (lòng ruột bị nghẹt và mạch máu mạc treo bị thắt) và tắc ruột quai kín (ruột bị tắc ở hai đầu, mạch máu nuôi có thể bị thắt hay không). Nguyên nhân của tắc ruột cơ học, vì thế, rất đa dạng.
 
@@ -3403,7 +3403,7 @@ Hình 1. Một số nguyên nhân của tắc ruột đơn thuần: (A) Tắc ru
 
 [Hình: **Hình 6.** Xoắn đại tràng chậu hông chưa hoại tử: quai đại tràng giãn to (trái), nút xoắn (phải)]
 
-## 2.2. Liệt ruột (Paralytic ileus/adynamic obstruction), Giả tắc ruột
+## Liệt ruột (Paralytic ileus/adynamic obstruction), Giả tắc ruột
 
 Liệt ruột gây ra do sự thiếu vắng nhu động ruột vì rối loạn đường dẫn truyền thần kinh. Sự thiếu vắng nhu động ruột sẽ gây ra ứ trệ dịch và hơi trong lòng ruột.
 
@@ -3415,17 +3415,17 @@ Giả tắc ruột - mà thường nhất là giả tắc đại tràng hoặc h
 
 [Hình: Hình 7. Liệt ruột sau mổ viêm phúc mạc ruột thừa gây chèn ép khoang bụng: (A) bụng trướng rất căng, (B) ruột non và đại tràng đều dãn to, (C) và (D) ruột non đã có dấu hiệu thiếu máu. Các nhãn trong hình: A, B, C, D]
 
-# 3. SINH LÝ BỆNH
+# SINH LÝ BỆNH
 
 Gần như tất cả các bệnh nhân bí trung đại tiện đều có những rối loạn về sinh lý bệnh. Mức độ nặng của những rối loạn này phụ thuộc vào: nguyên nhân bí trung đại tiện là do tắc ruột hay liệt ruột, các triệu chứng đi kèm nhiều hay ít, thời điểm bệnh nhân đến bệnh viện sớm hay muộn, thể trạng bệnh nhân và các bệnh lý mạn tính đi kèm...Các rối loạn sinh lý chia làm 2 loại: rối loạn tại chỗ và rối loạn toàn thân.
 
-## 3.1. Rối loạn tại chỗ
+## Rối loạn tại chỗ
 
 **Trong lòng ruột:** Vì lưu thông ruột bị ứ trệ hay tắc nghẽn, nên các chất chứa đựng trong lòng ruột (hơi và dịch) bị ứ đọng. Ứ đọng làm tăng áp lực và giảm thông khí lòng ruột. Việc này sẽ kích hoạt sự giảm hấp thu và tăng bài tiết của niêm mạc ruột, hậu quả là mất nước vào lòng ruột. Ứ đọng trong lòng ruột một mặt sẽ gây nôn mà hậu quả là mất nước và rối loạn điện giải, một mặt sẽ làm vi trùng trong lòng ruột tăng sinh số lượng, sản xuất các độc tố. Khi quai ruột bị tắc kín, dịch trong lòng ruột chứa các sản phẩm của chuyển hóa yếm khí càng nhiều, kể cả vi trùng và độc tố nên càng nguy hại, nhất là khi bệnh nhân đến trễ, ruột đã bị hoại tử hay thủng/vỡ.
 
 **Trên thành ruột:** Áp lực trong lòng ruột ngày càng tăng sẽ đè xẹp các tiểu tĩnh mạch dẫn máu về trên thành ruột, hậu quả là tăng áp lực khu vực mao mạch, dẫn đến thoát dịch gây phù nề thành ruột và tăng áp lực mô kẽ, thoát dịch vào khoang phúc mạc. Nếu không được giải áp, tưới máu mô sẽ bị giảm, thành ruột sẽ bị hoại tử và thủng/vỡ gây viêm phúc mạc nhiễm trùng – nhiễm độc. Trong tắc ruột kiểu thắt nghẹt, quá trình đi đến hoại tử ruột diễn tiến nhanh hơn do có bị nghẹt mạch máu mạc treo (động mạch, tĩnh mạch hay cả hai); ngoài ra còn do quai ruột thắt nghẹt thường bị tắc cả 2 đầu (quai kín) nên ứ hơi và dịch trong quai không có chỗ giải thoát bớt, áp lực trong lòng ruột vì lẽ đó nhanh chóng tăng cao.
 
-## 3.2. Rối loạn toàn thân
+## Rối loạn toàn thân
 
 Quá trình ứ trệ lưu thông làm ức chế hấp thu dịch tiêu hóa trong lòng ruột - vốn được tiết ra mỗi ngày khoảng 7 – 8 lít. Kết hợp với sự tăng tiết dịch từ niêm mạc ruột vào lòng ống tiêu hóa, và thoát huyết tương vào khoang phúc mạc, làm bệnh nhân dễ rơi vào tình trạng mất nước, điện giải và cô đặc máu. Khi bệnh nhân đến muộn hay có nôn ói nhiều, tình trạng mất nước ngày càng nặng, thậm chí có thể dẫn đến suy thận trước thận.
 
@@ -3433,9 +3433,9 @@ Trướng ruột nhiều gây đè ép lên cơ hoành, có thể gây trở ng�
 
 Ngoài ra, như đã nói, khi tình trạng tắc nghẽn hay ứ trệ lưu thông ruột không được giải quyết, bệnh nhân có thể có dấu hiệu nhiễm trùng do tắc ruột đã có biến chứng viêm phúc mạc hay hoại tử ruột, thậm chí rơi vào choáng nhiễm trùng-nhiễm độc.
 
-# 4. TIẾP CẬN LÂM SÀNG
+# TIẾP CẬN LÂM SÀNG
 
-## 4.1. Hỏi bệnh sử
+## Hỏi bệnh sử
 
 Khi bí trung đại tiện là than phiền chính để vào viện, hỏi bệnh cần khai thác chi tiết về triệu chứng này. Lưu ý là trong bí trung và đại tiện thì bí trung tiện quan trọng hơn vì nhiều bệnh nhân táo bón có thể chỉ đi cầu 2 lần/tuần nhưng trung tiện thì phải có mỗi ngày. Phải hỏi:
 - Thói quen đi cầu lâu nay ra sao? mấy lần/ngày hay tuần?
@@ -3459,7 +3459,7 @@ Các triệu chứng đi kèm cần hỏi:
 
 - **Ngoài khai thác bệnh sử về bí trung đại tiện và những triệu chứng kèm**, cũng cần hỏi về ăn uống của bệnh nhân (loại thức ăn, cách ăn, có thể là yếu tố thuận lợi cho tắc ruột do bã), thuốc uống (thuốc giảm đau nhóm opiod, thuốc điều trị COPD,... có thể gây táo bón kéo dài mà có thể nhầm với tắc ruột).
 
-### 4.2. Khai thác tiền sử
+### Khai thác tiền sử
 
 Chú ý khai thác kỹ các tiền sử:
 - **Mổ bụng**: số lần mổ? mổ chương trình hay cấp cứu? nguyên nhân mổ? mổ vì ung thư? có lần nào mổ tắc ruột không? có đặt ống dẫn lưu ra ngoài? có bị biến chứng sau mổ?. Nên nhớ khoảng 60% tắc ruột cơ học là do dính ruột sau mổ.
@@ -3469,7 +3469,7 @@ Chú ý khai thác kỹ các tiền sử:
 - **Có khối phồng vùng bẹn, bìu, đùi, thành bụng, thay đổi theo tư thế hay ấn, chưa được điều trị phẫu thuật.**
 - **Có bị sỏi túi mật nhưng chưa điều trị?**
 
-### 4.3. Thăm khám
+### Thăm khám
 
 **Toàn thân**: lấy các chỉ số sinh tồn (mạch, HA, nhịp thở, thân nhiệt), để ý tìm các dấu hiệu mất nước (da khô, có dấu véo da, niêm mạc lưỡi và kết mạc mắt khô, lượng nước tiểu ít,...), dấu hiệu nhiễm trùng, sốc khi bệnh nhân đến muộn. Bệnh nhân ung thư giai đoạn trễ có thể có dấu hiệu thiếu máu, xanh xao, gầy sút. Sốt nhẹ 37,5º C – 38,5º C cũng có thể do tình trạng mất nước gây ra.
 
@@ -3497,9 +3497,9 @@ Khám răng ở người già (nhất là khi nghi ngờ bệnh cảnh của b�
 
 **Thăm hậu môn trực tràng**: ở đa số các trường hợp tắc ruột, bóng trực tràng sẽ rỗng, không có phân hay chỉ có rất ít. Thăm trực tràng còn giúp tìm thêm dấu hiệu gợi ý đến lồng ruột (có máu theo găng khi rút tay); phát hiện u trực tràng thấp, di căn vùng chậu do ung thư; phân biệt với viêm phúc mạc toàn thể do những nguyên nhân khác (túi cùng Douglas phồng và đau khi ấn).
 
-### 5. CẬN LÂM SÀNG
+### CẬN LÂM SÀNG
 
-#### 5.1. X-quang bụng không sửa soạn
+#### X-quang bụng không sửa soạn
 
 Thường là phương tiện chẩn đoán hình ảnh được chỉ định đầu tiên ở bệnh nhân nghi ngờ tắc ruột hay liệt ruột trên lâm sàng. Thường chụp ở tư thế đứng hay nếu không đứng được thì nằm nghiêng dù nhiều nơi trên thế giới chọn chụp ở tư thế nằm ngửa. Các dấu hiệu trên phim X-quang bụng không sửa soạn tư thế đứng của tắc ruột cơ học gồm:
 - Ruột giãn (đường kính ngang của ruột non ≥ 3cm, của đại tràng ≥ 5cm).
@@ -3526,7 +3526,7 @@ Hình ảnh X-quang bụng không sửa soạn của liệt ruột là trướng
 
 **Hình 12.** Hình ảnh X-quang bụng đứng của tắc đại tràng với mực nước hơi nằm dọc theo khung đại tràng: (trái) van HMT còn hiệu lực, chưa có trướng hơi ruột non; (phải) van HMT mất hiệu lực, ruột non trướng hơi.
 
-## 5.2. Chụp cản quang
+## Chụp cản quang
 
 Có 2 cách:
 - Chụp sau khi uống chất cản quang hay bơm chất cản quang qua ống thông mũi - dạ dày hay ống thông mũi - ruột: chỉ định trong tắc ruột cao hay bán tắc ruột non mà bệnh nhân còn ổn định trên lâm sàng. Cách này cho biết rõ vị trí tắc và mức độ tắc.
@@ -3536,13 +3536,13 @@ Chụp cản quang qua đường uống hay bơm qua thông không được khuy
 
 Hiện nay, chụp cản quang ngày càng ít được áp dụng do có các phương pháp chẩn đoán hình ảnh ưu việt hơn.
 
-## 5.3. Siêu âm
+## Siêu âm
 
 Siêu âm bụng là phương pháp hình ảnh dễ có, rẻ tiền, được áp dụng phổ biến trong chẩn đoán bụng cấp ngoại khoa trong đó có tắc ruột. Dấu hiệu siêu âm của tắc ruột cơ học là: (1) ruột dãn nằm kế ruột xẹp, và (2) ruột trên chỗ tắc tăng nhu động thể hiện bằng **dấu hiệu máy giặt** (washing machine sign). Siêu âm cũng có thể phát hiện được nguyên nhân gây tắc ruột, nhất là lồng ruột, và cũng có thể cho các dấu hiệu của TRTN như: quai ruột dãn nằm im lìm (để đầu dò 5 phút không thấy nhu động), thành ruột dày, báng bụng thành lập nhanh. Trong tắc đại tràng, siêu âm có thể thấy nhiều đốm echo dày trong lòng ruột dãn và ít sóng nhu động trong các quai ruột dãn này. Số liệu từ các báo cáo ở các trung tâm lớn cho thấy với tắc ruột hoàn toàn, độ nhạy của siêu âm bụng có thể ≥ 85% trong chẩn đoán xác định; tuy nhiên, kết quả siêu âm còn tùy thuộc vào kinh nghiệm của người đọc. Ngoài siêu âm bụng thông thường, siêu âm doppler cũng được sử dụng để đánh giá tình trạng tưới máu ruột khi cần. Lợi điểm khác của siêu âm là có thể thực hiện tại giường cho những bệnh nhân nặng, khó di chuyển.
 
 **Hình 13.** Hình ảnh lồng ruột trên siêu âm: hình bia khi cắt ngang đầu lồng (trái), hình sandwich khi cắt dọc khối lồng (phải)
 
-## 5.4. X-quang cắt lớp vi tính bụng chậu (CT scan)
+## X-quang cắt lớp vi tính bụng chậu (CT scan)
 
 Hiện nay được xem là phương pháp hình ảnh thích hợp để đánh giá kỹ thêm ở những bệnh nhân nghi ngờ tắc ruột mà lâm sàng và X-quang bụng không sửa soạn không giúp chẩn đoán xác định. CT có độ nhạy và độ đặc hiệu > 90% trong chẩn đoán xác định những trường hợp tắc ruột hoàn toàn, ngoài ra, nó còn có thể giúp xác định vị trí và nguyên nhân tắc ở hầu hết trường hợp.
 
@@ -3558,7 +3558,7 @@ Các dấu hiệu trên CT của tắc ruột là:
 
 Tuy vậy, cần nhớ là bệnh nhân chỉ có thể được vận chuyển đi chụp CT khi huyết động ổn. Bệnh nhân suy thận, dị ứng chất cản quang cũng không thường áp dụng được phương pháp chẩn đoán hình ảnh này.
 
-## 5.5. Xét nghiệm
+## Xét nghiệm
 CTM, CRP nếu nghi ngờ nhiễm trùng, ion đồ, ure, creatinin
 
 Phân tích tế bào máu có thể thấy dung tích hồng cầu tăng do cô đặc máu. Bạch cầu máu tăng cao, chuyển trái là dấu hiệu của biến chứng nhiễm trùng, hoại tử ruột hay viêm phúc mạc.
@@ -3567,7 +3567,7 @@ Mất nước nặng cũng có thể làm urê, creatinin/máu tăng. Nôn ói n
 
 Các xét nghiệm máu có giá trị trong đánh giá tình trạng toàn thân của bệnh nhân, giúp ích nhiều trong công tác hồi sức, điều chỉnh các rối loạn sinh lý của bệnh nhân bí trung đại tiện.
 
-## 6. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 
 Trước một bệnh nhân đến viện vì bí trung đại tiện và các triệu chứng đi kèm như nói trên, trước khi chọn lựa điều trị cần phải trả lời các câu hỏi sau:
 - Bệnh nhân có bị tắc ruột cơ học không? hay là bị liệt ruột, giả tắc đại tràng?
@@ -3575,7 +3575,7 @@ Trước một bệnh nhân đến viện vì bí trung đại tiện và các t
 - Tắc do nguyên nhân gì?
 - Tắc đã có biến chứng gì (suy thận, nhiễm trùng, viêm phúc mạc, hoại tử ruột, sốc,...)?
 
-### 6.1. Chẩn đoán xác định
+### Chẩn đoán xác định
 
 Chẩn đoán tắc ruột cơ học thường dựa vào các triệu chứng và dấu hiệu lâm sàng đã mô tả trên cùng với thông tin từ chẩn đoán hình ảnh thích hợp (thường là X-quang bụng không sửa soạn, phối hợp CT khi cần). Rõ ràng là cần chẩn đoán phân biệt với liệt ruột hay giả tắc đại tràng. Nên nhớ liệt ruột cũng thường gặp trong những trường hợp đau bụng cấp khác như viêm phúc mạc thứ phát, viêm tụy cấp,...
 
@@ -3600,13 +3600,13 @@ Chẩn đoán tắc ruột cơ học thường dựa vào các triệu chứng v
 
 Hìn 16. Hình ảnh liệt ruột trên X-QUANG BỤNG KHÔNG SỬA SOẠN (trái) và siêu âm bụng (phải)
 
-## 6.2. Chẩn đoán nguyên nhân
+## Chẩn đoán nguyên nhân
 
 Nhiều trường hợp điển hình, chẩn đoán hội chứng tắc ruột có thể không khó nhưng chẩn đoán nguyên nhân lại không dễ vì như đã nói, nguyên nhân của tắc ruột cơ học rất đa dạng. Để chẩn đoán được nguyên nhân phải dựa vào tiền sử, bệnh sử, thăm khám kỹ lưỡng kết hợp với chẩn đoán hình ảnh. Yếu tố tiền sử nhiều khi rất quan trọng như tiền sử mổ bụng, lao, ung thư, thoát vị,... X-quang bụng không sửa soạn thường không cho thấy được hình ảnh chỗ tắc thực sự mà chỉ cho thấy ứ đọng phía trên, nhiều khi khá xa chỗ tắc, nên giá trị chẩn đoán nguyên nhân rất kém. Hiện nay, CT bụng, nhờ ưu thế cắt từng lát qua ruột trên chỗ tắc, tại chỗ chuyển tiếp ruột dãn-ruột xẹp, dưới chỗ tắc và đánh giá được tưới máu mạc treo ruột nên có giá trị cao trong chẩn đoán xác định, chẩn đoán vị trí và nguyên nhân tắc.
 
 Cũng vậy, chẩn đoán được nguyên nhân của liệt ruột hay giả tắc đại tràng nhiều khi không dễ, phải dựa vào từng tình huống và bệnh cảnh cụ thể, ví dụ: mới vừa trải qua phẫu thuật, đang bị chấn thương cột sống, đang bị bệnh nội khoa nặng, rối loạn nước-điện giải, bệnh chuyển hóa, dùng thuốc, v.v... Liệt ruột sau mổ thường xảy ra sau mổ bụng và có thể kéo dài đến 48 giờ ở người trẻ, 72-96 giờ ở người già và thường không quá 5 ngày. Thời gian hồi phục nhu động ruột sau mổ thay đổi tùy thuộc nhiều yếu tố như: vị trí và mức độ tổn thương, phương pháp mổ, dùng thuốc, tuổi tác, vận động sau mổ,...
 
-## 6.3. Chẩn đoán biến chứng
+## Chẩn đoán biến chứng
 
 Tùy theo bệnh cảnh và các dấu hiệu lâm sàng. Các biến chứng hay gặp là suy thận do mất nước, viêm phúc mạc do ruột tắc bị vỡ hay hoại tử, sốc nhiễm trùng-nhiễm độc.
 
@@ -3692,7 +3692,7 @@ D. Triệu chứng nôn ói nhiều và hôi
 
 *Từ khóa: chấn thương bụng kín, vết thương thấu bụng, chảy máu trong, viêm phúc mạc.*
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Chấn thương và vết thương bụng thường gặp ở bệnh nhân khoa cấp cứu. Chẩn đoán và điều trị có thể khó khi thiếu thông tin về bệnh sử và thương tích ban đầu, khi bệnh nhân đến viện trong tình trạng rối loạn tri giác, nhiễm trùng, nhiễm độc...làm phân tán sự tập trung của bác sĩ đến vùng bụng. Ngoài ra, bệnh nhân thường có chấn thương ở bụng và kết hợp ngoài bụng làm cho việc chăm sóc càng phức tạp.
 
@@ -3700,9 +3700,9 @@ Chấn thương bụng kín chiếm 80% số bệnh nhân có thương tích ở
 
 Vết thương thấu bụng có khả năng gây thương tích nghiêm trọng và đứng trong nhóm 15 nguyên nhân gây tử vong ở mọi lứa tuổi. Đây là một cấp cứu ngoại khoa thường gặp. Tùy vào vị trí tạng bị thương tổn trong ổ bụng mà triệu chứng lâm sàng có thể biểu hiện khác nhau. Nguyên nhân phổ biến nhất của vết thương thấu bụng là đạn bắn và bị đâm. Theo báo cáo thống kê quốc gia ở Mỹ trong năm 2009, có 588 người chết vì bị xả súng, 18.689 người chết vì tự tử bằng súng trường, 11,406 người bị giết bằng súng trường. Các vết thương đâm xảy ra xấp xỉ ba lần so với vết thương do súng đạn. Cũng giống như các loại chấn thương khác, vết thương thấu bụng có ảnh hưởng tiêu cực đến gia đình, xã hội, bệnh viện và nền kinh tế.
 
-## 2. CƠ CHẾ CHẤN THƯƠNG
+## CƠ CHẾ CHẤN THƯƠNG
 
-### 2.1. Chấn thương bụng kín
+### Chấn thương bụng kín
 
 Một số cơ chế sinh lý bệnh có thể xảy ra ở bệnh nhân có chấn thương bụng kín. Sự gia tăng áp lực đột ngột trong ổ bụng gây ra bởi một ngoại lực, có thể làm vỡ một số tạng rỗng bên trong. Ví dụ: khi đi xe ô tô có cài dây an toàn ngang bụng, mà không có dây an toàn cài qua vai. Nếu xảy ra tai nạn, dây an toàn có thể siết chặt vào trong ổ bụng và làm tổn thương các tạng bên trong.
 
@@ -3714,7 +3714,7 @@ Một lực sắc mạnh nhưng không làm thấu bụng (thường do sự gi�
 
 Ngoài ra xương sườn hoặc xương chậu bị gãy có thể làm rách các mô trong ổ bụng.
 
-### 2.2. Vết thương thấu bụng
+### Vết thương thấu bụng
 
 Gọi là vết thương thấu bụng khi một vật thể (thường là đạn, dao, mảnh vụn...) xâm nhập vào bụng. Vết thương thấu bụng có thể là do tai nạn hoặc cố ý (tự gây ra hoặc do bị hành hung). Vết thương thấu bụng thường gặp nhất trong tai nạn giao thông, bạo lực xã hội và gia đình, chiến tranh. Các nguyên nhân phổ biến nhất của vết thương thấu bụng là đạn bắn và bị đâm, nhưng cũng có những nguyên nhân ít gặp như cá kiếm đâm, cưa xích, mảnh đạn từ vụ tai nạn pháo hoa... Tuỳ theo vị trí vết thương mà có thể gợi ý tạng bị tổn thương.
 
@@ -3724,7 +3724,7 @@ Vết thương do đâm là tương đối đơn giản. Đâm, chém gây ra v�
 
 Ngược lại, vết thương do súng ống tương đối phức tạp. Trong các vết thương do súng đạn, có một kiến thức cơ bản về đạn đạo vết thương là rất quan trọng bởi vì các yếu tố tiền sử nhất định (như tốc độ đạn bắn và khoảng cách của nó đến bệnh nhân) có thể giúp làm sáng tỏ mức độ nghiêm trọng của thương tích. Các vết thương đạn thường làm thương tổn ruột non (50%), ruột già (40%), gan (30%), và mạch máu (25%).
 
-## 3. GIẢI PHẪU BỤNG
+## GIẢI PHẪU BỤNG
 
 Ổ bụng được chia thành bốn khu giải phẫu. Vùng bụng phía trước được giới hạn bởi các đường nách trước kéo dài từ bờ sườn tới các nếp gấp bẹn. Do sự dao động của cơ hoành hành trong khi thở, đường ngang núm vú (khoảng liên sườn thứ tư) phía trước, các đầu của xương vai (khoảng liên sườn thứ bảy) và bờ sườn ở phía sau, nên được xem là mốc để xác định là bờ trên của bụng. Vết thương ở vùng bụng trên có nguy cơ là vết thương bụng – ngực tùy thuộc vào đường đi của vũ khí và vị trí của cơ hoành tại thời điểm chấn thương.
 
@@ -3784,7 +3784,7 @@ Bụng có thể được chia thành khoang bụng, khoang sau phúc mạc, và
 - Thành bụng
 - Ruột non
 
-### 4. BỆNH SỬ
+### BỆNH SỬ
 
 Khai thác bệnh sử ở một trường hợp chấn thương hay vết thương bụng cần chú ý tập trung vào những thông tin chung những chi tiết sau:
 - **Thời điểm, hoàn cảnh xảy ra chấn thương.**
@@ -3793,7 +3793,7 @@ Khai thác bệnh sử ở một trường hợp chấn thương hay vết thư�
 - **Sơ cứu tại hiện trường hay tuyến trước, xem tóm tắt hồ sơ chuyển viện (nếu có).**
 - **Tiền sử về bệnh nội khoa có thể ảnh hưởng đến phẫu thuật, dị ứng, bệnh về máu, dùng thuốc (nhất là thuốc chống đông),…**
 
-#### 4.1. Chấn thương bụng kín
+#### Chấn thương bụng kín
 
 Khai thác bệnh sử chấn thương bụng kín do tai nạn giao thông – nguyên nhân thường gặp hiện nay, cần chú ý hỏi:
 - Loại xe và vận tốc của xe?
@@ -3806,7 +3806,7 @@ Khai thác bệnh sử chấn thương bụng kín do tai nạn giao thông – 
 
 Đối với chấn thương do tai nạn lao động, tai nạn thể thao, đả thương…thì tuân theo cách hỏi bệnh chung nêu trên.
 
-#### 4.2. Vết thương thấu bụng
+#### Vết thương thấu bụng
 
 Hỏi bệnh hướng tới trả lời cho các câu hỏi sau đây để giúp bác sĩ lâm sàng đánh giá các thương tích tiềm ẩn từ vết thương thấu bụng:
 - Loại hung khí nào đã được sử dụng?
@@ -3815,9 +3815,9 @@ Hỏi bệnh hướng tới trả lời cho các câu hỏi sau đây để giú
 - Hướng đi của hung khí?
 - Có phải mất máu đáng kể tại hiện trường không?
 
-### 5. TIẾP CẬN CHẨN ĐOÁN
+### TIẾP CẬN CHẨN ĐOÁN
 
-#### 5.1. Thăm khám và đánh giá ban đầu
+#### Thăm khám và đánh giá ban đầu
 
 Chấn thương bụng có thể biểu hiện triệu chứng từ sinh hiệu ổn định với những than phiền nhỏ cho đến sốc nặng. Biểu hiện ban đầu có thể nhẹ dù tổn thương trong bụng đáng kể. Khi có dấu chứng chỉ điểm tổn thương trên thành bụng, bác sĩ cấp cứu cần phải đánh giá thương tổn bên trong ổ bụng, ngay cả dù bệnh nhân có huyết động ổn định và không có than phiền về bụng. Đối với bệnh nhân huyết động không ổn định, hồi sức và thăm khám đồng thời là rất quan trọng. Lưu ý là bệnh nhân không than đau bụng hoặc thăm khám bụng không đau cũng không loại trừ có tổn thương trong ổ bụng.
 
@@ -3829,7 +3829,7 @@ Trước một trường hợp vết thương bụng, người thầy thuốc kh
 
 Vết thương thấu bụng có liên quan đến tình trạng bệnh tật và tử vong cao. Việc phân loại phù hợp, tuân thủ các quy trình chuẩn, đánh giá nhanh và điều trị thích hợp có thể làm giảm tỷ lệ tử vong và biến chứng. Ở những trường hợp khó chẩn đoán, bệnh nhân cần được khám đi khám lại nhiều lần, bởi cùng một phẫu thuật viên hoặc một nhóm các thầy thuốc.
 
-#### 5.2. Triệu chứng toàn thân
+#### Triệu chứng toàn thân
 
 Khám xét nhanh chóng toàn trạng để phát hiện xem có thương tổn nào đe dọa tức thì sinh mạng bệnh nhân và các thương tổn kết hợp. Ghi nhận chỉ số của các chức năng sống: mạch, huyết áp, nhịp thở, tri giác (thang điểm Glasgow), màu sắc da niêm, lượng nước tiểu. Bệnh nhân nhập viện trong bệnh cảnh đa thương, nên có thể có những đặc điểm sốc chấn thương:
 - Thở nhanh nông.
@@ -3840,7 +3840,7 @@ Khám xét nhanh chóng toàn trạng để phát hiện xem có thương tổn 
 - Tứ chi toát mồ hôi lạnh, da nổi vân.
 - Khát nước, nước tiểu ít.
 
-#### 5.3. Khám vùng bụng
+#### Khám vùng bụng
 
 *Nhìn:* Vùng bụng trước, lưng và tầng sinh môn cần được quan sát kỹ lưỡng để phát hiện những chỗ bầm máu, tụ máu, trầy xát và lỗ vết thương. Chú ý vùng bìu và tầng sinh môn cần quan sát kỹ để xem có tụ máu, chảy máu ở lỗ miệng sáo.
 
@@ -3870,9 +3870,9 @@ Qua thăm khám lâm sàng, bệnh nhân có thể có biểu hiện của hội
 
 Thăm khám nhiều lần có thể được sử dụng để phát hiện sự xuất hiện của các dấu hiệu phúc mạc ở bệnh nhân ổn định huyết động. Cùng một phẫu thuật viên nên lưu ý thăm khám bụng nhiều lần và ghi lại sự thay đổi nhiệt độ, nhịp tim, và số lượng bạch cầu. Với phương pháp đánh giá này, tỉ lệ mở bụng là 40% với tỷ lệ tử vong <3%.
 
-### 5.4. Một số thủ thuật và cận lâm sàng liên quan
+### Một số thủ thuật và cận lâm sàng liên quan
 
-#### 5.4.1. Xét nghiệm sinh hoá
+#### Xét nghiệm sinh hoá
 
 Mẫu máu cần được lấy và gởi đi xét nghiệm ngay khi thực hiện đường truyền dịch cho bệnh nhân, bao gồm:
 
@@ -4194,7 +4194,7 @@ Các nguyên nhân khác
 
 Các nguyên nhân khác có thể gây xuất huyết tiêu hóa trên như viêm trợt thực quản, viêm trợt dạ dày, ung thư dạ dày, bất thường mạch máu (hội chứng Osler-Weber-Rendu, dãn mạch máu hang vị), viêm trợt tá tràng, chảy máu từ đường mật hay ống tụy,...
 
-## 3.2. Xuất huyết tiêu hóa dưới
+## Xuất huyết tiêu hóa dưới
 
 Theo Vernava và cộng sự, xuất độ các nguyên nhân xuất huyết tiêu hóa dưới được trình bày trong bảng 2.
 
@@ -4325,7 +4325,7 @@ Lưu ý xuất huyết tiêu hóa trên lượng lớn có thể biểu hiện b
 
 200 nội soi đã giúp cho bác sĩ lâm sàng xác định được vị trí, nguyên nhân cũng như can thiệp cầm máu xuất huyết tiêu hóa. Việc sử dụng nội soi tùy thuộc vào tình trạng xuất huyết tiêu hóa của bệnh nhân. Nếu bệnh nhân có dấu hiệu sốc mất máu, phải hồi sức tích cực sau đó nội soi cấp cứu để chẩn đoán và điều trị. Nếu bệnh nhân không có dấu hiệu sốc mất máu, có thể thực hiện nội soi theo chương trình.
 
-## 5.3. Mức độ xuất huyết tiêu hóa?
+## Mức độ xuất huyết tiêu hóa?
 
 Có nhiều cách phân loại mức độ nặng của xuất huyết tiêu hóa. Mức độ mất máu có thể được đánh giá dựa vô bảng phân loại sốc mất máu theo Hội Ngoại Khoa Hoa Kỳ (ACS) (bảng 4).
 
@@ -4347,7 +4347,7 @@ Tuy nhiên, công thức máu (đánh giá Hct và Hb) cần được thực hi�
 
 Các xét nghiệm sau cũng cần được thực hiện: BUN, creatinin máu theo dõi tình trạng tưới máu thận; khí máu động mạch khi bệnh nhân xuất huyết tiêu hóa nặng.
 
-## 5.4. Nguyên nhân xuất huyết tiêu hóa?
+## Nguyên nhân xuất huyết tiêu hóa?
 
 Việc hỏi kỹ bệnh sử, khám lâm sàng có thể giúp định hướng chẩn đoán nguyên nhân xuất huyết tiêu hóa:
 
@@ -4397,7 +4397,7 @@ Khuyết điểm:
 - Biến chứng: tắc ruột, thủng ruột.
 Dựa vào bệnh cảnh lâm sàng nghi ngờ xuất huyết tiêu hóa trên hay dưới mà ta sẽ áp dụng các phương tiện chẩn đoán trên.
 
-## 5.4.1. Nghi ngờ xuất huyết tiêu hóa trên
+## Nghi ngờ xuất huyết tiêu hóa trên
 Nội soi dạ dày được chỉ định, có thể có các tình huống sau:
 - Có máu trong lòng thực quản - dạ dày - tá tràng và nguyên nhân cụ thể.
 - Có máu trong lòng thực quản - dạ dày - tá tràng nhưng không tìm được nguyên nhân.
@@ -4532,12 +4532,12 @@ Lâm sàng
 - Hct, Hb không tăng sau truyền máu.
 - Nội soi dạ dày, đại tràng hoặc các phương tiện chẩn đoán nguyên nhân khác còn dấu hiệu chảy máu.
 
-## 5.5.3. Xuất huyết tiêu hóa tái phát
+## Xuất huyết tiêu hóa tái phát
 Khi bệnh nhân đã được điều trị ổn định, bệnh nhân ói máu, tiêu phân đen hoặc tiêu ra máu, hoặc bệnh nhân có dấu hiệu toàn thân của xuất huyết tiêu hóa là bệnh nhân có xuất huyết tiêu hóa tái phát.
 
 Khi xuất huyết tiêu hóa còn diễn tiến hay tái phát, cần đánh giá lại tình trạng đông cầm máu của bệnh nhân: tiểu cầu, PT, aPTT, điều chỉnh rối loạn nếu có. Nếu bệnh nhân không có rối loạn đông máu, xuất huyết tiêu hóa trước đó đã chẩn đoán được nguyên nhân, cần đánh giá lại nguyên nhân xuất huyết tiêu hóa bằng các phương tiện cận lâm sàng (nội soi dạ dày, nội soi đại tràng,...). Nếu xuất huyết tiêu hóa chưa chẩn đoán được nguyên nhân, việc chẩn đoán cần được thực hiện lại theo các bước đã nêu trên.
 
-# 6. TIÊN LƯỢNG
+# TIÊN LƯỢNG
 Thang điểm Rockall sử dụng các tiêu chuẩn lâm sàng và nội soi giúp tiên lượng tử vong và chảy máu tái phát trên bệnh nhân xuất huyết tiêu hóa (bảng 8).
 
 Bảng 8. Thang điểm Rockall
@@ -4634,7 +4634,7 @@ Lý Hữu Tuấn, Dương Bá Lập, Nguyễn Văn Hải
 
 **Từ khóa:** Hội chứng vàng da, vàng da tắc mật, vàng da sau gan, MRCP, ERCP, PTC.
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 
 Thuật ngữ hội chứng vàng da đề cập tới sự thay đổi màu sắc da, kết mạc hay niêm mạc sang màu vàng do sự tích tụ bilirubin trong mô. Vàng da thường xuất hiện khi **nồng độ bilirubin huyết tương tăng trên 34,2 µmol/L (2 mg/dL)**. Tuy nhiên, sự xuất hiện của vàng da còn phụ thuộc vào việc tăng bilirubin loại liên hợp hay không liên hợp và vào thời gian kéo dài của triệu chứng.
 
@@ -4642,7 +4642,7 @@ Hội chứng vàng da không bao gồm những trường hợp có biểu hiệ
 
 Trong phạm vi bài viết, chúng tôi không đề cập đến vàng da sinh lý ở trẻ sơ sinh và vàng da sau phẫu thuật hay thủ thuật.
 
-## 2. SINH LÝ BỆNH
+## SINH LÝ BỆNH
 
 Quá trình phân hủy phần Hem trong Hemoglobin của hồng cầu tạo nên bilirubin gián tiếp (gọi là gián tiếp vì phải liên kết với một protein vận chuyển mới có thể lưu thông trong tuần hoàn). Bilirubin gián tiếp đến gan và sẽ trải qua quá trình liên hợp tạo nên bilirubin trực tiếp (hay bilirubin liên hợp). Bilirubin trực tiếp sẽ được bài tiết qua mật xuống tá tràng, làm nhiệm vụ trong quá trình hấp thu Lipid. Phần bilirubin trực tiếp trong ống tiêu hóa sẽ được thải qua phân 85% (dưới dạng stercobilin, tạo màu vàng của phân), qua nước tiểu 1% (dưới dạng urobilin), và số còn lại được tái hấp thu trở lại gan.
 
@@ -4654,7 +4654,7 @@ Sự tăng bilirubin toàn phần trong huyết tương có thể do tăng bilir
 - Bilirubin diglucuronide --> Large intestine --> Bilirubin --> Urobilinogen --> Stercobilinogen --> Stercobilin --> 85% in feces
 - Bilirubin diglucuronide --> 15% enterohepatic circulation --> Small intestine --> Urobilinogen --> Stercobilinogen --> Stercobilin --> Urobilin --> 1% in urine (urobilin, etc.) --> Kidney --> Greater circulation --> Anaerobic bacteria --> O2
 
-## 3. BIỂU HIỆN LÂM SÀNG
+## BIỂU HIỆN LÂM SÀNG
 
 Hội chứng vàng da có thể biểu hiện qua nhiều triệu chứng:
 
@@ -4671,7 +4671,7 @@ Khi khám một bệnh nhân nghi ngờ có hội chứng vàng da, điều quan
 
 [Hình: Hình ảnh da và kết mạc vàng sậm và da lòng bàn tay vàng trong tăng beta caroten]
 
-## 4. NGUYÊN NHÂN HỘI CHỨNG VÀNG DA
+## NGUYÊN NHÂN HỘI CHỨNG VÀNG DA
 
 Như đã đề cập, hội chứng vàng da được chia làm 3 nhóm nguyên nhân: trước gan, tại gan và sau gan. Một số nguyên nhân được tóm tắt trong bảng bên dưới:
 
@@ -4729,7 +4729,7 @@ Tiếp cận chẩn đoán lâm sàng vàng da có thể được tóm tắt nh�
 
 Theo lưu đồ trên, ta thấy việc chẩn đoán phân biệt vàng da sau gan và tại gan trên lâm sàng đa số rất khó khăn. Trong đa số trường hợp, ta phải nghĩ đến các nguyên nhân của cả 2 nhóm, và tùy vào biểu hiện lâm sàng mà hướng chẩn đoán về nhóm nào hơn. Chính vì việc hạn chế khi biện luận lâm sàng phân biệt 2 nhóm này, người ta đã đưa ra cách tiếp cận thứ hai, đó là dựa vào kết quả cận lâm sàng (xem phần bên dưới).
 
-## 5.3. Nguyên nhân gây vàng da là gì?
+## Nguyên nhân gây vàng da là gì?
 
 Đối với nhóm vàng da trước gan, ta thường gặp 2 tình huống: bệnh nhân đã biết trước bệnh lý huyết học của mình, hoặc bệnh nhân mới phát hiện bệnh lần đầu. Trong tình huống sau, ta cần đề nghị những xét nghiệm chuyên biệt của bệnh lý huyết học để tầm soát nguyên nhân gây tán huyết. Trong phạm vi bài viết chúng tôi không đi sâu vào nhóm này.
 
@@ -4747,11 +4747,11 @@ Theo lưu đồ trên, ta thấy việc chẩn đoán phân biệt vàng da sau 
 
 - U quanh bóng Vater: bệnh nhân lớn tuổi, chán ăn sụt cân, diễn tiến vàng da tăng dần từ từ, mức độ vàng sậm, túi mật căng to, có thể sờ được u...
 
-## 6. MỘT SỐ CẬN LÂM SÀNG LIÊN QUAN
+## MỘT SỐ CẬN LÂM SÀNG LIÊN QUAN
 
-### 6.1. Xét nghiệm
+### Xét nghiệm
 
-#### 6.1.1. Bilirubin
+#### Bilirubin
 
 Được xem là tiêu chuẩn vàng trong chẩn đoán hội chứng vàng da. Bình thường Bilirubin toàn phần trong máu là 0,8-1,2 mg/dl, trong đó Bilirubin gián tiếp là 0,6-0,8 mg/dl, Bilirubin trực tiếp là 0,2-0,4 mg/dl.
 
@@ -4870,13 +4870,13 @@ Ngoài ra, soi tá tràng bằng ống soi nhìn bên trong ERCP còn giúp phá
 
 [Hình: Hình 10. ERCP xác định sỏi kẹt đoạn cuối ống mật chủ và được can thiệp cắt cơ vòng lấy sỏi]
 
-### 6.3. Sinh thiết gan
+### Sinh thiết gan
 
 Sinh thiết gan là biện pháp chẩn đoán được áp dụng trước một bệnh cảnh nghi vàng da sau gan mà các phương pháp hình ảnh và xét nghiệm huyết thanh không tìm được nguyên nhân. Sinh thiết gan cung cấp thông tin về cấu trúc của gan nên có giá trị cao trong việc phân biệt ứ mật tế bào gan (hepatocellular cholestasis) với ứ mật do tắc nghẽn (obstructive cholestasis). Sinh thiết gan đặc biệt hữu ích để chẩn đoán viêm gan tự miễn và những bệnh của đường mật như xơ gan ứ mật nguyên phát, viêm đường mật xơ hóa nguyên phát.
 
 Sinh thiết gan qua da có nguy cơ chảy máu nặng ở 0,4% nếu bệnh nhân bị bệnh ác tính và 0,04% nếu bệnh nhân bị bệnh không ác tính.
 
-### 7. KẾT LUẬN
+### KẾT LUẬN
 
 Tóm lại, hội chứng vàng da là một hội chứng thường gặp và liên quan đến nhiều chuyên khoa (huyết học, nội gan mật, ngoại gan mật). Trên lâm sàng, việc chẩn đoán xác định hội chứng vàng da không khó, tuy nhiên chẩn đoán chính xác nguyên nhân thường rất khó. Các phương tiện hình ảnh học cũng như xét nghiệm sinh hóa giúp ích rất nhiều cho chẩn đoán nguyên nhân và lập kế hoạch điều trị. Trong một số ít trường hợp, các nguyên nhân có thể kết hợp với nhau (như sỏi mật trên bệnh nhân Thalassemia, ung thư đường mật trên bệnh nhân xơ gan) đòi hỏi việc phối hợp chẩn đoán và điều trị của nhiều chuyên khoa.
 
@@ -5275,20 +5275,20 @@ Khối phồng vùng bẹn, bìu
 
 [Hình: Hình 5. Khối phồng do thoát vị bẹn gián tiếp nghẹt, tạng nghẹt nhìn từ trong bụng]
 
-### 3. NGUYÊN NHÂN KHỐI PHỒNG VÙNG BẸN, BÌU
+### NGUYÊN NHÂN KHỐI PHỒNG VÙNG BẸN, BÌU
 
-#### 3.1. Nhóm thoát vị
+#### Nhóm thoát vị
 - Thoát vị bẹn (inguinal hernia).
 - Thoát vị đùi (femoral hernia).
 
-#### 3.2. Nhóm liên quan với tinh hoàn
+#### Nhóm liên quan với tinh hoàn
 - Tràn dịch màng tinh hoàn (hydrocele).
 - Dãn tĩnh mạch thừng tinh (varicocele).
 - Tinh hoàn lạc chỗ (ectopic testis).
 - Viêm mào tinh hoàn (epididymitis).
 - Xoắn tinh hoàn (testicular torsion).
 
-#### 3.3. Nhóm liên quan đến u bướu
+#### Nhóm liên quan đến u bướu
 - Bướu mỡ (lipoma).
 - Tụ máu (hematoma).
 - Bướu bã (sebaceous cyst).
@@ -5325,7 +5325,7 @@ căng của mạc treo ruột. Vị trí xuất hiện khối phồng ở trên 
 
 Bệnh nhân bị đau vùng bìu mới đây thì có thể do viêm mào tinh hoàn, xoắn tinh hoàn hay thoát vị nghẹt. Nếu do viêm thì có thể có kèm tiểu gắt buốt, tiểu đục và sốt nhẹ. Còn xoắn tinh hoàn hay thoát vị nghẹt thì đau nhiều và có kèm đau dọc theo thừng tinh khi sờ nắn (Sơ đồ 4).
 
-## 2. Tiền sử
+## Tiền sử
 
 Hỏi bệnh nhân có bị bệnh gì hay có bị ung thư gì không?
 
@@ -5345,7 +5345,7 @@ Một số yếu tố có thể thuận lợi cho hình thành thoát vị vùng
 
 Sự giảm nhanh trọng lượng cơ thể sẽ làm tiêu mất mỡ, tạo khoảng trống ở vùng bẹn và dễ gây ra thoát vị; điều này có thể thấy ở các bệnh nhân suy kiệt do bệnh lý ác tính, hoặc ở người ăn kiêng quá mức. Ngoài ra, luyện tập thể lực căng thẳng cũng thuận lợi cho hình thành thoát vị.
 
-3. **Khám** *[1,2,5]*
+3. **Khám** **
 
 Thăm khám vùng bẹn bằng nhìn và sờ kỹ vùng này. Khám bệnh nhân thoát vị ở cả hai tư thế: đứng và nằm. Và phải khám tinh hoàn hai bên, xác định: số lượng có đủ hai tinh hoàn? kích thước bình thường hay bị teo? mật độ chắc hay mềm?
 
@@ -5377,19 +5377,19 @@ Nhóm u bướu: sờ sẽ thấy khối u kích thước từ một đến vài
 
 **V. Cận lâm sàng**
 
-**Siêu âm**: có độ nhạy (77-81.5%) và độ đặc hiệu (86-94.5%) cao trong chẩn đoán thoát vị vùng bẹn không nghẹt và có nghẹt. Siêu âm cũng chẩn đoán chính xác các bệnh như là: tràn dịch tinh hoàn, dãn tĩnh mạch thừng tinh, tinh hoàn lạc chỗ, viêm mào tinh hoàn, bướu mỡ, tụ máu, bướu bã, bệnh hạch bạch huyết. Các trường hợp như xoắn tinh hoàn, phình động mạch hay giả phình động thì cần thêm siêu âm Doppler (Sơ đồ 2, 3, 4, 5, 6) [1,5].
+**Siêu âm**: có độ nhạy (77-81.5%) và độ đặc hiệu (86-94.5%) cao trong chẩn đoán thoát vị vùng bẹn không nghẹt và có nghẹt. Siêu âm cũng chẩn đoán chính xác các bệnh như là: tràn dịch tinh hoàn, dãn tĩnh mạch thừng tinh, tinh hoàn lạc chỗ, viêm mào tinh hoàn, bướu mỡ, tụ máu, bướu bã, bệnh hạch bạch huyết. Các trường hợp như xoắn tinh hoàn, phình động mạch hay giả phình động thì cần thêm siêu âm Doppler (Sơ đồ 2, 3, 4, 5, 6).
 
 Các hình ảnh khác ít dùng hơn, dành cho các trường hợp không rõ thoát vị hay u vùng bẹn không điển hình.
 
 Khi siêu âm không phát hiện được, có thể chụp cắt lớp vi tính (CT Scan) động hay chụp cộng hưởng từ (MRI) động (có làm và không làm vận động của Valsalva) có thể phát hiện được các túi thoát vị nhỏ.
 
-**Chụp cắt lớp vi tính và Chụp cộng hưởng từ**: độ nhạy 94% và độ đặc hiệu 96% trong chẩn đoán thoát vị [1,5] (Sơ đồ 2, 3, 4, 5, 6).
+**Chụp cắt lớp vi tính và Chụp cộng hưởng từ**: độ nhạy 94% và độ đặc hiệu 96% trong chẩn đoán thoát vị (Sơ đồ 2, 3, 4, 5, 6).
 
 **Chụp túi thoát vị** (*Herniography*): bằng cách bơm thuốc cản quang tan trong nước vào ổ phúc mạc. Được chỉ định khi bệnh nhân có đau vùng bẹn, nghi ngờ do thoát vị vùng bẹn,
 
 5.3. Chụp túi thoát vị (Herniography)
 
-Bằng cách bơm thuốc cản quang tan trong nước vào ổ phúc mạc. Được chỉ định khi bệnh nhân có đau vùng bẹn, nghi ngờ do thoát vị vùng bẹn, mà thăm khám lâm sàng không phát hiện được. Có độ nhạy và độ đặc hiệu cao, với tỉ lệ biến chứng thấp, nhưng có khuyết điểm là không thấy được bướu mỡ thừng tinh [1,4,5].
+Bằng cách bơm thuốc cản quang tan trong nước vào ổ phúc mạc. Được chỉ định khi bệnh nhân có đau vùng bẹn, nghi ngờ do thoát vị vùng bẹn, mà thăm khám lâm sàng không phát hiện được. Có độ nhạy và độ đặc hiệu cao, với tỉ lệ biến chứng thấp, nhưng có khuyết điểm là không thấy được bướu mỡ thừng tinh.
 
 [Hình: Lỗ bẹn sâu, Nếp bẹn, Vị trí động mạch đùi]
 Hình 6. Nghiệm pháp chọn lỗ bẹn sâu
@@ -5400,7 +5400,7 @@ Hình 7. Hình thoát vị bẹn phải trên CT scan
 [Hình: A, B]
 Hình 8. Nghiệm pháp chạm ngón: (A) Vị trí đẩy da bìu, (B) Đưa ngón tay vào lỗ bẹn nông
 
-Phân loại thoát vị bẹn theo hiệp hội thoát vị Châu Âu (European Hernia Society - EHS, 2007)[2]
+Phân loại thoát vị bẹn theo hiệp hội thoát vị Châu Âu (European Hernia Society - EHS, 2007)
 
 | | Primary (Thoát vị lần đầu)/Recurrent (Thoát vị tái phát) | | | | |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -5536,17 +5536,17 @@ MỤC TIÊU
 4. Giải thích được lưu đồ làm chẩn đoán nguyên nhân các than phiền vùng hậu môn.
 *Từ khóa: trĩ nội, trĩ ngoại, nứt hậu môn, sa trực tràng.*
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 Than phiền vùng hậu môn là một trong các lý do thường gặp để bệnh nhân đi khám bệnh. Nguyên nhân sâu xa của các than phiền có thể thay đổi từ những bệnh lành tính như trĩ, rò hậu môn,... đến bệnh ác tính như ung thư trực tràng. Thầy thuốc lâm sàng cần phải quen thuộc với các than phiền vùng hậu môn cũng như biết cách thực hiện khai thác bệnh sử, tiền sử, khám lâm sàng, chỉ định cận lâm sàng thích hợp để chẩn đoán được nguyên nhân; từ đó, có cách điều trị hiệu quả.
 
 Các than phiền (hay triệu chứng cơ năng) thường gặp của bệnh vùng hậu môn trực tràng là: (1) tiêu ra máu, (2) đau vùng hậu môn, (3) khối sa ở hậu môn, (4) các than phiền khác như: ngứa hậu môn, mót rặn, thay đổi thói quen đi tiêu, đi tiêu ra phân khác thường,... Các triệu chứng này có thể đơn độc hay phối hợp. Bài này tập trung vào cách khai thác bệnh sử, tiền sử, khám và biện luận nguyên nhân theo từng tình huống.
 
-## 2. GIẢI PHẪU BÌNH THƯỜNG CỦA ỐNG HẬU MÔN
+## GIẢI PHẪU BÌNH THƯỜNG CỦA ỐNG HẬU MÔN
 Giải phẫu bình thường của ống hậu môn liên quan đến bài học được tóm tắt trên hình 1.
 
 Than phiền vùng hậu môn
 
-[Hình: Sơ đồ đứng ngang qua ống hậu môn và phần dưới trực tràng (nguồn hình: Klein JW[7])]
+[Hình: Sơ đồ đứng ngang qua ống hậu môn và phần dưới trực tràng (nguồn hình: Klein JW)]
 - Cơ mu - trực tràng
 - Đám rối nhĩ trong
 - Cơ vòng trong hậu môn
@@ -5711,7 +5711,7 @@ Bảng 3. Tóm tắt các nguyên nhân gây đau hậu môn
 | Proctalgia Fugax | Thường gặp |
 | Hội chứng cơ nâng hậu môn | Hiếm |
 
-### 5.1. Hỏi bệnh sử
+### Hỏi bệnh sử
 
 Nên đặt câu hỏi mở như:
 - Xin cho biết về tình trạng đau hoặc khó chịu vùng hậu môn mà ông/bà/anh/chị đang bị
@@ -5792,7 +5792,7 @@ Nứt hậu môn sẽ đau rất nhiều khi đi tiêu và nhiều khi kèm ch�
 [Hình: Nút hậu môn cấp, Nhú hậu môn phì đại, Da thừa hậu môn, Nứt hậu môn mạn]
 
 Hình 8. Nứt hậu môn: sơ đồ (trên), giai đoạn cấp (dưới trái), giai đoạn mạn (dưới phải)
-(nguồn hình: Klein JW [7], Foxx-Orenstein [8])
+(nguồn hình: Klein JW, Foxx-Orenstein)
 
 Trĩ nội tắc mạch thường biểu hiện bằng đau hậu môn, đau nhiều có thể khó ngồi thẳng được, kèm theo có búi trĩ sa ra khỏi ống hậu môn, sưng nề, chắc, ấn đau, màu tím sậm.
 
@@ -5864,7 +5864,7 @@ D. Nội soi đại tràng
 
 **Từ khóa:** Chảy máu trong ổ bụng, siêu âm có trọng điểm, chọc rửa ổ bụng, chụp cắt lớp vi tính, chấn thương bụng kín.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Hội chứng chảy máu trong ổ bụng là hiện tượng máu chảy từ các cơ quan hay mạch máu vào khoang phúc mạc tự do, gây nên tình trạng thiếu máu cấp tính.
 
 Chấn thương bụng có thể gây vỡ các tạng đặc như gan, lách, tụy thận.. hay làm đứt một mạch máu mạc treo, mạc nối... Ngoài ra, các nguyên nhân bệnh lý làm vỡ các tạng trong ổ bụng như vỡ thai ngoài tử cung, nang hoàng thể, nang buồng trứng, ung thư gan vỡ, viêm tụy xuất huyết, vỡ túi phình động mạch... cũng gây chảy máu vào ổ phúc mạc.
@@ -5881,8 +5881,8 @@ Việc chẩn đoán sớm chảy máu có thể gặp khó khăn do các triệ
   - Vỡ túi phình động mạch (6)
 - 3. Vỡ thai ngoài tử cung, nang hoàng thể, nang buồng trứng
 
-## 2. TRIỆU CHỨNG LÂM SÀNG
-### 2.1. Triệu chứng toàn thân
+## TRIỆU CHỨNG LÂM SÀNG
+### Triệu chứng toàn thân
 - Đầu: Hoa mắt, chóng mặt nhất là khi thay đổi tư thế. Nếu nặng hơn bệnh nhân có thể vật vã, giãy dụa, bứt rứt, hoảng hốt hoặc ngược lại nằm im, thờ ơ, đáp ứng chậm chạp.
 - Miệng: Khát nước.
 - Da: Da xanh, niêm mạc nhợt nhạt.
@@ -5936,8 +5936,8 @@ d. Sờ nắn: tìm các dấu hiệu rất có giá trị chẩn đoán là c�
 e. Dấu hiệu Kehr (đau ở vai trái): bệnh nhân tự than đau bụng lan lên vai trái. Hay để bệnh nhân nằm ngửa trên giường, đầu thấp, nếu trong ổ bụng có máu thì máu sẽ dồn lên phía dưới cơ hoành và kích thích qua thần kinh hoành làm đau vai, thường là vai trái.
 f. Thăm trực tràng-âm đạo: túi cùng Douglas căng đau là một triệu chứng rất có giá trị, chứng tỏ có mủ và nhất là máu trong túi cùng Douglas. Thăm âm đạo tìm dấu hiệu cùng đồ sau căng, đau.
 
-# 3. CẬN LÂM SÀNG
-## 3.1. Xét nghiệm
+# CẬN LÂM SÀNG
+## Xét nghiệm
 - Công thức máu, dung tích hồng cầu, huyết sắc tố, số lượng bạch cầu ít có giá trị trong chẩn đoán chấn thương tạng đặc trừ khi có chảy máu nhiều trong ổ bụng.
 - Các xét nghiệm yếu tố đông máu rất quan trọng để tiên lượng tình trạng chảy máu, xét bù các yếu tố mất.
 - Xét nghiệm sinh hóa máu như: men gan và bilirubin tăng trong chấn thương gan, urê và creatinin tăng trong chấn thương thận; amylase tăng trong chấn thương tụy.
@@ -5945,8 +5945,8 @@ f. Thăm trực tràng-âm đạo: túi cùng Douglas căng đau là một tri�
 Các xét nghiệm cơ bản trên rất cần thiết vì sự thay đổi trong các lần thử sau có thể giúp ích cho chẩn đoán, theo dõi bệnh nhân, đánh giá kết quả điều trị bảo tồn.
 - Một xét nghiệm hiện nay trong nhiều nghiên cứu để chẩn đoán chảy máu ổ bụng trong chấn thương bụng kín là đo lượng amoniac trong máu. Người ta nhận thấy tại thời điểm nhập viện, lượng amoniac trong máu tăng cao có ý nghĩa ở bệnh nhân chấn thương bụng so với không có chấn thương. Với lượng amoniac máu 89µg/dL cho độ nhạy 100%, độ đặc hiệu 93%, dương tính giả 14,8% và không có âm tính giả. Ngoài ra, định lượng amoniac máu còn giúp theo dõi đáp ứng điều trị. Lượng amoniac máu sẽ giảm trong các trường hợp đáp ứng điều trị tốt.
 
-## 3.2. Chẩn đoán hình ảnh
-### 3.2.1. X-quang bụng không sửa soạn
+## Chẩn đoán hình ảnh
+### X-quang bụng không sửa soạn
 Chụp ở tư thế đứng, nếu bệnh nhân có huyết áp thấp thì chụp ở tư thế nửa nằm-nửa ngồi cho thấy:
 - Bụng mờ đều.
 - Quai ruột dày, là do máu hay dịch len vào nằm giữa hai quai ruột nằm sát nhau.
@@ -5956,7 +5956,7 @@ Hội chứng chảy máu trong ổ bụng
 
 - Hình ảnh vỡ tạng đặc là hình ảnh gián tiếp do tụ máu quanh tạng vỡ làm “tạng” to ra đè vào các tạng xung quanh như: hình ảnh vỡ lách là cơ hoành trái bị đẩy lên cao, bóng lách to, dạ dày bị đẩy lệch vào trong, đại tràng góc lách bị đẩy xuống... Các hình ảnh này trên phim bụng có giá trị rất thấp và sai lệch nhiều do chỉ là hình ảnh gián tiếp, có thể không thấy khi vỡ các tạng nhỏ; ngược lại, nhiều nguyên nhân không phải vỡ tạng cũng có thể cho hình ảnh trên nên ngày nay X-quang bụng hầu như không còn sử dụng trong chẩn đoán vỡ tạng đặc, mà chỉ mang tính chất tham khảo.
 
-### 3.2.2. Siêu âm bụng
+### Siêu âm bụng
 
 Là phương tiện đầu tay để chẩn đoán chảy máu ổ bụng (kết hợp với lâm sàng).
 Siêu âm giúp phát hiện dịch ổ bụng:
@@ -5973,7 +5973,7 @@ Về khả năng phát hiện tổn thương ở gan, lách, siêu âm có thể
 
 Có thể thay thế biện pháp chọc rửa ổ bụng trong chẩn đoán chảy máu ổ bụng nếu được thực hiện tốt.
 
-### 3.2.3. Chụp cắt lớp vi tính (CT scan)
+### Chụp cắt lớp vi tính (CT scan)
 
 Chỉ định: bệnh nhân có huyết động ổn định, HAmax ≥90mmHg, mạch ≤ 110 lần/phút. Nếu huyết động không ổn nên hồi sức trước hoặc vừa hồi sức vừa chụp. Nếu hồi sức tích cực mà không ổn thì nên mở bụng thám sát.
 
@@ -5981,7 +5981,7 @@ Có thể phát hiện dịch bụng với lượng dịch ít khoảng 10ml, đ
 
 Giúp đánh giá chi tiết tổn thương tạng đặc như gan, lách, thận, là các tạng dễ tổn thương nhất. Hình ảnh gián tiếp là dịch máu trong ổ bụng, hình ảnh trực tiếp là đường vỡ, dập, tụ máu dưới bao, thoát thuốc cản quang (chảy máu) giúp xác định mức độ tổn thương các tạng này. Phân độ vỡ tạng (gan, lách, thận, tụy) của Hiệp hội Chấn thương Hoa Kỳ chủ yếu dựa vào hình ảnh trên chụp cắt lớp vi tính.
 
-### 3.3. Chọc hút và chọc rửa ổ bụng
+### Chọc hút và chọc rửa ổ bụng
 
 Mục đích: xác định có dịch hay máu trong ổ bụng.
 
@@ -6023,9 +6023,9 @@ Lưu ý là khi chảy máu ít và thậm chí cả chảy máu nhiều nhưng 
 
 Trường hợp chấn thương chỉ làm vỡ nhu mô gan, lách mà không làm rách bao, máu từ nhu mô chảy ra tụ dưới bao. Tụ máu dưới bao gan, lách có thể vỡ thì hai tự nhiên hay sau một cơn gắng sức hay cử động mạnh, một cơn ho... 5-10 ngày sau chấn thương.
 
-## 4.2. Chẩn đoán nguyên nhân
+## Chẩn đoán nguyên nhân
 
-### 4.2.1. Do chấn thương
+### Do chấn thương
 
 Chấn thương bụng kín (CTBK) đứng hàng thứ ba sau chấn thương sọ não và cơ quan vận động, trong đó khoảng 20% trường hợp CTBK phải mổ cấp cứu. Nguyên nhân của CTBK chủ yếu là do tai nạn giao thông, tiếp theo là các tai nạn sinh hoạt, lao động hoặc do ẩu đả.
 
@@ -6104,7 +6104,7 @@ Vỡ lách tự phát hiếm gặp và chủ yếu xảy ra trong các trường
 
 [Hình: a, b, c]
 
-Hình 7. Vỡ lách tự phát trên bệnh nhân bạch cầu cấp dòng lympho và lách to: (a) CT không cản quang cho thấy dấu hiệu cục máu đông canh gác (mũi tên), (b và c) CT có tiêm cản quang cho thấy vùng giảm đậm độ trong lách, điểm thoát mạch (mũi tên hình b) và máu trong phúc mạc[5].
+Hình 7. Vỡ lách tự phát trên bệnh nhân bạch cầu cấp dòng lympho và lách to: (a) CT không cản quang cho thấy dấu hiệu cục máu đông canh gác (mũi tên), (b và c) CT có tiêm cản quang cho thấy vùng giảm đậm độ trong lách, điểm thoát mạch (mũi tên hình b) và máu trong phúc mạc.
 
 (3) Thận
 Chảy máu tự phát dưới bao hay khoang quanh thận thường do vỡ khối u thận như u mỡ cơ mạch (angiomyolipoma) hay ung thư tế bào biểu mô thận (RCC). Trong nhiều trường hợp, CT bụng giúp bác sĩ chẩn đoán hình ảnh phân biệt rõ ràng một khối u với ổ máu tụ lân cận. Chẩn đoán u mỡ cơ mạch dựa vào việc phát hiện có những vùng giảm đậm độ của mô mỡ trong một khối u lớn. Với CT có cản quang, sự hiện diện một khối đặc bắt thuốc kém hơn nhu mô thận xung quanh gợi ý ung thư tế bào biểu mô thận. Tuy nhiên, những khối u nhỏ lúc đầu có thể bị che lấp bởi cục máu đông, vì vậy, theo dõi hình ảnh học sau khi làm tan cục máu đông rất cần thiết.
@@ -6113,9 +6113,9 @@ Chảy máu tự phát dưới bao hay khoang quanh thận thường do vỡ kh�
 
 Chảy máu tự phát ở thận và quanh thận cũng có thể do bệnh lý đông máu hay viêm mạch máu, ví dụ như viêm đa động mạch dạng nút và bệnh u hạt Wegener. Đặc biệt, hiếm khi tụ máu dưới bao quanh thận có thể chèn ép nhu mô thận, dẫn đến thiếu máu và gây tăng huyết áp do renin máu tăng cao xảy ra sau đó.
 
-[Hình: Hình 8. Vỡ u cơ mỡ mạch thận tự phát trên bệnh nhân nữ, 40 tuổi với xơ cứng não cũ: CT cản quang cho thấy có dấu hiệu cục máu đông canh gác (mũi tên) và một vị trí chảy máu hoạt động (đầu mũi tên) ở thận (P)[5].]
+[Hình: Hình 8. Vỡ u cơ mỡ mạch thận tự phát trên bệnh nhân nữ, 40 tuổi với xơ cứng não cũ: CT cản quang cho thấy có dấu hiệu cục máu đông canh gác (mũi tên) và một vị trí chảy máu hoạt động (đầu mũi tên) ở thận (P).]
 
-[Hình: Hình 9. Carcinoma thận chuyển dạng sarcoma trên bệnh nhân nữ, 39 tuổi, biểu hiện đau bụng liên tục 3 ngày và giảm hematocrit: (a) CT không cản quang cho thấy một khối lớn ở thận trái có chảy máu bên trong, (b) chụp MRI thì T1 cùng bệnh nhân cho thấy lượng máu của khối u ở giai đoạn khác[5].]
+[Hình: Hình 9. Carcinoma thận chuyển dạng sarcoma trên bệnh nhân nữ, 39 tuổi, biểu hiện đau bụng liên tục 3 ngày và giảm hematocrit: (a) CT không cản quang cho thấy một khối lớn ở thận trái có chảy máu bên trong, (b) chụp MRI thì T1 cùng bệnh nhân cho thấy lượng máu của khối u ở giai đoạn khác.]
 
 *(4) Tuyến thượng thận*
 
@@ -6133,9 +6133,9 @@ Chảy máu ổ bụng tự phát kết hợp với độc chất thường thư
 
 Vỡ nang buồng trứng được nghĩ đến ở phụ nữ trẻ biểu hiện lâm sàng với đau vùng chậu và $\beta$-HCG máu âm tính. Khi không thấy ổ chảy máu khu trú nào trên siêu âm, CT bụng sẽ giúp phát hiện nang buồng trứng vỡ là một khối có đậm độ hỗn hợp (mixed-attenuation mass) nằm trong khối máu tụ tăng đậm độ vùng chậu.
 
-[Hình: Hình 10. Vỡ cấp tính thai ngoài tử cung trên bệnh nhân nữ, 25 tuổi với dấu hiệu sốc và tăng beta-HCG máu: (a) Siêu âm bụng ghi nhận hình ảnh cắt ngang tử cung và (b) hình ảnh cắt dọc qua thận cho thấy khối tăng phản âm hỗn hợp phần phụ (P) và có dịch ở vùng chậu, khoang Morrison$^{[5]}$]
+[Hình: Hình 10. Vỡ cấp tính thai ngoài tử cung trên bệnh nhân nữ, 25 tuổi với dấu hiệu sốc và tăng beta-HCG máu: (a) Siêu âm bụng ghi nhận hình ảnh cắt ngang tử cung và (b) hình ảnh cắt dọc qua thận cho thấy khối tăng phản âm hỗn hợp phần phụ (P) và có dịch ở vùng chậu, khoang Morrison$^{}$]
 
-[Hình: Hình 11. Biến chứng của nang phần phụ trên bệnh nhân nữ, 25 tuổi, biểu hiện đau bụng đột ngột, tăng dần: (a và b) CT không cản quang và có cản quang cho thấy có máu ở vùng chậu và nang phần phụ (trong đó, phía bên trái, có mức máu-dịch). Thương tổn khi mổ là nang lạc nội mạc$^{[5]}$]
+[Hình: Hình 11. Biến chứng của nang phần phụ trên bệnh nhân nữ, 25 tuổi, biểu hiện đau bụng đột ngột, tăng dần: (a và b) CT không cản quang và có cản quang cho thấy có máu ở vùng chậu và nang phần phụ (trong đó, phía bên trái, có mức máu-dịch). Thương tổn khi mổ là nang lạc nội mạc$^{}$]
 
 276
 
@@ -6144,11 +6144,11 @@ Hội chứng chảy máu trong ổ bụng
 (6) Bệnh lý đông máu liên quan đến chảy máu ổ bụng tự phát
 Chảy máu ổ bụng do dùng thuốc kháng đông, do bệnh lý huyết học hay rối loạn đông máu do các cơ quan hay hệ thống (như hemophilia, ban xuất huyết giảm tiểu cầu nguyên phát, suy gan, lupus ban đỏ hệ thống) thường biểu hiện chảy máu nhiều nơi, đặc biệt là các khu vực cơ thân mình như cơ thẳng bụng, cơ thắt lưng chậu. Các tạng ổ bụng thường ít khi là những nơi chảy máu do bệnh đông máu, nhưng các khối máu tụ quanh thận hay máu tụ trong thành ruột thì không hiếm. Trên CT bụng, sự hiện diện của các mức dịch nhỏ (cellular-fluid level) do sự lắng đọng của những thành phần (cellular elements) trong khối máu tụ, còn gọi là hemtocrit sign, có độ nhạy (87%) và độ đặc hiệu cao đối với bệnh lý chảy máu do bệnh đông máu. CT có cản quang có thể phát hiện dấu hiệu thoát mạch gọi là thoát mạch chủ động đi kèm bệnh lý đông máu (coagulopathy-associated active extravasation), thường gặp ở tĩnh mạch hơn động mạch. Không cần thiết phải phẫu thuật hay làm tắc mạch nhưng điều trị chính yếu vẫn còn bàn cãi.
 
-[Hình: (a) CT không cản quang cho thấy tụ máu có mức dịch ở cơ thẳng bụng bên trái, lan rộng đối bên và lan vào phúc mạc trước vùng chậu bên (P) dưới đường trắng. (b) Siêu âm cho thấy khối dịch hỗn hợp vùng chậu (P) chẩn đoán ban đầu nhầm là u nguyên bào phần phụ[5].]
-Hình 12. Tụ máu cơ thẳng bụng ở BN sử dụng kháng đông: (a) CT không cản quang cho thấy tụ máu có mức dịch ở cơ thẳng bụng bên trái, lan rộng đối bên và lan vào phúc mạc trước vùng chậu bên (P) dưới đường trắng. (b) Siêu âm cho thấy khối dịch hỗn hợp vùng chậu (P) chẩn đoán ban đầu nhầm là u nguyên bào phần phụ[5].
+[Hình: (a) CT không cản quang cho thấy tụ máu có mức dịch ở cơ thẳng bụng bên trái, lan rộng đối bên và lan vào phúc mạc trước vùng chậu bên (P) dưới đường trắng. (b) Siêu âm cho thấy khối dịch hỗn hợp vùng chậu (P) chẩn đoán ban đầu nhầm là u nguyên bào phần phụ.]
+Hình 12. Tụ máu cơ thẳng bụng ở BN sử dụng kháng đông: (a) CT không cản quang cho thấy tụ máu có mức dịch ở cơ thẳng bụng bên trái, lan rộng đối bên và lan vào phúc mạc trước vùng chậu bên (P) dưới đường trắng. (b) Siêu âm cho thấy khối dịch hỗn hợp vùng chậu (P) chẩn đoán ban đầu nhầm là u nguyên bào phần phụ.
 
 [Hình: CT không cản quang cho thấy cơ thắt lưng chậu (P) to ra và có mức dịch (cellular-fluid level)]
-Hình 13. Tụ máu cơ thắt lưng chậu (P) trên BN có bất thường yếu tố đông máu: CT không cản quang cho thấy cơ thắt lưng chậu (P) to ra và có mức dịch (cellular-fluid level)[5].
+Hình 13. Tụ máu cơ thắt lưng chậu (P) trên BN có bất thường yếu tố đông máu: CT không cản quang cho thấy cơ thắt lưng chậu (P) to ra và có mức dịch (cellular-fluid level).
 
 (7) Mạch máu
 
@@ -6156,7 +6156,7 @@ CT được thực hiện thường quy trên bệnh nhân đã biết có bị 
 
 Những nguyên nhân từ mạch máu gây chảy máu ổ bụng tự phát ít gặp hơn như vỡ phình động mạch tạng (chủ yếu là động mạch lách và động mạch gan) và sự ăn mòn vào mạch máu bởi một khối u tân sinh hay một khối viêm lân cận (ví dụ như trong viêm tụy hoại tử...).
 
-[Hình: Hình 14. Vỡ túi phình ĐMCB: CT có cản quang cho thấy các dấu hiệu mất liên tục thành ĐMC (mũi tên), thoát thuốc cản quang (đầu mũi tên) và tụ máu sau phúc mạc (dấu sao)[5].]
+[Hình: Hình 14. Vỡ túi phình ĐMCB: CT có cản quang cho thấy các dấu hiệu mất liên tục thành ĐMC (mũi tên), thoát thuốc cản quang (đầu mũi tên) và tụ máu sau phúc mạc (dấu sao).]
 
 5. HƯỚNG XỬ TRÍ
 
@@ -6258,11 +6258,11 @@ MỤC TIÊU
 5. Nêu được nguyên tắc điều trị viêm phúc mạc.
 Từ khóa: viêm phúc mạc nguyên phát, viêm phúc mạc thứ phát, ung thư di căn phúc mạc, viêm phúc mạc hậu phẫu, viêm phúc mạc nặng cấp độ ba.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Viêm phúc mạc là tình trạng viêm của lá phúc mạc và các tạng trong ổ bụng, có thể do tác nhân vi trùng hoặc không phải vi trùng, ví dụ như do barium, dịch tụy, dịch acid dạ dày... Những báo cáo đầu tiên điều trị viêm phúc mạc bằng phẫu thuật đã có từ cuối thế kỷ XIX (Mickulicz 1889; Krönlein 1885; Körte 1892). Vào năm 1926, Kerschner là một trong những người đầu tiên chứng minh được phẫu thuật làm giảm tỉ lệ tử vong của viêm phúc mạc từ 80-100% xuống còn khoảng 60%. Từ sau năm 1926, tỉ lệ tử vong của viêm phúc mạc giảm còn 30-40% nhờ sự phát triển của kỹ thuật mổ, kháng sinh và điều trị chăm sóc tích cực. Hiện nay, viêm phúc mạc vẫn là cấp cứu bụng phổ biến ở tất cả mọi vùng trên thế giới, tỉ lệ tử vong giảm còn 6-27%.
 
-## 2. GIẢI PHẪU, SINH LÝ VÀ SINH LÝ BỆNH
-### 2.1. Giải phẫu
+## GIẢI PHẪU, SINH LÝ VÀ SINH LÝ BỆNH
+### Giải phẫu
 Phúc mạc là màng thanh dịch lớn nhất và phức tạp nhất trong cơ thể. Nó tạo nên một xoang kín với các giới hạn bao gồm: phía trước và bên là phúc mạc phủ thành bụng, phía sau tạo ranh giới với khoang sau phúc mạc, phía dưới phúc mạc phủ các tạng ngoài phúc mạc ở vùng chậu, và phía trên phúc mạc phủ mặt dưới cơ hoành. Lớp phúc mạc thành này tiếp tục phủ các tạng trong ổ bụng tạo nên phúc mạc tạng. Khoảng trống ảo giữa hai lớp này được gọi là xoang phúc mạc.
 
 Xoang phúc mạc được phân chia không hoàn toàn thành những khu bởi các chỗ bám của mạc treo, mạc chằng, mạc nối và khoang sau phúc mạc. Một nếp phúc mạc lớn trải từ bờ cong lớn dạ dày và mặt dưới của đoạn đầu tá tràng xuống quá đại tràng ngang gọi là mạc nối lớn. Mạc nối này có nhiều tế bào mỡ, tế bào bạch huyết, đại thực bào, chức năng của nó còn là một nơi dự trữ mỡ và một cơ quan miễn dịch cơ động.
@@ -6272,7 +6272,7 @@ Sự phân khu của xoang phúc mạc ảnh hưởng đến sự khu trú hoặ
 - Túi nhỏ (hậu cung mạc nối): là một túi nằm ngang, đáy ở bên trái, cổ và miệng ở bên phải, thành trước là mặt sau dạ dày, mạc chằng vị đại tràng, thành sau là tụy, thành trên là mạc treo dạ dày, thành dưới là mạc treo đại tràng ngang. Đáy túi là mạc nối tụy lách, mạc nối vị lách. Miệng túi là khe Winslow, qua khe này túi nhỏ thông với túi lớn.
 - Túi lớn: là phần còn lại của xoang phúc mạc, được đại tràng ngang và mạc treo của nó nằm vắt ngang qua bụng chia ra làm hai tầng. Tầng trên mạc treo đại tràng ngang gồm gan, hệ mật, dạ dày, lách, một phần trên khối tá tụy. Mặt trên gan có mạc chằng liềm chia khu trên thành hai khu. Khu trên gan phải hay dưới hoành phải: thông với hố chậu phải qua rãnh đại tràng phải. Khu trên gan trái hay dưới hoành trái: thông với khu quanh lách, rồi qua mạc chằng hoành - đại tràng trái thông với bụng dưới. Tầng dưới mạc treo đại tràng ngang gồm tất cả ruột non bám vào thành bụng sau nhờ mạc treo ruột non. Xoang phúc mạc trong chậu bé gọi là tiểu khung, đôi khi phân cách với tầng dưới mạc treo đại tràng ngang bằng mạc treo đại tràng chậu hông.
 
-## 2.2. Sinh lý
+## Sinh lý
 
 Cấu trúc của phúc mạc là một lớp duy nhất của biểu mô phẳng bên trên mô xốp lỏng lẻo. Lớp mô liên kết lỏng lẻo này chứa một mạng lưới mạch máu và mạch bạch huyết, đầu tận dây thần kinh, và các tế bào có chức năng miễn dịch, đặc biệt là tế bào bạch huyết và đại thực bào. Các tế bào bề mặt phúc mạc kết nối với nhau tạo nên một màng thẩm thấu hai chiều, cho phép dịch và một số chất hòa tan thấm qua. Hoạt động ẩm bào của các tế bào biểu mô và thực bào của các đại thực bào sẽ làm sạch các phân tử lớn trong ổ phúc mạc. Phúc mạc có khả năng hấp thu qua đường bạch huyết (các protein huyết tương, các chất keo) hoặc qua đường máu (nước, điện giải, các tinh thể, các độc tố vi trùng...). Phúc mạc cũng có khả năng bài xuất nước, điện giải, các protein từ huyết tương vào xoang phúc mạc. Khi phúc mạc bị viêm, phúc mạc tiết ra rất nhiều dịch.
 
@@ -6288,7 +6288,7 @@ ràng, trong sâu, khó xác định vị trí (ví dụ như đau mơ hồ quan
 
 - Đau quy chiếu xuất phát từ một số tạng trong sâu nhưng biểu hiện ra nông tại vị trí khác. Nguyên nhân do dẫn truyền của thần kinh trung ương, phổ biến với thần kinh bản thể và cơ quan nội tạng. Ví dụ cơn đau của đường mật (đau lan vùng dưới bả vai phải), một số nguyên nhân gây kích thích cơ hoành như áp xe dưới hoành (đau lan một bên vai).
 
-## 2.3. Sinh lý bệnh
+## Sinh lý bệnh
 
 Các hiện tượng xảy ra trong viêm phúc mạc:
 
@@ -6370,15 +6370,15 @@ Thường gặp trên những bệnh nhân bị tổn thương hệ miễn dịc
 Viêm phúc mạc toàn thể: toàn bộ xoang bụng, cả bụng trên lẫn bụng dưới hay khắp bụng có dịch bẩn, có mủ.
 Viêm phúc mạc khu trú: Viêm phúc mạc khu trú khi mủ và dịch bẩn chỉ khu trú tại một vùng nào đó trong xoang phúc mạc nhờ các tạng lân cận bao bọc lại. Viêm phúc mạc khu trú nếu không được chẩn đoán và mổ kịp thời sẽ diễn biến thành viêm phúc mạc toàn thể. Trong những hoàn cảnh thuận lợi tại chỗ và toàn thân có thể diễn biến thành áp xe.
 
-# 4. CHẨN ĐOÁN
+# CHẨN ĐOÁN
 
 Triệu chứng khởi phát của bệnh viêm phúc mạc có thể đột ngột hoặc âm thầm, bệnh cảnh có thể nhẹ, trung bình hoặc biểu hiện nặng toàn thân với sốc nhiễm trùng. Chẩn đoán viêm phúc mạc thường dựa vào các biểu hiện lâm sàng như đau bụng và phản ứng thành bụng, buồn nôn, nôn, giảm nhu động ruột, sốt, sốc và các chẩn đoán hình ảnh như X-quang bụng, X-quang ngực, siêu âm và chụp cắt lớp điện toán (CT).
 
-## 4.1. Lâm sàng
+## Lâm sàng
 
 ### Các bước tiếp cận bệnh nhân nghi ngờ bị viêm phúc mạc
 
-### 4.1.1. Hỏi bệnh
+### Hỏi bệnh
 
 Bệnh nhân thường vào viện vì triệu chứng đau bụng, cần khai thác các tính chất đau bụng của bệnh viêm phúc mạc:
 
@@ -6387,7 +6387,7 @@ Bệnh nhân thường vào viện vì triệu chứng đau bụng, cần khai t
 - **Đau lan tỏa khắp bụng**: trong trường hợp bệnh nhân bị viêm phúc mạc toàn thể, bệnh nhân đau khắp bụng. Người khám cần hỏi bệnh nhân vị trí đau đầu tiên, vị trí đau hiện tại, vị trí đau nhiều nhất, thông tin này giúp tìm nguyên nhân và cơ quan bị thương tổn gây viêm phúc mạc.
 - Kèm theo triệu chứng đau bụng, bệnh nhân thường có sốt trên 38°C nhưng đôi khi cũng có bệnh nhân bị hạ thân nhiệt trong trường hợp sốc nhiễm trùng. Khác với nôn trong tắc ruột, nôn ói trong viêm phúc mạc chỉ là nôn khan do phúc mạc bị kích thích.
 
-### 4.1.2. Khám bụng
+### Khám bụng
 
 Đa số trường hợp, bụng bệnh nhân rất đau khi ấn và có co cứng thành bụng, đây là dấu hiệu đặc hiệu của bệnh viêm phúc mạc.
 
@@ -6397,13 +6397,13 @@ Trong trường hợp bệnh nhân đến trễ, bụng trướng nhiều do tì
 
 Đối với các bệnh nhân có bệnh mạn tính kèm theo như xơ gan, hội chứng thận hư, AIDS bị đau và có phản ứng phúc mạc khắp bụng, cần chú ý phân biệt giữa viêm phúc mạc nguyên phát và thứ phát. Có khoảng 15% bệnh nhân xơ gan báng bụng bị viêm phúc mạc thứ phát nhưng lúc ban đầu bị chẩn đoán lầm là viêm phúc mạc nguyên phát. Nhiều bệnh nhân này có triệu chứng và dấu hiệu không đủ nhạy và đặc hiệu để phân biệt giữa hai loại. Vì vậy, cần hỏi kỹ bệnh sử, đánh giá dịch ổ bụng, làm thêm các phương tiện chẩn đoán nếu nghi ngờ. Đau bụng trên bệnh nhân nhiễm HIV có biểu hiện khác người bình thường, triệu chứng co cứng thành bụng có thể đến trễ hoặc không có trong khi đây là một triệu chứng lâm sàng rất quan trọng để chẩn đoán viêm phúc mạc. Ngược lại, một số bệnh lý vùng bụng thường gặp trên bệnh nhân nhiễm HIV không có chỉ định phẫu thuật nhưng lại có dấu hiệu phản ứng thành bụng như viêm ruột, viêm hạch mạc treo, viêm phúc mạc nguyên phát do lao... Đối với bệnh nhân nữ nhiễm HIV, cần lưu ý chẩn đoán phân biệt viêm phúc mạc do bệnh lý viêm vùng chậu. Số lượng bạch cầu có thể không tăng thậm chí giảm hơn so với bình thường. Do bệnh cảnh không rõ ràng, nhiều bệnh kết hợp nên việc chẩn đoán và điều trị viêm phúc mạc trên bệnh nhân nhiễm HIV thường bị chậm trễ. Trong những trường hợp nghi ngờ bệnh lý ngoại khoa trên bệnh nhân nhiễm HIV, nên thực hiện các phương tiện chẩn đoán hình ảnh như X-quang bụng đứng không chuẩn bị, siêu âm, chụp cắt lớp điện toán có cản quang.
 
-## 4.1.3. Đánh giá tổng trạng: Bệnh nhân thường có thể trạng kém, mệt mỏi, nhiễm trùng, mạch nhanh và yếu trong những trường hợp có sốc. Cần đánh giá kỹ các bệnh đồng mắc để xác định nguy cơ, nhất là trong trường hợp viêm phúc mạc thứ phát mà thường phải điều trị bằng phẫu thuật.
+## Đánh giá tổng trạng: Bệnh nhân thường có thể trạng kém, mệt mỏi, nhiễm trùng, mạch nhanh và yếu trong những trường hợp có sốc. Cần đánh giá kỹ các bệnh đồng mắc để xác định nguy cơ, nhất là trong trường hợp viêm phúc mạc thứ phát mà thường phải điều trị bằng phẫu thuật.
 
-## 4.1.4. Đề nghị cận lâm sàng để chẩn đoán xác định (xem phần cận lâm sàng)
+## Đề nghị cận lâm sàng để chẩn đoán xác định (xem phần cận lâm sàng)
 
-## 4.1.5. Nội soi ổ bụng hay mổ thám sát
+## Nội soi ổ bụng hay mổ thám sát
 
-## 4.2. Cận lâm sàng
+## Cận lâm sàng
 
 Bạch cầu tăng và chuyển trái, C reactive protein (CRP) có thể thay đổi nhưng không phải là những dấu hiệu để chẩn đoán viêm phúc mạc. Tuy nhiên, giảm bạch cầu là biểu hiện của nhiễm trùng nặng toàn thân và là dấu hiệu tiên lượng xấu. Các xét nghiệm sinh hóa có thể bình thường trong giai đoạn sớm, nhưng trong trường hợp nặng sẽ có các biểu hiện của thiếu nước, rối loạn điện giải, toan chuyển hóa.
 
@@ -6549,7 +6549,7 @@ Tình trạng toàn thân của bệnh nhân phải được cải thiện đán
 
 Đối với bệnh nhân thủng ổ loét dạ dày tá tràng, nên điều trị kháng sinh sau mổ kèm theo điều trị vi trùng *Helicobacter pylori* và các thuốc ức chế bơm proton.
 
-# 6. TIÊN LƯỢNG
+# TIÊN LƯỢNG
 
 Tỉ lệ tử vong của viêm phúc mạc tương quan với mức độ trầm trọng của bệnh. APACHE II/III thường được áp dụng để đánh giá mức độ nặng của bệnh, mặc dù nó không chuyên biệt cho viêm phúc mạc. Thang điểm APACHE III liên quan đến sự xuất hiện của hội chứng suy đa cơ quan.
 

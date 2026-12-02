@@ -97,7 +97,7 @@ PGS.TS.BS. Cao Minh Nga
 > 2. Nhận ra sự tương tác giữa các tác nhân vi sinh vật với ký chủ và đáp ứng miễn dịch của ký chủ đối với tác nhân vi sinh vật.
 > 3. Biết được nội dung học tập và phương pháp lượng giá kiến thức của Module.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Bệnh truyền nhiễm do vi sinh vật và ký sinh trùng gây ra là một vấn đề thời sự, là mối quan tâm lớn của y học Việt Nam và thế giới. Hiện nay, khi vừa mới kết thúc thập niên thứ hai của thế kỷ XXI, bệnh truyền nhiễm lại một lần nữa cảnh báo cho loài người về sự nguy hiểm ở mức cao nhất – mức độ đại dịch trên quy mô toàn cầu – đại dịch COVID-19 (bệnh hô hấp cấp tính) do SARS-CoV-2 (chủng virus corona mới) gây ra.
 
 Chúng ta có thể thấy, cùng trong một vụ dịch bệnh truyền nhiễm có mức độ lây lan với tốc độ chóng mặt nhưng có những người không hề nhiễm bệnh dù không có biện pháp phòng hộ thích hợp, có những người mắc bệnh ở thể nhẹ hoặc thậm chí không có triệu chứng, trong khi có những người lại mắc bệnh rất nặng, nhiều nguy cơ tử vong. Những mức độ biểu hiện bệnh lý nhiễm trùng như vậy phụ thuộc vào những yếu tố khác nhau.
@@ -229,7 +229,7 @@ Vi khuẩn thường trú có thể tạo ra những chất dinh dưỡng hữu 
 
 Các vi sinh vật có khả năng gây bệnh là do chúng có độc lực, có thể gây bệnh dù xâm nhập vào cơ thể với số lượng ít. Độc lực là sản phẩm của gen của vi sinh vật hoặc plasmid của vi khuẩn. Độc lực được thể hiện qua đường xâm nhập, sự bám dính và định cư (colonization) của vi sinh vật, sự né tránh cơ chế đề kháng của ký chủ, số lượng vi sinh vật nhiễm vào ký chủ (ví dụ: vi khuẩn tả cần phải xâm nhập vào ký chủ với số lượng đủ lớn mới có thể gây bệnh được), sự hủy hoại mô ký chủ do độc tố, phản ứng của hệ miễn dịch, sự tăng trưởng của vi sinh vật trong tế bào, sự đề kháng với thuốc điều trị (kháng sinh, thuốc kháng virus,...).
 
-### 3.1.2. Ký chủ
+### Ký chủ
 
 Nguy cơ nhiễm trùng của một bệnh nhiễm nào đó có thể liên quan đến các yếu tố của ký chủ như tuổi, giới, tiền sử miễn dịch (đã chích ngừa vaccin hay nhiễm một bệnh truyền nhiễm nào đó hay chưa), bệnh lý có sẵn, dinh dưỡng, thai kỳ. Cơ chế đề kháng hay đáp ứng miễn dịch của ký chủ rất quan trọng trong quá trình chống nhiễm trùng.
 
@@ -332,13 +332,13 @@ Vi khuẩn có thể gây bệnh cho người, động vật, thực vật; như
 
 Khoa học là lĩnh vực hoạt động của con người, được phát triển nhờ những câu hỏi “Vì sao?” khi con người quan sát các sự vật, hiện tượng tự nhiên. Ngay từ thời Hippocrates (thế kỷ V trước Công nguyên), con người đã đặt ra những câu hỏi về các dạng sinh vật và cách thức tồn tại của chúng. Sự ra đời ngành Vi sinh học cũng xuất phát từ một trong những câu hỏi rất cơ bản thời ấy: “Sự sống có hình dạng thật sự ra sao?”. Các mốc phát triển của ngành Vi sinh học, từ lúc sơ khai đến những thành tựu hiện nay có thể tóm lược như sau:
 
-## 1.2.1. Những buổi đầu của ngành Vi sinh học
+## Những buổi đầu của ngành Vi sinh học
 
 Trong thời kỳ này, lần đầu tiên thế giới vi sinh vật được con người quan sát và lập thành hệ thống phân loại cho từng nhóm ngành. Người đầu tiên khám phá ra thế giới này là Antoni van Leeuwenhoek (1632 – 1723), người Hà Lan. Với khao khát muốn nhìn rõ bản chất thật sự của mọi sự vật trong tự nhiên, Leeuwenhoek đã tự chế tạo ra kính hiển vi đầu tiên của thế giới, ông chăm chú hàng giờ để ghi chép lại chi tiết của các vật khi quan sát dưới kính. Vào một ngày, khi quan sát một giọt nước dưới kính hiển vi tự tạo, Leeuwenhoek tình cờ phát hiện ra một thế giới hoàn toàn mới lạ, gây kinh ngạc cho chính bản thân ông. “Hàng ngàn cá thể sinh vật màu xanh lục dài, xoắn, di chuyển nhanh và theo nhiều hướng khác nhau xuất hiện chỉ trong một giọt nước” như lời Leeuwenhoek mô tả lại cho Hội Hoàng gia London năm 1674. Mãi đến cuối thế kỷ XIX, những sinh vật do Leeuwenhoek tìm ra mới chính thức được gọi tên là “vi sinh vật” (microorganism).
 
 Sau khám phá lịch sử của Leeuwenhoek, nhà thực vật học người Thụy Điển Carolus Linnaeus (1707 – 1778) đã phát triển hệ thống phân loại sinh giới. Linnaeus và các nhà khoa học cùng thời đã phân loại giới vi sinh vật mà Leeuwenhoek tìm ra thành sáu ngành cơ bản: vi khuẩn, vi khuẩn cổ, nấm, nguyên sinh động vật, tảo và động vật đa bào. Loài vi sinh vật duy nhất không được kể đến theo cách phân loại này là virus do kích thước quá nhỏ bé để có thể phát hiện được dưới kính hiển vi quang học thời ấy.
 
-## 1.2.2. Thời kỳ hoàng kim của Vi sinh học
+## Thời kỳ hoàng kim của Vi sinh học
 
 Trong khoảng 50 năm phát triển rực rỡ của ngành Vi sinh học, từ cuối thế kỷ XIX đến đầu thế kỷ XX, các nhà khoa học đã không ngừng nghiên cứu để tìm lời giải đáp cho bốn câu hỏi sau: Thế giới vi sinh vật có tự sinh không? Tại sao có sự lên men? Điều gì gây ra bệnh tật? Phòng và chữa bệnh như thế nào? Cuộc chạy đua giữa các nhà khoa học để trở thành người đầu tiên tìm ra lời giải đáp cho bốn câu hỏi trên tạo động lực cho sự phát triển vượt bậc của ngành Vi sinh học.
 
@@ -360,7 +360,7 @@ Chứng minh cho giả thuyết bệnh tật do vi khuẩn gây ra, bác sĩ Rob
 
 Giữa thế kỷ XIX, những nguyên tắc vệ sinh hiện đại như xử lý nước thải, vệ sinh cá nhân, diệt côn trùng chưa được áp dụng rộng rãi. Các nhân viên và cơ sở y tế không được trang bị các biện pháp vệ sinh đầy đủ, tỷ lệ nhiễm khuẩn bệnh viện luôn ở mức cao. Sáu nhà khoa học đã có công lớn trong việc thay đổi cơ bản các phương pháp y tế là Semmelweis (phương pháp rửa tay), Lister (kỹ thuật khử khuẩn), Nightingale (sáng lập ngành điều dưỡng), Snow (kiểm soát nhiễm khuẩn và dịch tễ học), Jenner (chế tạo vaccin đậu bò) và Ehrlich (“viên đạn nhiệm màu”, dùng hóa chất để chữa bệnh, khởi đầu cho ngành dược phẩm).
 
-## 1.2.3. Vi sinh học trong thời hiện đại
+## Vi sinh học trong thời hiện đại
 
 Sự phát triển mạnh mẽ của những nghiên cứu Vi sinh học và kiến thức khoa học từ thế kỷ XIX đến nay đã mở ra một nhóm ngành mới của khoa học, đó là miễn dịch học, dịch tễ học, hóa trị liệu, công nghệ gen và sinh học phân tử. Vi sinh vật đóng vai trò vô cùng quan trọng trong sự phát triển các lĩnh vực này vì chúng dễ nuôi cấy, không tốn nhiều không gian và có số lượng cá thể vô cùng lớn.
 
@@ -376,20 +376,20 @@ Bước sang thế kỷ XXI, lịch sử của ngành vi sinh học được vi�
 
 Như vậy, Vi sinh học là một ngành khoa học có tốc độ phát triển rất nhanh chóng, các nghiên cứu đã đi sâu vào bản chất của sự sống ở mức phân tử và dưới phân tử, đi sâu vào kỹ thuật cấy mô và tháo lắp gen ở vi sinh vật và ứng dụng các kỹ thuật này để phòng ngừa và điều trị các bệnh truyền nhiễm ở người, gia súc và cây trồng.
 
-## 2. DANH PHÁP VÀ PHÂN LOẠI VI KHUẨN
+## DANH PHÁP VÀ PHÂN LOẠI VI KHUẨN
 
-### 2.1. Danh pháp vi khuẩn
+### Danh pháp vi khuẩn
 
 Tên vi khuẩn được đặt theo hệ thống tên kép của giống và loài, viết hoa tên giống, sau đó là tên loài không viết hoa, ví dụ, *Escherichia coli* hoặc *Staphylococcus aureus*. Tên vi khuẩn thường được viết tắt, ví dụ, *E. coli* hoặc *S. aureus*. Cả hai tên xác định loài của một vi khuẩn, được in nghiêng hoặc gạch dưới.
 
 Cần chú ý một số vấn đề trong danh pháp. Trước hết là việc sử dụng thuật ngữ thay thế trong một số trường hợp: vi khuẩn **Streptococcus pneumoniae** được quy ước là pneumococcus, **Neisseria meningitidis** – meningococcus, **Neisseria gonorrhoeae** – gonococcus. Đôi khi, các thuật ngữ tập hợp được sử dụng, ví dụ, “coliform” được xem là **E. coli** hoặc một trực khuẩn Gram âm đường ruột khác, “staphylococci coagulase âm” là staphylococci khác với **S. aureus**.
 
-## 2.2. Phân loại vi khuẩn (classification of bacteria)
+## Phân loại vi khuẩn (classification of bacteria)
 
-### 2.2.1. Trên phương diện sinh học, việc phân loại vi sinh vật gặp nhiều khó khăn do thế giới vì sinh vật rất đa dạng, phong phú.
+### Trên phương diện sinh học, việc phân loại vi sinh vật gặp nhiều khó khăn do thế giới vì sinh vật rất đa dạng, phong phú.
 Phân loại rất cần thiết cho việc nghiên cứu vi khuẩn gây bệnh ở người.
 
-### 2.2.2. Với các vi khuẩn gây bệnh ở người, chủ yếu sử dụng các đơn vị phân loại là:
+### Với các vi khuẩn gây bệnh ở người, chủ yếu sử dụng các đơn vị phân loại là:
 - Họ (family) $\rightarrow$ Tộc (tribe) $\rightarrow$ Giống (genus)
 - Loài (species) $\rightarrow$ Kiểu (type) $\rightarrow$ Chủng (strain)
 
@@ -407,8 +407,8 @@ Các nhóm vi khuẩn gây bệnh chủ yếu:
 
 (5) Vi khuẩn có vách tế bào khiếm khuyết: có các vi khuẩn là Mycoplasma (không có vách tế bào), vi khuẩn dạng L, protoplasts.
 
-# 3. CẤU TẠO TẾ BÀO VI KHUẨN
-## 3.1. Kích thước, hình dạng và cách sắp xếp
+# CẤU TẠO TẾ BÀO VI KHUẨN
+## Kích thước, hình dạng và cách sắp xếp
 
 Vi khuẩn là những vi sinh vật đơn bào không có màng nhân (procaryote), đứng riêng lẻ, DNA không nằm trong một nhân riêng biệt như ở tế bào sinh vật có màng nhân mà tập trung lại thành một vùng gọi là vùng nhân hay thể nhân. Tế bào vi khuẩn có kích thước khoảng $0,1 - 20\ \mu\text{m}$, có hình dạng khác nhau, như hình cầu (coccus), hình cong (curve), hình xoắn (spiral) và hình que (bacillus). Ngoài ra, dù hiếm gặp, nhưng cũng có thể thấy vi khuẩn có tính đa hình là mycoplasma. Vào thập niên 80 của thế kỷ XX, người ta còn phát hiện được những vi khuẩn có dạng hình sao, hình vuông, hình tam giác nhưng chúng đều không phải là những vi khuẩn gây bệnh. Vi khuẩn được phân loại và định danh dựa trên hình dạng đặc trưng của chúng. Ngoài ra, vi khuẩn còn được định danh dựa trên tính chất bắt màu theo phương pháp nhuộm Gram. Vi khuẩn bắt màu thuốc nhuộm tím là vi khuẩn Gram dương, trong khi đó, những vi khuẩn bắt màu thuốc nhuộm đỏ là Gram âm. Sự khác biệt trong phương pháp nhuộm Gram là do cấu trúc vách tế bào vi khuẩn (Hình 2.1).
 
@@ -430,11 +430,11 @@ Vi khuẩn là những vi sinh vật đơn bào không có màng nhân (procaryo
 
 Hình 2.1. Hình dạng và cách sắp xếp của các loại vi khuẩn gây bệnh ở người
 
-## 3.2. Thành phần cấu tạo tế bào vi khuẩn
+## Thành phần cấu tạo tế bào vi khuẩn
 
 Thành phần cấu tạo tế bào vi khuẩn gồm có: vách, màng, tế bào chất, vùng nhân và các thành phần cấu tạo phụ.
 
-### 3.2.1. Vách tế bào (cell wall)
+### Vách tế bào (cell wall)
 
 Vách tế bào vi khuẩn là lớp vỏ ngoài cứng và chắc, bao quanh màng tế bào, giúp vi khuẩn có được hình dạng nhất định và giúp bảo vệ tế bào vi khuẩn không bị vỡ khi có chất lỏng xâm nhập vào tế bào do hiện tượng thẩm thấu. Mọi vi khuẩn đều có vách tế bào, riêng vi khuẩn Mycoplasma là không có cấu trúc này.
 
@@ -486,7 +486,7 @@ Màng nguyên sinh (hay còn gọi là màng bào tương, màng tế bào) là 
 
 **Mesosomes (mạc thể)** là cấu trúc màng trong tế bào, tạo các nếp gấp của màng nguyên sinh. Thường gặp hơn ở vi khuẩn Gram dương. Mesosome có ở các điểm phân chia tế bào vi khuẩn Gram dương và tham gia vào sự phân chia nhiễm sắc thể bằng cách tiến sâu vào chất nguyên sinh, tại các điểm khác, mesosome còn có chức năng hô hấp và biến dưỡng tế bào.
 
-## 3.2.3. Tế bào chất (cytoplasm)
+## Tế bào chất (cytoplasm)
 
 Tế bào chất của vi khuẩn có dạng bán lỏng (gel), nằm bên trong màng tế bào vi khuẩn. Tế bào chất có 80% là nước chứa các thành phần hòa tan như protein, enzyme, peptide, carbohydrat, lipid, acid amin, vitamin, RNA, ribosom, muối khoáng và các nguyên tố khác. Khác với tế bào sinh vật có nhân điển hình, tế bào vi khuẩn không có ti thể, lạp thể, lưới nội bào và cơ quan phân bào trong tế bào chất. Tế bào chất là nơi thực hiện các phản ứng hóa học, đồng hóa, dị hóa của tế bào vi khuẩn.
 
@@ -496,13 +496,13 @@ Tế bào chất của vi khuẩn có dạng bán lỏng (gel), nằm bên trong
 
 * Túi không bào (vacuole): là cấu trúc đặc biệt được màng bao quanh, có ở một số vi khuẩn.
 
-## 3.2.4. Vùng nhân hay Thể nhân (nucleoid)
+## Vùng nhân hay Thể nhân (nucleoid)
 
 Thể nhân nằm trong bào tương tế bào, là một nhiễm sắc thể chứa thông tin di truyền. Nhiễm sắc thể của vi khuẩn là một phân tử DNA kép vòng kín, cuốn chặt trong tế bào dưới dạng siêu cuốn, không có màng nhân bao quanh. Khi duỗi ra, DNA dài khoảng
 
 1 mm (dài gấp 10 – 100 lần chiều dài tế bào vi khuẩn). DNA vi khuẩn mã hóa cho các chức năng thiết yếu của tế bào, để sản xuất protein. Một số protein là enzym, có vai trò trong hoạt động sống của tế bào (biến dưỡng chất dinh dưỡng, tạo vách vi khuẩn, sinh sản,...). Ngoài nhiễm sắc thể, vi khuẩn có thể còn có thêm phân tử DNA nhỏ hơn gọi là plasmid. Plasmid là phân tử DNA dạng vòng, nằm trong bào tương tế bào vi khuẩn. Một số plasmid điều khiển kiểu hình quan trọng của vi khuẩn gây bệnh, kể cả sự đề kháng kháng sinh và khả năng sinh độc tố. Plasmid có thể được truyền giữa các vi khuẩn và tiếp hợp vào nhiễm sắc thể hoặc plasmid của vi khuẩn nhận. Vi khuẩn nhận trở nên kháng kháng sinh hoặc có độc lực thấp trở thành vi khuẩn gây bệnh do nhận các gen mã hóa cho độc lực và kháng kháng sinh từ vi khuẩn khác.
 
-### 3.2.5. Thành phần cấu tạo phụ của vi khuẩn
+### Thành phần cấu tạo phụ của vi khuẩn
 
 **Vỏ hay Nang (capsule)**
 
@@ -692,9 +692,9 @@ ThS.BS. Nguyễn Ngọc Lân
 > 3. Mô tả được sự biến dị do tái tổ hợp theo cơ chế chuyển thể, chuyển nạp, giao phối và kết hợp tế bào.
 > 4. Trình bày những áp dụng của vấn đề di truyền vi khuẩn trong lĩnh vực chẩn đoán.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
-### 1.1. Bộ gen vi khuẩn
+### Bộ gen vi khuẩn
 
 Nhiễm sắc thể của hầu hết vi khuẩn được cấu tạo bằng một đại phân tử DNA hình vòng, xoắn cuộn lại thành núi, nếu mở cuộn xoắn này thì đại phân tử DNA của *E. coli* dài 1 mm. Nhân của tế bào vi khuẩn chính là nhiễm sắc thể, không có màng nhân bao bọc.
 
@@ -780,19 +780,19 @@ $$\text{Tỉ lệ đột biến} = \frac{\text{M}_1 - \text{M}_0}{\text{N}_1 - \
 $\text{M}_0$: số vi khuẩn đột biến ở dân số $\text{N}_0$; $\text{M}_1$: số vi khuẩn đột biến ở dân số $\text{N}_1$.
 Tần số đột biến phản ánh sự đột biến một cách bên ngoài, trong khi đó chính tỉ lệ đột biến cho biết vi khuẩn có dễ bị đột biến hay không.
 
-### 2.1.4. Chọn lọc đột biến
+### Chọn lọc đột biến
 Là tách tế bào vi khuẩn đột biến ra khỏi quần thể vi khuẩn. Có hai cách chọn lọc đột biến:
 
 *Chọn lọc tương đối*: là chọn lọc tự nhiên mà vi khuẩn bị đột biến sau một thời gian phân chia sẽ lấn áp và che lấp quần thể không bị đột biến. Chọn lọc tương đối chỉ xảy ra khi tốc độ phân chia của vi khuẩn bị đột biến cao gấp nhiều lần vi khuẩn không đột biến.
 
 *Chọn lọc tuyệt đối*: là chọn lọc bằng cách cho chất ức chế vào môi trường nuôi cấy để ức chế các vi khuẩn không bị đột biến, chỉ cho vi khuẩn đột biến mọc và phát triển. Ví dụ, dùng streptomycin cho vào môi trường nuôi cấy để chọn lọc vi khuẩn đột biến kháng streptomycin.
 
-## 2.2. Sự biến dị do tái tổ hợp (biến dị tổ hợp)
+## Sự biến dị do tái tổ hợp (biến dị tổ hợp)
 Tái tổ hợp là kết hợp chất liệu di truyền cho vào chất liệu di truyền nhận để hình thành chất liệu di truyền mới. Ở động thực vật bậc cao và có phái tính, biến dị tổ hợp xảy ra qua cơ chế sinh tinh và thụ tinh. Ở vi khuẩn, biến dị tổ hợp xảy ra do bốn cơ chế: chuyển thể, chuyển nạp, giao phối và kết hợp tế bào.
 
 Trong quá trình chuyển thể, DNA của vi khuẩn cho phóng thích ra môi trường bên ngoài, rồi được chuyển vào vi khuẩn nhận một cách tự nhiên hoặc nhân tạo. Chuyển thể nhân tạo được gây ra trong phòng thí nghiệm. Sau khi xử trí bằng muối cao và sốc nhiệt, nhiều vi khuẩn có khả năng hấp thu plasmid ngoại tế bào. Sự chuyển thể có ý nghĩa quan trọng trong công nghệ di truyền. Trong quá trình chuyển nạp, DNA của vi khuẩn cho được chuyển vào vi khuẩn nhận qua trung gian phage (bằng cơ chế nhiễm phage). Trong quá trình giao phối, vi khuẩn cho tiếp xúc với vi khuẩn nhận để chuyển duy nhất một sợi của phân tử DNA. Vi khuẩn nhận sẽ hoàn chỉnh cấu trúc sợi đôi của phân tử DNA bằng cách tổng hợp sợi bổ sung cho sợi thu được từ vi khuẩn cho.
 
-### 2.2.1. Sự chuyển thể (transformation)
+### Sự chuyển thể (transformation)
 Sự chuyển thể là sự chuyển chất liệu di truyền từ vi khuẩn cho phóng thích ra môi trường vào vi khuẩn nhận.
 
 Sự chuyển thể chỉ xảy ra khi vi khuẩn cho bị ly giải.
@@ -804,7 +804,7 @@ Hiện tượng chuyển thể đóng vai trò quan trọng trong tiến hóa vi
 
 Những DNA không được vi khuẩn nhận hợp nhất có thể bị phân hủy và được sử dụng như một nguồn dinh dưỡng để hỗ trợ cho vi khuẩn phát triển.
 
-### 2.2.2. Sự chuyển nạp (transduction)
+### Sự chuyển nạp (transduction)
 
 Sự chuyển nạp là sự chuyển chất liệu di truyền từ tế bào cho sang tế bào nhận qua trung gian phage. Phage là virus của vi khuẩn, có thể gây ly giải tế bào vi khuẩn khi mà chúng sinh sôi quá nhiều trong vi khuẩn. Dạng “vegetative phage” là dạng sinh trưởng của phage; dạng “prophage” là chất liệu di truyền của phage khi đã gắn vào chất liệu di truyền của vi khuẩn làm cho phage có thể sống cộng hòa bình với vi khuẩn; dạng “temperate phage” (phage ôn hòa) là phage có thể biến thành prophage.
 
@@ -820,7 +820,7 @@ Chuyển nạp hạn chế là sự chuyển nạp trong đó phần tử chuy�
 
 **Hình 3.2. Các loại chuyển nạp ở vi khuẩn**
 
-## 2.2.3. Sự giao phối hay sự tiếp hợp (conjugation)
+## Sự giao phối hay sự tiếp hợp (conjugation)
 
 Sự giao phối là sự chuyển chất liệu di truyền từ vi khuẩn cho vào vi khuẩn nhận qua trung gian của plasmid F.
 
@@ -850,23 +850,23 @@ Yếu tố R gồm hai thành phần: **RTF** (R transfer factor) và **R quyế
 
 Một vấn đề quan trọng hiện nay là tính kháng đa kháng sinh được truyền từ vi khuẩn này sang vi khuẩn khác. Vấn đề này đã gây khó khăn trong việc sử dụng kháng sinh điều trị bệnh nhiễm khuẩn.
 
-### 2.2.4. Sự kết hợp tế bào
+### Sự kết hợp tế bào
 
 Là hiện tượng hòa nhập hai tế bào lại với nhau dẫn đến tái tổ hợp chất liệu di truyền của hai tế bào. Ở vi khuẩn, hiện tượng này ít quan trọng. Tuy nhiên, trong ngành miễn dịch học, người ta đã áp dụng hiện tượng này để biến tế bào sản xuất kháng thể trở thành bất tử bằng cách cho nó kết hợp với tế bào ung thư. Đây chính là kỹ thuật sản xuất kháng thể đơn dòng.
 
-# 3. DI TRUYỀN VI KHUẨN VÀ CÁC ỨNG DỤNG HIỆN NAY
+# DI TRUYỀN VI KHUẨN VÀ CÁC ỨNG DỤNG HIỆN NAY
 
 Sự hiểu biết về di truyền vi khuẩn đã đưa đến rất nhiều áp dụng quan trọng, trong bài này chúng ta chỉ nêu vài áp dụng tiêu biểu.
 
-## 3.1. Công nghệ sinh học
+## Công nghệ sinh học
 
 Nhờ sự phát triển công nghệ sinh học, một số hormone, vaccin hiện nay được sản xuất trong ống nghiệm. Đó là những protein được sản xuất từ vi sinh vật nhờ kỹ thuật tạo dòng gen (gen cloning).
 
 Kỹ thuật tạo dòng gen được thực hiện như sau: từ tế bào động vật mang gen sản xuất protein ta tách gen này ra khỏi tế bào; gắn gen tách được lên một vector (phage hay plasmid); đưa vector vào tế bào *E. coli*. *E. coli* sẽ tăng sinh tạo nên quần thể tế bào mang gen sản xuất protein động vật ta cần; tinh chế các protein này bằng các phương pháp hóa. Với kỹ thuật này ta có sẵn nguồn sản xuất protein động vật mà không phải ly trích từ tế bào động vật vừa khó, ít và đắt tiền.
 
-## 3.2. Áp dụng trong chẩn đoán
+## Áp dụng trong chẩn đoán
 
-### 3.2.1. Kỹ thuật lai bằng DNA probe
+### Kỹ thuật lai bằng DNA probe
 
 Mục đích là phát hiện những đoạn DNA đặc hiệu của vi khuẩn gây bệnh (sống hay chết) trong bệnh phẩm.
 
@@ -876,7 +876,7 @@ Bệnh phẩm được trải và gắn lên giá (thường là nitrocellulose)
 
 Thử nghiệm có tính đặc hiệu cao vì dựa trên đoạn DNA đặc hiệu, tuy nhiên độ nhạy cảm chưa cao hơn các thử nghiệm hóa miễn dịch phát hiện kháng nguyên hòa tan, đặc biệt trong trường hợp bệnh phẩm chứa quá ít vi khuẩn gây bệnh.
 
-### 3.2.2. Phản ứng PCR
+### Phản ứng PCR
 
 Trước hết dùng kỹ thuật công nghệ sinh học tổng hợp những đoạn mồi (primer) tức là những đoạn DNA nhỏ bắt đầu và kết thúc của đoạn DNA đặc hiệu.
 
@@ -888,11 +888,11 @@ Cuối cùng phát hiện các đoạn DNA đặc hiệu bằng phương pháp �
 
 Kỹ thuật PCR độ nhạy và đặc hiệu rất cao.
 
-### 3.2.3. Tổng hợp kháng thể đơn dòng
+### Tổng hợp kháng thể đơn dòng
 
 Sử dụng kỹ thuật kết hợp tế bào để biến những tế bào lympho sản xuất kháng thể trở thành bất tử (kết hợp tế bào lympho với tế bào ung thư), rồi chọn lọc dòng tế bào sản xuất kháng thể đặc hiệu cho từng quyết định kháng nguyên.
 
-## 4. TÓM TẮT
+## TÓM TẮT
 
 Nhiễm sắc thể của hầu hết vi khuẩn được cấu tạo bằng một đại phân tử DNA hình vòng, xoắn cuộn lại.
 
@@ -922,13 +922,13 @@ TS.BS. Huỳnh Minh Tuấn
 > 5. Trình bày các phương pháp vi sinh lâm sàng xác định staphylococci.
 > 6. Trình bày các nguyên tắc phòng ngừa và điều trị bệnh do vi khuẩn staphylococci.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Staphylococci là loại cầu khuẩn Gram dương, xếp thành từng đám giống hình chùm nho. Một số loài staphylococci thường trú ở da và niêm mạc người; số khác gây các bệnh nhiễm khuẩn khác nhau, áp-xe và cả nhiễm khuẩn huyết. Các vi khuẩn staphylococci ngày càng đề kháng với nhiều loại kháng sinh và trở thành một vấn đề y tế nghiêm trọng.
 
 Giống **Staphylococcus** có ít nhất 45 loài. Bốn loài quan trọng nhất trên lâm sàng là *S. aureus*, *S. epidermidis*, *S. lugdunensis* và *S. saprophyticus*. *S. aureus* cho phản ứng coagulase dương tính, là tác nhân gây bệnh chính ở người. Các loài staphylococci coagulase âm tính là vi khuẩn thường trú, đôi khi gây bệnh nhiễm khuẩn và thường liên quan đến các dụng cụ cấy ghép. *S. epidermidis* là tác nhân của 75% trường hợp nhiễm khuẩn do các staphylococci coagulase âm tính; *S. lugdunensis*, *S. warneri*, *S. hominis* và các loài khác ít gây bệnh. *S. saprophyticus* thường gây nhiễm khuẩn niệu ở phụ nữ trẻ.
 
-## 2. HÌNH THÁI HỌC VÀ ĐỊNH DANH
+## HÌNH THÁI HỌC VÀ ĐỊNH DANH
 
 **2.1. Thể điển hình.** Staphylococci điển hình có hình cầu, đường kính $1\text{ }\mu\text{m}$, sắp xếp thành chùm không đều (Hình 4.1). Trong canh cấy, vi khuẩn có thể đứng đơn lẻ, sắp xếp thành đôi, thành bốn hoặc thành chuỗi.
 
@@ -956,7 +956,7 @@ Staphylococci kháng nhiều loại kháng sinh khác nhau. Có nhiều cơ ch�
 
 [Hình: Hình 4.2. Khuẩn lạc vi khuẩn S. aureus trên thạch máu]
 
-## 3. CẤU TRÚC KHÁNG NGUYÊN
+## CẤU TRÚC KHÁNG NGUYÊN
 
 Peptidoglycan là cấu trúc quan trọng trong tính sinh bệnh nhiễm khuẩn: kích hoạt sản xuất interleukin-1 (chất gây sốt nội sinh) và kháng thể opsonin từ bạch cầu đơn nhân, hóa ứng động cho bạch cầu đa nhân, có hoạt tính giống nội độc tố và khả năng kích hoạt bổ thể.
 
@@ -966,7 +966,7 @@ Protein A là một thành phần trong vách tế bào của các chủng *S. a
 
 Nang polysaccharide có tác dụng ức chế đại thực bào trừ khi có sự xuất hiện của các kháng thể đặc biệt. Có ít nhất 11 type huyết thanh của nang đã được xác định, trong đó type 5 và type 8 là tác nhân chính gây nhiễm khuẩn.
 
-## 4. ĐỘC TỐ VÀ ENZYME
+## ĐỘC TỐ VÀ ENZYME
 
 Staphylococci gây bệnh nhờ khả năng tăng sinh và phát tán trong mô cũng như khả năng tiết nhiều chất ngoại bào.
 
@@ -988,13 +988,13 @@ syndrome) do tác động ly giải lớp đệm mucopolysaccharide của thư�
 
 **4.8. Các độc tố ruột**. Có 15 loại độc tố ruột được ký hiệu từ A–E và G–P, đều là các siêu kháng nguyên. Các độc tố ruột bền với nhiệt và không bị hủy bởi các enzyme ruột. *S. aureus* tiết các độc tố ruột khi tăng trưởng trong môi trường nhiều carbohydrate và protein, là nguyên nhân chính gây ngộ độc thức ăn. Nuốt 25 µg enterotoxin B sẽ gây nôn mửa và tiêu chảy. Tác động gây nôn của độc tố ruột có thể là do hậu quả của sự kích thích hệ thần kinh trung ương (trung tâm nôn) sau khi độc tố tác động vào các thụ thể thần kinh trong ruột.
 
-# 5. CƠ CHẾ GÂY BỆNH
+# CƠ CHẾ GÂY BỆNH
 
 Khả năng gây bệnh của một chủng *S. aureus* là sự kết hợp của việc tiết ra các yếu tố và độc tố ngoại bào cùng với tính xâm lấn của vi khuẩn. Bệnh cảnh lâm sàng có thể thay đổi từ các trường hợp ngộ độc thức ăn, chỉ do độc tố có sẵn trong thức ăn, đến các trường hợp vi khuẩn đi vào máu và tạo áp-xe lan tỏa trong các tạng.
 
 *S. aureus* xâm lấn và sinh bệnh tiết coagulase, thường có sắc tố vàng và gây tiêu huyết. Các staphylococci không xâm lấn và không sinh bệnh như *S. epidermidis* không tiết coagulase và không gây tiêu huyết. Vi khuẩn này hiếm khi gây viêm mủ nhưng có thể làm nhiễm khuẩn vật liệu ghép trong chỉnh hình, tim mạch hoặc gây bệnh ở người suy giảm miễn dịch. Các bệnh cảnh này khó điều trị vì vi khuẩn tạo ra biofilm. Gần đây, *S. lugdunensis* được ghi nhận như là tác nhân độc lực gây bệnh tương tự *S. aureus*, hai loại vi khuẩn này có chung một số đặc điểm hình thái như gây tiêu huyết và tiết yếu tố kết cụm.
 
-# 6. BỆNH HỌC
+# BỆNH HỌC
 
 Dạng tổn thương ban đầu là nhọt hoặc áp-xe khu trú. Vi khuẩn *S. aureus* xâm nhập và tăng sinh bên trong nang lông gây hoại tử mô, tiết ra coagulase làm đông fibrin xung quanh tổn thương và trong mạch bạch huyết, tạo nên một lớp vách hạn chế quá trình tiến triển; lớp vách này được củng cố thêm bởi sự tích tụ của các tế bào viêm và sau đó là các mô sợi. Tại trung tâm tổn thương, mô hoại tử dần hóa lỏng (được tăng cường do đáp ứng quá mẫn muộn). Sau khi dịch từ mô hoại tử trung tâm chảy ra, khoảng trống được lấp dần bởi mô hạt và tổn thương lành.
 
@@ -1004,7 +1004,7 @@ Trong bệnh cảnh viêm xương tủy do *S. aureus*, vị trí vi khuẩn tă
 
 Staphylococci còn gây bệnh do khả năng tiết độc tố mà không có hiện tượng viêm xâm lấn rõ ràng. Các tổn thương tróc vảy bọng nước ở da trong hội chứng SSSS do độc tố exfoliative toxin gây ra; hội chứng sốc độc tố có nguyên nhân là độc tố TSST-1.
 
-## 7. LÂM SÀNG
+## LÂM SÀNG
 
 Nhiễm khuẩn khu trú do staphylococci có dạng nhọt, viêm nang lông hoặc áp-xe.
 
@@ -1016,13 +1016,13 @@ Ngộ độc thức ăn do nhiễm phải độc tố ruột của staphylococci
 
 Hội chứng sốc độc tố thường xuất hiện đột ngột với sốt cao, nôn ói, tiêu chảy, đau cơ, phát ban dạng tinh hồng nhiệt và hạ huyết áp cùng với suy tim, suy thận trong hầu hết các trường hợp nặng. Hội chứng thường xuất hiện trong vòng 5 ngày sau ngày đầu của kỳ kinh nguyệt ở phụ nữ trẻ sử dụng băng vệ sinh loại tampon có độ thấm hút cao, cũng có thể xảy ra ở trẻ em hoặc nam giới có vết thương nhiễm khuẩn staphylococci. Hội chứng này có thể tái phát. Vi khuẩn *S. aureus* gây hội chứng sốc độc tố có thể được phân lập từ âm đạo, tampon, vết thương nhiễm khuẩn hay các nhiễm khuẩn khu trú khác hoặc ngay cả trong phết họng nhưng không bao giờ phân lập được trong máu.
 
-## 8. VI SINH LÂM SÀNG
+## VI SINH LÂM SÀNG
 
-### 8.1. Bệnh phẩm. Tùy theo vị trí tổn thương, phết mủ bề mặt, dịch hút từ ổ áp-xe, máu, dịch hút nội khí quản, đàm khạc, dịch não tủy là những bệnh phẩm phù hợp để nuôi cấy tìm vi khuẩn. Phết vùng mũi trước được sử dụng để tầm soát tình trạng chiếm cư, có thể dùng để nuôi cấy hoặc thử nghiệm khuếch đại acid nucleic, thường dùng trong các nghiên cứu dịch tễ học.
+### Bệnh phẩm. Tùy theo vị trí tổn thương, phết mủ bề mặt, dịch hút từ ổ áp-xe, máu, dịch hút nội khí quản, đàm khạc, dịch não tủy là những bệnh phẩm phù hợp để nuôi cấy tìm vi khuẩn. Phết vùng mũi trước được sử dụng để tầm soát tình trạng chiếm cư, có thể dùng để nuôi cấy hoặc thử nghiệm khuếch đại acid nucleic, thường dùng trong các nghiên cứu dịch tễ học.
 
-### 8.2. Nhuộm. Trên phết nhuộm Gram bệnh phẩm mủ hoặc đàm, staphylococci điển hình có dạng hình cầu, Gram dương, xếp thành đám. Quan sát phết nhuộm dưới kính hiển vi không phân biệt được *S. aureus* gây bệnh với các loài khác, ví dụ như *S. epidermidis*.
+### Nhuộm. Trên phết nhuộm Gram bệnh phẩm mủ hoặc đàm, staphylococci điển hình có dạng hình cầu, Gram dương, xếp thành đám. Quan sát phết nhuộm dưới kính hiển vi không phân biệt được *S. aureus* gây bệnh với các loài khác, ví dụ như *S. epidermidis*.
 
-### 8.3. Cấy. Bệnh phẩm được cấy trên thạch máu sẽ cho khuẩn lạc điển hình sau 18 giờ ở $37^\circ\text{C}$ nhưng hiện tượng tiêu huyết và sinh sắc tố phải sau vài ngày mới thấy được và biểu hiện rõ ràng nhất khi nuôi cấy vi khuẩn ở nhiệt độ phòng. *S. aureus* lên men mannitol
+### Cấy. Bệnh phẩm được cấy trên thạch máu sẽ cho khuẩn lạc điển hình sau 18 giờ ở $37^\circ\text{C}$ nhưng hiện tượng tiêu huyết và sinh sắc tố phải sau vài ngày mới thấy được và biểu hiện rõ ràng nhất khi nuôi cấy vi khuẩn ở nhiệt độ phòng. *S. aureus* lên men mannitol
 
 nhưng các staphylococci khác thì không. Bệnh phẩm nếu nghi ngờ ngoại nhiễm bởi các vi khuẩn thường trú có thể được cấy trên môi trường chứa 7,5% NaCl; nồng độ muối cao ức chế hầu hết các vi khuẩn thường trú, ngoại trừ *S. aureus*. Thạch muối MSA hoặc các môi trường nuôi cấy sinh màu được dùng để tầm soát tình trạng mang *S. aureus* ở vùng mũi và tìm *S. aureus* trong bệnh phẩm hô hấp ở người bệnh xơ nang.
 
@@ -1126,11 +1126,11 @@ PGS.TS.BS. Lý Văn Xuân
 > 3. Trình bày các phương pháp vi sinh lâm sàng xác định liên cầu khuẩn.
 > 4. Trình bày các nguyên tắc phòng ngừa và điều trị bệnh do liên cầu khuẩn.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Liên cầu khuẩn còn gọi là chuỗi cầu khuẩn, được Billroth mô tả đầu tiên vào năm 1874 từ mủ của các tổn thương viêm quầng. Năm 1880, Pasteur phân lập được liên cầu khuẩn ở người bệnh bị nhiễm khuẩn huyết và năm 1884 Rosenbach phân lập được từ các tổ chức bệnh lý. Năm 1930, Lancefield dựa vào kháng nguyên carbohydrate (kháng nguyên C) của vách tế bào vi khuẩn để phân biệt các nhóm A, B, C,... Sau đó, Sherman dựa vào tính chất sinh hóa để xếp liên cầu khuẩn thành các nhóm *Streptococcus pyogens*, *Streptococcus viridans*, *Streptococcus faecalis* (*Enterococcus faecalis*).
 
-## 2. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 
 **2.1. Hình dạng, kích thước:** liên cầu khuẩn có dạng hình cầu hay hình bầu dục, kích thước từ $0,6 - 1\text{ }\mu\text{m}$, thường xếp thành từng chuỗi dài ngắn tùy thuộc vào môi trường sinh sản. Liên cầu khuẩn xếp thành chuỗi là do chúng phân chia trong một mặt phẳng.
 
@@ -1190,7 +1190,7 @@ Hyaluronidase cũng là một kháng nguyên, có khả năng kích thích cơ t
 
 (7) **Erythrogenic toxin** (độc tố gây đỏ) do liên cầu khuẩn nhóm A sinh ra, bản chất là protein, có tác dụng gây phát ban trong bệnh tinh hồng nhiệt (scarlet fever). Erythrogenic toxin cũng là một kháng nguyên, có khả năng kích thích cơ thể tạo kháng thể. Cơ chế hoạt động của độc tố chưa được rõ, chỉ biết khi chích độc tố vào trong da, sau 24 giờ chỗ chích nổi nốt đỏ, phản ứng dương tính, nếu chỗ chích không nổi nốt đỏ chứng tỏ cơ thể đã có kháng thể, phản ứng âm tính. Đó là thử nghiệm Dick (Dick test). Ngoài ra, người ta có thể kiểm chứng tác dụng của độc tố bằng phản ứng Schultz – Charton: chích kháng độc tố đặc hiệu vào nốt đỏ của người bệnh nghi bị bệnh tinh hồng nhiệt, nếu nốt đỏ biến mất, người bệnh bị bệnh.
 
-## 3. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 
 **3.1. Bệnh do liên cầu khuẩn nhóm A.** Liên cầu khuẩn nhóm A là nhóm gây bệnh quan trọng nhất ở người. Các thể lâm sàng thường gặp là:
 
@@ -1212,19 +1212,19 @@ Các bệnh khác sau khi nhiễm liên cầu khuẩn khoảng 2 – 3 tuần, n
 
 3.3. Bệnh do Streptococcus viridans. Streptococcus viridans thường gây bệnh ở đường hô hấp và là tác nhân chính gây bệnh viêm nội tâm mạc bán cấp ở những người có van tim bất thường (bệnh van tim bẩm sinh hay do các bệnh khác).
 
-# 4. MIỄN DỊCH
+# MIỄN DỊCH
 
 Khi bị nhiễm liên cầu khuẩn, cơ thể có đáp ứng miễn dịch bằng cách tạo kháng thể chống lại liên cầu khuẩn. Tuy nhiên, chỉ có kháng thể kháng protein M là có khả năng chống lại quá trình nhiễm liên cầu khuẩn nếu đặc hiệu type.
 
 Các nghiên cứu cho thấy kháng thể kháng streptolysin và kháng thể kháng streptokinase không có khả năng bảo vệ cơ thể chống lại sự xâm nhập của liên cầu khuẩn.
 
-# 5. CHẨN ĐOÁN VI SINH HỌC
+# CHẨN ĐOÁN VI SINH HỌC
 
-## 5.1. Chẩn đoán trực tiếp
+## Chẩn đoán trực tiếp
 
-### 5.1.1. Nhuộm soi: nhuộm Gram trực tiếp từ bệnh phẩm (hoặc từ nuôi cấy) và quan sát hình thể dưới kính hiển vi ở thị kính $\times 100$: liên cầu khuẩn bắt màu Gram dương, xếp thành chuỗi dài ngắn khác nhau, hình cầu, đường kính từ 0,6 – 1 µm, đôi khi có nang, không có bào tử.
+### Nhuộm soi: nhuộm Gram trực tiếp từ bệnh phẩm (hoặc từ nuôi cấy) và quan sát hình thể dưới kính hiển vi ở thị kính $\times 100$: liên cầu khuẩn bắt màu Gram dương, xếp thành chuỗi dài ngắn khác nhau, hình cầu, đường kính từ 0,6 – 1 µm, đôi khi có nang, không có bào tử.
 
-### 5.1.2. Nuôi cấy phân lập: cấy bệnh phẩm là máu hay dịch não tủy vào canh thang glucose, ủ ở 37°C. Theo dõi và đọc kết quả hàng ngày trong 15 ngày. Cấy bệnh phẩm khác vào thạch máu. Khi có vi khuẩn mọc thì tiến hành nhuộm soi và làm các thử nghiệm.
+### Nuôi cấy phân lập: cấy bệnh phẩm là máu hay dịch não tủy vào canh thang glucose, ủ ở 37°C. Theo dõi và đọc kết quả hàng ngày trong 15 ngày. Cấy bệnh phẩm khác vào thạch máu. Khi có vi khuẩn mọc thì tiến hành nhuộm soi và làm các thử nghiệm.
 
 (1) Thử nghiệm tiêu huyết: liên cầu khuẩn nuôi cấy trên thạch máu cừu sẽ cho ba kiểu tiêu huyết là tiêu huyết $\alpha$, tiêu huyết $\beta$ và tiêu huyết $\gamma$.
 
@@ -1240,13 +1240,13 @@ Các nghiên cứu cho thấy kháng thể kháng streptolysin và kháng thể 
 
 5.2. Chẩn đoán gián tiếp. Chẩn đoán gián tiếp là tìm kháng thể huyết thanh, thường được dùng là thử nghiệm ASO (antistreptolysin O). Thử nghiệm ASO có ý nghĩa bệnh lý khi hiệu giá kháng thể trên 200 đơn vị.
 
-# 6. DỊCH TỄ HỌC
+# DỊCH TỄ HỌC
 
 Một số liên cầu khuẩn như S. viridans và S. fecalis là các vi khuẩn sống bình thường trong cơ thể. Chúng chỉ gây bệnh khi xâm nhập vào những vùng mà chúng thường không hiện diện (van tim).
 
 Đối với liên cầu khuẩn tiêu huyết β nhóm A, người luôn luôn là nguồn lây bệnh trực tiếp, người nhiễm khuẩn có thể truyền qua người khác bởi các hạt nước nhỏ từ đường hô hấp, bởi quần áo, chăn màn, đồ dùng,... nhất là chất nước mũi được phóng uế bừa bãi.
 
-# 7. PHÒNG NGỪA VÀ ĐIỀU TRỊ
+# PHÒNG NGỪA VÀ ĐIỀU TRỊ
 
 7.1. Phòng ngừa. Phòng ngừa chủ yếu bằng các biện pháp chung để chặn đường lây của liên cầu khuẩn do chưa có vaccin phòng bệnh đặc hiệu. Các biện pháp chung bao gồm vệ sinh cá nhân, điều trị sớm các ổ viêm tại chỗ để ngăn vi khuẩn phát tán đến các vị trí khác trong cơ thể.
 
@@ -1270,10 +1270,10 @@ PGS.TS.BS. Lý Văn Xuân
 > 3. Trình bày các phương pháp vi sinh lâm sàng xác định phế cầu khuẩn.
 > 4. Trình bày các nguyên tắc phòng ngừa và điều trị bệnh do phế cầu khuẩn.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 Phế cầu khuẩn được phân lập đầu tiên bởi Louis Pasteur năm 1880. Vài năm sau, người ta xác định phế cầu khuẩn là tác nhân gây viêm phổi thùy. Do đó, trong thời gian dài, phế cầu khuẩn (*Streptococcus pneumoniae*) còn được gọi là *Pneumococci*.
 
-## 2. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 **2.1. Hình dạng, kích thước.** Phế cầu khuẩn điển hình có dạng giống ngọn nến (hình ngọn giáo), thường xếp thành đôi, ít khi đứng riêng lẻ, đường kính 0,5 – 1,25 µm. Trong bệnh phẩm, phế cầu khuẩn bắt màu Gram dương nhưng bắt màu Gram âm trong canh cấy già. Phế cầu khuẩn không di động, không sinh bào tử, có nang nếu ở bệnh phẩm hoặc trong môi trường nuôi cấy có nhiều albumin.
 
 **2.2. Kháng nguyên.** Phế cầu khuẩn có ba loại kháng nguyên:
@@ -1281,7 +1281,7 @@ Phế cầu khuẩn được phân lập đầu tiên bởi Louis Pasteur năm 1
 **2.2.2. Kháng nguyên M** là những protein đặc hiệu cho mỗi type.
 **2.2.3. Kháng nguyên carbohydrate C** chung cho tất cả phế cầu khuẩn. Kháng nguyên này kết tủa với CRP (C.reactive protein) là loại globulin hiện hữu ở một số huyết thanh bệnh nhân.
 
-## 3. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 Phế cầu khuẩn không có nội và ngoại độc tố. Khả năng gây bệnh là do sự phát tán của pneumococci vào các mô. Độc tính vi khuẩn một phần do nang, vì nang có tác dụng ngăn chặn sự thực bào, bão hòa opsonin hóa, làm vô hiệu hóa tác dụng của IgG và bổ thể.
 
 Phế cầu khuẩn thường gây viêm nhiễm đường hô hấp, có thể qua đường máu đến gây bệnh ở các cơ quan khác. Viêm phổi phế cầu khuẩn thường xảy ra sau khi đường hô hấp bị tổn thương do nhiễm virus hoặc do hóa chất. Các type thường gây bệnh là 1, 2, 3 (đối với người lớn) và 1, 14, 16 (đối với trẻ em).
@@ -1351,7 +1351,7 @@ Gonococci và meningococci rất giống nhau, có 70% DNA tương đồng. Về
 # Não mô cầu
 *(Neisseria meningitidis)*
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 *N. meningitidis* được mô tả từ năm 1884 trong dịch não tủy của người bệnh viêm màng não cấp tính, được Weischselbaum phân lập đầu tiên vào năm 1887.
 
 Đặc điểm hình thể: Gram âm, hình cầu, thường xếp đôi nên được gọi là song cầu, đường kính khoảng 0,8 µm, không di động, không sinh bào tử. Vi khuẩn đơn lẻ thường có hình quả thận, khi xếp đôi hai mặt lõm úp vào nhau.
@@ -1362,12 +1362,12 @@ Nuôi cấy: vi khuẩn mọc tốt trên các môi trường dinh dưỡng như
 
 Sức đề kháng của *Neisseria* yếu, chúng dễ dàng bị giết bởi sự khô, ánh sáng mặt trời, hơi nóng ẩm và nhiều chất sát khuẩn. Chúng có enzyme tự ly giải, sẽ tự làm phồng và ly giải ở 25°C và pH kiềm.
 
-## 2. CÁC NHÓM GÂY BỆNH
+## CÁC NHÓM GÂY BỆNH
 Meningococci có ít nhất 13 nhóm huyết thanh: A, B, C, D, X, Y, Z, W-135, 29E, H, I, K và L. Sự phân biệt các nhóm dựa vào thành phần polysaccharide có ở nang.
 
 Kháng nguyên meningococci tìm thấy được ở trong máu và dịch não tủy của những người đang bị bệnh cấp tính. Trong thập kỷ qua, những trường hợp gây bệnh hay những trận dịch viêm màng não ở tây bán cầu chủ yếu là do các nhóm B, C, W-135 và Y. Trong khi đó, ở phía nam Phần Lan và Sao Paulo, Brazil chủ yếu do nhóm A và C. Còn châu Phi thì do nhóm A. Nhóm A và C thường gây ra các trận dịch.
 
-## 3. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 Chỉ có người là ký chủ tự nhiên của meningococci. Đường xâm nhập của vi khuẩn thường là mũi – hầu. Tại đây vi khuẩn không gây triệu chứng hay chỉ gây nên viêm họng xuất tiết. Từ mũi – hầu vi khuẩn có thể vào máu gây nhiễm khuẩn máu hay viêm màng não. Bệnh thường tiến triển rất nhanh chóng, có thể gây tử vong trong vài giờ đối với người bệnh trước đó hoàn toàn khoẻ mạnh. Bệnh thường xảy ra ở trẻ em từ 6 tháng đến 1 tuổi và ở người trẻ, nguyên nhân chưa rõ.
 
 Trong nhiễm khuẩn máu, thường xuất hiện những cục máu đông ở những mạch máu nhỏ của nhiều cơ quan khác nhau. Da bị xuất huyết dưới dạng các đốm hay ban. Trường hợp nặng, người bệnh có thể bị đông máu nội mạch lan tỏa và trụy tim mạch. Viêm màng não là biến chứng thông thường nhất của nhiễm huyết não mô cầu. Bệnh xuất hiện đột ngột, nhức đầu dữ dội, ói mửa, cổ cứng và có thể hôn mê trong vài giờ. Meningococci còn có thể gây viêm khớp, viêm xoang, viêm nội tâm mạc, viêm phổi, viêm giác mạc có mủ. Vi khuẩn cũng được tìm thấy ở cổ tử cung, âm đạo và ở niệu đạo đàn ông. Biểu hiện bệnh lý không phải luôn luôn rõ ràng, nên rất cần thiết là phải định danh để xác định được các loại *Neisseria* ở những vị trí này.
@@ -1401,7 +1401,7 @@ Việc điều trị bằng penicillin uống không loại trừ được tình
 # Lậu cầu
 *(Neisseria gonorrhoeae)*
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Vi khuẩn được Neisser phân lập năm 1879 trong mủ người bệnh lậu.
 
 Đặc điểm: vi khuẩn hiếu khí, Gram âm, hình cầu thường xếp đôi nên được gọi là song cầu, đường kính khoảng 0,8 µm, không di động, không sinh bào tử. Vi khuẩn đơn lẻ thường có hình quả thận, khi xếp đôi hai mặt lõm úp vào nhau.
@@ -1414,7 +1414,7 @@ Meningococci và gonococci mọc tốt trên môi trường có chất hữu cơ
 
 Sức đề kháng của Neisseria yếu, chúng dễ dàng bị giết bởi sự khô ráo, ánh sáng mặt trời và nhiều chất sát khuẩn. Chúng có enzyme tự ly giải, sẽ tự làm phồng và ly giải ở 25°C và pH kiềm.
 
-## 2. CẤU TẠO KHÁNG NGUYÊN
+## CẤU TẠO KHÁNG NGUYÊN
 Gonococci có cấu trúc kháng nguyên không đồng nhất và có thể thay đổi cấu trúc bề mặt *in vitro*. Đây là tính chất được xem như để tránh sức đề kháng của ký chủ *in vivo*. Cấu trúc bề mặt gồm:
 
 Pili: dài khoảng vài mm, giúp vi khuẩn bám vào tế bào ký chủ tốt hơn và chống lại thực bào.
@@ -1431,7 +1431,7 @@ Cầu khuẩn Gram âm ♦ 55
 
 **Những protein khác:** một số có tính kháng nguyên nhưng ít có vai trò gây bệnh, ví dụ như H8, hợp chất đại phân tử ở màng ngoài tế bào,...
 
-### 3. KHẢ NĂNG GÂY BỆNH
+### KHẢ NĂNG GÂY BỆNH
 
 Gonococci truyền bệnh chủ yếu do quan hệ tình dục trực tiếp hay gần gũi. Nơi vi khuẩn xâm nhập thường là niêm mạc sinh dục – niệu, ngoài ra, còn có thể thấy ở mắt, hậu môn và cổ họng. Chỗ vi khuẩn xâm nhập bị viêm có mủ cấp tính, dẫn tới việc xâm lấn mô, nếu không chữa trị sẽ thành viêm mạn tính và hóa sợi.
 
@@ -1443,7 +1443,7 @@ Một số vi khuẩn vào máu gây nhiễm lậu cầu lan tỏa (disseminated
 
 Ở trẻ sơ sinh, có thể viêm kết mạc mắt do nhiễm *Neisseria* từ đường sinh dục của mẹ trong quá trình chuyển dạ. Bệnh diễn tiến nhanh, nếu không chữa trị có thể bị mù. Do đó, để phòng ngừa, trẻ sơ sinh được nhỏ mắt vài giọt tetracyclin, erythromycin ahy nitrat bạc.
 
-### 4. VI SINH LÂM SÀNG
+### VI SINH LÂM SÀNG
 
 **Lấy bệnh phẩm:** mủ, chất bài tiết từ đường sinh dục, trực tràng, kết mạc, dịch khớp.
 
@@ -1457,11 +1457,11 @@ Các thử nghiệm định danh: 48 giờ sau khi cấy vi khuẩn có thể đ
 
 Huyết thanh học: huyết thanh và chất tiết đường sinh dục của người bệnh chứa kháng thể IgG và IgA chống kháng nguyên pili, những protein màng ngoài và LPS. Một số IgM diệt được gonococci in vitro. Có thể phát hiện kháng thể ở người bệnh bằng kỹ thuật miễn dịch phóng xạ, hay ELISA, nhưng không ích lợi trong chẩn đoán vì kháng nguyên không đồng nhất, kháng thể xuất hiện chậm và ở người bình thường cũng có kháng thể trong huyết thanh.
 
-# 5. MIỄN DỊCH
+# MIỄN DỊCH
 
 Tái nhiễm gonococci thường xảy ra vì sự thay đổi tính kháng nguyên của vi khuẩn. Dù người ta tìm thấy IgA và IgG trên tế bào niêm mạc, nhưng những kháng thể này có độ đặc hiệu cao đối với từng chủng gonococci hoặc ít có khả năng bảo vệ nên cơ thể không có miễn dịch sau khi mắc bệnh.
 
-# 6. PHÒNG NGỪA
+# PHÒNG NGỪA
 
 Bệnh lậu lưu hành khắp nơi trên thế giới, lây truyền chủ yếu qua quan hệ tình dục. Để phòng ngừa, phải kết hợp biện pháp y tế – xã hội với phát hiện và chữa trị cho người mắc bệnh lậu một cách triệt để. Vaccin ít hiệu quả. Ngừa viêm mắt trẻ sơ sinh bằng cách nhỏ mắt pomat 0,5% erythromycin hay 1% tetracyclin.
 
@@ -1520,18 +1520,18 @@ PGS.TS.BS. Lý Văn Xuân, ThS.BS. Nguyễn Ngọc Lân
 > 2. Trình bày cấu trúc kháng nguyên, độc tố của họ vi khuẩn đường ruột và vai trò của các yếu tố này trong khả năng gây bệnh.
 > 3. Mô tả cơ chế gây bệnh của một số vi khuẩn đường ruột quan trọng: E. coli, Shigella và Salmonella.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Họ vi khuẩn đường ruột là một họ lớn gồm nhiều loại trực khuẩn Gram âm sống ở ống tiêu hóa người và động vật, tuy nhiên, có một số vi khuẩn khác sống ở đường ruột nhưng không thuộc họ vi khuẩn đường ruột. Chúng có thể gây bệnh hay không gây bệnh nhưng có chung một số tính chất sau: (1) di động nhờ có lông (chiên mao) hoặc không di động; (2) kỵ khí tùy nhiệm; (3) lên men đường glucose, có hoặc không sinh hơi; (4) khử nitrate thành nitrite; (5) phản ứng oxidase âm tính; (6) mọc được trên các môi trường nuôi cấy thông thường.
 
 Việc phân loại các vi khuẩn thuộc họ vi khuẩn đường ruột rất phức tạp và thay đổi nhanh chóng. Những năm gần đây, nhiều kỹ thuật nghiên cứu mới được áp dụng, đặc biệt là kỹ thuật sinh học phân tử, những hệ thống phân loại đã có trước đây được xem xét lại. Hiện nay, họ vi khuẩn đường ruột được xếp thành 8 tộc, trên 25 giống và hơn 110 loại.
 
-## 2. ĐẶC ĐIỂM VI SINH HỌC
-### 2.1. Hình dạng vi khuẩn
+## ĐẶC ĐIỂM VI SINH HỌC
+### Hình dạng vi khuẩn
 
 Các vi khuẩn thuộc họ vi khuẩn đường ruột là những trực khuẩn Gram âm, xếp rải rác đôi khi từng cặp. Kích thước thay đổi, đường kính khoảng 1 – 1,5 µm và dài 2 – 6 µm. Những vi khuẩn này không sinh bào tử, một số có nang như Klebsiella, một số loại Enterobacter và Serratia. Phần lớn vi khuẩn đường ruột di động nhờ có lông quanh thân, một số khác không di động gồm Shigella, Klebsiella và Yersinia.
 
-### 2.2. Tính chất nuôi cấy vi khuẩn
+### Tính chất nuôi cấy vi khuẩn
 
 Có thể nuôi cấy vi khuẩn trên nhiều loại môi trường khác nhau và tùy yêu cầu xét nghiệm mà sử dụng môi trường thích hợp. Các loại môi trường được sử dụng là môi trường nuôi cấy thông thường (thạch máu, thạch dinh dưỡng,...), môi trường phân biệt chọn lọc (Mac Conkey, EMB (eosine methylene blue), SS (Salmonella, Shigella) và môi trường tăng sinh như GN (Gram negative).
 
@@ -1557,29 +1557,29 @@ Hình 6.1. Cấu trúc kháng nguyên của vi khuẩn Enterobacteriaceae
 
 Có nhiều ví dụ về cấu trúc kháng nguyên chéo giữa Enterobacteriaceae và các vi khuẩn khác. Phần lớn Enterobacteriaceae có chung kháng nguyên O14 của E. coli. Polysaccharide nang loại 2 của Klebsiella rất giống với polysaccharide loại 2 của phế cầu khuẩn. Một số kháng nguyên K phản ứng chéo với các polysaccharide nang của *Haemophilus influenzae*, *Neisseria meningitidis*. Do đó, *E. coli* O75: K100: H5 có thể tạo kháng thể phản ứng với *H. influenzae* type b.
 
-### 3.1.1. Kháng nguyên O (kháng nguyên thân)
+### Kháng nguyên O (kháng nguyên thân)
 
 Là phần ngoài cùng của lipopolysaccharide vách tế bào, có trên 150 loại khác nhau và gồm nhiều đơn vị polysaccharide lặp lại. Kháng nguyên O có đặc điểm bền với nhiệt, không bị hủy khi đun nóng 100°C trong 2 giờ; kháng cồn, không bị hủy khi tiếp xúc với cồn 50% nhưng bị hủy bởi formol 5%; kháng nguyên O rất độc, chỉ cần 1/20 mg là đủ giết chết chuột nhắt sau 24 giờ.
 
 Kháng nguyên O gây sốt, giảm bạch cầu, sau đó tăng bạch cầu nhưng giảm lympho bào và bạch cầu ái toan, đông máu nội mạch rải rác, sốc và tử vong ở người bệnh mắc bệnh thương hàn hay sốt do nội độc tố. Khi kháng nguyên O gặp kháng huyết thanh tương ứng sẽ có phản ứng ngưng kết O.
 
-### 3.1.2. Kháng nguyên H (kháng nguyên lông hay kháng nguyên chiên mao)
+### Kháng nguyên H (kháng nguyên lông hay kháng nguyên chiên mao)
 
 Kháng nguyên H nằm trên lông vi khuẩn, là protein không bền với nhiệt, bị hủy bởi cồn 50% và các proteinase, không bị hủy bởi formol 5%. Khi kháng nguyên H gặp kháng thể tương ứng (chủ yếu là IgG) sẽ có hiện tượng ngưng kết H.
 
-### 3.1.3. Kháng nguyên K (kháng nguyên nang)
+### Kháng nguyên K (kháng nguyên nang)
 
 Kháng nguyên K nằm ngoài kháng nguyên O (chỉ có ở vi khuẩn đường ruột có nang). Một số là polysaccharide, số khác là protein. Nếu kháng nguyên K bao phủ toàn thân vi khuẩn sẽ ngăn cản phản ứng ngưng kết O. Kháng nguyên K thể hiện độc tính của vi khuẩn. Ví dụ: dòng *E. coli* có kháng nguyên K1 thường gặp trong viêm màng não sơ sinh và kháng nguyên này giúp vi khuẩn bám vào tế bào biểu mô trước khi xâm lấn đường tiêu hóa hay đường tiết niệu.
 
-## 3.2. Độc tố
+## Độc tố
 
-### 3.2.1. Nội độc tố. 
+### Nội độc tố. 
 Hầu hết vi khuẩn đường ruột có nội độc tố là lipopolysaccharid trong tế bào vi khuẩn và được phóng thích khi vi khuẩn bị ly giải. Nội độc tố bền với nhiệt, trọng lượng phân tử khá cao (100.000 – 900.000).
 
-### 3.2.2. Ngoại độc tố. 
+### Ngoại độc tố. 
 Ngoài nội độc tố, một số vi khuẩn còn tiết ra ngoại độc tố có vai trò bệnh lý quan trọng. Ví dụ, độc tố ruột của *E. coli* gây tiêu chảy, ngoại độc tố của *Shigella dysenteriae* gây hội chứng lỵ.
 
-## 3.3. Bacteriocin (colicin). 
+## Bacteriocin (colicin). 
 Một số vi khuẩn đường ruột sinh ra được bacteriocin có tác dụng kháng khuẩn đối với những vi khuẩn cùng loại hay khác loại. Việc sản xuất bacteriocin do plasmid điều khiển và có thể truyền từ vi khuẩn này sang vi khuẩn khác. Chủng sinh ra bacteriocin kháng lại bacteriocin của bản thân nó. Do vậy, có thể dùng bacteriocin để phân loại vi khuẩn: định type bằng bacteriocin.
 
 Trực khuẩn Gram âm ♦ 61
@@ -1648,7 +1648,7 @@ Trên môi trường EMB, *E. coli* mọc thành khuẩn lạc có màu tím án
 
 Vi khuẩn Salmonella typhi được phân lập lần đầu tiên vào năm 1884. Trước năm 1983, dựa vào phản ứng sinh hóa và tính chất gây bệnh, Salmonella được chia thành ba loại: *S. typhi*, *S. choleraesuis* và *S. enteritidis*. Từ năm 1983, kỹ thuật nghiên cứu DNA cho thấy Salmonella chỉ có một loại với trên 2.500 serotype khác nhau. Các serotype được định danh bằng công thức kháng nguyên (O, H, Vi). Để tiện lợi gọi tên các serotype, người ta sử dụng hai từ, từ đầu là Salmonella để chỉ giống (chữ nghiêng) và từ sau để chỉ tên serotype (chữ đứng). Ví dụ, *Salmonella* Typhi, *Salmonella* Typhimurium,…
 
-## 1. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 
 1.1. Hình dạng. Salmonella là trực khuẩn Gram âm. các Salmonella đều có lông, ngoại trừ vi khuẩn *S. gallinarum* không có lông. Kích thước 0,5 × 3 µm.
 
@@ -1656,11 +1656,11 @@ Vi khuẩn Salmonella typhi được phân lập lần đầu tiên vào năm 18
 
 1.3. Tính chất sinh hóa. Không lên men lactose, ONPG -, urease -, MR +, VP -, indol -. Một số tính chất khác thay đổi tùy thuộc loại phụ (subspecies).
 
-## 2. CẤU TRÚC KHÁNG NGUYÊN
+## CẤU TRÚC KHÁNG NGUYÊN
 
 Có hơn 60 yếu tố O khác nhau. Kháng nguyên H có thể một dạng hay hai dạng. Kháng nguyên Vi là kháng nguyên nang của Salmonella, cấu tạo bởi những đơn vị acid galactosaminuronic. Dựa vào O, H và Vi, salmonella được phân ra hơn 2.500 type huyết thanh.
 
-## 3. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 
 Salmonella gây bệnh sốt thương hàn, nhiễm khuẩn huyết và nhiễm độc thức ăn.
 
@@ -1704,7 +1704,7 @@ Trực khuẩn Gram âm ♦ 65
 
 Shigella được Shiga phân lập lần đầu tiên năm 1898, gây tiêu chảy và hội chứng lỵ.
 
-## 1. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 
 1.1. Hình dạng: trực khuẩn Gram âm; không di động; không nang; không bào tử.
 
@@ -1712,7 +1712,7 @@ Shigella được Shiga phân lập lần đầu tiên năm 1898, gây tiêu ch�
 
 1.3. Tính chất sinh hóa: lên men glucose không sinh hơi, trừ *S. flexneri* type 6 có sinh hơi. Không sinh $H_2S$, không sử dụng citrate như là nguồn carbon duy nhất. Không lên men lactose, trừ *S. sonnei* lên men lactose chậm (sau 2 ngày).
 
-## 2. CẤU TRÚC KHÁNG NGUYÊN VÀ ĐỘC TỐ
+## CẤU TRÚC KHÁNG NGUYÊN VÀ ĐỘC TỐ
 
 2.1. Cấu trúc kháng nguyên
 
@@ -1813,13 +1813,13 @@ PGS.TS.BS. Lý Văn Xuân, ThS.BS. Nguyễn Ngọc Lân
 > 2. Trình bày các yếu tố độc lực của vi khuẩn *P. aeruginosa*.
 > 3. Giải thích cơ chế gây bệnh của vi khuẩn *P. aeruginosa*.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 *Pseudomonas aeruginosa* hay còn gọi là trực khuẩn mủ xanh trước đây có tên gọi là *Bacterium aeruginosa*, được Schroeter mô tả năm 1872. Năm 1990, Migula xếp chúng sang giống *Pseudomonas*, họ Pseudomonadaceae nên trực khuẩn mủ xanh có tên gọi là *Pseudomonas aeruginosa* (tiếng Hy Lạp pseudo có nghĩa là giả, monas là đơn vị, aeruginosa là đồng).
 
-## 2. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 
-### 2.1. Hình dạng vi khuẩn
+### Hình dạng vi khuẩn
 
 *P. aeruginosa* là trực khuẩn Gram âm, di động, kích thước 0,6 × 2 µm (Hình 6.2). Thường đứng đơn lẻ nhưng đôi khi tạo thành đôi hoặc chuỗi ngắn.
 
@@ -1921,14 +1921,14 @@ PGS.TS.BS. Cao Minh Nga, ThS.BS. Nguyễn Ngọc Lan
 > 2. Trình bày các yếu tố độc lực của vi khuẩn Acinetobacter.
 > 3. Mô tả khả năng gây bệnh của vi khuẩn Acinetobacter.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 *Acinetobacter* là một trong những trực khuẩn Gram âm không lên men thường gặp trong phòng xét nghiệm vi sinh lâm sàng. Chúng hiện diện ở mọi nơi, đặc biệt là những nơi ẩm ướt như đất, nước và môi trường bệnh viện. *Acinetobacter* thường trú trên da người với tỉ lệ cao (25%), ngoài ra có thể cấy được *Acinetobacter* từ các màng nhầy, chất tiết. Trước đây, *Acinetobacter* được coi là vi khuẩn cơ hội, vai trò gây bệnh của chúng chỉ mới được chú ý từ hơn một thập niên gần đây. Hiện nay, nhiễm khuẩn do *Acinetobacter* là một trong những vấn đề thời sự y học trên thế giới và ở Việt Nam do tính phổ biến là tác nhân vi khuẩn thường gặp trong nhiễm khuẩn bệnh viện và nguy cơ kháng thuốc kháng sinh ngày càng gia tăng.
 
-## 2. TÍNH CHẤT VI SINH HỌC
-### 2.1. Danh pháp và phân loại vi khuẩn
+## TÍNH CHẤT VI SINH HỌC
+### Danh pháp và phân loại vi khuẩn
 Trước đây, *Acinetobacter* được gọi bằng những tên khác nhau như *Minna polymorpha* và *Herellea vaginicola*. Những năm 1950, thuật ngữ “*Acinetobacter*” (xuất phát từ tiếng Hy Lạp “akineto”, nghĩa là “kém di động”) được dùng để đặt tên cho vi khuẩn do chúng có đặc tính kém di động. Những nghiên cứu gần đây cho thấy, vi khuẩn *Acinetobacter* có thể di động ở các điều kiện mọc nhất định. Từ thập niên 1990, nhiều loài *Acinetobacter* đã được đặt lại tên. Đến nay đã xác định được 33 loài của giống *Acinetobacter*, trong đó *Acinetobacter baumannii* là loài phổ biến nhất, chiếm tỉ lệ 80% các nhiễm khuẩn do *Acinetobacter*. Các loài *Acinetobacter* khác liên quan đến nhiễm khuẩn trong chăm sóc y tế là *A. nosocomialis*, *A. pittii* và *A. ursingii*; *A. lwoffii* và *A. Radioresistens*; chúng chiếm cư trên da người và gây nhiễm khuẩn cơ hội khi người bệnh bị suy giảm miễn dịch. Trong tất cả các *Acinetobacter* khác, một số chưa có tên loài nhưng được gọi là “genmospecies”, thường được tìm thấy trong nước và đất.
 
-### 2.2. Hình dạng vi khuẩn
+### Hình dạng vi khuẩn
 *Acinetobacter* là vi khuẩn Gram âm, đa hình. Chúng thường có hình dạng cầu trực hoặc cầu, đôi khi có dạng hình que. Chúng cũng có thể xuất hiện dưới dạng song cầu giống như *Neisseria*.
 
 Trên phết nhuộm Gram trực tiếp từ các bệnh phẩm, *Acinetobacter* là những song cầu nhỏ, kích thước $1,0 \times 0,7$ µm. Khi nhuộm Gram từ khuẩn lạc mọc trên môi trường thạch hoặc từ canh cấy môi trường lỏng, vi khuẩn có dạng cầu trực khuẩn rõ hơn và lớn hơn (Hình 6.4).
@@ -1955,7 +1955,7 @@ nhận sắt và các hệ thống vận chuyển; protein A màng ngoài (OmpA)
 
 Sự trỗi dậy của các chủng đa kháng thuốc, kể cả các chủng kháng với mọi loại kháng sinh hiện hành là động lực để nghiên cứu sinh bệnh học *A. baumannii*. Vi khuẩn *Acinetobacter* đề kháng đa kháng sinh theo cơ chế nội tại hay thu được, qua các cơ chế: (1) tiết men $\beta$-lactamases; (2) thay đổi tính thấm với màng ngoài tế bào vi khuẩn; (3) bơm ngược dòng để thải loại kháng sinh; (4) tiết enzyme làm thay đổi aminoglycosides; (5) thay đổi các vị trí đích của fluoroquinolone.
 
-## 4. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+## CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 
 Nhuộm Gram: nên nghi ngờ nhiễm *Acinetobacter* khi thấy cầu trực khuẩn trong nhuộm Gram mẫu chất tiết đường hô hấp, mẫu máu hay dịch não tủy. Đôi khi vi khuẩn khó bị tẩy màu. Do kích thước nhỏ, chúng có thể bị định danh nhầm là cầu khuẩn Gram âm hay Gram dương.
 
@@ -1963,11 +1963,11 @@ Nuôi cấy định danh vi khuẩn và thực hiện kháng sinh đồ: là bi�
 
 Kỹ thuật sinh học phân tử: hữu ích cho việc nghiên cứu xác định các gen kháng thuốc của vi khuẩn *Acinetobacter*.
 
-## 5. DỊCH TỄ HỌC
+## DỊCH TỄ HỌC
 
 Nhiễm khuẩn do *A. baumannii* hiện diện ở khắp thế giới, đặc biệt là những nơi ẩm ướt như đất, nước và môi trường bệnh viện. Vi khuẩn thường sống cộng sinh (thường trú ở cơ thể người khỏe mạnh) nhưng có thể gây nhiễm khuẩn bệnh viện. Đường xâm nhập chủ yếu vào cơ thể của vi khuẩn *Acinetobacter* là đường hô hấp và da. Trên thực tế, khi phân lập được *Acinetobacter* từ máu, dịch não tủy, đàm, nước tiểu hoặc từ mủ phải coi như có ý nghĩa bệnh lý trừ khi không có bằng chứng về bệnh cảnh lâm sàng nhiễm khuẩn.
 
-## 6. PHÒNG NGỪA
+## PHÒNG NGỪA
 
 Môi trường bệnh viện là nguồn chứa vi khuẩn quan trọng, vi khuẩn *Acinetobacter* có thể cư trú ở người bệnh và gây nhiễm khuẩn. Chúng cũng có thể tồn tại trên các bề mặt môi trường trong thời gian dài cần có các biện pháp phòng ngừa nhiễm khuẩn như vệ sinh môi trường và vệ sinh tay nghiêm ngặt. Kiểm soát nhiễm khuẩn bệnh viện chặt chẽ để ngăn chặn sự bùng phát hoặc thậm chí là phòng ngừa sự lây lan của vi khuẩn *Acinetobacter* giữa các người bệnh với nhau trong bệnh viện.
 
@@ -1992,13 +1992,13 @@ ThS.BS. Lê Kim Ngọc Giao
 > 1. Mô tả được hình dạng và cách sắp xếp của trực khuẩn bạch hầu qua nhuộm soi.
 > 2. Nêu được các tính chất sinh học phân biệt ba sinh type trực khuẩn bạch hầu.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Giống *Corynebacterium* gồm *Corynebacterium diphtheria* gây bệnh bạch hầu và một số khác sống hoại sinh, được gọi chung là *diphtheroides*.
 
 Bệnh bạch hầu lần đầu tiên được Bretonnean mô tả vào năm 1826. Năm 1883, Klebs tìm thấy vi khuẩn bạch hầu ở màng giả người bệnh bị bệnh bạch hầu. Năm 1884, Loffler phân lập được vi khuẩn bạch hầu và đưa ra bằng chứng về vai trò gây bệnh của chúng nên vi khuẩn bạch hầu còn có tên là vi khuẩn Klebs – Loffler. Năm 1888, Roux và Yersin tìm được ngoại độc tố. Đến năm 1894, Roux chế tạo được huyết thanh kháng độc tố để chữa bệnh. Năm 1924, Ramon đã chế tạo được giải độc tố để phòng bệnh bạch hầu.
 
-## 2. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
 **2.1. Hình dạng, kích thước.** Trực khuẩn bạch hầu có dạng hình que thẳng hay hơi cong, hai đầu tròn và phình to hơn thân. Nếu một đầu phình ra thì trông giống hình dùi trống, hai đầu phình ra thì trông giống hình quả tạ. Kích thước dài khoảng 1 – 6 µm, rộng khoảng 0,5 – 1,0 µm. Không di động, không có nang, không sinh bào tử, bắt màu Gram dương nhưng dễ mất màu tím trở thành Gram âm nếu tẩy cồn hơi quá hoặc vi khuẩn ở canh cấy già.
 
@@ -2049,7 +2049,7 @@ Phần A có độc tính do ức chế phản ứng giữa mRNA và tRNA làm n
 
 2.6. Sức đề kháng. Trực khuẩn bạch hầu có sức đề kháng mạnh. Đối với ánh sáng, khô hanh và lạnh, chúng có sức đề kháng cao hơn các vi khuẩn không sinh bào tử khác; trong màng giả khô có thể sống rất lâu, dính vào quần áo có thể sống vài tháng, thuốc sát trùng bôi vào họng ít có tác dụng. Tuy nhiên, vi khuẩn bạch hầu dễ bị tiêu diệt bởi ánh nắng và tia cực tím.
 
-# 3. KHẢ NĂNG GÂY BỆNH
+# KHẢ NĂNG GÂY BỆNH
 
 3.1. Sinh bệnh học. Trực khuẩn bạch hầu gây bệnh không do xâm lấn mà do tiết độc tố gây tình trạng nhiễm trùng cấp tính và nhiễm độc toàn thân.
 
@@ -2065,7 +2065,7 @@ Ngoài ra, còn các biến chứng như liệt vòm hầu gây nói ngọng, nu
 
 3.3. Miễn dịch. Bệnh bạch hầu chủ yếu do độc tố của vi khuẩn gây ra. Do đó, yếu tố giúp bảo vệ cơ thể chống lại bệnh phụ thuộc vào sự hiện diện của kháng độc tố đặc hiệu trong máu và mô. Y văn ghi nhận bệnh bạch hầu chỉ xảy ra ở những người không có hoặc có rất ít IgG kháng độc tố bạch hầu (< 0,1 IU/mL).
 
-# 4. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+# CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 
 4.1. Chẩn đoán trực tiếp do bệnh bạch hầu là bệnh cấp tính, rất nguy hiểm. Cần chẩn đoán nhanh. Bệnh phẩm là màng giả bạch hầu hoặc ngoáy họng bằng tăm bông vô trùng.
 
@@ -2083,7 +2083,7 @@ Xác định độc tố bằng hai cách:
 
 4.2. Chẩn đoán gián tiếp để tìm kháng thể trong máu người bệnh không được áp dụng trong thực tế.
 
-# 5. DỊCH TỄ HỌC
+# DỊCH TỄ HỌC
 
 Trực khuẩn bạch hầu gây bệnh cho người, chủ yếu là ở trẻ em từ 1 – 9 tuổi vì trẻ đã cạn dần nguồn kháng thể thụ động từ mẹ truyền cho, đồng thời bản thân trẻ chưa tạo kháng thể nếu chưa tiêm phòng.
 
@@ -2131,7 +2131,7 @@ Trong môi trường nuôi cấy, trực khuẩn than bắt đầu sinh bào t�
 
 2.6. Sức đề kháng. Ở trạng thái sinh dưỡng, trực khuẩn than rất dễ bị diệt bởi các yếu tố lý hóa thông thường. Nhiệt độ 38°C trong một giờ và các chất sát khuẩn dễ dàng giết chết trực khuẩn than. Tuy nhiên, ở trạng thái bào tử, trực khuẩn than tồn tại rất lâu, đặc biệt là chúng có thể tồn tại 20 – 30 năm ở trong đất. Bào tử trực khuẩn than đề kháng cao với nhiệt, độ lạnh, tia cực tím, pH cao hoặc thấp, các chất sát trùng hoặc các chất tẩy uế.
 
-# 3. KHẢ NĂNG GÂY BỆNH
+# KHẢ NĂNG GÂY BỆNH
 
 3.1. Sinh bệnh học Sau khi xâm nhập vào cơ thể qua da, đường tiêu hóa, đường hô hấp, bào tử trực khuẩn than bắt đầu phát triển và hình thành những trực khuẩn hoạt động, gây hiện tượng phù keo các tổ chức và sung huyết các mô. Trực khuẩn than tiếp tục xâm nhập hạch lympho rồi vào máu. Chúng sinh trưởng nhanh chóng trong máu, gây nhiễm khuẩn huyết rồi xâm nhập vào các cơ quan, đặc biệt là lách và phổi.
 
@@ -2251,12 +2251,12 @@ Giống *Mycobacteria* bao gồm một số loại: loại gây bệnh cho ngư�
 
 *Mycobacterium tuberculosis* gây bệnh lao là một bệnh đã có từ rất lâu. Năm 1882, Robert Koch phát hiện trực khuẩn lao bằng phương pháp nhuộm đặc biệt, nuôi cấy phân lập được vi khuẩn trên môi trường nuôi cấy nhân tạo và gây bệnh thực nghiệm bằng mầm cấy trực khuẩn lao.
 
-## 1. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
-### 1.1. Hình dạng, kích thước. 
+### Hình dạng, kích thước. 
 Trực khuẩn lao có dạng hình que dài, mảnh dẻ, đôi khi hơi cong, kích thước đường kính từ 0,2 – 0,6 µm, dài từ 1 – 4 µm. Trực khuẩn lao không có nang, không có lông, không sinh bào tử.
 
-### 1.2. Cấu tạo hóa học. 
+### Cấu tạo hóa học. 
 Vách tế bào trực khuẩn lao đóng vai trò rất quan trọng do có khả năng chống lại sự đề kháng của cơ thể và gây phản ứng qua mẫn muộn. Cấu tạo hóa học của vách tế bào vi khuẩn lao gồm có:
 
 - *Lipid*: thành phần lipid chiếm khoảng 40% trọng lượng khô của tế bào, có mối quan hệ chặt chẽ với sinh lý tế bào và độc tính của chúng.
@@ -2297,7 +2297,7 @@ Thông thường sau khi bị sơ nhiễm, cơ thể có đáp ứng cả miễn
 
 *Phản ứng tuberculin.* Tiêm tuberculin trong da ở người hay động vật chưa tiếp xúc với trực khuẩn lao, không có phản ứng gì xuất hiện. Trái lại, ở người hay động vật đã nhiễm trực khuẩn lao, sau khi tiêm tuberculin, sẽ xuất hiện phản ứng viêm tại chỗ. Phản ứng dương tính cho biết cơ thể đã tiếp xúc với trực khuẩn lao. Nhiễm các *Mycobacteria* khác cũng cho phản ứng tuberculin dương tính.
 
-## 4. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+## CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 
 4.1. **Nhuộm Ziehl-Neelsen:** vi khuẩn lao có lớp vách sáp dày nên khó bắt màu với thuốc nhuộm thông thường và có tính kháng cồn – acid. Phương pháp nhuộm Ziehl-Neelsen, vi khuẩn có màu đỏ trên màu nền xanh sáng.
 
@@ -2309,15 +2309,15 @@ Thông thường sau khi bị sơ nhiễm, cơ thể có đáp ứng cả miễn
 
 4.5. **Xét nghiệm nhiễm lao:** test da hoặc IGRA dương tính cho biết trẻ đã nhiễm lao nhưng không khẳng định trẻ đang mắc lao.
 
-## 5. PHÒNG BỆNH VÀ ĐIỀU TRỊ
+## PHÒNG BỆNH VÀ ĐIỀU TRỊ
 
-### 5.1. Phòng bệnh
+### Phòng bệnh
 
 5.1.1. **Phòng bệnh không đặc hiệu:** bằng cách nâng cao sức đề kháng, tăng cường miễn dịch trong chế độ ăn, tập luyện, lối sống.
 
 5.1.2. **Phòng bệnh đặc hiệu:** bằng tiêm phòng vaccin BCG (Bacillus Calmette Guerin) từ trực khuẩn lao bò. Ở Việt Nam, vaccin BCG được sử dụng tiêm ngừa cho trẻ sơ sinh trong Chương trình Tiêm chủng mở rộng với liều duy nhất 0,1 mL tiêm trong da.
 
-### 5.2. Nguyên tắc điều trị
+### Nguyên tắc điều trị
 
 Bệnh nhân lao được quản lý bởi Chương trình Chống lao quốc gia. Nguyên tắc điều trị là phối hợp thuốc, đúng liều, đủ thời gian. Các thuốc chống lao thiết yếu (hàng 1) là:
 
@@ -2328,7 +2328,7 @@ isoniazid (H), rifampicin (R), pyrazinamid (Z), streptomycin (S), ethambutol (E)
 
 Trực khuẩn phong hay trực khuẩn hủi do Hansen lần đầu tiên tìm ra năm 1874 ở Novergia từ tổ chức tế bào biểu mô của người bệnh bị bệnh phong. Do đó, trực khuẩn phong còn gọi là trực khuẩn Hansen (Bacille de Hansen). Đây là loại vi khuẩn ký sinh tuyệt đối ở người.
 
-## 1. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
 **1.1. Hình dạng, kích thước.** Trực khuẩn phong hình que dài, mảnh, đôi lúc hơi cong, kích thước khoảng 0,3 – 0,6 µm đường kính và 1 – 6 µm chiều dài. Trực khuẩn phong thường xếp song song thành bó trong giống như các điếu thuốc trong gói thuốc lá. Trực khuẩn phong không có lông, không sinh bào tử, có nang hiện diện ở tế bào vi khuẩn sống nhưng bị hủy khi nhuộm nóng với carbolfuchsin. Khi nhuộm kháng acid, trực khuẩn phong dễ bắt màu nhuộm và dễ bị tẩy màu hơn so với trực khuẩn lao.
 
@@ -2336,7 +2336,7 @@ Trực khuẩn phong hay trực khuẩn hủi do Hansen lần đầu tiên tìm 
 
 **1.3. Sức đề kháng.** Trực khuẩn phong có sức đề kháng rất cao khi sống ở tử thi, có thể tồn tại trong thời gian dài. Tuy nhiên, khi ở ngoài cơ thể người, vi khuẩn chết một cách nhanh chóng.
 
-## 2. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 
 Trực khuẩn phong gây bệnh tự nhiên cho người. Vi khuẩn xâm nhập cơ thể chủ yếu qua da, nhưng cũng có thể qua niêm mạc. Trực khuẩn phong xâm nhập và khu trú trong tế bào chất, không xâm nhập nhân tế bào. Da và thần kinh ngoại biên là nơi cư ngụ và tăng trưởng của trực khuẩn phong. Ở phong u, trực khuẩn phong có thể xâm nhập vào tế bào đường hô hấp trên vào thận, gan, lách và vào máu. Trực khuẩn phong phát triển chậm, phải mất nhiều năm mới gây các tổn thương, do nội độc tố và chất dị ứng (allergen).
 
@@ -2414,13 +2414,13 @@ ThS.BS. Nguyễn Ngọc Lân
 > 3. Trình bày các phản ứng không đặc hiệu trong chẩn đoán gián tiếp xoắn khuẩn giang mai.
 > 4. Trình bày các phản ứng đặc hiệu trong chẩn đoán gián tiếp xoắn khuẩn giang mai.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Xoắn khuẩn là một nhóm vi khuẩn lớn, trong đó có tầm quan trọng y học là giống *Borrelia*, giống *Treponema* và loài *Leptospira*. Giống *Treponema* có nhiều loài, thường được chia làm loài không gây bệnh và loài gây bệnh. Loài không gây bệnh chiếm đa số, sống ở nhiều nơi như *Treponema genitale* sống ở đường sinh dục, *Treponema microdentinum* sống ở hốc miệng và đường ruột. Trong nhóm này có *Treponema nefringens* được dùng làm kháng nguyên trong phản ứng huyết thanh chẩn đoán bệnh giang mai. Loài gây bệnh gồm có *Treponema pertenue* gây bệnh ghẻ cóc, *Treponema pallidum* gây bệnh giang mai ở người.
 
-## 2. TÍNH CHẤT VI SINH HỌC
+## TÍNH CHẤT VI SINH HỌC
 
-### 2.1. Hình dạng vi khuẩn
+### Hình dạng vi khuẩn
 
 *Treponema pallidum* là vi khuẩn có dạng dài, mảnh, cuộn xoắn nhiều vòng như sợi lò xo, với kích thước chiều rộng khoảng 0,2 µm và chiều dài từ 5 – 15 µm. Chúng thường đứng cách nhau ở khoảng cách 1 µm. Chúng rất mỏng đến nỗi không dễ dàng được tìm thấy trừ khi nhuộm huỳnh quang miễn dịch hoặc quan sát dưới kính hiển vi nền đen. Chúng nhuộm màu không tốt với thuốc nhuộm aniline, nhưng chúng vẫn có thể thấy trong các mô khi dùng phương pháp nhuộm bạc.
 
@@ -2438,7 +2438,7 @@ Xoắn khuẩn là một nhóm vi khuẩn lớn, trong đó có tầm quan trọ
 - Chất nguyên sinh
 - Trục nguyên sinh chất
 
-## 2.2. Tính chất nuôi cấy
+## Tính chất nuôi cấy
 
 Đến nay vẫn chưa nuôi cấy được *T. pallidum* trên môi trường nhân tạo. Tuy nhiên, có thể gây bệnh thực nghiệm ở động vật như thỏ để nghiên cứu sinh lý và chuyển hóa của *T. pallidum*. Năm 1911, Nichols phân lập được *T. pallidum* từ người bệnh bệnh giang mai bị liệt toàn thân bằng cách cấy truyền nhiều lần vào tinh hoàn thỏ. Từ đó đến nay, việc giữ chủng tốt nhất vẫn là tiêm truyền *T. pallidum* vào tinh hoàn thỏ. Trong dịch huyền phù có các chất khử, *T. pallidum* vẫn có thể di động được trong khoảng thời gian từ 3 – 6 ngày ở 25°C. Trong máu toàn phần hoặc huyết tương được lưu trữ ở 4°C, xoắn khuẩn này vẫn tồn tại trong ít nhất 24 giờ, có ý nghĩa quan trọng trong truyền máu.
 
@@ -2477,13 +2477,13 @@ Xoắn khuẩn giang mai có thể qua nhau thai để vào thai nhi gây sẩy 
 
 Giang mai bẩm sinh có thể gây các di chứng như lé quy tụ, mũi hình yên ngựa, xương chày hình lưỡi kiếm,... và các tổn thương về thần kinh, tâm thần và khiếm khuyết trí tuệ.
 
-# 6. MIỄN DỊCH
+# MIỄN DỊCH
 
 Bình thường người không có sẵn miễn dịch đối với xoắn khuẩn giang mai nên khi bị lây nhiễm thế nào cũng mắc bệnh. Khi khỏi bệnh, cơ thể có đáp ứng miễn dịch nhưng là miễn dịch đồng chủng, không có miễn dịch khác chủng. Miễn dịch này cũng không bền, dễ mắc bệnh lại. Trong giai đoạn sớm, đáp ứng miễn dịch nhanh chóng được hình thành nhưng thường ngắn. Trong giai đoạn muộn, đáp ứng miễn dịch kéo dài hơn. Thực nghiệm trên thỏ, người ta thấy có cả miễn dịch dịch thể lẫn miễn dịch tế bào. Tuy nhiên, đáp ứng miễn dịch ở vật thí nghiệm cũng như ở người không loại trừ được xoắn khuẩn giang mai. Sự xuất hiện của kháng thể reagin cũng không bảo vệ được cơ thể một cách chắc chắn.
 
 Ở người bệnh bị suy giảm miễn dịch, bệnh giang mai tiến triển bất thường, biểu hiện lâm sàng không điển hình, chứng tỏ đáp ứng miễn dịch kém.
 
-# 7. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+# CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 
 7.1. Chẩn đoán trực tiếp. Chẩn đoán trực tiếp là tìm xoắn khuẩn giang mai, chỉ được sử dụng trong giang mai thời kỳ I. Tiến hành bằng cách rửa sạch vết loét bằng nước muối sinh lý hay bằng cồn, sau đó thấm khô rồi nặn vết loét lấy dịch tiết ra làm tiêu bản, soi tươi trên kính hiển vi nền đen hoặc sau khi nhuộm Fontana – Tribondeau. Cũng có thể làm tiêu bản bằng cách chà xát trên các nốt hồng ban ở giang mai thời kỳ II để tìm xoắn khuẩn giang mai nhưng ít áp dụng trên thực tế.
 
@@ -2501,7 +2501,7 @@ Với kháng nguyên cardiolipin có thể làm các phản ứng:
 
 Do kháng nguyên là cardiolipin không đặc hiệu nên có những trường hợp dương tính giả đối với các bệnh như sốt rét, thận hư nhiễm mỡ, phụ nữ có thai trên bảy tháng. Do đó, khi phản ứng lên bông dương tính cần làm thêm phản ứng kết hợp bổ thể.
 
-### 7.2.2. Phản ứng đặc hiệu
+### Phản ứng đặc hiệu
 
 Dùng kháng nguyên là xoắn khuẩn giang mai trong các phản ứng đặc hiệu sau:
 
@@ -2593,13 +2593,13 @@ HAEMOPHILUS INFLUENZAE
 > 1. Kể tên các kỹ thuật chẩn đoán trực tiếp *H. influenzae*.
 > 2. Phân biệt được hai loại vaccin trong phòng bệnh đặc hiệu.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 *Haemophilus influenzae* thuộc giống *Haemophilus* họ Pasteurellaceae. Thuật ngữ “Haemophilus” do Winslow và cộng sự đề xuất vào năm 1917, theo tiếng Hy Lạp có nghĩa là “ưa máu” (haemo có nghĩa là máu, philus có nghĩa là ưa, thích).
 
 *Haemophilus influenzae* do Richard Pfeiffer phân lập đầu tiên từ người bệnh chết trong đại dịch cúm năm 1892 nên còn được gọi là vi khuẩn Pfeiffer. Từ đó trở đi, trong một thời gian dài, *Haemophilus influenzae* được hiểu lầm là căn nguyên gây ra bệnh cúm. Mãi đến năm 1933, khi phát hiện virus cúm chính là căn nguyên của bệnh cúm thì vai trò của *H. influenzae* mới được sáng tỏ: chúng chỉ là mầm bệnh của viêm họng cấp và nhiễm khuẩn thứ phát “ăn theo” bệnh cúm khi tế bào niêm mạc đường hô hấp đã bị tổn thương do virus cúm gây ra.
 
-## 2. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
 **2.1. Hình dạng, kích thước.** *Haemophilus influenzae* là trực khuẩn nhỏ có dạng hình que ngắn, bắt màu Gram âm, kích thước khoảng $0,2 - 0,3 \text{ }\mu\text{m} \times 0,5 - 2 \text{ }\mu\text{m}$. Trong canh cấy già, vi khuẩn có dạng que dài và mảnh như một đoạn chỉ. *H. influenzae* không có lông, không di động, không sinh bào tử, một số có nang. Nang của *H. influenzae* cũng có tính biến đổi: khi mới phân lập từ bệnh phẩm, vi khuẩn thường có nang, nhưng sẽ mất nang khi cấy truyền nhiều lần.
 
@@ -2614,21 +2614,21 @@ Trên thạch máu, *H. influenzae* mọc thành khuẩn lạc trong, nhỏ gi�
 
 *H. influenzae* lên men đường glucose, saccharose, không lên men đường maltose, fructose, galactose và xylose; khử nitrate thành nitrite và sinh indole.
 
-## 2.3. Kháng nguyên
+## Kháng nguyên
 
-### 2.3.1. Kháng nguyên nang. Bản chất hóa học là polysaccharide, có tính đặc hiệu type. Dựa vào kháng nguyên nang, *H. influenzae* được chia làm sáu type: a, b, c, d, e, f.
+### Kháng nguyên nang. Bản chất hóa học là polysaccharide, có tính đặc hiệu type. Dựa vào kháng nguyên nang, *H. influenzae* được chia làm sáu type: a, b, c, d, e, f.
 
 Kháng nguyên nang type b là một polymer mạch thẳng chứa ribose, có cấu trúc hóa học là polyribose ribitol phosphat (PRP) trong khi các type khác chứa hexose. Đặc điểm cấu trúc này có liên quan đến độc tính của *H. influenzae*, nghĩa là *H. influenzae* type b là type gây bệnh. Do đó, nang của *H. influenzae* type b được tinh chế để điều chế vaccin.
 
-### 2.3.2. Kháng nguyên thân. Có bản chất hóa học là protein, có hai loại: chất P là kháng nguyên toàn thân và chất M là kháng nguyên bề mặt.
+### Kháng nguyên thân. Có bản chất hóa học là protein, có hai loại: chất P là kháng nguyên toàn thân và chất M là kháng nguyên bề mặt.
 
-### 2.3.3. Kháng nguyên nội độc tố. *H. influenzae* có nội độc tố, bản chất hóa học là lipopolysaccharide. Nội độc tố này cũng có tính kháng nguyên, đang được nghiên cứu.
+### Kháng nguyên nội độc tố. *H. influenzae* có nội độc tố, bản chất hóa học là lipopolysaccharide. Nội độc tố này cũng có tính kháng nguyên, đang được nghiên cứu.
 
-## 2.4. Phân loại. Có hai cách phân loại *H. influenzae*.
+## Phân loại. Có hai cách phân loại *H. influenzae*.
 
-### 2.4.1. Phân loại theo cấu trúc kháng nguyên. Dựa vào cấu trúc kháng nguyên, người ta chia *H. influenzae* làm sáu type huyết thanh: a, b, c, d, e, f. Trong đó, type b là type gây bệnh và thường gặp nhất.
+### Phân loại theo cấu trúc kháng nguyên. Dựa vào cấu trúc kháng nguyên, người ta chia *H. influenzae* làm sáu type huyết thanh: a, b, c, d, e, f. Trong đó, type b là type gây bệnh và thường gặp nhất.
 
-### 2.4.2. Phân loại theo tính chất sinh hóa học. Dựa vào tính chất sinh hóa học, người ta chia *H. influenzae* thành 8 type sinh học hay sinh type (biotype, ngày nay gọi là biovar): I, II, III, IV, V, VI, VII, VIII như sau:
+### Phân loại theo tính chất sinh hóa học. Dựa vào tính chất sinh hóa học, người ta chia *H. influenzae* thành 8 type sinh học hay sinh type (biotype, ngày nay gọi là biovar): I, II, III, IV, V, VI, VII, VIII như sau:
 
 | Type | Urease | Indole | Ornithin decarboxylase |
 | :---: | :---: | :---: | :---: |
@@ -2641,11 +2641,11 @@ Kháng nguyên nang type b là một polymer mạch thẳng chứa ribose, có c
 | VII | + | - | - |
 | VIII | - | - | - |
 
-## 2.5. Sức đề kháng. Sức đề kháng của *H. influenzae* không cao, không bền vững khi ra ngoài cơ thể. Trong bệnh phẩm, *H. influenzae* chết nhanh chóng nếu để ánh nắng chiếu
+## Sức đề kháng. Sức đề kháng của *H. influenzae* không cao, không bền vững khi ra ngoài cơ thể. Trong bệnh phẩm, *H. influenzae* chết nhanh chóng nếu để ánh nắng chiếu
 
 trực tiếp, để khô hoặc ở nhiệt độ 55°C. Các thuốc sát khuẩn thông thường cũng dễ dàng giết chết *H. influenzae*.
 
-## 3. KHẢ NĂNG GÂY BỆNH
+## KHẢ NĂNG GÂY BỆNH
 **3.1. Sinh bệnh học.** *H. influenzae* ký sinh trên niêm mạc mũi họng và đường hô hấp trên của người. Ở trẻ em khỏe mạnh, có khoảng 75% trường hợp mang *H. influenzae* ở mũi họng như là vi khuẩn thường trú. Ở người lớn, tỉ lệ mang *H. influenzae* có thấp hơn.
 
 *H. influenzae* thường trú hay ở dạng không có nang trong khi loại gây bệnh thường ở dạng có nang, thuộc type b. Tuy nhiên, một số tác giả khi nghiên cứu về nhiễm khuẩn hô hấp cấp lại cho rằng *H. influenzae* không có nang vẫn có thể là tác nhân gây nhiễm khuẩn hô hấp cấp.
@@ -2660,7 +2660,7 @@ Viêm màng não mủ do *H. influenzae* là bệnh nặng, cấp tính, thườ
 
 Người ta nhận thấy, trẻ dưới ba tháng tuổi được thừa hưởng kháng thể kháng *H. influenzae* từ mẹ truyền sang, sau đó giảm dần và mất hẳn. Ở người lớn từng bị nhiễm *H. influenzae* hoặc các vi khuẩn khác có yếu tố kháng nguyên tương tự nên có miễn dịch thụ động. Do đó, trẻ từ sáu tháng đến năm tuổi hay mắc bệnh nhất, do đã hết kháng thể từ mẹ truyền qua, lại chưa tạo được kháng thể khi chưa được chủng ngừa.
 
-## 4. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+## CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 **4.1. Chẩn đoán trực tiếp.** Bệnh phẩm là đàm, mũi, chất tiết hầu họng hoặc phết cổ họng, hút phế quản, chọc màng phổi, chọc tủy sống.
 
 **4.1.1. Nhuộm soi.** Làm tiêu bản, nhuộm Gram. Vi khuẩn *H. influenzae* bắt màu Gram âm, to nhỏ không đều, dài, mảnh, trên vi trường có nhiều bạch cầu đa nhân.
@@ -2675,11 +2675,11 @@ Người ta nhận thấy, trẻ dưới ba tháng tuổi được thừa hưở
 
 **4.2. Chẩn đoán gián tiếp** nhằm phát hiện kháng thể trong huyết thanh người bệnh không được sử dụng trong thực tế lâm sàng, chỉ dùng trong nghiên cứu.
 
-## 5. DỊCH TỄ HỌC
+## DỊCH TỄ HỌC
 
 *H. influenzae* lây lan chủ yếu qua đường hô hấp. Người dễ mắc bệnh khi lượng kháng thể trong cơ thể quá thấp, thường ở lứa tuổi từ sáu tháng đến năm tuổi. Đây là lứa tuổi dễ mắc bệnh do *H. influenzae* nhất. Đối với trẻ em dưới hai tuổi, vaccin phòng ngừa cũng tỏ ra kém hiệu quả bảo vệ đối với *H. influenzae*. Do đó, trong các trận dịch, ngoài vaccin, có thể dùng kháng sinh để phòng ngừa.
 
-## 6. PHÒNG BỆNH
+## PHÒNG BỆNH
 
 **6.1. Phòng bệnh không đặc hiệu** chủ yếu bằng biện pháp tăng cường luyện tập thân thể, ăn uống đầy đủ, đảm bảo vệ sinh trong học tập và lao động.
 
@@ -2699,29 +2699,29 @@ Bệnh viêm màng não do *H. influenzae* là bệnh hay lây. Do đó, cần c
 > 1. Kể các độc tố của trực khuẩn ho gà.
 > 2. Trình bày biện pháp phòng bệnh đặc hiệu bệnh ho gà.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Trực khuẩn ho gà (*Bordetella pertussis*) được J. Bordet và O. Gengou lần đầu tiên phân lập năm 1906 từ bệnh nhi bị bệnh ho gà. Năm 1923, Bergey và cộng sự đặt tên là *Hemophilus pertussis*. Năm 1952, Moreno López chuyển sang giống *Bordetella*. Hiện nay, giống *Bordetella* gồm bốn loài: *Bordetella pertussis, Bordetella parapertussis, Bordetella bronchiseptica* và *Bordetella avium*.
 
 Trực khuẩn ho gà gây bệnh ho gà, là một bệnh nặng và rất dễ lây ở trẻ em. Bệnh ho gà có thể gây các biến chứng trầm trọng ảnh hưởng đến sự phát triển trí tuệ của trẻ em. Nhờ vaccin phòng bệnh có hiệu quả, bệnh ho gà ngày nay đã giảm đi rất nhiều.
 
-## 2. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
-### 2.1. Hình dạng, kích thước. 
+### Hình dạng, kích thước. 
 Trực khuẩn ho gà là cầu trực khuẩn nhỏ, kích thước khoảng $0,2 - 0,5\text{ }\mu\text{m}$ đường kính và $0,5 - 1,0\text{ }\mu\text{m}$ chiều dài.
 
 Trực khuẩn ho gà không di động, bắt màu Gram âm, đậm ở hai cực. Vi khuẩn không có lông mà có các sợi ngưng kết hồng cầu trông giống như các pili. Chính các sợi ngưng kết hồng cầu giúp cho vi khuẩn ho gà bám vào tế bào lông chuyển của biểu mô đường hô hấp. Trực khuẩn ho gà đôi khi cũng có nang.
 
-### 2.2. Tính chất nuôi cấy. 
+### Tính chất nuôi cấy. 
 Trực khuẩn ho gà khó nuôi cấy phân lập, không mọc được trên môi trường dinh dưỡng thông thường. Vi khuẩn ho gà là vi khuẩn hiếu khí tuyệt đối, môi trường thích hợp để nuôi cấy gà là môi trường Bordet – Gengou.
 
 Môi trường sau khi nuôi cấy phải được ủ trong khí trường ẩm, ở nhiệt độ thích hợp là $37^\circ\text{C}$. Trực khuẩn ho gà tăng trưởng chậm, phải từ $5 - 7$ ngày mới tạo thành khuẩn lạc nhỏ, tròn, lồi, mặt nhẵn bóng và sáng như giọt thủy ngân.
 
 Vi khuẩn sử dụng được đường glucose, lactose nhưng không sinh hơi, không phân giải được protein nhưng phân giải được một số acid amin như glutamin, alanin, prolin, serin. Nói chung, trực khuẩn ho gà có tính chất sinh hóa “trơ”.
 
-### 2.3. Độc tố
+### Độc tố
 
-#### 2.3.1. Độc tố ho gà (*pertussis toxin – PT*). 
+#### Độc tố ho gà (*pertussis toxin – PT*). 
 Trực khuẩn ho gà sản xuất độc tố ho gà, có vai trò quan trọng trong cơ chế gây bệnh. Độc tố ho gà là một protein, có tác động gây các triệu chứng lâm sàng và làm tăng lympho bào. Kháng thể kháng độc tố ho gà có khả năng bảo vệ súc vật thí nghiệm khỏi mắc bệnh ho gà.
 
 **2.3.2. Độc tố tế bào khí quản (tracheal cytotoxin)** gây tổn thương đặc hiệu các tế bào lông chuyển của biểu mô hô hấp.
@@ -2730,7 +2730,7 @@ Trực khuẩn ho gà sản xuất độc tố ho gà, có vai trò quan trọng
 
 **2.3.4. Enzyme phân giải adenyl vòng (adenylcyclase).** Trực khuẩn ho gà còn sản xuất adenylcyclase do trực khuẩn ho gà sinh ra làm tăng AMP vòng; AMP vòng có tác dụng ức chế hiện tượng hóa ứng động bạch cầu đa nhân trung tính và ức chế hiện tượng thực bào. Kết quả là adenylcyclase gây giảm miễn dịch tại chỗ, giúp vi khuẩn xâm nhập vào tế bào đường hô hấp.
 
-## 2.4. Kháng nguyên
+## Kháng nguyên
 
 **2.4.1. Kháng nguyên O (kháng nguyên thân).** Kháng nguyên O của vi khuẩn ho gà chính là ngưng kết nguyên (agglutinogen), là kháng nguyên chung cho cả giống *Bordetella*, có tính chịu nhiệt, gồm 14 yếu tố: yếu tố từ $1 - 6$ đặc hiệu cho *B. pertussis*, yếu tố 7 chung cho cả giống *Bordetella*, yếu tố 12 đặc hiệu cho *B. bronchiseptica* và yếu tố 14 đặc hiệu cho *B. parapertussis*.
 
@@ -2740,9 +2740,9 @@ Dựa vào kháng nguyên O, vi khuẩn ho gà (*B. pertussis*) được chia l�
 
 Ngoài kháng nguyên O, độc tố ho gà (pertussis toxin – PT) và sợi ngưng kết hồng cầu cũng có tính chất là những kháng nguyên mạnh và quan trọng của vi khuẩn ho gà.
 
-## 2.5. Sức đề kháng.** Trực khuẩn ho gà rất nhạy cảm với các yếu tố ngoại cảnh (tia cực tím, nhiệt độ, hóa chất). Vi khuẩn bị diệt bởi ánh nắng chiếu trực tiếp sau một giờ, bởi nhiệt độ $56^\circ\text{C}$ trong 15 phút, bởi dung dịch phenol hoặc dung dịch lysol 3% trong vài phút.
+## Sức đề kháng.** Trực khuẩn ho gà rất nhạy cảm với các yếu tố ngoại cảnh (tia cực tím, nhiệt độ, hóa chất). Vi khuẩn bị diệt bởi ánh nắng chiếu trực tiếp sau một giờ, bởi nhiệt độ $56^\circ\text{C}$ trong 15 phút, bởi dung dịch phenol hoặc dung dịch lysol 3% trong vài phút.
 
-# 3. KHẢ NĂNG GÂY BỆNH
+# KHẢ NĂNG GÂY BỆNH
 
 **3.1. Sinh bệnh học.** Trực khuẩn ho gà lây lan trực tiếp qua đường hô hấp. Tại niêm mạc đường hô hấp, vi khuẩn ho gà bám vào tế bào lông chuyển bằng sợi ngưng kết hồng cầu, không xâm nhập sâu vào niêm mạc cũng như không vào máu. Ở chỗ bám, vi khuẩn tăng sinh, tiết ra độc tố ho gà và các yếu tố độc lực khác. Hệ thống nhung mao ở lớp niêm mạc hô hấp bị phá hủy, tế bào hoại tử, histamin từ các tổn thương được giải phóng, kích thích cực độ đường hô hấp dẫn đến những cơn ho liên tục, kéo dài không kìm chế được. Các đảo Langerhans của tuyến tụy cũng được hoạt hóa làm tăng sản xuất insulin gây hạ đường huyết. Do đó, tổn thương não gặp trong bệnh ho gà nặng có liên quan đến hạ đường huyết cùng với giảm oxy não trong cơn ho. Đường hô hấp bị tổn thương dẫn đến bội nhiễm các vi khuẩn khác, gây viêm phổi và làm cho tình trạng bệnh trở nên trầm trọng hơn.
 
@@ -2756,7 +2756,7 @@ Ngoài kháng nguyên O, độc tố ho gà (pertussis toxin – PT) và sợi n
 
 3.3. Miễn dịch. Sau khi khỏi bệnh, cơ thể có đáp ứng miễn dịch bền vững và lâu dài, trong máu xuất hiện kháng thể kháng độc tố, kháng thể ngưng kết, kháng thể kết tủa và kháng thể kết hợp bổ thể. Trẻ sơ sinh nhận kháng thể từ mẹ trong năm đầu đời, sau đó cần chủng ngừa vaccin để gây miễn dịch chủ động.
 
-# 4. CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
+# CHẨN ĐOÁN PHÒNG XÉT NGHIỆM
 
 4.1. Chẩn đoán trực tiếp. Bệnh phẩm là đàm, chất tiết mũi họng hay quệt họng. Cũng có thể cho người bệnh ho trực tiếp lên hộp thạch Bordet – Gengou.
 
@@ -2772,15 +2772,15 @@ Sau 3 – 5 ngày ủ ở $37^\circ\text{C}$, vi khuẩn ho gà mọc thành khu
 
 4.2. Chẩn đoán gián tiếp. Có thể tìm kháng thể kháng PT và FHA trong huyết thanh bệnh nhân. Tuy nhiên, trên thực tế, thử nghiệm này không có giá trị vì kháng thể chỉ xuất hiện sau ba tuần bị bệnh.
 
-## 5. DỊCH TỄ HỌC
+## DỊCH TỄ HỌC
 
 Trực khuẩn ho gà truyền nhiễm chủ yếu qua đường hô hấp. Giai đoạn lây lan cao nhất là thời kỳ viêm long (giai đoạn xuất tiết). Trẻ sơ sinh không mắc bệnh ho gà do có kháng thể từ mẹ truyền sang. Nếu không được tiêm chủng, trẻ từ 1 – 5 tuổi dễ mắc bệnh ho gà nhất vì lúc này miễn dịch thụ động từ mẹ truyền sang không còn, cơ thể lại chưa tạo được miễn dịch chủ động. Do đó, trẻ phải được chủng ngừa lúc 3 – 6 tháng tuổi và tiêm nhắc lại hai lần vào lúc một tuổi và năm tuổi. Người lớn trong vùng dịch có thể cho uống erythromycin để phòng ngừa.
 
-## 6. PHÒNG BỆNH
+## PHÒNG BỆNH
 
-### 6.1. Phòng bệnh không đặc hiệu bằng biện pháp phát hiện bệnh sớm. Cách ly bệnh nhi ngay từ khi có dấu hiệu nghi ngờ. Cho người lớn tiếp xúc với bệnh nhi uống kháng sinh phòng ngừa.
+### Phòng bệnh không đặc hiệu bằng biện pháp phát hiện bệnh sớm. Cách ly bệnh nhi ngay từ khi có dấu hiệu nghi ngờ. Cho người lớn tiếp xúc với bệnh nhi uống kháng sinh phòng ngừa.
 
-### 6.2. Phòng bệnh đặc hiệu bằng vaccin ho gà. Vaccin ho gà hiện nay là vaccin chết, được điều chế từ vi khuẩn ho gà ở phase I, xử lý bằng merthiolate hoặc bằng formalin.
+### Phòng bệnh đặc hiệu bằng vaccin ho gà. Vaccin ho gà hiện nay là vaccin chết, được điều chế từ vi khuẩn ho gà ở phase I, xử lý bằng merthiolate hoặc bằng formalin.
 
 Ngày nay, người ta thường phối hợp vaccin ho gà với các vaccin khác thành một vaccin “6 trong 1”. Về nguyên tắc, vaccin được tiêm ba lần, mỗi lần cách nhau một tháng. Tuy nhiên, cần tiêm chủng theo quy trình hướng dẫn của nhà sản xuất vaccin.
 
@@ -2793,13 +2793,13 @@ Hiện tại ở Nhật Bản, vaccin được tinh chế chỉ chứa PT và FH
 > 1. Mô tả hình dạng và tính chất nuôi cấy của vi khuẩn *Chlamydia*.
 > 2. Phân biệt vi khuẩn *Chlamydia* với virus.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 *Chlamydia* gây bệnh cho người gồm ba loài: *Chlamydia trachomatis*, *Chlamydia pneumoniae* và *Chlamydia pisttaci*. *Chlamydia* thiếu cơ chế chuyển hóa năng lượng và không tự tổng hợp ATP. Chúng sống trong tế bào và sử dụng năng lượng tế bào cung cấp. *Chlamydia* là nhóm vi khuẩn ký sinh nội bào bắt buộc.
 
-## 2. TÍNH CHẤT VI KHUẨN
+## TÍNH CHẤT VI KHUẨN
 
-### 2.1. Hình dạng, kích thước. Vi khuẩn *Chlamydia* có dạng hình cầu nhưng thường thay đổi trong quá trình nhân lên, kích thước khoảng $0,3\text{ }\mu\text{m}$; không di động, có thể nhuộm
+### Hình dạng, kích thước. Vi khuẩn *Chlamydia* có dạng hình cầu nhưng thường thay đổi trong quá trình nhân lên, kích thước khoảng $0,3\text{ }\mu\text{m}$; không di động, có thể nhuộm
 
 bằng xanh methylen, iodine hoặc phương pháp Macchiavello và quan sát được dưới kính hiển vi quang học.
 
@@ -2837,7 +2837,7 @@ Do tính chất ký sinh và nhân lên trong tế bào nên còn có quan niệ
 | Enzyme chuyển hóa | Có | Không |
 | Kháng sinh | Nhạy | Không tác dụng |
 
-## 3. PHÂN LOẠI
+## PHÂN LOẠI
 
 Ba loài *Chlamydia* gây bệnh cho người chủ yếu là:
 
@@ -2845,7 +2845,7 @@ Ba loài *Chlamydia* gây bệnh cho người chủ yếu là:
 - *Chlamydia pneumoniae*: gây bệnh viêm phổi không điển hình
 - *Chlamydia psittaci*: gây bệnh sốt vẹt – sốt chim.
 
-### 3.1. CHLAMYDIA TRACHOMATIS
+### CHLAMYDIA TRACHOMATIS
 
 **3.1.1. Đại cương**. Người là ký chủ tự nhiên của *C. trachomatis*. Vi khuẩn có nhiều type huyết thanh gây nên các bệnh cảnh khác nhau. Type A, B, Ba và C gây đau mắt hột; type D-K gây các bệnh lây truyền qua đường tình dục (như viêm niệu đạo không do lậu, viêm cổ tử cung, viêm mào tinh, viêm vùng chậu) và viêm kết mạc thể vùi; type L1-L3 gây bệnh hạch hột xoài.
 
@@ -2951,7 +2951,7 @@ ThS.BS. Lê Kim Ngọc Giao
 > 2. Kể một số yếu tố ảnh hưởng sự tăng trưởng của vi khuẩn kỵ khí.
 > 3. Phân biệt được độc tố và cơ chế gây bệnh của *C. botulinum*, *C. tetani*, *C. difficile* và *C. perfringens*.
 
-## 1. PHÂN LOẠI VI KHUẨN
+## PHÂN LOẠI VI KHUẨN
 
 Dựa vào nhu cầu oxy của vi khuẩn, người ta chia vi khuẩn thành bốn nhóm:
 
@@ -2960,7 +2960,7 @@ Dựa vào nhu cầu oxy của vi khuẩn, người ta chia vi khuẩn thành b�
 - *Vi khuẩn kỵ khí tùy nghi*: thu năng lượng từ phản ứng oxy hóa hoặc phản ứng lên men, sống được trong môi trường kỵ khí hay trong khí trường bình thường.
 - *Vi khuẩn vi hiếu khí*: dùng oxy làm chất nhận điện tử cuối cùng nhưng không mọc trong khí trường bình thường và mọc rất khó khăn trong điều kiện kỵ khí.
 
-## 2. SINH LÝ VÀ ĐIỀU KIỆN TĂNG TRƯỞNG VI KHUẨN KỴ KHÍ
+## SINH LÝ VÀ ĐIỀU KIỆN TĂNG TRƯỞNG VI KHUẨN KỴ KHÍ
 
 Vi khuẩn kỵ khí không phát triển trong sự hiện diện của oxy và bị giết bởi các gốc oxy hoặc oxy độc. Điều kiện pH và thế oxy hóa – khử (Eh) là yếu tố rất quan trọng cho sự tăng trưởng của các vi khuẩn kỵ khí.
 
@@ -2985,17 +2985,17 @@ Vi khuẩn kỵ khí được tìm thấy trên khắp cơ thể người như l
 
 Trong số các vi khuẩn kỵ khí gây bệnh ở người, Clostridium là những vi khuẩn thường gặp nhất. Chúng là những trực khuẩn Gram dương kích thước lớn, sinh nha bào, hiện diện ở đất, nước, môi trường xung quanh và là vi khuẩn thường trú đường tiêu hóa của người và động vật. Hầu hết chúng sống hoại sinh không gây bệnh, trừ các loài sau: *C. botulinum* gây bệnh botulism, *C. perfringens* gây hoại thư sinh hơi, *C. tetani* gây bệnh uốn ván, *C. difficile* gây viêm đại tràng màng giả.
 
-## 1. CLOSTRIDIUM BOTULINUM
+## CLOSTRIDIUM BOTULINUM
 
-### 1.1. Tính chất vi sinh học.
+### Tính chất vi sinh học.
 *C. botulinum* hình que, di động, nha bào hình bầu dục ở gần một đầu vi khuẩn. Nha bào có khả năng chịu nhiệt cao, trong đồ hộp, thức ăn không tiệt trùng kỹ, nha bào nảy mầm, tăng trưởng thành thể sinh dưỡng và tiết độc tố thần kinh rất mạnh. Type A, B, E, F và G gây bệnh trên người, type C, D gây bệnh cho động vật.
 
-### 1.2. Khả năng gây bệnh.
+### Khả năng gây bệnh.
 Tiền độc tố là một phân tử protein lớn, trở thành độc tố khi được phân giải bởi proteinase. Độc tố là một chuỗi đơn polypeptide có hai thành phần A và B, trọng lượng phân tử 150.000 và bị hủy ở 100°C.
 
 Độc tố vào ruột, theo đường máu và hạch bạch huyết đến các khớp nối thần kinh cơ, gắn vào ganglioside ngăn cản sự phóng thích acetylcholin phía trước khớp gối thần kinh vận động. Sự phá hủy dẫn truyền kích thích thần kinh làm cơ cứ ở trạng thái duỗi khiến người bệnh bị liệt mềm. Độc tố *C. botulinum* là một trong số những độc tố mạnh nhất hiện nay, liều tử vong ở người khoảng 1 – 2 µg/kg. Độc tố bị phá hủy ở 100°C trong 20 phút. Thời gian ủ bệnh vào khoảng 18 – 36 giờ.
 
-### 1.3. Triệu chứng lâm sàng
+### Triệu chứng lâm sàng
 Hầu hết các trường hợp bị ngộ độc botulism do ăn thực phẩm đóng hộp, hút chân không hoặc xông khói mà không nấu chín. *C. botulinum* nảy chồi, phát triển và tạo độc tố trong thực phẩm.
 
 Botulism thể nhiễm độc thức ăn: bệnh khởi phát sau 18 – 24 giờ với triệu chứng nhìn mờ, nhìn đôi, giãn đồng tử, khó nuốt, khó nói, khô miệng, táo bón, đau bụng và chóng mặt. Người bệnh hoàn toàn không sốt. Tiến triển đến yếu liệt cơ hai bên và tử vong do cơ hô hấp.
@@ -3006,7 +3006,7 @@ Botulism ở trẻ em: khác với botulism thể nhiễm độc thức ăn, m�
 
 1.4. Chẩn đoán: bệnh phẩm là huyết thanh, chất nôn, chất trong dạ dày, dịch tiết từ vết thương, thực phẩm còn thừa, phân. Phát hiện độc tố bằng phản ứng trung hòa hay miễn dịch điện di.
 
-# 2. CLOSTRIDIUM PERFRINGENS
+# CLOSTRIDIUM PERFRINGENS
 
 2.1. Tính chất vi sinh học. Là một trực khuẩn lớn (0,6 – 2,4 × 1,3 – 19,0 mm), Gram dương, hiếm khi quan sát được bào tử trong bệnh phẩm hoặc sau khi nuôi cấy, đây là điểm quan trọng để phân biệt *C. perfringens* với các clostridium khác. Khuẩn lạc của vi khuẩn mọc nhanh, tròn, nhẵn, ướt hơi lồi và/hoặc khuẩn lạc phẳng, khô, thô ráp, rìa nhăn nheo. Đặc biệt trên thạch máu có hai vòng tiêu huyết hoàn toàn nằm sát khuẩn lạc tạo bởi θ-toxin, bên ngoài là vòng tiêu huyết không hoàn toàn rộng hơn tạo bởi α-toxin.
 
@@ -3070,7 +3070,7 @@ Thời gian ủ bệnh thay đổi từ 4 – 5 ngày đến vài tuần, phụ 
 
 Ngừa uốn ván rốn bằng cách tiêm cho tất cả bà mẹ mang thai ở tháng thứ 6, 7 của thai kỳ.
 
-# 4. CLOSTRIDIUM DIFFICILE
+# CLOSTRIDIUM DIFFICILE
 
 4.1. Tính chất vi sinh học. Là trực khuẩn to, di động, được coi là tác nhân gây bệnh từ năm 1977. Hiện diện trong ruột 2 – 4% người bình thường, đề kháng hầu hết kháng sinh đang dùng hiện nay.
 
@@ -3146,14 +3146,14 @@ TS.BS. Phạm Lê Duy
 > 2. Giải thích đáp ứng miễn dịch chống vi khuẩn ngoại bào và sự né tránh các cơ chế miễn dịch của vi khuẩn ngoại bào.
 > 3. Giải thích đáp ứng miễn dịch chống vi khuẩn nội bào và sự né tránh các cơ chế miễn dịch của vi khuẩn nội bào.
 
-## 1. ĐẶC ĐIỂM CHUNG CỦA ĐÁP ỨNG MIỄN DỊCH CHỐNG VI SINH VẬT
+## ĐẶC ĐIỂM CHUNG CỦA ĐÁP ỨNG MIỄN DỊCH CHỐNG VI SINH VẬT
 
-### 1.1. Sự đề kháng chống lại vi sinh vật thông qua cơ chế phối hợp giữa miễn dịch bẩm sinh và miễn dịch thích nghi. 
+### Sự đề kháng chống lại vi sinh vật thông qua cơ chế phối hợp giữa miễn dịch bẩm sinh và miễn dịch thích nghi. 
 Hệ miễn dịch bẩm sinh là hàng phòng thủ đầu tiên của cơ thể, luôn sẵn có để nhận diện và loại bỏ các tác nhân độc hại xâm nhập vào cơ thể. Hệ miễn dịch bẩm sinh ngăn chặn sự xâm nhập của vi sinh vật vào cơ thể nhờ vào các hàng rào biểu mô, tiêu diệt các vi sinh vật xâm nhập được vào bên trong cơ thể. Hệ miễn dịch bẩm sinh còn có khả năng hoạt hóa và định hướng cho hệ miễn dịch thích nghi. Hơn nữa, hệ miễn dịch bẩm sinh còn có vai trò trong việc giải quyết các ổ viêm bằng cách dọn dẹp các tế bào chết tại đó và khởi hoạt quá trình sửa chữa mô bị tổn thương.
 
 Sau khi được trình diện kháng nguyên và hoạt hóa bởi các tế bào của hệ miễn dịch bẩm sinh, hệ miễn dịch thích nghi sẽ tham gia vào đáp ứng chống lại vi sinh vật bằng các phản ứng chuyên biệt, hiệu quả và lâu dài hơn. Các tế bào lympho T CD4+ sau khi được hoạt hóa sẽ tiếp tục tương tác và hoạt hóa các tế bào lympho B thành tương bào sản xuất ra kháng thể, tương tác với các tế bào thuộc hệ miễn dịch bẩm sinh bằng các cytokine để hoạt hóa chúng, tăng cường khả năng tiêu diệt vi sinh vật. Các tế bào lympho T CD8+ hoạt hóa thành T độc tế bào, tiêu diệt các tế bào bị nhiễm.
 
-### 1.2. Đáp ứng miễn dịch chống vi sinh vật có nhiều cách riêng biệt và đặc hiệu với từng loại vi sinh vật khác nhau. 
+### Đáp ứng miễn dịch chống vi sinh vật có nhiều cách riêng biệt và đặc hiệu với từng loại vi sinh vật khác nhau. 
 Đối với mỗi loại vi sinh vật, có thể có các đáp ứng miễn dịch khác nhau để tiêu diệt chúng một cách hiệu quả nhất. Các tế bào thực bào (phagocyte) có thể bắt giữ các vi khuẩn, virus hoặc vi nấm, sau đó tiêu diệt chúng. Đối với các vi sinh vật lớn, không thể thực bào được, các tế bào miễn dịch tiết độc tố để tiêu diệt chúng. Các kháng thể đặc hiệu có khả năng opsonin hóa các vi sinh vật ngoại bào hỗ trợ cho quá trình thực bào, trung hòa các nội độc tố do vi sinh vật tiết ra hoặc hoạt hóa dòng thác bổ thể theo con đường kinh điển. Bổ thể cũng có thể được hoạt hóa bởi các vi sinh vật ngoại bào qua con đường lectin hoặc con đường tắt, từ đó tiêu diệt vi sinh vật. Đối với vi sinh vật nội bào, thực bào hoặc kháng thể thường không hiệu quả để loại trừ chúng. Các tế bào T độc hoặc NK sẽ tiêu diệt các tế bào nhiễm virus, trong khi các đại thực bào bị nhiễm vi khuẩn nội bào (*Mycobacterium tuberculosis*) cần sự hoạt hóa bởi cytokine INF-$\gamma$ để loại trừ vi sinh vật.
 
 1.3. Sự sống còn và khả năng gây bệnh của vi sinh vật trong cơ thể ký chủ dựa vào khả năng vi sinh vật có thể trốn tránh hoặc kháng lại các cơ chế hành sự của hệ miễn dịch
@@ -3168,20 +3168,20 @@ Nhiễm một số loại vi sinh vật gây ra tình trạng “người lành 
 
 1.6. Các khiếm khuyết bẩm sinh hay mắc phải trong miễn dịch bẩm sinh và miễn dịch thích nghi ở ký chủ là nguyên nhân quan trọng của sự nhạy cảm với tình trạng nhiễm trùng. Nguyên nhân thường gặp của suy giảm miễn dịch mắc phải bao gồm nhiễm HIV và sử dụng các thuốc ức chế miễn dịch để điều trị các bệnh lý viêm và tự miễn hoặc trong phòng ngừa thải loại mảnh ghép. Mặc dù ít phổ biến hơn, có nhiều hội chứng suy giảm miễn dịch di truyền (bẩm sinh), dẫn đến hậu quả chính là nhiễm trùng.
 
-# 2. ĐÁP ỨNG MIỄN DỊCH CHỐNG VI KHUẨN NGOẠI BÀO
+# ĐÁP ỨNG MIỄN DỊCH CHỐNG VI KHUẨN NGOẠI BÀO
 
 Vi khuẩn ngoại bào là vi khuẩn có khả năng nhân lên bên ngoài tế bào ký chủ (như trong máu, mô liên kết, lòng ống tiêu hóa hay đường hô hấp). Các vi khuẩn ngoại bào gây bệnh bằng hai cơ chế chính: (1) gây phản ứng viêm dẫn đến hủy hoại mô tại nơi nhiễm và (2) sản xuất độc tố gây ra các bệnh lý khác nhau, bao gồm nội độc tố có trên thành tế bào vi khuẩn và ngoại độc tố do vi khuẩn tiết ra. Tuy nhiên, sự phân biệt này không mang tính tuyệt đối và chất độc thường được gọi là nội độc tố là lipopolysaccharide (LPS) của các vi khuẩn Gram âm. LPS là phối tử của thụ thể TLR4, có khả năng hoạt hóa đại thực bào, tế bào tua gai và tế bào nội mô. Nhiều loại độc tố gây độc cho tế bào, các loại khác gây bệnh bằng nhiều cơ chế khác nhau. Ví dụ như độc tố bạch hầu làm ngưng các hoạt động tổng hợp protein trong tế bào nhiễm, độc tố vi khuẩn tả ảnh hưởng đến sự vận chuyển ion và nước, độc tố vi khuẩn than làm gián đoạn các con đường tín hiệu hóa sinh quan trọng bên trong các tế bào bào nhiễm. Các độc tố khác ảnh hưởng đến chức năng bình thường của tế bào nhưng không làm chết tế bào hoặc kích hoạt sản xuất các cytokine gây bệnh.
 
 2.1. Đáp ứng của hệ miễn dịch bẩm sinh: cơ chế chính của đáp ứng miễn dịch bẩm sinh chống lại vi khuẩn ngoại bào là hoạt hóa bổ thể, thực bào và phản ứng viêm.
 
-## 2.1.1. Hoạt hóa bổ thể
+## Hoạt hóa bổ thể
 
 - Hoạt hóa bằng con đường tắt: phân tử peptidoglycan trên thành vi khuẩn Gram dương và LPS trên thành vi khuẩn Gram âm
 - Hoạt hóa bằng con đường lectin: các vi khuẩn có biểu hiện mannose trên bề mặt
 
 Kết quả chung của quá trình hoạt hóa bổ thể là sự opsonin hóa, làm tăng khả năng thực bào các vi khuẩn xâm nhập. Ngoài ra, phức hợp tấn công màng tạo ra sau khi hoạt hóa và các sản phẩm tạo ra trong quá trình hoạt hóa bổ thể kích hoạt phản ứng viêm bằng cách lôi kéo các bạch cầu đến nơi bị nhiễm và hoạt hóa chúng tại đó.
 
-## 2.1.2. Hoạt hóa phagocyte và phản ứng viêm
+## Hoạt hóa phagocyte và phản ứng viêm
 
 Phagocyte (hay tế bào thực bào) như neutrophil (bạch cầu đa nhân trung tính) và đại thực bào, sử dụng các thụ thể bề mặt, bao gồm thụ thể mannose và thụ thể scavenger để nhận diện các vi khuẩn ngoại bào và thụ thể Fc (cho kháng thể) cũng như thụ thể bổ thể để nhận diện các vi khuẩn bị opsonin hóa bởi các phân tử tương ứng. Các sản phẩm của vi khuẩn hoạt hóa các thụ thể TLR và nhiều phân tử cảm biến nội bào bên trong các phagocyte và các tế bào khác. Một số thụ thể giúp thực bào là chính (thụ thể mannose và scavenger), một số khác hoạt hóa các cơ chế kháng khuẩn của phagocyte (chủ yếu là TLR) và một số khác có thể thúc đẩy cả hai quá trình đó (thụ thể Fc và thụ thể bổ thể).
 
@@ -3207,13 +3207,13 @@ Vỏ của vi khuẩn cũng giúp vi khuẩn trốn tránh sự tấn công củ
 
 2.3.3. Trốn tránh sự tấn công của kháng thể. Các kháng nguyên bề mặt của một số loại vi khuẩn sẽ thay đổi (do đột biến) trong quá trình nhân lên của chúng, làm kháng thể của ký chủ không còn hữu hiệu nữa. Ví dụ: thay đổi lipoprotein trên bề mặt của *Borrelia burgdorferi*, thay đổi các enzyme tham gia vào quá trình tổng hợp cấu trúc bề mặt của *Campylobacter jejuni* và thay đổi các pili của *Nesseria menigitidis*. Ngoài ra, các chủng chủng *E. coli* 0157:H7 được tạo ra trong quá trình tiến hóa, ví dụ như gen của chủng *E. coli* 055 được chèn một đoạn gen mã hóa cho độc tố shiga vào, tạo ra hệ
 
-# 3. ĐÁP ỨNG MIỄN DỊCH CHỐNG VI KHUẨN NỘI BÀO
+# ĐÁP ỨNG MIỄN DỊCH CHỐNG VI KHUẨN NỘI BÀO
 
 Các vi khuẩn nội bào có khả năng tồn tại, thậm chí là nhân lên bên trong các tế bào ký chủ, có thể bao gồm các phagocyte. Khi sống nội bào, chúng có thể trốn thoát khỏi sự để tiêu diệt hoặc kiểm soát tình trạng nhiễm vi khuẩn nội bào, trong đó có miễn dịch qua trung gian tế bào.
 
-## 3.1. Đáp ứng của hệ miễn dịch bẩm sinh. Sau khi bị thực bào, vi khuẩn nội bào kháng cự lại sự tiêu hủy bởi các phagocyte. Khi tiếp xúc với vi khuẩn, các phagocyte được hoạt hóa một phần, nhưng chúng cần sự hỗ trợ bởi các cytokine tiết ra bởi các tế bào khác để giúp hoạt hóa hoàn toàn. Vi khuẩn nội sinh hoạt hóa tế bào NK bằng cách: (1) làm biểu hiện các ligand hoạt hóa tế bào NK trên bề mặt tế bào ký chủ mà chúng đang cư trú và (2) kích thích tế bào tua gai và đại thực bào sản xuất IL-12 và IL-15, hai cytokine này hoạt hóa tế bào NK. Sau đó, các tế bào NK hoạt hóa sẽ sản xuất IFN-, kích thích ngược lại các đại thực bào để làm tăng khả năng tiêu diệt các vi khuẩn đã được thực bào. Tế bào *innate lymphoid cell* type 1 (ILC-1) cư ngụ tại mô cũng có khả năng tiết IFN- dưới sự kích thích của IL-12, IL-15 và IL-18 tiết ra bởi các tế bào khác. Như vậy, tế bào NK và ILC-1 tạo ra đáp ứng sớm để chống lại tình trạng nhiễm vi khuẩn nội bào.
+## Đáp ứng của hệ miễn dịch bẩm sinh. Sau khi bị thực bào, vi khuẩn nội bào kháng cự lại sự tiêu hủy bởi các phagocyte. Khi tiếp xúc với vi khuẩn, các phagocyte được hoạt hóa một phần, nhưng chúng cần sự hỗ trợ bởi các cytokine tiết ra bởi các tế bào khác để giúp hoạt hóa hoàn toàn. Vi khuẩn nội sinh hoạt hóa tế bào NK bằng cách: (1) làm biểu hiện các ligand hoạt hóa tế bào NK trên bề mặt tế bào ký chủ mà chúng đang cư trú và (2) kích thích tế bào tua gai và đại thực bào sản xuất IL-12 và IL-15, hai cytokine này hoạt hóa tế bào NK. Sau đó, các tế bào NK hoạt hóa sẽ sản xuất IFN-, kích thích ngược lại các đại thực bào để làm tăng khả năng tiêu diệt các vi khuẩn đã được thực bào. Tế bào *innate lymphoid cell* type 1 (ILC-1) cư ngụ tại mô cũng có khả năng tiết IFN- dưới sự kích thích của IL-12, IL-15 và IL-18 tiết ra bởi các tế bào khác. Như vậy, tế bào NK và ILC-1 tạo ra đáp ứng sớm để chống lại tình trạng nhiễm vi khuẩn nội bào.
 
-## 3.2. Đáp ứng của hệ miễn dịch thích nghi. Một số vi khuẩn được tiêu diệt trong các phagolysosome của các đại thực bào, khi đó các kháng nguyên của chúng được trình diện cho lympho T CD4+ qua MHC-II, hoạt hóa T CD4+ thành Th1, dưới sự định hướng của IL-12 do đại thực bào tiết ra. Th1 sản xuất IFN- và biểu hiện CD40, gắn với CD40 ligand trên bề mặt đại thực bào, từ đó giúp các đại thực bào được hoạt hóa hoàn toàn để tiêu diệt vi khuẩn.
+## Đáp ứng của hệ miễn dịch thích nghi. Một số vi khuẩn được tiêu diệt trong các phagolysosome của các đại thực bào, khi đó các kháng nguyên của chúng được trình diện cho lympho T CD4+ qua MHC-II, hoạt hóa T CD4+ thành Th1, dưới sự định hướng của IL-12 do đại thực bào tiết ra. Th1 sản xuất IFN- và biểu hiện CD40, gắn với CD40 ligand trên bề mặt đại thực bào, từ đó giúp các đại thực bào được hoạt hóa hoàn toàn để tiêu diệt vi khuẩn.
 
 Kháng nguyên của vi khuẩn nội bào còn được trình diện cho lympho T CD8+ qua MHC-I gọi là sự trình diện chéo (cross-presentation): trong các đại thực bào, peptide của vi khuẩn được vận chuyển từ phagosome hay phagolysosome ra ngoài tế bào chất, được xử lý bởi proteasome và các epitope được tải lên MHC-I, sau đó được trình diện cho lympho T CD8+. Ngoài ra, quá trình mồi chéo (cross-priming) cũng giúp trình diện kháng nguyên vi khuẩn nội bào cho lympho T CD8+: một số đại thực bào bị nhiễm vi khuẩn nội bào sẽ chết theo chương trình (apoptosis), khi đó các mảnh của tế bào chết chứa thành phần của vi khuẩn được bắt giữ bởi các tế bào tua gai, từ đó trình diện cho lympho CD8+. Lympho T CD8+ được hoạt hóa thành T độc tế bào, sẽ tìm và tiêu diệt các tế bào nhiễm bằng cách kích hoạt cơ chế apoptosis.
 
@@ -3314,7 +3314,7 @@ Tính sinh độc tố (toxigenicity): khả năng sinh độc tố gây bệnh.
 
 Độc lực (virulence): khả năng định lượng của một tác nhân để gây được bệnh. Vi khuẩn độc lực là vi khuẩn có thể gây bệnh mặc dù xâm nhập vào ký chủ với số lượng nhỏ. Độc lực bao gồm khả năng bám dính, tồn tại, xâm nhập và tính sinh độc tố.
 
-# 1. XÁC ĐỊNH VI KHUẨN GÂY BỆNH
+# XÁC ĐỊNH VI KHUẨN GÂY BỆNH
 
 Con người và động vật có những vi khuẩn thường trú, thường không gây bệnh mà còn giúp duy trì trạng thái cân bằng để đảm bảo cho sự tồn tại, sinh trưởng và phát triển của cả vi khuẩn lẫn ký chủ. Một số vi khuẩn là những tác nhân gây bệnh quan trọng (*S. pneumoniae* và *S. aureus*), thường được phân lập cùng với các vi khuẩn thường trú. Đôi khi, có sự hiện diện rõ ràng của vi khuẩn gây bệnh nhưng nhiễm khuẩn chỉ ở thể tiềm ẩn hoặc không có triệu chứng lâm sàng, khi đó ký chủ trở thành người lành mang vi khuẩn.
 
@@ -3358,7 +3358,7 @@ Phương pháp này đã được sử dụng để xác định nguyên nhân c
 
 Phân tích về nhiễm khuẩn và bệnh lý bằng những định đề Koch giúp phân loại vi khuẩn thành tác nhân gây bệnh, tác nhân nhiễm khuẩn cơ hội hay tác nhân không gây bệnh. Một số loài vi khuẩn luôn được xem là tác nhân gây bệnh, hiện diện luôn là bất thường, ví dụ như *Mycobacterium tuberculosis* (bệnh lao) và *Yersinia pestis* (bệnh dịch hạch); những vi khuẩn này thỏa tiêu chuẩn của định đề Koch. Những loài khác là thành viên của hệ vi khuẩn thường trú ở người (và động vật) nhưng đôi khi có thể gây bệnh, ví dụ như *E. coli* là một phần của hệ vi khuẩn thường trú ở người khỏe mạnh nhưng là nguyên nhân phổ biến gây ra nhiễm khuẩn niệu, tiêu chảy ở khách du lịch và một số bệnh khác. Những chủng *E. coli* gây bệnh phân biệt với những chủng không gây bệnh khi được xác định rằng (1) chủng có độc lực khi gây nhiễm ở động vật hoặc *in vitro* và (2) chủng có cấu trúc di truyền liên quan đáng kể với sự tạo thành bệnh. Một số vi khuẩn khác (*Pseudomonas* spp., *Stenotrophomonas maltophilia*, nhiều loại nấm men và nấm sợi) là những tác nhân nhiễm khuẩn cơ hội, chỉ gây bệnh ở người suy giảm miễn dịch và sức khỏe yếu.
 
-## 2. ĐƯỜNG LÂY TRUYỀN
+## ĐƯỜNG LÂY TRUYỀN
 
 Vi khuẩn và các vi sinh vật khác có thể thích nghi với nhiều môi trường khác nhau từ môi trường bên ngoài như đất, nước, chất hữu cơ, đến môi trường bên trong của côn trùng trung gian, động vật và người, là những nơi mà chúng cư trú và sinh sống. Để làm được như vậy, vi khuẩn phải đảm bảo sự tồn tại và gia tăng khả năng lây truyền. Bằng cách gây ra các trường hợp bệnh không triệu chứng và triệu chứng nhẹ nhiều hơn là gây ra tử vong cho ký chủ, các vi sinh vật sống trên người có thể gia tăng khả năng lây truyền từ người này sang người khác.
 
@@ -3370,7 +3370,7 @@ Một số vi khuẩn được lây truyền từ người sang người qua bà
 
 Đường vào cơ thể thường gặp nhất của vi khuẩn gây bệnh là vị trí tiếp giáp da – niêm mạc ở đường hô hô, đường tiết niệu – sinh dục và đường tiêu hóa. Những tổn thương trên da và niêm mạc như trầy xước, rách, bỏng,... cũng là cửa ngõ đi vào chính của vi khuẩn gây bệnh. Da và niêm mạc bình thường có mang những yếu tố đề kháng nhiễm khuẩn. Vì vậy, muốn gây bệnh, các vi khuẩn phải vượt qua những rào cản này.
 
-## 3. QUÁ TRÌNH NHIỄM KHUẨN
+## QUÁ TRÌNH NHIỄM KHUẨN
 
 Đa số vi khuẩn sau khi xâm nhập vào cơ thể trước hết sẽ bám dính lên tế bào ký chủ, thường là tế bào biểu mô. Sau khi định cư tại nơi nhiễm đầu tiên, vi khuẩn tăng sinh và phát tán vào các mô hoặc từ hệ bạch huyết đi vào máu. Tình trạng vi khuẩn trong máu có thể tạm thời hoặc kéo dài, cho phép vi khuẩn phát tán khắp cơ thể và đi đến mô thích hợp để tăng sinh.
 
@@ -3378,9 +3378,9 @@ Viêm phổi do *S. pneumoniae* là một ví dụ về quá trình nhiễm khu�
 
 Quá trình nhiễm khuẩn của *V. cholerae* bao gồm nuốt phải vi khuẩn, hóa hướng động vi khuẩn tới biểu mô ruột, khả năng di động của vi khuẩn nhờ có lông ở một đầu và sự phá hủy của lớp niêm mạc bề mặt. *V. cholerae* bám dính vào bề mặt tế bào biểu mô nhờ pili và các yếu tố bám dính khác. Độc tố cholera toxin làm mất nước và chloride vào lòng ruột, gây tiêu chảy và rối loạn điện giải.
 
-## 4. BỘ GEN VÀ SINH BỆNH HỌC VI KHUẨN
+## BỘ GEN VÀ SINH BỆNH HỌC VI KHUẨN
 
-### 4.1. Các phần tử di truyền di động
+### Các phần tử di truyền di động
 
 Cơ chế cơ bản của sự trao đổi thông tin di truyền giữa các vi khuẩn là sự chuyển thể (*transformation*) tự nhiên và chuyển đổi các phần tử di truyền di động như plasmid, transposon và bacteriophage (*phage*). Sự chuyển thể xảy ra khi DNA của một vi khuẩn được phóng thích ra ngoài môi trường và được thu nhận bởi một vi khuẩn khác có khả năng nhận biết và liên kết với DNA đó. Trong những trường hợp khác, các gen mã hóa yếu tố độc lực của vi khuẩn nằm trên plasmid, transposon hoặc phage. Plasmid là những đoạn DNA có khả năng di động cao, có khả năng di chuyển từ vị trí này đến một vị trí khác trên phân tử DNA. Những phần tử di truyền di động này có thể tạo ra sự tái tổ hợp giữa DNA nằm ngoài nhiễm sắc thể và nhiễm sắc thể (tái tổ hợp không tương đồng). Kết quả là những gen mã hóa yếu tố độc lực chuyển sang nhiễm sắc thể. Cuối cùng là cơ chế trao đổi qua virus của vi khuẩn (phage), làm cho DNA có thể di chuyển từ vi khuẩn này sang vi khuẩn khác. Sự chuyển đổi các phần tử di truyền di động này diễn ra giữa các vi khuẩn của một loài và ít gặp hơn là giữa các loài, dẫn đến việc lan truyền các yếu tố độc lực, trong đó có cả những gen đề kháng kháng sinh. Bảng 13.1 cho thấy một số ví dụ về yếu tố độc lực được mã hóa bởi các gen trên plasmid và phage.
 
@@ -3399,7 +3399,7 @@ Bảng 13.1. Ví dụ về yếu tố độc lực được mã hóa bởi gen t
 | *C. diphtheriae* | Độc tố diphtheriae ức chế tổng hợp protein người |
 | *V. cholerae* | Độc tố cholera toxin gây tiêu chảy, phân lỏng nghiêm trọng |
 
-## 4.2. Đảo sinh bệnh học
+## Đảo sinh bệnh học
 
 Đảo sinh bệnh học (pathogenicity island: PAI) là những nhóm lớn các gen liên quan đến sinh bệnh học và nằm trên nhiễm sắc thể của vi khuẩn, thường có kích thước $10 - 200\text{ kb}$. PAIs có những tính chất chủ yếu như sau: mang một hoặc nhiều gen độc lực, nằm trên bộ gen của thành viên gây bệnh của loài nhưng lại không có ở các thành viên không gây bệnh, kích thước lớn, có tổng số lượng guanine và cytosine (G+C) khác với phần còn lại của bộ gen, thường liên quan với các gen tRNA, đi kèm với các phần bộ gen có liên quan với phần tử di truyền di động, không ổn định về mặt di truyền và có cấu trúc khảm với những thành phần được thu nạp ở những thời điểm khác nhau. Những tính chất này gợi ý rằng những đảo sinh bệnh học bắt nguồn từ quá trình chuyển đổi gen từ các loài khác. Bảng 13.2 cho thấy một số ví dụ về yếu tố độc lực trên đảo sinh bệnh học.
 
@@ -3419,7 +3419,7 @@ Bảng 13.2. Ví dụ về đảo sinh bệnh của các tác nhân gây bệnh 
 
 PAI: *pathogenicity island*; SPI: *Salmonella pathogenicity island*; HPI: *high pathogenicity island*; VPI: *Vibrio pathogenicity island*; SCC: *staphylococcal cassette chromosome mec*; SaPI: *Staphylococcus aureus pathogenicity island*; NP: *non-protease*.
 
-## 5. ĐIỀU HÒA CÁC YẾU TỐ ĐỘC LỰC CỦA VI KHUẨN
+## ĐIỀU HÒA CÁC YẾU TỐ ĐỘC LỰC CỦA VI KHUẨN
 
 Vi khuẩn gây bệnh có khả năng thích nghi với điều kiện sống hoại sinh lẫn tự do, có thể tồn tại bên trong lẫn bên ngoài tế bào ký chủ. Chúng đã tiến hóa một hệ thống chuyển nạp tín hiệu phức tạp để điều hòa những gen độc lực quan trọng. Những tín hiệu từ môi trường điều khiển sự biểu hiện của các gen độc lực. Những tín hiệu này thường là nhiệt độ, sự cung cấp sắt, áp suất thẩm thấu, yếu tố tăng trưởng, pH, những ion đặc hiệu ($\text{Ca}^{2+}$) hoặc chất dinh dưỡng. Một số ví dụ như sau:
 
@@ -3435,11 +3435,11 @@ Yếu tố độc lực của *V. cholerae* được điều hòa theo nhiều m
 
 Khả năng di động giúp cho vi khuẩn lây lan và tăng sinh trong môi trường hoặc cơ thể người bệnh. Tuy nhiên, *Yersinia enterocolitica* và *Listeria monocytogenes* lại thường gặp trong những điều kiện môi trường không cần có khả năng di động. Có thể suy đoán rằng đó là vì khả năng di động không quan trọng trong sinh bệnh học của những vi khuẩn này. *Y. enterocolitica* di động ở $25^\circ\text{C}$, nhưng không di động ở $37^\circ\text{C}$. Tương tự, *Listeria* di động ở $25^\circ\text{C}$, nhưng không di động ở $37^\circ\text{C}$.
 
-## 6. CÁC YẾU TỐ ĐỘC LỰC CỦA VI KHUẨN
+## CÁC YẾU TỐ ĐỘC LỰC CỦA VI KHUẨN
 
 Có rất nhiều yếu tố quy định nên độc lực của vi khuẩn.
 
-### 6.1. Yếu tố bám dính. Sau khi xâm nhập vào cơ thể, vi khuẩn phải bám dính lên tế bào của một mô bề mặt. Nếu không thể bám dính, vi khuẩn sẽ bị trôi đi bởi tác động của chất nhầy hoặc những loại dịch khác. Sự bám dính chỉ là bước khởi đầu, được tiếp tục bởi nhiều bước khác trong sinh bệnh học của quá trình nhiễm khuẩn.
+### Yếu tố bám dính. Sau khi xâm nhập vào cơ thể, vi khuẩn phải bám dính lên tế bào của một mô bề mặt. Nếu không thể bám dính, vi khuẩn sẽ bị trôi đi bởi tác động của chất nhầy hoặc những loại dịch khác. Sự bám dính chỉ là bước khởi đầu, được tiếp tục bởi nhiều bước khác trong sinh bệnh học của quá trình nhiễm khuẩn.
 
 Sự tương tác giữa vi khuẩn và bề mặt tế bào trong quá trình bám dính rất phức tạp. Có nhiều yếu tố đóng vai trò quan trọng như tính kỵ nước bề mặt và điện tích bề mặt, những phân tử của vi khuẩn để kết nối (ligand) và thụ thể trên bề mặt tế bào ký chủ. Vi khuẩn và tế bào ký chủ thường tích điện âm trên bề mặt, do đó tạo thành lực đẩy tĩnh điện. Lực này bị vượt qua bởi tính kỵ nước và những tương tác đặc hiệu khác giữa vi khuẩn và tế bào ký chủ. Nhìn chung, bề mặt tế bào vi khuẩn càng kỵ nước thì khả năng bám dính vào tế bào ký chủ càng cao. Những dòng khác nhau của cùng một loài vi khuẩn có thể khác nhau nhiều về tính kỵ nước và khả năng bám dính vào tế bào ký chủ.
 
@@ -3447,13 +3447,13 @@ Vi khuẩn cũng có những phân tử đặc hiệu trên bề mặt để bá
 
 Sau quá trình bám dính, tế bào ký chủ thay đổi kết cấu để thu nạp vi khuẩn vào bên trong tế bào. Đôi khi, những thay đổi của phân tử bám dính này có thể kích hoạt các gen độc lực để đẩy mạnh sự xâm nhập tế bào hoặc thay đổi những yếu tố sinh bệnh khác.
 
-### 6.2. Sự xâm nhập tế bào và mô ký chủ. Sự xâm nhập là thuật ngữ mô tả đường đi vào tế bào biểu mô ký chủ của vi khuẩn, đây là bước chính trong sinh bệnh học của quá trình nhiễm khuẩn đối với một số vi khuẩn. Một số vi khuẩn (*Salmonella* spp.) xâm nhập các mô qua cầu nối giữa các tế bào biểu mô. Một số khác (*Yersinia* spp., *N. gonorrhoeae* và *Chlamydia trachomatis*) xâm nhập những loại tế bào biểu mô đặc hiệu và từ đó đi vào mô. Trong một số loại nhiễm khuẩn, vi khuẩn sản sinh những yếu tố độc lực làm tế bào ký chủ có phản ứng thực bào vi khuẩn.
+### Sự xâm nhập tế bào và mô ký chủ. Sự xâm nhập là thuật ngữ mô tả đường đi vào tế bào biểu mô ký chủ của vi khuẩn, đây là bước chính trong sinh bệnh học của quá trình nhiễm khuẩn đối với một số vi khuẩn. Một số vi khuẩn (*Salmonella* spp.) xâm nhập các mô qua cầu nối giữa các tế bào biểu mô. Một số khác (*Yersinia* spp., *N. gonorrhoeae* và *Chlamydia trachomatis*) xâm nhập những loại tế bào biểu mô đặc hiệu và từ đó đi vào mô. Trong một số loại nhiễm khuẩn, vi khuẩn sản sinh những yếu tố độc lực làm tế bào ký chủ có phản ứng thực bào vi khuẩn.
 
 Khi ở trong tế bào ký chủ, vi khuẩn sẽ tồn tại trong túi không bào hoặc khi màng không bào bị hòa tan, vi khuẩn sẽ phân tán trong bào tương. Một số vi khuẩn (*Shigella spp.*) tăng sinh bên trong tế bào ký chủ, những vi khuẩn khác thì không.
 
 Độc tố và những yếu tố độc lực khác nhìn chung không phụ thuộc vào khả năng xâm nhập của vi khuẩn. Ví dụ như *C. diphtheriae* có khả năng xâm nhập biểu mô vùng họng mũi và gây triệu chứng đau họng dù chủng *C. diphtheriae* đó không sinh độc tố.
 
-## 6.3. Độc tố. Độc tố của vi khuẩn gồm hai loại: nội độc tố (endotoxin) và ngoại độc tố (exotoxin). Ngoại độc tố thường được phân loại dựa theo cơ chế tác động và sự ảnh hưởng lên tế bào ký chủ. Bảng 13.3. sau đây cho thấy những đặc điểm cơ bản của hai loại độc tố.
+## Độc tố. Độc tố của vi khuẩn gồm hai loại: nội độc tố (endotoxin) và ngoại độc tố (exotoxin). Ngoại độc tố thường được phân loại dựa theo cơ chế tác động và sự ảnh hưởng lên tế bào ký chủ. Bảng 13.3. sau đây cho thấy những đặc điểm cơ bản của hai loại độc tố.
 
 **Bảng 13.3.** Bảng phân biệt ngoại độc tố và nội độc tố
 
@@ -3472,7 +3472,7 @@ Khi ở trong tế bào ký chủ, vi khuẩn sẽ tồn tại trong túi không
 
 *Nguồn: Jawetz, Melnick, & Adelberg's Medical Microbiology, $28^{th}$ edition, 2019*
 
-## 6.3.1. Ngoại độc tố. Nhiều loại vi khuẩn Gram âm và Gram dương tạo ra những loại độc tố quan trọng trong y học, một số có vai trò quan trọng trong lịch sử. Ví dụ như bệnh uốn ván do độc tố của *C. tetani* đã giết chết $50.000$ người phe đồng minh trong Chiến tranh Thế giới thứ hai, nhưng sau khi được chủng ngừa thì lại có ít ca tử vong. Vaccin được tạo ra từ ngoại độc tố đóng vai trò quan trọng trong phòng ngừa bệnh, được gọi là toxoid (giải độc tố), được điều chế bằng cách làm mất đi khả năng gây độc. Nhiều loại độc tố được cấu tạo từ hai bán đơn vị A và B (được gọi là độc tố type III), bán đơn vị B giúp độc tố bám dính vào tế bào ký chủ để xâm nhập tế bào, bán đơn vị A có hoạt tính gây độc. Ví dụ như
+## Ngoại độc tố. Nhiều loại vi khuẩn Gram âm và Gram dương tạo ra những loại độc tố quan trọng trong y học, một số có vai trò quan trọng trong lịch sử. Ví dụ như bệnh uốn ván do độc tố của *C. tetani* đã giết chết $50.000$ người phe đồng minh trong Chiến tranh Thế giới thứ hai, nhưng sau khi được chủng ngừa thì lại có ít ca tử vong. Vaccin được tạo ra từ ngoại độc tố đóng vai trò quan trọng trong phòng ngừa bệnh, được gọi là toxoid (giải độc tố), được điều chế bằng cách làm mất đi khả năng gây độc. Nhiều loại độc tố được cấu tạo từ hai bán đơn vị A và B (được gọi là độc tố type III), bán đơn vị B giúp độc tố bám dính vào tế bào ký chủ để xâm nhập tế bào, bán đơn vị A có hoạt tính gây độc. Ví dụ như
 
 *C. tetani* tiết ra độc tố tetanospasmin gây bệnh uốn ván; *C. diphtheriae* tiết ra độc tố diphtheria gây bệnh bạch hầu; *S. aureus* tiết ra độc tố gây hội chứng sốc độc tố (toxic shock syndrome toxin-1: TSST-1),...
 
@@ -3571,7 +3571,7 @@ kháng sinh cao hơn những vi khuẩn sống tự do trong môi trường lỏ
 
 Biofilm quan trọng trong các nhiễm khuẩn ở người vì có thể gây ra tình trạng nhiễm khuẩn dai dẳng, khó điều trị. Ví dụ như *Staphylococcus epidermidis* và *S. aureus* gây nhiễm khuẩn catheter tĩnh mạch trung tâm, nhiễm khuẩn ở mắt do kính tiếp xúc và kính khuẩn đường hô hấp ở người bệnh xơ nang và các khớp nhân tạo; *P. aeruginosa* gây nhiễm khuẩn liên quan đến biofilm.
 
-## 7. MÔ HÌNH ĐÁP ỨNG TỔN THƯƠNG – MÔ HÌNH MỚI CỦA ĐỘC LỰC VÀ SINH BỆNH HỌC VI KHUẨN
+## MÔ HÌNH ĐÁP ỨNG TỔN THƯƠNG – MÔ HÌNH MỚI CỦA ĐỘC LỰC VÀ SINH BỆNH HỌC VI KHUẨN
 
 Như đã đề cập ở trên, phân tích về mối liên hệ giữa ký chủ và tác nhân gây bệnh chủ bệnh. Vào năm 1999, Casadevall và Pirofski đã định nghĩa lại khái niệm độc lực và sinh tác nhân gây bệnh và đáp ứng miễn dịch của ký chủ với tác nhân gây bệnh. Trong mô hình mới này, đáp ứng miễn dịch của ký chủ đóng vai trò nòng cốt dẫn đến những hậu quả của quá trình nhiễm khuẩn. Để chấp nhận mô hình này, cần phải chấp nhận những thuật ngữ mới mà ban đầu có vẻ như trái ngược với bình thường. Ví dụ như, **nhiễm khuẩn** được định nghĩa đơn giản là sự thu nạp vi sinh vật của ký chủ. Nhiễm khuẩn là sự tiếp nối của quá trình vi khuẩn tăng sinh trong môi trường ký chủ.
 
@@ -3641,19 +3641,19 @@ ThS.BS. Lê Thị Ánh Phúc Nhi
 > 2. Hiểu được nguyên lý các phương pháp xét nghiệm chẩn đoán vi khuẩn gây bệnh.
 > 3. Lựa chọn xét nghiệm và biện luận được kết quả xét nghiệm chẩn đoán bệnh nhiễm khuẩn.
 
-## 1. CÁC LOẠI BỆNH PHẨM TRONG BỆNH NHIỄM KHUẨN
+## CÁC LOẠI BỆNH PHẨM TRONG BỆNH NHIỄM KHUẨN
 
 Mỗi hệ cơ quan khi nhiễm khuẩn sẽ có các loại bệnh phẩm khác nhau. Ví dụ: hệ tim mạch có bệnh phẩm là máu, mảnh sùi,...; hệ hô hấp có đàm, dịch phế quản, dịch màng phổi; hệ tiêu hóa – phân, dịch dạ dày,...; hệ tiết niệu: nước tiểu,...; hệ cơ xương khớp – dịch vết thương, mủ,...; hệ thần kinh – dịch não tủy, mô áp-xe.
 
-## 2. CÁC PHƯƠNG PHÁP XÉT NGHIỆM CHẨN ĐOÁN VI KHUẨN GÂY BỆNH
+## CÁC PHƯƠNG PHÁP XÉT NGHIỆM CHẨN ĐOÁN VI KHUẨN GÂY BỆNH
 
 Có nhiều phương pháp để xác định tác nhân nhiễm khuẩn. Hiện nay người ta thường dùng các phương pháp như vi sinh học, miễn dịch học, sinh học phân tử, khối phổ.
 
-### 2.1. Phương pháp vi sinh học
+### Phương pháp vi sinh học
 
 Gồm soi nhuộm, nuôi cấy, định danh và kháng sinh đồ.
 
-#### 2.1.1. Soi, nhuộm
+#### Soi, nhuộm
 
 **Soi tươi:** có thể phát hiện được vi khuẩn còn sống, di động như vi khuẩn tả, giang mai, Leptospira,...
 
@@ -3661,32 +3661,32 @@ Gồm soi nhuộm, nuôi cấy, định danh và kháng sinh đồ.
 
 **Nhuộm kháng acid:** với các vi khuẩn kháng acid như vi khuẩn lao, phong,...
 
-#### 2.1.2. Nuôi cấy, định danh
+#### Nuôi cấy, định danh
 
 Các vi khuẩn khác nhau cần các môi trường dinh dưỡng đặc biệt để nuôi cấy phân lập và định danh. Ví dụ, các khi khuẩn kỵ khí sẽ không mọc nếu nuôi cấy trong khí trường hiếu khí, vi khuẩn lao sẽ không mọc được trên môi trường thông thường, vi khuẩn *H. influenza* cần yếu tố X, V để tăng trưởng,...
 
 - Một số vi khuẩn không nuôi cấy được trên môi trường nhân tạo: vi khuẩn phong, giang mai,... Do đó, để xác định các tác nhân này người ta phải dùng phương pháp khác.
 - Một số vi khuẩn có thể phát triển trên môi trường nuôi cấy tế bào: Mycoplasma,... Nuôi cấy tế bào chỉ được thực hiện ở những cơ sở có đủ phương tiện máy móc, thiết bị và nhân viên có tay nghề cao nên thường chỉ dùng trong nghiên cứu.
 
-## 2.2. Kháng sinh đồ
+## Kháng sinh đồ
 
 Mục đích của kháng sinh đồ là cho biết sự nhạy cảm kháng sinh của vi khuẩn thử nghiệm, tiêu chuẩn nhạy kháng sẽ được CLSI (The Clinical & Laboratory Standards Institute) hay EUCAST (European Committee on Antimicrobial Susceptibility Testing) cập nhật hàng năm. Có nhiều phương pháp xác định kháng sinh đồ nhưng được xếp vào hai nhóm chính: định tính và định lượng. Phương pháp kháng sinh đồ định tính như đặt đĩa giấy khuếch tán chỉ cho biết nhạy, kháng mà không cho biết vi khuẩn nhạy, kháng ở nồng độ kháng sinh bao nhiêu. Phương pháp kháng sinh đồ định lượng MIC (Minimum Inhibitory Concentration) sẽ cho biết thông số này. Điều này có ý nghĩa to lớn với bác sĩ lâm sàng trong trường hợp vi khuẩn kháng thuốc, người bệnh suy thận cần chỉnh liều kháng sinh,...
 
 Ngoài ra, kháng sinh đồ còn giúp phát hiện vi khuẩn tiết men kháng kháng sinh như ESBL, AmpC,... góp phần định danh vi khuẩn vì một số vi khuẩn có gen kháng kháng sinh tự nhiên.
 
-## 2.3. Phương pháp miễn dịch học
+## Phương pháp miễn dịch học
 
 Dựa trên nguyên lý của phản ứng kháng nguyên – kháng thể. Mục đích dùng để xác định kháng nguyên, định tính, định lượng kháng thể, đo lường phức hợp kháng nguyên – kháng thể và các yếu tố khác trong miễn dịch như bổ thể,...
 
 Có nhiều phương pháp khác nhau tùy vào tác nhân nhiễm khuẩn và thực trạng phòng xét nghiệm để lựa chọn. Ví dụ như bệnh giang mai, tầm soát bằng xét nghiệm VDRL (Venereal Disease Research Laboratory), RPR (Rapid Plasma Reagin),... và xác định bằng các xét nghiệm như TPHA (Treponema Pallidum Haemagglutination), FTA-ABS (Fluorescent Treponemal Antibody-Absorption),... Khi nhận định kết quả cần chú ý đến độ nhạy, độ đặc hiệu của từng phương pháp.
 
-## 2.4. Phương pháp sinh học phân tử
+## Phương pháp sinh học phân tử
 
 Năm 1985, Kary Mullis đã phát minh ra kỹ thuật PCR (Polymerase Chain Reaction) và năm 1993 đoạt giải Nobel hóa học. Phương pháp ứng dụng rất nhiều trong Y học như chẩn đoán bệnh truyền nhiễm, bệnh di truyền, bệnh ung thư, giải trình tự bộ gen người,...
 
 Trong chẩn đoán tác nhân nhiễm khuẩn, đây là phương pháp xác định nhanh và chính xác tác nhân vi sinh mà các phương pháp trên không làm được như phát hiện nhanh vi khuẩn khó hoặc không thể nuôi cấy (vi khuẩn lao, lậu, ho gà,...), xác định gen sinh độc của vi khuẩn gây bệnh như gen mã hóa cho độc tố LT của *E. coli*, độc tố SEA, SEB của *S. aureus*, độc tố CT của *V. cholerae*, gen VacA, CagA của *H. pylori*, xác định tính thuốc, gen kháng methicillin (MRSA), gen *mecA*, *M. tuberculosis* kháng vi khuẩn bằng gen 16S rARN nên chi tiết hơn và chính xác hơn.
 
-## 2.5. Phương pháp khối phổ (Mass spectrometry)
+## Phương pháp khối phổ (Mass spectrometry)
 
 Nguyên lý là đo đạc tỉ lệ khối lượng trên điện tích của ion từ đó xác định khối lượng protein và trình tự protein. Có hai kỹ thuật thường dùng là:
 
@@ -3696,7 +3696,7 @@ Nguyên lý là đo đạc tỉ lệ khối lượng trên điện tích của i
 
 Phương pháp này có ưu điểm hơn các phương pháp về tính chính xác, cho kết quả nhanh nhưng đòi hỏi trang thiết bị hiện đại, chi phí lớn, do đó, hiện chỉ một số bệnh viện lớn có điều kiện sử dụng.
 
-# 3. KẾT LUẬN
+# KẾT LUẬN
 
 Các hệ cơ quan khi nhiễm khuẩn sẽ có các loại bệnh phẩm khác nhau tùy vị trí nhiễm khuẩn.
 
@@ -3773,17 +3773,17 @@ ThS.BS. Tăng Mỹ Ngân
 > 3. Ứng dụng các thông số dược động, dược lực khi sử dụng thuốc kháng sinh.
 > 4. Trình bày chỉ định và nguyên tắc sử dụng kháng sinh dự phòng.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Thuốc kháng sinh (antimicrobial drugs) là những chất có tác dụng ức chế sự phát triển hoặc tiêu diệt chọn lọc trên vi sinh vật, bao gồm thuốc kháng vi khuẩn (antibacterial), thuốc kháng virus (antiviral) và thuốc kháng nấm (antifungal).
 
 Thuốc kháng vi sinh có thể có nguồn gốc từ tự nhiên (antibiotics) và từ các hợp chất tổng hợp. Thuốc kháng vi sinh có nguồn gốc tự nhiên là một chất được sản xuất từ một loại vi sinh vật có thể ức chế hoặc giết chết loại vi sinh vật khác. Tuy nhiên, các thuốc này ít được sử dụng vì hấp thu kém và có khả năng gây độc cho tế bào người. Thuốc kháng vi sinh có nguồn gốc tự nhiên thường được sử dụng dưới dạng bán tổng hợp nhằm tăng hiệu lực của nó. Các thuốc như nhóm thuốc sulfa (sulfanilamide, sulfamethoxazole), isoniazid, quinolones) là những hợp chất tổng hợp có tác dụng kháng vi khuẩn. Trong bài này, thuốc kháng sinh đề cập đến là nhóm thuốc kháng vi tkhuẩn.
 
-## 2. PHÂN LOẠI
+## PHÂN LOẠI
 
-### 2.1. Cơ chế tác dụng của thuốc kháng sinh
+### Cơ chế tác dụng của thuốc kháng sinh
 
-#### 2.1.1. Tác động trên vách tế bào. Vách là lớp vỏ cứng để bảo đảm hình dạng vi khuẩn và giúp vi khuẩn chịu được áp suất thẩm thấu cao. Vách vi khuẩn được cấu tạo bởi peptidoglycan, gồm các chuỗi polysaccharide cấu tạo từ các đơn vị disaccharide N-acetylglucosamin (NAG) và N-acetyl muramic (NAM), trên NAM có nhánh tetrapeptid. Các NAG và NAM được tổng hợp dưới dạng là dẫn xuất của uridindiphosphat (UDP) thành 1 đơn vị NAG-NAM. Sau đó, NAG-NAM được vận chuyển ra khỏi tế bào và nối vào chuỗi peptidoglycan bởi liên kết peptid. Nhờ các liên kết chéo này tạo thành mạng lưới vững chắc. Ở vi khuẩn Gram dương, chuỗi peptidoglycan còn gắn kết với các chuỗi acid tehoic, làm cho vách tế bào phân cực và tích điện âm, ảnh hưởng đến sự xâm nhập của các ion như $Mg^{2+}$ và một số thuốc ion hóa vào trong tế bào vi khuẩn.
+#### Tác động trên vách tế bào. Vách là lớp vỏ cứng để bảo đảm hình dạng vi khuẩn và giúp vi khuẩn chịu được áp suất thẩm thấu cao. Vách vi khuẩn được cấu tạo bởi peptidoglycan, gồm các chuỗi polysaccharide cấu tạo từ các đơn vị disaccharide N-acetylglucosamin (NAG) và N-acetyl muramic (NAM), trên NAM có nhánh tetrapeptid. Các NAG và NAM được tổng hợp dưới dạng là dẫn xuất của uridindiphosphat (UDP) thành 1 đơn vị NAG-NAM. Sau đó, NAG-NAM được vận chuyển ra khỏi tế bào và nối vào chuỗi peptidoglycan bởi liên kết peptid. Nhờ các liên kết chéo này tạo thành mạng lưới vững chắc. Ở vi khuẩn Gram dương, chuỗi peptidoglycan còn gắn kết với các chuỗi acid tehoic, làm cho vách tế bào phân cực và tích điện âm, ảnh hưởng đến sự xâm nhập của các ion như $Mg^{2+}$ và một số thuốc ion hóa vào trong tế bào vi khuẩn.
 
 Thuốc tác động trên vách tế bào vi khuẩn có họ $\beta$-lactam (penicillins, cephalosporins, carbapenem, monobactam), vancomycin. Trong đó, kháng sinh $\beta$-lactam ức chế sự thành lập liên kết chéo giữa các chuỗi peptidoglycan và tạo ra autolysin phá hủy vách tế bào vi khuẩn. Vancomycin ức chế tạo liên kết đường giữa các đơn vị NAG-NAM của chuỗi peptidoglycan.
 
@@ -3809,9 +3809,9 @@ khuẩn hoặc kháng sinh diệt khuẩn tùy thuộc vào nồng độ của t
 
 - Kháng sinh kìm khuẩn: tác động trên sự tổng hợp protein do vi khuẩn có thể trở thành dạng không hoạt động, khi hết tác dụng của kháng sinh thì tiếp tục sinh sản và gây bệnh (ngoại trừ aminoglycoside là kháng sinh diệt khuẩn).
 
-## 2.3. Phân loại dựa vào dược động, dược lực kháng sinh
+## Phân loại dựa vào dược động, dược lực kháng sinh
 
-### 2.3.1. Dược lực kháng sinh
+### Dược lực kháng sinh
 
 **Phổ kháng khuẩn** (xem lại bài Thuốc kháng sinh thuộc học phần Vi sinh đại cương).
 
@@ -3855,7 +3855,7 @@ Kháng sinh có PAE kéo dài thì dùng ngày một lần, trong khi các khán
 
 Vi khuẩn sau khi tiếp xúc với kháng sinh nhạy cảm với tác dụng thực bào của bạch cầu hơn, góp phần tăng cường tác dụng hậu kháng sinh.
 
-## 2.3.2. Dược động học
+## Dược động học
 
 Các thông số về dược động cần quan tâm khi sử dụng thuốc kháng sinh bao gồm: nồng độ thuốc tối đa hay nồng độ đỉnh ($\text{C}_{\text{max}}$ hay $\text{C}_{\text{peak}}$), thời gian bán hủy của thuốc ($\text{T}_{1/2}$) và diện tích dưới đường cong biểu diễn nồng độ thuốc theo thời gian (AUC). Các thông số $\text{C}_{\text{max}}$, AUC chỉ phản ánh nồng độ kháng sinh trong máu, không phản ánh được hoạt động diệt khuẩn của thuốc. Thông số $\text{T}_{1/2}$ liên quan đến số lần dùng thuốc, thuốc có thời gian bán hủy dài thì có thể dùng ít lần trong ngày so với thuốc có thời gian bán hủy ngắn như ciprofloxacin có $\text{T}_{1/2}$ là 3,5 giờ thì dùng hai lần trong một ngày, trong khi levofloxacin có $\text{T}_{1/2}$ dài hơn 6,9 giờ thì dùng một lần/ngày.
 
@@ -3899,10 +3899,10 @@ Hiện nay, để sử dụng kháng sinh đạt được hiệu quả cao, hạ
 
 **Hình 15.1. Giản đồ Hartford**
 
-## 3. KHÁNG SINH DỰ PHÒNG
+## KHÁNG SINH DỰ PHÒNG
 Trong một số trường hợp, kháng sinh được chỉ định với mục đích dự phòng nhiễm khuẩn hơn là mục đích điều trị. Tuy nhiên, điều này làm tăng nguy cơ nhiễm khuẩn thứ phát hoặc tạo ra dòng vi khuẩn kháng thuốc. Do đó, chỉ định kháng sinh phòng ngừa và thời gian điều trị phòng ngừa phải thật cẩn thận. Kháng sinh dự phòng có thể là dự phòng nguyên phát (ngăn ngừa nhiễm khuẩn), thứ phát (ngăn tái nhiễm) hoặc ngừa nhiễm khuẩn do diệt vi khuẩn thường trú.
 
-### 3.1. Chỉ định kháng sinh phòng ngừa trong các trường hợp
+### Chỉ định kháng sinh phòng ngừa trong các trường hợp
 - Bệnh nhân có tiền sử bệnh tim hậu thấp
 - Bệnh nhân có dụng cụ nhân tạo như van tim nhân tạo cần làm thủ thuật nha khoa
 
@@ -3914,7 +3914,7 @@ Trong một số trường hợp, kháng sinh được chỉ định với mục
 
 - Bệnh nhân phẫu thuật.
 
-## 3.2. Nguyê n tắc sử dụng kháng sinh dự phòng
+## Nguyê n tắc sử dụng kháng sinh dự phòng
 
 - Sử dụng kháng sinh diệt khuẩn
 
@@ -3997,7 +3997,7 @@ PGS.TS.BS. Cao Minh Nga
 > 4. Nêu được những hậu quả khi virus xâm nhập vào tế bào và ký chủ.
 > 5. Trình bày khái quát về thuốc kháng virus.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Virus là những vi sinh vật phi bào cực nhỏ, đơn vị đo kích thước tính bằng nm. Virus chưa có đủ cấu trúc và chức năng của một tế bào sống hoàn chỉnh, chúng phải sống ký sinh bắt buộc nội tế bào, chỉ nhân lên (hay còn gọi là sao chép, tăng trưởng) bên trong tế bào ký chủ do không thể tự tạo nguyên liệu và không thể tự tổng hợp protein. Các tế bào ký chủ của virus có thể có nguồn gốc từ động vật, thực vật, thậm chí là cả tế bào vi khuẩn. Chính vì đặc điểm sống ký sinh nội tế bào bắt buộc nên rất khó điều trị bệnh do virus vì khi thuốc phá vỡ cấu trúc virus như kháng sinh tiêu diệt vi khuẩn thì sẽ làm tổn thương luôn cấu trúc tế bào ký chủ. Có thể thấy rõ sự khác biệt cơ bản của virus với các tế bào sống khác qua bảng so sánh dưới đây (Bảng 16.1).
 
@@ -4018,9 +4018,9 @@ Các bệnh do virus gây ra ở người đã được mô tả từ hàng tră
 
 Hiện nay đã có vaccin phòng chống nhiều bệnh nhiễm virus nguy hiểm, bệnh đậu mùa đã được xóa bỏ vĩnh viễn trên thế giới vào năm 1977, một số bệnh truyền nhiễm khác như bệnh bại liệt cũng đang được thanh toán, đó chính là những thành tựu vĩ đại của y học. Giải Nobel Y học 2008 là một sự ghi nhận những thành quả nghiên cứu của các nhà virus học về HIV và HPV. Năm 2020, nghiên cứu về virus viêm gan C (HCV) đã có thêm một giải Nobel Y học nữa cho ngành virus học. Tuy vậy, đặc điểm của virus và cách thức chúng tấn công ký chủ vẫn gây khó khăn cho việc phòng ngừa và điều trị các bệnh nhiễm virus: bệnh cúm, nhiễm HIV/AIDS và mới đây là bệnh do virus Ebola, virus Zika, SARS-CoV-2 vẫn đang hoành hành ở nhiều quốc gia trên thế giới, vẫn liên tục tạo ra những thách thức mới cho y học.
 
-## 2. NHỮNG ĐẶC ĐIỂM CƠ BẢN CỦA VIRUS
+## NHỮNG ĐẶC ĐIỂM CƠ BẢN CỦA VIRUS
 
-### 2.1. Các thuật ngữ và định nghĩa
+### Các thuật ngữ và định nghĩa
 
 Khi nghiên cứu về virus, chúng ta cần biết một số thuật ngữ và định nghĩa trong virus học:
 
@@ -4171,7 +4171,7 @@ Các acid nucleic của virus chỉ chiếm từ 1 tới 2% trọng lượng c�
 
 Virus có hai trạng thái nội và ngoại bào. Ở bên ngoài tế bào, virus bị bất hoạt. Khi virus xâm nhập vào tế bào, trạng thái nội bào được kích hoạt, capsid được loại bỏ, lúc này virus chỉ tồn tại ở dạng acid nucleic nhưng vẫn được coi là virus.
 
-### 2.3.3. Các thành phần cấu trúc riêng của virus
+### Các thành phần cấu trúc riêng của virus
 
 **(1). Màng bọc virus**
 
@@ -4374,7 +4374,7 @@ Mục tiêu điều trị với thuốc kháng virus là ức chế các giai đ
 
 Trong những năm gần đây, sự xuất hiện các thuốc kháng virus thế hệ mới điều trị bệnh viêm gan C là một bước đột phá trong việc kiểm soát bệnh nhiễm virus: chỉ cần sử dụng thuốc trong thời gian ngắn (khoảng 3 tháng), virus viêm gan C đã có thể bị thải loại hoàn toàn khỏi cơ thể người bệnh.
 
-# 7. KẾT LUẬN
+# KẾT LUẬN
 
 Virus là những vi sinh vật phi bào. Virus học là một ngành khoa học mới nhưng tốc độ phát triển rất nhanh chóng. Các virus gây bệnh ở người với những mức độ bệnh lý khác nhau. Hiện đã có các thuốc kháng virus điều trị hiệu quả một số bệnh nhiễm virus. Tuy nhiên, các virus gây bệnh vẫn luôn đặt ra những thách thức cho Y học. SARS-CoV-2 gây đại dịch COVID-19 trên quy mô toàn cầu khi nhân loại vừa mới bước sang thập kỷ thứ hai của thế kỷ XXI là một ví dụ điển hình.
 
@@ -4397,7 +4397,7 @@ PGS.TS.BS. Cao Minh Nga
 > 3. Định nghĩa và nêu ví dụ về các kiểu biến thể của virus.
 > 4. Mô tả được sự tương tác giữa các virus.
 
-## 1. KHÁI QUÁT VỀ DI TRUYỀN VIRUS
+## KHÁI QUÁT VỀ DI TRUYỀN VIRUS
 
 Phân tích di truyền là phương pháp chính để hiểu rõ cấu trúc và chức năng của bộ gen virus, các sản phẩm gen cũng như vai trò của chúng khi nhiễm virus và cơ chế gây bệnh của virus. Các đặc tính đa dạng của virus có ý nghĩa rất lớn đối với y học. Các virus chứa kháng nguyên ổn định trên bề mặt (virus polio, virus sởi) có thể được kiểm soát tốt bằng chủng ngừa. Các virus khác chứa nhiều loại kháng nguyên (virus rhino) hoặc có kháng nguyên thay đổi liên tục (virus cúm A) rất khó kiểm soát bằng biện pháp chủng ngừa. Nghiên cứu di truyền virus giúp phát triển các vaccin hiệu quả hơn. Một số tình trạng nhiễm virus thường tái diễn (như virus á cúm) hoặc tồn tại dai dẳng với sự hiện diện của kháng thể (virus retro) và có thể kiểm soát tốt hơn bằng thuốc kháng virus. Phân tích di truyền giúp xác định các quá trình đặc trưng của virus, có thể tìm ra những đích thích hợp để phát triển các liệu pháp chống virus.
 
@@ -4458,7 +4458,7 @@ Như mọi tế bào sống, virus cũng có hai tính chất cơ bản là di t
 
 - Kích thước genome nhỏ và không có gen lặp lại. Để nhân lên, virus phải còn đầy đủ các gen. Những thay đổi dù nhỏ trong bộ gen cũng có thể làm virus tổn thương hoặc chết.
 
-## 2. LẬP BẢN ĐỒ GEN VIRUS
+## LẬP BẢN ĐỒ GEN VIRUS
 
 Những tiến bộ gần đây về di truyền học động vật với các kỹ thuật sinh học phân tử chính xác và nhanh chóng đã tạo điều kiện thuận lợi cho việc xác định các sản phẩm gen và lập bản đồ gen của virus. Lập bản đồ dựa trên các đặc tính sinh hóa và vật lý có thể được tiến hành nhanh hơn nhiều so với việc lập bản đồ di truyền bằng các kỹ thuật cổ điển.
 
@@ -4470,11 +4470,11 @@ Các bản đồ dựa trên đặc tính vật lý có thể tương quan với
 
 Đối với những virus có thể dòng hóa dễ dàng thì việc phân tích trình tự nucleotide và so sánh với các virus đã biết có thể được thực hiện thay cho những phương pháp nêu trên để lập bản đồ gen virus.
 
-## 3. CÁC KIỂU BIẾN THỂ CỦA VIRUS
+## CÁC KIỂU BIẾN THỂ CỦA VIRUS
 
 Những nghiên cứu di truyền cổ điển có giá trị ở virus động vật đòi hỏi phương pháp thử nghiệm có tính nhạy cảm và định lượng chính xác, như thử nghiệm plaque để nghiên cứu về tính gây nhiễm của virus và các chủng đột biến. Một số dấu ấn (marker) di truyền thường được sử dụng bao gồm hình thái plaque, thoát khỏi kháng thể hay đề kháng với kháng huyết thanh trung hòa, mất đi một protein virus, tính kháng thuốc, các loại ký chủ và không có khả năng mọc ở nhiệt độ thấp hay cao. Các biến thể virus với các dấu ấn di truyền nêu trên thu được sau những đột biến tự nhiên, sau xử lý bằng chất gây đột biến hoặc sau khi tạo đột biến bằng các kỹ thuật phân tử. Việc dòng hóa (cloning) trình tự DNA tái tổ hợp của virus ngày nay thường được sử dụng cho việc phân tích di truyền phân tử. Các virus DNA sợi đôi dễ dòng hóa nhất, mặc dù các virus lớn hơn cần phải dòng hóa từng bước các đoạn của bộ gen. Bộ gen của virus RNA được dòng hóa như các bản sao DNA bổ sung (cDNA). Với kỹ thuật này cho phép phân tích bộ gen của các virus không nuôi cấy được (virus papilloma) và các virus RNA (vì các phương pháp sinh hóa và di truyền chưa có đối với bộ gen RNA) và còn bảo đảm độ thuần khiết của trình tự DNA đang được nghiên cứu – tránh được những thay đổi có thể xảy ra ở thế hệ virus mẹ trong chu kỳ nhân lên trong tế bào. Ngày nay, về mặt kỹ thuật người ta có thể tạo ra các loại đột biến khác nhau ở những vị trí chính xác trên đoạn DNA của virus đã dòng hóa. Đột biến mất đoạn, đột biến ghép và đột biến điểm giúp phân tích chức năng của các trình tự mã hóa.
 
-## 4. SỰ TƯƠNG TÁC DI TRUYỀN GIỮA CÁC VIRUS
+## SỰ TƯƠNG TÁC DI TRUYỀN GIỮA CÁC VIRUS
 
 Khi hai hay nhiều virus nhiễm vào cùng một tế bào ký chủ, chúng có thể tương tác với nhau bằng nhiều cách: tương tác di truyền hoặc không di truyền. Trong những tương tác di truyền, các phân tử acid nucleic phối hợp hoặc trao đổi với nhau, nhưng ở tương tác không di truyền lại liên quan đến các sản phẩm của gen.
 
@@ -4536,7 +4536,7 @@ Ngoài ra, mối tương tác giữa virus nhiễm lần đầu và virus nhiễ
 
 - Tương tự ghi nhận được ở các hạt virus khiếm khuyết, tiềm ẩn, không có khả năng nhân lên trong tế bào nhưng có thể đóng vai trò “trợ giúp” làm tăng khả năng nhiễm virus khác.
 
-# 5. BỘ GEN VIRUS NHƯ NHỮNG VECTO
+# BỘ GEN VIRUS NHƯ NHỮNG VECTO
 
 5.1. DNA tái tổ hợp. Việc chèn các đoạn DNA vào plasmid của vi khuẩn đã đưa đến một công nghệ mới đầy hứa hẹn trong sản xuất sinh phẩm, hormone, vaccin, interferon và các sản phẩm gen khác. Bộ gen virus được công nghệ hóa để sử dụng như những vecto cho việc nhân lên và biểu hiện của các gen virus lẫn các gen tế bào. Hầu như virus nào cũng có thể chuyển đổi thành một vecto nếu như chúng có đầy đủ chức năng tăng trưởng, kiểm soát được quá trình phiên mã và các tín hiệu về sắp xếp cấu tạo. Công nghệ DNA tái tổ hợp có khả năng tạo ra một số lượng lớn kháng nguyên tinh chế sử dụng cho việc sản xuất vaccin.
 
@@ -4563,7 +4563,7 @@ PGS.TS.BS. Cao Minh Nga
 > 2. Nêu đặc điểm cấu trúc, kháng nguyên, bộ gen và tính chất vi sinh học của các virus DNA gây bệnh ở người.
 > 3. Trình bày các yếu tố độc lực của virus DNA và vai trò của các yếu tố này trong cơ chế bệnh sinh.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Có bảy họ virus DNA gây bệnh ở người (Bảng 18.1).
 
@@ -4610,7 +4610,7 @@ Những đặc điểm giúp thanh toán triệt để bệnh đậu mùa: khôn
 
 Hiện nay trên thế giới chỉ còn hai trung tâm hợp tác với Tổ chức Y tế Thế giới (ở Atlanta và Moscow) vẫn tiếp tục công việc nghiên cứu và chẩn đoán virus đậu mùa.
 
-## 2.2. Họ herpesviridae
+## Họ herpesviridae
 
 Họ herpesviridae gồm những virus có màng bọc, kích thước 100 – 200 nm và có các gai glycoprotein. Capsid hình khối đa diện, bộ gen sợi đôi DNA, dạng thẳng.
 
@@ -4620,7 +4620,7 @@ Virus herpes có khả năng gây nhiễm tiềm ẩn. Khi người bệnh tiế
 
 Họ herpesviridae có nhiều virus gây bệnh khác nhau: HSV, VZV, CMV, EBV.
 
-### 2.2.1. Herpes Simplex virus type 1 và 2 (HSV-1 và HSV-2) thường nhiễm tiềm ẩn, không có triệu chứng rõ ràng, nhiễm cả vào tế bào thần kinh. Biểu hiện lâm sàng thường gặp là mụn rộp với triệu chứng nổi bọng nước trên da và niêm mạc, đôi khi gây bệnh rất nặng như viêm kết – giác mạc, viêm não, đặc biệt nặng ở trẻ sơ sinh. HSV có thể tạo tế bào đa nhân tròn hoặc những thể vùi (thể vùi Cowdry type A) trong các tế bào bị nhiễm.
+### Herpes Simplex virus type 1 và 2 (HSV-1 và HSV-2) thường nhiễm tiềm ẩn, không có triệu chứng rõ ràng, nhiễm cả vào tế bào thần kinh. Biểu hiện lâm sàng thường gặp là mụn rộp với triệu chứng nổi bọng nước trên da và niêm mạc, đôi khi gây bệnh rất nặng như viêm kết – giác mạc, viêm não, đặc biệt nặng ở trẻ sơ sinh. HSV có thể tạo tế bào đa nhân tròn hoặc những thể vùi (thể vùi Cowdry type A) trong các tế bào bị nhiễm.
 
 Có thể điều trị bệnh nhiễm HSV bằng một số thuốc kháng virus tác động lên polymerase DNA của virus (foscarnet, trifluridine, vidarabine) hoặc làm gián đoạn việc kéo dài chuỗi DNA (acyclovir, penciclovir, famciclovir, valaciclovir) nhưng không loại trừ được hoàn toàn tình trạng nhiễm virus tiềm ẩn.
 
@@ -4658,7 +4658,7 @@ Chẩn đoán dựa trên việc quan sát các tế bào lympho không điển 
 
 2.2.6. *Human herpesviruses type 8 (HHV8 hay virus herpes liên quan Kaposi's sarcoma)* thường gây nhiễm tế bào lympho B nhưng virus được truyền qua đường tình dục. Genome của HHV8 chứa hơn 10 gen đồng nhất với các gen tế bào. HHV8 được xem là nguyên nhân của Kaposi's sarcoma, của u lympho B ở người bệnh AIDS hoặc ở bệnh đa u tủy.
 
-## 2.3. Họ adenoviridae
+## Họ adenoviridae
 
 Họ adenoviridae bao gồm những virus phân lập được từ các tuyến (tiếng La tinh: *aden* = tuyến), nhân lên trong tế bào biểu mô nên có tên adenovirus.
 
@@ -4676,21 +4676,21 @@ Phần lớn các trường hợp bệnh do adenovirus không chẩn đoán đư
 
 Xét nghiệm chẩn đoán bằng các phương pháp nuôi cấy virus, miễn dịch học hay sinh học phân tử. Phòng ngừa đặc hiệu bệnh nhiễm adenovirus bằng vaccin khi có nguy cơ.
 
-## 2.4. Họ polyomaviridae
+## Họ polyomaviridae
 
 Polyomas theo tiếng Hi Lạp có nghĩa là nhiều u (poly = many, oma = tumor), do một số virus trong họ polyomaviridae có khả năng sinh u ở ký chủ bị nhiễm. Các virus có cấu trúc hình khối, đối xứng với 72 capsomer, kích thước nhỏ, 45 nm, không có màng bọc. Capsid có ba loại protein (VP1, VP2, VP3). Genome là sợi đôi DNA dạng vòng khép kín, kích thước 5 kb. Virus nhân lên chậm trong nhân tế bào ký chủ.
 
 Có hai virus gây bệnh ở người là virus JC và virus BK. Các virus này thường ở trạng thái nhiễm tiềm tàng, chỉ gây bệnh khi bị suy giảm miễn dịch. Virus BK gây nhiễm trùng tiết niệu. Virus JC đi qua và nhân lên ở tế bào thần kinh đệm ít nhánh (oligodendrocytes), gây bệnh khu trú ở hệ thần kinh là bệnh não bạch cầu đa ổ tiến triển (PML: Progressive multifocal leuco-encephalopathy).
 
-## 2.5. Họ parvoviridae
+## Họ parvoviridae
 
 Parvoviruses (từ tiếng La tinh parvus nghĩa là nhỏ) là những virus có kích thước rất nhỏ, khoảng 18 – 26 nm, không có màng bọc, cấu trúc hình khối đa diện, đối xứng với 32 capsomer, Capsid có hai loại protein là VP1 và VP2. Có protein không cấu trúc NS1 là protein gây độc. Genome là một sợi đơn DNA, kích thước 5,6 kb.
 
 Họ parvoviridae có virus B19 gây bệnh ở người. Virus B19 chưa được nghiên cứu nhiều nhưng đã được biết như một tác nhân gây bệnh nhẹ ở đường hô hấp hay gây bệnh ban đỏ, đau khớp, thiếu máu mạn ở người suy giảm miễn dịch và phụ nữ có thai.
 
-## 2.6. Họ papillomaviridae có Human papillomavirus (HPV) gây nhiễm cho người.
+## Họ papillomaviridae có Human papillomavirus (HPV) gây nhiễm cho người.
 
-### 2.6.1. Đặc điểm chung
+### Đặc điểm chung
 
 Papillomas theo tiếng La tinh và Hy Lạp có nghĩa là u nhú (papilla = nipple, oma = tumor). HPV là virus gây u nhú, đây là u tế bào biểu mô lành tính (mụn cóc). Một số HPV, ví dụ: HPV – 16 có thể gây ung thư biểu mô (carcinoma), đặc biệt gây ung thư cổ tử cung. HPV là một trong hai virus được xác định là nguyên nhân tạo khối u ở người.
 
@@ -4698,7 +4698,7 @@ HPV là những virus nhỏ, không có màng bọc, DNA sợi đôi dạng vòn
 
 Dựa trên sự phân tích các đoạn DNA, người ta đã phân loại được gần 200 type HPV. Các type được đánh số 1, 2, 3,... theo trình tự thời gian phát hiện, không liên quan đến sự phát triển chủng loại (phylogeny).
 
-### 2.6.2. Sinh bệnh học
+### Sinh bệnh học
 
 HPV có tính hướng tế bào biểu mô vẩy nên thường sinh ra mụn cóc và u nhú. HPV bền với nhiệt và nơi khô ráo. Chúng tồn tại cả ở tế bào biểu mô chết bị bong ra và có thể tiếp tục gây nhiễm, vì vậy, HPV có thể nhiễm từ người này sang người khác do dùng chung quần áo, dụng cụ cắt móng tay,...
 
@@ -4706,15 +4706,15 @@ Chu kỳ tăng trưởng của HPV chưa được hiểu rõ do virus không tă
 
 HPV nhiễm vào các tế bào biểu mô vẩy và tạo ra không bào đặc biệt trong bào tương tế bào. Các tế bào này được gọi là tế bào rỗng (keilocytes), có nhân to, đa nhân và là dấu hiệu tiêu chuẩn của tế bào nhiễm HPV. Phần lớn các mụn cóc do nhiễm HPV type 6 và 11, đều lành tính và không diễn thành ác tính. Tuy nhiên, tình trạng nhiễm một số type HPV khác có nguy cơ dẫn đến ung thư tế bào biểu mô cổ tử cung và dương vật. Type 16 và 18 thường là nguy cơ gây ung thư cao hơn các type khác. Ung thư cổ tử cung có thể xuất hiện sau sơ nhiễm HPV từ 1 – 20 năm. Những tổn thương tiền ác tính âm thầm của cổ tử cung và dương vật có thể được phát hiện bằng cách quan sát cổ tử cung sau khi bôi acid acetic.
 
-### 2.6.3. Miễn dịch học. 
+### Miễn dịch học. 
 
 Cả hai loại miễn dịch dịch thể và miễn dịch qua trung gian tế bào đều được tạo ra do nhiễm virus và góp phần giới hạn diễn tiến tự nhiên của mụn cóc. Ở người bệnh suy giảm miễn dịch, ví dụ: người bệnh AIDS, mụn cóc lan rộng hơn và tỉ lệ ung thư cổ tử cung rất cao ở nhóm phụ nữ nhiễm HIV.
 
-### 2.6.4. Chẩn đoán
+### Chẩn đoán
 
 Có thể chẩn đoán nhiễm HPV dựa trên các biểu hiện lâm sàng. Tuy nhiên, các xét nghiệm chẩn đoán nhiễm HPV vẫn rất cần thiết, giúp khẳng định tình trạng nhiễm HPV và nhận biết type gây nhiễm. Khác với việc chẩn đoán nhiều loại virus gây bệnh khác, kỹ thuật nuôi cấy virus từ các mô bệnh và phát hiện kháng thể trong huyết thanh chưa được sử dụng đối với chẩn đoán nhiễm HPV. Các xét nghiệm thường được sử dụng là Papanicolaou (Pap) test (phết mỏng cổ tử cung), xét nghiệm sinh học phân tử phát hiện HPV-DNA và xác định genotype của HPV.
 
-### 2.6.5. Phòng ngừa
+### Phòng ngừa
 
 Vaccin được sản xuất từ protein capsid L1 của HPV type 16, 18 (và có thể thêm type 6, 11) làm giảm có ý nghĩa tần suất nhiễm các loại virus này và tân sinh trong biểu mô cổ tử cung do nhiễm HPV. Nên chích ngừa cho trẻ em gái trước độ tuổi quan hệ tình dục vì vaccin chỉ hiệu quả cao khi trẻ chưa nhiễm type HPV nào có trong vaccin.
 
@@ -4788,11 +4788,11 @@ Hiện nay đã có thuốc kháng virus điều trị bệnh viêm gan B như e
 
 Hướng tính được xác định bởi các thụ thể có sẵn trên bề mặt tế bào ký chủ và là bước tiếp theo sau sự bám dính, các biểu hiện này do gen virus điều khiển. Ví dụ: genome virus JC có tính đặc hiệu với tế bào, giúp virus bám dính vào tế bào thần kinh đệm ít nhánh, phá hủy bao myelin và gây bệnh não bạch cầu đa ổ tiến triển ở người suy giảm miễn dịch.
 
-### 3.3. Gây bệnh bằng đáp ứng miễn dịch
+### Gây bệnh bằng đáp ứng miễn dịch
 
 Virus viêm gan B gây bệnh theo cơ chế này. Khi HBV xâm nhập vào cơ thể, virus sẽ theo dòng máu đến gan. Trong tế bào gan nhiễm HBV, các kháng nguyên của HBV (HBsAg, HBcAg, HBeAg) và HLA-I đều được lympho T gây độc tế bào (CTL) nhận diện. CTL trực tiếp chống lại các điểm quyết định kháng nguyên (epitope) của HBV, có thể diệt luôn tế bào gan và gây viêm gan. Kháng thể kháng HBV xuất hiện sẽ kết thúc quá trình nhiễm virus và phản ứng viêm gan. Nếu kháng thể không đủ mạnh, HBV vẫn tiếp tục nhân lên tới mốc thời gian quá 6 tháng, sẽ chuyển sang giai đoạn mạn tính. Lúc này, DNA của HBV (HBV-DNA) tích hợp vào DNA của tế bào gan, có thể tiếp tục diễn tiến đến tình trạng xơ gan, ung thư biểu mô tế bào gan.
 
-### 3.4. Nhiễm virus kéo dài theo những cách dưới đây:
+### Nhiễm virus kéo dài theo những cách dưới đây:
 
 *Nhiễm mạn:* là khi virus phóng thích kéo dài nhưng chưa gây tổn thương cơ quan nhiễm virus. Ví dụ: nhiễm CMV bẩm sinh, nhiễm HBV, HPV mạn.
 
@@ -4800,19 +4800,19 @@ Virus viêm gan B gây bệnh theo cơ chế này. Khi HBV xâm nhập vào cơ 
 
 *Nhiễm chậm:* là khi thời kỳ ủ bệnh rất dài và virus vẫn tiếp tục nhân lên. Ngoài ra, còn có tình trạng nhiễm không rõ ràng hoặc chưa có biểu hiện lâm sàng.
 
-### 3.5. Virus có yếu tố nguy cơ cao gây ung thư
+### Virus có yếu tố nguy cơ cao gây ung thư
 
 Vai trò của HPV và HBV là nguy cơ gây ung thư đã được chứng minh.
 
-### 3.5.1. HPV có hơn 40 type trong tổng số gần 200 type gây nhiễm ở niêm mạc của người. Các type HPV được chia thành hai nhóm dựa trên nguy cơ gây ung thư:
+### HPV có hơn 40 type trong tổng số gần 200 type gây nhiễm ở niêm mạc của người. Các type HPV được chia thành hai nhóm dựa trên nguy cơ gây ung thư:
 
 - Nhóm “nguy cơ thấp” (low-risk): các type 1, 6, 42, 43,... chỉ gây mụn cóc và khối u lành tính do genome của HPV tồn tại độc lập với DNA tế bào ký chủ. Một số type thường gây nhiễm cho một số loại mô nhất định. Ví dụ, mụn cóc ở da chủ yếu do HPV-1 đến HPV-4, trong khi mụn cóc sinh dục thường do HPV-6 và HPV-11 gây ra.
 
 - Nhóm “nguy cơ cao” (high-risk): gồm những type có khả năng gắn xen DNA của chúng vào genome của người, làm rối loạn sự phân chia tế bào dẫn đến hình thành các khối u ác tính. Mối liên quan giữa HPV và ung thư cổ tử cung được đề cập lần đầu tiên vào những năm 70. Những yếu tố nguy cơ chính là các type HPV (16, 18, 31, 45,...), lớn tuổi và mức độ tổn thương cổ tử cung.
 
-### 3.5.2. HBV: cũng là một tác nhân virus có nguy cơ tiềm ẩn gây ung thư do DNA của HBV tích hợp vào DNA tế bào gan, làm rối loạn phân chia tế bào, gây ung thư biểu mô tế bào gan.
+### HBV: cũng là một tác nhân virus có nguy cơ tiềm ẩn gây ung thư do DNA của HBV tích hợp vào DNA tế bào gan, làm rối loạn phân chia tế bào, gây ung thư biểu mô tế bào gan.
 
-## 4. KẾT LUẬN
+## KẾT LUẬN
 
 Các virus DNA, thường gặp nhất là HBV và HPV, gây nhiều loại bệnh nhiễm virus khác nhau. Xét nghiệm chẩn đoán chủ yếu dựa trên kỹ thuật miễn dịch học và sinh học phân tử. Hiện nay, đã có vaccin phòng ngừa hiệu quả các bệnh nhiễm virus DNA nguy hiểm là bệnh đậu mùa, bệnh thủy đậu, bệnh viêm gan B và ung bướu do HPV. Tuy vậy, các virus DNA vẫn còn là những thách thức cho y học và cho cộng đồng, trong số đó, HBV và điều trị bệnh viêm gan B là một ví dụ điển hình.
 
@@ -4886,7 +4886,7 @@ D. Song cầu Gram âm
 > 2. Nêu đặc điểm cấu trúc, kháng nguyên, bộ gen và tính chất vi sinh học của các virus RNA gây bệnh ở người.
 > 3. Trình bày các yếu tố độc lực của một số virus RNA và vai trò của các yếu tố này trong cơ chế bệnh sinh.
 
-# 1. MỞ ĐẦU
+# MỞ ĐẦU
 
 Có 15 họ virus RNA gây bệnh ở người (Bảng 19.1), mỗi họ virus có thể là nguyên nhân gây ra một hoặc vài bệnh truyền nhiễm khác nhau với các thể bệnh khác nhau. Chúng có thể gây nhiễm không có biểu hiện lâm sàng đến tình trạng nặng, nguy hiểm như cúm đại dịch, HIV/AIDS, bệnh nhiễm virus ebola,... hoặc sẽ tử vong chắc chắn nếu không được can thiệp tích cực sau nhiễm virus dại gây bệnh dại.
 
@@ -4920,7 +4920,7 @@ Một số virus RNA đã nuôi cấy được, có kháng nguyên ổn định,
 
 Hiện nay đã có các xét nghiệm chẩn đoán hiện đại – xét nghiệm sinh học phân tử và phác đồ điều trị rất hiệu quả cho một số bệnh nhiễm virus RNA, ví dụ, dùng kỹ thuật sinh học phân tử để khẳng định tình trạng nhiễm HCV và có thể loại trừ hoàn toàn virus viêm gan C (HCV) khỏi cơ thể người nhiễm khi điều trị bệnh viêm gan C bằng các thuốc kháng virus tác động trực tiếp (DAA: direct acting antivirals).
 
-## 2. PHÂN LOẠI VIRUS RNA GÂY BỆNH Ở NGƯỜI
+## PHÂN LOẠI VIRUS RNA GÂY BỆNH Ở NGƯỜI
 
 Virus RNA cũng có cả hai loại là virus trần và virus có màng bọc, tuy nhiên, chúng còn được nghiên cứu dựa trên bản chất bộ gen RNA: bộ gen của chúng có thể là sợi đơn hoặc sợi đôi, cực dương hay cực âm hay lưỡng cực. Do vậy, nếu dùng theo tiêu chuẩn này, có bốn nhóm virus RNA:
 
@@ -4948,9 +4948,9 @@ Mỗi hệ cơ quan ở người có một hoặc vài virus RNA gây bệnh, c�
 
 Ngoài ra, một số ít virus còn gây bệnh nguy hiểm khi nhiễm vào hệ miễn dịch (HIV) hay **nhiễm toàn thân** (virus ebola).
 
-## 3. ĐẶC ĐIỂM CẤU TRÚC, KHÁNG NGUYÊN, BỘ GEN, TÍNH CHẤT VI SINH HỌC VÀ KHẢ NĂNG GÂY BỆNH CỦA CÁC VIRUS DNA
+## ĐẶC ĐIỂM CẤU TRÚC, KHÁNG NGUYÊN, BỘ GEN, TÍNH CHẤT VI SINH HỌC VÀ KHẢ NĂNG GÂY BỆNH CỦA CÁC VIRUS DNA
 
-### 3.1. Các virus RNA sợi đơn cực dương: có 8 họ virus thuộc nhóm này (Bảng 19. 1 và 19. 2).
+### Các virus RNA sợi đơn cực dương: có 8 họ virus thuộc nhóm này (Bảng 19. 1 và 19. 2).
 
 **Bảng 19.2.** Một số đặc điểm của các họ virus RNA sợi đơn cực dương gây bệnh ở người
 
@@ -4965,7 +4965,7 @@ Ngoài ra, một số ít virus còn gây bệnh nguy hiểm khi nhiễm vào h�
 | 7 | Retroviridae | HIV | HIV/AIDS | - | ? |
 | 8 | Coronaviridae | Virus corona,<br>SARS-CoV,<br>SARS-CoV-2 | Cảm lạnh,<br>SARS,<br>COVID-19 | | |
 
-### 3.1.1. Họ picornaviridae
+### Họ picornaviridae
 
 Là những virus có kích thước nhỏ, $17 - 30\text{ nm}$, chứa RNA nên có tên picorna (pico có nghĩa là nhỏ). Virus picorna là những virus trần, nucleocapsid hình khối đa diện đối xứng. Bộ gen RNA sợi đơn cực dương, liên kết đồng hóa trị với một protein nhỏ – protein gắn với bộ gen (VPg) trong virus bại liệt (poliovirus). Virus nhân lên trong bào tương tế bào.
 
@@ -5021,7 +5021,7 @@ Cấu trúc của Zika giống như các virus thuộc họ flaviviridae khác, 
 
 Hiện chưa có vaccin phòng bệnh cũng như thuốc điều trị đặc hiệu bệnh do virus Zika, cũng bởi vì các triệu chứng của bệnh tương đối nhẹ và bệnh có thể tự khỏi, nên chỉ sử dụng thuốc điều trị hỗ trợ, cung cấp nước thường xuyên và nghỉ ngơi. Có thể sử dụng thuốc điều trị triệu chứng như thuốc hạ sốt.
 
-## 3.1.5.4. Virus viêm gan C (HCV – Hepatitis C Virus)
+## Virus viêm gan C (HCV – Hepatitis C Virus)
 
 HCV thuộc họ flaviviridae, giống hepacivirus, là virus đầu tiên được phát hiện bằng kỹ thuật sinh học phân tử vào năm 1989. Genome là một sợi đơn RNA cực dương nằm bên trong nucleocapsid hình đa diện. Ngoài cùng là màng bọc lipid. Qua phân tích trình tự chuỗi RNA, HCV được chia thành 6 genotyp (ký hiệu từ số 1 đến số 6) và hơn 90 thứ type khác nhau. Ở Việt Nam, theo kết quả của nhiều nghiên cứu khác nhau, các genotype lưu hành chủ yếu là 1, 2 và 6; trong số đó, genotype 6 lưu hành với tỉ lệ cao nhất (hơn 50%).
 
@@ -5037,7 +5037,7 @@ Kháng thể anti-HCV xuất hiện vào giai đoạn viêm cấp, nhưng sự c
 
 Hiện nay vẫn chưa có vaccin phòng ngừa bệnh viêm gan C nhưng đã có những thuốc kháng virus thế hệ mới (DAA: direct acting antivirals) điều trị viêm gan C rất hiệu quả, giúp thải loại hoàn toàn HCV gần như hoàn toàn (trên 90% số người được điều trị) trong một thời gian rất ngắn (khoảng 3 tháng).
 
-### 3.1.6. Họ togaviridae
+### Họ togaviridae
 
 Họ togaviridae gồm những virus có màng bọc với một nucleocapsid hình đa diện chứa sợi đơn RNA cực dương. Có bốn nhóm virus thuộc họ này nhưng chỉ có hai nhóm gây bệnh ở người. Phổ biến nhất là virus rubella thuộc nhóm rubivirus.
 
@@ -5051,13 +5051,13 @@ Chẩn đoán phòng thí nghiệm bệnh rubella đóng vai trò quan trọng, 
 
 Vaccin an toàn nhưng đôi khi gây một số tác dụng phụ như sốt nhẹ, sưng hạch và phát ban thoáng qua hoặc đau khớp. Chống chỉ định dùng vaccin rubella cho những người bị suy giảm miễn dịch vì đây là vaccin sống.
 
-### 3.1.7. Họ retroviridae gồm những virus có màng bọc có các gai nhô ra, tạo hình ảnh “quả cầu gai”. Capsid hình khối đa diện. Genome chứa hai bản sao đặc trưng cho RNA sợi đơn cực dương với một tRNA ký chủ bao bọc đầu tận 5' và một phức hợp enzyme phiên mã ngược (DNA polymerase phụ thuộc RNA và hoạt tính men Rnase), các enzyme integrase và protease.
+### Họ retroviridae gồm những virus có màng bọc có các gai nhô ra, tạo hình ảnh “quả cầu gai”. Capsid hình khối đa diện. Genome chứa hai bản sao đặc trưng cho RNA sợi đơn cực dương với một tRNA ký chủ bao bọc đầu tận 5' và một phức hợp enzyme phiên mã ngược (DNA polymerase phụ thuộc RNA và hoạt tính men Rnase), các enzyme integrase và protease.
 
 Họ retroviridae gây bệnh cảnh lâm sàng chủ yếu ở động vật và các bệnh ung thư khác nhau, ngoại trừ HIV gây bệnh ở người. HIV (Human Immunodeficiency Virus) là tác nhân gây Hội chứng suy giảm miễn dịch mắc phải (AIDS: Acquired Immunodeficiency Syndrome) ở người. HIV sẽ được tìm hiểu thêm ở bài học tiếp theo.
 
 Thuộc họ retroviridae còn có các virus gây ung thư bạch cầu lympho T ở người (Human T lymphotropic virus – HTLV) với hai type HTLV-1 và HTLV-2.
 
-### 3.1.8. Họ coronaviridae
+### Họ coronaviridae
 
 Coronavirus là một tác nhân virus quan trọng, thường gặp thứ hai sau rhinovirus gây bệnh cảm lạnh (comon cold) ở người trưởng thành. Họ coronaviridae có 4 giống chính: alpha, beta, gamma, delta. Có 7 dòng coronavirus lây nhiễm cho người (HCoV), bao gồm:
 
@@ -5127,7 +5127,7 @@ Kháng nguyên HA và NA tạo sự khác biệt giữa các dòng virus. Các d
 
 Có hai loại đột biến kháng nguyên là đột biến kháng nguyên từ từ và đột biến kháng nguyên đột ngột hay còn gọi là hiện tượng trôi và trượt kháng nguyên (antigenic drift và antigenic shift). Điều này giải thích cho những thay đổi kháng nguyên HA và NA của virus cúm và cũng là một lý do cho việc chích ngừa vaccin cúm mùa hàng năm.
 
-### 3.2.2. Họ paramyxoviridae
+### Họ paramyxoviridae
 
 Họ paramyxoviridae bao gồm những virus quan trọng nhất gây bệnh đường hô hấp ở người, đặc biệt ở trẻ em, trẻ vị thành niên (virus hô hấp hợp bào – RSV, virus á cúm) và cũng chính là các tác nhân gây hai bệnh truyền nhiễm phổ biến nhất ở trẻ nhỏ là bệnh sởi do virus sởi và bệnh quai bị do virus quai bị gây ra.
 
@@ -5137,7 +5137,7 @@ Virion thuộc họ paramyxoviridae có hình cầu, nucleocapsid hình xoắn �
 
 Đặc điểm cơ bản của virus sởi và virus quai bị là kháng nguyên có tính ổn định, các tiểu thể virus không bền vững nhưng khả năng lây nhiễm cao. Do đó, việc sử dụng vaccin phòng bệnh sởi, bệnh quai bị rất hiệu quả và rất cần thiết. Đây là vaccin virus sống, giảm độc lực rất an toàn. Hiệu giá kháng thể có khuynh hướng thấp hơn sau nhiễm tự nhiên, nhưng tính miễn dịch kéo dài suốt đời.
 
-### 3.2.3. Họ rhabdoviridae
+### Họ rhabdoviridae
 
 Họ rhabdoviridae (rhado: tiếng Hy Lạp có nghĩa là cây gậy) gồm hơn 200 loại virus phân bố rộng rãi trong thiên nhiên, nhiễm cho động vật có xương sống, động vật không xương sống và thực vật. trong họ rhabdoviridae có virus dại (rabies virus) gây bệnh dại cho người.
 
@@ -5165,7 +5165,7 @@ Phòng ngừa bệnh dại. Việc phòng ngừa bệnh dại là biện pháp �
 
 Cơ chế phòng ngừa bệnh dại bằng vaccin: virus dại nhân lên trong cơ gần nơi chích cho đến khi có đủ nồng độ nhiễm vào hệ thần kinh trung ương. Chích ngay vaccin hoặc kháng thể đặc hiệu có thể ức chế virus nhân lên và ngăn cản virus tấn công hệ thần kinh trung ương. Kháng thể thụ động có tác dụng trung hòa bớt virus, làm giảm nồng độ virus, đủ thời gian để cơ thể tạo đáp ứng miễn dịch chủ động chống lại virus dại. Vaccin phòng ngừa có tác dụng bảo vệ sau 2 – 8 tuần.
 
-### 3.2.4. Họ Filoviridae
+### Họ Filoviridae
 
 Họ Filoviridae có virus Marburg và virus Ebola, có độc tính cao với loài người và loài linh trưởng, gây bệnh nặng và thường dẫn đến tử vong.
 
@@ -5183,13 +5183,13 @@ Nếu người bệnh bình phục, kháng thể kháng virus Ebola trong huyế
 
 Phương pháp xét nghiệm: có thể tiến hành các phương pháp virus học, miễn dịch học, sinh học phân tử để chẩn đoán xác định bệnh nhiễm virus Ebola.
 
-### 3.2.5. Họ bunyaviridae
+### Họ bunyaviridae
 
 Họ bunyaviridae gồm những virus thuộc nhóm arbovirus có màng bọc với ba nucleocapsid xoắn ốc chứa RNA sợi đơn, dạng vòng. Genome gồm ba mảnh RNA đơn cực âm hoặc lưỡng cực, ký hiệu là L (Large), M (Medium) và S (Small). Mỗi capsid chứa một đoạn RNA, nucleoprotein của virus và transcriptase. Cả ba capsid được bao bởi màng bọc virus.
 
 Họ Bunyaviridae có khoảng 300 virus thuộc 5 giống. Virus ký chủ là loài gậm nhấm và truyền cho người qua vết đốt của động vật chân khớp (arthropod) như muỗi, ve,... và gây bệnh sốt xuất huyết. Trong họ virus này, có virus hanta là tác nhân gây một hội chứng cấp tính, nguy cơ tử vong cao với biểu hiện sốt xuất huyết kèm hội chứng về phổi và thận.
 
-### 3.3. Virus có RNA lưỡng cực: chỉ có họ arenaviridae thuộc nhóm này.
+### Virus có RNA lưỡng cực: chỉ có họ arenaviridae thuộc nhóm này.
 
 Đây là những virus có màng bọc với hai nucleocapsid dạng sợi (string-of-beads), mỗi nucleocapsid chứa một sợi đơn RNA dạng vòng duy nhất. Genome có hai phân tử là L (lớn) và S (nhỏ). Virus nhân lên trong bào tương tế bào ký chủ. Quá trình nhân lên của virus thường tạo ra các phân tử RNA chứa cả RNA virus và RNA ribosome của tế bào ký chủ trong virion.
 
@@ -5217,7 +5217,7 @@ Trong chẩn đoán bệnh, thường sử dụng các thử nghiệm miễn d�
 
 Chưa có vaccin phòng ngừa bệnh viêm gan D nhưng có thể dùng vaccin viêm gan B do HDV chỉ đồng nhiễm hoặc bội nhiễm với HBV.
 
-## 4. TÓM TẮT
+## TÓM TẮT
 Có nhiều loại virus thuộc 15 họ virus RNA gây bệnh ở người với các mức độ bệnh lý khác nhau. Các bệnh do nhiễm virus RNA nguy hiểm, thường gặp nhất là hội chứng suy giảm miễn dịch mắc phải (AIDS), viêm gan C, bệnh Ebola, nhiễm trùng hô hấp cấp tính (COVID-19) do SARS-CoV-2,...
 
 Hiện nay đã có nhiều tiến bộ trong chẩn đoán và điều trị các bệnh nhiễm virus RNA. Mặc dù phương pháp miễn dịch học thường được dùng để chẩn đoán bệnh nhiễm virus nhưng phương pháp sinh học phân tử vẫn là công cụ hữu hiệu nhất trong việc chẩn đoán bệnh viêm gan C, HIV/AIDS, COVID-19,... Việc điều trị bệnh viêm gan C bằng các thuốc kháng virus tác động trực tiếp (DAA: direct acting antivirals) là một tiến bộ vượt trội, giúp thải loại hoàn toàn HCV trong một thời gian ngắn. Một số bệnh do virus RNA khác như bệnh sởi, quai bị, rubella,... đã được phòng ngừa rất hiệu quả bằng vaccin. Tuy vậy, các virus RNA vẫn luôn đặt ra những thách thức rất lớn cho y học và cho cộng đồng, trong số này, SARS-CoV-2 gây đại dịch COVID-19 là một ví dụ điển hình.
@@ -5276,13 +5276,13 @@ TS.BS. Huỳnh Minh Tuấn
 > 2. Giải thích cơ chế sinh bệnh học và bệnh học của bệnh nhiễm HIV.
 > 3. Liệt kê các phương pháp vi sinh lâm sàng dùng để chẩn đoán tầm soát, chẩn đoán xác định và theo dõi điều trị.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Virus gây suy giảm miễn dịch ở người (HIV) có nguồn gốc từ virus lenti ở loài linh trưởng, là tác nhân gây ra Hội chứng suy giảm miễn dịch mắc phải (AIDS). Bệnh được mô tả lần đầu vào năm 1981 và tác nhân virus HIV-1 được phân lập vào cuối năm 1983. Kể từ đó, AIDS trở thành đại dịch trên toàn thế giới, lan rộng cả về phạm vi và mức độ. Đã có hàng triệu người mắc bệnh trên toàn thế giới, một khi đã nhiễm bệnh thì tình trạng nhiễm sẽ kéo dài suốt đời. Nếu không được điều trị thì trong trung bình một thập kỷ, phần lớn người nhiễm HIV sẽ xuất hiện các nhiễm khuẩn cơ hội nghiêm trọng đe dọa tính mạng, đây là hậu quả của quá trình suy giảm miễn dịch gây ra do HIV. Kể từ khi bước sang thế kỷ XXI cho đến nay, AIDS là một trong những vấn đề nghiêm trọng nhất về y tế cộng đồng.
 
-## 2. ĐẶC ĐIỂM VI SINH HỌC
+## ĐẶC ĐIỂM VI SINH HỌC
 
-### 2.1. Cấu trúc và thành phần
+### Cấu trúc và thành phần
 
 HIV là một virus retro, thành viên của giống Lentivirus và thể hiện nhiều đặc tính hóa lý điển hình của họ virus này. Đặc tính tiêu biểu về hình thái của HIV là có vùng nhân hình trụ trong hạt virion trưởng thành (Hình 20.1).
 
@@ -5292,7 +5292,7 @@ Protein Tat thực hiện chức năng “chuyển hoạt”, nhờ đó một s
 
 [Hình: Hình ảnh qua kính hiển vi điện tử của tế bào lympho nhiễm HIV [2]]
 
-Hình 20.1. Hình ảnh qua kính hiển vi điện tử của tế bào lympho nhiễm HIV [2]
+Hình 20.1. Hình ảnh qua kính hiển vi điện tử của tế bào lympho nhiễm HIV
 
 protein được mã hóa từ bộ gen virus có thể tham gia kích hoạt sự phiên mã của tất cả các gen còn lại.
 
@@ -5328,7 +5328,7 @@ HIV dễ dàng bị bất hoạt khi đun chất lỏng hoặc huyết thanh 10%
 
 Tất cả virus lenti ở loài linh trưởng đều sử dụng phân tử CD4 làm thụ thể, phân tử này hiện diện trên bề mặt tế bào bạch cầu lympho T và đại thực bào. Bên cạnh CD4, cần có đồng thụ thể để HIV-1 xâm nhập được vào tế bào; đồng thụ thể cần thiết cho quá trình hòa màng giữa virus và tế bào. Đầu tiên virus gắn vào CD4 và tiếp theo là đồng thụ thể; sự gắn kết này gây ra thay đổi hình dạng của lớp vỏ bọc virus, hoạt hóa chuỗi peptide hòa màng của gp41 và khởi động tiến trình hòa màng. Các thụ thể chemokine có vai trò là đồng thụ thể cho HIV-1 là CCR5 và CXCR4.
 
-# 3. SINH BỆNH HỌC VÀ BỆNH HỌC
+# SINH BỆNH HỌC VÀ BỆNH HỌC
 
 3.1. Quá trình diễn tiến của bệnh nhiễm HIV
 
@@ -5358,7 +5358,7 @@ Cuối cùng, người bệnh có triệu chứng thực thể và bệnh cảnh
 
 **Hình 20.4.** Quá trình diễn tiến điển hình của bệnh nhiễm HIV không được điều trị
 
-## 3.2. Lympho TCD4, tế bào nhớ và thể tiềm ẩn
+## Lympho TCD4, tế bào nhớ và thể tiềm ẩn
 
 Đặc trưng chủ yếu của bệnh nhiễm HIV là hiện tượng cạn kiệt dần số lượng lympho T hỗ trợ – cảm ứng, đó là hậu quả do virus sao chép trong quần thể tế bào này cũng như là do các cơ chế gián tiếp làm chết tế bào T không bị nhiễm.
 
@@ -5366,16 +5366,16 @@ Giảm TCD4 gây ra những hậu quả nặng nề vì TCD4 là tế bào trung
 
 Ở một thời điểm bất kỳ, chỉ một phần nhỏ lượng tế bào TCD4 bị nhiễm và có hiện tượng virus sao chép bên trong tế bào. Nhiều tế bào T bị nhiễm virus sẽ chết; một phần nhỏ sống sót, chuyển thành tế bào nhớ và ngủ yên. Không có hoặc có rất ít biểu hiện gen của virus trong các tế bào nhớ, nhưng đây chính là nguồn dự trữ tiềm ẩn bền vững và lâu dài của virus.
 
-### 3.3. Bạch cầu đơn nhân và đại thực bào
+### Bạch cầu đơn nhân và đại thực bào
 Bạch cầu đơn nhân và đại thực bào có vai trò chủ chốt trong sự lan tỏa và sinh bệnh học của bệnh nhiễm HIV.
 
-### 3.4. Các cơ quan bạch huyết
+### Các cơ quan bạch huyết
 Các cơ quan bạch huyết đóng vai trò trung tâm trong bệnh nhiễm HIV. Số lượng tế bào lympho trong máu ngoại vi chỉ chiếm khoảng 2% tổng số lượng tế bào lympho của cơ thể, phần còn lại nằm trong các cơ quan bạch huyết. Trong suốt quá trình diễn tiến của các trường hợp bệnh không được điều trị, ngay cả trong giai đoạn không có triệu chứng lâm sàng, HIV vẫn sao chép rất mạnh trong mô bạch huyết. Vì môi trường bên trong các hạch bạch huyết là lý tưởng cho sự thiết lập và lan tỏa tình trạng nhiễm HIV.
 
-## 4. LÂM SÀNG
+## LÂM SÀNG
 Triệu chứng nhiễm HIV cấp tính không đặc hiệu, bao gồm mệt mỏi, nổi ban, đau đầu, buồn nôn và đổ mồ hôi ban đêm. Triệu chứng đặc trưng của giai đoạn AIDS là sự ức chế sâu sắc hệ thống miễn dịch và sự xuất hiện hàng loạt các nhiễm khuẩn cơ hội nặng nề hoặc các tình trạng tân sinh bất thường (đặc biệt là Kaposi sarcoma).
 
-## 5. MIỄN DỊCH
+## MIỄN DỊCH
 Người bệnh nhiễm HIV có cả đáp ứng miễn dịch dịch thể và miễn dịch qua trung gian tế bào chống lại các kháng nguyên của HIV. Kháng thể chống lại các kháng nguyên của virus xuất hiện sớm sau nhiễm bệnh (Bảng 20.3). Tuy nhiên, hiệu quả trung hòa virus khá thấp; thậm chí nhiều kháng thể kháng vỏ bọc không có tác dụng trung hòa virus.
 
 Hiện nay, vẫn chưa rõ đáp ứng miễn dịch nào của ký chủ mới tạo được khả năng bảo vệ chống lại sự nhiễm HIV hay sự tiến triển của bệnh.
@@ -5398,7 +5398,7 @@ Hiện nay, vẫn chưa rõ đáp ứng miễn dịch nào của ký chủ mới
 ᵇ Kháng thể đặc hiệu với các protein virus này thường được phát hiện nhất.  
 ᶜ Tên viết tắt của protein virus.
 
-## 6. VI SINH LÂM SÀNG
+## VI SINH LÂM SÀNG
 
 Bằng chứng nhiễm HIV có thể được xét nghiệm theo ba cách: (1) phân lập virus, (2) thử nghiệm huyết thanh học xác định kháng thể và (3) định lượng acid nucleic hoặc kháng nguyên virus.
 
@@ -5418,7 +5418,7 @@ Hình 20.5. Kiểu đáp ứng kháng thể kháng HIV tương quan với giai �
 
 6.4. Xét nghiệm HIV kháng thuốc. Xác định kiểu gen HIV là phương pháp phổ biến nhất được sử dụng để phát hiện virus kháng thuốc; dựa vào nguyên lý giải trình tự các đoạn gen mã hóa reverse transcriptase và protease để tìm các đột biến kháng thuốc đã được biết. Đột biến được xác định là kháng thuốc khi cho phép virus tăng trưởng với sự hiện diện của thuốc hoặc liên quan đến thất bại điều trị trên lâm sàng.
 
-# 7. ĐIỀU TRỊ
+# ĐIỀU TRỊ
 
 Thuốc kháng HIV được phân loại thành các nhóm nucleoside và nonnucleoside có tác dụng ức chế reverse transcriptase và protease của virus. Các nhóm thuốc mới bao gồm nhóm ức chế hòa màng, khóa đồng thụ thể CCR5 và ức chế integrase.
 
@@ -5433,7 +5433,7 @@ Bảng 20.2. Thuốc điều trị HIV
 | Ức chế xâm nhập | Maraviroc |
 | Ức chế Integrase | Dolutegravir, Raltegravir |
 
-# 8. DỊCH TỄ HỌC VÀ PHÒNG NGỪA
+# DỊCH TỄ HỌC VÀ PHÒNG NGỪA
 
 AIDS được mô tả lần đầu ở Hoa Kỳ năm 1981 như một loại bệnh mới ở người đồng tính luyến ái nam. Hai mươi năm sau đó, AIDS đã trở thành đại dịch trên phạm vi toàn cầu và vẫn còn tiếp tục lan rộng. Ước tính có hơn 35 triệu người trên thế giới đang sống chung với HIV/AIDS, phần lớn trong số họ bị lây nhiễm qua đường tình dục khác giới.
 
@@ -5504,13 +5504,13 @@ TS.BS. Phạm Lê Duy
 > 3. Giải thích đáp ứng miễn dịch thích nghi chống virus.
 > 4. Giải thích các cơ chế virus né tránh đáp ứng miễn dịch của ký chủ.
 
-## 1. ĐẶC ĐIỂM CHUNG CỦA NHIỄM VIRUS
+## ĐẶC ĐIỂM CHUNG CỦA NHIỄM VIRUS
 
 Virus là loại vi sinh vật sống ký sinh nội bào bắt buộc, chúng phải sử dụng bộ máy tổng hợp acid nucleic và protein của tế bào ký chủ để nhân lên. Khi ở ngoài tế bào và ở trong cơ thể ký chủ, virus có thể bị trung hòa bởi kháng thể, bị thực bào hoặc bị tấn công bởi bổ thể. Tuy nhiên, khi chúng xâm nhập vào tế bào ký chủ, chúng có thể né tránh các cơ chế đề kháng của ký chủ. Virus xâm nhiễm nhiều loại tế bào ký chủ bằng cách gắn lên các thụ thể, là các phân tử trên bề mặt tế bào, sau đó xâm nhập vào tế bào. Ví dụ như virus HIV gắn vào các phân tử CD4 trên bề mặt lympho T, EBV gắn vào phân tử CR2 trên bề mặt lympho B hay rhinovirus gắn vào ICAM-1 trên bề mặt tế bào biểu mô niêm mạc mũi.
 
 Sự nhân lên của virus bên trong tế bào ký chủ sẽ cản trở quá trình tổng hợp, cũng như chức năng các protein của ký chủ, làm tổn thương và giết chết tế bào. Đây là một trong số những hậu quả bệnh lý mà virus gây ra. Virus còn có thể kích hoạt đáp ứng viêm và gây ra các tổn thương cho mô. Nhiều virus tạo ra trạng thái nhiễm tiềm ẩn, khi đó bộ máy di truyền của chúng tồn tại ở trạng thái bất hoạt bên trong tế bào ký chủ. Khi tái hoạt, các protein của virus được tổng hợp lại và được trình diện cho tế bào lympho T CD8+ qua MCH-I, dẫn đến sự hoạt hóa thành T độc tế bào và tiêu diệt các tế bào ký chủ bị nhiễm virus. Khi đó, virus mất nơi cư ngụ, bị phóng thích ra ngoài và có thể bị tiêu diệt bởi các thực bào, kháng thể và bổ thể.
 
-## 2. ĐÁP ỨNG CỦA HỆ MIỄN DỊCH BẨM SINH CHỐNG VIRUS
+## ĐÁP ỨNG CỦA HỆ MIỄN DỊCH BẨM SINH CHỐNG VIRUS
 
 Cơ chế chính của hệ miễn dịch bẩm sinh kháng lại virus là ức chế sự xâm nhiễm bằng các interferon (IFN) type I và tiêu diệt các tế bào nhiễm bởi tế bào giết tự nhiên (tế bào NK). Các tế bào bị nhiễm virus, cùng với tế bào tua gai phản ứng với các sản phẩm của virus, sẽ sản xuất các IFN type I (IFN-α và β). Nhiều con đường hóa sinh dẫn đến sự sản xuất IFN, như sự nhận diện RNA và DNA của virus bởi thụ thể TLR nội bào, sự hoạt hóa thụ thể RIG-like ở bào tương và con đường tín hiệu STING. IFN type I ức chế sự nhân lên của virus ở cả tế bào nhiễm và không nhiễm. Ngoài ra, IFN type I còn làm tăng biểu hiện của MHC-I trên bề mặt tế bào ký chủ, do đó, làm tăng cơ hội nhận diện và bị tiêu diệt bởi T độc tế bào. Hơn nữa, IFN type I còn làm tăng khả năng gây độc tế bào của tế bào NK và T độc tế bào, thúc đẩy sự biệt hóa của lympho T CD4+ theo hướng Th1.
 
@@ -5518,9 +5518,9 @@ IFN type I giúp tăng cường đáp ứng miễn dịch bẩm sinh và miễn 
 
 Trong giai đoạn sớm của nhiễm virus, tế bào NK đóng vai trò quan trọng trong việc tiêu diệt các tế bào nhiễm, trước khi miễn dịch thích nghi được khởi hoạt. Các tế bào nhiễm virus thường không biểu hiện MHC-I để né tránh khỏi sự nhận diện của T độc tế bào. Khi đó, tế bào NK lại phát huy khả năng của mình để tìm và tiêu diệt các tế bào không biểu hiện MHC-I. Hơn nữa, các tế bào bị nhiễm virus còn biểu hiện các phối tử của tế bào NK trên bề mặt của chúng.
 
-# 3. ĐÁP ỨNG CỦA MIỄN DỊCH THÍCH NGHI CHỐNG VIRUS
+# ĐÁP ỨNG CỦA MIỄN DỊCH THÍCH NGHI CHỐNG VIRUS
 
-## 3.1. Vai trò của kháng thể đặc hiệu
+## Vai trò của kháng thể đặc hiệu
 
 - Kháng thể đặc hiệu gắn lên các kháng nguyên ở lớp vỏ capsid và màng bọc virus, ngăn virus gắn kết với các thụ thể của nó trên bề mặt tế bào, từ đó ngăn cản sự xâm nhiễm của virus vào trong tế bào ký chủ, cũng như sự lây lan virus sang các tế bào khác. Ví dụ như kháng thể kháng hemagglutinin của virus cúm và virus sởi ngăn chặn sự gắn kết của hai loại virus này lên tế bào ký chủ.
 
@@ -5532,7 +5532,7 @@ Trong giai đoạn sớm của nhiễm virus, tế bào NK đóng vai trò quan 
 
 Cần lưu ý rằng, kháng thể chỉ có thể tấn công trực tiếp virus khi chúng chưa xâm nhiễm vào tế bào ký chủ. Một khi đã xâm nhiễm vào tế bào ký chủ thì kháng thể hầu như không thể tiếp cận được virus. Như vậy, kháng thể đặc hiệu tạo ra từ lần nhiễm trước hoặc bằng tiêm chủng chỉ bảo vệ được ký chủ khỏi nhiễm virus, chứ không thể giúp đào thải loại virus ra khỏi cơ thể.
 
-## 3.2. Đáp ứng miễn dịch tế bào
+## Đáp ứng miễn dịch tế bào
 
 - Quá trình hoạt hóa lympho T CD8+: các peptide của virus được tổng hợp bởi bộ máy của tế bào ký chủ và do đó, được các tế bào trình diện kháng nguyên trình diện cho T CD8+ qua MHC-I. Nếu tế bào bị nhiễm không phải là tế bào trình diện kháng nguyên, chúng sẽ bị thực bào bởi tế bào tua gai, khi đó các peptide của vi khuẩn sẽ được tế bào tua gai trình diện cho T CD8+. Sự hoạt hóa hoàn toàn T CD8+ thành T độc tế bào (CTL) cần sự hỗ trợ của lympho T CD4+.
 
@@ -5542,25 +5542,25 @@ Cần lưu ý rằng, kháng thể chỉ có thể tấn công trực tiếp vir
 
 theo hướng Th1, hoạt hóa đại thực bào, kích thích lympho B sản xuất các kháng thể thuộc lớp IgG và ức chế sự sản xuất các lớp kháng thể phụ thuộc IL-4 như IgE.
 
-# 4. SỰ NÉ TRÁNH CÁC CƠ CHẾ ĐỀ KHÁNG MIỄN DỊCH CỦA VIRUS
+# SỰ NÉ TRÁNH CÁC CƠ CHẾ ĐỀ KHÁNG MIỄN DỊCH CỦA VIRUS
 
-## 4.1. Virus có thể thay đổi các kháng nguyên của chúng, thường gặp ở virus cúm.
+## Virus có thể thay đổi các kháng nguyên của chúng, thường gặp ở virus cúm.
 
 Các kháng nguyên bề mặt của virus (chủ yếu là glycoprotein) có thể bị biến đổi do các đột biến điểm trên bộ máy di truyền của virus gây ra sự “trượt” (antigenic shift) hay “trôi” kháng nguyên (antigenic drift). Ngoài ra, các đoạn RNA của các chủng virus khác nhau có thể tái tổ hợp trong tế bào ký chủ, tạo ra chủng virus mới với các kháng nguyên thay đổi nhiều, gọi là sự “trượt” kháng nguyên. Do sự thay đổi kháng nguyên này, virus không còn nhạy cảm với đáp ứng miễn dịch hình thành trước đây với chủng virus cũ.
 
-## 4.2. Virus ức chế trình diện kháng nguyên qua MHC-I
+## Virus ức chế trình diện kháng nguyên qua MHC-I
 
 Một số virus có khả năng sản xuất các protein làm ức chế quá trình xử lý, vận chuyển và trình diện kháng nguyên. Do đó, tế bào bị nhiễm không thể trình diện các kháng nguyên của virus lên MHC-I trên bề mặt, chúng không được các CTL nhận diện và tiêu diệt. Mặc dù tế bào NK có thể tiêu diệt các tế bào không biểu hiện MHC-I, virus có thể sản xuất ra các protein có chức năng như phối tử của thụ thể ức chế trên tế bào NK, do đó, trốn thoát khỏi tự tấn công của tế bào NK.
 
-## 4.3. Virus sản xuất các phân tử ức chế đáp ứng miễn dịch
+## Virus sản xuất các phân tử ức chế đáp ứng miễn dịch
 
 Bộ máy di truyền của poxvirus mã hóa cho các phân tử có khả năng gắn lên các cytokine như IFN-, TNF, IL-1, IL-18 và các chemokine, chúng có tác dụng như các chất đối kháng (antagonist) đối với các cytokine, làm các cytokine không gắn được lên thụ thể của chúng trên tế bào đích. Epstein-Barr virus sản xuất protein đồng dạng với IL-10, làm ức chế sự hoạt hóa đại thực bào và tế bào tua gai.
 
-## 4.4. Một số tình trạng nhiễm virus mạn tính gây ra “kiệt quệ” cho tế bào CTL
+## Một số tình trạng nhiễm virus mạn tính gây ra “kiệt quệ” cho tế bào CTL
 
 Khi tình trạng nhiễm virus kéo dài, sự kích thích liên tục bởi kháng nguyên gây ra tình trạng “kiệt quệ” của lympho T CD8+, khi đó chúng giảm phân bào, giảm sản xuất IFN-, giảm tính độc tế bào, biểu hiện các thụ thể ức chế như PD-1 trên bề mặt. Các thụ thể ức chế này gắn với các phối tử trên bề mặt tế bào nhiễm virus, làm ức chế CTL và do đó, tế bào nhiễm không bị tiêu diệt.
 
-## 4.5. Một số virus có thể xâm nhiễm, tiêu diệt hay bất hoạt các tế bào của hệ miễn dịch
+## Một số virus có thể xâm nhiễm, tiêu diệt hay bất hoạt các tế bào của hệ miễn dịch
 
 Nhiễm một số retrovirus có thể gây ức chế miễn dịch. Human T-cell lymphotropic virus-1 có ái lực với lympho T CD4+, chúng gây chuyển dạng tế bào lympho và gây ra tình trạng tân sinh ác tính gọi là bệnh bạch cầu hay lymphoma tế bào T ở người lớn (T cell leukemia/lymphoma). Các người bệnh này có tình trạng ức chế miễn dịch nặng và có nguy cơ nhiễm trùng cơ hội.
 
@@ -5620,7 +5620,7 @@ ThS.BS. Nguyễn Ngọc Lân, PGS.TS.BS. Cao Minh Nga
 > 2. Giải thích tiến trình nhiễm virus.
 > 3. Giải thích cơ chế gây bệnh của virus: ở mức độ tế bào và mức độ ký chủ.
 
-## 1. ĐẠI CƯƠNG VỀ BỆNH NHIỄM VIRUS
+## ĐẠI CƯƠNG VỀ BỆNH NHIỄM VIRUS
 Tiến trình cơ bản của nhiễm virus biểu hiện ở chu kỳ nhân lên của virus trong tế bào ký chủ. Sự đáp ứng của tế bào đối với việc nhiễm virus có thể thay đổi từ việc gây bệnh cho tế bào khiến tế bào bị chết, tăng sản, ung thư hay không có ảnh hưởng rõ ràng nào cả.
 
 1.1. Bệnh nhiễm virus là những bất thường về cấu trúc hoặc chức năng của cơ quan ký chủ do bị nhiễm virus. Khi nhiễm virus, ở ký chủ biểu hiện các dấu hiệu bệnh lý và triệu chứng thì được gọi là thể lâm sàng; ngược lại, nếu không gây ra triệu chứng nào thì được gọi là thể không rõ ràng. Trong thực tế, phần lớn những trường hợp nhiễm virus đều không gây bệnh lý.
@@ -5775,7 +5775,7 @@ Cơ chế chính thứ hai là sự ly giải các tế bào bị nhiễm virus 
 
 capsid được xem là những mục tiêu của đáp ứng miễn dịch, lympho bào $T_c$ có thể ly giải các tế bào bị nhiễm virus nhờ nhận biết được các polypeptide của virus ở trên bề mặt tế bào.
 
-### 2.3.3. Sự né tránh miễn dịch của virus
+### Sự né tránh miễn dịch của virus
 
 Các virus có nhiều phương cách khác nhau để ức chế hoặc lẩn tránh sự đáp ứng miễn dịch của ký chủ để tránh bị tiêu diệt (Bảng 22.3). Những tính chất đặc biệt của một virus có thể gây ảnh hưởng lên sự đáp ứng miễn dịch của ký chủ. Những cơ chế này đã được biết là virus có thể gây nhiễm vào các tế bào của hệ miễn dịch và triệt tiêu chức năng của chúng (HIV) hoặc nhiễm vào tế bào thần kinh (virus herpes) hoặc mã hóa những protein điều hòa miễn dịch để ức chế chức năng của MHC (phù hợp tổ chức chính) (virus adeno). Chúng cũng có thể đột biến và thay đổi vị trí kháng nguyên (virus cúm).
 
@@ -5799,7 +5799,7 @@ Một số virus như HIV, HSV, CMV có thể làm suy yếu sự biểu hiện 
 
 Cách thức thứ ba để virus né tránh miễn dịch là **hình thành nhiều loại kháng nguyên** (multiple antigenic type) hoặc còn gọi là **nhiều type huyết thanh** (multiple serotype). Ý nghĩa lâm sàng khi virus có nhiều type huyết thanh là một người bệnh có thể bị nhiễm bởi một type huyết thanh, rồi bình phục và có kháng thể chống lại sự nhiễm type huyết thanh đó trong tương lai; tuy nhiên, người này vẫn có thể bị nhiễm bởi một type huyết thanh khác của chính virus đó. Một ví dụ điển hình là virus rhino có hơn 100 type huyết thanh nên hay tái diễn “bệnh cảm lạnh thông thường” do virus rhino gây ra là rất phổ biến. Virus cúm cũng có nhiều type huyết thanh và các trận dịch cúm nghiêm trọng trên toàn thế giới được cho là do sự xuất hiện của các chủng có kháng nguyên mới. Virus HIV và virus HCV có nhiều type huyết thanh, từ đó gây ra nhiều khó khăn cho việc sản xuất vaccin chống lại những virus này. Tuy nhiên, đáng lưu ý là chỉ có một số ít loại virus có nhiều type huyết thanh. Còn phần lớn tác nhân gây bệnh quan trọng ở người như virus sởi, virus Rubella, virus varicella-zoster và virus dại cũng chỉ có duy nhất một type huyết thanh, một số virus khác thì chỉ có một vài type huyết thanh (ví dụ như virus polio có ba type huyết thanh).
 
-## 2.4. Sự tồn tại dai dẳng của virus: mạn tính, tiềm ẩn và sự nhiễm virus chậm.
+## Sự tồn tại dai dẳng của virus: mạn tính, tiềm ẩn và sự nhiễm virus chậm.
 
 Nhiễm virus thường tự khỏi. Tuy nhiên, đôi khi virus vẫn còn tồn tại dai dẳng trong một khoảng thời gian dài ở ký chủ. Sự tương tác giữa virus và ký chủ có thể diễn ra dưới nhiều hình thức.
 
@@ -5958,7 +5958,7 @@ PGS.TS.BS. Cao Minh Nga
 > 3. Trình bày ứng dụng của phương pháp xét nghiệm chẩn đoán virus.
 > 4. Biện luận được kết quả xét nghiệm.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Virus gây nhiều bệnh truyền nhiễm nguy hiểm cho người, có thể gây dịch bệnh như dịch sốt xuất huyết do muỗi truyền, dịch bệnh tay chân miệng ở trẻ em,... Virus còn có thể gây những đại dịch lớn như dịch cúm Tây Ban Nha năm 1918, dịch COVID-19 hoành hành trên khắp thế giới vào năm 2020 với hàng chục triệu người nhiễm SARS-CoV-2 và gần 1 triệu người tử vong chỉ trong vòng nửa năm.
 
@@ -5992,7 +5992,7 @@ Phương pháp vi sinh học xuất hiện đồng thời với sự ra đời c
 
 Xét nghiệm chẩn đoán bệnh nhiễm virus ♦ 235
 
-### 3.1.1. Nuôi cấy virus
+### Nuôi cấy virus
 
 Với bệnh phẩm là các loại dịch vô trùng (máu, dịch não tủy, mẫu mô sinh thiết,...) thì không cần xử lý bằng kháng sinh trước khi nuôi cấy. Trái lại, nếu bệnh phẩm thuộc loại dịch mũi họng, nước tiểu, phân,... thì cần phải xử lý diệt khuẩn và nấm bằng các kháng sinh ở nồng độ thích hợp mà không làm ảnh hưởng tới sự nhân lên của virus.
 
@@ -6027,7 +6027,7 @@ Hình 23.1. Các vị trí tiêm để nuôi cấy virus trong trứng gà ấp
 
 Virus có thể tăng trưởng trong súc vật thí nghiệm như chuột nhắt, khỉ, muỗi,... Tuy nhiên, việc duy trì phòng thí nghiệm động vật khó khăn, tốn kém hơn và có thể phát sinh một số vấn đề đạo đức. Do đó, các nhà khoa học thường triển khai các phương thức nuôi cấy virus khác như đã nêu ở trên.
 
-### 3.1.2. Định danh virus
+### Định danh virus
 
 Sau nuôi cấy bệnh phẩm nghi nhiễm virus một đến hai tuần, nếu có virus chúng sẽ tăng trưởng và được phát hiện bằng các phương pháp dưới đây:
 
@@ -6041,9 +6041,9 @@ Sau nuôi cấy bệnh phẩm nghi nhiễm virus một đến hai tuần, nếu 
 
 Như vậy, để định danh được loại virus gây bệnh, cần phải tiếp tục tiến hành các xét nghiệm miễn dịch học, sinh học phân tử dựa trên tính đặc hiệu của virus sau nuôi cấy. Trên thực tế, nuôi cấy virus không phải là kỹ thuật thường quy trong chẩn đoán vi sinh lâm sàng vì thời gian cho kết quả chậm, trang thiết bị và tiến trình xét nghiệm phức tạp. Kỹ thuật phân lập virus thường được sử dụng trong các nghiên cứu cơ bản về virus, về vaccin phòng ngừa bệnh nhiễm virus, đồng thời cũng là tiêu chuẩn vàng cho các loại hình nghiên cứu về virus nếu đó là loại virus đã nuôi cấy được.
 
-### 3.2. Một số kỹ thuật phát hiện virus khác
+### Một số kỹ thuật phát hiện virus khác
 
-### 3.2.1. Quan sát thể vùi. Thể vùi thể hiện sự sao chép của virus trong mô bệnh (là bệnh phẩm), giúp nhận ra đặc điểm của một số virus (Bảng 23.1). “Thể vùi” là các cấu trúc đặc biệt, được tạo ra trong quá trình nhân lên của một số virus. Cấu trúc này lớn hơn nhiều so với hạt virus và thường có ái lực với chất nhuộm acid (như eosin). Chúng có thể hiện diện trong nhân tế bào (virus herpes), trong tế bào chất (virus pox) hoặc ở cả hai vị trí (virus sởi). Trong nhiều trường hợp nhiễm virus, các thể vùi là nơi tạo virions, là nhà máy sản xuất virus. Khi nhiễm virus pox, virus reo, thể vùi là tập hợp các hạt virus trong quá trình tăng trưởng. Ở những ca nhiễm virus khác (như thể vùi của virus herpes ở trong nhân tế bào) thì virus nhân lên trước, thể vùi xuất hiện như sản phẩm dư thừa trong quá trình virus nhân lên. Quá trình tạo thành thể vùi khác nhau phụ thuộc vào các mô nhiễm virus. Sự hiện diện của thể vùi có thể giúp ích cho chẩn đoán, ví dụ: “tiểu thể Negri” trong tế
+### Quan sát thể vùi. Thể vùi thể hiện sự sao chép của virus trong mô bệnh (là bệnh phẩm), giúp nhận ra đặc điểm của một số virus (Bảng 23.1). “Thể vùi” là các cấu trúc đặc biệt, được tạo ra trong quá trình nhân lên của một số virus. Cấu trúc này lớn hơn nhiều so với hạt virus và thường có ái lực với chất nhuộm acid (như eosin). Chúng có thể hiện diện trong nhân tế bào (virus herpes), trong tế bào chất (virus pox) hoặc ở cả hai vị trí (virus sởi). Trong nhiều trường hợp nhiễm virus, các thể vùi là nơi tạo virions, là nhà máy sản xuất virus. Khi nhiễm virus pox, virus reo, thể vùi là tập hợp các hạt virus trong quá trình tăng trưởng. Ở những ca nhiễm virus khác (như thể vùi của virus herpes ở trong nhân tế bào) thì virus nhân lên trước, thể vùi xuất hiện như sản phẩm dư thừa trong quá trình virus nhân lên. Quá trình tạo thành thể vùi khác nhau phụ thuộc vào các mô nhiễm virus. Sự hiện diện của thể vùi có thể giúp ích cho chẩn đoán, ví dụ: “tiểu thể Negri” trong tế
 
 bào chất của tế bào thần kinh ký chủ là dấu hiệu đặc trưng của người hoặc súc vật mắc bệnh dại, được phát hiện bằng kính hiển vi quang học. Tiểu thể Negri có hình cầu, đường kính < 10 nm, bắt màu huỳnh quang mạnh nên còn có thể quan sát được dưới kính hiển vi huỳnh quang.
 
@@ -6115,7 +6115,7 @@ Trong số các kỹ thuật sinh học phân tử, chỉ có kỹ thuật real-
 
 - Phát hiện sớm sự kháng thuốc của virus trong khi điều trị. Ví dụ: tải lượng HCV, HBV, HIV trong quá trình điều trị đang giảm dần hoặc đã trở nên âm tính nhưng lại chuyển theo chiều hướng tăng lên hoặc dương tính trở lại ngay cả khi chưa xuất hiện triệu chứng lâm sàng hoặc có sự bất thường của các chỉ số xét nghiệm sinh hóa, miễn dịch khác. Khi đó, phải xem xét để điều chỉnh phác đồ điều trị với các thuốc kháng virus thích hợp.
 
-## 5.3. Xác định kiểu gen (genotype) của virus gây bệnh
+## Xác định kiểu gen (genotype) của virus gây bệnh
 
 Khi trình tự nucleic acid trong bộ gen của các virus cùng loài có sự khác biệt với một tỉ lệ nhất định virus sẽ được xếp thành các genotype hay các thứ type (subgenotype) hay các biến thể (variant) khác nhau. Ví dụ, HBV có 10 genotype (ký hiệu: A, B, C,..., H, I); HCV có 6 genotype (ký hiệu: 1 – 6), các thứ type ký hiệu là a, b, c,...; HPV có gần 200 genotype, trong đó: một số thuộc nhóm nguy cơ cao, số khác lại thuộc nhóm nguy cơ thấp.
 
@@ -6130,19 +6130,19 @@ Ngoài ra, việc xác định genotype của vi sinh vật gây bệnh còn có
 - Nếu xác định genotype trong số nhiều genotype đã biết, sử dụng kỹ thuật lai phân tử.
 - Nếu muốn phát hiện các genotype mới, chỉ có thể sử dụng kỹ thuật giải trình tự chuỗi.
 
-## 5.4. Xác định gen kháng thuốc của virus gây bệnh
+## Xác định gen kháng thuốc của virus gây bệnh
 
 Với tần suất đột biến cao, sẽ xuất hiện đột biến kháng thuốc ở nhiều loài virus để tồn tại trước sự tấn công của thuốc kháng virus. Ví dụ, đột biến kháng lamivudin và adefovir của HBV, các đột biến kháng thuốc của HIV,... Khi xác định được đột biến kháng thuốc, phải có chiến lược điều trị thích hợp.
 
 *Kỹ thuật thực hiện:* tương tự như việc xác định các genotype của virus.
 
-## 5.5. Xác định kiểu gen của ký chủ
+## Xác định kiểu gen của ký chủ
 
 Các yếu tố di truyền của ký chủ cũng có vai trò trong việc đáp ứng với điều trị. Đối với bệnh viêm gan C, một yếu tố mới quan trọng trong đáp ứng điều trị được phát hiện năm 2009. Đó là một số đặc điểm di truyền của người nhiễm, gọi là SNP (Single Nucleotide
 
 Polymorphism). SNP là các vị trí xảy ra nhiều đột biến trên bộ gen của người, dẫn đến sự khác nhau giữa các cá thể. SNP có tên là rs12979860 nằm gần hay trong vùng gen IL28B trên nhiễm sắc thể 19 của người, ảnh hưởng quan trọng đến đáp ứng điều trị với interferon của người bệnh viêm gan C. Những người bệnh mang genotype khác nhau của cùng một SNP có thể đáp ứng ở mức độ khác nhau với một phương pháp điều trị. Như vậy, việc xác định genotype của các SNP ở từng người bệnh sẽ cung cấp cho bác sĩ điều trị khả năng tiên lượng tốt hơn và xác định được thời gian điều trị phù hợp. Nếu người bệnh viêm gan C có kiểu gen đồng hợp tử khi điều trị bằng interferon sẽ đáp ứng tốt hơn, ngược lại nếu mang kiểu gen dị hợp tử sẽ đáp ứng với điều trị kém hơn.
 
-## 6. NHẬN ĐỊNH KẾT QUẢ XÉT NGHIỆM
+## NHẬN ĐỊNH KẾT QUẢ XÉT NGHIỆM
 
 Khi có kết quả xét nghiệm chẩn đoán bệnh nhiễm virus, cần chú ý đến những điểm sau:
 
@@ -6229,13 +6229,13 @@ PGS.TS.BS. Cao Minh Nga
 > 2. Giải thích được cơ chế tác động của thuốc kháng virus.
 > 3. Giải thích được cơ chế kháng thuốc của virus.
 
-## 1. ĐẶC ĐIỂM CHUNG
+## ĐẶC ĐIỂM CHUNG
 
 Trong mấy thập niên gần đây, kể từ cuối thế kỷ XX đến nay, nhờ những tiến bộ vượt bậc của khoa học kỹ thuật và những thành tựu lớn lao trong lĩnh vực điều chế dược phẩm, các loại thuốc kháng virus được chấp nhận và sử dụng trong điều trị ngày càng phổ biến.
 
 Do đặc điểm sống ký sinh bắt buộc nội tế bào của virus, việc điều chế các thuốc kháng virus rất khó khăn và đều phải tuân thủ những nguyên tắc cơ bản là phải ức chế được sự nhân lên của virus một cách chọn lọc mà không ảnh hưởng đến chức năng bình thường của tế bào ký chủ, nghĩa là chỉ tác động chọn lọc cho virus mà thôi (Hình 24.1; Bảng 24.2, 24.3 và 24.4). Các thuốc kháng virus hoạt động bằng cách ức chế quá trình sao chép acid nucleic của virus, ức chế quá trình xâm nhập và cởi bỏ capsid hoặc ức chế những chức năng đặc trưng của enzym virus. Chỉ một số ít bệnh nhiễm virus có thuốc kháng virus, đó là các bệnh nhiễm virus herpes, virus cúm, HBV, HCV, HIV, RSV (virus hô hấp hợp bào),... Không có khái niệm “thuốc kháng virus phổ rộng” như kháng sinh phổ rộng tiêu diệt vi khuẩn.
 
-## 2. CƠ CHẾ TÁC ĐỘNG CỦA THUỐC KHÁNG VIRUS
+## CƠ CHẾ TÁC ĐỘNG CỦA THUỐC KHÁNG VIRUS
 
 **Sơ đồ: Hình 24.1. Cơ chế tác động của các loại thuốc kháng virus**
 
@@ -6367,7 +6367,7 @@ Với dịch bệnh Ebola năm 2014 và đại dịch COVID-19 trên qui mô to�
 
 Thuốc kháng virus ♦ 249
 
-# 4. SỰ KHÁNG THUỐC CỦA VIRUS
+# SỰ KHÁNG THUỐC CỦA VIRUS
 
 Virus có thể đột biến kháng lại các thuốc đang điều trị để sinh tồn. Có thể nhận biết sự kháng thuốc của virus qua kiểu hình là những biểu hiện lâm sàng hay xét nghiệm tổng quát hoặc qua kiểu gen bằng kỹ thuật phát hiện gen đột biến kháng thuốc.
 
@@ -6397,15 +6397,15 @@ ThS.BS. Nguyễn Thanh Liêm
 > 1. Trình bày được cấu trúc cơ bản của vi nấm.
 > 2. Trình bày được các đặc điểm sinh học của vi nấm.
 
-## 1. ĐỊNH NGHĨA
-### 1.1. Vi nấm
+## ĐỊNH NGHĨA
+### Vi nấm
 Vi nấm là những vi sinh vật có nhân và vách tế bào thực sự. Vi nấm không có diệp lục tố nên không thể tự quang hợp như cây xanh; bù lại, vi nấm có một hệ thống men rất dồi dào, nhờ đó chúng có thể lấy các chất bổ dưỡng từ cơ thể một sinh vật khác. Cấu tạo của tế bào vi nấm có thể chỉ bao gồm một tế bào hoặc ở dạng đa bào.
 
-### 1.2. Vi nấm y học
+### Vi nấm y học
 Vi nấm y học là môn học về các loại vi nấm gây bệnh cho người.
 
-## 2. Phân loại
-### 2.1. Theo ngành: Giới nấm được chia thành bảy ngành:
+## Phân loại
+### Theo ngành: Giới nấm được chia thành bảy ngành:
 - *Chytridiomycota* (nấm Roi – nấm Trứng)
 - *Blastocladiomycota*
 - *Neocallimastigomycota*
@@ -6415,7 +6415,7 @@ Vi nấm y học là môn học về các loại vi nấm gây bệnh cho ngư�
 - *Basidiomycota* (nấm Đảm).
 *Deuteromycota* (*Fungi Imperfecti* – nấm bất toàn), trước đây từng được coi là một ngành của Nấm, nhưng hiện nay chỉ được sử dụng để chỉ những loại nấm sinh sản vô tính trong phân giới Dikarya (gồm *Ascomycota* và *Basidiomycota*).
 
-### 2.2. Theo đặc điểm ký sinh
+### Theo đặc điểm ký sinh
 - Vi nấm ngoại hoại sinh (exoprophytes) lấy chất bổ từ cơ thể các sinh vật đã rữa nát ở ngoại cảnh.
 
 - Vi nấm nội hoại sinh (endosaprophytes) lại lấy từ những chất cặn bã trong cơ thể như phân, nước tiểu,...
@@ -6500,15 +6500,15 @@ Nhân tế bào có hai vai trò chính là lưu trữ vật liệu di truyền 
 
 Nhân tế bào vi nấm là nhân điển hình, có màng nhân, bên trong là chất dịch nhân có chứa hạch nhân. Cũng như nhân tế bào của vi sinh vật bậc cao, nhân tế bào vi nấm ngoài AND còn có protein và nhiều loại men. Hạch nhân của tế bào vi nấm không phải chỉ gồm một phân tử AND như ở vi khuẩn mà đã có cấu tạo nhiễm sắc thể điển hình và có quá trình phân bào nguyên nhiễm còn gọi là gián phân. Quá trình gián phân gồm 4 giai đoạn như ở vi sinh vật bậc cao. Số lượng nhiễm sắc thể trong tế bào vi nấm khác nhau tuỳ loại vi nấm. Ở *Saccharomyces serevisiae* là nhóm vi nấm hạt men phân bố rộng rãi nhất, thể đơn bội của nó có n = 17 nhiễm sắc thể, thể lưỡng bội có 2n = 34. Ngoài nhiễm sắc thể ra, trong nhân tế bào *S. serevisiae* còn có từ 50 đến 100 plasmid có cấu tạo là 1 phân tử AND hình vòng kín có kích thước 2 µm, có khả năng sao chép độc lập, mang thông tin di truyền.
 
-# 4. SINH SẢN
+# SINH SẢN
 
-## 4.1. Sinh sản hữu tính
+## Sinh sản hữu tính
 
-### 4.1.1. Vi nấm hạt men
+### Vi nấm hạt men
 
 Sinh sản hữu tính do dự phối hợp của hai tế bào hạt men để thành lập túi (ascus) và các bào tử túi (ascospores), ví dụ: trường hợp *Saccharomyces cerevisiae*, *Hansenula anomata*.
 
-### 4.1.2. Vi nấm sợi tơ
+### Vi nấm sợi tơ
 
 - Ở nấm Tảo: đưa đến sự thành lập bào tử tiếp hợp (zygospore), ví dụ: trường hợp *Zygorhynchus*
 
@@ -6516,13 +6516,13 @@ Sinh sản hữu tính do dự phối hợp của hai tế bào hạt men để 
 
 - Ở nấm Đảm: đầu tiên là thành lập tế bào đảm (basidium); nhân và tế bào chất đi theo các ống nhỏ phình to ra thành bào tử đảm (basidiospores), ví dụ: trường hợp nấm rơm *Volvaria volvacea*.
 
-## 4.2. Sinh sản vô tính
+## Sinh sản vô tính
 
-### 4.2.1. Vi nấm hạt men
+### Vi nấm hạt men
 
 Sinh sản bằng cách nảy búp của tế bào mẹ, khi búp lớn xấp xỉ tế bào mẹ thì cả hai tách ra.
 
-### 4.2.2. Vi nấm sợi tơ
+### Vi nấm sợi tơ
 
 **Sinh bào tử từ sợi tơ nấm chìm**
 
@@ -6538,7 +6538,7 @@ Từ sợi nấm mọc lên bào đài, các bào đài có thể phân nhánh. 
 
 Ngoài hình thức sinh sản trên còn một số hình thức sinh sản khác nữa. Trên cùng một loài vi nấm có thể có nhiều hình thức sinh sản khác nhau. Ví dụ như *Fusarium* có bào tử bao dày và bào tử đính. Cách phát sinh bào tử khác nhau cũng có thể có cùng ở một loại nấm.
 
-# 5. ĐẶC TÍNH NUÔI CẤY CỦA VI NẤM
+# ĐẶC TÍNH NUÔI CẤY CỦA VI NẤM
 
 Nói chung, các vi nấm rất dễ nuôi cấy, không có những đòi hỏi khó khăn như vi khuẩn. Để có thể mọc được, các vi nấm cần:
 
@@ -6549,18 +6549,18 @@ Nói chung, các vi nấm rất dễ nuôi cấy, không có những đòi hỏi
 
 Các môi trường nuôi cấy vi nấm thường được sử dụng: Sabouraud dextrose agar (SDA): peptone, dextrose, agar), BHI (Brain Heart Infusion), Bactec, Corn Meal agar, CHROMagar, Czapeck dox agar.
 
-## 5.1. Nhiệt độ ủ
+## Nhiệt độ ủ
 
 - Với vi nấm hoại sinh, nhiệt độ ủ là nhiệt độ phòng thí nghiệm (20 – 25°C)
 - Với vi nấm ký sinh, nhiệt độ ủ là nhiệt độ phòng thí nghiệm và hoặc 35 – 37°C.
 
-## 5.2. Tốc độ mọc
+## Tốc độ mọc
 
 - Vi nấm thường mọc chậm hơn vi khuẩn, nhanh nhất là vi nấm hạt men cũng phải 24 – 48 giờ. Do đó, khi muốn phân lập vi nấm từ bệnh phẩm, phải cho thêm kháng sinh vào môi trường để ức chế vi khuẩn.
 
 - Các vi nấm hoại sinh thường mọc nhanh hơn vi nấm sinh bệnh. Do đó, khi lấy bệnh phẩm cần phương pháp vô khuẩn và trong môi trường cấy phải cho thêm cycloheximide (Actidion) là một loại kháng sinh kháng vi nấm hoại sinh.
 
-## 5.3. Các vi nấm gây bệnh hay có hiện tượng biến hình (pleomorphism): khi để lâu hoặc khi cấy chuyển nhiều lần, khúm nấm chỉ còn là một đám sợi tơ màu trắng, các bào tử biến mất nên không còn đủ yếu tố để định tên nữa, ví dụ: trường hợp của *Histoplasma capsulatum*, *Epidermophyton floccosum*, *Microsporum canis*,...
+## Các vi nấm gây bệnh hay có hiện tượng biến hình (pleomorphism): khi để lâu hoặc khi cấy chuyển nhiều lần, khúm nấm chỉ còn là một đám sợi tơ màu trắng, các bào tử biến mất nên không còn đủ yếu tố để định tên nữa, ví dụ: trường hợp của *Histoplasma capsulatum*, *Epidermophyton floccosum*, *Microsporum canis*,...
 
 5.4. Một số vi nấm gây bệnh có hiện tượng nhị độ (diphasism), còn gọi là hiện tượng lưỡng hình (dimorphism): khi cấy lên môi trường giàu chất dinh dưỡng, ủ ở 37°C hoặc khi ở cơ thể ký chủ, vi nấm có dạng hạt men. Ngược lại, khi cấy lên môi trường nghèo chất dinh dưỡng, ủ ở nhiệt độ phòng thí nghiệm hoặc khi ở ngoại cảnh, vi nấm có dạng sợi tơ. Ví dụ: trường hợp *Histoplasma capsulatum*, *Sporothrix schenchii*, *Blastomyces dermatitidis*, *Paracoccidioides braziliensis*,...
 
@@ -6625,11 +6625,11 @@ ThS.BS. Nguyễn Thanh Liêm
 > 2. Trình bày được đáp ứng miễn dịch thích nghi chống vi nấm.
 > 3. Giải thích các cơ chế né tránh đáp ứng miễn dịch của vi nấm.
 
-## 1. MIỄN DỊCH BẨM SINH CHỐNG VI NẤM
+## MIỄN DỊCH BẨM SINH CHỐNG VI NẤM
 
 Giống như các vi sinh vật khác, vi nấm sau khi tiếp xúc với cơ thể sẽ bị hệ thống miễn dịch bẩm sinh ngăn cản và tiêu diệt vi nấm ngay lập tức, không cho vi nấm xâm nhập sâu vào cơ thể chúng ta để gây bệnh. Hàng rào bảo vệ cơ thể của miễn dịch bẩm sinh bao gồm: hàng rào vật lý; hàng rào hóa học; hàng rào vi sinh vật và hàng rào tế bào.
 
-### 1.1. Hàng rào vật lý
+### Hàng rào vật lý
 
 - Tế bào lông chuyển: quan trọng nhất là các lông chuyển đường hô hấp, liên tục quét sạch vi nấm ra khỏi đường hô hấp.
 - Phản xạ hắt hơi: đây là phản xạ có lợi nhằm tống tất cả các tác nhân gây hại đi vào đường hô hấp. Vì vậy, khi chúng ta tiếp xúc với môi trường ẩm thấp, là nơi tồn tại rất nhiều bào tử vi nấm lơ lửng trong không khí, chúng ta hay bị hắt hơi.
@@ -6637,7 +6637,7 @@ Giống như các vi sinh vật khác, vi nấm sau khi tiếp xúc với cơ th
 - Màng nhầy ở niêm mạc: màng này sẽ bám dính lấy vi nấm, không cho vi nấm di chuyển xa hơn. Sau đó phối hợp với các cơ chế khác để tiêu diệt vi nấm.
 - Nhiệt độ: vi nấm thường phát triển tốt ở 25 – 35°C. Do đó, nhiệt độ của cơ thể cũng góp phần cản trở sự phát triển của vi nấm bên trong cơ thể. Vì vậy, các vi nấm gây bệnh nội tạng phải có khả năng tồn tại được ở nhiệt độ 37°C.
 
-### 1.2. Hàng rào hóa học
+### Hàng rào hóa học
 
 - pH thấp ở da, niêm mạc, dịch âm đạo, dịch dạ dày cản trở vi nấm phát triển
 - pH cao ở một số dịch khác như ở tá tràng, ruột cũng không thuận lợi cho vi nấm phát triển
@@ -6649,13 +6649,13 @@ Giống như các vi sinh vật khác, vi nấm sau khi tiếp xúc với cơ th
 
 - Cả ba con đường hoạt hóa bổ thể đều có khả năng hoạt hóa để tiêu diệt vi nấm. Những mảnh $C_3$ khi hoạt hóa sẽ gắn trên bề mặt tế bào vi nấm, opsonin hóa để bạch cầu mast và bạch cầu đa nhân ái kiềm, cũng như hình thành các phức hợp miễn dịch gây hại khác.
 
-### 1.3. Hàng rào vi sinh vật
+### Hàng rào vi sinh vật
 
 - Các vi sinh vật thường trú trên da và niêm mạc, sống hoại sinh, sẽ kìm hãm sự phát triển quá mức của nhau, nên những vi sinh vật này sẽ có tác dụng bảo vệ cơ thể khỏi vi nấm gây bệnh.
 
 - Khi có sự suy giảm số lượng của các vi sinh vật này sẽ làm mất sự cân bằng của các vi sinh vật thường trú trên da và niêm mạc, tạo cơ hội cho các vi nấm tăng sinh và gây bệnh.
 
-### 1.4. Hàng rào tế bào
+### Hàng rào tế bào
 
 Sau khi vi nấm đã thoát qua được hàng rào vật lý, hóa học và vi sinh vật thì vi nấm sẽ phải đối mặt với hàng rào tế bào. Hàng rào tế bào tham gia trong cơ chế miễn dịch bẩm sinh sẽ tác dụng tức thì sau khi tiếp xúc với mầm bệnh vi nấm. Hàng rào tế bào chống vi nấm bao gồm các tế bào chính yếu sau đây:
 
@@ -6666,7 +6666,7 @@ Sau khi vi nấm đã thoát qua được hàng rào vật lý, hóa học và v
 - Bạch cầu đa nhân ái kiềm
 - Tế bào giết tự nhiên (NK).
 
-#### 1.4.1. Đại thực bào
+#### Đại thực bào
 
 - Hoạt tính kháng nấm phụ thuộc vào vị trí đại thực bào được biệt hóa và tình trạng được hoạt hóa của đại thực bào bởi các cytokin. Đặc biệt là các đại thực bào được hoạt hóa bởi các cytokin có nguồn gốc từ tế bào lympho, trong các cytokin này quan trọng nhất là interferon-$\gamma$. Phần lớn vi nấm gây bệnh nội tạng sẽ xâm nhập vào cơ thể người bệnh từ đường hô hấp, nên các đại thực bào phế nang có vai trò tiêu diệt vi nấm quan trọng nhất trong số các đại thực bào.
 
@@ -6696,13 +6696,13 @@ nấm *Histoplasma capsulatum*, sau khi bị bắt bởi đại thực bào, vi 
 | TLR4 | O-linked mannans | *Candida albicans* |
 | NLRP3 | B-(1,3)-glucan | *aspergillus fumigatus*, *Candida albicans* |
 
-### 1.4.2. Tế bào tua
+### Tế bào tua
 
 - Đối với vi nấm *Cryptococcus* cần được opsonin bởi bổ thể hoặc kháng thể trước khi thực bào
 - Đối với vi nấm khác các receptor của tế bào tua có thể nhận diện qua các ligand trên bề mặt tế bào nấm
 - Hình thái vi nấm có thể ảnh hưởng đến đáp ứng miễn dịch của tế bào tua: *Candida albicans* và bào tử của *Aspergillus fumigatus* là Th1, các nấm sợi khác là Th2.
 
-### 1.4.3. Bạch cầu đa nhân trung tính
+### Bạch cầu đa nhân trung tính
 
 - Nhanh chóng tới vị trí nhiễm nấm, chủ yếu liên quan đến vi nấm dạng sợi
 - Gắn lên bề mặt vi nấm đã được opsonin bởi bổ thể $C_3$ hoặc kháng thể IgG thông qua các receptor
@@ -6743,7 +6743,7 @@ Chủ yếu liên quan đến các bệnh vi nấm gây dị ứng như viêm xo
 
 Kháng thể kháng *Cryptococcus* dọn sạch glucuronoxylomannan có hại, làm giảm phóng thích glucuronoxylomannan từ bao nang và loại bỏ nhiều ảnh hưởng ức chế miễn dịch của glucuronoxylomannan.
 
-## 2.2. Miễn dịch qua trung gian tế bào
+## Miễn dịch qua trung gian tế bào
 
 - Đóng vai trò quan trọng trong miễn dịch chống lại vi nấm *C. neoformans* và các loại nấm nhị hình
 - Tham gia bảo vệ chống lại vi nấm ngoài da
@@ -6802,8 +6802,8 @@ MHC-peptide được trình diễn trên bề mặt tế bào, phức hợp này
     + Phản ứng qua trung gian IgE đối với dị ứng nguyên là vi nấm có vai trò trong những cơn hen
     + Kháng thể đặc hiệu IgE, IgG kháng vi nấm là nguyên nhân gây viêm xoang mũi mạn tính.
 
-# 3. CƠ CHẾ NÉ TRÁNH MIỄN DỊCH CỦA VI NẤM
-## 3.1. Tàng hình (Stealth)
+# CƠ CHẾ NÉ TRÁNH MIỄN DỊCH CỦA VI NẤM
+## Tàng hình (Stealth)
 - Che dấu hoặc thay đổi kháng nguyên bề mặt.
 - Sự thay đổi kháng nguyên của vi nấm liên quan đến glycoprotein bề mặt của *Pneumocystis jirovecii*, cho phép vi nấm điều chỉnh và né tránh đáp ứng miễn dịch bẩm sinh của ký chủ
 - Né tránh đại thực bào:
@@ -6811,11 +6811,11 @@ MHC-peptide được trình diễn trên bề mặt tế bào, phức hợp này
     + Tạo bao nang bao quanh (*C. neoformans*)
     + Thay đổi hình dạng (chuyển sang dạng sợi).
 
-## 3.2. Kiểm soát (Control)
+## Kiểm soát (Control)
 - Ức chế đáp ứng miễn dịch, hình thành các đáp ứng miễn dịch không có khả năng chống lại vi nấm
 - Mất thành phần 1,3-α-glucan: vi nấm *Histoplasma capsulatum* có đặc tính kiểm soát hệ thống miễn dịch của ký chủ bằng cách làm mất thành phần 1,3-α-glucan, khi đó vi nấm không có khả năng gây bệnh và lẩn trốn bên trong đại thực bào. Ngược lại, nếu có đủ thành phần 1,3-α-glucan trong cấu trúc thành tế bào vi nấm thì vi nấm sẽ bị hệ thống miễn dịch phát hiện và tiêu diệt. Khi có đủ thành phần 1,3-α-glucan thì vi nấm mới có khả năng gây bệnh cho ký chủ.
 
-## 3.3. Tấn công (Attack)
+## Tấn công (Attack)
 Trình diện trên bề mặt vi nấm hoặc tiết ra các phân tử (độc tố, các men protease) có khả năng gây hại hoặc chống lại hàng rào miễn dịch đặc hiệu của ký chủ.
 
 # CÂU HỎI TỰ LƯỢNG GIÁ
@@ -6870,18 +6870,18 @@ ThS.BS. Nguyễn Thanh Liêm
 > 2. Giải thích được cơ chế gây bệnh của vi nấm ngoài da.
 > 3. Giải thích được cơ chế gây bệnh của một số vi nấm gây bệnh nội tạng.
 
-## 1. HÀNG RÀO BẢO VỆ CỦA CƠ THỂ
+## HÀNG RÀO BẢO VỆ CỦA CƠ THỂ
 Hàng rào bảo vệ cơ thể bao gồm:
 - Hệ thống miễn dịch bẩm sinh: hàng rào vật lý, hóa học, vi sinh vật và tế bào
 - Hệ thống miễn dịch thích nghi: miễn dịch dịch thể và miễn dịch qua trung gian tế bào.
 
-## 2. KHẢ NĂNG GÂY BỆNH CỦA VI NẤM
+## KHẢ NĂNG GÂY BỆNH CỦA VI NẤM
 - Vi nấm gây bệnh thật sự là những vi nấm có độc lực đủ mạnh để vượt qua hàng rào bảo vệ của cơ thể và sẽ gây bệnh nặng hơn khi hệ thống miễn dịch bị suy giảm miễn dịch
 - Vi nấm gây bệnh cơ hội là những vi nấm sống hoại sinh trên da, niêm mạc hoặc ngoài môi trường. Những vi nấm này chỉ gây bệnh khi có cơ hội như cơ địa suy giảm miễn dịch, thay đổi môi trường nội môi,...
 
 Khi có sự mất cân bằng giữa hệ thống miễn dịch của cơ thể và độc lực của vi nấm thì vi nấm sẽ gây bệnh. Tùy vào vị trí gây bệnh mà người ta sẽ chia thành vi nấm thành ba loại: vi nấm ngoại biên, vi nấm ngoài da và vi nấm nội tạng.
 
-## 3. CƠ CHẾ GÂY BỆNH CỦA VI NẤM NGOẠI BIÊN
+## CƠ CHẾ GÂY BỆNH CỦA VI NẤM NGOẠI BIÊN
 Bệnh vi nấm ngoại biên là bệnh do những vi nấm ký sinh trên trên bề mặt cơ thể (da, tóc, lông, giác mạc, ống tai ngoài,...). Bệnh thường lành tính và chẩn đoán tương đối dễ dàng bằng lâm sàng và quan sát trực tiếp bệnh phẩm. Các vi nấm ngoại biên thường chỉ gây bệnh khi có các yếu tố thuận lợi như: chấn thương mắt (gây loét giác mạc), chấn thương ống tai ngoài khi lấy ráy tai (gây viêm ống tai), thay đổi pH, tăng tiết mồ hôi, sử dụng kem có nhiều chất béo, thay đổi nội tiết tố (gây bệnh lang ben). Nguồn vi nấm gây bệnh của vi nấm ngoại biên có thể là những vi nấm sống hoại sinh sẵn trên da và niêm mạc, từ môi trường đất, cây cỏ hoặc lây nhiễm từ người. Vi nấm gây bệnh sử dụng nguồn keratin sẵn có trên da để phát triển. Trong phần này, chúng ta chỉ khảo sát cơ chế gây bệnh lang ben gây ra do vi nấm *Malassezia furfur*.
 
 - Vi nấm *Malassezia furfur* gây bệnh ở lớp thượng bì. *Malassezia furfur* là một loại vi nấm hạt men ưa chất béo, ưa keratin, sống hoại sinh ở da người bình thường. Bệnh
@@ -6926,11 +6926,11 @@ thường lành tính nhưng hay tái phát và làm giảm thẩm mỹ. Ngườ
 
 - Các men khác như các men thủy phân: lipase, ceramidase,... cũng góp phần cho vi nấm tồn tại và phát triển.
 
-# 5. CƠ CHẾ GÂY BỆNH CỦA VI NẤM NỘI TẠNG
+# CƠ CHẾ GÂY BỆNH CỦA VI NẤM NỘI TẠNG
 
 Vi nấm gây bệnh nội tạng phần lớn xâm nhập vào cơ thể qua đường hô hấp hoặc các vết trầy xước trên da, niêm mạc do chấn thương hoặc thủ thuật. Sau khi vượt qua các hàng rào bảo vệ của cơ thể ký chủ, vi nấm sẽ bắt đầu phát triển và gây bệnh.
 
-## 5.1. Hướng phát triển của vi nấm sau khi xâm nhập cơ thể ký chủ
+## Hướng phát triển của vi nấm sau khi xâm nhập cơ thể ký chủ
 
 - Tại chỗ hoặc theo dòng máu tới cơ quan khác
 
@@ -6938,7 +6938,7 @@ Vi nấm gây bệnh nội tạng phần lớn xâm nhập vào cơ thể qua đ
 
 - Phát triển thành hạt men hoặc nấm sợi.
 
-## 5.2. Vi nấm điều chỉnh độ pH ở môi trường xung quanh vi nấm
+## Vi nấm điều chỉnh độ pH ở môi trường xung quanh vi nấm
 
 Vi nấm dạng hạt men ký sinh nội tế bào tồn tại được bên trong đại thực bào nhờ vào một số cơ chế, trong đó có khả năng điều chỉnh độ pH của vi nấm:
 
@@ -7010,12 +7010,12 @@ Một thay đổi quan trọng ở thành tế bào vi nấm của một số lo
 
 Loại và mức độ glycosyl hóa của các mannoprotein trên bề mặt tế bào vi nấm *Candida* ảnh hưởng tới tính kỵ nước của tế bào vi nấm, làm cho *Candida* bám dính vào tế bào biểu mô. Trên lâm sàng sẽ thấy tổn thương do *Candida* là những mảng trắng bám chặt vào lớp niêm mạc của ký chủ.
 
-### 5.6.4. Tiết các enzyme (men)
+### Tiết các enzyme (men)
 - Cũng như các vi nấm khác, khả năng tiết ra các enzyme ảnh hưởng đến khả năng gây bệnh của *Candida*.
 - Một số tiết enzyme aspartyl proteinase, thủy phân protein của ký chủ liên quan tới hàng rào bảo vệ của ký chủ, phá thủng hàng rào bảo vệ của mô liên kết.
 - Một số tiết phospholipase làm tổn thương tế bào ký chủ, giúp *Candida* xâm lấn mô.
 
-## 5.7. Cơ chế gây bệnh của *Cryptococcus neoformans*
+## Cơ chế gây bệnh của *Cryptococcus neoformans*
 - Đường xâm nhập chính vào cơ thể ký chủ là đường hô hấp từ những bào tử vi nấm ngoài môi trường, những bào tử vi khi ở ngoài môi trường thường có kích thước rất nhỏ (3 µm) nên có khả năng vào sâu trong phế nang. Những bào tử khi ở ngoài môi trường có lớp bao nang (capsule) rất mỏng.
 - Khả năng gây bệnh phụ thuộc vào hàng rào bảo vệ của ký chủ và động lực của vi nấm.
 - Bao nang của vi nấm chỉ phát triển đầy đủ khi vi nấm đã di chuyển tới phế nang. Tại phế nang, vi nấm sẽ bị phát hiện bởi các tế bào trình diện kháng nguyên là đại thực bào và tế bào tua. Vai trò chính của đại thực bào là nuốt tế bào vi nấm và tiêu diệt chúng, nhưng hiệu quả loại bỏ vi nấm ra khỏi tế bào thì kém. Đại thực bào có khả năng sản xuất các monokin tiền viêm (IFN-α, Il-1β, IL6) để chiêu dụ các bạch cầu đa nhân trung tính, bạch cầu mono, tế bào NK và các tế bào lympho tới phổi để tham gia tiêu diệt vi nấm nội bào và ngoại bào.
@@ -7127,7 +7127,7 @@ ThS.BS. Nguyễn Thanh Liêm
 > 2. Trình bày nguyên lý của ba nhóm kỹ thuật xét nghiệm tìm vi nấm.
 > 3. Trình bày ba kỹ thuật xét nghiệm thường được sử dụng để tìm vi nấm trong bệnh phẩm.
 
-## 1. CÁCH LẤY BỆNH PHẨM (MẪU)
+## CÁCH LẤY BỆNH PHẨM (MẪU)
 Để kết quả tìm vi nấm được chính xác, khi lấy mẫu xét nghiệm phải đảm bảo các nguyên tắc sau:
 
 - Người nghi bị bệnh nhiễm vi nấm không được sử dụng thuốc kháng nấm trước khi làm xét nghiệm. Vì nếu dùng thuốc, vi nấm biến mất trên bệnh phẩm, sẽ cho kết quả âm tính giả hoặc khi soi thấy vi nấm nhưng khi cấy vi nấm sẽ không mọc. Nếu đã lỡ dùng thuốc kháng nấm thì nên tạm ngưng 1 – 2 tuần trước khi lấy bệnh phẩm.
@@ -7135,7 +7135,7 @@ ThS.BS. Nguyễn Thanh Liêm
 - Lấy đúng mẫu: đúng vị trí và đúng bệnh phẩm thích hợp. Như trong trường hợp nghi ngờ viêm não màng não do *Cryptococcus neoformans* chúng ta phải xét nghiệm dịch não tủy.
 - Lấy đủ mẫu để soi, cấy và các xét nghiệm khác kèm theo. Nếu lấy mẫu không đủ sẽ dễ cho kết quả âm tính giả.
 
-### 1.1. Bệnh do vi nấm ngoại biên
+### Bệnh do vi nấm ngoại biên
 **1.1.1. Lang ben:** dùng dao phẫu thuật cạo nhẹ nhàng vùng da nhiễm nấm, là những vùng da có thay đổi sắc tố và có những bột mịn bám trên bề mặt da hoặc dùng băng keo trong dán lên vị trí da nghi nhiễm vi nấm.
 **1.1.2. Trứng tóc đen:** cắt một ít tóc có những hạt trứng tóc bám trên đó, cho vào hộp petri vô trùng.
 **1.1.3. Viêm giác mạc do vi nấm:** cạo lấy một mảnh vết loét ở giác mạc, cho vào một ống nghiệm chứa dung dịch NaCl 0,9% vô trùng. Bệnh phẩm phải được lấy bởi bác sĩ chuyên khoa mắt để tránh làm tổn thương những vùng mô lành.
@@ -7171,14 +7171,14 @@ ThS.BS. Nguyễn Thanh Liêm
 
 1.3.10. Bệnh vi nấm lan tỏa: các trường hợp nhiễm vi nấm nội tạng như: Talaromyces marneffei, Histoplasma capsulatum, ... thường có biểu hiện toàn thân, tổn thương dễ thấy, nhất là các nốt sẩn dưới da. Bệnh phẩm trong trường hợp này là làm phết ấn mô. Dùng kim nhỏ đâm xuyên qua những nốt sẩn cho dịch và máu chảy ra, lấy tăm bông phết dịch tiết từ vết thương cấy vào môi trường cấy vi nấm, sau đó lấy một miếng lam ấn lên vùng có dịch tiết rỉ ra để dịch này trải đều trên miếng lam
 
-## 2. VẬN CHUYỂN BỆNH PHẨM
+## VẬN CHUYỂN BỆNH PHẨM
 
 - Càng sớm càng tốt. Việc vận chuyển sớm bệnh phẩm sẽ giúp xử lý bệnh phẩm sớm, từ đó cho ra kết quả chính xác. Khi xử lý bệnh phẩm trễ sẽ dễ cho kết quả âm tính giả đối với những vi nấm không tồn tại được lâu ở môi trường bên ngoài hoặc cho kết quả dương tính giả đối với các trường hợp vi nấm sống hoại sinh như *Candida*.
 - Bệnh phẩm phải đựng trong thùng chứa thích hợp, đảm bảo an toàn sinh học khi vận chuyển
 - Kèm theo phiếu chỉ định, nếu kèm theo tóm tắt bệnh án của người bệnh càng tốt. Điều này sẽ giúp người thực hiện xét nghiệm lựa chọn phương pháp xét nghiệm tìm vi nấm phù hợp hơn.
 - Nhiệt độ bảo quản trong thời gian ngắn đối với vi nấm là 4°C, ở nhiệt độ này vi nấm sẽ phát triển chậm lại nên sẽ đảm bảo hình dạng cũng như số lượng vi nấm ban đầu.
 
-## 3. KỸ THUẬT XÉT NGHIỆM TÌM VI NẤM
+## KỸ THUẬT XÉT NGHIỆM TÌM VI NẤM
 
 Ba kỹ thuật xét nghiệm tìm vi nấm thường được sử dụng bao gồm:
 
@@ -7186,45 +7186,45 @@ Ba kỹ thuật xét nghiệm tìm vi nấm thường được sử dụng bao g
 - Gián tiếp: chẩn đoán vi nấm dựa vào phản ứng sinh hóa, miễn dịch học
 - Sinh học phân tử.
 
-### 3.1. Vi nấm học
+### Vi nấm học
 
-#### 3.1.1. Soi trực tiếp với nước muối sinh lý
+#### Soi trực tiếp với nước muối sinh lý
 
 - Bệnh phẩm: là huyết trắng, phết họng, đàm, phân, các loại dịch tiết khác
 - Hòa loãng bệnh phẩm vào nước muối sinh lý, nhỏ lên lame kính, đậy lamelle lên, rồi quan sát dưới kính hiển vi.
 
-#### 3.1.2. Soi trực tiếp với KOH
+#### Soi trực tiếp với KOH
 
 - Dùng trong trường hợp bệnh phẩm rắn, dày như: da, tóc, móng, mô sinh thiết
 - Dùng dung dịch KOH 10 – 20% để làm trong bệnh phẩm
 - Đặt mảnh bệnh phẩm lên phiến kính, nhỏ một giọt dung dịch KOH 10-20%, đậy lamelle, hơ trên ngọn lửa đèn cồn cho phiến kính ấm lên, quan sát sau 5 phút; hoặc để ở nhiệt độ phòng, chờ 45 phút rồi quan sát dưới kính hiển vi. KOH làm cho bệnh phẩm trong, từ đó có thể quan sát rõ vi nấm ở bên trong.
 
-### 3.1.3. Nhuộm mực tàu
+### Nhuộm mực tàu
 - Nhuộm mực tàu để chẩn đoán *Cryptococcus neoformans*. Nhỏ 1 giọt bệnh phẩm (dịch não tủy, đàm,...) lên phiến kính, nhỏ 1 giọt mực tàu bên cạnh. Dùng một góc lamelle hòa 2 giọt đều vào nhau. Đậy lamelle và quan sát dưới kính hiển vi.
 - Trong trường hợp soi dịch não tủy, nên quay ly tâm dịch não tủy trước khi soi để tăng mật độ vi nấm lên, giúp tìm vi nấm dễ dàng hơn.
 
-### 3.1.4. Nhuộm Giemsa
+### Nhuộm Giemsa
 - Nhuộm tìm vi nấm ký sinh nội tế bào như *Talaromyces marneffei*, *Histoplasma capsulatum*. Bệnh phẩm lấy từ phết máu, tủy xương, phết ấn mô.
 - Nhuộm thấy thể hoạt động hoặc các thể bên trong bào nang của vi nấm *Pneumocystis jirovecii*. Bệnh phẩm lấy từ đàm hoặc từ dịch rửa phế quản.
 
-### 3.1.5. Nhuộm Gomori methenamine silver (GMS)
+### Nhuộm Gomori methenamine silver (GMS)
 Phương pháp nhuộm này có ưu điểm là cho phép quan sát được thành bào nang của vi nấm *Pneumocystis jirovecii*.
 
-### 3.1.6. Nhuộm huỳnh quang
+### Nhuộm huỳnh quang
 - Phương pháp này sẽ dùng kháng thể đơn dòng đã được đánh dấu huỳnh quang. Sau khi nhuộm cần phải quan sát dưới kính hiển vi huỳnh quang.
 - Phương pháp này thường được ứng dụng để tìm thành bào nang của vi nấm *Pneumocystis jirovecii*.
 
-### 3.1.7. Nhuộm HE VÀ PAS
+### Nhuộm HE VÀ PAS
 - Đây là phương pháp nhuộm để tìm vi nấm ký sinh trong mô, như trường hợp bướu nấm *Aspergillus* ở phổi.
 - Bệnh phẩm sẽ được nhuộm và cắt lát theo phương pháp mô học, giải phẫu bệnh.
 
-### 3.1.8. Nhuộm Lactophenol cotton blue (LPCB)
+### Nhuộm Lactophenol cotton blue (LPCB)
 Phương pháp này thường được áp dụng để nhuộm mẫu vi nấm từ canh cấy, giúp bảo quản mẫu vật để quan sát vi thể. Ứng dụng chủ yếu trong học tập và nghiên cứu. Phẩm nhuộm trong trường hợp này gồm ba thành phần chính sau:
 - Phenol: diệt tế bào nấm
 - Lactic acid: bảo quản
 - Cotton blue: nhuộm chitin.
 
-### 3.1.9. Cấy vi nấm
+### Cấy vi nấm
 - Cấy vi nấm trên các môi trường nhân tạo (BHI, Sabouraud,...), giúp vi nấm tăng sinh về số lượng, đồng thời tạo ra những bào tử có các đặc điểm riêng biệt, giúp định danh vi nấm. Môi trường kinh điển để phân lập vi nấm là Sabouraud. Tuy nhiên, để thuận tiện cho việc phân lập các tác nhân khác kèm theo (vi trùng) người ta có thể cấy bệnh phẩm trên
 
 môi trường tìm vi trùng, sau khi phát hiện thấy có vi nấm mọc sẽ cấy chuyển sang môi trường Sabouraud sau. Cấy trên môi trường vi trùng vi nấm mọc với tốc độ chậm hơn.
@@ -7239,9 +7239,9 @@ môi trường tìm vi trùng, sau khi phát hiện thấy có vi nấm mọc s�
 
 - Thời gian cấy trung bình 1 – 2 tuần. Tuy nhiên, có những vi nấm mọc rất nhanh, chỉ cần 2 – 3 ngày; cũng có vi nấm mọc rất chậm cần tới 4 tuần như *Histoplasma capsulatum* và các vi nấm ngoài da.
 
-## 3.2. Kỹ thuật gián tiếp
+## Kỹ thuật gián tiếp
 
-### 3.2.1. Các phản ứng sinh hóa
+### Các phản ứng sinh hóa
 
 Một số vi nấm, đặc biệt là vi nấm hạt men như *Candida*, *Cryptococcus* sau khi cấy phân lập được từ bệnh phẩm cần làm thêm các phản ứng sinh hóa để định danh chính xác tên vi nấm gây bệnh. Các phản ứng sinh hóa sau khi xảy ra sẽ có các chỉ thị màu hoặc sinh hơi, từ đó đối chiếu với bộ khóa có sẵn sẽ giúp định danh vi nấm. Các phản ứng sinh hóa thường được ứng dụng gồm:
 
@@ -7251,7 +7251,7 @@ Một số vi nấm, đặc biệt là vi nấm hạt men như *Candida*, *Crypt
 
 - Urease.
 
-### 3.2.2. Miễn dịch tìm kháng thể
+### Miễn dịch tìm kháng thể
 
 - Tìm kháng thể trong huyết thanh của một số vi nấm như: *Histoplasma capsulatum*, *Candida*, *Aspergillus*,...
 
@@ -7273,7 +7273,7 @@ Một số vi nấm, đặc biệt là vi nấm hạt men như *Candida*, *Crypt
 - Tìm kháng nguyên Mp1p của *Talaromyces marneffei*
 - Tìm thành phần glucuoronoxelomannan, LFA là test nhanh xác định thành phần glucuoronoxelomannan trong bao nang polysaccharide của vi nấm *Cryptococcus*.
 
-## 3.3. Sinh học phân tử
+## Sinh học phân tử
 
 - Có thể xác định vi nấm trực tiếp từ bệnh phẩm. Giúp chẩn đoán những trường hợp mật độ vi nấm thấp trong máu, dịch não tủy, cũng như các vị trí vô trùng khác, với kỹ thuật này có thể phát hiện mật độ vi nấm trong máu dưới 1 CFU/mL.
 - Hoặc giúp định danh chính xác vi nấm sau khi phân lập vi nấm từ canh cấy. Tuy nhiên, phương pháp này cần nhiều thời gian và công sức với chi phí cũng còn khá cao so với các phương pháp khác.
@@ -7335,14 +7335,14 @@ D. Dán băng keo trong lên sang thương
 > 3. Trình bày được dược động học của các thuốc kháng nấm và ứng dụng lâm sàng.
 > 4. Trình bày các độc tính thường gặp của thuốc kháng nấm.
 
-## 1. PHÂN LOẠI THUỐC KHÁNG NẤM
+## PHÂN LOẠI THUỐC KHÁNG NẤM
 
-### 1.1. Theo đường dùng thuốc
+### Theo đường dùng thuốc
 
 - Tác dụng toàn thân: thuốc kháng nấm thường sẽ có tác dụng toàn thân khi thuốc được đưa vào cơ thể qua đường tiêm (thường ở dạng truyền tĩnh mạch) hoặc đường uống.
 - Tác dụng tại chỗ: tác dụng tại vị trí thuốc tiếp xúc với cơ thể dưới dạng viên đặt âm đạo, kem, nhũ dịch, mỡ, bột, xịt.
 
-### 1.2. Theo vị trí đích của thuốc
+### Theo vị trí đích của thuốc
 
 Mỗi loại thuốc kháng nấm sẽ có một vị trí tác động chính lên tế bào vi nấm. Dựa vào vị trí tác động này của thuốc, người ta chia thuốc kháng nấm theo vị trí đích của thuốc gồm các vị trí sau:
 
@@ -7351,9 +7351,9 @@ Mỗi loại thuốc kháng nấm sẽ có một vị trí tác động chính l
 - Nhân tế bào
 - Các vị trí khác còn lại.
 
-## 2. VỊ TRÍ ĐÍCH CỦA CÁC THUỐC KHÁNG NẤM
+## VỊ TRÍ ĐÍCH CỦA CÁC THUỐC KHÁNG NẤM
 
-### 2.1. Thành tế bào
+### Thành tế bào
 
 Trong trường hợp này, thành tế bào là vị trí bị ảnh hưởng bởi thuốc kháng nấm, tế bào vi nấm dưới tác động của những thuốc thuộc nhóm này sẽ không tổng hợp được những chất trọng yếu trong cấu trúc của thành tế bào vi nấm, hậu quả cuối cùng sẽ gây ly giải tế bào vi nấm. Tuy nhiên, vị trí thuốc gắn vào lại nằm ở những kênh tổng hợp glucan và chitin trên màng sinh chất.
 
@@ -7366,21 +7366,21 @@ Trong trường hợp này, thành tế bào là vị trí bị ảnh hưởng b
 
 - Ức chế sinh tổng hợp ergosterol. Có nhóm Allynamines, Imidazoles, Triazoles, Tetrazole.
 
-## 2.3. Nhân tế bào
+## Nhân tế bào
 
 - Ức chế tổng hợp DNA/RNA. Có nhóm Pyrimidine: Flucytosine
 
 - Ức chế sự phân bào. Có Griseofulvine.
 
-## 2.4. Vị trí khác
+## Vị trí khác
 
 - Ức chế tổng hợp protein: Sordarins, Azasordarins, Sertraline
 
 - Ức chế gắn kết Calmodulin với Calcineurin: Tamoxifen.
 
-# 3. ĐẶC ĐIỂM CỦA TỪNG NHÓM THUỐC KHÁNG NẤM
+# ĐẶC ĐIỂM CỦA TỪNG NHÓM THUỐC KHÁNG NẤM
 
-## 3.1. Echinocandins
+## Echinocandins
 
 - Thuốc kháng nấm trong nhóm này có tác dụng ức chế tổng hợp $\beta$-(1,3) glucan bằng cách ức chế $\beta$-(1,3) glucan synthase. Đưa đến tăng tính thấm thành tế bào và ly giải tế bào.
 
@@ -7390,13 +7390,13 @@ Trong trường hợp này, thành tế bào là vị trí bị ảnh hưởng b
 
 - Độc tính: viêm gan; phản ứng khi truyền thuốc: sốt, nhức đầu, buồn nôn,...
 
-## 3.2. Azoles
+## Azoles
 
 Tùy vào số lượng hiện diện của nguyên tử nitơ trong cấu trúc vòng của phân tử azole, người ta chia nhóm này thành: Imidazole (diazole), Triazole, Tetrazole.
 
 Cơ chế chung của nhóm này là ức chế các enzyme phụ thuộc cytochrom P450 của vi nấm là 14-$\alpha$ demethylase, một loại enzyme cần thiết cho việc chuyển đổi lanosterol thành ergosterol, dẫn đến ức chế tổng hợp ergosterol của tế bào vi nấm.
 
-### 3.2.1. Ketoconazole
+### Ketoconazole
 
 - Thuộc nhóm Imidazole. Thuốc ức chế 14-$\alpha$ demethylase, dẫn đến ngăn cản tổng hợp ergosterol của tế bào vi nấm. Hậu quả là thay đổi tính thấm của màng tế bào, ức chế chức năng màng tế bào và ức chế sự phát triển của tế bào vi nấm.
 
@@ -7413,10 +7413,10 @@ Cơ chế chung của nhóm này là ức chế các enzyme phụ thuộc cytoch
     + Làm tăng độc tính của thuốc kết hợp cùng chuyển hóa qua P450
     + Buồn nôn, chán ăn, dị ứng, tăng men gan.
 
-### 3.2.2. Clotrimazole và miconazole
+### Clotrimazole và miconazole
 Là những thuốc thuộc nhóm Imidazoles dùng ngoài. Bôi ngoài da chỉ hấp thu 0,5%; bôi âm đạo, hấp thu 3 – 10%.
 
-### 3.2.3. Itraconazole
+### Itraconazole
 - Phổ kháng nấm: *Talaromyces marneffei*, *Histoplasma capsulatum*, *Sporothrix schenckii*, một số loài *Candida non-albicans*, các vi nấm ngoài da, lang ben.
 - Dược động học:
     + Hấp thu qua đường uống khoảng 30%, hấp thu tối đa ngay sau khi ăn hoặc dùng chung với nước uống có tính acid
@@ -7465,10 +7465,10 @@ Là những thuốc thuộc nhóm Imidazoles dùng ngoài. Bôi ngoài da chỉ 
 + Tổn thương ống thận, đưa đến suy thận
 + Tăng thải $\text{K}^+$, $\text{Mg}^{2+}$
 + Thiếu máu do giảm sản xuất erythropoietin của thận.
-### 3.3.2. Nystatin
+### Nystatin
 - Tương tự amphotericin B cả về cấu trúc và cơ chế tác dụng, nhưng độc hơn nên chỉ để dùng ngoài vì không hấp thu qua da và niêm mạc.
 - Tác dụng điều trị các loại vi nấm *Candida* sp. ở miệng, âm đạo và kẽ da.
-## 3.4. Allylamines
+## Allylamines
 - Một thuốc quan trọng thuộc nhóm này là terbinafine
 - Cơ chế: ức chế squalene epoxidase, một enzyme cần để tổng hợp ergosterol, làm cho enzyme này không gắn kết vào được hệ thống cytochrome P450. Do đó, vừa có tác dụng diệt vi nấm vừa có tác dụng kìm hãm sự phát triển của vi nấm.
 - Phổ kháng nấm: các vi nấm ngoài da, lang ben, *Candida* ở da.
@@ -7479,7 +7479,7 @@ Là những thuốc thuộc nhóm Imidazoles dùng ngoài. Bôi ngoài da chỉ 
 - Đào thải chủ yếu qua nước tiểu ($70 - 75\%$) và phân
 + Thời gian bán hủy là 17 giờ
 - Độc tính chủ yếu ở gan, dị ứng.
-### 3.5. Griseofulvin
+### Griseofulvin
 - Cơ chế tác dụng: griseofulvin gắn vào protein tiểu quản, làm gãy thoi phân bào nên kìm hãm sự phát triển của nấm
 - Phổ kháng nấm: hiệu quả đối với các vi nấm ngoài da
 - Dược động học: hấp thu qua đường tiêu hóa thay đổi theo dạng thuốc và thức ăn. Chế phẩm siêu tinh thể có sinh khả dụng gấp rưỡi loại bột vi tinh thể. Thức ăn có mỡ sẽ dễ hấp thu vì thuốc không tan trong nước. Thuốc tích lũy trong tế bào tiền thân của keratin nên có tác dụng kháng lại sự xâm nhập trở lại của vi nấm.
@@ -7591,11 +7591,11 @@ Các giun hình ống đã được Rudolphi (người Đức) phân loại từ
 
 **Aphasmida**: không có phasmid.
 
-# 1. CẤU TRÚC VÀ SINH HỌC GIUN
+# CẤU TRÚC VÀ SINH HỌC GIUN
 
-## 1.1. Cấu trúc
+## Cấu trúc
 
-### 1.1.1. Cấu trúc vi thể của giun
+### Cấu trúc vi thể của giun
 
 Các lớp bên ngoài gồm:
 
@@ -7624,7 +7624,7 @@ Một vài con giun hình ống có cơ cấu nhạy cảm ở gần hậu môn:
 
 - Không có các cơ quan tuần hoàn nhưng trong cơ thể giun hình ống có một chất lỏng gọi là deoxyhemoglobin giữ chức vụ như máu. Không có cơ quan hô hấp.
 
-### 1.1.2. Cấu trúc đại thể
+### Cấu trúc đại thể
 
 Giun hình ống, chiều dài và hình thể thay đổi tùy giống. Có giống dài hàng thước như giun chỉ Medine hay dài 20 – 30 cm như giun đũa, có giống nhỏ như giun xoắn chỉ dài khoảng vài mi-li-mét.
 
@@ -7757,7 +7757,7 @@ Giun kim có kích thước nhỏ, ký sinh và gây bệnh chủ yếu ở tr�
     + Phản ứng toàn diện
     + Phản ứng miễn dịch.
 
-### 1.2.2. Chu trình phát triển
+### Chu trình phát triển
 **Giun đũa *Ascaris lumbricoides***
 
 Giun trưởng thành đực và cái sống trong ruột non của người, ăn các chất chứa trong ruột nhất là các chất glycogen. Sự giao hợp xảy ra trong ruột non, con cái đẻ trung bình 200.000 trứng mỗi ngày, trứng chưa có phôi và cũng chưa phân đoạn lúc mới sinh nên sự tự nhiễm không thể xảy ra được. Trứng theo phân ra ngoài, trứng đề kháng rất tốt với lạnh, nóng và một số hóa chất sát trùng. Trứng sẽ phát triển thành trứng có phôi trong khoảng 2 – 4 tuần tùy theo điều kiện nhiệt độ và ẩm độ.
@@ -7822,7 +7822,7 @@ Giun trưởng thành sống ở ruột, giai đoạn đầu có thể ở ruộ
 
 [Hình: Hình 30.5. Trứng giun kim]
 
-## 2. ĐẶC ĐIỂM DỊCH TỄ
+## ĐẶC ĐIỂM DỊCH TỄ
 
 Số lượng giun ký sinh ở một người: đa số bị nhiễm giun với số lượng nhỏ, một số ít người lại bị nhiễm giun với số lượng lớn.
 
@@ -7839,10 +7839,10 @@ Có những yếu tố làm cho người này bị nhiễm nặng hơn người 
 - **Giun lươn**: giống như giun móc, mỏ lây nhiễm khi tiếp xúc với đất thường ở vùng đất ẩm, không ngập nước, có bóng râm quanh năm.
 - **Giun kim**: phổ biến khắp nơi trên thế giới, kể cả xứ nóng lẫn xứ lạnh và thường tập trung ở trẻ em. Thành thị nhiễm cao hơn nông thôn. Giun kim lây lan không phụ thuộc vào yếu tố khí hậu mà do yếu tố vệ sinh cá nhân.
 
-## 3. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 Để chẩn đoán bệnh giun dựa vào các yếu tố dịch tễ, biểu hiện lâm sàng và xét nghiệm.
 
-### 3.1. Giun đũa Ascaris lumbricoides
+### Giun đũa Ascaris lumbricoides
 Mặc dù đa số các trường hợp nhiễm giun đũa không có triệu chứng, nhưng đôi khi chỉ cần nhiễm một con giun duy nhất cũng có khả năng gây nguy hiểm. Các triệu chứng gây ra bởi cả ấu trùng và giun trưởng thành.
 
 Giai đoạn ấu trùng di chuyển đến phổi: hội chứng Loeffler – lúc đầu ho khan, sau đó ho có đàm, có thể có sốt, khó thở,... X-quang phổi: thâm nhiễm phổi giống như lao phổi hoặc phế quản phế viêm; xét nghiệm máu thấy bạch cầu ái toan tăng (có thể lên đến 40%).
@@ -7855,14 +7855,14 @@ Ngoài ra, giun đũa có thể lạc chỗ: giun chui vào ống mật chủ g�
 
 Chẩn đoán xác định khi tìm thấy trứng hoặc giun trưởng thành. Xét nghiệm phân tìm trứng bằng phương pháp soi trực tiếp hay tập trung.
 
-### 3.2. Giun tóc Trichuris trichiura
+### Giun tóc Trichuris trichiura
 Nhiễm nhẹ: thường không có triệu chứng. Nếu nhiễm kết hợp với giun đũa, giun móc, mỏ thì xuất hiện triệu chứng đau thượng vị, nôn, đầy bụng, chán ăn, sụt cân. Nếu nhiễm kết hợp với *Entamoeba histolytica*, *Balantidium coli* hoặc *Shigella* thì triệu chứng của lỵ sẽ xuất hiện.
 
 Nhiễm giun tóc 30.000 trứng/1 g phân là nhiễm nặng: giun có thể lan rộng từ manh tràng đến trực tràng, gây lỵ với triệu chứng đau bụng, đi cầu nhiều lần trong ngày, phân đàm máu. Do sự kích thích ruột, tiêu chảy nhiều lần, phải rặn nhiều có thể gây sa trực tràng. Nhiễm trùng thứ phát do giun tóc cắm phần đầu vào niêm mạc ruột gây tổn thương thành ruột và tạo cửa ngõ cho các loại mầm bệnh khác xâm nhập.
 
 Chẩn đoán xác định khi tìm thấy trứng trong phân bằng phương pháp soi trực tiếp hoặc tập trung.
 
-## 3.3. Giun móc *Ancylostoma duodenale*, giun mỏ *Necator americanus*
+## Giun móc *Ancylostoma duodenale*, giun mỏ *Necator americanus*
 
 Giun móc, mỏ gây bệnh ở ba giai đoạn:
 
@@ -7878,7 +7878,7 @@ Chẩn đoán chủ yếu dựa vào phương pháp soi phân tìm trứng. Cấ
 
 Công thức máu: biểu hiện thiếu máu hồng cầu nhỏ nhược sắt kèm tăng bạch cầu ái toan.
 
-## 3.4. Giun lươn *Strongyloides stercoralis*
+## Giun lươn *Strongyloides stercoralis*
 
 Trước đây người ta nghĩ rằng nhiễm HIV là một yếu tố thuận lợi cho bệnh giun lươn, nhưng kết quả điều tra dịch tễ học gần đây cho thấy bệnh AIDS không làm cho bệnh giun lươn nặng hơn và bệnh giun lươn được loại ra khỏi danh sách các bệnh ký sinh trùng cơ hội có liên quan đến nhiễm HIV. Phần lớn các trường hợp nhiễm đều có triệu chứng nhẹ hoặc không đáng kể. Đôi khi bệnh do giun lươn lại hết sức trầm trọng đặc biệt đối với người suy giảm miễn dịch do điều trị corticoid dài ngày.
 
@@ -7892,13 +7892,13 @@ Tăng bạch cầu ái toan trong bệnh giun lươn là tăng từng đợt, t�
 
 Tìm ấu trùng trong phân soi trực tiếp hoặc tập trung theo kỹ thuật Baermann: kỹ thuật này dựa trên đặc tính ưa nước và nhiệt độ của ấu trùng, khi thực hiện mất 3 giờ.
 
-## 3.5. Giun kim Enterobius vermicularis
+## Giun kim Enterobius vermicularis
 
 Ngứa hậu môn vào ban đêm là dấu hiệu quan trọng trong chẩn đoán nhiễm giun kim và việc tìm thấy giun trưởng thành hoặc trứng giúp chẩn đoán xác định.
 
 Kỹ thuật Graham thường được thực hiện vào sáng sớm khi trẻ vừa thức dậy, còn ở trên giường và chưa làm vệ sinh hậu môn.
 
-# 4. CÁC BIỆN PHÁP PHÒNG CHỐNG GIUN
+# CÁC BIỆN PHÁP PHÒNG CHỐNG GIUN
 
 - Hóa liệu pháp: điều trị người nhiễm giun ở cộng đồng để giải quyết nguồn bệnh. Đánh giá tỉ lệ và cường độ nhiễm để có cơ sở phân loại nhóm cộng đồng nhiễm giun.
 
@@ -7976,9 +7976,9 @@ Sán có đặc điểm chung là thân dẹp, không có xoang đại thể, kh
 # Lớp Cestoda
 ## Sán dải
 
-## 1. CẤU TRÚC VÀ SINH HỌC
-### 1.1. Cấu trúc
-### 1.1.1. Cấu trúc vi thể
+## CẤU TRÚC VÀ SINH HỌC
+### Cấu trúc
+### Cấu trúc vi thể
 
 Cấu tạo bên ngoài gồm năm lớp:
 - Lớp vỏ: hay còn gọi là màng glycocalyx, có nhiều lỗ nhỏ được cấu tạo bởi glycoprotein và glycolipid.
@@ -8014,7 +8014,7 @@ Cơ quan nội tạng bên trong:
 
 - Không có các cơ quan tiêu hóa, tuần hoàn, hô hấp.
 
-### 1.1.2. Cấu trúc đại thể
+### Cấu trúc đại thể
 
 Sán dải có thân dẹp, màu trắng đục, gồm nhiều đốt nối tiếp nhau. Sán trưởng thành có kích thước từ vài milimét đến vài mét, gồm đầu, cổ và đốt sán. Đầu hình cầu hoặc hình thuỗn dài từ $0,5 - 1\text{ mm}$ có đĩa hút, móc hoặc rãnh hút tùy loài. Cổ của sán mảnh khảnh nối tiếp với đầu, là nơi sinh ra các đốt sán. Thân gồm những đốt sán, đốt càng xa đầu thì càng to, có khoảng từ $3.000 - 6.000$ đốt tùy loài sán dải.
 
@@ -8064,13 +8064,13 @@ Các đốt già có chiều dài gấp $1,5 - 2$ lần chiều ngang, chỉ cò
 
 Hình 31.5. Đầu, đốt già và trứng của Diphyllobothrium latum
 
-## 1.2. Sinh học
+## Sinh học
 
-### 1.2.1. Đặc điểm sinh học của sán dải
+### Đặc điểm sinh học của sán dải
 
 Sán dải trưởng thành ký sinh ở ruột non, thường chỉ có một con sán ký sinh trong một người vì sán thứ nhất tạo miễn dịch tương đối chống lại sự phát triển của sán thứ hai. Tuy nhiên, bội nhiễm có thể xảy ra khi ăn một miếng thịt chứa nhiều ấu trùng cùng một lúc. Sán dải sống được khoảng $20 – 25 năm$, có đời sống kỵ khí. Số lượng đốt già tách ra khỏi thân sán khác nhau tùy loài. Thẩm thấu các chất hydrate carbon, đạm, lipid, vitamin trong ruột non để tồn tại và phát triển. Trong quá trình ký sinh sán tiết các chất như glutathione S-transferase, $\beta$-glucuronidase và proteinase có tác dụng lần lượt là trung hòa men tiêu hóa của ký chủ, phân giải carbohydrate và protein.
 
-### 1.2.2. Chu trình phát triển
+### Chu trình phát triển
 
 **Chu trình phát triển của Taenia solium và Taenia saginata**
 
@@ -8109,12 +8109,12 @@ Sán dải cá hấp thụ rất nhiều vitamin B12 gây thiếu máu, thiếu 
 
 [Hình: Các nhãn gồm: Plerocercoid, Ấu trùng procercoid trong thân giáp xác, Ấu trùng lông bị giáp xác nuốt, Trứng có phôi trong nước, Trứng chưa có phôi trong phân, Sán trưởng thành trong ruột, Đốt già]
 
-## 2. ĐẶC ĐIỂM DỊCH TỄ
+## ĐẶC ĐIỂM DỊCH TỄ
 
-### 2.1. Đặc điểm dịch tễ của Taenia solium
+### Đặc điểm dịch tễ của Taenia solium
 Người nhiễm sán dải heo do ăn thịt heo không nấu chín. Bệnh sán dải heo gặp ở khắp nơi trên thế giới. Tỉ lệ nhiễm tùy thuộc vào tập quán ăn uống, điều kiện vệ sinh môi trường. Những nơi người dân thích ăn nem, quản lý phân không tốt, nuôi heo thả rông thường có tỉ lệ nhiễm cao. Bệnh thường gặp ở châu Mỹ Latinh, châu Á, châu Phi. Còn những nước theo đạo Hồi kiêng ăn thịt heo, nơi đó không nhiễm sán dải heo.
 
-### 2.2. Đặc điểm dịch tễ của Taenia saginata
+### Đặc điểm dịch tễ của Taenia saginata
 Sán dải bò phổ biến ở những nơi có thói quen ăn thịt bò tái. Bệnh thường gặp ở các nước thuộc châu Âu, Á, Phi, châu Mỹ Latinh.
 
 Ở Việt Nam, bò ít bị nhiễm hơn heo nhưng người lại nhiễm sán dải bò nhiều hơn sán dải heo vì thích ăn bò tái. Vùng đồng bằng có tỉ lệ nhiễm cao hơn miền núi.
@@ -8164,9 +8164,9 @@ Soi phân tìm đốt sán: chiều dài đốt gấp 2,5 – 3 lần chiều ng
 # Lớp Trematoda
 ## Sán lá
 
-### 1. CẤU TRÚC VÀ SINH HỌC
-#### 1.1. Cấu trúc
-##### 1.1.1. Cấu trúc vi thể
+### CẤU TRÚC VÀ SINH HỌC
+#### Cấu trúc
+##### Cấu trúc vi thể
 **Bên ngoài:**
 - Lớp vỏ: có những vị trí lõm xuống tạo thành các hốc, đồng thời có những vị trí lồi lên tạo thành các gai nhỏ, gai là sợi actin, ngoài cùng là màng glycocalyx.
 - Lớp hợp bào có giới hạn là màng nguyên sinh chất ở phía ngoài và màng đáy ở phía trong. Lớp hợp bào chứa gai là sợi actin, ti thể và các hạt chứa các chất tiết.
@@ -8196,7 +8196,7 @@ Soi phân tìm đốt sán: chiều dài đốt gấp 2,5 – 3 lần chiều ng
 
 - Cơ quan bài tiết gồm tế bào tiền nguyên thận thu các chất bài tiết đổ vào các ống nhỏ, đưa đến bàng quang rồi theo lỗ bài tiết ra ngoài.
 
-## 1.1.2. Cấu trúc đại thể
+## Cấu trúc đại thể
 
 **Sán lá lớn ở gan**: có hai loài *Fasciola hepatica* và *Fasciola gigantica*.
 
@@ -8259,7 +8259,7 @@ Hình 31.11. Sán trưởng thành và trứng của sán lá lớn ở ruột F
 
 Trứng: hình bầu dục, có nắp, vỏ mỏng, kích thước $130\text{ }\mu\text{m} \times 75\text{ }\mu\text{m}$, trong chứa phôi bào khi mới sinh
 
-### 1.1.3. Chu trình phát triển
+### Chu trình phát triển
 
 Sán trưởng thành sống trong ruột (*Fasciolopsis buski*), ống mật (*Fasciola hepatica, Fasciola gigantica, Clonorchis sinensis, Opisthorchis spp.*), hay trong phổi (*Paragonimus spp*) đẻ trứng, trứng sán theo phân hay đàm ra ngoài, gặp nước tế bào phôi phát triển thành ấu trùng lông (miracidium), ấu trùng lông rời khỏi trứng chui vào ốc *Limnea* (*Fasciola spp*) hay ốc *Planorbis* (*Fasciolopsis buski*) hay ốc *Melania* (*Paragonimus spp*) hoặc bị ốc ấu trùng lông nuốt (*Clonorchis sinensis*). Ốc là ký chủ trung gian thứ nhất và trong cơ thể ấu trùng lông phát triển qua các đoạn bào tử nang, redia 1, redia 2, sau cùng là ấu trùng đuôi (cercaria). Ấu trùng đuôi rời ốc, đi vào ký chủ trung gian 2 như cây thủy sinh (*Fasciolopsis buski, Fasciola spp*) hay tôm cua (*Paragonimus spp*) hay cá Cyprinidae (*Clonorchis sinensis*) và biến thành nang trùng (metacercaria). Khi người ăn ký chủ trung gian 2 có nang trùng không nấu chín sẽ nhiễm sán.
 
@@ -8281,13 +8281,13 @@ Sán lá lớn ở phổi: khi nang trùng đến tá tràng, nang trùng chui q
 
 Sán lá lớn ở ruột: khi người ăn các loại cây thủy sinh, nang trùng được phóng thích trong ruột, rồi bám vào niêm mạc ruột phát triển thành sán trưởng thành sau vài tháng gây rối loạn tiêu hóa, đau bụng, phù, sụt cân.
 
-## 2. ĐẶC ĐIỂM DỊCH TỄ
-### 2.1. Sán lá lớn ở gan
+## ĐẶC ĐIỂM DỊCH TỄ
+### Sán lá lớn ở gan
 Người nhiễm sán lá lớn ở gan thường do thói quen ăn rau sống mọc dưới nước nhiễm nang trùng như xà lách xoong. Ngoài ra, ăn gan trâu bò, cừu không nấu chín cũng có nguy cơ mắc bệnh nhất là những vùng dịch lưu hành.
 
 Sán này được tìm thấy ở những nơi nuôi trâu bò và cừu. *Fasciola hepatica* gặp ở các nước ôn đới như châu Âu, Đông Nam Phi, châu Mỹ, châu Đại Dương, còn *Fasciola gigantica* được tìm thấy ở Nhật Bản, Việt Nam, Iran, Hawai và Thái Lan. Tại Việt Nam, cho đến nay bệnh sán lá gan lớn đã xuất hiện ở 47 tỉnh, thành phố; tỉ lệ nhiễm cao nhất ở một số tỉnh miền Trung, Tây Nguyên.
 
-### 2.2. Sán lá nhỏ ở gan
+### Sán lá nhỏ ở gan
 Bệnh sán lá nhỏ phân bố khắp nơi trên thế giới, phổ biến những nơi thích ăn gỏi cá như cá chép, cá rô. Ngoài ra, sán còn gây bệnh ở chó, mèo,...
 
 Về loài sán lá nhỏ gây bệnh:
@@ -8297,12 +8297,12 @@ Về loài sán lá nhỏ gây bệnh:
 
 Tại Việt Nam, ở các tỉnh phía Bắc bệnh sán lá nhỏ thường do *Clonorchis sinensis*, còn các tỉnh miền Trung do *Opisthorchis viverrini*.
 
-### 2.3. Sán lá phổi
+### Sán lá phổi
 Bệnh này phổ biến ở châu Á, châu Phi và châu Mỹ Latinh. Người nhiễm do ăn cua, tôm không nấu chín; hay giã nát tôm, cua lấy nước chữa bệnh như người dân Phillippines dùng nước ép cua trộn dừa nạo để ăn, người dân Triều Tiên dùng nước ép tôm, cua làm thuốc chữa bệnh sởi.
 
 Ở Việt Nam, bệnh do sán lá phổi gặp nhiều ở vùng Sìn Hồ, Lai Châu do thói quen ăn cua nướng, gỏi cua, uống nước cua sống để trị đau nhức mình.
 
-### 2.4. Sán lá lớn ở ruột
+### Sán lá lớn ở ruột
 Người mắc bệnh do ăn sống các cây thủy sinh như củ ấu, ngó sen, rau muống,...
 
 Đặc điểm cấu trúc và sinh học của sán 319
@@ -8471,18 +8471,18 @@ PGS.TS.BS. Phan Anh Tuấn
 
 Giun sán, cũng như những sinh vật khác, khi xâm nhập vào ký chủ, gây đáp ứng miễn dịch bẩm sinh và miễn dịch thích nghi để chống lại.
 
-# 1. ĐÁP ỨNG MIỄN DỊCH BẨM SINH CHỐNG GIUN SÁN
-## 1.1. Đường xâm nhập của giun sán
-### 1.1.1. Đường da: một số ấu trùng giun sán xâm nhập vào người qua da như *Ancylostoma duodenal*, *Necator americanus*, *Strongyloides stercoralis*, *Schistosoma* spp., *Trichobilharzia* spp.,...
-### 1.1.2. Đường tiêu hóa: *Ascaris lumbricoide*, *Trichuris trichiura*, *Fasciola hepatica*,...
-### 1.1.3. Côn trùng đốt: giun chỉ.
-## 1.2. Miễn dịch tự nhiên (miễn dịch bẩm sinh)
-### 1.2.1. Hàng rào da và niêm mạc
+# ĐÁP ỨNG MIỄN DỊCH BẨM SINH CHỐNG GIUN SÁN
+## Đường xâm nhập của giun sán
+### Đường da: một số ấu trùng giun sán xâm nhập vào người qua da như *Ancylostoma duodenal*, *Necator americanus*, *Strongyloides stercoralis*, *Schistosoma* spp., *Trichobilharzia* spp.,...
+### Đường tiêu hóa: *Ascaris lumbricoide*, *Trichuris trichiura*, *Fasciola hepatica*,...
+### Côn trùng đốt: giun chỉ.
+## Miễn dịch tự nhiên (miễn dịch bẩm sinh)
+### Hàng rào da và niêm mạc
 - Da không ngăn được ấu trùng giun sán xâm nhập vào người vì giun sán tiết các chất tiêu mô như colagenase, elastase, serine hoặc truyền qua ký chủ trung gian như muỗi đốt.
 - Khi ấu trùng giun sán đến niêm mạc ruột sẽ kích thích tế bào đài tiết intelectin, chất này làm cho dịch ở ruột đặc quánh, ấu trùng giun sán khó bám vào niêm mạc ruột nên bị nhu động ruột tống ra ngoài.
-### 1.2.2. Hàng rào các tế bào
+### Hàng rào các tế bào
 Khác với vi khuẩn và virus, các đại thực bào không thể bắt được ấu trùng giun sán do kích thước lớn, vỏ dày và ấu trùng giun sán rất di động.
-### 1.2.3. Hàng rào hóa học gồm
+### Hàng rào hóa học gồm
 - Acid ở dạ dày, da
 - Khi ấu trùng giun sán xâm nhập, bổ thể được kích hoạt bằng đường tắt tạo phức hợp tấn công màng gây tổn thương lớp vỏ giun sán.
 
@@ -8490,13 +8490,13 @@ Giun sán né tránh tác động của phức hợp tấn công màng bằng c�
 
 (decay accelerating factor) ức chế hoạt hóa bổ thể bằng cách ngăn chặn hoạt động của C3/ C5 convertase.
 
-### 1.2.4. Hàng rào thể chất
+### Hàng rào thể chất
 Ở mỗi cá thể, do cấu tạo đặc thù của cơ thể về hình thái và cơ địa với những kháng thể tự nhiên, hàng rào cơ học (da, niêm mạc tiêu hóa, niêm mạc hô hấp), pH, nhiệt độ cơ thể, hoạt động thần kinh, nội tiết, di truyền,... một ký chủ ở loài này có thể không dung nạp giun sán của những loài khác. Giun sán của các loài không truyền lẫn nhau do có tính đặc hiệu loài; ví dụ giun kim *Heterakis spp* ở gà, sán dải *Anoplocephala spp* ở ngựa.
 
 Tuy nhiên, tính đặc hiệu loài chỉ là tương đối, nên một số giun sán ở động vật có thể truyền qua người gọi là bệnh động vật (zoonoses) như *Gnathostoma spinigerum*, *Toxocara canis*, *Ancylostoma caninum* ở chó; *Fasciola hepatica*, *Fasciola gigantica* ở trâu bò có thể nhiễm sang người.
 
-## 2. ĐÁP ỨNG MIỄN DỊCH THÍCH NGHI (MIỄN DỊCH THU ĐƯỢC)
-### 2.1. Đặc điểm kháng nguyên của giun sán
+## ĐÁP ỨNG MIỄN DỊCH THÍCH NGHI (MIỄN DỊCH THU ĐƯỢC)
+### Đặc điểm kháng nguyên của giun sán
 Do kích thước cơ thể lớn, giun sán có rất nhiều thành phần kháng nguyên nằm ở lớp vỏ, các enzyme, các độc tố và các chất thải trong quá trình chuyển hóa. Như vậy, kháng nguyên giun sán gồm kháng nguyên thân và kháng nguyên biến dưỡng. Đó là các protein, glycoprotein, glycolipid,... Bằng phương pháp miễn dịch điện di, cho thấy kháng nguyên giun sán có từ 20 – 100 thành phần khác nhau.
 
 Các kháng nguyên của giun sán có thể thay đổi tùy theo giai đoạn phát triển của giun sán. Nhiều loài giun sán có thể có chung một số kháng nguyên. Biguet và cs. (1962, 1965) thấy *Fasciola hepatica* có:
@@ -8511,13 +8511,13 @@ Do đó, có nhiều phản ứng huyết thanh học chéo giữa các bệnh d
 
 2.2. Đáp ứng miễn dịch thích nghi: gồm đáp ứng miễn dịch dịch thể và đáp ứng miễn dịch qua trung gian tế bào. Đối với giun sán, đáp ứng miễn dịch dịch thể thường gặp hơn, trải qua ba bước gồm nhận diện kháng nguyên, hoạt hóa và hiệu ứng.
 
-### 2.2.1. Bước nhận diện kháng nguyên
+### Bước nhận diện kháng nguyên
 - Kháng nguyên giun sán có PAMPS (pathogen-associated molecular patterns: PAMPS) là các thành phần glycolipid, protein, glycoprotein,...
 
 - Tế bào trình diện kháng nguyên (antigen presenting cell: APC) của giun sán thường là tế bào tua.
 - Thụ thể nhận diện mẫu (PRR: pattern recognition receptor) là các Toll like receptor (TLR) như TLR2 nhận diện các glycolipid, TLR4 nhận diện các protein, glycoprotein.
 
-### 2.2.2. Bước hoạt hóa
+### Bước hoạt hóa
 
 **Hoạt hóa tế bào trình diện kháng nguyên**
 
@@ -8665,19 +8665,19 @@ ThS.BS. Trần Thị Kim Chi
 > 3. Trình bày được đặc điểm sinh học, dịch tễ, biện pháp phòng chống của đơn bào ký sinh đường niệu – sinh dục.
 > 4. Trình bày được đặc điểm sinh học, dịch tễ, biện pháp phòng chống của đơn bào ký sinh ở máu và mô.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 Theo thuyết tiến hóa, đơn bào (*Protozoan*) là những động vật hình thành sớm nhất, còn được gọi là nguyên sinh động vật. Đơn bào chỉ gồm một tế bào chứa nhân và bao bọc bởi một màng rõ rệt. Đơn bào có kích thước rất nhỏ và phải quan sát bằng kính hiển vi. Cho đến nay, người ta ghi nhận có hơn 50.000 loài đơn bào trong tự nhiên, đa số các loài đơn bào sống tự do và chỉ có một số ít là sống ký sinh. Những đơn bào sống ký sinh trên người ở các vị trí như đường ruột, đường niệu – sinh dục, máu và các loại mô. Tùy vào từng loại đơn bào mà các đơn bào khi sống ký sinh có thể gây hại hoặc vô hại cho cơ thể ký chủ. Mức độ gây hại của các đơn bào cũng rất đa dạng, một số loài có thể gây bệnh nghiêm trọng và có nguy cơ tử vong.
 
 Đa phần các đơn bào đều phát triển bằng cách sinh sản vô tính như trực phân (chia đôi), liệt sinh và nảy chồi. Một số ít các đơn bào có cả sinh sản hữu tính, trong đó có tồn tại các giao tử đực và giao tử cái.
 
-## 2. PHÂN LOẠI
+## PHÂN LOẠI
 Cách phân loại đơn bào thường được sử dụng nhất là phân loại dựa vào đặc điểm di động của đơn bào. Người ta chia đơn bào thành bốn lớp:
 - Lớp trùng chân giả (*Rhizopoda*): gồm những đơn bào di chuyển nhờ chân giả
 - Lớp trùng lông (*Ciliata*): gồm những đơn bào di chuyển nhờ lông tơ quanh cơ thể
 - Lớp trùng roi (*Mastigophora*): gồm những đơn bào di chuyển nhờ một hoặc nhiều roi
 - Lớp trùng bào tử (*Sporozoa*): gồm những đơn bào ít di chuyển, chủ yếu ký sinh ở trong máu và mô.
 
-## 3. CẤU TRÚC CỦA ĐƠN BÀO
+## CẤU TRÚC CỦA ĐƠN BÀO
 Đơn bào có kích thước đa dạng với đường kính từ 1 – 150 µm, tuy nhiên, đa số là có đường kính nhỏ hơn 50 µm. Cấu trúc của đơn bào gồm có màng tế bào, tế bào chất, nhân và các bào quan:
 
 - Màng tế bào dày 4 – 10 nm, gồm hai lớp lipid và một lớp protein có tính bán thấm. Màng tế bào ngoài việc giúp bảo vệ các cấu trúc bên trong còn đóng vai trò quan trọng trong việc tiết và bài tiết của đơn bào cũng như có các cấu trúc vận động như roi, lông, chân giả. Ngoài ra, trên màng tế bào có những điểm giúp nhận diện cũng như gắn vào tế bào ký chủ.
@@ -8688,18 +8688,18 @@ Cách phân loại đơn bào thường được sử dụng nhất là phân lo
 
 - Các bào quan: ti thể có vai trò tạo năng lượng, lưới nội bào có chức năng tạo và vận chuyển protein.
 
-# 4. ĐƠN BÀO KÝ SINH ĐƯỜNG TIÊU HÓA
-## 4.1. Các dạng tồn tại của của đơn bào ký sinh đường tiêu hóa
+# ĐƠN BÀO KÝ SINH ĐƯỜNG TIÊU HÓA
+## Các dạng tồn tại của của đơn bào ký sinh đường tiêu hóa
 Hầu hết các đơn bào ký sinh ở đường tiêu hóa thường tồn tại ở hai thể: hoạt động và bào nang.
 
 - *Thể hoạt động*: còn được gọi là thể tư dưỡng. Ở dạng tồn tại này, đơn bào có các yếu tố như roi, lông, chân giả giúp đơn bào có thể di động. Vì vậy, trong giai đoạn hoạt động, đơn bào thực hiện đầy đủ các chức năng chuyển động, dinh dưỡng và sinh sản.
 
 - *Thể bào nang*: khi điều kiện sống không thuận lợi ví dụ như thay đổi nhiệt độ, pH, giảm độ ẩm thì đơn bào trở nên bất động, hóa bào nang. Đặc điểm nổi bật của bào nang là có vỏ dày, nhờ đó đơn bào có thể tồn tại được môi trường bên ngoài ký chủ. Khi điều kiện thuận lợi, thể bào nang quay trở lại thể hoạt động.
 
-## 4.2. Chu trình sinh học của đơn bào ký sinh đường tiêu hóa
+## Chu trình sinh học của đơn bào ký sinh đường tiêu hóa
 Đa số các đơn bào ký sinh ở đường tiêu hóa của người đều có chu trình chung như sau: Người bị nhiễm đơn bào do nuốt phải thể bào nang của đơn bào có trong thức ăn, nước uống chưa được nấu chín. Bào nang đi qua dạ dày đến ruột non. Dưới tác dụng của dịch tiêu hóa ở dạ dày và ruột non, vách bào nang bị phá vỡ, thể hoạt động thoát ra khỏi bào nang. Tùy từng loại đơn bào, vị trí ký sinh cũng rất khác nhau. Thể hoạt động chuyển thành thể bào nang tại đại tràng trước khi theo phân thải ra ngoài môi trường.
 
-## 4.3. Lớp trùng chân giả
+## Lớp trùng chân giả
 Các đơn bào thuộc lớp trùng chân giả ký sinh ở người có thể gây bệnh hoặc không gây bệnh. Nổi bật và thường gặp nhất là *Entamoeba histolytica* ký sinh ở đại tràng và thường gây bệnh với biểu hiện lâm sàng là hội chứng lỵ. Một số đơn bào khác thuộc lớp trùng chân giả cũng thường gặp ở người nhưng thường không gây hại với con người. Ngoài ra, trong phạm vi về y học cũng cần phải kể đến một số loài đơn bào bình thường sống tự do ngoài môi trường nhưng khi bị nhiễm vào người thì có khả năng gây bệnh rất nghiêm trọng.
 
 Đặc điểm cấu trúc và sinh học của đơn bào ♦ 333
@@ -9070,12 +9070,12 @@ ThS.BS. Trần Thị Kim Chi
 > 1. Trình bày được đáp ứng miễn dịch bẩm sinh, thích nghi chống đơn bào đường ruột và giải thích cơ chế đơn bào đường ruột né tránh đáp ứng miễn dịch của ký chủ.
 > 2. Trình bày được đáp ứng miễn dịch bẩm sinh, thích nghi chống đơn bào ký sinh ở máu, mô và giải thích cơ chế ký sinh ở máu, mô né tránh đáp ứng miễn dịch của ký chủ.
 
-## 1. ĐẠI CƯƠNG VỀ MIỄN DỊCH CHỐNG ĐƠN BÀO
+## ĐẠI CƯƠNG VỀ MIỄN DỊCH CHỐNG ĐƠN BÀO
 Như những sinh vật khác, khi đơn bào xâm nhập vào ký chủ sẽ gây đáp ứng miễn dịch bẩm sinh và miễn dịch thích nghi của cơ thể. Tuy nhiên, cho đến nay cơ chế đáp ứng miễn dịch đơn bào vẫn chưa được hiểu rõ và vẫn đang trong giai đoạn tiếp tục nghiên cứu. Các đơn bào ký sinh ở nhiều vị trí khác nhau nên đáp ứng miễn dịch cũng khác nhau tùy vào loại đơn bào và vị trí ký sinh. Đơn bào ký sinh ở đường ruột và đường niệu – sinh dục có đáp ứng miễn dịch kém. Đơn bào ký sinh ở máu và mô có đáp ứng miễn dịch mạnh hơn. Đường xâm nhập vào người của các đơn bào đều thông qua động tác nuốt của ký chủ hoặc do ký chủ trung gian (côn trùng) chích, vì vậy da không có vai trò để ngăn sự xâm nhập do ký chủ trung gian (côn trùng) chích, vì vậy da không có vai trò để ngăn sự xâm nhập của đơn bào. Ngoài ra, cấu tạo của đơn bào chỉ gồm một tế bào, do đó, đáp ứng miễn dịch của đơn bào không giống với đáp ứng miễn dịch đối với ký sinh trùng đa bào như giun, sán. Đáp ứng miễn dịch trong đơn bào là đáp ứng Th1 với các cytokine IL-2, IL-17, IFN-γ, kết quả là không thúc đẩy sự sản xuất IgE của lympho B và sự sản xuất bạch cầu ái toan của tủy xương như trong đáp ứng chống giun, sán.
 
-## 2. ĐÁP ỨNG MIỄN DỊCH CHỐNG ĐƠN BÀO ĐƯỜNG RUỘT
+## ĐÁP ỨNG MIỄN DỊCH CHỐNG ĐƠN BÀO ĐƯỜNG RUỘT
 
-### 2.1. Miễn dịch bẩm sinh
+### Miễn dịch bẩm sinh
 Hầu hết các đơn bào ký sinh ở đường ruột đều nhiễm vào người ở dạng bào nang, acid dạ dày chỉ có tác dụng góp phần làm phá vỡ vách bào nang để thể bào nang chuyển thành thể hoạt động mà không có khả năng tiêu diệt đơn bào.
 
 Lớp nhầy ở niêm mạc ruột với thành phần chính là glycoprotein mucin có tác dụng ngăn cản sự xâm nhập của đơn bào vào niêm mạc. Tuy nhiên, *Entamoeba histolytica* vẫn có thể gắn vào niêm mạc nhờ có lectin Gal/GalNAc giúp amip có thể gắn vào biểu mô và tiết ra men cysteine protease làm phá vỡ lớp nhầy tạo điều kiện cho sự xâm lấn mô.
@@ -9084,7 +9084,7 @@ Khi bị tổn thương, các tế bào biểu mô ruột giải phóng các che
 
 (reactive oxygen species) và NO để tiêu diệt ký sinh trùng. Tuy nhiên, ROS và NO cũng có thể góp phần phá hủy mô, làm cho vết loét càng rộng hơn. Ngoài ra, hệ thống bổ thể cũng được kích hoạt.
 
-## 2.2. Miễn dịch thích nghi
+## Miễn dịch thích nghi
 
 Đáp ứng miễn dịch đơn bào đường ruột cũng làm tăng IgA, IgG. Trong trường hợp nhiễm *Entamoeba histolytica*, đáp ứng miễn dịch tăng IgA tại niêm mạc có tác dụng lên vùng carbon hydrate của Gal/GalNAc
 
@@ -9092,7 +9092,7 @@ Tuy nhiên người ta nhận thấy không có sự tương quan giữa nồng 
 
 Trong trường hợp *Entamoeba histolytica* xâm lấn gan, đáp ứng miễn dịch tế bào cũng được mô tả là vai trò chính. Tế bào diệt tự nhiên T(NKT) tiết ra IFN-$\gamma$ để tiêu diệt amíp. Các đại thực bào ở gan tiết ra TNF-$\alpha$ dẫn đến việc hình thành ổ áp-xe. Việc tăng nguy cơ áp-xe gan do amíp ở những người suy dinh dưỡng, phụ nữ mang thai, người dùng thuốc ức chế miễn dịch hoặc bị suy giảm miễn dịch cho thấy vai trò của đáp ứng miễn dịch tế bào trong việc kiểm soát sự xâm lấn mô của amíp.
 
-## 2.3. Cơ chế né tránh đáp ứng miễn dịch của đơn bào đường ruột
+## Cơ chế né tránh đáp ứng miễn dịch của đơn bào đường ruột
 
 Các đơn bào ký sinh ở đường ruột cũng có những cơ chế né tránh đáp ứng miễn dịch của đơn bào như:
 
@@ -9100,9 +9100,9 @@ Các đơn bào ký sinh ở đường ruột cũng có những cơ chế né tr
 
 - *Giardia lamblia* có nhiều gen khác nhau mã hóa các protein bề mặt *Giardia lamblia* nên kết quả là *Giardia* thoát khỏi phản ứng miễn dịch cơ thể nhờ biến đổi kháng nguyên.
 
-# 3. ĐÁP ỨNG MIỄN DỊCH CHỐNG ĐƠN BÀO KÝ SINH Ở MÁU, MÔ
+# ĐÁP ỨNG MIỄN DỊCH CHỐNG ĐƠN BÀO KÝ SINH Ở MÁU, MÔ
 
-## 3.1. Miễn dịch bẩm sinh
+## Miễn dịch bẩm sinh
 
 Trong bệnh sốt rét, tính nhạy cảm của hồng cầu với ký sinh trùng sốt rét cũng là một loại miễn dịch bẩm sinh đối với bệnh. Những người không có kháng nguyên Duffy trên bề mặt hồng cầu sẽ không bị nhiễm *Plasmodium vivax* do kháng nguyên Duffy đóng vai trò thụ thể để *Plasmodium vivax* xâm nhập vào hồng cầu. Trong bệnh HbS, tình trạng hồng cầu chuyển sang dạng hình liềm ở điều kiện $PO_2$ giảm làm cho *Plasmodium falciparum* không phát triển được. Vì vậy, bệnh HbS cũng là yếu tố giới hạn cường độ nhiễm *Plasmodium falciparum*. Trong các bệnh về máu khác như bệnh HbC, HbD, HbE, bệnh thiếu máu tán huyết hay bệnh thiếu men G6PD cũng có cơ chế tương tự.
 
@@ -9199,11 +9199,11 @@ PGS.TS.BS. Phan Anh Tuấn
 
 Ký sinh trùng là những sinh vật sống bám và chiếm các chất dinh dưỡng của sinh vật khác (ký chủ) để tồn tại và phát triển. Khi ký sinh trùng xâm nhập vào người sẽ gây bệnh ký sinh trùng. Theo WHO, bệnh ký sinh trùng có khoảng 14 triệu ca tử vong mỗi năm, chiếm 25% tỉ lệ tử vong toàn cầu – một trong bốn nguyên nhân tử vong toàn cầu.
 
-## 1. CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN BỆNH KÝ SINH TRÙNG
+## CÁC YẾU TỐ ẢNH HƯỞNG ĐẾN BỆNH KÝ SINH TRÙNG
 
 Khi ký sinh trùng xâm nhập vào cơ thể ký chủ, mức độ nặng nhẹ của bệnh tùy thuộc hai yếu tố là ký sinh trùng và ký chủ.
 
-### 1.1. Các yếu tố của ký sinh trùng
+### Các yếu tố của ký sinh trùng
 
 1.1.1. Giai đoạn phát triển của ký sinh trùng: ký sinh trùng ký sinh ở giai đoạn ấu trùng thường gây bệnh nặng hơn so với giai đoạn trưởng thành. Trường hợp nhiễm ấu trùng *Taenia solium* người bệnh sẽ có những biểu hiện lâm sàng nặng hơn so với nhiễm *Taenia solium* trưởng thành.
 
@@ -9429,9 +9429,9 @@ ThS.BS. Trần Thị Kim Chi
 > 2. Trình bày nguyên lý của các kỹ thuật xét nghiệm tìm ký sinh trùng trong bệnh phẩm.
 > 3. Chọn bệnh phẩm phù hợp để chẩn đoán ký sinh trùng.
 
-## 1. THU THẬP, BẢO QUẢN BỆNH PHẨM ĐỂ XÉT NGHIỆM TÌM KÝ SINH TRÙNG
+## THU THẬP, BẢO QUẢN BỆNH PHẨM ĐỂ XÉT NGHIỆM TÌM KÝ SINH TRÙNG
 
-### 1.1. Thu thập, bảo quản phân
+### Thu thập, bảo quản phân
 
 Để thu được bệnh phẩm phân đạt yêu cầu, cần chuẩn bị tốt như hướng dẫn người bệnh tránh ăn thức ăn nhiều bã, nhiều dầu mỡ, quả có nhiều hạt nhỏ trước ngày lấy mẫu phân.
 
@@ -9439,15 +9439,15 @@ Những lưu ý khi lấy bệnh phẩm như lọ đựng phân cần phải kh�
 
 Sau khi thu nhận mẫu phân, cần tiến hành xét nghiệm phân trong khoảng thời gian tối đa là 12 đến 24 giờ. Nếu mẫu phân thu nhận có nghi ngờ nhiễm đơn bào (phân nhão hoặc có nhầy máu) thì cần thực hiện xét nghiệm trong vòng 30 phút, tối đa không quá 2 giờ. Tuy nhiên, để chủ động hơn về thời gian xét nghiệm, người ta thường dùng dung dịch cố định phân để có thể bảo quản mẫu phân được lâu hơn và không ảnh hưởng đến kết quả xét nghiệm. Một số dung dịch cố định phân thường dùng trên lâm sàng như F$_2$AM: formol, phenol, alcol, xanh methylene; MIF: merthiolate iod formol hoặc PVA: polyvinyl alcohol.
 
-### 1.2. Thu thập, bảo quản máu
+### Thu thập, bảo quản máu
 
 Để làm tiêu bản máu (làn máu mỏng và giọt máu dày) có thể sử dụng máu ở đầu ngón tay hoặc máu tĩnh mạch. Đối với máu lấy ở đầu ngón tay thì cần làm làn máu mỏng và giọt máu dày ngay sau khi lấy, nếu không máu sẽ bị đông, khô và không thực hiện được. Nếu máu lấy ở tĩnh mạch thì đựng trong ống nghiệm có chất chống đông và có thể làm làn máu mỏng và giọt máu dày tại phòng xét nghiệm.
 
 Riêng việc lấy máu để thu huyết thanh làm xét nghiệm miễn dịch thì yêu cầu lấy máu tĩnh mạch, bảo quản trong ống nghiệm không có chất chống đông vì chất chống đông sẽ làm sai lệch kết quả miễn dịch.
 
-# 2. CÁC KỸ THUẬT TÌM KÝ SINH TRÙNG TRONG BỆNH PHẨM
+# CÁC KỸ THUẬT TÌM KÝ SINH TRÙNG TRONG BỆNH PHẨM
 
-## 2.1. Các kỹ thuật tìm ký sinh trùng trong phân
+## Các kỹ thuật tìm ký sinh trùng trong phân
 
 Khi xét nghiệm phân, chúng ta có thể gặp những dạng ký sinh trùng trong phân như các loại trứng giun, sán; ấu trùng của một số loài giun hay giun trưởng thành, đốt sán; thể hoạt động, bào nang, trứng nang của những đơn bào ký sinh ở đường ruột.
 
@@ -9458,17 +9458,17 @@ Các kỹ thuật tìm ký sinh trùng trong phân được sử dụng:
 - Kỹ thuật nhuộm mẫu phân
 - Cấy phân.
 
-### 2.1.1. Xét nghiệm phân trực tiếp
+### Xét nghiệm phân trực tiếp
 - Chuẩn bị tiêu bản phân: sử dụng một lượng nhỏ phân, hòa trong nước muối hoặc dung dịch lugol.
 - Tiêu bản phân đạt yêu cầu cần dày vừa phải và không có bọt khí để tránh bị dương giả hay âm giả và các xảo ảnh làm khó quan sát.
 - Quan sát dưới kính hiển vi từ vật kính x10, khi cần quan sát chi tiết hơn thì chuyển sang vật kính x40.
 
-### 2.1.2. Kỹ thuật tập trung ký sinh trùng trong phân
+### Kỹ thuật tập trung ký sinh trùng trong phân
 Ở kỹ thuật này cần sử dụng lượng phân nhiều sẽ làm tăng khả năng phát hiện ký sinh trùng. Mục đích của các kỹ thuật tập trung ký sinh trùng trong phân là tách ký sinh trùng ra khỏi các chất cặn bằng các cách:
 - Làm nổi: dùng dung dịch có tỉ trọng cao hơn tỉ trọng của các bào nang, trứng giun, sán để pha loãng phân. Như vậy, ký sinh trùng nổi lên mặt nước, chất bã lắng xuống đáy ống nghiệm. Một trong những dung dịch tỉ trọng cao thường dùng là nước muối bão hòa (phương pháp Willis).
 - Làm lắng: mẫu phân được pha loãng với nước và để lắng tự nhiên hoặc ly tâm thu được cặn lắng cùng với ký sinh trùng ở đáy ống nghiệm.
 
-### 2.1.3. Kỹ thuật chuyên biệt
+### Kỹ thuật chuyên biệt
 Do đặc điểm sinh học riêng biệt của một số loài ký sinh trùng mà hiệu quả tìm thấy những ký sinh trùng này bằng các phương pháp thông thường không cao vì vậy người ta đã nghiên cứu các phương pháp đặc thù cho một số loài ký sinh trùng này.
 
 2.1.4. Kỹ thuật Graham
@@ -9503,13 +9503,13 @@ Các phương pháp chẩn đoán bệnh nhiễm ký sinh trùng ♦ 361
 
 dụng. Nguyên lý dựa vào việc các que thử phát hiện được sự hiện diện của kháng nguyên ký sinh trùng sốt rét trong máu người bệnh như pLDH (parasite-Specific Lactase Dehydrogenase: có ở tất cả loại ký sinh trùng sốt rét), HRP2 (Histidine-Rich Protein-2: đặc trưng của *Plasmodium falciparum*). Thời gian cho kết quả là dưới 15 phút và có thể thực hiện ngay tại giường bệnh.
 
-## 2.4. Chẩn đoán ký sinh trùng bằng kỹ thuật miễn dịch
+## Chẩn đoán ký sinh trùng bằng kỹ thuật miễn dịch
 
 Ký sinh trùng sau khi xâm nhập vào cơ thể người bệnh có khả năng kích thích cơ thể sản xuất ra kháng thể đặc hiệu. Vì vậy, các nguyên lý chung về miễn dịch học đều có thể áp dụng được đối với các bệnh ký sinh trùng. Kỹ thuật miễn dịch có thể dựa vào kháng nguyên để phát hiện và đo lường kháng thể lưu hành trong máu và các dịch sinh học. Độ nhạy và độ đặc hiệu của xét nghiệm này tùy thuộc chủ yếu vào chất lượng của kháng nguyên. Vài năm gần đây, người ta đang chú trọng phát triển những bộ thử nghiệm phát hiện kháng nguyên. Kỹ thuật phát hiện kháng nguyên có giá trị chẩn đoán hơn.
 
 Hiện nay, trên lâm sàng thường dùng nhất vẫn là kỹ thuật miễn dịch men gián tiếp phát hiện kháng thể (ELISA: Enzyme linked immunosorbent assay) có ưu điểm là độ nhạy cao, ít tốn kém, dễ thao tác.
 
-## 2.5. ELISA gián tiếp phát hiện kháng thể
+## ELISA gián tiếp phát hiện kháng thể
 
 Nguyên tắc của phương pháp là: kháng nguyên gặp kháng thể tương ứng tạo phức hợp kháng nguyên – kháng thể. Phức hợp kháng nguyên – kháng thể được phát hiện nhờ men gắn vào kháng thể. Men phản ứng với cơ chất, làm đổi màu nên quan sát bằng mắt hoặc máy đọc ELISA.
 
@@ -9521,7 +9521,7 @@ Tuy nhiên, phương pháp này cũng có những hạn chế như:
 
 Nhìn chung các phản ứng miễn dịch tìm kháng thể không thể thay thế hoàn toàn xét nghiệm tìm ký sinh trùng trực tiếp trong chẩn đoán nguyên nhân bệnh.
 
-## 2.6. Ứng dụng sinh học phân tử trong chẩn đoán bệnh ký sinh trùng
+## Ứng dụng sinh học phân tử trong chẩn đoán bệnh ký sinh trùng
 
 Phương pháp hình thái học rất khó để chẩn đoán, giám định, phân loại loài, dưới loài. Vì vậy, ngày nay người ta nghiên cứu ngày càng nhiều ứng dụng sinh học phân tử trong chẩn đoán bệnh ký sinh trùng như kỹ thuật khuếch đại acid nucleic hay giải trình tự gen. Các phương pháp này có tính chính xác cao nhưng giá thành cao hơn nhiều so với các phương pháp khác. Thực tế những phương pháp ứng dụng sinh học phân tử trong chẩn đoán bệnh ký sinh trùng chưa được áp dụng rộng rãi.
 
@@ -9589,11 +9589,11 @@ TS.BS. Trần Thị Huệ Vân
 > 3. Kể các yếu tố khiến bệnh động vật ngày càng trở nên quan trọng.
 > 4. Hiểu được cách lây nhiễm, đặc điểm của Larva Migrans ngoài da và nội tạng.
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 
 Bệnh động vật ký sinh là những bệnh và những hiện tượng nhiễm ký sinh trùng qua lại tự nhiên giữa động vật có xương sống và người (*parasitic zoonoses are parasitic diseases and infection which are naturally transmitted between vertebrate animals and human*).
 
-## 2. PHÂN LOẠI
+## PHÂN LOẠI
 
 Chia làm hai loại:
 
@@ -9610,7 +9610,7 @@ Hoặc phân loại chi tiết hơn: cũng chia hai loại:
   + Bệnh động vật chưa hoàn chỉnh (parazoones) khi ký sinh trùng xâm nhập có khả năng đẻ trứng nhưng tuổi thọ của trứng giảm rất nhiều.
   + Bệnh động vật một chiều (hemizoonoses) ký sinh trùng truyền từ thú sang người chỉ phát triển đến giai đoạn ấu trùng, đây chính là những trường hợp ngõ cụt ký sinh (impasse parasitaire).
 
-## 3. TẦM QUAN TRỌNG CỦA BỆNH ĐỘNG VẬT KÝ SINH
+## TẦM QUAN TRỌNG CỦA BỆNH ĐỘNG VẬT KÝ SINH
 
 Trước kia, bệnh động vật gặp ở người làm nông nghiệp, nuôi thú, người làm trong các lò sát sinh và trong các phòng thí nghiệm. Ngày nay, bệnh động vật ngày càng trở nên quan trọng vì các yếu tố sau:
 
@@ -9619,11 +9619,11 @@ Trước kia, bệnh động vật gặp ở người làm nông nghiệp, nuôi
 - Du lịch: dễ tiếp xúc với mầm bệnh.
 - Thuốc ức chế miễn dịch: nhiều thể bệnh tiềm ẩn bùng phát.
 
-## 4. ẤU TRÙNG DI CHUYỂN (LARVA MIGRANS) Ở NGƯỜI
+## ẤU TRÙNG DI CHUYỂN (LARVA MIGRANS) Ở NGƯỜI
 
 Trong một số trường hợp, ấu trùng của ký sinh trùng bình thường sống ở thú có thể theo thức ăn hay qua da để vào người. Nhưng vì người chỉ là ký chủ tình cờ nên chúng có thể định vị và sống tạm thời ở các mô, nhưng không trưởng thành được và gây bệnh gọi là Larva migrans.
 
-### 4.1. Larva migrans ở da
+### Larva migrans ở da
 
 Thường gặp ở vùng nhiệt đới, thường gặp là giun móc chó, mèo.
 
@@ -9640,11 +9640,11 @@ Triệu chứng: chỗ ấu trùng chui vào có vết sẩn đỏ, ngứa, sau 
 
 Dự phòng: không cho chó, mèo phóng uế bừa bãi, định kỳ xổ giun cho chó, mèo.
 
-### 4.2. Lavar migrans nội tạng
+### Lavar migrans nội tạng
 
 Do sự di chuyển của ấu trùng một số giun bình thường sống ở thú vật trong các mô nội tạng như *Toxocara canis*, *Toxocara cati*, *Angiostrongylus cantonensis*, *Gnathostoma spinigerum*,…
 
-#### 4.2.1. Toxocara canis, Toxocara cati
+#### Toxocara canis, Toxocara cati
 
 Thường là giun đũa ký sinh trong ruột non của chó, mèo.
 
@@ -9664,7 +9664,7 @@ Hiện nay đang sử dụng miễn dịch men ELISA (Enzyme Linked Immunosorben
 
 Đáp ứng tốt với điều trị đặc hiệu cũng là một phương tiện chẩn đoán khi không có miễn dịch học.
 
-#### 4.2.2. Gnathostoma spinigerum
+#### Gnathostoma spinigerum
 
 Bệnh cảnh do ấu trùng hoặc giun non *Gnathostoma spinigerum* di chuyển dưới da và trong cơ quan nội tạng.
 
@@ -9692,7 +9692,7 @@ Chẩn đoán xác định khi bắt được ấu trùng hoặc giun non từ s
 
 Hiện nay, kỹ thuật ELISA là kỹ thuật được dùng phổ biến trong các phòng xét nghiệm để phát hiện kháng thể IgG có trong huyết thanh người bệnh bị nhiễm *Gnathostoma spinigerrum*.
 
-### 4.2.3. Angiostrongylus cantonensis
+### Angiostrongylus cantonensis
 
 Bệnh do giun non *Angiostrongylus cantonensis* định vị và gây bệnh ở màng não, sự xâm nhập não có thể dẫn đến tử vong.
 
@@ -9710,7 +9710,7 @@ Dịch não tủy: trong hay đục, albumin tăng, bạch cầu ái toan 400 �
 
 Hiện nay, kỹ thuật ELISA là kỹ thuật được dùng phổ biến trong các phòng xét nghiệm để phát hiện kháng thể IgG có trong huyết thanh người bệnh bị nhiễm *Angiostrongylus cantonensis*.
 
-## 5. PHÒNG BỆNH
+## PHÒNG BỆNH
 
 Những thú nuôi, thú cưng là nguyên nhân gây bệnh do tiếp xúc với đất, nước bị ô nhiễm, phân động vật, do vệ sinh cá nhân kém, do ăn uống không hợp vệ sinh,... làm cho người bị nhiễm ấu trùng các ký sinh trùng của động vật. Bệnh do các ấu trùng này gây ra có khi rất nhẹ nhưng cũng có khi rất nặng, nguy hiểm đến tính mạng. Nên giáo dục sức khỏe ăn chín, uống nước chín, vệ sinh môi trường là biện pháp phòng chống bệnh này có hiệu quả.
 
@@ -9761,13 +9761,13 @@ ThS.BS. Tăng Mỹ Ngân
 > 2. Trình bày được cơ chế tác dụng, chỉ định điều trị, chống chỉ định, tác dụng ngoại ý của thuốc kháng amip.
 > 3. Trình bày được cơ chế tác dụng, chỉ định điều trị, chống chỉ định, tác dụng ngoại ý của thuốc kháng giun sán.
 
-## 1. BỆNH SỐT RÉT VÀ THUỐC ĐIỀU TRỊ SỐT RÉT
-### 1.1. Vòng đời của ký sinh trùng sốt rét (xem lại bài Đặc điểm cấu trúc và sinh học của đơn bào).
-### 1.2. Dược lý các thuốc kháng sốt rét
+## BỆNH SỐT RÉT VÀ THUỐC ĐIỀU TRỊ SỐT RÉT
+### Vòng đời của ký sinh trùng sốt rét (xem lại bài Đặc điểm cấu trúc và sinh học của đơn bào).
+### Dược lý các thuốc kháng sốt rét
 
 Các thuốc kháng sốt rét hiện nay tác động vào bốn con đường sinh lý của ký sinh trùng sốt rét: chuyển hóa heme (chloroquine, quinine, mefloquine và artemisinin), vận chuyển electron (primaquine, atovaquone), tổng hợp protein (doxycycline, tetracyclin, clindamycin) và tổng hợp acid folic (sulfadoxine-pyrimethamine và proguanil). Trên thực hành lâm sàng, thuốc kháng ký sinh trùng được chia thành nhóm dự phòng, nhóm điều trị ký sinh trùng giai đoạn hồng cầu và nhóm kháng ký sinh trùng thể ngủ ở gan.
 
-#### 1.2.1. Nhóm ức chế chuyển hóa heme: gồm có các hợp chất có nguồn gốc từ quinoline và artemisinin.
+#### Nhóm ức chế chuyển hóa heme: gồm có các hợp chất có nguồn gốc từ quinoline và artemisinin.
 
 Sự tổng hợp acid amin ở ký sinh trùng sốt rét rất hạn chế, chúng sống phụ thuộc vào các acid amin được phóng thích từ phân tử hemoglobin của ký chủ. Trong hồng cầu, ký sinh trùng sốt rét thoái giáng hemoglobin trong những túi thực bào là những tiêu thể có pH acid. Hemoglobin bị thoái giáng thành các phân tử acid amin bởi aspartic protease (plasmepsins), cysteine protease (falcipain) và metalloprotease (falcilysin). Thoái giáng hemoglobin sẽ tạo ra các acid amin kiềm và một chất chuyển hóa gây độc của heme là ferriprotoporphyrin IX. Các acid amin kiềm sẽ được proton hóa, còn ferriprotoporphyrin IX được khử độc bằng cách trùng hợp tạo thành tinh thể hemozoin. Nếu ferriprotoporphyrin IX không được trùng hợp sẽ phá hủy màng tiêu thể (lysosome) và gây độc cho ký sinh trùng sốt rét.
 
@@ -9823,7 +9823,7 @@ Artemisinin có nguồn gốc từ cây Artemissia annua, được sử dụng �
 
 Theo hướng dẫn điều trị của Bộ Y tế Việt Nam, điều trị sốt rét áp dụng liệu pháp phối hợp artemisinin như: dihydroartemisinin-piperaquin phosphate, artesunat-pyronaridin tetraphosphat, artesunat-mefloquin, artesunat-amodiaquin hydroclorid.
 
-## 1.2.2. Nhóm ức chế vận chuyển electron
+## Nhóm ức chế vận chuyển electron
 
 Mặc dù vận chuyển electron là đặc điểm riêng của những tế bào có nhân, nhưng có hai loại thuốc tác dụng chọn lọc trên cơ chế vận chuyển electron của ký sinh trùng sốt rét. Tính chọn lọc này là do sự khác biệt về cấu trúc đại phân tử của đích tác động.
 
@@ -9879,7 +9879,7 @@ Thuốc kháng amip có thể được chia thành nhóm tác động ở trong 
 
 Nhóm tác động hỗn hợp gồm có metronidazole và tinidazole. Nhóm tác động lên amip trong lòng ruột có iodoquinol, diloxanide furoate hay paronomycin. Nhóm tác động trên amip xâm lấn thành ruột và amip ở gan gồm chloroquine, emetine, dehydroemetine.
 
-## 2.2.1. Metronidazole
+## Metronidazole
 
 *E. histolytica* thiếu các enzyme lên men như LDH và pyruvate dehydrogenase, enzyme phosphoryl oxyd hóa, chu trình Krebs. Thay vào đó, amip sử dụng các enzyme để vận chuyển điện tử thúc đẩy chuyển hóa. Amip cần phải lên men glucose thành ethanol. Các enzyme này có chứa sắt và lưu huỳnh gọi là ferredoxins, có vai trò chuyển điện tử trong điều kiện yếm khí. Pyruvate-ferredoxin oxidoreductase PFOR chứa một chuỗi ferredoxin có tác dụng cắt gốc cacboxyl của pyruvate thành acetyl coA và $CO_2$. PFOR còn có tác dụng khử proton để tạo khí hydro hoặc khử $NADP^+$ thành NADPH. Acetyl coA bị khử bởi men alcohol dehydrogenase E thành ethanol. Các vi khuẩn yếm khí như *Helicobacter spp.* và *Clostridia spp.* có PFORs, ferredoxins và ADHEs như các đơn bào ở ruột.
 
@@ -9899,7 +9899,7 @@ Metronidazole có tác dụng kháng *E. histolytica* thể tư dưỡng ở mô
 
 Metronidazole có thể gây đột biến ở vi khuẩn và tế bào động vật nuôi cấy. Nghiên cứu hồi cứu trên những phụ nữ sử dụng metronidazole trong thai kỳ không ghi nhận sự gia tăng nguy cơ dị tật thai hay ung thư, nhưng vẫn có khuyến cáo không sử dụng thuốc trên phụ nữ có thai trong tam cá nguyệt đầu.
 
-## 2.2.2. Tinidazole
+## Tinidazole
 
 Tinidazole là nitroimidazole thế hệ thứ hai, cũng có tác dụng trên một số đơn bào, Giardia, amip và *Trichomonas* âm đạo. Cơ chế tác dụng chưa rõ, nhưng được cho là tương tự metronidazole và liên quan đến việc tạo gốc tự do gây độc. Ưu điểm của tinidazole so với metronidazole là thời gian điều trị ngắn hơn, dễ dung nạp hơn, tuy nhiên thuốc cũng không có hiệu quả diệt amip trong lòng ruột.
 
@@ -9907,7 +9907,7 @@ Tác dụng ngoại ý hiếm và nhẹ: rối loạn dạ dày ruột, miệng 
 
 Tinidazole được khuyến cáo không sử dụng trong tam cá nguyệt đầu tiên của thai kỳ, phụ nữ đang cho con bú hoặc trẻ em dưới 3 tuổi.
 
-# 3. THUỐC KHÁNG GIUN SÁN
+# THUỐC KHÁNG GIUN SÁN
 
 Giun sán là sinh vật đa bào có hệ tiêu hóa, bài tiết, thần kinh và sinh sản đầy đủ. Giun sán được phân chia thành ba nhóm chính: giun tròn (nematodes), sán lá (trematodes) và sán dải (cestodes). Thuốc kháng giun sán muốn có hiệu quả phải thấm qua được lớp biểu bì hoặc đến được ống tiêu hóa của giun sán. Cơ chế tác động của thuốc giun sán bao gồm:
 
@@ -9916,7 +9916,7 @@ Giun sán là sinh vật đa bào có hệ tiêu hóa, bài tiết, thần kinh 
 - Phá vỡ lớp biểu bì của giun, từ đó kích hoạt hệ miễn dịch của ký chủ
 - Tác động vào quá trình chuyển hóa của giun sán.
 
-## 3.1. Benzimidazoles bao gồm các thuốc albendazole, mebendazole và thiabendazole. *Cơ chế tác dụng*: benzimidazoles có ái lực cao với $\beta$-tubulin, từ đó ngăn cản sự trùng hợp của vi ống, ức chế sự vận chuyển của các túi tiết và bào quan khác, ức chế sự hấp thu glucose, gây ly giải glycogen và giảm sản xuất adenosine triphosphate.
+## Benzimidazoles bao gồm các thuốc albendazole, mebendazole và thiabendazole. *Cơ chế tác dụng*: benzimidazoles có ái lực cao với $\beta$-tubulin, từ đó ngăn cản sự trùng hợp của vi ống, ức chế sự vận chuyển của các túi tiết và bào quan khác, ức chế sự hấp thu glucose, gây ly giải glycogen và giảm sản xuất adenosine triphosphate.
 
 *Dược động học*: albendazole ít tan trong nước. Sau khi uống, chỉ khoảng 5% thuốc được hấp thu khi đói, bữa ăn giàu mỡ giúp tăng hấp thu thuố́c. Thuốc được chuyển hóa bước đầu tại gan và ruột thành albendazole sulfoxide có hoạt tính. Thuốc gắn kết cao với protein, phân bố tốt đến các mô, mật, dịch não tủy và nang sán. Nồng độ trong dịch não tủy khoảng 40% nồng độ thuốc trong huyết tương. Thuốc được thải trừ qua nước tiểu.
 
@@ -9930,7 +9930,7 @@ Thiabendazole được hấp thu nhanh sau khi uống, chuyển hóa hoàn toàn
 
 **Tác dụng ngoại ý và chống chỉ định:** Benzimidazoles được dung nạp tốt, ít tác dụng phụ. Các tác dụng ngoại ý thường gặp là cảm giác khó chịu ở dạ dày ruột, táo bón hoặc tiêu chảy, riêng thiabendazole thường gây triệu chứng khó chịu hơn như buồn nôn, nôn, chán ăn. Khi sử dụng albendazole liều cao và kéo dài trong điều trị ấu trùng sán dây thần kinh và sán dải chó có thể gây viêm gan và suy tủy. Benzimidazoles ức chế quá trình nguyên phân và phát triển của thai nhi nên chống chỉ định ở phụ nữ mang thai.
 
-## 3.2. Pyrantel pamoate
+## Pyrantel pamoate
 
 **Cơ chế tác dụng:** thuốc gây phóng thích acetylcholine và ức chế men cholinesterase, làm cho giun bị liệt cứng và được thải ra ngoài.
 
@@ -9940,7 +9940,7 @@ Thiabendazole được hấp thu nhanh sau khi uống, chuyển hóa hoàn toàn
 
 **Tác dụng ngoại ý và chống chỉ định:** tác dụng ý thường nhẹ, thoáng qua và không thường gặp, có thể là: buồn nôn, nôn, đau bụng, choáng váng, nhức đầu, mất ngủ, sốt, phát ban. Thuốc cũng có thể gây tăng men gan thoáng qua, do đó, cần thận trọng ở người bệnh có rối loạn chức năng gan.
 
-## 3.3. Ivermectin
+## Ivermectin
 
 **Cơ chế tác dụng:** tác dụng trên kênh Cl của thụ thể glutamate gây tăng phân cực, liệt mềm.
 
@@ -10045,16 +10045,16 @@ TS.BS. Phạm Lê Duy
 > 3. Giải thích cơ chế sốc nhiễm trùng trong một số bệnh nhiễm vi sinh vật.
 > 4. Giải thích cơ chế tình trạng nhiễm vi sinh vật thúc đẩy sự phát triển ung thư.
 
-## 1. PHẢN ỨNG TỰ MIỄN DO NHIỄM VI SINH VẬT
+## PHẢN ỨNG TỰ MIỄN DO NHIỄM VI SINH VẬT
 
 Nhiễm virus và vi khuẩn có thể gây ra hoặc khởi phát bệnh tự miễn. Trong hầu hết các trường hợp, không tìm thấy tác nhân gây bệnh tại các tổn thương tự miễn, thậm chí không phát hiện được trong các cá thể có bệnh tự miễn. Như vậy, bệnh tự miễn không phải do tác nhân gây bệnh mà do rối loạn đáp ứng miễn dịch của ký chủ tiên phát hoặc do vi sinh vật. Có hai cơ chế chính giải thích cho hiện tượng này.
 
-### 1.1. Hoạt hóa các lympho T ngoài cuộc (bystander). 
+### Hoạt hóa các lympho T ngoài cuộc (bystander). 
 Các tế bào trình diện kháng nguyên ở trạng thái nghỉ, không biểu lộ tín hiệu đồng kích thích nên tạo ra tình trạng dung nạp với các kháng thể tự thân. Khi nhiễm vi sinh vật tại một số mô đặc biệt, đáp ứng miễn dịch bẩm sinh tại chỗ được kích hoạt, lôi kéo các bạch cầu từ máu đến mô, dẫn đến sự hoạt hóa các tế bào trình diện kháng nguyên. Các tế bào trình diện kháng nguyên bắt đầu biểu hiện tín hiệu đồng kích thích và trình diện kháng nguyên tự thân cho lympho T, phá vỡ sự dung nạp của lympho T với các kháng nguyên tự thân và gây phản ứng tự miễn. Như vậy, tình trạng nhiễm trùng gây ra sự hoạt hóa các lympho T không đặc hiệu cho yếu tố gây nhiễm, gọi là hiện tượng “hoạt hóa lympho T ngoài cuộc”.
 
 Thí nghiệm gây mẫn cảm ở chuột với kháng nguyên tự thân cùng với chất tá dược mạnh (giống với vi sinh vật) cho thấy dung nạp bị phá vỡ và hình thành bệnh lý tự miễn.
 
-### 1.2. Phản ứng chéo giữa kháng nguyên vi sinh vật và kháng nguyên tự thân. 
+### Phản ứng chéo giữa kháng nguyên vi sinh vật và kháng nguyên tự thân. 
 Các vi sinh vật có thể chứa các kháng nguyên có khả năng phản ứng chéo với kháng nguyên tự thân, gọi là hiện tượng “bắt chước phân tử” (molecular mimicry). Ví dụ về phản ứng tự thân, gọi là hiện tượng “bắt chước phân tử” (molecular mimicry). Ví dụ về phản ứng miễn dịch chéo giữa kháng nguyên vi sinh vật và kháng nguyên tự thân là sốt thấp khớp (rheumatic fever) sau nhiễm liên cầu khuẩn, do phản ứng chéo của kháng nguyên kháng liên cầu khuẩn với protein cơ tim gây viêm cơ tim. Ví dụ khác là hội chứng Guillain-Barre liên cầu khuẩn với protein cơ tim gây viêm cơ tim.
 
 sau nhiễm vi khuẩn *Campylobacter jejuni* do phản ứng chéo giữa phân tử lipooligosaccharide của vi khuẩn với ganglioside của dây thần kinh ngoại biên, hủy hoại bao myelin, nếu phản ứng viêm mạnh có thể làm thoái hóa sợi trục.
@@ -10063,7 +10063,7 @@ sau nhiễm vi khuẩn *Campylobacter jejuni* do phản ứng chéo giữa phân
 
 1.4. Một số đáp ứng viêm do nhiễm vi sinh vật làm tổn thương mô, phóng thích các kháng nguyên tự thân mà bình thường ẩn giấu “không tiếp xúc” trước hệ miễn dịch. Một số kháng nguyên của tinh hoàn hoặc mắt thường không được trình diện cho hệ miễn dịch hoặc bị “phớt lờ”. Sự phóng thích các kháng nguyên này (do viêm hay do chấn thương) có thể khởi hoạt đáp ứng tự miễn chống lại các mô đó. Một ví dụ khác là bẫy DNA ngoại bào của neutrophil được sản xuất trong các phản ứng viêm, có thể là nguồn của các tự kháng nguyên (DNA, myeloperixodase, neutrophil elastase, histone,...) đóng vai trò trong các bệnh lý viêm và tự miễn như lupus hệ thống, viêm khớp dạng thấp.
 
-# 2. PHẢN ỨNG QUÁ MẪN DO NHIỄM VI SINH VẬT
+# PHẢN ỨNG QUÁ MẪN DO NHIỄM VI SINH VẬT
 
 2.1. Phản ứng quá mẫn type I. Nhiễm ký sinh trùng có thể kích hoạt đáp ứng miễn dịch qua trung gian Th2, sản xuất IL-4 và IL-5. IL-4 định hướng cho lympho B sản xuất kháng thể IgE đặc hiệu với kháng nguyên ký sinh trùng. Các IgE gắn lên bề mặt tế bào mast và do đó có khả năng làm phóng thích cách hóa chất trung gian trữ trong bóng nội bào, gây phản ứng quá mẫn tức thì làm xuất hiện các hồng ban sẩn phù (mề đay) trên da.
 
@@ -10077,7 +10077,7 @@ sau nhiễm vi khuẩn *Campylobacter jejuni* do phản ứng chéo giữa phân
 
 thể thấy ở người bệnh nhiễm *Mycobacterium tuberculosis* hoặc *Mycobacterium leprae*. Khi hệ miễn dịch không thể tiệt trừ hoàn toàn vi sinh vật, kháng nguyên của vi sinh vật sẽ kích thích đáp ứng miễn dịch qua trung gian tế bào kéo dài tại nơi nhiễm. Sự sản xuất các cytokine liên tục từ các lympho T mẫn cảm sẽ tạo ra các u hạt, có các đại thực bào. Một số đại thực bào biến đổi thành tế bào dạng biểu mô (epithelioid cell) hoặc hòa nhập với nhau tạo thành đại bào đa nhân. Các u hạt được bao bọc bởi lớp vỏ tạo bởi các nguyên bào sợi, giúp cô lập ổ nhiễm và ngăn chặn sự phát tán của vi khuẩn. Các u hạt gây rối loạn chức năng cơ quan do hoại tử bên trong và xơ hóa mô.
 
-# 3. HỘI CHỨNG ĐÁP ỨNG VIÊM TOÀN THÂN VÀ SỐC NHIỄM KHUẨN
+# HỘI CHỨNG ĐÁP ỨNG VIÊM TOÀN THÂN VÀ SỐC NHIỄM KHUẨN
 
 3.1. Sốt và sản xuất các protein đáp ứng pha cấp. TNF và IL-1 kích thích vùng hạ đồi làm tăng thân nhiệt. Đây gọi là các chất gây sốt nội sinh, phân biệt với chất gây sốt ngoại sinh là lipopolysaccharide (LPS) của vi khuẩn.
 
@@ -10089,7 +10089,7 @@ Trong bệnh nhiễm trùng nặng, TNF được sản xuất rất nhiều và 
 
 Cần phân biệt với tình trạng đáp ứng viêm toàn thân (SIRS, systemic inflammatory response syndrome), có triệu chứng giống với sốc nhiễm khuẩn nhưng là biến chứng của các tình trạng rối loạn nặng không do nhiễm trùng, như bỏng nặng, chấn thương nặng, viêm tụy cấp,...
 
-# 4. SIÊU KHÁNG NGUYÊN
+# SIÊU KHÁNG NGUYÊN
 
 Một số độc tố của vi khuẩn (ví dụ như staphylococcus enterotoxin A và B – SEA và SEB, hay toxic shock syndrome toxin – TSST do *Staphylococcus aureus* tiết ra), có khả năng hoạt hóa nhiều lympho T khác nhau (đặc biệt là lympho T biểu hiện TCR Vβ gen). Các độc tố có thể liên kết các phân tử MHC nhóm II và chuỗi β của TCR dù chúng không gắn với khe gắn kháng nguyên của MHC, từ đó hoạt hóa nhiều lympho T không đặc hiệu.
 
@@ -10153,14 +10153,14 @@ TS.BS. Nguyễn Văn Hảo
 > Sau khi học xong, sinh viên có khả năng:
 > Hiểu và áp dụng được các nguyên tắc sử dụng thuốc diệt vi sinh vật trong thực hành điều trị các bệnh lý nhiễm trùng.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Trong lịch sử y học, thuốc diệt vi sinh vật đã làm thay đổi thực hành y khoa, làm giảm ngoạn mục tỉ lệ tử vong do các bệnh nhiễm trùng gây nên.
 
 Tử vong do nhiễm trùng ở Hoa Kỳ đã giảm từ 280/100.000 dân vào năm 1936 (trước khi có sulfamide) xuống còn 60/100.000 dân vào những năm 1950 (sau khi có penicillin). Từ đó tỉ lệ tử vong không giảm thêm nữa.
 
 Do vấn đề đề kháng kháng sinh, hiệu quả của thuốc kháng sinh sẽ bị giảm đi với mỗi lần sử dụng thuốc. Sự đề kháng kháng sinh có thể lan truyền từ người sang người, vì vậy sự sử dụng kháng sinh của người này sẽ tác động đến hiệu quả của thuốc khi được dùng cho người khác. Không ai được phép lạm dụng thuốc kháng sinh vì sự lạm dụng của người này sẽ gây hại cho người khác trong xã hội. Các thầy thuốc thực hành bệnh nhiễm trùng có thêm trách nhiệm kiểm soát việc sử dụng kháng sinh để duy trì hiệu quả của nó trong cộng đồng. Trong phạm vi bài này, các nguyên tắc sử dụng kháng sinh được bàn luận chi tiết và được xem như là nguyên tắc cơ bản cho việc điều trị các bệnh nhiễm vi sinh vật khác. Đối với bệnh nhiễm virus, có các thuốc kháng virus đã được nghiên cứu, có các thuốc kháng nấm, kháng ký sinh trùng khác nhau để điều trị những bệnh nhiễm vi nấm, bệnh nhiễm ký sinh trùng.
 
-## 2. CÁC NGUYÊN TẮC SỬ DỤNG KHÁNG SINH
+## CÁC NGUYÊN TẮC SỬ DỤNG KHÁNG SINH
 Có 10 nguyên tắc chính cần được tôn trọng khi sử dụng thuốc diệt vi sinh vật nhằm tối ưu hóa hiệu quả và giảm thiểu sự sử dụng không thích hợp.
 
 2.1. Khởi đầu chọn kháng sinh theo kinh nghiệm bằng cách tiếp cận chẩn đoán phân biệt khả năng mắc bệnh nhiễm trùng. Liệu pháp kháng sinh thường được bắt đầu theo kinh nghiệm do thầy thuốc không biết chính xác vi khuẩn gây bệnh hoặc người bệnh có thật sự bị nhiễm trùng hay không. Vì vậy ngay từ tiếp cận ban đầu phải chẩn đoán phân biệt biệt hợp lý bệnh cảnh lâm sàng của người bệnh. Chỉ cho kháng sinh khi chẩn đoán không loại trừ được bệnh lý nhiễm trùng. Vi phạm nguyên tắc này là một trong những nguyên nhân thường gặp nhất của việc sử dụng kháng sinh không cần thiết.
@@ -10276,7 +10276,7 @@ PGS.TS.BS. Cao Minh Nga
 > 3. Trình bày được các nguyên tắc sử dụng vaccin và huyết thanh miễn dịch.
 > 4. Nêu được các tai biến có thể xảy ra khi sử dụng vaccin, huyết thanh miễn dịch và nguyên tắc xử trí.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Vaccin và huyết thanh miễn dịch là một trong những thành tựu đột phá của con người trong việc phòng và điều trị nhiều bệnh truyền nhiễm nguy hiểm. Việc sử dụng vaccin và huyết thanh miễn dịch dựa trên những nguyên lý của miễn dịch học.
 
@@ -10284,7 +10284,7 @@ Edward Jenner – một bác sĩ người Anh – là người đầu tiên sử
 
 Huyết thanh miễn dịch được sử dụng nhằm tạo miễn dịch thụ động bằng cách đưa trực tiếp kháng thể vào cơ thể, để có ngay kháng thể đặc hiệu bảo vệ cơ thể chống lại kháng nguyên vi sinh vật – tác nhân gây bệnh. Von Behring là người khởi đầu cho hướng nghiên cứu này vào năm 1890, ông gây miễn dịch cho chuột lang bằng cách tiêm giải độc tố bạch hầu với vai trò là kháng nguyên. Kết quả của một đáp ứng miễn dịch đặc hiệu với kháng nguyên này tạo ra là huyết thanh của súc vật thí nghiệm chứa kháng thể đặc hiệu kháng giải độc tố bạch hầu. Tiếp theo, với súc vật thí nghiệm khác, ông tiêm huyết thanh này rồi gây bệnh thực nghiệm, con vật không mắc bệnh bạch hầu nữa. Hiện nay, tuy cần rất thận trọng khi sử dụng trong phòng và điều trị bệnh nhưng huyết thanh miễn dịch vẫn có ý nghĩa rất quan trọng, đặc biệt trong trường hợp “điều trị sống còn” một số bệnh truyền nhiễm nguy hiểm như bệnh bạch hầu, uốn ván, bệnh dại và gần đây là bệnh ebola, COVID-19.
 
-## 2. VACCIN
+## VACCIN
 
 Theo kinh điển, vaccin là những chế phẩm có tính kháng nguyên, có nguồn gốc từ vi sinh vật gây bệnh đã được làm mất khả năng gây bệnh hay vi sinh vật có cấu trúc kháng
 
@@ -10335,14 +10335,14 @@ vaccin trong phòng thí nghiệm rồi tiêm vaccin cho một người bệnh u
 
 Năm 2020, khi đại dịch COVID-19 diễn ra trên quy mô toàn cầu, các nhà khoa học trên khắp thế giới đã tích cực nghiên cứu để phát triển vaccin phòng ngừa căn bệnh nguy hiểm này. Chỉ trong một thời gian ngắn chưa tới một năm, nhiều vaccin ngừa bệnh COVID-19 được hoàn thiện và đưa sử dụng. Trong số các vaccin này, có thể kể đến hai loại vaccin với nguyên lý kỹ thuật mới, đó là: (1) vaccin theo công nghệ vertor virus và (2) vaccin được phát triển dựa theo công nghệ vật liệu di truyền RNA thông tin, là công nghệ chưa từng được sử dụng trên thế giới.
 
-## 2.2.2. Theo hiệu lực miễn dịch: theo số loại kháng nguyên có trong vaccin, bao gồm:
+## Theo hiệu lực miễn dịch: theo số loại kháng nguyên có trong vaccin, bao gồm:
 
 - **Vaccin đơn giá**: dùng để phòng ngừa chỉ một bệnh, trong thành phần vaccin chỉ có một loại kháng nguyên. Ví dụ: vaccin ngừa lao BCG, vaccin ngừa dịch hạch, vaccin viêm gan B,...
 - **Vaccin đa giá**: dùng để phòng ngừa từ hai bệnh trở lên do trong vaccin có phối hợp nhiều loại kháng nguyên. Ví dụ: vaccin DPT (*Diphteria – Pertussis – Tetanos*) ngừa đồng thời ba bệnh bạch hầu, ho gà, uốn ván; vaccin MMR (*Measles – Mumps – Rubella*), ngừa đồng thời ba bệnh sởi, quai bị, rubella,...
 
 Cần chú ý, các kháng nguyên phải được phối hợp một cách tối ưu nhằm kích thích tạo đủ kháng thể cần thiết, đồng thời tránh được hiện tượng cạnh tranh kháng nguyên.
 
-## 2.3. Tiêu chuẩn của vaccin. Một vaccin tốt phải đáp ứng hai tiêu chuẩn cơ bản: hiệu quả và an toàn
+## Tiêu chuẩn của vaccin. Một vaccin tốt phải đáp ứng hai tiêu chuẩn cơ bản: hiệu quả và an toàn
 
 **Hiệu quả.** Vaccin phải có hiệu quả cao, gây được đáp ứng miễn dịch ở mức độ cao và tồn tại trong thời gian dài, có khả năng bảo vệ cơ thể của từng người và của cả cộng đồng.
 
@@ -10354,9 +10354,9 @@ Cần chú ý, các kháng nguyên phải được phối hợp một cách tố
 
 Ngoài ra, vaccin còn phải có tính chất ổn định khi tiếp xúc với nhiệt độ, ánh sáng để không bị giảm chất lượng trong quá trình bảo quản và phải có giá thành hợp lý để dễ dàng phân phối cho cộng đồng.
 
-## 2.4. Nguyên tắc sử dụng vaccin
+## Nguyên tắc sử dụng vaccin
 
-### 2.4.1. Cần sử dụng vaccin cho cộng đồng trên quy mô rộng: Tiêm chủng phải được thực hiện trên phạm vi càng rộng càng tốt và đạt tỉ lệ cao trong cộng đồng, tối thiểu phải đạt 80% đối tượng chưa có miễn dịch tại nơi có nguy cơ xảy ra dịch. Nếu chỉ có $50 - 80\%$ đối tượng được tiêm chủng thì vẫn có nguy cơ xảy ra dịch bệnh, nếu chỉ có dưới 50% đối tượng tiêm chủng sẽ không ngăn ngừa được dịch bệnh xảy ra.
+### Cần sử dụng vaccin cho cộng đồng trên quy mô rộng: Tiêm chủng phải được thực hiện trên phạm vi càng rộng càng tốt và đạt tỉ lệ cao trong cộng đồng, tối thiểu phải đạt 80% đối tượng chưa có miễn dịch tại nơi có nguy cơ xảy ra dịch. Nếu chỉ có $50 - 80\%$ đối tượng được tiêm chủng thì vẫn có nguy cơ xảy ra dịch bệnh, nếu chỉ có dưới 50% đối tượng tiêm chủng sẽ không ngăn ngừa được dịch bệnh xảy ra.
 
 **2.4.2. Đối tượng sử dụng vaccin**: Đối tượng sử dụng vaccin là tất cả những người có nguy cơ nhiễm một vi sinh vật gây bệnh nào đó mà chưa có miễn dịch chống lại nó. Ở trẻ em, trừ trường hợp chống chỉ định, tất cả đều phải được tiêm chủng, đặc biệt với những bệnh gây miễn dịch qua trung gian tế bào vì có thể gây bệnh cho trẻ ngay trong vài tháng đầu đời. Đối với người lớn, đối tượng tiêm chủng được thu hẹp lại ở những người có nguy cơ mắc bệnh cao.
 
@@ -10398,21 +10398,21 @@ Khi tiêm chủng nhắc lại, chỉ cần tiêm một lần cũng đủ tạo 
 
 Ngoài ra, còn có những cách khác để đưa vaccin vào cơ thể tuy ít gặp hơn, đó là: dùng khí dung, nhỏ mũi, đặt dưới lưỡi, thụt vào đại tràng,...
 
-## 2.5. Phản ứng phụ do tiêm vaccin
+## Phản ứng phụ do tiêm vaccin
 
 Về nguyên tắc, vaccin phải bảo đảm an toàn. Tuy nhiên, trên thực tế, tất cả vaccin đều có thể gây phản ứng phụ ở một số ít người được tiêm ngừa.
 
-### 2.5.1. Phản ứng tại chỗ: thường xảy ra ngay sau tiêm. Nơi tiêm mẩn đỏ, hơi sưng hoặc nổi cục, sẽ mất đi sau 1 – 2 ngày. Trường hợp bị nhiễm trùng, vết tiêm sưng đỏ và mưng mủ.
+### Phản ứng tại chỗ: thường xảy ra ngay sau tiêm. Nơi tiêm mẩn đỏ, hơi sưng hoặc nổi cục, sẽ mất đi sau 1 – 2 ngày. Trường hợp bị nhiễm trùng, vết tiêm sưng đỏ và mưng mủ.
 
-### 2.5.2. Phản ứng toàn thân hay gặp là sốt (20%), thường hết nhanh sau một vài ngày. Co giật ít gặp hơn và thường không để lại di chứng. Tuy nhiên có một số vaccin có thể gây phản ứng phụ nguy hiểm như viêm não, sốc phản vệ nhưng với tỉ lệ rất thấp.
+### Phản ứng toàn thân hay gặp là sốt (20%), thường hết nhanh sau một vài ngày. Co giật ít gặp hơn và thường không để lại di chứng. Tuy nhiên có một số vaccin có thể gây phản ứng phụ nguy hiểm như viêm não, sốc phản vệ nhưng với tỉ lệ rất thấp.
 
-## 2.6. Bảo quản vaccin
+## Bảo quản vaccin
 
 Chất lượng vaccin ảnh hưởng trực tiếp đến hiệu lực đáp ứng miễn dịch, vì vậy, cần bảo quản tốt vaccin từ lúc sản xuất đến khi đưa vào cơ thể. Nói chung, vaccin cần được bảo quản trong điều kiện lạnh ($2 - 8^\circ\text{C}$), tối và khô.
 
 Điểm đặc biệt là vaccin rất dễ bị hủy bởi nhiệt độ, ánh sáng và các chất sát trùng, chất tẩy uế. Do đó, khi sử dụng vaccin cần được bảo quản lạnh (theo “dây chuyền lạnh”), tránh ánh sáng, dụng cụ tiêm chủng phải được khử trùng bằng cách luộc hoặc hấp hoặc chỉ dùng một lần cho một người, vùng da nơi sẽ tiêm chủng sau khi sát trùng phải khô trước khi tiêm.
 
-## 2.7. Lịch tiêm chủng
+## Lịch tiêm chủng
 
 Việc tiêm chủng ở một cộng đồng cũng như tạo đáp ứng miễn dịch ở từng cá thể, làm gián đoạn sự lây lan của tác nhân gây nhiễm bằng việc tạo ra các ký chủ mẫn cảm trong cộng đồng. Chương trình tiêm chủng cấp quốc gia và quốc tế đã đạt được các mục tiêu quan trọng trong việc kiểm soát các bệnh truyền nhiễm nguy hiểm. Tại Việt Nam, các loại vaccin thường sử dụng được thể hiện theo bảng dưới đây (Bảng 41.1).
 
@@ -10434,8 +10434,8 @@ Việc tiêm chủng ở một cộng đồng cũng như tạo đáp ứng miễ
 
 Các loại vaccin được sử dụng trong chương trình tiêm chủng mở rộng có thể khác nhau ở mỗi quốc gia, thậm chí mỗi thời kỳ của từng quốc gia dựa trên cơ sở dịch tễ học của các bệnh truyền nhiễm và nguồn lực tài chính.
 
-## 3. HUYẾT THANH MIỄN DỊCH
-### 3.1. Nguyên lý sử dụng huyết thanh miễn dịch
+## HUYẾT THANH MIỄN DỊCH
+### Nguyên lý sử dụng huyết thanh miễn dịch
 
 Sử dụng huyết thanh miễn dịch là đưa kháng thể đặc hiệu vào cơ thể để chống lại tác nhân gây bệnh bằng cách trung hòa kháng nguyên vi sinh vật là vi khuẩn, virus, độc tố gây bệnh. Đây là miễn dịch thụ động, kháng thể được cung cấp sẵn và không được hệ miễn dịch của cơ thể tiếp tục tạo ra nên chỉ tồn tại và có hiệu quả bảo vệ trong một thời gian ngắn (trong vài ngày).
 

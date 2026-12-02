@@ -126,7 +126,7 @@ TS.BS. Nguyễn Hoàng Vũ
 
 **NỘI DUNG BÀI GIẢNG**
 
-## 1. Ổ MIỆNG
+## Ổ MIỆNG
 
 Ổ miệng *(oral cavity)*, là phần đầu tiên của ống tiêu hóa, có nhiệm vụ nếm, nhai, nuốt và nói (Hình 1). Ổ miệng cũng diễn ra quá trình tiêu hóa hóa học nhờ tác động của nước bọt.
 
@@ -134,13 +134,13 @@ TS.BS. Nguyễn Hoàng Vũ
 
 Ổ miệng được lót bởi lớp biểu mô lát tầng không sừng hóa giúp niêm mạc miệng không bị tác động gây hại bởi thức ăn.
 
-### 1.1. Má và môi
+### Má và môi
 
 Má *(cheek)* tạo nên thành bên của miệng, được cấu tạo bởi da, các cơ bám da, khối mỡ má và lớp niêm mạc liên tục với niêm mạc miệng.
 
 Môi *(lip)* gồm có môi trên và môi dưới, bao xung quanh khe miệng và gặp nhau ở hai bên gọi là mép môi. Mặt trong của môi có hãm môi trên và hãm môi dưới, nối môi với nướu răng. Từ ngoài vào, môi được cấu tạo bởi lớp da, cơ vân và niêm mạc.
 
-### 1.2. Khẩu cái
+### Khẩu cái
 
 Khẩu cái *(palate)* ngăn giữa ổ miệng và ổ mũi, gồm khẩu cái cứng *(hard palate)* ở trước và khẩu cái mềm *(soft palate)* liên tục phía sau. Khẩu cái cứng được tạo bởi mảnh khẩu cái xương hàm trên và mảnh ngang xương khẩu cái. Trên bề mặt khẩu cái cứng có những gờ ngang gọi là nếp khẩu cái. Khẩu cái mềm được tạo bởi cơ vân và mô tuyến. Ở phía sau, giữa khẩu cái mềm có một nếp nhô xuống dưới gọi là lưỡi gà khẩu cái. Trong khi nuốt, cơ sẽ kéo khẩu cái mềm và lưỡi gà khẩu cái lên trên, làm đóng lỗ thông giữa mũi và hầu, giúp ngăn thức ăn lên ổ mũi. Ở mỗi bên lưỡi gà có cung khẩu cái lưỡi (*palatoglossal arch*) ở phía trước và cung khẩu cái hầu (*palatopharyngeal arch*) ở phía sau. Giữa hai cung có hạnh nhân khẩu cái (*palatine tonsils*).
 
@@ -153,19 +153,19 @@ Khẩu cái *(palate)* ngăn giữa ổ miệng và ổ mũi, gồm khẩu cái 
 - Lưỡi
 - Môi dưới
 
-## 1.3. Sàn miệng
+## Sàn miệng
 
 Sàn miệng là một vùng nằm phía dưới phần di động của lưỡi, được tạo chủ yếu bởi **cơ hàm móng**, **cơ cảm móng** (xem thêm bài *Cơ Đầu Cổ – Module Cơ Xương Khớp*). Sàn miệng được cấp máu bởi nhánh dưới lưỡi của động mạch lưỡi, nhánh huyệt răng dưới của động mạch hàm, nhánh cằm của động mạch mặt.
 
-### 1.3.1. Cơ hàm móng (mylohyoid)
+### Cơ hàm móng (mylohyoid)
 
 Cơ hàm móng là cơ chính tạo nên sàn ổ miệng, nằm phía trên bụng trước cơ hai thân. Hai cơ hàm móng hình tam giác, dẹt, bám dọc theo đường hàm móng của xương hàm dưới và đến bám tận ở xương móng. Cơ hàm móng có tác dụng nâng sàn miệng và nâng xương móng lên trên. Cơ hàm móng được vận động bởi nhánh hàm móng của thần kinh huyệt răng dưới thuộc thần kinh hàm dưới.
 
-### 1.3.2. Cơ cảm móng (geniohyoid)
+### Cơ cảm móng (geniohyoid)
 
 Cơ cảm móng nằm phía trên phần giữa cơ hàm móng, bám từ gai cằm đến mặt sau thân xương móng. Động tác của cơ cảm móng là nâng xương móng lên trên và kéo xương móng ra trước. Cơ cảm móng được vận động bởi thần kinh gai sống cổ 1.
 
-## 1.4. Lưỡi
+## Lưỡi
 
 Lưỡi nằm ở sàn miệng và chiếm gần hết ổ miệng chính khi miệng ngậm (Hình 2). Lưỡi có nhiều chức năng như nếm, tham gia động tác nhai, nuốt, nói. Hai phần ba trước lưỡi gọi là thân lưỡi, một phần ba sau gọi là rễ lưỡi. Giữa thân và rễ lưỡi là rãnh tận cùng (terminal sulcus) có dạng chữ “V” mà định hướng ra sau. Thân lưỡi thon nhỏ dần về phía trước và tận hết bằng đỉnh lưỡi. Rễ lưỡi dính vào nắp thanh môn bởi ba nếp, một nếp giữa và hai nếp bên gọi là nếp lưỡi - nắp thanh môn (glossoepiglottic fold). Giữa các nếp có hai hố nhỏ gọi là thung lũng nắp thanh môn mà xương hay dị vật có thể bị vướng ở đây. Mặt trên rễ lưỡi có nhiều nang bạch huyết gọi là hạnh nhân lưỡi. Mặt trên thân lưỡi lởm chởm vì có nhiều gai lưỡi (lingual papillae). Ở giữa mặt dưới thân lưỡi có một nếp gọi là hãm lưỡi (lingual frenulum), nối lưỡi với sàn miệng.
 
@@ -193,7 +193,7 @@ Các cơ ở lưỡi được vận động bởi thần kinh hạ thiệt.
 
 Cảm giác ở hai phần ba trước lưỡi có dây thần kinh lưỡi là nhánh của thần kinh sinh ba làm nhiệm vụ cảm giác thân thể và thừng nhĩ thuộc thần kinh trung gian làm nhiệm vụ cảm giác vị giác. Cảm giác một phần ba sau của lưỡi có các dây thần kinh mặt, thần kinh thiệt hầu, thần kinh lang thang làm nhiệm vụ cảm giác vị giác lẫn thân thể (xem Module Thần kinh).
 
-## 1.5. Răng – lợi
+## Răng – lợi
 
 Lợi (gingiva hay gum), còn gọi là nướu, che phủ các lỗ huyệt răng của xương hàm trên và xương hàm dưới. Lợi được cấu tạo bởi mô xơ và được phủ bởi niêm mạc liên tục với niêm mạc của tiền đình miệng, khẩu cái và sàn miệng.
 
@@ -219,7 +219,7 @@ Răng được cấu tạo bởi một loại mô gần giống mô xương như
 
 Bên ngoài thân răng có lớp men răng (enamel) rất cứng và có màu trắng bóng, được cấu tạo chủ yếu là muối calci. Men răng sẽ không được tái tạo hoặc thay thế khi bị mài mòn hay chấn thương bề vỡ. Men răng cũng bị mài mòn dần theo tuổi. Ở cổ răng không có men răng mà có lớp xương răng (cementum) mỏng bao xung quanh.
 
-## 1.6. Tuyến nước bọt
+## Tuyến nước bọt
 
 Có ba cặp tuyến nước bọt chính là tuyến mang tai, tuyến dưới hàm, tuyến dưới lưỡi.
 
@@ -231,9 +231,9 @@ Có ba cặp tuyến nước bọt chính là tuyến mang tai, tuyến dưới 
 
 Ngoài ba cặp tuyến trên, còn có nhiều tuyến nhỏ nằm rải rác trong niêm mạc má, niêm mạc lưỡi và khẩu cái. Chúng tiết nước bọt liên tục giúp làm ẩm niêm mạc miệng.
 
-# 2. THỰC QUẢN
+# THỰC QUẢN
 
-## 2.1. Đường đi, liên quan
+## Đường đi, liên quan
 
 Thực quản (esophagus) là ống cơ đi từ hầu đến dạ dày, dài khoảng 25 cm, đường kính khoảng 2 cm và dẹp theo chiều trước sau (Hình 4). Từ vùng cổ, bắt đầu ở vị trí ngang với bờ dưới thực quản và đốt sống cổ 6, thực quản đi qua trung thất trên rồi trung thất sau, phía sau khí quản và hơi lệch trái so với đường giữa. Thực quản đi xuyên qua cơ hoành ở lỗ thực quản của cơ này, ngang với đốt sống ngực 10 để vào bụng và nối với dạ dày ở tâm vị. Trên đường đi, thực quản có ba chỗ hẹp: chỗ bắt chéo cung động mạch chủ, chỗ đi phía sau phế quản trái và chỗ đi qua cơ hoành. Khi đi vào trung thất, thực quản đi phía sau tâm nhĩ trái. Vì vậy, khi có tình trạng lớn nhĩ trái có thể đè vào thực quản gây nuốt nghẹn.
 
@@ -252,15 +252,15 @@ Niêm mạc thực quản được lót bởi lớp biểu mô lát tầng khôn
 - Dạ dày
 - Động mạch chủ bụng
 
-**Hình 4. Thực quản [4]**
+**Hình 4. Thực quản**
 
-## 2.2. Mạch máu
+## Mạch máu
 
-### 2.2.1. Động mạch
+### Động mạch
 
 Thực quản cổ được cấp máu bởi các nhánh từ động mạch giáp dưới. Thực quản đoạn ngực được cấp máu từ động mạch chủ ngực qua các nhánh phế quản, các nhánh thực quản và các động mạch cơ hoành.
 
-### 2.2.2. Tĩnh mạch
+### Tĩnh mạch
 
 Máu từ niêm mạc thực quản đổ vào đám rối tĩnh mạch dưới niêm mạc, rồi đổ vào đám rối tĩnh mạch sâu của thực quản và cuối cùng đổ vào các tĩnh mạch quanh thực quản qua các tĩnh mạch xuyên.
 
@@ -327,20 +327,20 @@ TS.BS. Nguyễn Hoàng Vũ
 
 Dạ dày (*stomach*) là đoạn phình to nhất của ống tiêu hóa, nối giữa thực quản và ruột non, nằm trong ổ bụng, sát phía sau vòm hoành trái và vùng thượng vị. Dạ dày là một tạng rỗng và có hình dạng thay đổi theo tư thế, tuổi, giới, theo lượng thức ăn có trong dạ dày,...
 
-## 1. HÌNH THỂ NGOÀI
+## HÌNH THỂ NGOÀI
 
 Trong điều kiện bình thường, dạ dày được mô tả là có hình chữ J, có hai mặt trước và sau, hai bờ cong và hai đầu. Từ trên xuống, dạ dày chia thành bốn vùng là vùng tâm vị, vùng đáy vị, vùng thân vị, phần hang môn vị. Hai bờ bên phải và bên trái của dạ dày là bờ cong nhỏ và bờ cong lớn (Hình 5).
 
-### 1.1. Tâm vị
+### Tâm vị
 Tâm vị (*cardia*) là một vùng rộng khoảng 3 cm liên tiếp với thực quản và thông với thực quản qua lỗ tâm vị (*cardiac orifice*). Lỗ tâm vị không có van thực sự nên đôi khi dịch và thức ăn từ dạ dày có thể đi ngược lên thực quản. Lỗ tâm vị nằm ngay sau sụn sườn 7 bên trái, trước thân đốt sống ngực 10 và lệch về bên trái so với đường giữa khoảng 2,5 cm.
 
-### 1.2. Đáy vị
+### Đáy vị
 Đáy vị (*fundus*) là phần ở phía trên và bên trái so với tâm vị, có hình chỏm cầu và ngăn với thực quản bởi một khuyết gọi là khuyết tâm vị (*cardiac notch*). Ở tư thế đứng, đáy vị là nơi chứa không khí nên trên phim chụp X-quang cho thấy hình ảnh “bóng hơi dạ dày”.
 
-### 1.3. Thân vị
+### Thân vị
 Thân vị (*body, corpus*) là phần lớn nhất của dạ dày, ở giữa đáy vị và hang vị, đi từ mặt phẳng ngang qua khuyết tâm vị đến mặt phẳng ngang qua khuyết góc.
 
-### 1.4. Phần môn vị
+### Phần môn vị
 Phần môn vị (*pyloric part*) tiếp theo thân vị, hẹp dần từ trên xuống, chia làm hai phần là hang môn vị (*pyloric antrum*) và phần còn lại hẹp hơn gọi là ống môn vị (*pyloric canal*). Ống môn vị đổ vào tá tràng qua lỗ môn vị (*pyloric orifice*). Lỗ môn vị nằm ở vị trí tương ứng với đốt sống thắt lưng 1 và ở bên phải đường giữa khoảng 1,25 cm. Cơ vòng ở
 
 10 môn vị dày lên tạo thành cơ thắt môn vị (pyloric sphincter) có chức năng điều hòa sự đưa thức ăn từ dạ dày qua lỗ môn vị.
@@ -429,9 +429,9 @@ Ngoài ra, dạ dày còn được cấp máu từ các động mạch khác nh�
 - ĐM gan riêng
 - ĐM vị tá tràng
 
-**Hình 6. Động mạch (ĐM) của dạ dày [2]**
+**Hình 6. Động mạch (ĐM) của dạ dày**
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch của dạ dày đi song song động mạch và hầu hết đổ về tĩnh mạch cửa (portal vein, hepatic portal vein). Tĩnh mạch cửa hình thành do sự hợp lưu giữa tĩnh mạch lách (splenic vein) và tĩnh mạch mạc treo tràng trên (right gastroepiploic artery) (xem thêm Module Tim mạch).
 
@@ -450,18 +450,18 @@ Các tĩnh mạch vị phải (right gastric vein) và tĩnh mạch vị trái (
 - TM vị mạc nối phải
 - TM mạc treo tràng trên
 
-**Hình 7. Tĩnh mạch (TM) của dạ dày [2]**
+**Hình 7. Tĩnh mạch (TM) của dạ dày**
 
-### 4.3. Bạch huyết
+### Bạch huyết
 Mạch bạch huyết ở dạ dày khá phong phú và thông nối với mạng lưới bạch huyết các tạng khác ở phần trên ổ bụng. Nơi nối giữa thực quản – dạ dày, mạch bạch huyết liên tục với mạch bạch huyết thực quản; vùng môn vị thì liên tục với mạch bạch huyết của tá tràng và tụy. Mạch bạch huyết đi dọc theo các động mạch dạ dày, dẫn lưu bạch huyết từ mặt trước và mặt sau dạ dày rồi đổ về chuỗi hạch dạ dày (gastric lymph nodes) ở bờ cong nhỏ và chuỗi hạch vị mạc nối (gastro-omental lymph nodes) ở bờ cong lớn. Từ đó, bạch huyết lại được dẫn về các hạch thân tạng (celiac lymph node).
 
-### 4.4. Thần kinh (xem thêm Module Thần kinh)
+### Thần kinh (xem thêm Module Thần kinh)
 Dạ dày được chi phối bởi thần kinh giao cảm và đối giao cảm.
 
-#### 4.4.1. Giao cảm
+#### Giao cảm
 Các sợi giao cảm dạ dày xuất phát từ tủy ngực 6 đến tủy ngực 9 và chi phối đến dạ dày thông qua các thần kinh tạng lớn và đám rối tạng. Thần kinh giao cảm ức chế sự tiết dịch dạ dày, ức chế sự co bóp của dạ dày nhưng làm tăng co thắt cơ vòng môn vị.
 
-#### 4.4.2. Đối giao cảm
+#### Đối giao cảm
 Thần kinh đối giao cảm chi phối dạ dày bắt nguồn từ thân thần kinh lang thang trước (anterior vagal trunk) và thân thần kinh lang thang sau (posterior vagal trunk).
 
 Thân trước chủ yếu hình thành từ thần kinh lang thang trái, đi ở mặt trước thực quản, qua lỗ thực quản cơ hoành xuống dạ dày và đi dọc bờ cong nhỏ. Thân trước cho nhánh gan (hepatic branch) và nhánh tá tràng (duodenal branch) đi trong dây chằng gan tá tràng (hepatoduodenal ligament) rồi tiếp tục đi dọc theo bờ cong nhỏ và cho các nhánh vị trước.
@@ -561,19 +561,19 @@ TS.BS. Nguyễn Hoàng Vũ, GS.TS.BS. Lê Văn Cường
 
 Theo đúng nghĩa của từ Latin thì ruột non có nghĩa là ruột mỏng (*intestinum tenue*). Ruột non thuộc ống tiêu hóa, giữa dạ dày và ruột già, chiếm phần lớn ổ bụng, ở tầng dưới mạc treo kết tràng ngang và có ba phần là tá tràng (*duodenum*), hỗng tràng (*jejunum*), hồi tràng (*ileum*). Tá tràng bắt đầu từ sau lỗ môn vị đến góc tá – hỗng tràng (*duodenaljejunal flexure*). Phần còn lại là hỗng tràng và hồi tràng thì hỗng tràng chiếm $2/5$ chiều dài, hồi tràng chiếm $3/5$, tiếp theo hỗng tràng và nối với manh tràng tạo nên góc hồi manh tràng (*ileocecal flexure*). Ruột non có vai trò chính là hấp thu chất dinh dưỡng.
 
-## 1. TÁ TRÀNG
+## TÁ TRÀNG
 
-### 1.1. Hình thể ngoài, hình thể trong và liên quan
+### Hình thể ngoài, hình thể trong và liên quan
 
 Tá tràng là phần đầu tiên và là phần ngắn nhất, lớn nhất (về đường kính) của ruột non. Tá tràng có dạng hình chữ "C", đi từ môn vị đến góc tá – hỗng tràng, dài khoảng $25\text{ cm}$ và chia thành bốn phần (Hình 9).
 
-#### 1.1.1. Phần trên
+#### Phần trên
 
 Phần trên (*superior part*) thường được gọi là D1, nằm ngang từ phải sang trái và hơi hướng lên trên, giữa môn vị và cổ túi mật. Hai phần ba đầu tiên của phần này hơi phình to và có thể di động, được gọi là **hành tá tràng**. Phần trên tá tràng nằm bên phải cột sống và ngang mức đốt sống thắt lưng I. Về liên quan, phần trên tá tràng liên quan *phía trước* với thùy vuông của gan và túi mật; *phía sau – trên* với lỗ mạc nối; *phía sau* với động mạch vị tá tràng, ống mật chủ, tĩnh mạch cửa; *phía sau dưới* với đầu và cổ tụy. Riêng tĩnh mạch chủ dưới cũng ở phía sau nhưng cách tá tràng bởi một lớp mô liên kết lỏng lẻo.
 
 Hành tá tràng được phủ trong hai lá phúc mạc liên tục với phúc mạc tạng của dạ dày. Bờ trên phần này có dây chằng gan – tá tràng của mạc nối nhỏ bám. Phần còn lại (phần cố định) của phần trên tá tràng thì phúc mạc chỉ phủ ở mặt trước.
 
-## 1.1.2. Phần xuống
+## Phần xuống
 
 Phần xuống *(descending part)* thường được gọi là D2, tiếp với phần trên và tạo với phần trên một góc được gọi là góc tá tràng trên. Phần này đi từ cổ túi mật, dọc bên phải cột sống từ đốt sống thắt lưng I đến đốt sống thắt lưng III hoặc bờ trên đốt sống thắt lưng IV. Mặt trước phần xuống tá tràng, có một đoạn bị kết tràng ngang nằm vắt ngang qua và chúng dính với nhau bằng mô liên kết lỏng lẻo, đoạn không có kết tràng ngang vắt qua thì có phúc mạc phủ. Ngoài kết tràng ngang, mặt trước của phần xuống tá tràng còn liên quan với gan, rễ mạc treo kết tràng ngang, hỗng tràng. Ở phía sau có thận phải, tĩnh mạch chủ dưới, cơ thắt lưng lớn. Phía trong của phần xuống tá tràng là đầu tụy, ống mật chủ và phía ngoài là góc kết tràng phải.
 
@@ -582,15 +582,15 @@ Bên trong phần xuống tá tràng có hai nhú tá tràng:
 - **Nhú tá lớn** *(major duodenal papilla)* nằm ở thành sau trong của phần xuống, cách lỗ môn vị khoảng $8-10\text{ cm}$. Tại nhú tá lớn có lỗ đổ của ống mật chủ và ống tụy chính.
 - **Nhú tá bé** *(minor duodenal papilla)* ở phía trên nhú tá lớn khoảng $2\text{ cm}$ và hơi về phía trước hơn so với nhú tá lớn. Tại nhú tá bé có lỗ đổ của ống tụy phụ.
 
-## 1.1.3. Phần ngang
+## Phần ngang
 
 Phần ngang *(horizontal part)*, hay phần dưới *(inferior part)*, còn gọi là D3, tiếp với phần xuống và hợp với phần xuống một góc được gọi là góc tá tràng dưới. Phần này nằm vắt ngang cột sống từ phải sang trái và hơi lên trên, giữa đốt sống thắt lưng III và đốt sống thắt lưng IV, trước tĩnh mạch chủ dưới và động mạch chủ bụng. Vì phần ngang tá tràng nằm ngay trước cột sống, đoạn này dễ bị chấn thương nhất trong những trường hợp chấn thương bụng kín do chịu tác động bởi lực gây chấn thương từ phía trước và cột sống từ phía sau.
 
-## 1.1.4. Phần lên
+## Phần lên
 
 Phần lên *(ascending part)*, hay D4, liên tiếp với phần ngang, hơi hướng lên trên và sang trái, bên trái động mạch chủ bụng, ngang bờ trên đốt sống thắt lưng II và nối với hỗng tràng tạo nên góc tá – hỗng tràng *(duodenojejunal flexure)*.
 
-## 1.2. Mạch máu của tá tràng
+## Mạch máu của tá tràng
 
 Phần trên tá tràng được cấp máu bởi động mạch trên tá tràng, động mạch tá tụy trên sau; có tác giả còn mô tả một động mạch nữa là động mạch quặt ngược tá tràng. Các động mạch này là nhánh của động mạch vị tá tràng. Một số trường hợp, động mạch vị phải cũng cung cấp máu cho khoảng $1\text{ cm}$ đầu của phần trên tá tràng.
 
@@ -610,31 +610,31 @@ Mạch máu của các phần còn lại của tá tràng được mô tả tron
 - Nhú tá lớn
 - Phần xuống
 
-## 2. HỒNG TRÀNG VÀ HỒI TRÀNG
+## HỒNG TRÀNG VÀ HỒI TRÀNG
 
-### 2.1. Vị trí – kích thước
+### Vị trí – kích thước
 
-#### 2.1.1. Vị trí
+#### Vị trí
 
 Ruột non cuộn lại thành các quai ruột hình chữ U hay còn gọi là khúc ruột, mỗi khúc dài $20-25\text{ cm}$. Có $14-16$ khúc, chia làm hai nhóm: một nhóm nằm ngang ở bên trái ổ bụng, một nhóm nằm thẳng ở bên phải ổ bụng, riêng $10-15\text{ cm}$ cuối cùng trở lại, chạy ngang vào manh tràng.
 
 Trên thực tế, có một quy luật tổng quát là $1/3$ đầu của ruột non nằm ở hạ sườn trái, $1/3$ giữa nằm ở trung tâm ổ bụng và $1/3$ còn lại nằm ở chậu hông và hố chậu phải.
 
-#### 2.1.2. Chiều dài
+#### Chiều dài
 
 Chiều dài ruột non thay đổi theo từng cá thể, theo giới, tình trạng trương lực cơ của thành ruột. Chiều dài của ruột non ở người sống khoảng $5\text{ m}$. Tuy nhiên, chiều dài của ruột non sẽ dài hơn sau khi tử vong vì mất trương lực cơ.
 
-#### 2.1.3. Đường kính
+#### Đường kính
 
 Đường kính ruột non giảm dần từ trên xuống. Những khúc ruột đầu của hồng tràng có đường kính trung bình khoảng $4\text{ cm}$ đến các khúc ruột cuối khoảng $2\text{ cm}$. Do đó, những vật lạ như sỏi mật có thể đi qua hỗng tràng nhưng lại bị kẹt ở đoạn cuối hồi tràng.
 
-## 2.2. Liên quan
+## Liên quan
 
 Phía trên ruột non liên quan với kết tràng ngang và mạc treo kết tràng ngang. Phía dưới liên quan với các tạng trong chậu hông bé (trực tràng, tạng sinh dục, bàng quang). Khi các tạng này đầy, các quai ruột được đẩy lên bụng và khi các tạng rỗng, các khúc ruột lọt vào các khe giữa các tạng đó, có khi lách xuống tận túi cùng sinh dục trực tràng. Bên phải liên quan với manh tràng và kết tràng lên. Bên trái liên quan với kết tràng xuống. Các quai ruột nằm phía trước kết tràng xuống và liên quan với thành bụng trước nên khi đạn xuyên qua hông trái, ruột non bị thủng trước rồi mới tới kết tràng. Phía trước, ruột non liên quan với thành bụng trước qua trung gian của mạc nối lớn.
 
 Do các quai ruột khá dài trong khi sức chứa của ổ bụng giới hạn nên khi vừa mở phúc mạc hay khi thành bụng bị xuyên thủng, các quai ruột non có khuynh hướng phòi ra ngoài trước tiên, ngoài ra, chúng còn dễ lấn qua các điểm yếu của thành bụng gây thoát vị.
 
-## 2.3. Phân biệt hỗng tràng và hồi tràng
+## Phân biệt hỗng tràng và hồi tràng
 
 Không có ranh giới rõ rệt giữa hỗng tràng và hồi tràng.
 
@@ -648,7 +648,7 @@ Sau đây là tóm tắt một số điểm khác biệt:
 - Mô bạch huyết ở hỗng tràng tạo nên các nang đơn độc, ở hồi tràng là các mảng bạch huyết
 - Các quai hỗng tràng nằm ngang phía trên trái ổ bụng, còn các quai hồi tràng nằm dọc bên phải và phía dưới.
 
-## 2.4. Cấu tạo
+## Cấu tạo
 
 Thành ruột non cũng có cấu tạo chung của ống tiêu hóa *(xem bài Đại cương hệ tiêu hóa, sách Giải phẫu học – chương trình Y đa khoa đổi mới, tập 2)*. Tuy nhiên, lớp niêm mạc của ruột non có những đặc điểm riêng phù hợp cho chức năng hấp thu của ruột.
 
@@ -656,21 +656,21 @@ Trên bề mặt niêm mạc có rất nhiều nếp vòng *(circular fold)* cò
 
 Trên bề mặt niêm mạc, kể cả trên mặt các nếp vòng có rất nhiều núm nhỏ gọi là nhung mao *(intestinal villi)*. Mỗi nhung mao cao $0,5-1\text{ mm}$, bên ngoài là lớp biểu mô ruột, bên trong là tổ chức liên kết có chứa mạch máu và mạch bạch huyết. Nhung mao lớn và có số lượng nhiều ở tá tràng và hỗng tràng, xuống tới hồi tràng sẽ nhỏ và ít dần. Mật độ của nhung mao khoảng $10-40$ mao tràng trên $1\text{ mm}^2$. Nhung mao làm tăng bề mặt niêm mạc ruột lên gấp 8 lần.
 
-## 2.5. Mạc treo ruột
+## Mạc treo ruột
 
 Mạc treo ruột non (**mesentery**) là nếp phúc mạc nối các quai ruột non vào thành bụng sau, qua đó vừa để treo vừa để nuôi dưỡng ruột vì trong có chứa mạch máu.
 
-### 2.5.1. Rễ mạc treo
+### Rễ mạc treo
 
 Rễ mạc treo (**root of mesentery**) là đường dính của mạc treo vào thành bụng sau, đi từ góc tá hồng tràng đến góc hồi manh tràng, dài khoảng $15\text{ cm}$. Nó đi chéo từ cạnh trái đốt sống thắt lưng 2, xuống dưới đi phía trước đốt thắt lưng 3, 4 rồi sang phải đến phía trước khớp cùng chậu ở hố chậu phải. Vì vậy, rễ mạc treo lần lượt đi qua phía trước phần ngang tá tràng, động mạch chủ bụng, tĩnh mạch chủ dưới, cơ thắt lưng phải, niệu quản phải và động mạch sinh dục phải.
 
 Mạc treo ruột non tạo nên một vách chéo xuống dưới và sang phải, chia tầng dưới mạc treo kết tràng ngang của ổ bụng thành hai khu: khu bên phải thông với hố chậu phải, khu bên trái thông với chậu hông bé.
 
-### 2.5.2. Bờ mạc treo
+### Bờ mạc treo
 
 Bờ mạc treo là nơi mạc treo gắn vào hỗng tràng, hồi tràng. Tại bờ mạc treo, hai lá phúc mạc tách xa nhau $7 - 10\text{ mm}$ để ôm lấy mặt ngoài của ruột. Chiều dài của bờ mạc treo bằng chiều dài ruột non nên mạc treo phải gấp thành nhiều nếp, mỗi nếp là một quai ruột. Chiều rộng của mạc treo là khoảng cách từ rễ đến bờ mạc treo, thường lớn nhất ở khoảng giữa ($12 - 15\text{ cm}$) và giảm dần ở hai đầu, tại đây rễ và bờ mạc treo gần nhau.
 
-### 2.5.3. Cấu tạo của mạc treo
+### Cấu tạo của mạc treo
 
 Mạc treo do hai lá phúc mạc áp sát vào nhau, ở giữa hai lá của mạc treo có:
 
@@ -679,9 +679,9 @@ Mạc treo do hai lá phúc mạc áp sát vào nhau, ở giữa hai lá của m
 - Các nhánh thần kinh của đám rối mạc treo tràng
 - Tổ chức mỡ. Mỡ phân phối theo quy luật là lúc đầu có nhiều ở rễ mạc treo, càng xuống các đoạn dưới mỡ càng tiến gần đến bờ mạc treo của ruột.
 
-## 2.6. Mạch máu của hỗng tràng và hồi tràng
+## Mạch máu của hỗng tràng và hồi tràng
 
-### 2.6.1. Động mạch
+### Động mạch
 
 Ruột non được cấp máu bởi động mạch mạc treo tràng trên (**superior mesenteric artery**) (Hình 10) (xem thêm trong module Tim mạch).
 
@@ -695,11 +695,11 @@ Ruột non được cấp máu bởi động mạch mạc treo tràng trên (**s
 - ĐM mạc treo tràng dưới
 - ĐM mạc treo tràng trên
 
-## 2.6.1.1. Nguyên ủy
+## Nguyên ủy
 
 Động mạch mạc treo tràng trên xuất phát từ mặt trước động mạch chủ bụng, ngay dưới động mạch thân tạng, ngang mức đốt sống thắt lưng 1. Có trường hợp động mạch mạc treo tràng trên chung thân với động mạch thân tạng tạo thành thân động mạch thân tạng – mạc treo, cũng có thể chung thân với động mạch lách tạo thành thân động mạch lách – mạc treo hay chung thân với cả động mạch lách và động mạch gan tạo thành thân động mạch gan – lách – mạc treo.
 
-## 2.6.1.2. Đường đi
+## Đường đi
 
 Từ nguyên ủy ở sau tụy và tĩnh mạch lách, động mạch mạc treo tràng trên bắt chéo trước tĩnh mạch thận trái, đi xuống mỏm móc của tụy và trước phần ngang tá tràng. Khi đi vào mạc treo, động mạch mạc treo tràng trên đi bắt chéo trước động mạch chủ bụng và tĩnh mạch chủ dưới, niệu quản phải và cơ thắt lưng chậu bên phải. Trong rễ mạc treo, động mạch bẻ đường cong qua phải đến phần cuối của hồi tràng. Động mạch mạc treo tràng trên ở bên trái và hơi phía sau tĩnh mạch mạc treo tràng trên trên suốt đường đi. Chiều dài của động mạch mạc treo tràng trên khoảng $20 - 25\text{ cm}$.
 
@@ -794,11 +794,11 @@ Nối với động mạch mạc treo tràng dưới qua động mạch kết tr
 
 Ở người Việt Nam, động mạch mạc treo tràng trên có nguyên ủy ở ngang mức 1/3 dưới đốt sống thắt lưng 1 và có đường kính là 6 mm. Số nhánh bên của động mạch mạc treo tràng trên vào ruột non trung bình là 9 nhánh. 33,8% động mạch mạc treo tràng trên cho ba nhánh động mạch hồi kết tràng, kết tràng phải và kết tràng giữa đến kết tràng. 24% động mạch kết tràng phải và động mạch kết tràng giữa chung thân với nhau, 6,45% động mạch hồi kết tràng và động mạch kết tràng phải chung thân với nhau, 12,9% không cho nhánh kết tràng giữa. 11,29% động mạch mạc treo tràng trên cho thêm một nhánh kết tràng giữa phụ (ngoài nhánh kết tràng giữa đã có) và một trường hợp có động mạch kết tràng phải phụ. Đặc biệt, có hai trường hợp động mạch mạc treo tràng trên cho ra các nhánh làm nhiệm vụ thế động mạch thân tạng (trong trường hợp này động mạch thân tạng khiếm khuyết) (theo Lê Văn Cường).
 
-## 2.6.2. Tĩnh mạch
+## Tĩnh mạch
 
 Các tĩnh mạch giống như các động mạch. Tĩnh mạch mạc treo tràng trên lên đến phía sau thân tụy thì hợp với tĩnh mạch lách tạo thành tĩnh mạch cửa (*xem bài Gan*).
 
-## 2.6.3. Bạch huyết
+## Bạch huyết
 
 Các con đường dẫn lưu bạch huyết ruột non có thể tóm tắt như sau:
 
@@ -879,7 +879,7 @@ Về phôi thai, từ kết tràng lên đến đoạn 2/3 phải của kết tr
 
 Trên thực tế, người ta không phân biệt rõ từ “đại tràng” với “kết tràng” và từ “đại tràng” lại được dùng phổ biến hơn. Do đó, kết tràng lên thường được gọi là đại tràng lên, kết tràng ngang cũng được gọi là đại tràng ngang, động mạch hồi kết tràng cũng được gọi là động mạch hồi đại tràng, hay kết tràng trái được gọi là đại tràng trái, kết tràng phải thường được gọi là đại tràng phải,...
 
-## 1. HÌNH THỂ NGOÀI
+## HÌNH THỂ NGOÀI
 
 Đại tràng dài khoảng 1,4 – 1,8 m, đường kính lớn nhất ở đoạn đầu, khoảng 7 cm và giảm dần đến đoạn cuối.
 
@@ -894,9 +894,9 @@ Ngoại trừ ruột thừa, trực tràng và ống hậu môn, đại tràng c
 - **Túi phình kết tràng** (*haustra*): là những túi phình của thành kết tràng, nằm giữa các dải cơ dọc, cách nhau bằng những chỗ thắt ngang và không cố định mà thường xuyên di chuyển.
 - **Các túi thừa mạc nổi** (*omental appendices*): là những túi mỡ nhỏ bám vào dải mạc nổi.
 
-## 2. CÁC PHẦN CỦA ĐẠI TRÀNG
+## CÁC PHẦN CỦA ĐẠI TRÀNG
 
-### 2.1. Manh tràng và ruột thừa
+### Manh tràng và ruột thừa
 
 Manh tràng (*cecum*) là phần đầu tiên của đại tràng, có dạng như một cái túi, dài khoảng 7,5 cm, nằm ở 1/4 dưới phải của ổ bụng, phía dưới chỗ nối của hồi tràng với manh tràng (Hình 11 và 12). Manh tràng là tạng trong phúc mạc, không có mạc treo nhưng có thể di động.
 
@@ -929,9 +929,9 @@ Bạch huyết của manh tràng và ruột thừa dẫn về các hạch bạch
 - Hồi tràng
 - Ruột thừa
 
-**Hình 12. Hình thể trong của manh tràng [1]**
+**Hình 12. Hình thể trong của manh tràng**
 
-## 2.2. Kết tràng lên
+## Kết tràng lên
 
 Kết tràng lên (ascending colon) dài khoảng 8 – 15 cm, liên tục với manh tràng, ở bên phải ổ bụng, đi lên đến thùy phải gan thì quặt sang trái, tạo nên góc kết tràng phải (right colic flexur), còn gọi là kết tràng góc gan (hepatic flexure). Kết tràng góc gan nằm dưới mặt tạng của gan, khoảng xương sườn 9, 10.
 
@@ -947,19 +947,19 @@ Tĩnh mạch của kết tràng lên đổ về tĩnh mạch mạc treo tràng t
 
 Bạch huyết từ kết tràng lên được dẫn về các hạch bạch huyết kết tràng phải rồi về các hạch mạc treo tràng trên.
 
-## 2.3. Kết tràng ngang
+## Kết tràng ngang
 
 Kết tràng ngang (*transverse colon*) dài trung bình 50 cm, có khi đến 100 cm và là đoạn dài nhất và di động nhất; tiếp theo góc kết tràng phải, chạy ngang ổ bụng, đến lách và bẻ hướng xuống dưới tạo nên góc kết tràng trái (*left colic flexure*), còn gọi là kết tràng góc lách (*splenic flexure*). So với kết tràng góc gan, kết tràng góc lách ở vị trí cao hơn, góc nhọn hơn và ít di động hơn. Kết tràng góc lách nằm phía trước phần dưới thận trái và dính với cơ hoành qua dây chằng hoành – kết tràng (*phrenicocolic ligament*). Rễ mạc treo kết tràng ngang đi dọc bờ trước tụy và liên tục với phúc mạc thành bụng sau *(trong những tài liệu mô tả tụy chỉ có bờ trên và bờ dưới thì rễ mạc treo kết tràng ngang đi dọc bờ dưới tụy)*. Kết tràng ngang và mạc treo kết tràng ngang (*transverse mesocolon*) thường võng xuống thấp, có thể xuống dưới mức của mào chậu.
 
 Kết tràng ngang được cấp máu bởi động mạch kết tràng giữa (*middle colic artery*) của động mạch mạc treo tràng trên và động mạch kết tràng trái từ động mạch mạc treo tràng dưới. Máu tĩnh mạch được đổ tĩnh mạch mạc treo tràng trên. Bạch huyết của kết tràng ngang dẫn về các hạch kết tràng giữa rồi về các hạch mạc treo tràng trên.
 
-## 2.4. Kết tràng xuống
+## Kết tràng xuống
 
 Kết tràng xuống (*descending colon*) dài khoảng $25 - 30\text{ cm}$, đi từ kết tràng góc lách, dọc theo thành bụng bên trái đến kết tràng chậu hông, đi trước mặt trước và bờ ngoài thận trái.
 
 Mạc treo kết tràng xuống dính vào thành bụng sau tạo nên mạc dính kết tràng xuống. Ở trên, mạc dính kết tràng trái bám từ nguyên ủy của động mạch mạc treo tràng trên, ở dưới bám từ bên trái ụ nhô xương cùng và đi dọc bờ trong cơ thắt lưng trái. Như vậy, cũng như kết tràng lên, kết tràng xuống dính vào thành bụng sau nên cố định và cũng được xem là tạng sau phúc mạc thứ phát hay tạng bị thành hóa. Mặt ngoài kết tràng xuống hợp với thành bụng tạo nên rãnh thành – kết tràng trái hay rãnh cạnh kết tràng trái (*left paracolic gutter*).
 
-## 2.5. Kết tràng chậu hông
+## Kết tràng chậu hông
 
 Kết tràng chậu hông, còn gọi là kết tràng sigma (*sigmoid colon*), dài khoảng $40\text{ cm}$, có hình chữ “S”, liên tục với kết tràng xuống tại hố chậu trái đến trực tràng tại vị trí trước đốt sống cùng 3. Nơi kết tràng chậu hông nối với trực tràng, cách hậu môn khoảng $15\text{ cm}$ cũng là nơi chấm dứt của các dải cơ dọc. Kết tràng chậu hông có chiều dài rất thay đổi.
 
@@ -969,9 +969,9 @@ Kết tràng chậu hông và kết tràng xuống được cấp máu từ các
 
 [Hình: ĐM mạc treo tràng trên, ĐM kết tràng giữa, ĐM kết tràng phải, ĐM hồi kết tràng, ĐM ruột thừa, ĐM trực tràng trên, ĐM bờ, ĐM mạc treo tràng dưới, ĐM kết tràng trái, Các ĐM kết tràng sigma]
 
-**Hình 13. Động mạch (ĐM) của đại tràng [1]**
+**Hình 13. Động mạch (ĐM) của đại tràng**
 
-## 2.6. Trực tràng và ống hậu môn
+## Trực tràng và ống hậu môn
 
 Trực tràng (*rectum*) dài khoảng $12-15\text{ cm}$, tiếp theo kết tràng chậu hông, nằm trước xương cùng và xương cụt. Khi nhìn theo chiều trước – sau thì trực tràng thẳng nhưng khi nhìn ngang thì trực tràng hơi cong theo hình dạng của xương cùng và xương cụt (Hình 14). Lúc đầu, trực tràng lõm ra trước và tạo nên góc cùng (*sacral flexure*) và đến chỗ nổi với ống hậu môn thì lõm ra sau, tạo nên góc hậu môn trực tràng (*anorectal flexure*). Góc hậu môn trực tràng này có ý nghĩa góp phần trong việc trì hoãn sự tống phân.
 
@@ -992,7 +992,7 @@ Trực tràng (*rectum*) dài khoảng $12-15\text{ cm}$, tiếp theo kết trà
 - TM trực tràng dưới
 - Rãnh liên cơ thắt
 
-**Hình 14. Trực tràng và ống hậu môn [4]**
+**Hình 14. Trực tràng và ống hậu môn**
 
 Động mạch trực tràng trên (superior rectal artery) từ động mạch mạc treo tràng dưới cấp máu cho phần trên trực tràng. Động mạch trực tràng giữa (middle rectal artery) phải và trái, từ động mạch chậu trong, cấp máu cho phần giữa và dưới của trực tràng. Động mạch trực tràng dưới (inferior rectal artery) phải và trái từ động mạch thẹn trong, cấp máu cho chỗ nối trực tràng – hậu môn và ống hậu môn.
 
@@ -1000,9 +1000,9 @@ Máu tĩnh mạch sẽ theo các tĩnh mạch tương ứng với động mạch
 
 Bạch huyết của phần trên trực tràng gồm các hạch cạnh trực tràng, đổ về các hạch bạch huyết mạc treo tràng dưới. Bạch huyết từ đoạn dưới trực tràng và ống hậu môn theo các hạch bạch huyết trực tràng giữa đổ về các hạch bạch huyết chậu trong.
 
-## 3. HÌNH THỂ TRONG
+## HÌNH THỂ TRONG
 
-### 3.1. Cấu tạo chung
+### Cấu tạo chung
 
 Về cấu tạo chung, đại tràng cũng như các đoạn khác của ống tiêu hóa *(xem bài Đại cương hệ tiêu hóa, sách Giải phẫu học – chương trình Y đa khoa đổi mới, tập 2)*, gồm có bốn lớp là lớp niêm mạc, lớp dưới niêm mạc, lớp cơ, lớp thanh mạc. Dưới lớp thanh mạc có một tổ chức liên kết rất mỏng và lỏng lẻo, có tài liệu kể thành lớp riêng gọi là tấm dưới thanh mạc nên thành đại tràng được xem như có năm lớp. Cơ dọc ở đại tràng nói chung chủ yếu tập trung thành ba dải cơ dọc như mô tả ở trên.
 
@@ -1010,11 +1010,11 @@ Nhìn vào lòng đại tràng ta thấy có những nếp ngang nhô vào, gọ
 
 Các đoạn từ kết tràng lên đến kết tràng chậu hông có cấu tạo chung như trên.
 
-### 3.2. Hình thể trong của manh tràng
+### Hình thể trong của manh tràng
 
 Bên trong manh tràng có lỗ đổ của hồi tràng gọi là lỗ hồi – manh tràng *(ileocecal orifice)* có hình bầu dục hay là một khe ngang. Trên và dưới lỗ có hai lá của van hồi manh tràng *(ileocecal valve)*. Hai lá van có dạng hình môi và kéo dài ra ở hai đầu tạo nên hãm van hồi manh tràng *(frenulum of ileocecal valve)*. Ở mặt sau trong manh tràng, dưới lỗ hồi manh tràng có lỗ ruột thừa.
 
-### 3.3. Hình thể trong của trực tràng và ống hậu môn
+### Hình thể trong của trực tràng và ống hậu môn
 
 Lòng trực tràng có ba nếp ngang, gọi là nếp trực tràng trên *(superior rectal fold)*, nếp trực tràng giữa *(middle rectal fold)* và nếp trực tràng dưới *(inferior rectal fold)*. Nếp trên và nếp dưới ở bên trái, nếp giữa ở bên phải. Phần trực tràng giãn rộng nằm ngay phía trên cơ nâng hậu môn gọi là bóng trực tràng. Khi bóng trực tràng có phân sẽ bị kích thích và cho cảm giác đi đại tiện.
 
@@ -1092,13 +1092,13 @@ Theo Bichat (1802), phúc mạc được ví như một túi kín bao phủ mặ
 
 [Hình: Hình tượng phúc mạc theo Bichat [3]]
 
-## 2. CÁC KHÁI NIỆM LIÊN QUAN CỦA PHÚC MẠC
-### 2.1. Ổ bụng và ổ phúc mạc
+## CÁC KHÁI NIỆM LIÊN QUAN CỦA PHÚC MẠC
+### Ổ bụng và ổ phúc mạc
 **Ổ bụng** *(abdominal cavity)* là một khoang kín ví như vỏ quả banh như trên, giới hạn ở xung quanh thành bụng, trên là cơ hoành, dưới là đáy chậu. Ổ bụng chứa tất cả các tạng và chứa phúc mạc.
 
 **Ổ phúc mạc** *(peritoneal cavity)* là một khoang kín (trừ ở phái nữ vì phái nữ có phễu vòi của vòi tử cung thông với tử cung và âm đạo ra ngoài) nằm trong ổ bụng, được giới hạn bởi phúc mạc tạng và phúc mạc thành. Ổ phúc mạc là khoang ảo vì các thành của nó áp sát vào nhau không chứa đựng gì ở trong do các tạng nằm sát nhau và nằm sát với thành bụng.
 
-### 2.2. Lá phúc mạc
+### Lá phúc mạc
 Phúc mạc là một màng liên tục gồm hai phần:
 **Phúc mạc thành** *(parital peritoneum)* là phần phúc mạc lót mặt trong thành bụng.
 **Phúc mạc tạng** *(visceral peritoneum)* là phần phúc mạc bao bọc mặt ngoài các tạng.
@@ -1287,11 +1287,11 @@ Tiền đình mạc nối (vestibulum bursae omentalis) là một khoang đi t�
 
 Hình 19. Sơ đồ cắt đứng dọc qua túi mạc nối. Các mũi tên chỉ đường vào túi mạc nối (1: sấp phần mỏng của mạc nối nhỏ, 2: rạch mạc nối lớn trên vòng mạch bờ cong lớn dạ dày, 3: rạch mạc nối lớn dưới mạch bờ cong lớn dạ dày, 4: bóc phần đỉnh của mạc nối lớn và mạc treo kết tràng ngang, 5: làm thủng mạc treo kết tràng ngang)
 
-### 6.1.3. Lỗ nếp vị tụy
+### Lỗ nếp vị tụy
 
 Lỗ nếp vị tụy là một lỗ bầu dục ở trên, hạn ở trước là bờ cong bé của dạ dày, ở trên và dưới bởi các nếp vị – tụy.
 
-### 6.1.4. Túi mạc nối chính
+### Túi mạc nối chính
 
 Túi chính hay hậu cung mạc nối gồm hai phần: một phần ở sau dạ dày và một phần ở trong hai thành của mạc nối lớn. Túi có ba ngách: ngách trên (*recessus superior omentalis*), ngách dưới (*recessus inferior omentalis*) và ngách lách (*recessus lienalis*).
 
@@ -1345,7 +1345,7 @@ Sự chùn của cơ hoành trong thì thở sẽ mở Stomata và áp lực âm
 
 Sự tuần hoàn của dịch phúc mạc qua cơ hoành và vào kênh bạch huyết trung tâm là phù hợp với sự xuất hiện nhanh chóng của hiện tượng nhiễm khuẩn trong các bệnh nhân với sự nhiễm trùng lan rộng trong ổ bụng như viêm quanh gan của hội chứng Fitz-Hugh-Curtis trong bệnh nhân bị viêm phần phụ cấp.
 
-## 8. MỘT SỐ BẤT THƯỜNG CỦA PHÚC MẠC
+## MỘT SỐ BẤT THƯỜNG CỦA PHÚC MẠC
 
 Sự thông thương giữa ổ phúc mạc với khoang màng phổi và màng tim: trong quá trình phát triển, phôi thai cơ hoành có thể không phát triển hoàn toàn tạo lỗ thông thương giữa ổ phúc mạc với khoang màng phổi. Sự khiếm khuyết này của cơ hoành có thể có lỗ thông thương với khoang màng tim nhưng sự thông thương này hiếm hơn.
 
@@ -1414,7 +1414,7 @@ PGS.TS.BS. Hoàng Anh Vũ
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. CẤU TRÚC CHUNG CỦA ỐNG TIÊU HÓA
+### CẤU TRÚC CHUNG CỦA ỐNG TIÊU HÓA
 
 Hệ tiêu hóa được chia thành hai phần là ống tiêu hóa và các tuyến tiêu hóa. Vai trò chính của ống tiêu hóa là vận chuyển thức ăn và hấp thu dinh dưỡng, nhờ có vai trò hỗ trợ của các tuyến tiêu hóa (bao gồm tuyến nước bọt, gan và tụy).
 
@@ -1438,7 +1438,7 @@ Cấu tạo mô học của mỗi đoạn ống tiêu hóa có đặc điểm ri
 - Mạch máu và bạch huyết
 - Lòng ống
 
-Hình 21. Cấu trúc chung của ống tiêu hóa [1]
+Hình 21. Cấu trúc chung của ống tiêu hóa
 
 - Lớp niêm mạc: có ba thành phần nhỏ là lớp biểu mô nằm ngoài cùng, tiếp xúc với thức ăn; lớp đệm là mô liên kết lỏng lẻo nằm ở giữa; lớp cơ niêm mạc rất mỏng nằm sâu trong cùng.
 - Lớp dưới niêm mạc: lớp này có chứa các tuyến dưới niêm mạc, các mạch máu và đám rối thần kinh dưới niêm mạc.
@@ -1446,7 +1446,7 @@ Hình 21. Cấu trúc chung của ống tiêu hóa [1]
 - Lớp thanh mạc: bao ngoài cùng của ống tiêu hóa, thanh mạc là một lớp mô liên kết lỏng lẻo rất giàu mạch máu, bạch huyết và mô mỡ.
 - Cấu tạo mô học đảm bảo cho ống tiêu hóa thực hiện được các chức năng chung như tạo hàng rào thấm chọn lọc giữa những chất trong lòng ống với các mô của cơ thể, giúp di chuyển và tiêu hóa thức ăn, tăng khả năng hấp thu các sản phẩm của quá trình tiêu hóa, tiết các hormone giúp điều hòa hoạt động của hệ tiêu hóa, cũng như tiết chất nhầy giúp bôi trơn và bảo vệ niêm mạc.
 
-## 2. KHOANG MIỆNG
+## KHOANG MIỆNG
 
 Khoang miệng được lót bởi lớp niêm mạc với cấu trúc biểu mô lát tầng được sừng hóa hoặc không được sừng hóa tùy theo mức độ ma sát trong hoạt động chức năng của từng vùng. Trong lớp đệm của niêm mạc khoang miệng có chứa các cấu trúc dạng tuyến nước bọt rải rác.
 
@@ -1478,17 +1478,17 @@ Răng: các loại răng có cấu trúc mô học tương tự nhau. Ở thân 
 - Cổ răng
 - Chân răng
 
-Hình 23. Cấu trúc của răng [1]
+Hình 23. Cấu trúc của răng
 
 Mô nha chu bao gồm các cấu trúc: xê măng chân răng, dây chằng nha chu, xương ổ răng và nướu răng. Xê măng chân răng có thành phần gần giống xương nhưng không có đơn vị xương và mạch máu riêng. Dây chằng nha chu là mô liên kết, nối xê măng chân răng với xương ổ răng. Không giống như các loại dây chằng điển hình khác của cơ thể, dây chằng nha chu có nhiều tế bào và được cung cấp thần kinh, mạch máu phong phú giúp nó đảm nhận nhiều chức năng như dinh dưỡng, cảm giác, bảo vệ và nâng đỡ.
 
-## 3. HẦU (HỌNG)
+## HẦU (HỌNG)
 
 Là nơi gặp nhau giữa đường tiêu hóa và đường hô hấp trên, lớp niêm mạc của vùng hầu có thể chứa biểu mô lát tầng không sừng hóa (nơi tiếp giáp với thực quản) hoặc biểu mô trụ giả tầng có lông chuyển kèm tế bào đài (phần cao, tiếp giáp với khoang mũi sau).
 
 Vùng hầu có hệ thống mô lympho rất phát triển tạo nên vòng bạch huyết Waldeyer (bao gồm amidan vòm họng, amidan vòi, amidan khẩu cái và amidan đáy lưỡi).
 
-## 4. THỰC QUẢN
+## THỰC QUẢN
 
 Lòng thực quản được lót bởi lớp niêm mạc có biểu mô lát tầng không sừng hóa. Lớp dưới niêm mạc có nhiều tuyến tiết nhầy nhỏ nằm rải rác được gọi là các tuyến thực quản. Riêng lớp đệm của niêm mạc gần dạ dày còn có thêm các tuyến nhầy tâm vị – thực quản.
 
@@ -1496,7 +1496,7 @@ Lớp cơ của thực quản có cấu trúc thay đổi theo vùng được qu
 
 Thực quản được bao quanh bởi lớp thanh mạc ở đoạn xa (phần trong khoang phúc mạc) và lớp áo ngoài hay bao xơ ở đoạn gần (phần trong khoang ngực).
 
-## 5. DẠ DÀY
+## DẠ DÀY
 
 Dạ dày có cả chức năng nội tiết (tiết hormone) và ngoại tiết (tiêu hóa thức ăn). Về mặt đại thể, dạ dày được chia thành bốn vùng: tâm vị, đáy vị, thân vị và môn vị. Tuy nhiên, cấu trúc vi thể của vùng đáy vị và thân vị rất giống nhau nên về mặt mô học, dạ dày được mô tả thành ba vùng.
 
@@ -1516,7 +1516,7 @@ Tế bào chính hiện diện ở đáy tuyến. Các hạt bào tương chứa
 
 Để phù hợp với chức năng co bóp, nhào trộn thức ăn, các lớp cơ trơn dạ dày rất dày và được tạo thành từ ba lớp riêng: lớp cơ dọc bên ngoài, lớp cơ vòng nằm giữa và lớp cơ chéo chạy trong cùng. Riêng vùng môn vị còn có cơ thắt môn vị có chức năng kiểm soát sự tống thoát thức ăn xuống tá tràng.
 
-## 6. RUỘT NON
+## RUỘT NON
 
 Hình ảnh vi thể của tá tràng, hỗng tràng và hồi tràng khá giống nhau nên sẽ được mô tả chung. Để đảm nhận chức năng chính là hấp thu dinh dưỡng từ thức ăn, ở ruột non có sự thay đổi hoàn toàn cấu trúc của lớp niêm mạc nhằm tăng cường tối đa diện tích hấp thu.
 
@@ -1546,7 +1546,7 @@ Nằm giữa các nhung mao là phần trũng xuống hình thành các tuyến 
 
 Riêng đoạn gần của tá tràng còn có các tuyến tá tràng (tuyến Brunner) nằm trong lớp dưới niêm mạc. Các tuyến Brunner là dạng ống túi, tiết ra chất nhầy có tính kiềm. Ở hồi tràng có chứa các mảng lympho trong lớp đệm và lớp dưới niêm mạc (mảng Payer).
 
-## 7. RUỘT GIÀ (ĐẠI TRÀNG) VÀ RUỘT THỪA
+## RUỘT GIÀ (ĐẠI TRÀNG) VÀ RUỘT THỪA
 
 Ruột già không có các nếp vòng (trừ đoạn xa) và không có nhung mao. Các tuyến của ruột già là tuyến dạng ống đơn giản, cũng gồm các tế bào hấp thu, tế bào đài, tế bào nội tiết đường tiêu hóa và tế bào gốc. Các tế bào hấp thu của biểu mô ruột già là tế bào trụ có vi nhung mao rất ngắn và phân bố không đều. Trong lớp đệm của niêm mạc có nhiều tế bào lympho và các nang lympho, có thể lấn xuống cả lớp dưới niêm mạc. Hệ thống mô lympho của niêm mạc (MALT: mucosa-associated lymphoid tissue) hiện diện nhiều ở ruột già để thích ứng với lượng vi khuẩn hiện diện rất nhiều ở vùng này.
 
@@ -1624,11 +1624,11 @@ Khi sự khử cực vượt quá ngưỡng điện học, một loạt các đi
 
 [Hình: Ngưỡng điện học, Điện thế động, Ngưỡng co thắt, Sóng chậm, Lực co thắt]
 
-**Hình 26. Sự co thắt của ruột non xảy ra khi sự khử cực của sóng chậm vượt quá ngưỡng co thắt [1]**
+**Hình 26. Sự co thắt của ruột non xảy ra khi sự khử cực của sóng chậm vượt quá ngưỡng co thắt**
 
 [Hình: Hoạt động điện, -15 mV, -50 mV, 10 s, Acetylcholine, Epinephrine, Lực co thắt, 1.5 g]
 
-**Hình 27. Ảnh hưởng của thần kinh thực vật hoạt động co thắt của cơ trơn đường tiêu hóa [3]**
+**Hình 27. Ảnh hưởng của thần kinh thực vật hoạt động co thắt của cơ trơn đường tiêu hóa**
 
 Ở một số nơi của ống tiêu hóa như dạ dày và ruột già, có thể vẫn xảy ra sự co cơ mà không có các sóng nhọn. Như vậy, sóng nhọn không nhất thiết phải có để gây co cơ, nhưng sự hiện diện của nó luôn có nghĩa là có co cơ.
 
@@ -1670,7 +1670,7 @@ Nuốt khởi đầu là một hành động tự ý, nhưng sau đó hoàn toà
 
 [Hình: Khẩu cái cứng, Khẩu cái cứng, Hầu, Thức ăn, Thanh thiệt, Lưỡi, Thanh quản, Cơ vòng trên thực quản, Thực quản, Khí quản. (a): giai đoạn miệng; (b, c): giai đoạn hầu; (d): giai đoạn thực quản]
 
-Hình 30. Các giai đoạn nuốt [3]
+Hình 30. Các giai đoạn nuốt
 
 Nơi tiếp giáp thực quản và dạ dày có cơ vòng dưới thực quản. Vị trí cơ vòng nằm ngay dưới cơ hoành giúp cho cơ hoàn thành nhiệm vụ của một cái van. Bình thường, cơ này luôn ở trạng thái co thắt và có nhiệm vụ ngăn ngừa sự trào ngược thức ăn từ dạ dày lên thực quản. Khi áp suất trong ổ bụng tăng sẽ làm áp suất trong dạ dày tăng theo, nhưng đồng thời thực quản cũng bị ép lại tại nơi có cơ vòng dưới thực quản, nhờ đó, sự trào ngược không xảy ra. Khi nuốt nhu động thực quản làm giãn cơ thắt này và thức ăn đi vào dạ dày một cách dễ dàng.
 
@@ -1680,11 +1680,11 @@ Trong bệnh co thắt tâm vị (achalasia), có sự tăng trương lực củ
 
 Trường hợp ngược lại, tình trạng giảm trương lực cơ vòng dưới thực quản có thể dẫn đến bệnh trào ngược dạ dày thực quản (gastroesophageal reflux disease). Hậu quả có thể dẫn đến viêm loét thực quản do dịch trào ngược từ dạ dày có chứa acid và men tiêu hóa protein.
 
-## 2.2. Dạ dày
+## Dạ dày
 
 Thức ăn được lưu trữ trong dạ dày, trộn với acid, chất nhầy, pepsin. Sau đó được đưa xuống tá tràng từ từ với lượng nhỏ có kiểm soát.
 
-### 2.2.1. Hoạt động cơ học
+### Hoạt động cơ học
 
 Ở trạng thái nghỉ, dạ dày chứa khoảng 50 mL dịch. Khi thức ăn vào đến dạ dày, các thụ thể căng bị kích thích, gây phản xạ dây thần kinh X-X (vagovagal reflex), làm giảm trương lực cơ ở đáy vị và thân vị gây tình trạng giãn tiếp nhận (receptive relaxation). Nhờ đó, dạ dày có thể giãn ra để chứa một thể tích thức ăn lên đến 1,5 lít mà áp suất dạ dày không tăng.
 
@@ -1730,11 +1730,11 @@ Khi ruột non bị tổn thương, cơ trơn ruột bị ức chế trực ti�
 
 Tắc ruột do nguyên nhân cơ học thường gây đau bụng dữ dội từng cơn. Đoạn ruột phía trên chỗ bị tắc phình to do chứa dịch và hơi, áp suất trong đoạn ruột này tăng cao, ép các mạch máu trong thành ruột, gây thiếu máu cơ. Các dây thần kinh tạng bị kích thích gây tăng tiết mồ hôi, hạ huyết áp và nôn. Hậu quả là bệnh nhân có thể bị kiềm chuyển hóa và mất nước, tình trạng nguy hiểm nếu không xử trí kịp thời có thể dẫn đến tử vong.
 
-## 2.4. Hoạt động cơ học của ruột già
+## Hoạt động cơ học của ruột già
 
 Ruột già được chia thành các đoạn giống như các túi phình (*haustra*) và trong lòng ruột dưỡng trấp được nhào trộn, thay đổi mặt tiếp xúc với niêm mạc. Nhờ vậy, trong $1.000\text{ mL}$ dưỡng trấp từ ruột non xuống ruột già chỉ có $80 - 150\text{ mL}$ là không được hấp thu và được đưa ra ngoài trong phân.
 
-### 2.4.1. Các cử động của ruột già
+### Các cử động của ruột già
 
 Hoạt động cơ học của ruột già có vai trò làm tăng hiệu quả hấp thu nước và chất điện giải và tống thoát phân ra ngoài.
 
@@ -1755,7 +1755,7 @@ Phần lớn thời gian trực tràng không chứa phân. Khi có cử động
 - Cơ thắt hậu môn trong
 - Thần kinh vận động cơ xương
 
-### 2.4.2. Sự tống thoát phân
+### Sự tống thoát phân
 
 Khi phân làm căng thành trực tràng, các tín hiệu hướng tâm dẫn đến sự co thắt của kết tràng xuống, kết tràng sigma và trực tràng. Khi nhu động đi về phía hậu môn, cơ thắt hậu môn trong giãn ra, gây cảm giác muốn đại tiện (Hình 33). Nếu chưa thuận tiện, cơ chế điều khiển tự ý vẫn duy trì sự co thắt của cơ thắt hậu môn ngoài. Khi đó, cơ thắt hậu môn trong sẽ co trở lại và trực tràng lại giãn ra để chứa lượng phân chưa được tống thoát. Khi thuận tiện, cả hai cơ thắt đều giãn cùng với cơ hoành và cơ bụng co lại làm tăng áp suất bên trong bụng giúp tống thoát phân ra ngoài.
 
@@ -1818,12 +1818,12 @@ BS. Nguyễn Bình Thư, ThS.BS. Đặng Huỳnh Anh Thư
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. BÀI TIẾT Ở MIỆNG
+### BÀI TIẾT Ở MIỆNG
 
-#### 1.1. Thành phần nước bọt
+#### Thành phần nước bọt
 Tuyến nước bọt tiết ra hai loại protein là amylase và chất nhầy. Amylase tuyến nước bọt được dùng để tiêu hóa tinh bột, chất nhầy dùng để bôi trơn và bảo vệ niêm mạc của miệng. Ngoài ra, trong nước bọt còn có chất điện giải. So với huyết tương, nước bọt có nồng độ $K^+$ và $HCO_3^-$ cao hơn và nồng độ $Na^+$ và $Cl^-$ thấp hơn. pH kiềm của nước bọt thuận lợi cho hoạt động của amylase.
 
-#### 1.2. Cơ chế bài tiết nước bọt
+#### Cơ chế bài tiết nước bọt
 Cấu trúc của tuyến nước bọt ở dạng túi, bao gồm phần nang tuyến và ống dẫn (xem thêm bài *Cấu trúc vi thể bình thường của các tuyến tiêu hóa*). Sự bài tiết nước bọt diễn ra theo hai giai đoạn: giai đoạn đầu là do các nang tuyến (*acinus*), giai đoạn sau là do các ống bài xuất (*collecting duct*) bài tiết. Các nang tuyến bài tiết một dung dịch chứa amylase, chất nhầy và có thành phần chất điện giải giống như dịch ngoại bào (Hình 34). Tuyến mang tai chủ yếu bài tiết thành phần men và chất điện giải, trong khi tuyến dưới hàm và dưới lưỡi bài tiết nhiều thành phần nhầy.
 
 Khi đi qua ống bài xuất, các ion $Na^+$ được tái hấp thu chủ động và ion $K^+$ được bài tiết chủ động qua kênh $Na^+/K^+$ ATPase. Cứ ba ion $Na^+$ được hấp thu vào tế bào biểu mô ống thì có hai $K^+$ được bài tiết vào ống tạo nên điện thế tương đối âm trong lòng ống bài xuất, kéo theo sự tái hấp thu thụ động của ion $Cl^-$. Ion $HCO_3^-$ được bài tiết ngược lại vào lòng ống, một phần là do bài tiết chủ động, một phần để trao đổi với $Cl^-$. Lớp niêm mạc biểu mô ống không thấm nước nên nước không bị hấp thu theo chất điện giải. Kết quả là lượng $NaCl$ trong nước bọt chỉ bằng 1/10 trong huyết tương, trong khi $K^+$ nhiều hơn gấp 7 lần và $HCO_3^-$ nhiều hơn 3 lần.
@@ -1837,9 +1837,9 @@ Thành phần ion của nước bọt có thể thay đổi theo lưu lượng n
 - Ống bài xuất
 - Thay đổi nồng độ ($Na^+$, $K^+$, $Cl^-$, $HCO_3^-$)
 
-**Hình 34. Sự bài tiết nước bọt [1]**
+**Hình 34. Sự bài tiết nước bọt**
 
-## 1.3. Chức năng nước bọt
+## Chức năng nước bọt
 
 Trong bữa ăn, nước bọt thấm ướt thức ăn, nhất là thức ăn khô làm giảm sự ma sát của thức ăn, viên thức ăn được bôi trơn trở nên dễ nuốt hơn. Nước bọt còn làm cho các hạt thức ăn nhỏ dính lại tạo thành viên thức ăn, hoặc hòa tan các chất góp phần kích thích vị giác. Ngoài ra, cảm giác khô miệng do thiếu nước bọt cũng góp một phần trong việc thúc giục bổ sung nước cho cơ thể.
 
@@ -1847,7 +1847,7 @@ Amylase trong nước bọt là men khởi sự sự tiêu hóa tinh bột, góp
 
 Nước bọt còn giúp duy trì vệ sinh răng miệng, bằng cách rửa đi các vi khuẩn gây bệnh trong miệng và các mảnh thức ăn bám vào kẽ răng, thuận lợi cho hoạt động của vi khuẩn. Ngoài ra, nước bọt còn chứa các chất diệt khuẩn như kháng thể, lysozyme, thiocyanat. pH kiềm của nước bọt chứa nhiều $HCO_3^-$ còn giúp ngừa sâu răng bằng cách trung hòa acid do vi khuẩn lên men thức ăn tạo ra, hay trung hòa acid trào ngược từ dạ dày. Chất fluor trong nước uống cũng được bài tiết trong nước bọt.
 
-## 1.4. Điều hòa sự bài tiết nước bọt
+## Điều hòa sự bài tiết nước bọt
 
 Sự điều hòa bài tiết nước bọt chủ yếu là do hệ thần kinh tự chủ. Nhân nước bọt nằm tại cuống não, nhận các xung động hướng tâm từ lưỡi (kích thích vị giác, tiếp xúc với thức ăn) hoặc bởi các trung tâm cao hơn, đặc biệt là trung tâm đói (*hunger center*) ở vùng hạ đồi.
 
@@ -1857,11 +1857,11 @@ Kích thích sự bài tiết nước bọt mạnh nhất là những chất có
 
 Kích thích hệ phó giao cảm gây bài tiết một lượng lớn nước bọt nên những thuốc kháng cholinergic như atropine ức chế sự bài tiết nước bọt gây khô miệng. Kích thích hệ giao cảm thì nước bọt được bài tiết lượng ít hơn qua trung gian của các thụ thể beta-adrenergic. Tác dụng của hệ phó giao cảm mạnh hơn và kéo dài hơn tác dụng của hệ giao cảm. Phản xạ từ dạ dày – ruột cũng làm tăng bài tiết nước bọt, như khi ăn phải thức ăn gây khó chịu hay nôn.
 
-## 2. BÀI TIẾT Ở THỰC QUẢN
+## BÀI TIẾT Ở THỰC QUẢN
 
 Thực quản chỉ bài tiết chất nhầy. Ở đoạn trên của thực quản, chất nhầy có nhiệm vụ ngăn ngừa thức ăn làm trầy niêm mạc và làm cho viên thức ăn trơn, dễ nuốt. Ở đoạn dưới, chất nhầy bảo vệ thành thực quản không bị tấn công bởi dịch dạ dày trào ngược.
 
-## 3. BÀI TIẾT Ở DẠ DÀY
+## BÀI TIẾT Ở DẠ DÀY
 
 Dạ dày là một túi cơ rỗng, là phần giãn nở của hệ tiêu hóa có chức năng như một cơ quan dự trữ chính của cơ thể. Ngoài ra, dạ dày còn có khả năng tiết ra acid mạnh và men ly giải protein. Dạ dày cũng có thể hấp thu một ít chất hòa tan trong nước và lipid như rượu. Một chức năng quan trọng khác của dạ dày là chuẩn bị dưỡng trấp cho quá trình tiêu hóa ở ruột non bằng việc chia nhỏ mảnh thức ăn đã được khởi sự bởi các men tiêu hóa của nước bọt, thông qua nhu động dạ dày kết hợp với cơ thắt cơ vòng môn vị.
 
@@ -1871,7 +1871,7 @@ Tuyến đáy vị (*oxyntic gland*) nằm ở đáy vị và thân vị, đư�
 
 Tuyến môn vị (*pyloric gland*) ở hang môn vị, được cấu tạo bởi những tế bào cổ tuyến tiết ra chất nhầy như tuyến đáy vị, còn tế bào G tiết ra hormone gastrin đi vào trong máu và một số tế bào nội tiết.
 
-### 3.1. Sự bài tiết chất nhầy
+### Sự bài tiết chất nhầy
 
 Các tuyến môn vị chứa nhiều tế bào tiết nhầy. Ngoài ra, chất nhầy cũng được các tế bào cổ tuyến của tuyến đáy vị và các bào ở bề mặt niêm mạc nằm giữa các tuyến bài tiết.
 
@@ -1886,19 +1886,19 @@ Chất nhầy có tính chất quánh và kiềm. Nó có thể kết dính vào
 - Tế bào ECL (tiết histamin)
 - Tế bào chính (tiết pepsinogen)
 
-**Hình 35. Tuyến đáy vị ở dạ dày [4]**
+**Hình 35. Tuyến đáy vị ở dạ dày**
 
-## 3.2. Sự bài tiết gastrin
+## Sự bài tiết gastrin
 
 Gastrin được bài tiết bởi các tế bào G của tuyến môn vị. Sự bài tiết gastrin là do tác dụng trực tiếp của sản phẩm tiêu hóa protein lên tế bào G hoặc do các phản xạ thần kinh được dẫn truyền bởi dây X và hệ thần kinh ruột (bài tiết tâm linh, căng thành dạ dày) với chất trung gian thần kinh là GRP (gastrin-releasing peptide). Sự bài tiết gastrin bị ức chế bởi pH thấp ($< 3$) trong lòng dạ dày và somatostatin.
 
 Gastrin kích thích sự bài tiết $HCl$ của tế bào thành, làm tăng hoạt động cơ học của dạ dày và ruột non và có tác dụng dinh dưỡng đối với niêm mạc bài tiết acid.
 
-## 3.3. Sự bài tiết HCl
+## Sự bài tiết HCl
 
 Tế bào thành của tuyến đáy vị là tế bào duy nhất tiết ra $HCl$. $HCl$ có vai trò tạo môi trường acid cho hoạt động của pepsin, biến đổi pepsinogen thành pepsin và diệt khuẩn.
 
-### 3.3.1. Cơ chế bài tiết HCl
+### Cơ chế bài tiết HCl
 
 Tế bào thành có nhiều tiểu quản nội bào cùng đổ vào lòng tuyến acid. $HCl$ được thành lập trong các tiểu quản này, nghĩa là ở ngoài bào tương (Hình 36). Cơ chế bài tiết $HCl$ diễn ra như sau:
 
@@ -1918,16 +1918,16 @@ $\text{CO}_2$ được tạo ra trong quá trình chuyển hóa của tế bào,
 
 Do đó, song song với sự bài tiết $\text{HCl}$ của tế bào thành là hiện tượng kiềm hóa máu và nước tiểu. Các thuốc dùng với mục đích giảm bài tiết acid dạ dày thông qua cơ chế ức chế bơm ion $\text{H}^+/\text{K}^+$ ATPase được sử dụng khá phổ biến trong thực hành lâm sàng và được gọi chung là nhóm thuốc ức chế bơm proton.
 
-## 3.3.2. Điều hòa sự bài tiết HCl
+## Điều hòa sự bài tiết HCl
 
-### 3.3.1. [không rõ số thứ tự, có thể là 3.3.2.1] Kích thích tạo ra acid $\text{HCl}$
+### [không rõ số thứ tự, có thể là 3.3.2.1] Kích thích tạo ra acid $\text{HCl}$
 
 Sự bài tiết $\text{HCl}$ được điều hòa bởi các chất trung gian thần kinh và các hormone: acetylcholin, GRP (gastrin releasing peptide), gastrin, histamin và somatostatin.
 
 Gastrin là hormone được tạo ra bởi tế bào G trong tuyến môn vị. Gastrin được bài tiết khi tế bào G chịu sự kích thích của chất dẫn truyền thần kinh GRP tạo ra từ thần kinh ruột, hay chịu kích thích khi có sự hiện diện của peptide trong lòng dạ dày. Sau đó, gastrin được vận chuyển theo đường máu đến các tế bào có các thụ thể nhận gastrin.
 
 [Hình: Hình 38. Thụ thể ở tế bào thành [4]]
-- Sơ đồ: Thụ thể ở tế bào thành [4]
+- Sơ đồ: Thụ thể ở tế bào thành
   - Nghỉ
     - Tiểu quản
     - Túi
@@ -1953,7 +1953,7 @@ Acid HCl rất quan trọng trong quá trình tiêu hóa thức ăn, tuy nhiên,
 
 [Hình: Sơ đồ cấu trúc hiển thị Hang vị, Đáy vị, Peptide/amino acid, GRP, Tế bào G, Tế bào D, SST, Gastrin, Mạch máu, Đầu tận cùng dây thần kinh, $H^+$, ACh, Tế bào thành, P, Tế bào chính, Histamin, ECL cell]
 
-**Hình 39. Sự điều hòa bài tiết acid HCl và pepsin [4]**
+**Hình 39. Sự điều hòa bài tiết acid HCl và pepsin**
 
 3.4. Sự bài tiết pepsinogen
 
@@ -1989,13 +1989,13 @@ Sự bài tiết dịch vị thường được chia thành ba giai đoạn: tâ
   - 2. Cơ chế nội tiết
 - Ruột non
 
-## 3.6.1. Giai đoạn tâm linh (cephalic phase)
+## Giai đoạn tâm linh (cephalic phase)
 
 Đây là sự bài tiết dịch vị khi nhìn, ngửi, nghĩ đến thức ăn hay nuốt. Các tín hiệu này kích thích nhân thần kinh X tại hành não, từ đó tín hiệu ly tâm được dẫn truyền theo dây thần kinh X xuống kích thích tế bào thành, tế bào ECL, tế bào chính và tế bào G.
 
 Dịch vị được bài tiết trong giai đoạn này vào khoảng $400\text{ mL}$.
 
-## 3.6.2. Giai đoạn dạ dày (gastric phase)
+## Giai đoạn dạ dày (gastric phase)
 
 Thức ăn vào tới dạ dày sẽ gây căng thành dạ dày dẫn đến kích thích phản xạ dây thần kinh X, đồng thời kích thích hệ thần kinh ruột gây bài tiết acetylcholine và khi thức ăn được tiêu hóa một phần thì chính các sản phẩm tiêu hóa protein sẽ kích thích trực tiếp tế bào G tạo gastrin. Từ đó, dịch vị được tạo ra tạo môi trường thuận lợi cho quá trình tiêu hóa thức ăn tại dạ dày.
 
@@ -2003,11 +2003,11 @@ Khi $\text{HCl}$ trong dịch vị được bài tiết quá mức dẫn đến 
 
 Giai đoạn này cung cấp khoảng $1.500\text{ mL}$ dịch vị.
 
-## 3.6.3. Giai đoạn ruột (intestinal phase)
+## Giai đoạn ruột (intestinal phase)
 
 Thức ăn vào đến tá tràng cũng gây bài tiết một lượng nhỏ dịch vị, khoảng $100\text{ mL}$, một phần do một ít gastrin cũng được bài tiết bởi niêm mạc tá tràng và một phần do các acid amin được hấp thu vào máu kích thích sự bài tiết dịch vị.
 
-## 3.6.4. Sự bài tiết dịch vị giữa các bữa ăn
+## Sự bài tiết dịch vị giữa các bữa ăn
 
 Bình thường, dạ dày chỉ bài tiết một vài mililit dịch vị mỗi giờ trong thời gian giữa hai bữa ăn, chứa chủ yếu là chất nhầy. Tuy nhiên, những cảm xúc mạnh có thể làm tăng sự bài tiết lên đến $50\text{ mL}$ hay hơn trong một giờ, chứa nhiều pepsin và acid và đây có thể là một yếu tố gây loét dạ dày.
 
@@ -2021,12 +2021,12 @@ Có nhiều chất có thể gây tổn thương cho niêm mạc dạ dày và k
 
 Nguyên nhân thường gặp nhất gây viêm loét dạ dày là nhiễm *Helicobacter pylori*, sử dụng aspirin và thuốc kháng viêm không steroid, rượu, tình trạng tăng bài tiết acid trong thời gian dài như ở bệnh nhân bị u gastrin (hội chứng Zollinger-Ellison).
 
-## 4. BÀI TIẾT Ở RUỘT NON
-### 4.1. Sự bài tiết dịch tụy
+## BÀI TIẾT Ở RUỘT NON
+### Sự bài tiết dịch tụy
 
 Tuyến tụy có ba loại tế bào: tế bào nội tiết, tế bào ngoại tiết và tế bào ống bài xuất (Hình 41). Tế bào ngoại tiết bài tiết các men tiêu hóa là các protease, lipase, amylase và nuclease. Tế bào ống bài xuất bài tiết dung dịch bicarbonate, vào khoảng $1.200 - 1.500\text{ mL}$.
 
-### 4.1.1. Thành phần dịch tụy
+### Thành phần dịch tụy
 
 Chức năng chính của tuyến tụy là để trung hòa acid trong dưỡng trấp từ dạ dày đưa xuống tá tràng, đồng thời tạo môi trường pH trung tính cho sự hoạt hóa các men tụy. Tụy còn một chức năng quan trọng khác là sản xuất ra các men để tiêu hóa thức ăn có chứa carbohydrate, chất béo và protein.
 
@@ -2040,13 +2040,13 @@ Chức năng chính của tuyến tụy là để trung hòa acid trong dưỡng
 - Ông tụy chủ
 - Ông tụy
 
-## 4.1.1.1. Các men tụy
+## Các men tụy
 
 Dịch tụy gồm các men tiêu hóa carbohydrate, protein và lipid.
 
 Carbohydrate được tiêu hóa bởi amylase tụy, tiếp theo sự tiêu hóa tinh bột được khơi nguồn từ khoang miệng bởi amylase nước bọt. Amylase thủy phân tinh bột, glycogen và các carbohydrate khác (trừ cellulose) thành maltose và các polymer của glucose.
 
-**Sơ đồ: Quá trình hoạt hóa men tụy thành dạng hoạt động [4]**
+**Sơ đồ: Quá trình hoạt hóa men tụy thành dạng hoạt động**
 - Dịch tụy --> Enterokinase
 - Enterokinase --> Trypsinogen
 - Trypsinogen --> Trypsin
@@ -2063,7 +2063,7 @@ Các men thủy phân protein quan trọng nhất là trypsin, chymotrypsin và 
 
 Men tiêu hóa mỡ là lipase tụy giúp thủy phân triglyceride thành acid béo và monoglyceride; cholesterol esterase cắt acid béo ra khỏi cholesterol este; phospholipase cắt các acid béo ra khỏi phospholipid.
 
-## 4.1.1.2. Ion bicarbonat
+## Ion bicarbonat
 
 Ion bicarbonat và nước được bài tiết từ tế bào ống của tuyến tụy trung hòa $\text{HCl}$ ở tá tràng nên nồng độ bicarbonat trong dịch tụy cao hơn nhiều so với trong huyết tương (100 mEq/L so với 24 mEq/L).
 
@@ -2080,11 +2080,11 @@ Sự bài tiết bicarbonat diễn ra theo cơ chế sau: $\text{HCO}_3^-$ và $
 
 Sự di chuyển của $\text{HCO}_3^-$ và $\text{Na}^+$ vào lòng ống tạo ra một bậc thang thẩm thấu kéo theo sự di chuyển của nước vào lòng ống và tạo ra dung dịch bicarbonat. Khi dung dịch này chảy qua ống bài xuất, $\text{Cl}^-$ được hoán đổi với $\text{HCO}_3^-$. Sự hoán đổi này nhiều hay ít tùy thuộc vào vận tốc dịch tụy chảy qua ống bài xuất. Nếu dịch chảy nhanh sẽ không đủ thời gian để hoán đổi dẫn đến kết quả là nồng độ $\text{HCO}_3^-$ trong dịch tụy sẽ cao hơn.
 
-## 4.1.2. Điều hòa sự bài tiết dịch tụy
+## Điều hòa sự bài tiết dịch tụy
 
 Các chất ảnh hưởng lên sự bài tiết dịch tụy là acetylcholin, gastrin, cholecystokinin và secretin. Giống như dịch vị, dịch tụy được bài tiết theo ba giai đoạn: tâm linh, dạ dày và ruột.
 
-### 4.1.2.1. Điều hòa bài tiết dịch tụy trong giai đoạn tâm linh và dạ dày
+### Điều hòa bài tiết dịch tụy trong giai đoạn tâm linh và dạ dày
 
 Các phản xạ thần kinh gây bài tiết dịch vị cũng kích thích dây X phân phối cho tụy. Sự kích thích được tạo ra bởi thần kinh phó giao cảm này làm tụy tăng tiết chủ yếu là thành phần men, còn nước và chất điện giải thì tăng nhẹ hoặc không thay đổi. Gastrin do môn vị bài tiết ra cũng làm tăng nhẹ sự bài tiết men như thần kinh (Hình 44).
 
@@ -2096,23 +2096,23 @@ Acid từ dạ dày gây phóng thích secretin từ thành tá tràng, mỡ và
 - Secretin gây bài tiết nhiều dịch tụy và bicarbonate, cholecystokinin gây bài tiết nhiều men
 - Secretin và cholecystokinin hấp thụ vào máu
 
-**Hình 44. Điều hòa bài tiết dịch tụy [5]**
+**Hình 44. Điều hòa bài tiết dịch tụy**
 
-### 4.1.2.2. Điều hòa bài tiết dịch tụy trong giai đoạn ruột
+### Điều hòa bài tiết dịch tụy trong giai đoạn ruột
 
 Khi acid dạ dày xuống tá tràng, secretin do tế bào S ở niêm mạc tá tràng và phần trên hỗng tràng bài tiết dưới dạng tiền chất là prosecretin. Prosecretin trong môi trường acid sẽ được hoạt hóa thành secretin. Từ đó, secretin theo đường máu đến tụy kích thích bài tiết một lượng lớn dung dịch bicarbonat, giúp trung hòa acid và tạo pH thích hợp cho hoạt động của các men tụy.
 
 Cholecystokinin (CCK) nhạy cảm với sự hiện diện của dưỡng trấp trong ruột non, CCK tạo ra từ tế bào I của ruột non sẽ kích thích tụy tăng bài tiết men đã được dây X và gastrin khởi sự.
 
-## 4.2. Sự bài tiết mật
+## Sự bài tiết mật
 
 Mật được tạo ra bởi các tế bào gan, sau đó được đưa xuống tá tràng bởi hệ thống dẫn mật hoặc được dự trữ trong túi mật. Khi đi qua các ống dẫn, mật có thêm sự bài tiết của $Na^+$ và $HCO_3^-$ vào dịch mật. Gan có thể tạo ra 1.000 mL mỗi ngày tùy vào kích thước của cơ thể.
 
-### 4.2.1. Thành phần của mật
+### Thành phần của mật
 
 Mật bao gồm muối mật, bilirubin, cholesterol, lecithin, ion và nước. Mật tạo điều kiện cho quá trình tiêu hóa chất béo trong ruột non thông qua việc muối mật nhũ tương những hạt lipid thành những hạt mixen. Hạt mixen làm tăng diện tích bề mặt của hạt mỡ, tác dụng tăng sự tiếp xúc của hạt mỡ với lipase tụy. Khi ăn uống, mật được thải vào tá tràng.
 
-### 4.2.2. Điều hòa sự bài tiết mật
+### Điều hòa sự bài tiết mật
 
 Khi muối mật đến đoạn cuối cùng của hồi tràng, 90 – 95% muối mật sẽ được tái hấp thu chủ động vào hệ tĩnh mạch cửa. Gan lấy muối mật ra khỏi máu và bài tiết chúng trở lại vào mật. Do đó, lượng muối mật được bài tiết tùy thuộc vào lượng muối mật được hấp thu.
 
@@ -2130,13 +2130,13 @@ Khi muối mật đến đoạn cuối cùng của hồi tràng, 90 – 95% mu�
   1. Co bóp túi mật
   2. Giảm co thắt cơ vòng Oddi
 
-**Hình 45. Sự bài tiết của gan và co bóp túi mật [5]**
+**Hình 45. Sự bài tiết của gan và co bóp túi mật**
 
 Secretin kích thích sự bài tiết nước và thành phần ion của mật. Dây X chủ yếu là CCK làm tăng sự co thắt của túi mật để phóng thích mật vào tá tràng. CCK còn làm giãn cơ thắt Oddi (Hình 45).
 
-## 4.3. Sự bài tiết ở ruột non
+## Sự bài tiết ở ruột non
 
-### 4.3.1. Bài tiết dịch
+### Bài tiết dịch
 
 Ruột non là nơi diễn ra phần lớn quá trình tiêu hóa và hấp thu thức ăn, bài tiết dung dịch kiềm đẳng trương mỗi ngày để hỗ trợ cho quá trình tiêu hóa. Các tuyến ở ruột non không tiết ra men như các tuyến ở dạ dày mà tiết ra chất nhầy, điện giải và nước. Ngoài ra, tế bào tuyến còn có chức năng thay thế tế bào biểu mô của ruột do tỉ lệ phân chia tế bào cao. Lớp tế bào biểu mô ruột non thường được thay thế mỗi 3 ngày.
 
@@ -2148,21 +2148,21 @@ Khi bị nhiễm vi khuẩn (ví dụ, nhiễm vi khuẩn tả) độc tố vi k
 
 Giữa môn vị và bóng Vater tá tràng còn có các tuyến Brunner, bài tiết chất nhầy. Các tuyến này bài tiết khi niêm mạc tá tràng bị kích thích bởi dây X hay secretin. Hệ giao cảm ức chế sự bài tiết của các tuyến này nên có lẽ đây là yếu tố khiến cho vùng này dễ bị loét.
 
-## 4.3.2. Bài tiết men
+## Bài tiết men
 
 Men tiêu hóa của ruột non không được bài tiết vào lòng ruột mà nằm trên màng các tế bào biểu mô của nhung mao, bao gồm peptidase thủy phân peptid, dextrinase thủy phân dextrin và disaccharidase thủy phân dissaccharide, gồm maltase, sucrase và lactase.
 
-## 4.3.3. Điều hòa sự bài tiết dịch ruột non
+## Điều hòa sự bài tiết dịch ruột non
 
 Quan trọng nhất là các phản xạ thần kinh tại chỗ. Ngoài ra, còn do niêm mạc bị kích thích trực tiếp bởi dưỡng trấp. Secretin và cholecystokinin cũng làm tăng sự bài tiết dịch ruột non.
 
-## 4.4. Bài tiết ở ruột già
+## Bài tiết ở ruột già
 
-### 4.4.1. Bài tiết chất nhầy
+### Bài tiết chất nhầy
 
 Niêm mạc ruột già bài tiết chất nhầy, có vai trò làm trơn dưỡng trấp và bảo vệ niêm mạc không bị tấn công bởi các acid là sản phẩm chuyển hóa của vi khuẩn.
 
-### 4.4.2. Bài tiết nước và chất điện giải
+### Bài tiết nước và chất điện giải
 
 Ruột già chỉ có thể hấp thu tối đa $5 - 8$ lít nước trong tổng số $8 - 10$ lít nước đi vào ruột. Bình thường, ruột già hấp thu khoảng $400\text{ mL}$ nước.
 
@@ -2228,19 +2228,19 @@ TS.BS. Lê Minh Huy
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. VIÊM DẠ DÀY
+### VIÊM DẠ DÀY
 
 Có hai nhóm viêm dạ dày: viêm cấp tính với hiện tượng thấm nhập các bạch cầu nhân múi và viêm mạn tính với hiện tượng thấm nhập chủ yếu tế bào lympho, tương bào, có thể kèm theo tình trạng teo đét niêm mạc hay chuyển sản ruột.
 
-#### 1.1. Viêm dạ dày cấp tính
+#### Viêm dạ dày cấp tính
 
 Tình trạng viêm cấp tính của niêm mạc dạ dày, thường có tính chất tạm thời, có thể kèm xuất huyết trong niêm mạc và nặng hơn có thể kèm viêm trợt niêm mạc. Nếu tình trạng viêm trợt xảy ra ở mức độ nặng có thể gây xuất huyết tiêu hóa.
 
-##### 1.1.1. Sinh bệnh học
+##### Sinh bệnh học
 
 Chưa được biết rõ. Bệnh thường đi kèm với các tình huống có sử dụng các loại thuốc kháng viêm không steroid, corticoid hoặc aspirin lâu ngày, uống rượu nhiều, hút thuốc lá nhiều, uống các hóa chất điều trị ung thư, hội chứng tăng ure huyết, nhiễm khuẩn toàn thân, ngộ độc thức ăn do độc tố tụ cầu, stress nặng (như bỏng nặng, chấn thương, mổ), sốc, tia xạ,... Các yếu tố này đều có thể làm tăng mức chế tiết acid, làm giảm mức sản xuất bicarbonat đệm, làm giảm lưu lượng máu, do đó, làm cho acid ứ đọng và làm thương tổn niêm mạc dạ dày.
 
-##### 1.1.2. Đặc điểm giải phẫu bệnh
+##### Đặc điểm giải phẫu bệnh
 
 Tùy thuộc vào độ nặng của bệnh. Viêm niêm mạc dạ dày cấp tính nhẹ khó nhận biết, ngoại trừ phù nhẹ ở lớp mô đệm phù và có tắc nghẽn nhẹ mạch máu. Lớp biểu mô bề mặt còn nguyên vẹn nhưng tăng sinh tế bào vùng hố tuyến với hình ảnh xoắn vặn, tế bào tuyến không biến đổi so với bình thường. Bạch cầu trung tính thường không nhiều nhưng có thể tìm thấy trong các ống tuyến hoặc trong lớp nhầy của tuyến. Tế bào lympho và tương bào chỉ gặp rải rác, vi khuẩn *H. pylori* có thể tìm thấy trong các lớp nhầy bề mặt ống tuyến hoặc không có. Niêm mạc có thể bị phù trung bình và bị sung huyết nhẹ hoặc bị trợt và xuất huyết.
 
@@ -2248,15 +2248,15 @@ Trong thể bệnh nhẹ, thượng mô bề mặt còn nguyên và lớp dướ
 
 Trong thể nặng hơn, với tên gọi là viêm trợt xuất huyết cấp tính, có tình trạng tróc hẳn nông của niêm mạc, xuất huyết của lớp dưới niêm mạc và thấm nhập bạch cầu đa nhân. Có những vùng niêm mạc bị tróc rộng, nhưng những tổn thương này thường nông điểm khi ảnh hưởng hết bề dày lớp niêm mạc và không vượt quá lớp cơ niêm. Tình trạng viêm trợt là bước đầu đưa đến loét do stress.
 
-## 1.2. Viêm dạ dày mạn tính
+## Viêm dạ dày mạn tính
 
 Viêm dạ dày mạn tính là tình trạng viêm mạn tính của niêm mạc dạ dày, có thể dẫn đến viêm teo hay chuyển sản ruột niêm mạc dạ dày nhưng thường không kèm viêm trợt niêm mạc.
 
-### 1.2.1. Sinh bệnh học
+### Sinh bệnh học
 
 Những tác nhân chính gây viêm dạ dày mạn tính là vi khuẩn *H. pylori*, tự miễn, độc chất (như thuốc lá, rượu bia), hậu phẫu cắt nối dạ dày – ruột, tắc hẹp lưu thông dạ dày (như hẹp môn vị), tia xạ và các tình trạng viêm mạn dạng hạt (ví dụ, bệnh Crohn). Viêm dạ dày nông có thể là giai đoạn đầu của các tổn thương niêm mạc nặng hơn.
 
-### 1.2.2. Đặc điểm giải phẫu bệnh
+### Đặc điểm giải phẫu bệnh
 
 Tổn thương có thể có ở hầu hết dạ dày, hoặc từng vùng xen kẽ hoặc giới hạn ở đáy vị và thân hoặc ở hang vị. Nhưng dù ở đâu thì hình thái tổn thương đều như nhau.
 
@@ -2281,14 +2281,14 @@ Viêm dạ dày do nguyên nhân tự miễn thường xảy ra vùng đáy vị
 
 Cần chú ý rằng cả hai bệnh viêm teo niêm mạc dạ dày do nguyên nhân tự miễn hay mắc phải, dù ở hang vị hay đáy vị đều là tổn thương tiền ung thư. Xuất độ biến thành ung thư cao hơn ở nhóm bệnh nhân viêm teo niêm mạc dạ dày do tự miễn kèm thiếu máu ác tính, với tỉ lệ $7 - 10\%$ số bệnh nhân.
 
-## 1.3. Các loại viêm dạ dày đặc biệt
+## Các loại viêm dạ dày đặc biệt
 
 - Viêm dạ dày giàu bạch cầu ái toan (Eosinophilic gastritis).
 - Viêm dạ dày dạng u hạt (Granulomatous gastritis).
 - Viêm dạ dày giàu tế bào lympho (Lymphocytic gastritis).
 - Viêm dạ dày do trào ngược dịch mật (Bệnh dạ dày phản ứng; Reactive gastropathy).
 
-## 2. LOÉT DẠ DÀY – TÁ TRÀNG
+## LOÉT DẠ DÀY – TÁ TRÀNG
 
 **2.1. Loét cấp tính (viêm loét trợt cấp tính)**
 
@@ -2330,13 +2330,13 @@ Loét mạn tính có thể gây biến chứng là xuất huyết, thủng và 
 
 Bài 9. Giải phẫu bệnh một số bệnh ống tiêu hóa thường gặp 69
 
-## 3. TỔN THƯƠNG TIỀN UNG THƯ VÀ UNG THƯ DẠ DÀY
+## TỔN THƯƠNG TIỀN UNG THƯ VÀ UNG THƯ DẠ DÀY
 
 Khoảng $90 - 95\%$ các ung thư của dạ dày là carcinom. Khoảng $3\%$ là lymphom và $2\%$ là sarcom cơ trơn. Ngoài ra, còn có u tế bào ưa bạc (là u nội tiết của ống tiêu hóa). Bốn loại mô học này chiếm $95 - 99\%$ các ung thư dạ dày.
 
-### 3.1. Tổn thương tiền ung thư dạ dày
+### Tổn thương tiền ung thư dạ dày
 
-#### 3.1.1. Sinh bệnh học của ung thư dạ dày
+#### Sinh bệnh học của ung thư dạ dày
 
 Quá trình phát triển ung thư dạ dày liên quan đến nhiều yếu tố nguy cơ tác động lên niêm mạc dạ dày trong một thời gian dài như chế độ ăn, thói quen uống rượu, hút thuốc lá, nhiễm trùng, kiểu gen các yếu tố dịch tễ khác và những phẫu thuật ở dạ dày trước đó,... Các yếu tố nguy cơ liên quan đến cơ chế sinh bệnh của ung thư dạ dày được chia thành ba nhóm chính:
 
@@ -2346,11 +2346,11 @@ Quá trình phát triển ung thư dạ dày liên quan đến nhiều yếu t�
 
 Bắt đầu từ quá trình viêm dạ dày, quá trình viêm cấp và mạn tính, viêm dạ dày mạn tính dẫn đến mất tuyến niêm mạc, các tổn thương kéo dài gây ra chuyển sản ruột hoàn toàn, tiếp đến chuyển sản ruột không hoàn toàn, loạn sản ruột độ thấp rồi đến loạn sản ruột độ cao và cuối cùng là ung thư tuyến dạ dày. Giả thuyết này được Correa đưa ra vào năm 1984 và được củng cố vào năm 1992, là giả thuyết về sinh bệnh học ung thư dạ dày này hiện nay được chấp nhận nhiều nhất (xem thêm bài *Helicobacter pylori* trong chương trình Module tiêu hóa).
 
-#### 3.1.2. Chuyển sản ruột niêm mạc dạ dày
+#### Chuyển sản ruột niêm mạc dạ dày
 
 Chuyển sản là hiện tượng các tế bào và mô đã biệt hóa thay đổi hình thái và cấu trúc để trở thành một loại tế bào và mô có hình thái và cấu trúc khác hẳn, tạo nên một mô mới, bình thường về bản chất nhưng bất thường về vị trí để thích nghi với kích thích của môi trường (Hình 50).
 
-#### 3.1.3. Loạn sản niêm mạc dạ dày
+#### Loạn sản niêm mạc dạ dày
 
 Loạn sản niêm mạc dạ dày là kiểu hình đặc trưng của tế bào ung thư về cả hình thái tế bào và cấu trúc mô học (Hình 51). Tế bào có nhân lớn, tăng sắc và nhiều hạt nhân rõ, nhiều phân bào bất thường, tế bào mất cực tính về cách sắp xếp nhưng không xâm nhập qua màng đáy gọi là tế bào không điển hình. Cấu trúc ống tuyến không còn hình dạng đặc trưng mà biến đổi chia nhánh, hoặc chẻ đôi hoặc tạo cấu trúc giống nhú. Loạn sản được chia thành hai mức độ: loạn sản độ thấp phản ánh tỉ lệ tiến triển thành ung thư thấp và thời gian phát triển thành ung thư kéo dài; loạn sản độ cao phản ánh nguy cơ tiến triển thành ung thư với tỉ lệ cao trong thời gian ngắn. Trên hình ảnh mô học, để phân biệt giữa loạn sản độ thấp, loạn sản độ cao và ung thư tuyến tại chỗ cần dựa vào những đặc điểm thay đổi về cấu trúc ống tuyến, nhân tế bào và sự xâm nhập của tế bào tuyến trong lớp mô đệm,
 
@@ -2358,15 +2358,15 @@ Loạn sản niêm mạc dạ dày là kiểu hình đặc trưng của tế bà
 
 [Hình: Hình 51. Viêm dạ dày kèm loạn sản. Các tuyến dạ dày loạn sản với các tế bào có nhân lớn, tăng sắc, tế bào mất cực tính. Cấu trúc tuyến rối loạn hoặc tạo cấu trúc giống nhú.]
 
-## 3.2. Carcinom
+## Carcinom
 
-### 3.2.1. Dịch tễ học
+### Dịch tễ học
 
 Ung thư dạ dày đứng hàng thứ 3 trong 10 loại ung thư có xuất độ cao nhất.
 
 Ở vùng có nguy cơ mắc bệnh thấp, tuổi có xuất độ bệnh cao là từ $50 - 60$ tuổi, chỉ có $5\%$ bệnh nhân ở tuổi dưới 40. Ở những vùng có nguy cơ mắc bệnh cao (trong đó có Việt Nam), tuổi có xuất độ bệnh cao trẻ hơn. Dù ở vùng nào, nam giới cũng mắc bệnh nhiều hơn nữ giới với tỉ lệ từ $1,5/1$ đến $2/1$.
 
-### 3.2.2. Đặc điểm giải phẫu bệnh
+### Đặc điểm giải phẫu bệnh
 
 *Vị trí tổn thương*
 
@@ -2422,9 +2422,9 @@ Di căn đến hạch vùng có trong $80 - 90\%$ trường hợp. Di căn buồ
 
 Có khi, bệnh được phát hiện qua các ổ di căn: di căn gan (trong $10\%$ trường hợp), di căn hạch lympho, kể cả hạch thượng đòn, di căn buồng trứng, di căn phúc mạc (với những ổ di căn nhỏ ở túi cùng, sờ được khi thăm khám trực tràng bằng ngón tay). Do thường được phát hiện chậm, tiên lượng bệnh thường xấu.
 
-## 4. POLYP ĐẠI TRÀNG
+## POLYP ĐẠI TRÀNG
 
-### 4.1. Polyp
+### Polyp
 
 Polyp là một thuật ngữ dùng để chỉ tất cả các tổn thương dạng u nhô vào lòng ống tiêu hóa. Polyp có thể có cuống hay không có cuống với kích thước lớn nhỏ khác nhau.
 
@@ -2432,7 +2432,7 @@ Polyp có thể được hình thành do bất thường trong quá trình trư�
 
 Các polyp hình thành do các tuyến tăng sinh và loạn sản được gọi là polyp tuyến hay u tuyến. Đây là các tổn thương tiền ung thư, do đó cần được phát hiện và điều trị sớm.
 
-### 4.1.1. Polyp tăng sản
+### Polyp tăng sản
 
 Polyp tăng sản có thể gặp ở mọi tuổi, nhưng thường được phát hiện ở độ tuổi 60 đến 70, thường là thời điểm tầm soát bằng nội soi đại tràng.
 
@@ -2442,13 +2442,13 @@ Tổn thương không có cuống, tròn hoặc dài, trơn láng, ướt, ở �
 
 Dưới kính hiển vi, polyp tăng sản gồm những ống và những khe tuyến có hình thái rõ ràng, lót bởi một lớp tế bào thượng mô không tân sinh dưới dạng biệt hóa của tế bào dài hoặc tế bào hấp thu. Do có nhiều tế bào thượng mô, bờ của polyp khi nhìn nghiêng như có hình răng cưa. Các polyp tăng sản to đôi khi có các ổ biến đổi dạng tuyến.
 
-## 4.1.2. U tuyến
+## U tuyến
 
 U tuyến là các polyp có các tuyến loạn sản, mức độ loạn sản có thể cao hay thấp. Loạn sản thấp hay cao được xác định dựa trên mức độ phức tạp cấu trúc tuyến, mức độ tăng sản giả tầng nhân, bất thường mô học của nhân tế bào.
 
 Các u tuyến lại được chia làm ba loại tùy theo đặc tính mô học: dạng ống tuyến, dạng ống nhánh và dạng nhánh. U tuyến ống được xác định khi thành phần nhánh trong u < 25%, u tuyến nhánh được xác định khi thành phần nhánh trong u > 75%, u tuyến ống nhánh là u có thành phần nhánh trong u chiếm từ $25 - 75\%$. Chỉ có thể phân biệt ba loại u tuyến bằng hình thái vi thể.
 
-### 4.1.2.1. U tuyến ống
+### U tuyến ống
 
 Chiếm tỉ lệ khoảng 75% các u tuyến, cho nên, đôi khi người ta gọi là polyp tuyến. Bệnh có thể ở người bình thường hoặc có trong một số hội chứng có tính chất di truyền (ví dụ: bệnh đa polyp gia đình).
 
@@ -2466,7 +2466,7 @@ Khoảng $20 - 25\%$ các u tuyến ống có thành phần dạng nhánh. Khi c
 
 [Hình: Hình 52. U tuyến ống đại tràng. Các ống tuyến loạn sản với các tế bào có nhân lớn, tăng sắc, tế bào mất cực tính (mũi tên).]
 
-## 4.1.2.2. U tuyến nhánh
+## U tuyến nhánh
 
 Bất kỳ u tuyến đại tràng nào có trên $75\%$ thành phần cấu trúc nhánh thì được gọi là u tuyến nhánh. U tuyến nhánh thường có kích thước lớn và không có cuống. Đây là loại polyp thượng mô to nhất, có diễn tiến xấu nhất và hiếm gặp nhất ($10-15\%$ các u tuyến được cắt bỏ). Tuổi có xuất độ bệnh cao là $60-65$ tuổi, hiếm gặp ở tuổi dưới $50$. Giới nam và giới nữ mắc bệnh ngang nhau.
 
@@ -2597,7 +2597,7 @@ ThS.DS. Nguyễn Minh Phúc, ThS.BS. Lưu Ngọc Mai
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. SINH LÝ BÀI TIẾT ACID DẠ DÀY
+### SINH LÝ BÀI TIẾT ACID DẠ DÀY
 
 Acid hydrochloric (HCl) và pepsinogen là hai sản phẩm chế tiết chính của dạ dày có khả năng gây tổn thương niêm mạc.
 
@@ -2607,28 +2607,28 @@ Tế bào thành có nhiệm vụ bài tiết acid dạ dày (xem lại cơ ch�
 
 Tế bào chính phân bố chủ yếu ở các tuyến đáy vị, có vai trò tổng hợp và chế tiết pepsinogen – tiền thân bất hoạt của men pepsin có chức năng ly giải protein. Môi trường acid trong dạ dày làm phân tách tiền thân bất hoạt này của pepsin và tạo môi trường pH thấp < 2 cần thiết cho hoạt tính của pepsin. Hoạt tính của pepsin bị suy giảm nhiều ở pH = 4. Pepsin bị bất hoạt trở lại và bị biến tính khi pH $\ge$ 7.
 
-## 2. LOÉT DẠ DÀY – TÁ TRÀNG
+## LOÉT DẠ DÀY – TÁ TRÀNG
 
-### 2.1. Đại cương
+### Đại cương
 
 Loét dạ dày – tá tràng là những tổn thương mất niêm mạc vượt lớp cơ niêm ở dạ dày và tá tràng (xem thêm bài *Cấu trúc vi thể bình thường của ống tiêu hóa* và bài *Giải phẫu bệnh một số bệnh ống tiêu hóa thường gặp*). Loét dạ dày – tá tràng xảy ra khi có sự mất cân bằng giữa các yếu tố phá hủy niêm mạc (HCl, pepsin, acid mật, *Helicobacter pylori*, rượu,...) và các yếu tố bảo vệ niêm mạc (chất nhầy, bicarbonate, prostaglandin, tầng chống thấm,...) mà tính trội thuộc về các yếu tố tấn công.
 
 Các nguyên nhân chính gây loét dạ dày – tá tràng là *H. pylori* và thuốc kháng viêm không steroid (NSAID).
 
-### 2.2. Nguyên tắc điều trị
+### Nguyên tắc điều trị
 
 Nguyên tắc để điều trị lành loét dạ dày – tá tràng và phòng ngừa loét tái phát:
 - Dùng thuốc ức chế HCl và loại bỏ các yếu tố tấn công niêm mạc
 - Tăng cường yếu tố bảo vệ niêm mạc
 - Điều trị nguyên nhân (đặc biệt thường gặp nhất là tiệt trừ *H. pylori* và ngưng dùng các thuốc NSAID nếu được).
 
-### 2.3. Thuốc điều trị loét dạ dày – tá tràng
+### Thuốc điều trị loét dạ dày – tá tràng
 
 Có thể chia làm hai nhóm:
 - Thuốc tác động lên nồng độ HCl
 - Thuốc tác động lên yếu tố bảo vệ niêm mạc.
 
-#### 2.3.1. Thuốc tác động vào nồng độ HCl
+#### Thuốc tác động vào nồng độ HCl
 
 Muốn làm giảm độ toan của dịch dạ dày, cần phải:
 - Trung hòa nồng độ HCl khi đã được tiết ra trong lòng dạ dày: dùng nhóm thuốc **trung hòa acid (Antacid)**
@@ -2636,7 +2636,7 @@ Muốn làm giảm độ toan của dịch dạ dày, cần phải:
 - Tác động lên sự kích hoạt histamin 2 (nhóm **kháng thụ thể histamin H$_2$**)
 - Ức chế sự trao đổi ion H$^+$, K$^+$ qua màng tế bào thành (tức là ức chế men H$^+$K$^+$-ATPase). Các thuốc này được gọi chung là nhóm **thuốc ức chế bơm proton (Proton Pump Inhibitor hay PPI)**.
 
-[Hình: Hình minh họa sinh lý tiết acid và các thuốc tác động lên nồng độ HCl ở dạ dày [2]. Hình minh họa sự tương tác giữa tế bào enterochromaffin-like (ECL) tiết ra histamin, tế bào hạch của hệ thần kinh ruột (ENS), tế bào thành tiết ra acid và tế bào biểu mô bề mặt tiết ra chất nhày và bicarbonate. Con đường sinh lý, đường màu đen liền, có thể là kích thích (+) hoặc ức chế (-). 1 và 3 chỉ ra các đầu vào từ các sợi cholinergic hậu hạch; 2 cho thấy đầu vào thần kinh từ dây thần kinh phế vị. Chất chủ vận sinh lý và thụ thể màng tương ứng của chúng bao gồm acetylcholine (ACh), thụ thể muscarinic (M) và nicotin (N); gastrin, thụ thể cholecystokinine 2 (CCK2); histamin (HIST), thụ thể $H_2$; và prostaglandin $E_2$ (PGE2), thụ thể $EP_3$. Đường màu đỏ chỉ mục tiêu của sự đối kháng dược lý. Mũi tên không liền nét màu xanh nhạt chỉ tác dụng của thuốc kiểu đồng vận hoặc tăng cường con đường sinh lý. Hiển thị màu đỏ là thuốc dùng để điều trị viêm loét dạ dày tá tràng. NSAIDs là thuốc kháng viêm có thể gây loét dạ dày do ức chế cyclooxygenase.]
+[Hình: Hình minh họa sinh lý tiết acid và các thuốc tác động lên nồng độ HCl ở dạ dày. Hình minh họa sự tương tác giữa tế bào enterochromaffin-like (ECL) tiết ra histamin, tế bào hạch của hệ thần kinh ruột (ENS), tế bào thành tiết ra acid và tế bào biểu mô bề mặt tiết ra chất nhày và bicarbonate. Con đường sinh lý, đường màu đen liền, có thể là kích thích (+) hoặc ức chế (-). 1 và 3 chỉ ra các đầu vào từ các sợi cholinergic hậu hạch; 2 cho thấy đầu vào thần kinh từ dây thần kinh phế vị. Chất chủ vận sinh lý và thụ thể màng tương ứng của chúng bao gồm acetylcholine (ACh), thụ thể muscarinic (M) và nicotin (N); gastrin, thụ thể cholecystokinine 2 (CCK2); histamin (HIST), thụ thể $H_2$; và prostaglandin $E_2$ (PGE2), thụ thể $EP_3$. Đường màu đỏ chỉ mục tiêu của sự đối kháng dược lý. Mũi tên không liền nét màu xanh nhạt chỉ tác dụng của thuốc kiểu đồng vận hoặc tăng cường con đường sinh lý. Hiển thị màu đỏ là thuốc dùng để điều trị viêm loét dạ dày tá tràng. NSAIDs là thuốc kháng viêm có thể gây loét dạ dày do ức chế cyclooxygenase.]
 
 2.3.1.1. Nhóm trung hòa HCl (Antacid)
 
@@ -2734,7 +2734,7 @@ Dùng thuốc trước hay sau ăn đều được.
 - H2
 - Bom proton
 
-**Hình 56.** Cơ chế tác dụng của thuốc kháng thụ thể $H_2$ [1]
+**Hình 56.** Cơ chế tác dụng của thuốc kháng thụ thể $H_2$
 
 2.3.1.3. Nhóm thuốc ức chế bơm proton (PPI)
 
@@ -2784,7 +2784,7 @@ Liều lượng: Liều chuẩn PPI đường uống sử dụng trong điều t
 
 [Hình: A. Cấu trúc hóa học của LANSOPRAZOLE, OMEPRAZOLE, RABEPRAZOLE, PANTOPRAZOLE; B. Sơ đồ quá trình chuyển hóa thành dạng hoạt tính của PPI [2]]
 
-Hình 57. Quá trình chuyển hóa thành dạng hoạt tính của PPI [2]
+Hình 57. Quá trình chuyển hóa thành dạng hoạt tính của PPI
 
 2.3.1.4. Thuốc kháng thụ thể muscarinic $\text{M}_1$
 
@@ -2792,9 +2792,9 @@ _Tên thuốc:_ pirenzepine, telenzepine.
 
 _Tác dụng:_ thuốc làm giảm sản xuất acid $40-50\%$ và từ lâu đã được sử dụng để điều trị loét dạ dày – tá tràng ở nhiều nước ngoại trừ Mỹ. Thụ thể acetylcholine trên tế bào thành là loại $\text{M}_3$, và các thuốc này ức chế kích thích sản xuất acid thông qua tác động trên các thụ thể $\text{M}_1$ ở các hạch phó giao cảm. Do hiệu quả tương đối yếu, nhiều tác dụng phụ kháng cholinergic và nguy cơ rối loạn về máu, hiện nay các thuốc này hiếm khi được sử dụng.
 
-## 2.3.2. Nhóm thuốc tác động lên yếu tố bảo vệ niêm mạc
+## Nhóm thuốc tác động lên yếu tố bảo vệ niêm mạc
 
-### 2.3.2.1. Prostaglandin analog (Misoprostol)
+### Prostaglandin analog (Misoprostol)
 
 Prostaglandin $\text{E}_2$ ($\text{PGE}_2$) và prostaglandin $\text{I}_2$ ($\text{PGI}_2$, hay còn gọi là prostacyclin) là hai prostaglandin chính được tổng hợp bởi niêm mạc dạ dày. Chúng liên kết với thụ thể $\text{EP}_3$ nằm trên tế bào thành làm giảm $\text{cAMP}$ nội bào và giảm tiết acid (Hình 58). $\text{PGE}_2$ cũng có hiệu quả bảo vệ niêm mạc do kích thích tiết chất nhầy, bicarbonate và tăng tưới máu niêm mạc dạ dày.
 
@@ -2971,42 +2971,42 @@ Gan được cố định tại chỗ bởi các thành phần sau:
 
 Tĩnh mạch chủ dưới dính vào tổ chức gan và nối với các tĩnh mạch gan.
 
-### 2.2. Dây chằng hoành gan
+### Dây chằng hoành gan
 Dây chằng hoành gan gồm nhiều thớ sợi nối vùng trần của gan với cơ hoành.
 
-### 2.3. Dây chằng vành
+### Dây chằng vành
 Dây chằng vành (*coronary ligament*) đi từ phần sau của mặt hoành tới cơ hoành. Dây chằng vành tạo nên bởi sự quặt ngược ra trước và ra sau của lá phúc mạc che phủ gan lên cơ hoành. Vì vậy, dây chằng vành có hai lá: lá trước (hay lá trên) và lá sau (hay lá dưới). Giữa hai lá, bề mặt gan không có phúc mạc phủ gọi là vùng trần (*bare area*). Dây chằng vành dài ra hai bên để liên tiếp với các dây chằng tam giác phải và trái, hẹp lên trên để tiếp nối với dây chằng liềm ở trước và hẹp ra sau để nối với dây chằng gan vị.
 
-### 2.4. Dây chằng tam giác
+### Dây chằng tam giác
 Ở hai đầu của dây chằng vành, hai lá phúc mạc tiến gần lại và chập vào nhau gan tạo nên hai nếp phúc mạc hình tam giác, chằng hai đầu của phần sau gan vào cơ hoành tạo thành hai dây chằng tam giác (*triangular ligament*).
 
-### 2.5. Dây chằng liềm
+### Dây chằng liềm
 Dây chằng liềm (*falciform ligament*) là một nếp phúc mạc treo mặt hoành của gan vào mặt dưới cơ hoành và vào thành bụng trước, kéo dài từ dây chằng vành cho tới tận rốn. Giữa hai lá của bờ tự do của dây chằng liềm có dây chằng tròn gan.
 
-### 2.6. Mạc nối nhỏ
+### Mạc nối nhỏ
 Mạc nối nhỏ (*lesser omentum*) là phúc mạc nối gan với bờ cong nhỏ dạ dày bao gồm dây chằng gan vị và dây chằng gan tá tràng (xem bài *Giải phẫu phúc mạc và các cấu trúc nâng đỡ ống tiêu hóa*).
 
-### 2.7. Dây chằng tròn gan
+### Dây chằng tròn gan
 Dây chằng tròn (*round ligament*) của gan là thừng sợi do sự thoái hóa và bít lại của tĩnh mạch rốn, đi từ rốn lên mặt tạng của gan tạo nên khe dây chằng tròn và tận cùng ở nhánh trái của tĩnh mạch cửa.
 
-### 2.8. Dây chằng tĩnh mạch
+### Dây chằng tĩnh mạch
 Dây chằng tĩnh mạch (*ligament venosum*) là do sự thoái hóa của ống tĩnh mạch. Lúc phôi thai ống tĩnh mạch là một ống nối từ hệ thống tĩnh mạch cửa và tĩnh mạch rốn đến tĩnh mạch chủ dưới.
 
-## 3. CẤU TRÚC CỦA GAN
+## CẤU TRÚC CỦA GAN
 
-### 3.1. Lớp thanh mạc
+### Lớp thanh mạc
 Lớp thanh mạc chính là phúc mạc tạng bao bọc bên ngoài bề mặt gan. Phúc mạc phủ gần hết bề mặt gan, trừ vùng trần, khoảng giữa hai lá của dây chằng liềm, khoảng cửa và hố túi mật.
 
-### 3.2. Bao xơ
+### Bao xơ
 Bao xơ là lớp mô xơ chắc nằm dưới lớp thanh mạc và dính sát mô gan. Bao xơ đi theo mạch máu và đường mật vào mô gan và chia nhánh đến các tiểu thùy, tạo ra bao xơ bao quanh bộ ba khoảng cửa (*portal triad*), bao bọc nhánh tĩnh mạch cửa, động mạch gan, ống mật.
 
-### 3.3. Mô gan
+### Mô gan
 Các tế bào gan, mạch máu và đường mật trong gan tạo nên tiểu thùy gan. Ở mỗi tiểu thùy có một tĩnh mạch trung tâm tiểu thùy (*central vein*). Tĩnh mạch trung tâm tiểu thùy đổ về tĩnh mạch gan. Ba hoặc bốn tiểu thùy hợp lại và vây quanh một khoảng gọi là khoảng gian tiểu thùy. Ở mỗi khoảng gian tiểu thùy có một bộ ba khoảng cửa gồm nhánh tĩnh mạch cửa, nhánh động mạch gan, ống mật.
 
-## 4. PHÂN THÙY GAN
+## PHÂN THÙY GAN
 Tuy gan là một tạng thống nhất nhưng chứa những đơn vị tương đối độc lập về cấu trúc lẫn chức năng. Vì thế, tùy vào mục đích, gan có thể chia thành những đơn vị nhỏ hơn gọi là thùy, phân thùy, hạ phân thùy,... Hiện nay, có nhiều quan điểm về phân chia gan. Trong phạm vi bài này, chúng tôi nêu vài quan điểm có ý nghĩa ứng dụng và thường được đề cập.
 
-### 4.1. Phân thùy gan theo giải phẫu
+### Phân thùy gan theo giải phẫu
 Phân thùy gan theo giải phẫu là cách phân thùy dựa trên hình thể ngoài, được xem là cách phân thùy kinh điển nhất (Hình 59 và 60). Dựa vào hình thể ngoài, gan được chia thành bốn thùy là thùy phải (*right lobe*), thùy trái (*left lobe*), thùy vuông (*quadrade lobe*) và thùy đuôi (*caudate lobe*). Các mốc để phân chia thùy gan là khe dây chằng liềm ở mặt hoành, hai rãnh dọc và rãnh ngang (cửa gan) ở mặt tạng.
 
 [Hình: Hình 59. Gan nhìn từ mặt hoành [5]]
@@ -3019,16 +3019,16 @@ Phân thùy gan theo giải phẫu là cách phân thùy dựa trên hình thể
 - Bờ dưới
 - Túi mật
 
-### 4.1.1. Thùy phải
+### Thùy phải
 Thùy phải là thùy lớn nhất, hiện diện ở mặt hoành lẫn mặt tạng của gan. Ở mặt hoành, thùy phải nằm ở bên phải khe dây chằng liềm, ở mặt tạng thì nằm về bên phải rãnh dọc phải.
 
-### 4.1.2. Thùy trái
+### Thùy trái
 Ở mặt hoành, thùy trái nằm về bên trái khe dây chằng liềm, ở mặt tạng thì nằm bên trái rãnh dọc trái.
 
-### 4.1.3. Thùy vuông
+### Thùy vuông
 Thùy vuông chỉ thấy ở mặt tạng, giới hạn bởi hố túi mật ở bên phải, khe dây chằng tròn ở bên trái, cửa gan ở phía sau và bờ dưới gan ở phía trước.
 
-### 4.1.4. Thùy đuôi
+### Thùy đuôi
 Thùy đuôi cũng chỉ thấy ở mặt tạng, phía sau thùy vuông, giới hạn bởi tĩnh mạch chủ dưới ở bên phải, khe dây chằng tĩnh mạch ở bên trái, cửa gan ở phía trước.
 
 [Hình: Hình 60. Gan nhìn từ mặt tạng [5]]
@@ -3048,22 +3048,22 @@ Thùy đuôi cũng chỉ thấy ở mặt tạng, phía sau thùy vuông, giới
 - Dây chằng tĩnh mạch
 - Ấn dạ dày
 
-### 4.2. Phân thùy gan theo phẫu thuật
+### Phân thùy gan theo phẫu thuật
 Cách phân thùy gan theo phẫu thuật dựa trên sự phân bố của mạch máu và đường mật trong gan và là cách được ứng dụng phổ biến trên thực tế (Hình 61). Trước tiên, gan được chia thành hai nửa là *gan phải* và *gan trái*. Mỗi nửa lại chia thành các phân thùy (*sector*) và phân thùy chia thành các hạ phân thùy (*segment*).
 
-#### 4.2.1. Khe giữa gan
+#### Khe giữa gan
 
 Khe giữa còn gọi là là khe chính (*main fissure*). Ở cả mặt hoành và mặt tạng, khe giữa gan đi từ điểm giữa hố túi mật đến giữa tĩnh mạch chủ dưới. Khe giữa chứa tĩnh mạch gan giữa và chia gan thành hai nửa là *gan phải* và *gan trái*.
 
-#### 4.2.2. Khe liên phân thùy trái
+#### Khe liên phân thùy trái
 
 Khe liên phân thùy trái còn gọi là khe trái (*left fissure*). Ở mặt hoành, khe liên phân thùy trái đi theo dây chằng liềm và ở mặt tạng đi trùng với rãnh dọc trái. Khe trái chứa tĩnh mạch gan trái và chia gan trái thành phân thùy giữa và phân thùy bên. Phân thùy giữa còn gọi là phân thùy trong.
 
-#### 4.2.3. Khe liên phân thùy phải
+#### Khe liên phân thùy phải
 
 Khe liên phân thùy phải còn gọi là khe phải (*right fissure*) đi từ bờ phải tĩnh mạch chủ dưới, lần theo lá trên dây chằng vành rồi đi xuống bờ dưới gan cách đầu ngoài của bờ dưới khoảng 3 khoát ngón tay. Khe phải chứa tĩnh mạch gan phải và chia gan phải thành phân thùy trước và phân thùy sau.
 
-#### 4.2.4. Khe phụ giữa thùy trái
+#### Khe phụ giữa thùy trái
 
 Ở mặt hoành, khe phụ giữa thùy trái đi từ bờ trái tĩnh mạch chủ dưới, ở mặt tạng đi từ đầu trái cửa gan. Ở cả hai mặt, khe đều đi đến bờ dưới và kết thúc ở điểm nối giữa 1/3 sau và 2/3 trước bờ dưới của gan trái. Khe phụ giữa thùy trái chia phân thùy bên thành hạ phân thùy II và hạ phân thùy III.
 
@@ -3082,7 +3082,7 @@ Khe liên phân thùy phải còn gọi là khe phải (*right fissure*) đi t�
 - III
 - IV
 
-#### 4.2.5. Khe phụ giữa thùy phải
+#### Khe phụ giữa thùy phải
 
 Khe phụ giữa thùy phải đi ngang qua giữa gan phải, chia phân thùy trước thành hạ phân thùy V và hạ phân thùy VIII, phân thùy sau thành hạ phân thùy VI và hạ phân thùy VII.
 
@@ -3092,9 +3092,9 @@ Gan trái có phân thùy bên và phân thùy giữa. Phân thùy bên gồm h�
 
 Gan phải gồm phân thùy trước và phân thùy sau. Phân thùy trước gồm hạ phân thùy V và hạ phân thùy VIII, phân thùy sau gồm hạ phân thùy VI và hạ phân thùy VII.
 
-## 5. MẠCH MÁU CỦA GAN
+## MẠCH MÁU CỦA GAN
 
-### 5.1. Động mạch
+### Động mạch
 
 Mạch máu cấp máu cho gan là động mạch gan riêng xuất phát từ động mạch gan chung, là nhánh của động mạch thân tạng (Hình 62). Động mạch gan riêng chạy quặt ngược lên trên trước tĩnh mạch cửa, lách giữa hai lá của mạc nối nhỏ rồi chia ở cửa gan thành hai ngành cùng, ngành phải và ngành trái đi vào gan.
 
@@ -3110,7 +3110,7 @@ Mạch máu cấp máu cho gan là động mạch gan riêng xuất phát từ �
 - Động mạch chủ bụng
 - Động mạch mạc treo tràng trên
 
-### 5.2. Tĩnh mạch cửa
+### Tĩnh mạch cửa
 
 Tĩnh mạch cửa (*portal vein*) hay tĩnh mạch cửa gan (*hepatic portal vein*) có nhiệm vụ đưa về gan các chất dinh dưỡng cũng như các chất độc ở ống tiêu hóa để gan chọn lọc lưu trữ, chế biến và điều hòa.
 
@@ -3118,13 +3118,13 @@ Tĩnh mạch cửa được hợp bởi tĩnh mạch mạc treo tràng trên và
 
 Tĩnh mạch cửa thông nối hệ thống tĩnh mạch chủ bởi các vòng nối như vòng nối thực quản, vòng nối trực tràng, vòng nối quanh rốn, vòng nối qua phúc mạc nối các tĩnh mạch ruột với tĩnh mạch chủ dưới. Khi áp lực tĩnh mạch cửa tăng lên, máu chảy từ hệ tĩnh mạch cửa qua hệ tĩnh mạch chủ và làm giãn rồi vỡ các tĩnh mạch này và gây chảy máu.
 
-### 5.3. Tĩnh mạch gan
+### Tĩnh mạch gan
 
 Có ba tĩnh mạch lớn dẫn máu từ các thùy gan vào tĩnh mạch chủ dưới là tĩnh mạch gan phải (*right hepatich vein*), tĩnh mạch gan giữa (*middle hepatic vein*), tĩnh mạch gan trái (*left hepatic vein*).
 
 Máu từ các tĩnh mạch trung tâm tiểu thùy trong mô gan sẽ tập trung về các tĩnh mạch gan rồi các tĩnh mạch gan đổ về tĩnh mạch chủ dưới ngay phía dưới cơ hoành.
 
-## 6. ĐƯỜNG MẬT NGOÀI GAN
+## ĐƯỜNG MẬT NGOÀI GAN
 
 Đường dẫn mật ngoài gan gồm ống gan phải, ống gan trái, ống gan chung, ống mật chủ, ống túi mật và túi mật (Hình 63). Ống gan và ống mật chủ gọi là đường mật chính không cắt bỏ được, ống túi mật và túi mật là đường mật phụ có thể cắt bỏ được.
 
@@ -3203,7 +3203,7 @@ TS.BS. Nguyễn Hoàng Vũ
 ## NỘI DUNG BÀI GIẢNG
 Tụy (pancreas) vừa có vai trò là một tuyến ngoại tiết (tiết ra dịch tụy chứa các men tiêu hóa chất đường, đạm, mỡ), vừa có vai trò là một tuyến nội tiết (tiết các nội tiết tố giúp điều hòa đường huyết).
 
-### 1. VỊ TRÍ, KÍCH THƯỚC VÀ HÌNH THỂ NGOÀI
+### VỊ TRÍ, KÍCH THƯỚC VÀ HÌNH THỂ NGOÀI
 Tụy nằm trong ổ bụng, sau dạ dày, sát thành bụng sau, trước cột sống đoạn thắt lưng và đi từ phần xuống (D2) tá tràng đến rốn lách.
 
 Tụy có hình dạng của một cái cán búa, dài khoảng 15 cm và gồm bốn phần: đầu tụy, cổ tụy (hay khuyết tụy), thân tụy, đuôi tụy (Hình 64).
@@ -3218,7 +3218,7 @@ Tụy có hình dạng của một cái cán búa, dài khoảng 15 cm và gồm
 - Mỏm móc
 - Động mạch và tĩnh mạch mạc treo tràng trên
 
-## 1.1. Đầu tụy
+## Đầu tụy
 
 Đầu tụy (*head*) dẹt theo chiều trước sau, nằm trong khung tá tràng. Phía dưới và về bên trái đầu tụy có một phần nhỏ gọi là *mỏm móc*, nằm kẹp giữa động mạch chủ bụng ở phía sau và bó mạch mạc treo tràng trên ở phía trước.
 
@@ -3226,11 +3226,11 @@ Tụy có hình dạng của một cái cán búa, dài khoảng 15 cm và gồm
 
 Ở mặt sau, phần lớn đầu tụy liên quan với tĩnh mạch chủ dưới. Mặt sau còn có tĩnh mạch thận phải và trụ phải của cơ hoành. Ống mật chủ đi trong một rãnh ở phía trên ngoài đầu tụy hoặc xẻ thành một rãnh vào mô tụy. Riêng mỏm móc thì nằm trước động mạch chủ bụng như đã nói ở trên.
 
-## 1.2. Cổ tụy
+## Cổ tụy
 
 Cổ tụy (*neck*) mỏng, nằm ngay trước bó mạch mạc treo tràng trên. Mặt trước cổ tụy có phúc mạc phủ, liên tục đến môn vị. Mặt sau cổ tụy còn liên quan với đoạn đầu tiên của tĩnh mạch cửa.
 
-## 1.3. Thân tụy
+## Thân tụy
 
 Thân tụy (*body*) liên tiếp với cổ tụy, lúc đầu hơi lõm phía sau do ôm lấy cột sống, sau đó thân tụy lõm ở phía trước do ôm lấy mặt sau dạ dày.
 
@@ -3250,15 +3250,15 @@ Mặt cắt ngang thân tụy có hình tam giác. Thân tụy có ba mặt là 
 
 (Lưu ý: Có tài liệu mô tả thân tụy chỉ có mặt trước và mặt sau, hai bờ là bờ trên và bờ dưới).
 
-## 1.4. Đuôi tụy
+## Đuôi tụy
 
 Đuôi tụy (*tail*) tiếp nối theo thân tụy, hướng về phía rốn lách. Đuôi tụy có hình dạng và chiều dài rất thay đổi, trung bình dài khoảng 3 cm, có trường hợp đuôi tụy dài 7 cm nhưng cũng có trường hợp chỉ hơn 1 cm.
 
-## 2. ỐNG TIẾT CỦA TỤY
+## ỐNG TIẾT CỦA TỤY
 
 Dịch tụy đổ vào tá tràng bằng hai ống dẫn, *ống tụy chính* và *ống tụy phụ*.
 
-### 2.1. Ống tụy chính
+### Ống tụy chính
 
 Ống tụy chính (*main pancreatic duct*), còn gọi là ống Wirsung, bắt đầu từ đuôi tụy, chạy dọc theo thân tụy, qua đầu tụy và đổ vào nhú tá lớn. Thực tế, người ta thường dùng từ "ống tụy" để chỉ ống tụy chính. Đường kính ống tụy chính trung bình 3 – 4 mm và tăng dần từ đuôi tụy đến đầu tụy.
 
@@ -3270,7 +3270,7 @@ Cơ vòng bóng gan tụy (*hepatopancreatic sphinter*) hay cơ vòng Oddi, có 
 
 Độ dài của cơ này có thể từ 6 – 30 mm tùy theo độ dài của đoạn trong thành tá tràng của ống tụy và ống mật chủ.
 
-[Hình: Hình 65. Cơ vòng bóng gan tụy [3]. 1. Cơ vòng trên, 2. Cơ vòng dưới, 3. Cơ vòng bóng (bao quanh đoạn bóng gan-tụy), 4. Cơ vòng tụy.]
+[Hình: Hình 65. Cơ vòng bóng gan tụy. 1. Cơ vòng trên, 2. Cơ vòng dưới, 3. Cơ vòng bóng (bao quanh đoạn bóng gan-tụy), 4. Cơ vòng tụy.]
 - 25-30 mm
 - 25 mm
 - 1
@@ -3278,19 +3278,19 @@ Cơ vòng bóng gan tụy (*hepatopancreatic sphinter*) hay cơ vòng Oddi, có 
 - 3
 - 4
 
-### 2.2. Ống tụy phụ
+### Ống tụy phụ
 
 Ống tụy phụ (*accessory pancreatic duct*) còn được gọi là ống Santorini, dẫn dịch tụy từ phần trên trước đầu tụy, đổ vào tá tràng ở nhú tá bé. Ống tụy phụ thường nối với ống tụy chính.
 
 Một số trường hợp, ống tụy phụ không phát triển, khi đó dịch tụy chỉ được dẫn bằng ống tụy chính.
 
-## 3. MẠCH VÀ THẦN KINH
+## MẠCH VÀ THẦN KINH
 
-### 3.1. Động mạch
+### Động mạch
 
 Tụy được cấp máu từ hai nguồn là động mạch thân tạng (*coeliac trunk artery*) và động mạch mạc treo tràng trên (*superior mesenteric artery*).
 
-#### 3.1.1. Động mạch cho đầu tụy
+#### Động mạch cho đầu tụy
 
 Đầu tụy và tá tràng cùng được cung cấp máu bởi hai cung động mạch, một cung ở mặt trước và một cung ở mặt sau đầu tụy (Hình 66 và 67).
 
@@ -3302,7 +3302,7 @@ Cung sau tương tự như cung trước, được hình thành bởi động m�
 
 Cung trước chạy gần bờ trong phần xuống tá tràng hơn so với cung sau.
 
-#### 3.1.2. Động mạch của thân và đuôi tụy
+#### Động mạch của thân và đuôi tụy
 
 Thân tụy và đuôi tụy được cung cấp máu bởi động mạch tụy lưng, động mạch tụy lớn, động mạch tụy ngang và động mạch đuôi tụy. Các động mạch này xuất phát từ động mạch lách hoặc động mạch mạc treo tràng trên.
 
@@ -3338,7 +3338,7 @@ Các động mạch đuôi tụy xuất phát từ đoạn cuối động mạch
 - ĐM tá tụy dưới sau
 - ĐM tá tụy dưới trước
 
-### 3.2. Tĩnh mạch
+### Tĩnh mạch
 
 Nói chung, tĩnh mạch đi song song với động mạch.
 
@@ -3460,13 +3460,13 @@ TS.BS. Võ Tấn Đức
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. NGUYÊN TẮC CHUNG
+### NGUYÊN TẮC CHUNG
 
 Nguyên tắc chung giải phẫu hình ảnh học của gan, hệ mật và tụy, tùy theo nguyên lý tạo hình của mỗi loại kỹ thuật X-quang, siêu âm, chụp cắt lớp vi tính, cộng hưởng từ sẽ cho hình ảnh tương tự với giải phẫu học thông thường về hình dạng, phân bố, kích thước, mạch máu nuôi và các tạng liên quan nhưng với cách hiển thị hình ảnh khác nhau cũng như thuật ngữ mô tả hình ảnh khác nhau ở từng loại kỹ thuật.
 
-### 2. GIẢI PHẪU HÌNH ẢNH HỌC CỦA GAN
+### GIẢI PHẪU HÌNH ẢNH HỌC CỦA GAN
 
-#### 2.1. Hình ảnh X-quang quy ước
+#### Hình ảnh X-quang quy ước
 
 Trên hình X-quang bụng không sửa soạn, chúng ta chỉ có thể nhận biết được gan với biểu hiện là hình mờ đồng nhất, hình dạng của gan ở 1/4 bụng trên – phải và thượng vị, liên tục với vòm hoành phải, một phần vòm hoành trái, dễ dàng nhận diện nhờ phân cách với trường phổi phải bên trên (có hình sáng) (Hình 68).
 
@@ -3476,7 +3476,7 @@ Các mạch máu cung cấp cho gan chỉ thấy được trên hình chụp X-q
 
 Với các kỹ thuật X-quang có chất cản quang trong lòng hệ mật, mạch máu, chúng ta mới có thể định danh các nhánh chia, ứng dụng trong xác định các biến thể giải phẫu cũng như phân chia các thùy, phân thùy, hạ phân thùy của gan (Hình 71).
 
-#### 2.2. Siêu âm
+#### Siêu âm
 
 Trên hình ảnh siêu âm, gan bình thường có phản âm của nhu mô đồng nhất, bề mặt gan nhẵn, đều đặn, góc tạo bởi các bờ gan nhọn, chiều cao gan đo được trên đường giữa đòn $11 - 15\text{ cm}$. Độ phản âm của gan trên thang xám gần tương đương hay thấp nhẹ so với lách và tụy của người trưởng thành, cao hơn nhu mô thận nhưng thấp hơn xoang thận. Bao gan (bao Glisson) là đường viền mỏng phản âm dày bao quanh nhu mô gan.
 
@@ -3510,7 +3510,7 @@ Các dây chằng treo giữ cố định gan thường có thể nhận diện 
 
 Các mốc giải phẫu như trên cũng nhận định dễ dàng trên các kỹ thuật hình ảnh cắt lớp khác như chụp cắt lớp vi tính và cộng hưởng từ.
 
-## 2.3. Chụp cắt lớp vi tính
+## Chụp cắt lớp vi tính
 
 Trên hình chụp cắt lớp vi tính không tiêm cản quang tĩnh mạch, nhu mô gan đồng nhất, có đậm độ 40 - 70 đơn vị Hounsfield (HU), cao nhẹ so với lách (cao hơn lách 6 - 12 HU). Các cấu trúc mạch máu và đường mật có đậm độ thấp hơn nhu mô gan nên có thể nhận diện được ở các nhánh lớn, gần trung tâm.
 
@@ -3583,7 +3583,7 @@ Túi mật có lòng phản âm trống, thành mỏng đều phản âm dày, c
 
 [Hình: Hình 88b. Hình túi mật (A) trên mặt cắt dọc qua túi mật]
 
-### 3.3. Chụp cắt lớp vi tính
+### Chụp cắt lớp vi tính
 
 Hệ thống đường mật trong và ngoài gan có đậm độ thấp, song hành với tĩnh mạch cửa ở trong gan, nhận diện dễ dàng trên hình có tiêm cản quang thì tĩnh mạch cửa, là những cấu trúc ống không trám cản quang, nhỏ hơn và tương phản với tĩnh mạch cửa song hành. Thành đường mật bắt cản quang đều đặn, dễ nhận diện. Khác với siêu âm, đoạn xa của ống mật chủ không bị hạn chế trên hình chụp cắt lớp vi tính.
 
@@ -3599,7 +3599,7 @@ Chụp cắt lớp vi tính có trường quan sát rộng, tương phản rõ t
 
 [Hình: Hình 91. Chụp cắt lớp vi tính tái tạo mặt phẳng đứng ngang qua đoạn cuối ống mật chủ, hợp lưu với ống tụy chính (A) và đổ vào nhú tá lớn (B)]
 
-### 3.4. Cộng hưởng từ
+### Cộng hưởng từ
 
 Đối với cộng hưởng từ, dịch mật có tín hiệu thấp trên các hình T1W và cao trên hình T2W. Khảo sát hình thái cây đường mật và túi mật bằng cộng hưởng từ ngày nay thường ứng dụng kỹ thuật chụp cộng hưởng từ mật – tụy – MRCP. Nguyên lý của MRCP là những chất dịch ở trạng thái tĩnh hay chuyển động chậm như dịch mật, dịch tụy nằm trong cây đường mật, trong các ống tụy có T2 dài hơn nhiều so với mô của các tạng đặc lân cận nên sẽ có tín hiệu cao trên các hình thiên T2 nặng – heavily T2W – trên nền tín hiệu rất thấp của mô mềm xung quanh.
 
@@ -3721,7 +3721,7 @@ Các tuyến nước bọt là tuyến ngoại tiết, có cấu trúc túi ki�
 - Màng đáy
 - Nang dịch nhầy
 
-Hình 99. Cấu trúc vi thể của tuyến nước bọt [1]
+Hình 99. Cấu trúc vi thể của tuyến nước bọt
 
 Phần chế tiết (nang tuyến nước bọt): các tế bào biểu mô xếp thành hàng quanh lòng tuyến, mặt đáy tế bào tiếp xúc với màng đáy hay với tế bào cơ - biểu mô (Hình 99). Có hai loại nang tuyến nước bọt chính là nang tiết dịch trong và nang tiết dịch nhầy; nang hỗn hợp hay nang pha là dạng kết hợp của hai loại này lại. Nang tiết dịch trong có hình bầu dục, lòng hẹp, thành dày, phía ngoài có các tế bào cơ - biểu mô tạo thành giỏ Boll bao bọc. Tế bào tiết dịch trong là những tế bào có hình tháp, phía cực đáy có nhân hình cầu, trong bào tương chứa nhiều ti thể và lưới nội chất có hạt, phía cực ngọn có nhiều hạt sinh men và bộ Golgi. Nang tiết dịch trong chủ yếu tiết men tiêu hóa và các protein khác. Trái lại, nang tiết dịch nhầy có lòng nang tuyến rộng, tế bào hình tháp hay khối vuông, nhân dẹt nằm sát cực đáy, bào tương sáng màu. Các nang pha (hỗn hợp) có tế bào tiết dịch trong tạo thành liềm Gianuzzi bọc bên ngoài những nang dịch nhầy.
 
@@ -3750,7 +3750,7 @@ Phần ngoại tiết của mô tụy có cấu trúc dạng tuyến túi chia n
 - Ông trung gian
 - Tế bào nang tuyến
 
-Hình 100. Cấu trúc vi thể của nang tụy ngoại tiết [1]
+Hình 100. Cấu trúc vi thể của nang tụy ngoại tiết
 
 Tiểu đảo tụy là những khối có cấu trúc hình cầu hoặc hình trứng nhỏ, nằm rải rác giữa các nang tụy ngoại tiết, tập trung nhiều ở đuôi tụy. Có hơn 1 triệu tiểu đảo tụy ở tụy của người. Trong tiểu đảo tụy, các dây tế bào nối với nhau thành lưới, xen kẽ với lưới mao mạch kiểu xoang. Mỗi tiểu đảo tụy có đường kính khoảng 100 – 300 µm, chỉ chứa vài trăm tế bào, nhưng bao gồm nhiều loại tế bào khác nhau (Hình 101). Các tế bào có dạng tròn hoặc đa diện, tương đối nhỏ hơn và sáng màu hơn so với tế bào của nang tụy ngoại tiết xung quanh. Tế bào A (hay α) có kích thước lớn nhất, nhân lớn và sáng, bào tương chứa hạt α tiết glucagon (làm tăng đường huyết). Tế bào B (hay β) chiếm số lượng nhiều nhất trong tiểu đảo, nhân nhỏ nhưng đậm, bào tương chứa hạt β tiết insulin (làm giảm đường huyết). Tế bào D (hay δ) chiếm số lượng ít, bào tương chứa hạt δ tiết somatostatin (điều hòa tiết glucagon và insulin). Tế bào PP (hay F) có rất ít trong tiểu đảo tụy, tiết polypeptid tụy (điều hòa tiết dịch tụy). Về vị trí trong tiểu đảo tụy, các tế bào phân bố khác nhau tùy theo loài (ví dụ, ở chuột, tế bào B được phân bố trong vùng trung tâm; còn ở người, tế bào B được phân bố rộng khắp từ ngoại biên vào trung tâm của tiểu đảo tụy).
 
@@ -3762,7 +3762,7 @@ Tiểu đảo tụy là những khối có cấu trúc hình cầu hoặc hình 
 - Tế bào delta
 - Tế bào F
 
-## 3. GAN
+## GAN
 
 Gan là tuyến lớn nhất trong cơ thể, có thể nặng tới 1.500 g, được bao bọc bởi bao liên kết mỏng (bao Glisson). Gan có cả chức năng nội tiết (tạo ra các hormone như somatomedin, angiotensinogen, thrombopoetin và hepcidin) và chức năng ngoại tiết (tạo ra dịch mật). Gan là cơ quan đảm nhiệm nhiều vai trò quan trọng trong cơ thể, bao gồm khử độc, tổng hợp protein, tích trữ glycogen, sắt, vitamin A,... Khoảng 70 – 80% lượng máu đến gan là từ tĩnh mạch cửa (từ dạ dày, ruột non và lách); phần còn lại của động mạch gan. Gan là cơ quan dễ bị tổn thương do nhiều tác nhân khác nhau như độc chất, virus,... nhưng cũng có khả năng tái tạo rất cao: mô gan tái tạo có tổ chức và chức năng như những tiểu thùy nguyên gốc (có thể hiến một thùy gan).
 
@@ -3777,7 +3777,7 @@ Gan là tuyến lớn nhất trong cơ thể, có thể nặng tới 1.500 g, đ
 - Nhánh tĩnh mạch cửa
 - Nhánh động mạch gan
 
-**Hình 102.** Cấu trúc vi thể của tiểu thùy gan cổ điển [1]
+**Hình 102.** Cấu trúc vi thể của tiểu thùy gan cổ điển
 
 Đơn vị cấu trúc và chức năng căn bản của gan là tiểu thùy gan. Có nhiều cách phân chia tiểu thùy gan, như tiểu thùy cửa hoặc nang cửa. Tuy nhiên, cách mô tả tiểu thùy gan cổ điển vẫn được sử dụng rộng rãi nhất (Hình 102). Mỗi tiểu thùy gan cổ điển có hình khối đa diện, đường kính 1 – 2 mm. Ở gan người, ranh giới giữa các tiểu thùy không rõ, trừ ở vùng khoảng cửa. Nằm giữa tiểu thùy là tĩnh mạch trung tâm tiểu thùy, đó là nhánh tận cùng của tĩnh mạch gan, chỉ được lợp bởi một lớp tế bào nội mô mỏng. Từ tĩnh mạch trung tâm tiểu thùy, các bè tế bào gan (bè Remak) tỏa ra ngoại vi. Đây là dây tế bào gan có chứa vi quản mật (tiểu quản mật) ở gần tĩnh mạch trung tâm tiểu thùy, là khoảng gian bào để nhận mật được bài tiết từ các tế bào gan. Các vi quản mật dắt mật vào ống trung gian Hering có cấu trúc biểu mô vuông đơn, rồi vào các ống mật có cấu trúc biểu mô trụ đơn khi ra vùng ngoại vi của mỗi tiểu thùy. Nằm giữa hai bè tế bào gan kế cận nhau là xoang gan (mao mạch nan hoa), nhận máu trộn từ động mạch gan và tĩnh mạch cửa rồi về tĩnh mạch trung tâm tiểu thùy. Xoang gan có các tế bào nội mô với nhiều lỗ thủng tạo nên thành mạch và các tế bào Kupffer đảm nhận chức năng của đại thực bào trong lòng xoang. Khoảng giữa các tế bào gan và thành mao mạch nan hoa được gọi là khoảng quanh xoang (khoảng Disse). Khoảng quanh xoang có các tế bào Ito dự trữ mỡ (tế bào hình sao: stella cell), nơi tích trữ vitamin A cho cơ thể (các tác nhân gây bệnh có thể cảm ứng tế bào Ito biệt hóa theo hướng nguyên bào sợi – cơ trong quá trình xơ hóa gan).
 
@@ -3858,7 +3858,7 @@ TS.BS. Lê Minh Huy
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. XƠ GAN (CIRRHOSIS)
+### XƠ GAN (CIRRHOSIS)
 
 Thuật ngữ cirrhosis có từ nguyên là kirrhos (Hy Lạp) có nghĩa là màu vàng. Theo định nghĩa của Tổ chức Y tế thế giới, xơ gan là tiến trình tăng sản sợi làm biến đổi cấu trúc bình thường của gan thành các nốt bất thường. Những đặc điểm quan trọng của xơ gan là: hoại tử và tăng sản tế bào gan, tăng sản sợi lan tỏa làm biến đổi cấu trúc tiểu thùy gan, hậu quả là suy gan và tăng áp lực tĩnh mạch cửa. Xơ gan là bệnh cảnh giai đoạn cuối của các bệnh gan mạn tính.
 
@@ -3889,7 +3889,7 @@ Hầu hết các bệnh nhân xơ gan tử vong do suy gan tiến triển, do c�
 
 Hình 105. Xơ gan. Tăng sản nhiều ống mật trên nền mô sợi và thấm nhập các tế bào viêm
 
-## 1.1. Xơ gan do rượu
+## Xơ gan do rượu
 
 Xơ gan rượu (còn được gọi là xơ gan cửa, xơ gan Laennec hay xơ gan dinh dưỡng) chiếm 50% nguyên nhân xơ gan. Bệnh liên quan đến tình trạng suy dinh dưỡng hoặc lạm dụng rượu mạn tính. Rất khó xác định thế nào là lạm dụng rượu mạn tính. Tuy nhiên, mức trung bình một người nghiện rượu mạn tính uống là 180 g ethanol mỗi ngày trong khoảng 25 năm.
 Về sinh hóa, có các biến đổi như sau:
@@ -3907,7 +3907,7 @@ Mô sợi tăng sản chia cắt gan thành nhiều tiểu thùy giả. Khoảng
 
 Phần lớn bệnh nhân ở giai đoạn gan nhiễm mỡ không có triệu chứng lâm sàng. Ở giai đoạn viêm gan, gan to, đau, kèm chán ăn, buồn nôn, nôn, vàng da, bánh bụng và suy gan. Suy gan có thể xuất hiện rất sớm trước khi xơ gan. Khi báng bụng và các triệu chứng của tăng áp lực tĩnh mạch cửa xuất hiện thì xơ gan đã nặng.
 
-## 1.2. Xơ gan sau hoại tử
+## Xơ gan sau hoại tử
 
 Hậu quả của quá trình hoại tử gan. Nguyên nhân thường gặp là:
 - Viêm gan siêu vi B, viêm gan siêu vi C
@@ -3918,18 +3918,18 @@ Mô sợi tăng sản chia cắt gan thành những nốt to nhỏ không đều
 
 Trong các dải xơ các tế bào viêm mạn tính thấm nhập và các ống mật cũng tăng sản.
 
-## 1.3. Xơ gan sắc tố (xơ gan do lắng đọng hemosiderin)
+## Xơ gan sắc tố (xơ gan do lắng đọng hemosiderin)
 
 Gan có màu sô-cô-la do lắng đọng hemosiderin. Nhuộm đặc biệt thấy bào tương tế bào gan và cả tế bào Kupffer có chứa sắc tố. Khoảng 10% bệnh nhân diễn tiến thành carcinom tế bào gan.
 
-## 1.4. Xơ gan trong bệnh Wilson
+## Xơ gan trong bệnh Wilson
 
 Do rối loạn chuyển hóa đồng, xơ gan kèm nhiễm độc não, thận và mắt. Bệnh khởi phát từ lúc sơ sinh nhưng các dấu hiệu tổn thương gan chỉ xuất hiện sau 6 tuổi và các dấu hiệu thần kinh xuất hiện ở tuổi vị thành niên.
 
 Vi thể
 Bào tương tế bào gan có các hạt triglycerid, nhân phồng to do chứa đầy glycogen. Kính hiển vi điện tử cho thấy đồng ứ đọng trong tiêu thể.
 
-## 1.5. Xơ gan do bệnh đường mật (xơ gan mật)
+## Xơ gan do bệnh đường mật (xơ gan mật)
 
 Gồm hai loại:
 - Xơ gan mật thứ phát: tắc mật thứ phát do sỏi đường mật, u đầu tụy, u bóng Vater.
@@ -3981,7 +3981,7 @@ Các tổn thương trong viêm tụy cấp (Hình 106) gồm:
 - Hoại tử nhu mô tụy do các men ly giải protein ở tụy bị hoạt hóa
 - Xuất huyết do các mạch máu bị phá hủy.
 
-## 2.2. Viêm tụy mạn
+## Viêm tụy mạn
 
 Viêm tụy mạn xảy ra với hiện tượng mô tụy ngoại tiết bị phá hủy, xơ hóa và giai đoạn trễ có thể phá hủy cả mô tụy nội tiết. Vi thể: mô tụy xơ hóa; các nang tuyến giảm số lượng, kích thước các nang tuyến có thể nhỏ hơn bình thường; các tiểu đảo tụy còn sót lại nằm rải rác; các ống tụy giãn rộng, tế bào ống tuyến có thể chuyển sản gai; thấm nhập tế bào lympho, tương bào. Viêm tụy mạn thường là hậu quả của những đợt viêm tụy cấp tái phát nhiều lần, nguyên nhân chủ yếu là do lạm dụng rượu trong thời gian dài. Viêm tụy mạn có hai thể chính: viêm tụy mạn ở người lạm dụng rượu và viêm tụy mạn do tắc mật.
 
@@ -4069,7 +4069,7 @@ Ruột non là nơi tiêu hóa và hấp thu chính của cơ thể. Để đả
 
 [Hình: Cấu trúc độc đáo của ruột non giúp ruột non tăng diện tích bề mặt [6]]
 
-**Hình 108. Cấu trúc độc đáo của ruột non giúp ruột non tăng diện tích bề mặt [6]**
+**Hình 108. Cấu trúc độc đáo của ruột non giúp ruột non tăng diện tích bề mặt**
 
 Tá tràng và hỗng tràng là nơi hấp thu phần lớn các chất dinh dưỡng và vitamin. Chất béo cần có muối mật để hỗ trợ tiêu hóa nên sẽ được hấp thu muộn ở đoạn cuối hồi tràng.
 
@@ -4083,7 +4083,7 @@ Sucrose là đường trong mía và mật ong. Đây là một disaccharide bao
 
 Tinh bột được amylase nước bọt và amylase tụy thủy phân thành maltose và polimer của glucose. Sau đó, các men lactase, sucrase, maltase và alpha-dextrinase trên bờ bàn chải của tế bào biểu mô ruột thủy phân các disaccharide (lactose, sucrose, maltose) và các polymer của glucose thành monosaccharide bao gồm galactose, fructose và glucose (Hình 109).
 
-**Sơ đồ: Hình 109. Tiêu hóa carbohydrate [4]**
+**Sơ đồ: Hình 109. Tiêu hóa carbohydrate**
 - Tinh bột
   - Ptyalin nước bọt 20 - 40% --> Maltose và polymer 3 đến 9 của glucose
   - Amylase tụy 50 - 80% --> Maltose và polymer 3 đến 9 của glucose
@@ -4106,7 +4106,7 @@ Fructose được hấp thu bằng cơ chế khuếch tán được hỗ trợ, 
 
 Các monosacaride sau đó sẽ được hấp thu vào khoảng gian bào bằng cơ chế khuếch tán được hỗ trợ, qua màng đáy bên của tế bào biểu mô, rồi từ đó khuếch tán vào mao mạch.
 
-**Sơ đồ: Cơ chế đồng vận chuyển glucose và Na+ [1]**
+**Sơ đồ: Cơ chế đồng vận chuyển glucose và Na+**
 - Bờ bàn chải
   - Na+ --> SGLT1
   - Glucose or Galactose --> SGLT1
@@ -4135,12 +4135,12 @@ Trysin được tạo ra sẽ tiếp tục làm chất xúc tác chuyển đổi
 
 Các sản phẩm của quá trình tiêu hóa protein bởi men tụy khi đến bờ bàn chải gặp các peptidase của bờ bàn chải sẽ bị thủy phân tiếp tục. Oligopeptide khi đó sẽ được chuyển thành tripeptide, dipeptide và các acid amin (Hình 111).
 
-**Sơ đồ: Hình 111. Tiêu hóa protein [4]**
+**Sơ đồ: Hình 111. Tiêu hóa protein**
 - Proteins -- Pepsin --> Proteoses, Peptones, Polypeptides
 - Proteoses, Peptones, Polypeptides + Trysin, chymotrypsin, carboxypolypeptidase, proelastase --> Polypeptides + Amino acids
 - Polypeptides + Amino acids -- Peptidases --> Amino acids
 
-## 3.2. Hấp thu protein
+## Hấp thu protein
 
 Các acid amin được hấp thu chủ yếu qua bờ bàn chải theo cơ chế đồng vận chuyển với Na⁺ giống như đối với glucose. Các dipeptide và tripeptide thì vận chuyển cùng với glycine và lysine. Chỉ một số ít acid amin được chuyên chở theo cơ chế khuếch tán được hỗ trợ giống như đối với fructose. Acid amin được hấp thu chủ yếu ở phần trên ruột non.
 
@@ -4168,7 +4168,7 @@ Lipid là một nhóm các phân tử có trong chế độ ăn uống bao gồm
 
 Lipid trong thức ăn hàng ngày chủ yếu là triglyceride, ngoài ra còn có cholesterol, phospholipid và các vitamin tan trong mỡ.
 
-**Sơ đồ: Hình 113. Tiêu hóa lipid [4]**
+**Sơ đồ: Hình 113. Tiêu hóa lipid**
 - Mỡ + Cử động nhào trộn --> Mỡ nhũ tương hóa
 - Mỡ nhũ tương hóa Lipase tụy --> Acid béo và 2-monoglycerid
 
@@ -4193,7 +4193,7 @@ Cholesterol trong thức ăn là các sterol tự do hoặc sterol ester (choles
 - Phosphoglycerid
 - Hạt mỡ nhũ tương
 
-### 4.2. Hấp thu lipid
+### Hấp thu lipid
 
 Lipid được hấp thu ở tá tràng và phần trên hổng tràng.
 
@@ -4220,7 +4220,7 @@ Trong một số trường hợp lâm sàng, sự tiêu hóa và hấp thu lipid
 - Khuếch tán
 - Mạch bạch huyết
 
-## 5. HẤP THU NƯỚC
+## HẤP THU NƯỚC
 
 Ở người lớn, thông thường mỗi ngày có khoảng 2 lít nước vào cơ thể thông qua nước uống hay thức ăn. Mỗi ngày có khoảng 7 lít dịch được bài tiết vào trong lòng ống tiêu hóa bao gồm dịch nước bọt (1.500 mL), dịch vị (2.500 mL), dịch mật (500 mL), dịch tụy (1.500 mL) và dịch ruột (1.000 mL). Tuy nhiên, chỉ có khoảng 100 mL được thải qua đường phân, cho thấy được sự hấp thu hiệu quả của đường tiêu hóa. Tá tràng, hổng tràng và hồi tràng hấp thu phần lớn nước (khoảng 7 lít). Đại tràng hấp thu khoảng 1,5 lít, tuy nhiên, khả năng hấp thu nước có thể tăng lên đến 5 lít mỗi ngày (Hình 116).
 
@@ -4239,9 +4239,9 @@ Tại ruột non, nước được hấp thu hoàn toàn theo cơ chế khuếch
 - Đại tràng hấp thu 1.900 mL/ngày
 - Nước thải ra 100 mL/ngày
 
-## 6. HẤP THU VITAMIN VÀ KHOÁNG CHẤT
+## HẤP THU VITAMIN VÀ KHOÁNG CHẤT
 
-### 6.1. Hấp thu $\text{Na}^+$
+### Hấp thu $\text{Na}^+$
 
 Đường tiêu hóa hấp thu một lượng lớn $\text{Na}^+$, chỉ có $0,5\%\text{ Na}^+$ bị mất trong phân. Hỗng tràng hấp thụ hơn phân nửa tổng số $\text{Na}^+$, hồi tràng và đại tràng hấp thu phần còn lại.
 
@@ -4275,13 +4275,13 @@ Khi một người giảm thể tích dịch ngoại bào, một lượng aldost
 - ATP
 - Aldosterone
 
-### 6.2. Hấp thu $\text{K}^+$
+### Hấp thu $\text{K}^+$
 
 Tại ruột non, sau khi nước được hấp thu, nồng độ $\text{K}^+$ trong lòng ruột tăng lên gây sự chênh lệch nồng độ trong lòng ruột và máu nên $\text{K}^+$ được tái hấp thu thụ động qua niêm mạc ruột vào máu. Tại ruột già, $\text{K}^+$ được bài tiết.
 
 Khi bị tiêu chảy kéo dài, cơ chế hấp thu không được đảm bảo dẫn đến một lượng $\text{K}^+$ đáng kể bị thải ra ngoài gây giảm $\text{K}^+$ máu.
 
-### 6.3. Hấp thu $\text{Cl}^-$
+### Hấp thu $\text{Cl}^-$
 
 Tại hỗng tràng, $\text{Cl}^-$ được hấp thu nhanh chóng do bơm $\text{Na}^+-\text{K}^+\text{ ATPase}$ làm cho một lượng lớn $\text{Na}^+$ ra gian bào, tăng điện tích dương tại gian bào, giúp $\text{Cl}^-$ khuếch tán theo chênh lệch điện thế từ lòng ruột qua các nút gian bào để vào mô kẽ.
 
@@ -4308,7 +4308,7 @@ Ngoài ra, ở những tế bào biểu mô nằm sâu dưới các nếp gấp 
 - Hormone hoặc chất dẫn truyền thần kinh
 - $Na^+$, $H_2O$
 
-Hình 119. Tác động của độc tố vi khuẩn tả lên bài tiết $Cl^-$ ở tế bào niêm mạc ruột [2]
+Hình 119. Tác động của độc tố vi khuẩn tả lên bài tiết $Cl^-$ ở tế bào niêm mạc ruột
 
 **6.4. Hấp thu $HCO_3^-$**
 
@@ -4353,7 +4353,7 @@ $\text{Ca}^{2+}$ được hấp thu tại ruột non phụ thuộc vào hoạt �
     - 25-Hydroxyvitamin D3 --> Thận --> 1,25-Dihydroxyvitamin D3
       - Kích thích tổng hợp CaBP và $\text{Ca}^{2+}$-ATPase trong tế bào hấp thu tại ruột
 
-[Hình: Hấp thu calci [6]. CaBP: calci binding protein]
+[Hình: Hấp thu calci. CaBP: calci binding protein]
 
 - Kênh $\text{Ca}^{2+}$
 - $\text{Ca}^{2+}$ --> CaBP --> $\text{CaBP}-\text{Ca}^{2+}$
@@ -4387,7 +4387,7 @@ Nguồn cung cấp chính của vitamin C là các loại rau xanh và hoa quả
 
 [Hình: Hấp thu vitamin $B_{12}$ [1]]
 
-**Hình 122. Hấp thu vitamin $B_{12}$ [1]**
+**Hình 122. Hấp thu vitamin $B_{12}$**
 
 Vitamin $B_{12}$ (cobalamin) có vai trò quan trọng trong việc tạo ra hồng cầu. Vitamin $B_{12}$ được hấp thu bằng cách gắn với yếu tố nội tại ở dạ dày được bài tiết từ tế bào thành ở dạ dày, phức hợp vitamin $B_{12}$ - yếu tố nội tại đến đoạn cuối của hồi tràng thì được hấp thu (Hình 122). Nếu không có yếu tố nội tại, chỉ có một ít $B_{12}$ được hấp thu theo cơ chế khuếch tán. Thiếu hụt vitamin $B_{12}$ do cơ thể thiếu yếu tố nội tại một thời gian dài sẽ dẫn đến bị thiếu máu.
 
@@ -4432,7 +4432,7 @@ ThS.DS. Nguyễn Minh Phúc, ThS.BS. Đặng Minh Luân
 
 ## NỘI DUNG BÀI GIẢNG
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Tiêu chảy là tình trạng đi tiêu phân lỏng $\geq$ 3 lần/ngày với lượng phân > 200 g/ngày.
 
@@ -4442,7 +4442,7 @@ Tiêu chảy cấp là một trong những nguyên nhân gây bệnh và tử vo
 
 Tiêu chảy có thể do một trong bốn cơ chế sinh bệnh là thẩm thấu, tiết dịch, viêm (dịch rỉ) hay rối loạn vận động ruột. Trên thực tế, tiêu chảy có thể do phối hợp các cơ chế nêu trên.
 
-## 2. SINH LÝ BỆNH
+## SINH LÝ BỆNH
 
 Nước và các chất điện giải được bài tiết và hấp thu trong lòng ruột. Tại hồi tràng, nước và muối được hấp thu thụ động theo sự hấp thu các chất dinh dưỡng (glucose hay acid amin). Nước sẽ được hấp thu theo áp lực thẩm thấu do sự hấp thu muối tạo ra. Ngoài ra, sự hấp thu $\text{Na}^+$ và glucose cũng diễn ra ở hồi tràng nhờ đồng vận chuyển $\text{Na}^+$-glucose ($\text{Na}^+$-glucose cotransporter): một ion $\text{Na}^+$ được vận chuyển cùng với một phân tử glucose. Cơ chế đồng vận chuyển này vẫn còn nguyên vẹn trong những trường hợp tiêu chảy nặng và là một cơ sở quan trọng để áp dụng biện pháp điều trị bù nước và điện giải (xem thêm sự hấp thu nước và điện giải trong bài *Hoạt động tiêu hóa và hấp thu của hệ tiêu hóa*).
 
@@ -4545,17 +4545,17 @@ Thuốc kháng sinh cũng thường hữu ích trong các trường hợp sau:
 
 - Tiêu chảy do Entamoeba histolytica hoặc Giardia: metronidazole, diloxanide furoate.
 
-## 3.5.2. Probiotic
+## Probiotic
 
 Probiotics là các chế phẩm vi sinh sống giúp tăng cường sức khỏe cho ký chủ khi được bổ sung đủ số lượng. Các vi sinh sống này có thể ở dạng nuôi cấy sống hoặc bột đông khô nhằm mục tiêu phục hồi và duy trì hệ sinh vật chí đường tiêu hóa. Tình trạng tiêu chảy và sử dụng kháng sinh có thể làm thay đổi số lượng, thành phần cũng như sự cân bằng của hệ vi khuẩn chí đường tiêu hóa. Tái phục hồi hệ vi khuẩn chí này bằng các tác nhân không gây bệnh (chủ yếu là các trùng sinh acid lactic và nấm men) có thể giúp khôi phục lại sự cân bằng trong đường tiêu hóa. Các sinh vật thường được sử dụng bao gồm Lactobacillus sp., Bifidobacterium, Streptococcus faecalis, Enterococcus sp. và nấm men Sacaromyces bouardii....
 
 Tuy thường được sử dụng kèm với các thuốc điều trị tiêu chảy khác, các bằng chứng thuyết phục về hiệu quả của probiotics vẫn còn thiếu. Kết quả từ một vài phân tích gộp gợi ý rằng probiotics giúp làm giảm có ý nghĩa thống kê tiêu chảy liên quan đến kháng sinh, tiêu chảy cấp do vi trùng và nguy cơ mắc tiêu chảy của khách du lịch. Chứng cứ thuyết phục nhất của probiotics đến từ các nghiên cứu tiêu chảy liên quan đến kháng sinh. Tuy nhiên, hiện tại chưa có khuyến cáo dùng probiotics kèm với kháng sinh. Về phương diện an toàn, probiotics có ít tác dụng phụ.
 
-## 3.5.3. Thuốc chống tiêu chảy không đặc hiệu
+## Thuốc chống tiêu chảy không đặc hiệu
 
 Các thuốc này giúp bệnh nhân giảm số lần đi tiêu và giảm khối lượng phân. Các nhóm thuốc chống tiêu chảy không đặc hiệu bao gồm: chất tạo khối phân và hút nước, chất hấp thu muối mật, bismuth, những chất kháng vận động và kháng tiết, racecadotril, những chất đồng vận thụ thể $\alpha2$ adrenergic, octreotide/somatostatin,...
 
-### 3.5.3.1. Chất tạo khối phân và hút nước
+### Chất tạo khối phân và hút nước
 
 Những chất keo hay polymer hút nước và kém lên men (carboxymethylcellulose và calci polycarbophil) có tác dụng hấp thu nước và làm tăng khối phân. Chúng thường được sử dụng trong điều trị táo bón nhưng đôi khi lại hữu ích trong các đợt tiêu chảy cấp hoặc tiêu chảy mạn mức độ nhẹ ở các bệnh nhân bị hội chứng ruột kích thích. Các chất này cũng gắn kết với độc tố của vi khuẩn và muối mật. Đất sét như kaolin (nhôm silicate được hydrate hóa) và những silicates khác như attapulgite có thể gắn kết với nước và độc tố ruột. Do những chất này có thể gắn kết với thuốc và các chất dinh dưỡng khác nên cần được sử dụng cách các thuốc khác 2 – 3 giờ. Hỗn hợp kaolin và pectin (một loại polysaccharide thực vật) có thể làm giảm triệu chứng hữu hiệu nếu tiêu chảy mức độ nhẹ.
 
@@ -4654,7 +4654,7 @@ Tĩnh mạch cửa cung cấp 70 – 80% nguồn máu đến gan, động mạch
 - HP
 - BD
 
-**Hình 124. Vùng nang gan [3]**
+**Hình 124. Vùng nang gan**
 
 Nang gan (acinus) là vùng nhu mô gan được cung cấp máu từ vùng cuống đến nhánh tận của một tiểu động mạch, tiểu tĩnh mạch cửa và đường mật tạo nên. Đây là đơn vị chức năng nhỏ nhất của gan. Vùng gan này được chia thành ba khu vực: khu vực 1 giàu oxy nhất, khu vực 2 có lượng oxy trung bình và khu vực 3 có lượng oxy kém nhất (Hình 124). Vì vậy, trong những trường hợp thiếu oxy ở gan, khu vực 3 dễ tổn thương nhất.
 
@@ -4717,7 +4717,7 @@ Trong quá trình thành lập và bài tiết muối mật, khoảng 1 – 2 g 
 
 Trong một số trường hợp, cholesterol có thể kết tủa thành sỏi mật nếu hiện diện trong mật vượt quá khả năng hòa tan cholesterol. Sỏi sắc tố mật cũng là loại sỏi thường gặp và là muối calci của bilirubin tự do. Trong bệnh gan, tế bào không tạo đủ bilirubin glucuronide nên thành phần bilirubin tự do trong mật tăng lên dẫn đến dễ hình thành sỏi mật. Bilirubin liên hợp tan trong nước nên không tạo muối calci.
 
-**Sơ đồ: Hình 126. Bài tiết bilirubin [2]**
+**Sơ đồ: Hình 126. Bài tiết bilirubin**
 - Hồng cầu
   - Hemoglobin (Hệ võng nội mô) --> Biliverdin --> Bilirubin
   - Bilirubin --> Bilirubin - albumin (Dòng máu)
@@ -4729,23 +4729,23 @@ Trong một số trường hợp, cholesterol có thể kết tủa thành sỏi
         - Urobilinogen --> Tuần hoàn ruột - gan --> Gan
         - Urobilinogen --> Urobilin, Stercobilin (Đại tràng) --> Bài tiết ra phân
 
-## 3. CHỨC NĂNG CHUYỂN HÓA CỦA GAN
+## CHỨC NĂNG CHUYỂN HÓA CỦA GAN
 
 Gan là cơ quan quan trọng trong việc điều chỉnh sự trao đổi carbohydrate, chất béo và protein, giúp duy trì cân bằng glucose trong máu qua hệ thống đệm glycogen hay tổng hợp glucose từ các nguồn khác.
 
-### 3.1. Chuyển hóa carbohydrate
+### Chuyển hóa carbohydrate
 
 Gan tham gia vào việc duy trì lượng đường huyết hằng định (tác dụng "đệm" glucose). Khi nồng độ glucose trong máu cao, gan thu nhận glucose vào và dự trữ dưới dạng glycogen. Giữa các bữa ăn, nồng độ glucose máu thấp, gan cung cấp trở lại glucose bằng cách thủy phân glycogen. Khi đã sử dụng hết glycogen, gan có thể tạo glucose từ acid amin và glycerol (được gọi là tân tạo đường).
 
 Trong chuyển hóa carbohydrate gan có những hoạt động sau đây:
 
-### 3.1.1. Dự trữ glycogen
+### Dự trữ glycogen
 
 Sau một bữa ăn, đường huyết tăng lên, glucose vào tế bào gan và được chuyển đổi thành glucose 6-phosphate và sau đó là uridine diphosphate-glucose (UDP-glucose). UDP-glucose được sử dụng để tổng hợp glycogen hoặc glycogenesistán tạo đường. Glycogen là carbohydrate chính được lưu trữ trong gan, chiếm đến 7 – 10% trọng lượng gan bình thường.
 
 Trong thời gian nhịn ăn, glycogen được ly giai thành glucose 1-phosphate (G1P) được xúc tác bởi men glycogen phosphorylase. Sau đó, G1P chuyển thành glucose 6-phosphate (G6P) bởi men phosphoglucomutase. Cuối cùng, G6P chuyển thành glucose được xúc tác bởi men glucose-6-phosphatase (G6Pase) và được giải phóng vào máu. Men G6Pase này chỉ hiện diện trong gan và không có trong cơ hoặc não. G6P là một chất trung gian quan trọng trong quá trình chuyển hóa carbohydrate vì nó vừa chuyển thành glucose vừa tạo glycogen (Hình 127).
 
-### 3.1.2. Biến đổi galactose và fructose thành glucose
+### Biến đổi galactose và fructose thành glucose
 
 Tại gan, fructose được phosphoryl hóa bởi men fructokinase tạo thành fructose 1-phosphate (F1P). F1P có thể theo con đường đồng phân hóa để tạo thành G6P hoặc dị hóa theo con đường phân hủy đường. Con đường ly giải F1P hiệu quả hơn G6P.
 
@@ -4755,7 +4755,7 @@ Máu
 
 [Hình: Glucose (nồng độ cao sau bữa ăn), GLUT2, UDP-glucose, Glucose 1-phosphate, Glucose 6-phosphate --> Glucose, Glucose (phân phối cho mô ngoại biên), MCT2 (mono carboxylate transport), Lactate, Acid amin, Na⁺ đồng vận chuyển]
 
-Hình 127. Chuyển hóa carbohydrate ở gan [6]
+Hình 127. Chuyển hóa carbohydrate ở gan
 
 3.1.3. Tân tạo đường (gluconeogenesis)
 
@@ -4785,25 +4785,25 @@ VLDL có ti trọng lớn hơn và kích thước nhỏ hơn CM. VLDL cũng ch�
 
 [Hình: Huyết tương, Acid béo gắn albumin, Gan, TCA cycle, Acetyl CoA, Thể ceton Synthesis, $\beta$-oxidation, Acid béo tự do, TG, Tổng hợp VLDL, Vận chuyển nhập vào, LDL, VLDL, chylomicron tàn dư, Cholesterol ester, Thuỷ phân, Este hóa, Cholesterol, Acid mật, Muối mật, $Na^+$, Tiểu quản mật, $Na^+$ đồng vận chuyển]
 
-**Hình 128. Chuyển hóa lipid gan [6]**
+**Hình 128. Chuyển hóa lipid gan**
 
 LDL là sản phẩm thoái hóa của VLDL trong máu, giàu cholesterol nhất. ApoB-100 là apo chính của LDL. Chức năng của LDL là vận chuyển cholesterol đến các cơ quan, nhất là tuyến vỏ thượng thận và tuyến sinh dục để tổng hợp hormon steroid. LDL được xem là cholesterol "xấu" vì nó tham gia vào sự phát triển các mảng vữa xơ động mạch ở thành của động mạch. Gan có các thụ thể LDL giúp hấp thu LDL dư thừa và dị hóa LDL tạo năng lượng. Do đó, các thụ thể LDL rất quan trọng để loại bỏ LDL khỏi huyết tương. Tăng cholesterol máu có tính gia đình là một rối loạn trong đó gan không thể sản xuất các thụ thể này. Ở những bệnh nhân này LDL huyết tương rất cao, dẫn đến xơ vữa mạch máu và thường chỉ điều trị hiệu quả sau khi ghép gan.
 
 HDL được tổng hợp và chuyển hóa ở gan và ruột. HDL giàu protein và apo chính của HDL là apoA-I. HDL vận chuyển cholesterol ở các mô ngoại vi về gan. HDL được xem là cholesterol "tốt" vì chúng bảo vệ thành mạch, không gây vữa xơ động mạch.
 
-### 3.2.3. Tổng hợp acid béo từ protein và carbohydrate
+### Tổng hợp acid béo từ protein và carbohydrate
 
 Vì acid béo được tổng hợp từ acetyl-CoA nên bất kỳ chất nào có thể tạo ra acetyl-CoA đều có thể tổng hợp acid béo.
 
-### 3.2.4. Tổng hợp thể ceton
+### Tổng hợp thể ceton
 
 Hầu hết các cơ quan, không bao gồm gan, có thể sử dụng các thể ceton làm nhiên liệu tạo năng lượng. Trong lúc đói kéo dài, lượng glycogen dự trữ trong gan suy giảm, làm thiếu hụt các tiền chất cung cấp cho chu trình acid citric, dẫn đến việc huy động nhanh chóng acid béo từ mô mỡ. Khi đó, các acetyl-CoA được tạo ra từ sự beta-oxy hóa triglyceride sẽ được gan chuyển thành các thể ceton (gồm acetone, acetoacetate và beta-hydroxybutyrate), cung cấp cho các cơ quan trong cơ thể sử dụng như là nguồn nhiên liệu thay thế glucose. Gan có thể sản xuất một lượng lớn thể ceton mỗi ngày. Tuy nhiên, gan thiếu khả năng chuyển hóa ceton vì thiếu men ketoacid-CoA transferase. Nồng độ ceton lưu hành trong máu thường thấp. Tuy nhiên, trong bệnh đái tháo đường, thời gian tế bào gan đói kéo dài dẫn đến nồng độ ceton tăng cao, sự hiện diện một lượng lớn acid b-hydroxybutyric (một thành phần của thể ceton) làm giảm pH gây ra một bệnh cảnh được gọi là nhiễm toan ceton acid.
 
-## 3.3. Chuyển hóa protein
+## Chuyển hóa protein
 
 Vai trò của gan trong chuyển hóa protein là tối cần thiết cho cơ thể. Những hoạt động quan trọng nhất của gan trong chuyển hóa protein bao gồm tổng hợp protein huyết tương, tổng hợp các acid amin không thiết yếu, khử amin và thành lập ure (Hình 129).
 
-### 3.3.1. Tổng hợp protein huyết tương
+### Tổng hợp protein huyết tương
 
 Gan tổng hợp rất nhiều protein huyết tương, trong đó albumin là protein quan trọng nhất. Gan tổng hợp khoảng 3 g albumin mỗi ngày.
 
@@ -4813,7 +4813,7 @@ Các protein khác trong huyết tương được gan tổng hợp còn bao gồ
 
 Nhóm protein không được tổng hợp tại gan là các globulin miễn dịch (gamma globulin).
 
-### 3.3.2. Tổng hợp các acid amin không thiết yếu
+### Tổng hợp các acid amin không thiết yếu
 
 Acid amin thiết yếu là các acid amin chỉ được cung cấp từ chế độ ăn uống, còn acid amin không thiết yếu có thể được tự tổng hợp trong cơ thể. Gan là nơi duy nhất tổng hợp các acid amin không thiết yếu từ các acid amin thiết yếu.
 
@@ -4828,13 +4828,13 @@ Huyết tương
 - Chu trình ure --> Urea --> Xuất bào --> Albumin, Fibrinogen, Prothrombin, Transferrin, Haptoglobin, Hemopexin (và nhiều protein huyết tương khác)
 - Kênh protein
 
-Hình 129. Chuyển hóa protein gan [6]
+Hình 129. Chuyển hóa protein gan
 
-### 3.3.3. Khử amin
+### Khử amin
 
 Các acid amin có thể bị khử amin và tham gia vào chu trình Krebs để cung cấp năng lượng hay được biến đổi thành acid béo.
 
-### 3.3.4. Thành lập ure
+### Thành lập ure
 
 $\text{NH}_3$ có nguồn gốc từ protein và acid nucleic dị hóa, đóng một vai trò quan trọng trong quá trình chuyển hóa nito, cần thiết trong quá trình sinh tổng hợp acid amin không thiết yếu và acid nucleic. $\text{NH}_3$ rất độc cho hệ thần kinh trung ương vì có khả năng thấm qua hàng rào máu não, có thể gây khó chịu, nôn mửa, phù não, hôn mê nếu lượng lớn. Nồng độ $\text{NH}_3$ ở gan cao gấp 10 lần trong huyết tương. Do đó, gan cần loại bỏ $\text{NH}_3$ dư thừa bằng cách thực hiện chu trình tổng hợp ure. Sau đó, ure khuếch tán vào trong máu và được thải chủ yếu ra ngoài qua đường tiết niệu.
 
@@ -4877,12 +4877,12 @@ Tuy nhiên, cơ thể con người lại không có quá trình ngăn chặn s�
 - Apotransferrin
 - Transferrin
 
-**Hình 130.** Gan là nơi dự trữ sắt chủ yếu [6]
+**Hình 130.** Gan là nơi dự trữ sắt chủ yếu
 
-## 4.2. Đông máu
+## Đông máu
 Gan là nơi tổng hợp hầu hết các yếu tố đông máu. Ngoài ra, gan còn dự trữ vitamin K cần thiết cho sự thành lập các yếu tố II, VII, IX và X.
 
-## 4.3. Khử độc
+## Khử độc
 Ngoài chức năng giải độc bằng phương pháp vật lý thông qua tế bào Kuffer nêu ở trên thì gan còn giải độc bằng phương pháp sinh hóa qua trung gian hệ thống men cytochrome P450. Gan có thể biến đổi các chất hóa học nội sinh (hormone) và ngoại sinh (thuốc) thành những chất ít độc hơn hoặc có hoạt tính sinh học thấp hơn. Quá trình biến đổi này được gọi là tác dụng khử độc, làm cho chất có khả năng gây độc dễ thải ra ngoài hơn qua dịch mật hoặc nước tiểu. Ví dụ: trường hợp của sulfonamid, penicillin, ampicillin và erythromycin; các hormone thyroxin, estrogen, cortisol và aldosterone.
 
 Quá trình chuyển hóa thuốc xảy ra qua hai giai đoạn. Giai đoạn một là quá trình oxy hóa, hydroxyl hóa và các phản ứng khác qua trung gian cytochrome P450. Giai đoạn hai là quá trình este hóa để tạo những sản phẩm dễ tan trong nước, tạo thuận lợi cho quá trình đào thải.
@@ -4985,7 +4985,7 @@ Trong số các phương pháp được dùng để đo hoạt tính ALT và AST
 
 Aminotransferase có thể tăng giả hoặc giảm giả trong một số trường hợp. Các thuốc như erythromycin và furosemide có thể làm tăng giả aminotransferase. Ngược lại, AST (không phải ALT) huyết thanh thấp giả ở bệnh nhân suy thận hoặc dùng isoniazid. Ở bệnh nhân suy thận, AST có thể tăng đáng kể sau lọc máu, cho thấy nguyên nhân do loại trừ một chất ức chế nào đó.
 
-## 1.2. Ý nghĩa lâm sàng
+## Ý nghĩa lâm sàng
 
 Aminotransferase huyết thanh tăng trong hầu hết bệnh gan và trong các rối loạn liên quan đến gan (như nhiễm trùng, suy tim cấp và mạn và ung thư di căn). Mức tăng đến 8 lần giới hạn bình thường trên không đặc hiệu và có thể gặp trong bất kỳ rối loạn nào nêu trên. Mức tăng cao nhất gặp ở các bệnh liên quan đến tổn thương tế bào gan diện rộng như viêm gan siêu vi cấp, viêm gan thiếu máu cục bộ (sốc gan) và tổn thương gan cấp do thuốc hoặc độc tố.
 
@@ -5004,11 +5004,11 @@ Hầu hết các nguyên nhân gây tổn thương tế bào gan có AST huyết
 
 Tuy nhiên, đôi khi ti số $\text{AST}:\text{ALT}$ tăng theo kiểu bệnh gan do rượu có thể gặp ở bệnh nhân viêm gan nhiễm mỡ không do rượu và thường tăng ở bệnh nhân viêm gan C có xơ gan. Bệnh nhân bị bệnh Wilson (bệnh ứ đồng) hoặc xơ gan do viêm gan virus có thể có $\text{AST}:\text{ALT} > 1$ tỉ lệ này thường không lớn hơn 2 ở bệnh nhân xơ gan.
 
-## 2. XÉT NGHIỆM ĐÁNH GIÁ CHỨC NĂNG TỔNG HỢP CỦA GAN
+## XÉT NGHIỆM ĐÁNH GIÁ CHỨC NĂNG TỔNG HỢP CỦA GAN
 
 Gan là nơi tổng hợp protein chính của cơ thể. Các protein do gan tổng hợp bao gồm albumin và một số các yếu tố đông máu.
 
-### 2.1. Albumin
+### Albumin
 
 Albumin là protein huyết tương quan trọng nhất về mặt số lượng. Khoảng $300 - 500\text{ g}$ albumin được phân bố trong dịch cơ thể. Gan người trưởng thành tổng hợp trung bình khoảng $15\text{ g albumin/ngày}$ ($200\text{ mg/kg/ngày}$). Tốc độ tổng hợp có thể tăng gấp đôi trong tình huống mất albumin nhanh chóng hoặc giảm nồng độ albumin huyết thanh.
 
@@ -5025,7 +5025,7 @@ Giảm albumin máu không phải lúc nào cũng phản ánh chính xác tình 
 
 Tăng albumin máu cấp tính thường gặp nhất ở bệnh nhân giảm thể tích tuần hoàn do cô đặc máu. Về mặt lý thuyết, tăng albumin máu cũng có thể xảy ra ở những người có biến thể di truyền làm kéo dài thời gian bán hủy của albumin trong huyết thanh.
 
-## 2.2. Các yếu tố đông máu
+## Các yếu tố đông máu
 
 Gan là nơi tổng hợp chính của 11 protein yếu tố đông máu, gồm: yếu tố I (fibrinogen), yếu tố II (prothrombin), yếu tố V, VII, IX, X, XII và XIII. Thiếu hụt yếu tố đông máu thường xảy ra trong diễn tiến của bệnh gan. Các protein này có thể được đo riêng rẽ hoặc được đo gián tiếp bằng các thông số tổng quát về khả năng đông máu như thời gian prothrombin.
 
@@ -5047,13 +5047,13 @@ INR chuẩn hóa kết quả prothrombin dựa trên các đặc điểm của t
 
 Không như khi sử dụng cho bệnh nhân dùng warfarin, INR có thể không biểu thị tốt nhất cho tình trạng rối loạn đông máu ở bệnh nhân suy gan, đặc biệt nếu không dùng cùng một thuốc thử thromboplastin khi đo. Việc dùng INR để so sánh mức độ rối loạn tổng hợp yếu tố đông máu giữa các cơ sở y tế dùng thuốc thử thromboplastin khác nhau có thể không có giá trị. Điều này đặc biệt cần lưu ý khi lên danh sách ưu tiên ghép gan.
 
-# 3. XÉT NGHIỆM HÓA SINH PHẢN ÁNH TÌNH TRẠNG TẮC MẬT
+# XÉT NGHIỆM HÓA SINH PHẢN ÁNH TÌNH TRẠNG TẮC MẬT
 
-## 3.1. Bilirubin
+## Bilirubin
 
 Bilirubin là sản phẩm dị hóa của heme, được hình thành từ thoái hóa của heme có trong hemoglobin, myoglobin, cyochrome, catalase, peroxidase và tryptophan pyrrolase. Khoảng 80% lượng bilirubin sản xuất trong ngày (250 – 400 mg) có nguồn gốc từ hemoglobin, 20% còn lại do các protein heme khác và các lượng nhỏ heme tự do. Bilirubin được sản xuất sau đó được liên hợp tại gan.
 
-### 3.1.1. Ý nghĩa lâm sàng của bilirubin huyết thanh
+### Ý nghĩa lâm sàng của bilirubin huyết thanh
 
 Bilirubin huyết thanh phản ánh sự cân bằng giữa sản xuất và thải trừ bilirubin. Vì vậy, nồng độ bilirubin huyết thanh tăng do ba cơ chế bệnh sinh có thể xảy ra trên cùng một bệnh nhân:
 
@@ -5071,19 +5071,19 @@ Nồng độ bilirubin toàn phần huyết thanh ít có giá trị xác địn
 
 Tuy nhiên, mối tương quan giữa nồng độ bilirubin huyết thanh với tiên lượng bệnh không phải lúc nào cũng đúng. Ngoài ra, tình trạng tăng sản xuất bilirubin (tán huyết) hoặc giảm loại trừ (suy thận) có thể dẫn đến tăng bilirubin máu không tương xứng với mức độ rối loạn chức năng gan.
 
-### 3.1.2. Giá trị của các thành phần bilirubin
+### Giá trị của các thành phần bilirubin
 
 Tăng bilirubin tự do thường là hậu quả của sản xuất quá mức hoặc tổn thương thu nhận, liên hợp bilirubin. Ngược lại, tăng bilirubin liên hợp thường do giảm bài tiết hoặc thấm ngược vào máu (do đường mật bị tắc nghẽn) và thường là chỉ số nhạy hơn với tình trạng rối loạn chức năng gan.
 
 Ý nghĩa chính của việc phân loại bilirubin huyết thanh là để phân loại các nguyên nhân gây vàng da *(xem bài Tiếp cận bệnh nhân vàng da trong sách Tiếp cận các vấn đề nội khoa thường gặp)*.
 
-### 3.1.3. Bilirubin niệu
+### Bilirubin niệu
 
 Sự hiện diện của bilirubin trong nước tiểu phản ánh tăng bilirubin trực tiếp trong máu và vì vậy gặp ở bệnh gan mật. Khác với bilirubin liên hợp, bilirubin tự do gắn chặt với albumin nên không được lọc qua cầu thận và không hiện diện trong nước tiểu.
 
 Bilirubin liên hợp có thể có trong nước tiểu khi nồng độ bilirubin toàn phần bình thường do khả năng tái hấp thu kém của thận đối với bilirubin liên hợp và các phương pháp xét nghiệm có thể phát hiện bilirubin niệu thấp ở mức 0,05 mg/dL (0,9 µmol/L). Vì vậy, bilirubin niệu có thể là dấu hiệu sớm cho bệnh gan.
 
-## 3.2. Phosphatase kiềm
+## Phosphatase kiềm
 
 Phosphatase kiềm là men xúc tác phản ứng thủy phân lượng lớn các ester phosphate ở pH kiềm. Phosphatase kiềm được tìm thấy ở nhiều nơi trong cơ thể nhưng vai trò vẫn chưa được biết rõ. Men này có vai trò tích cực trong điều hòa xuống hoạt tính chế tiết của biểu mô đường mật trong gan, thủy phân ester phosphate để tạo phosphate vô cơ cho các mô sử dụng. Phosphatase kiềm ở ruột khử độc polysaccharide và thúc đẩy vi khuẩn cộng sinh ở ruột. Không có phosphatase kiềm dẫn đến tăng viêm nhiễm đường ruột, rối loạn khuẩn ruột, chuyển vị vi khuẩn và viêm hệ thống. Trong xương, men này tham gia vào quá trình calci hóa. Ở một số nơi khác, nó tham gia vào các quá trình vận chuyển.
 
@@ -5091,13 +5091,13 @@ Phosphatase kiềm trong huyết thanh có ba nguồn chủ yếu là gan, xươ
 
 Thời gian bán hủy của phosphatase kiềm trong tuần hoàn là 7 ngày; độ thanh thải khỏi huyết thanh độc lập với khả năng hoạt động chức năng của gan và sự thông suốt của ống mật. Vị trí thoái biến trong cơ thể chưa được biết rõ.
 
-### 3.2.1. Cơ chế tăng nồng độ trong bệnh lý gan mật
+### Cơ chế tăng nồng độ trong bệnh lý gan mật
 
 Nồng độ phosphatase kiềm tăng trong huyết thanh có nguồn gốc từ mô bị rối loạn chức năng (tắc nghẽn ở gan) hoặc do bị kích thích (bánh nhau ở tam cá nguyệt thứ 3 và xương ở trẻ em đang lớn). Cơ chế tăng phosphatase kiềm trong bệnh gan mật còn bàn cãi và có hai giả thuyết: gan bị tổn thương dẫn đến đổ ngược phosphatase kiềm của gan vào huyết thanh hoặc do gan bị tổn thương, nhất là khi có vàng da tắc mật, không thải được phosphatase kiềm từ xương, ruột và gan.
 
 Vì vậy phosphatase kiềm tăng trong bệnh gan mật do tăng tổng hợp mới trong gan, sau đó giải phóng vào tuần hoàn.
 
-### 3.2.2. Ý nghĩa lâm sàng
+### Ý nghĩa lâm sàng
 
 Giá trị chính của phosphatase kiềm huyết thanh trong chẩn đoán bệnh gan là nhận biết tình trạng tắc mật. Tuy nhiên, nồng độ phosphatase kiềm tăng tương đối thường gặp và không phải lúc nào cũng là dấu hiệu bệnh gan mật. Ngoài ra, giá trị bình thường của phosphatase kiềm huyết thanh dao động theo dân số và tình huống lâm sàng:
 
@@ -5110,19 +5110,19 @@ Giá trị chính của phosphatase kiềm huyết thanh trong chẩn đoán b�
 
 Có thể phân biệt nguồn gốc tăng phosphatase kiềm bằng các xét nghiệm men khác như 5'-nucleotidase, gamma-glutamyl transpeptidase (GGT) hoặc leucine aminopeptidase (hiện hiếm được sử dụng). Các men này không tăng ở bệnh xương; leucine aminopeptidase và có thể 5'-nucleotidase không tăng trong thai kì. Vì vậy, tăng nồng độ huyết thanh các men này ở người không mang thai cho biết tăng phosphatase kiềm phần nào do bệnh gan mật. Tuy nhiên, 5'-nucleotidase không tăng trên bệnh nhân phosphatase kiềm tăng không loại trừ bệnh gan do các men này không nhất thiết tăng song song ở giai đoạn sớm hoặc tổn thương gan ở mức độ nhẹ.
 
-## 3.2.3. Giá trị dưới bình thường
+## Giá trị dưới bình thường
 
 Nồng độ phosphatase kiềm huyết thanh cực thấp gặp ở bệnh nhân bệnh Wilson kịch phát biến chứng tán huyết.
 
 Giá trị thấp cũng gặp ở bệnh nhân suy giáp, thiếu máu ác tính, thiếu kẽm, hạ phosphate máu bẩm sinh và một số dạng bệnh tắc mật có tính chất gia đình ở trẻ em.
 
-## 3.2.4. Phosphatase kiềm không do gan
+## Phosphatase kiềm không do gan
 
 Như đã đề cập ở trên, xương có khả năng là nguồn phosphatase kiềm không có nguồn gốc từ gan (trừ ở phụ nữ có thai). Tăng phosphatase kiềm của xương là dấu hiệu chuyển hóa ở xương cao, có thể gặp trong một số rối loạn như gãy xương đang lành, nhuyễn xương, cường cận giáp, cường giáp, bệnh Paget xương, sarcoma tạo xương và dị sản xương.
 
 Phosphatase kiềm ruột có nhiều chức năng sinh học. Như đã nêu ở trên, nồng độ tăng trong huyết thanh thường không có ý nghĩa lâm sàng. Thường thấy sau bữa ăn nhiều dầu mỡ và có tính gia đình, gợi ý có thể do di truyền. Do không đặc hiệu nên không cần đánh giá để tìm nguyên nhân gây rối loạn cụ thể ở ruột. Nồng độ bình thường khi nhịn đói giúp bảo đảm nguồn gốc từ ruột của men này.
 
-## 3.3. 5'-nucleotidase
+## 5'-nucleotidase
 
 5'-nucleotidase được tìm thấy ở gan, ruột, não, tim, mạch máu và tụy nội tiết. Mặc dù chức năng sinh lý chưa rõ, 5'-nucleotidase xúc tác đặc hiệu lên sự thủy phân các nucleotids như adenosine 5'-phosphate và inosine 5'-phosphate, trong các phân tử này phosphate gắn ở vị trí số 5 của đường pentose.
 
@@ -5132,7 +5132,7 @@ Tương tự như phosphatase kiềm, 5'-nucleotidase có bên trong tế bào g
 
 Giá trị chính của $5'$-nucleotidase là tính đặc hiệu đối với bệnh gan mật. Tăng nồng độ $5'$-nucleotidase huyết thanh ở người không mang thai gợi ý tình trạng tăng phosphatase kiềm đồng thời có nguồn gốc từ gan. Tuy nhiên, $5'$-nucleotidase huyết thanh bình thường không giúp loại trừ phosphatase kiềm tăng có nguồn gốc từ gan.
 
-## 3.4. Gamma-glutamyl transpeptidase
+## Gamma-glutamyl transpeptidase
 
 Gamma-glutamyl transpeptidase (GGT) xúc tác phản ứng chuyển nhóm gamma-glutamyl từ các peptide gamma-glutamyl như glutathione sang các peptide khác và sang acid L-amin ở màng tế bào tại nhiều mô, gồm thận, tụy, gan, lách, tim, não và túi tinh. Men này được cho là có vai trò trong vận chuyển acid amin.
 
@@ -5146,7 +5146,7 @@ Tăng GGT huyết thanh đơn thuần không tương ứng với các men khác 
 
 Ngoài vai trò chỉ điểm đặc hiệu tình trạng tăng phosphatase kiềm huyết thanh có nguồn gốc từ gan và khả năng xác định người nghiện rượu, GGT huyết thanh không có giá trị cao hơn so với aminotransferase và phosphatase kiềm.
 
-# 4. TÓM TẮT
+# TÓM TẮT
 
 Một số xét nghiệm máu phản ánh tình trạng của gan, trong đó thường dùng trên lâm sàng là các aminotransferase, bilirubin, phosphatase kiềm, albumin và thời gian prothrombin.
 
@@ -5226,7 +5226,7 @@ ThS.BS. Nguyễn Ngọc Lân
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐẠI CƯƠNG
+### ĐẠI CƯƠNG
 
 Thuật ngữ “hệ vi khuẩn thường trú” hay “vi hệ” (normal flora) dùng để mô tả tập hợp các loài vi khuẩn, vi nấm (fungi) hiện diện thường xuyên ở các vị trí khác nhau trên cơ thể người khỏe mạnh. Chúng thường chung sống hòa bình với ký chủ trong mối tương quan cân bằng. Trong hệ này, vi khuẩn thường trú chiếm ưu thế, vi nấm chỉ chiếm một tỉ lệ nhỏ. Do vậy, thuật ngữ “hệ vi khuẩn thường trú” được dùng phổ biến hơn cả. Hai nhóm lớn vi sinh vật khác là virus và sinh vật đơn bào (protozoa) không được xếp vào hệ vi khuẩn thường trú dù chúng có thể hiện diện ở người khỏe mạnh.
 
@@ -5240,7 +5240,7 @@ Cũng cần phân biệt vi khuẩn thường trú với sự tạo khuẩn lạ
 
 Ở người, hệ vi khuẩn thường trú xuất hiện nhanh trong thời gian ngắn ngay sau sinh và thay đổi liên tục trong suốt cuộc đời, phụ thuộc nhiều vào các yếu tố như: tuổi, chế độ ăn uống, tình trạng hormone, tình trạng sức khỏe, điều kiện vệ sinh môi trường và điều kiện vệ sinh của mỗi người. Tất cả những thay đổi sinh lý này sẽ ảnh hưởng, thậm chí phá vỡ thể cân bằng mong manh được duy trì bằng mối quan hệ tay ba giữa các vi sinh vật ngoại lai, vi khuẩn thường trú và cơ thể con người. Ví dụ, trẻ bú mẹ có vi khuẩn thường trú là **Streptococci** và **Lactobaccilli** sinh acid lactic ở ống tiêu hóa, trong khi trẻ bú bình lại có nhiều loại vi sinh vật thường trú khác nhau.
 
-## 2. VI KHUẨN THƯỜNG TRÚ ĐƯỜNG RUỘT
+## VI KHUẨN THƯỜNG TRÚ ĐƯỜNG RUỘT
 
 Ở trẻ sơ sinh, sau khi ra đời 24 giờ đã xuất hiện nhiều loại vi khuẩn thường trú tại đường ruột, với nhiều loại vi khuẩn tồn tại trong suốt đời người. Mặc dù cơ hội cho các vi khuẩn mới định cư xảy ra hàng ngày từ thức ăn và nước uống, hệ vi khuẩn thường trú tại đường ruột gần như không thay đổi trừ khi có can thiệp của các yếu tố ngoại lai (ví dụ: điều trị kháng sinh có thể phá vỡ thể cân bằng này).
 
@@ -5288,7 +5288,7 @@ Ruột non là nơi cư trú của rất nhiều vi sinh vật khác nhau, chủ
 
 Ruột già là nơi có số lượng vi khuẩn tăng cao hẳn so với các nơi khác ($\geq 10^{11}$ vi khuẩn/1 g phân) và có thêm nhiều loài vi khuẩn thường trú khác. Đa số vi khuẩn thường trú ở ruột già là vi khuẩn kỵ khí ($95 - 99\%$), trong đó, **Bacteroides** là thành phần chung và chủ yếu của phân.
 
-## 2.1. Các đặc tính của hệ vi khuẩn thường trú đường ruột ở người
+## Các đặc tính của hệ vi khuẩn thường trú đường ruột ở người
 
 Các đặc tính của hệ vi khuẩn thường trú đường ruột bao gồm tính đa dạng, tính ổn định tương đối, khả năng phục hồi và khả năng chuyển đổi các kiểu hình chuyển hóa và miễn dịch trên ký chủ (Bảng 3).
 
@@ -5305,13 +5305,13 @@ Các đặc tính của hệ vi khuẩn thường trú đường ruột bao gồ
 | Tương tác giữa vi khuẩn với ký chủ | Tương tác hai chiều với phản ứng viêm miễn dịch và chuyển hóa của ký chủ và trục não – ruột – vi khuẩn. |
 | Sự phân cách | Sự xâm nhập của vi khuẩn vào niêm mạc ruột bị hạn chế theo những cách khác nhau ở ruột già so với ruột non và sự xâm nhập vào hệ miễn dịch hệ thống bị hạn chế nhờ vai trò "giữ cửa" (gatekeeper) của hạch bạch huyết mạc treo. |
 
-## 2.2. Mối quan hệ phân cách giữa ký chủ và vi khuẩn thường trú đường ruột
+## Mối quan hệ phân cách giữa ký chủ và vi khuẩn thường trú đường ruột
 
 Hệ vi khuẩn thường trú trong phân thường được xem như sự thay thế cho hệ vi khuẩn thường trú ruột già, mặc dù thành phần của vi khuẩn thường trú đường ruột khác nhau từ miêng đến hậu môn và từ lòng ống đến bề mặt niêm mạc ống tiêu hóa. Tương tác giữa ký chủ và vi khuẩn trong ruột già cũng khác với trong ruột non. So với trong ruột non, vi khuẩn thường trú trong ruột già vượt trội cả về sự đa dạng và mật độ vi khuẩn, với sự chuyển tiếp qua van hồi manh tràng. Ngoài ra, mặc dù giữa ký chủ và vi khuẩn thường trú có sự tương tác liên tục tạo sự ổn định tại niêm mạc ruột nhưng sự tiếp xúc trực tiếp của vi khuẩn với bề mặt tế bào biểu mô bị hạn chế và có sự khác biệt giữa ruột già và ruột non. Lớp nhầy ruột già được phân hai lớp: lớp bên dưới không có vi khuẩn trong khi đó lớp bên ngoài lỏng hơn và có nhiều vi khuẩn chiếm cư. Ngược lại, ruột non lại thích nghi cho sự hấp thụ chất dinh dưỡng trên một diện tích bề mặt lớn. Chất nhầy của ruột non là lớp đơn không hoàn chỉnh và có các yếu tố kháng khuẩn. Thay vì hoạt động như một rào cản vật lý, lớp nhầy dường như quan trọng hơn trong việc kiểm soát sự phân cách giữa vi khuẩn thường trú và biểu mô ruột.
 
 Hệ thống miễn dịch kiểm soát sự phân cách giữa vi khuẩn thường trú và biểu mô ruột. Vi khuẩn thường trú xâm nhập ở mức độ thấp qua biểu mô ruột non nhờ vào các tế bào tua (dendritic cell) và tế bào M nằm trên các nang bạch huyết. Tuy nhiên, sự xâm nhập vào hệ tuần hoàn hệ thống lại bị ngăn chặn nhờ vai trò “giữ cửa” của hạch bạch huyết mạc treo (giúp điều hòa hoặc khuếch đại đáp ứng miễn dịch thu được).
 
-## 2.3. Hệ vi khuẩn thường trú đường ruột theo độ tuổi
+## Hệ vi khuẩn thường trú đường ruột theo độ tuổi
 
 Ở trẻ sơ sinh, hệ vi khuẩn thường trú được hình thành từ mẹ sang con trong khi sinh. Hệ vi khuẩn thành lập chủ yếu là vi khuẩn sản xuất acid lactic từ âm đạo và sữa mẹ. Tuy nhiên, nếu sinh mổ, hệ vi khuẩn thành lập giống với vi khuẩn có nguồn gốc từ da. Sự lây truyền ngang sau sinh và sự tác động của lối sống hiện đại cũng góp phần ảnh hưởng của hệ vi khuẩn.
 
@@ -5319,7 +5319,7 @@ Vi khuẩn thường trú đường ruột rất quan trọng cho sự phát tri
 
 Ở người lớn tuổi, mối quan hệ giữa ký chủ và hệ vi khuẩn thường trú đường ruột cũng quan trọng đối với tình trạng sức khỏe. Hệ vi khuẩn thể hiện sự mất ổn định và có mức độ biến động cao giữa các cá thể. Thành phần của vi khuẩn thường trú trong phân ở người lớn tuổi trong điều kiện sống khác nhau cho thấy mối tương quan với chế độ ăn uống, tình trạng sức khỏe và bệnh tật. Chế độ ăn uống tốt ở người lớn tuổi phải là chế độ đa dạng.
 
-## 2.4. Hệ vi khuẩn thường trú đường ruột, miễn dịch và bệnh chuyển hóa
+## Hệ vi khuẩn thường trú đường ruột, miễn dịch và bệnh chuyển hóa
 
 Các tương tác giữa ký chủ – vi khuẩn có liên quan đến bộ ba gồm vi khuẩn thường trú, miễn dịch và chuyển hóa. Chế độ ăn uống và dinh dưỡng ảnh hưởng đến từng yếu tố của bộ ba trên. Bằng thí nghiệm trực tiếp và bằng phân tích hệ vi khuẩn thường trú liên quan các chế độ ăn uống ở các vùng địa lý khác nhau, cho thấy chế độ ăn uống và dinh dưỡng tác động ngắn hạn đến sự chuyển hóa vi khuẩn và có thể tác động dài hạn đến thành phần của hệ vi khuẩn thường trú.
 
@@ -5329,24 +5329,24 @@ Hệ vi khuẩn thường trú ảnh hưởng đến chuyển hóa ký chủ li�
 
 Tương tác giữa vi khuẩn, miễn dịch và chuyển hóa ký chủ bắt đầu tại biểu mô ruột. Ví dụ: sự tiết ra immunoglobulin (Ig) A và sự hấp thụ lipid được điều hòa ngược nhau. IgA ảnh hưởng đến thành phần vi khuẩn thường trú, nhưng khi thiếu, hệ vi khuẩn điều khiển sự biểu hiện của các gen điều hòa miễn dịch phụ thuộc interferon ở mức độ gây rối loạn điều hòa chuyển hóa ký chủ, một ảnh hưởng có thể gây ra sự rối loạn hấp thu lipid ở một số tình trạng suy giảm miễn dịch. Cũng đã có bằng chứng cho thấy mối liên hệ giữa sự tương tác ký chủ – vi khuẩn với các rối loạn chuyển hóa như đái tháo đường, tình trạng béo phì và xơ vữa động mạch. Một ví dụ, nổi bật về mối liên hệ giữa hệ vi khuẩn thường trú và bệnh chuyển hóa của ký chủ là phát hiện cho thấy hệ vi khuẩn thường trú có con đường chuyển hóa gây chuyển đổi phosphatidylcholine trong chế độ ăn thành chất chuyển hóa gây xơ vữa động mạch.
 
-## 2.5. Thành phần hệ vi khuẩn thường trú đường ruột và bệnh có liên quan
+## Thành phần hệ vi khuẩn thường trú đường ruột và bệnh có liên quan
 
 Mô hình thí nghiệm trên chuột cho thấy có sự tương tác phức tạp giữa yếu tố nguy cơ di truyền, yếu tố hóa học hay virus, miễn dịch ký chủ và hệ vi khuẩn thường trú. Hệ vi khuẩn thường trú bảo vệ cho hầu hết ký chủ. Tuy nhiên, một số vi khuẩn thường trú có thể trở thành tác nhân gây bệnh ở những người bị bệnh viêm ruột (IBD: inflammatory bowel disease). Bệnh này xuất hiện phụ thuộc vào sự tương tác đặc hiệu giữa các yếu tố di truyền – vi khuẩn – môi trường và có lẽ thời điểm tương tác này xảy ra là vào giai đoạn đầu đời. Chế độ ăn uống đã được chứng minh là yếu tố nguy cơ mắc bệnh ở ký chủ nhạy cảm. Chế độ ăn uống giàu chất béo bão hòa (có nguồn gốc từ sữa), nhưng không giàu chất béo không no có liên quan đến bệnh viêm đại tràng ở chuột IL-10$^{-/-}$ do sự gia tăng vi khuẩn khử sulfite, Bilophila wadsworthia. Kháng sinh có thể là yếu tố nguy cơ mắc bệnh thông qua thúc đẩy sự xuất hiện của tác nhân gây bệnh. Một loại *E. coli* đa kháng thuốc được báo cáo có thể gây ra hội chứng giống như nhiễm khuẩn huyết ở chuột được điều trị bằng kháng sinh gây tổn thương đường ruột. Tương tự, hội chứng giống như nhiễm khuẩn huyết ở người trải qua điều trị qua kháng sinh và thuốc gây độc tế bào làm tổn thương đường ruột.
 
 Sự thay đổi trong thành phần của hệ vi khuẩn thường trú có liên quan đến các rối loạn tại ruột và ngoài ruột. Giảm tính đa dạng của vi khuẩn thường trú là một biểu hiện phổ biến ở nhiều dạng rối loạn khác nhau, tuy nhiên, các biến đổi có tính chất chuyên biệt giúp chẩn đoán hoặc dấu ấn sinh học vi sinh cần được chứng minh thêm. Bệnh viêm ruột có liên quan đến sự phát triển quá nhiều các vi khuẩn gây viêm (*E. coli*, *Mycobacteria avium*, *Paratuberculosis*) và sự suy giảm vi khuẩn *Akkermansia* và các vi khuẩn với đặc tính kháng viêm như *Faecalibacterium prausnitzii*. Các phân tích dựa trên sinh học phân tử cho thấy có sự thay đổi trong thành phần của hệ vi khuẩn thường trú trong phân ở bệnh nhân (cả người lớn và trẻ em) mắc hội chứng ruột kích thích (Irritable Bowel Syndrome – IBS) nhưng điều này cần nghiên cứu thêm. Tình trạng tăng số lượng của một số loại vi khuẩn được ghi nhận có liên quan đến ung thư và nhiều nghiên cứu đã cho thấy mối quan hệ giữa một số vi khuẩn cộng sinh và ung thư đại trực tràng. Nhiều nghiên cứu hướng tới vi khuẩn **Fusobacterium**, nhưng còn chưa rõ vi khuẩn này có phải là tác nhân chính gây ung thư đại trực tràng hay không. Trong một số các rối loạn ngoài ruột như béo phì, hội chứng chuyển hóa và bệnh đái tháo đường, các rối loạn về thành phần của hệ vi khuẩn thường trú đã được ghi nhận.
 
-## 3. Ý NGHĨA CỦA HỆ VI KHUẨN THƯỜNG TRÚ
+## Ý NGHĨA CỦA HỆ VI KHUẨN THƯỜNG TRÚ
 
 Các vi khuẩn thường trú góp phần vào việc bảo vệ sức khỏe con người nhưng cũng có thể là nguyên nhân gây bệnh.
 
-### 3.1. Những ích lợi của vi khuẩn thường trú đối với con người
+### Những ích lợi của vi khuẩn thường trú đối với con người
 
 - Vi khuẩn thường trú tạo một cơ chế đáp ứng bảo vệ ký chủ bằng cách chiếm các thụ thể bám dính ở da và niêm mạc, ngăn cản sự định cư (tạo khuẩn lạc) của vi khuẩn gây bệnh. Ví dụ: vi khuẩn thường trú ở da tạo acid béo, vi khuẩn thường trú ở ruột tạo bacteriocin và colicin, **Lactobacilli** ở âm đạo duy trì pH acid,... Nếu vi khuẩn thường trú bị tiêu diệt, vi khuẩn gây bệnh có cơ hội tăng trưởng mạnh và gây bệnh.
 - Vi khuẩn thường trú dự trữ chất dinh dưỡng, tạo vitamin B và vitamin K. Ở người kém ăn, việc dùng kháng sinh loại uống làm giảm số lượng vi khuẩn thường trú có thể gây thiếu hụt vitamin. Tuy nhiên, thực nghiệm cho thấy ở động vật được cung cấp đủ chất dinh dưỡng, vi khuẩn thường trú không hoàn toàn cần thiết cho quá trình dinh dưỡng.
 - Vi khuẩn thường trú ở ruột kích thích sinh kháng nguyên, đảm bảo sự phát triển bình thường của hệ miễn dịch.
 - Kháng thể tạo ra do đáp ứng vi khuẩn thường trú phản ứng chéo với tác nhân gây bệnh, giúp tăng cường tình trạng miễn dịch của ký chủ.
 
-### 3.2. Những bất lợi của hệ vi khuẩn thường trú
+### Những bất lợi của hệ vi khuẩn thường trú
 
 - Vi khuẩn thường trú có thể gây bệnh, đặc biệt ở người suy giảm miễn dịch hoặc suy nhược cơ thể. Ngoài ra, dù vi khuẩn không gây bệnh ở vị trí thường trú nhưng chúng có thể phát tán vào những cơ quan, bộ phận vô khuẩn của cơ thể và gây bệnh. Ví dụ: khi bị thủng ruột, trầy xước da hoặc nhổ răng. Một ví dụ khác là **E. coli** từ da quanh hậu môn có thể di chuyển ngược lên niệu đạo gây nhiễm khuẩn tiết niệu.
 - Khi vi khuẩn thường trú tăng trưởng quá mức, chúng có thể làm tăng pH dạ dày hoặc âm đạo, môi trường bị kiềm hóa và các vi khuẩn khác có thể dễ dàng phát triển và gây bệnh.
@@ -5401,13 +5401,13 @@ PGS.TS.BS. Quách Trọng Đức
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐẶC ĐIỂM VI TRÙNG HỌC
+### ĐẶC ĐIỂM VI TRÙNG HỌC
 
 *Helicobacter pylori* (*H. pylori*) là một loại xoắn khuẩn Gram âm vi ái khí, có kích thước $0,2 - 0,5\ \mu\text{m}$ và $2 - 7$ chiên mao. Vi khuẩn chủ yếu sống trong lớp chất nhầy của dạ dày, một số ít bám dính trên bề mặt niêm mạc. Hình dạng xoắn và các chiên mao giúp cho vi khuẩn di chuyển trong lớp chất nhầy. Vi khuẩn mọc chậm trong môi trường nuôi cấy. Nhiễm *H. pylori* gây ra tình trạng viêm dạ dày mạn tính hoạt động kéo dài suốt đời hoặc cho đến khi vi khuẩn được điều trị tiệt trừ.
 
-### 2. DỊCH TỄ HỌC VÀ ĐƯỜNG LÂY TRUYỀN
+### DỊCH TỄ HỌC VÀ ĐƯỜNG LÂY TRUYỀN
 
-#### 2.1. Các yếu tố môi trường và di truyền
+#### Các yếu tố môi trường và di truyền
 
 Yếu tố nguy cơ nhiễm *H. pylori* quan trọng là môi trường vệ sinh kém và môi trường sống đông đúc.
 
@@ -5415,7 +5415,7 @@ Nhiễm *H. pylori* chủ yếu xảy ra ở trẻ em. Ở các nước đang ph
 
 Các yếu tố về di truyền: các cặp song sinh đồng hợp tử có tỉ lệ đồng thời nhiễm *H. pylori* cao hơn song sinh dị hợp tử. Một số nghiên cứu cho thấy vai trò của yếu tố di truyền trong bệnh viêm loét dạ dày tá tràng do *H. pylori* gây ra.
 
-#### 2.2. Nguồn lây truyền
+#### Nguồn lây truyền
 
 Đường lây truyền *H. pylori* được cho là qua nước bọt từ mẹ sang con, giữa các thành viên trong gia đình, hoặc giữa các trẻ với nhau qua đường phân – miệng và chất nôn. Ở các nước đang phát triển có thể còn do nguồn nước ô nhiễm. Người là ký chủ chính. Đường lây truyền chính là từ người qua người.
 
@@ -5423,7 +5423,7 @@ Các yếu tố về di truyền: các cặp song sinh đồng hợp tử có t�
 
 Các yếu tố gây độc của *H. pylori* bao gồm hai nhóm: các yếu tố giúp vi khuẩn cư trú được ở dạ dày và các yếu tố gây tổn thương mô.
 
-## 3.1. Các yếu tố giúp vi khuẩn cư trú ở dạ dày
+## Các yếu tố giúp vi khuẩn cư trú ở dạ dày
 
 Các yếu tố này giúp *H. pylori* cư trú ở dạ dày và tránh được các cơ chế loại trừ tình trạng nhiễm trùng của ký chủ.
 
@@ -5433,7 +5433,7 @@ Men urease: *H. pylori* có khả năng sinh men urease mạnh hơn tất cả c
 
 Các yếu tố giúp bám dính: giúp vi khuẩn bám dính trên bề mặt niêm mạc dạ dày kể cả khi lớp chất nhầy và các tế bào bề mặt niêm mạc bị bong tróc đi.
 
-## 3.2. Các yếu tố gây tổn thương mô
+## Các yếu tố gây tổn thương mô
 
 Lipopolysaccharide: là glycolipid ở màng tế bào của *H. pylori* tương tự như ở các vi khuẩn gram âm khác. Do đặc tính gắn kết với vi khuẩn nên còn được gọi là nội độc tố, có tác dụng kích thích sự phóng thích các cytokines. Ngoài ra, yếu tố này còn có những tác dụng khác như: làm mất sự toàn vẹn của niêm mạc dạ dày, ức chế bài tiết chất nhầy niêm mạc và kích thích bài tiết pepsinogen.
 
@@ -5447,7 +5447,7 @@ Protein gây viêm màng ngoài (*Outer membrane inflammatory protein – OipA*)
 
 Protein sốc nhiệt: vai trò chưa được biết rõ.
 
-## 4. BỆNH SINH
+## BỆNH SINH
 
 Quá trình sinh bệnh tùy thuộc vào mối tương tác phức tạp giữa ba yếu tố: chủng *H. pylori*, các yếu tố ký chủ và các yếu tố môi trường.
 
@@ -5497,7 +5497,7 @@ Hình 133. Các giai đoạn mô bệnh học trong tiến trình gây ung thư 
 
 - Cơ chế sinh lymphoma dạ dày: *H. pylori* trình diện kháng nguyên gây kích thích tế bào lympho T tạo nên mô lympho liên quan với niêm mạc (mucosal-associated lymphoid tissue – MALT); đây là tiền đề để hình thành lymphoma tiên phát ở dạ dày.
 
-## 5. CHẨN ĐOÁN NHIỄM H. PYLORI
+## CHẨN ĐOÁN NHIỄM H. PYLORI
 
 Các xét nghiệm chẩn đoán nhiễm *H. pylori* gồm hai nhóm, (1) xét nghiệm xâm lấn (dựa trên nội soi tiêu hóa trên và lấy mẫu mô sinh thiết) và (2) xét nghiệm không xâm lấn (Bảng 4 và 5).
 
@@ -5539,7 +5539,7 @@ Nguyên tắc của thử nghiệm hơi thở $^{13}\text{C}$ hoặc $^{14}\text
 - Cần cho bệnh nhân ngưng sử dụng kháng sinh và bismuth ít nhất 4 tuần và các thuốc thuốc nhóm ức chế bơm proton ít nhất 2 tuần trước khi tiến hành xét nghiệm kiểm tra *H. pylori*.
 - Xét nghiệm có thể dùng để kiểm tra hiệu quả điều trị tiệt trừ *H. pylori*: xét nghiệm hơi thở, xét nghiệm urease dựa trên mẫu mô sinh thiết và tìm kháng nguyên trong phân. Riêng kháng nguyên trong phân phải ngưng 8 tuần sau điều trị kháng sinh thì mới thử được để kiểm tra hiệu quả tiệt trừ. Không dùng huyết thanh chẩn đoán để kiểm tra hiệu quả điều trị tiệt trừ vì hiệu giá kháng thể thường giảm chậm sau tiệt trừ thành công.
 
-## 6. NGUYÊN TẮC ĐIỀU TRỊ TIỆT TRỪ H. PYLORI
+## NGUYÊN TẮC ĐIỀU TRỊ TIỆT TRỪ H. PYLORI
 
 *H. pylori* tồn tại ở trong môi trường $\text{pH } 4 - 8$, nhưng sự tổng hợp protein chỉ diễn ra khi pH môi trường trong khoảng $6 - 8$. Ở mức $\text{pH } 4 - 6$, vi khuẩn không phân chia. Do đó, tiệt trừ *H. pylori* dựa trên nguyên tắc kết hợp trong phác đồ thuốc kháng tiết acid dạ dày mạnh và kháng sinh.
 
@@ -5563,7 +5563,7 @@ Nâng pH dạ dày giúp ổn định nồng độ kháng sinh đủ để tiệ
 
 **Hình 134.** pH dạ dày và hiệu quả tác động của kháng sinh trên *H. pylori*
 
-## 7. VACCIN PHÒNG BỆNH
+## VACCIN PHÒNG BỆNH
 
 Vaccin phòng nhiễm *H. pylori* đang được thử nghiệm, bước đầu có hiệu quả nhưng không duy trì kéo dài và cần được tiến hành theo dõi thêm.
 
@@ -5620,7 +5620,7 @@ PGS.TS.BS. Hoàng Anh Vũ
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. SỰ PHÂN CHIA CỦA ỐNG RUỘT VÀ HỆ THỐNG MẠC TREO
+### SỰ PHÂN CHIA CỦA ỐNG RUỘT VÀ HỆ THỐNG MẠC TREO
 
 Sự khép mình của phôi theo trục dọc đầu – đuôi và hai bên làm cho một phần khoang noãn hoàng (được phủ bởi nội bì) được nhập vào phôi để tạo nên ống tiêu hóa nguyên thủy. Hai phần còn lại là niệu nang và túi noãn hoàng vẫn nằm ngoài phôi (Hình 135). Ở phần đầu và phần đuôi của phôi, ống tiêu hóa nguyên thủy hình thành các ống bị bít kín một đầu gọi là ruột trước và ruột sau. Phần ruột giữa vẫn còn thông nối với túi noãn hoàng qua ống noãn hoàng (hay cuống noãn hoàng).
 
@@ -5634,7 +5634,7 @@ Sự khép mình của phôi theo trục dọc đầu – đuôi và hai bên l�
 - Ông noãn hoàng
 - Túi noãn hoàng
 
-**Hình 135. Ống tiêu hóa nguyên thủy [3]**
+**Hình 135. Ống tiêu hóa nguyên thủy**
 
 Ruột trước được nuôi dưỡng bởi nhánh của động mạch chủ và động mạch thân tạng. Ruột trước đi từ màng hầu đến nụ gan: tạo ra hầu, đoạn dưới của hệ hô hấp, thực quản, dạ dày, đoạn đầu tá tràng, gan, túi mật, ống mật và tụy.
 
@@ -5667,9 +5667,9 @@ Mạc treo trước chỉ có ở vùng tận cùng của thực quản, dạ d�
 - Động mạch mạc treo tràng dưới
 - Mạc treo đại tràng sau
 
-**Hình 136.** Hình thành mạc treo và dây chằng [3]
+**Hình 136.** Hình thành mạc treo và dây chằng
 
-## 2. SỰ PHÁT TRIỂN CỦA RUỘT TRƯỚC
+## SỰ PHÁT TRIỂN CỦA RUỘT TRƯỚC
 
 Hình thành và phát triển của thực quản: vào khoảng tuần thứ 4, túi thừa hô hấp (nụ phổi) xuất hiện ở thành trước của ruột trước (Hình 137). Vách khí quản – thực quản sẽ tách dần nụ phổi ra khỏi thành sau của ruột trước để tạo thành mầm hô hấp và thực quản. Lúc đầu thực quản rất ngắn, nhưng được kéo dài dần ra khi tim và phổi phát triển xuống phía dưới. Cơ thực quản được tạo ra từ trung bì lá tạng (chi phối bởi thần kinh phế – vị cho 2/3 trên và bởi đám rối tạng cho 1/3 dưới thực quản). Các dị tật của thực quản bao gồm tịt thực quản (có hay không có kèm dò khí quản – thực quản), hẹp lòng thực quản, thoát vị hoành bẩm sinh,...
 
@@ -5711,9 +5711,9 @@ Hình thành và phát triển của tụy: tụy được hình thành từ hai
 
 [Hình: Sơ đồ giải phẫu đường mật và tụy với các chú thích: Ống tụy phụ, Ống tụy chính, Mỏm móc, Ống tụy bụng, Ống mật]
 
-**Hình 139. Hình thành tụy [3]**
+**Hình 139. Hình thành tụy**
 
-## 3. SỰ PHÁT TRIỂN CỦA RUỘT GIỮA
+## SỰ PHÁT TRIỂN CỦA RUỘT GIỮA
 
 Ở tuần thứ 5, ruột giữa được treo vào thành sau ổ bụng bằng một mạc treo ngắn và thông thương với túi noãn hoàng qua ống noãn hoàng. Phát triển của ruột giữa được đặc trưng bởi sự kéo dài rất nhanh của ống ruột và mạc treo, dẫn đến sự hình thành một **quai ruột sơ cấp** hình chữ U với ngành trên (đầu) và ngành dưới (đuôi), bao quanh động mạch mạc treo tràng trên (Hình 140). Đỉnh của quai ruột sơ cấp vẫn thông nối với túi noãn hoàng. Ngành trên sẽ phát triển thành phần xa của tá tràng, hỗng tràng và một phần của hồi tràng. Ngành dưới tạo thành phần thấp của hồi tràng, manh tràng, ruột thừa, đại tràng lên và 2/3 trước của đại tràng ngang.
 
@@ -5729,7 +5729,7 @@ Sự xoay của ruột giữa: cùng với sự dài ra nhanh chóng, quai ruộ
 - Ống noãn hoàng
 - Ngành dưới
 
-**Hình 140. Quai ruột sơ cấp [3]**
+**Hình 140. Quai ruột sơ cấp**
 
 Khi quay trở về ổ bụng, phần đầu của hồng tràng là phần vào lại ổ bụng sớm nhất và được định vị ở bên trái. Các quai ruột khác được xếp tuần tự về phía bên phải. Nụ manh tràng xuất hiện ở tuần thứ 6: lúc đầu nằm ở $\frac{1}{4}$ trên – phải (ngay dưới thùy phải của gan), sau đó đi xuống hố chậu phải. Trong quá trình di chuyển, phần xa của nụ manh tràng tạo nên ruột thừa. Như vậy, vị trí thường gặp nhất của ruột thừa là sau manh tràng.
 
@@ -5737,7 +5737,7 @@ Mạc treo của các quai ruột: mạc treo của quai ruột sơ cấp, đư�
 
 Các dị tật của ruột giữa rất đa dạng, bao gồm bất thường của mạc treo, khiếm khuyết thành bụng, bất thường ống noãn hoàng, xoay ruột không hoàn chỉnh, tịt và hẹp ruột,...
 
-## 4. SỰ PHÁT TRIỂN CỦA RUỘT SAU
+## SỰ PHÁT TRIỂN CỦA RUỘT SAU
 
 Ruột sau tạo ra $\frac{1}{3}$ sau của đại tràng ngang, đại tràng xuống, đại tràng sigma, trực tràng và phần cao của ống hậu môn. Phần nội bì của ruột sau cũng tạo nên lớp lót bên trong của bàng quang và niệu đạo.
 
@@ -5801,9 +5801,9 @@ BS. Nguyễn Bình Thư, ThS.BS. Đặng Huỳnh Anh Thư
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐIỀU HÒA CỦA HỆ THẦN KINH
+### ĐIỀU HÒA CỦA HỆ THẦN KINH
 
-#### 1.1. Thần kinh phó giao cảm
+#### Thần kinh phó giao cảm
 
 Hệ phó giao cảm chi phối ruột được chia thành loại thuộc sọ và thuộc tủy cùng, từ não theo dây thần kinh sọ số X (dây phế vị) và từ tủy cùng theo dây thần kinh chậu hông hướng đến đám rối tại ruột. Ngoại trừ một số ít sợi phó giao cảm tới vùng miệng và hầu của bộ máy tiêu hóa, các sợi thần kinh phó giao cảm sọ hầu như nằm toàn bộ trong thần kinh phế vị. Những sợi này phân bố kéo dài cho tới thực quản, dạ dày và tụy và một số ít xuống vùng ruột cho tới nửa đầu tiên của đại tràng. Thần kinh phó giao cảm tủy cùng xuất phát từ đốt sống tủy 2, 3, 4 của vùng tủy cùng và đi qua các dây thần kinh chậu hông tới nửa còn lại của đại tràng cho tới tận hậu môn. Dây phó giao cảm trong thần kinh chậu hông có chức năng chủ yếu trong hoạt động tổng phân.
 
@@ -5815,22 +5815,22 @@ Dây thần kinh phế vị là một dây hỗn hợp chứa 75% là các sợi
 
 Kích thích thần kinh đối giao cảm gây chức năng chung là tăng hoạt động của toàn bộ hệ thần kinh ruột và làm tăng hoạt động đường tiêu hóa.
 
-#### 1.2. Thần kinh giao cảm
+#### Thần kinh giao cảm
 
 Các sợi giao cảm của đường tiêu hóa xuất phát từ đốt sống tủy T5 tới L2. Phần lớn các sợi tiền hạch giao cảm ngắn, tiếp nối với sợi hậu hạch tại chuỗi giao cảm cạnh cột sống và các hạch trước sống. Thân của sợi hậu hạch nằm tại hạch, sợi trục thì tới tất cả các đoạn ruột. Hệ giao cảm chi phối gần như tất cả ống tiêu hóa. Đầu tận của dây thần kinh giao cảm tiết chủ yếu là norepinephrine (Hình 142). Dây giao cảm là dây hỗn hợp chứa 50% các sợi hướng tâm và 50% các sợi ly tâm.
 
 Về cơ bản, sự kích thích hệ giao cảm sẽ ức chế hoạt động của đường tiêu hóa (ngược với khi kích thích hệ phó giao cảm) theo hai đường: ở phạm vi hẹp, do tác dụng trực tiếp của norepinephrine gây ức chế cơ trơn đường ruột (trừ đối với cơ niêm là gây tác dụng kích thích). Ở phạm vi rộng, do norepinephrine ức chế các toàn bộ neuron của hệ thần kinh ruột. Kích thích mạnh vào hệ giao cảm gây ức chế vận động ruột có thể dẫn đến ứ đọng thức ăn ở đường tiêu hóa.
 
-**Sơ đồ: Hình 142. Hệ thần kinh tự chủ (Ach: Acetylcholine) [2]**
+**Sơ đồ: Hình 142. Hệ thần kinh tự chủ (Ach: Acetylcholine)**
 - Hệ thần kinh tự chủ --> Lớp niêm mạc
 - Lớp niêm mạc --> Cơ niêm --> Tế bào ngoại tiết --> Tế bào nội tiết
 - Đám rối thần kinh dưới niêm mạc --> Lớp cơ vòng --> Đám rối thần kinh cơ --> Lớp cơ dọc --> Dây phế vị --> Dây tủy cùng --> Đối giao cảm --> Giao cảm
 - NE --> Đám rối thần kinh dưới niêm mạc
 - NE --> Lớp cơ vòng --> Đám rối thần kinh cơ --> Hạch giao cảm --> Giao cảm
 
-Hình 142. Hệ thần kinh tự chủ (Ach: Acetylcholine) [2]
+Hình 142. Hệ thần kinh tự chủ (Ach: Acetylcholine)
 
-## 1.3. Thần kinh ruột
+## Thần kinh ruột
 
 Đám rối thần kinh ruột bao gồm đám rối thần kinh cơ ruột và đám rối thần kinh dưới niêm có thể tự hoạt động mà không cần đến sự chi phối của hệ thần kinh giao cảm và đối giao cảm (Hình 143).
 
@@ -5861,13 +5861,13 @@ Hình 142. Hệ thần kinh tự chủ (Ach: Acetylcholine) [2]
   - Đốc giao cảm --> Đám rối thần kinh cơ
   - Giao cảm --> Đám rối thần kinh cơ
 
-Hình 143. Đám rối thần kinh ruột [2]
+Hình 143. Đám rối thần kinh ruột
 
-## 2. ĐIỀU HÒA CỦA HỆ NỘI TIẾT
+## ĐIỀU HÒA CỦA HỆ NỘI TIẾT
 
 Các peptide được bài tiết tại đường tiêu hóa có ba dạng: chất nội tiết (hormone), chất cận tiết (paracrine) và chất dẫn truyền thần kinh (neurocrine). Các peptide này được bài tiết ra nhằm điều hòa hoạt động hệ tiêu hóa như kích thích co giãn cơ, bài tiết men tiêu hóa, bài tiết dịch và các chất điện giải,... Trong đó, có một số peptide được bài tiết nhằm điều hòa sự bài tiết của peptide khác.
 
-### 2.1. Chất nội tiết
+### Chất nội tiết
 
 Hormone là các chất được tiết từ các tế bào nội tiết và thấm vào máu, đi vào tĩnh mạch cửa vào gan, thông qua tĩnh mạch gan vào tuần hoàn hệ thống. Từ đó, hormone đến các tế bào đích có thụ thể gắn kết với nó (Hình 144). Có bốn hormone được bài tiết từ hệ tiêu hóa là gastrin, cholecystokinin (CCK), secretin, peptide phụ thuộc glucose có ái lực với insulin (hay peptide ức chế dạ dày (GIP) (Bảng 6).
 
@@ -5905,11 +5905,11 @@ tổng thức ăn từ dạ dày vào tá tràng khi phần cao ruột non đang
 | | | Amino acid | Giảm tiết H⁺/dạ dày |
 | | | Glucose | |
 
-## 2.2. Chất cận tiết
+## Chất cận tiết
 
 Chất cận tiết được tiết từ các tế bào nội tiết như hormone nhưng nó không thấm vào máu mà ở tại mô, nơi nó được tiết ra. Chất cận tiết khuếch tán ngay tại mô đã bài tiết nó để gắn kết với tế bào đích của nó. Một số chất cận tiết được biết như somatostatin và histamin.
 
-## 2.3. Chất dẫn truyền thần kinh
+## Chất dẫn truyền thần kinh
 
 Chất dẫn truyền thần kinh được tổng hợp trong tế bào và thần kinh và phóng thích ra khe synapse khi bị khử cục. Chất dẫn truyền thần kinh kết nối với thụ thể của nó trên màng hậu synap và thay đổi hoạt động của tế bào đích. Các chất dẫn truyền thần kinh thường gặp là acetylcholine (Ach), norepinephrine, vasoactive intestinal peptide (VIP), nitric oxide (NO), gastrin-releasing peptide (GRP) hoặc bombesin, enkephalins, neuropep-tide Y và substance P (Bảng 7).
 

@@ -292,7 +292,7 @@ Tim là một khối cơ, rỗng bên trong, được xem là một máy bơm v�
 
 Ở người trưởng thành, tim nặng khoảng 260 gam ở nữ và 280 gam ở nam.
 
-## 1. HÌNH THỂ NGOÀI VÀ LIÊN QUAN
+## HÌNH THỂ NGOÀI VÀ LIÊN QUAN
 
 Tim có hình tháp gồm ba mặt, một đáy và một đỉnh. Đáy tim hướng ra sau và sang phải, đỉnh tim hướng ra trước, sang trái và xuống dưới. Vì vậy, trục tim là một đường chếch xuống dưới, sang trái và ra trước.
 
@@ -300,7 +300,7 @@ Nhìn chung, tim gồm có hai phần, phần tâm nhĩ ở trên và phần tâ
 
 Giữa phần tâm nhĩ và phần tâm thất có rãnh nhĩ thất, thường gọi là rãnh vành.
 
-### 1.1. Mặt ức sườn
+### Mặt ức sườn
 
 Mặt ức sườn hay mặt trước, hướng ra trước, lên trên và hơi sang trái. Rãnh vành ở mặt trước chạy ngang, chia phần tâm nhĩ ở trên và phần tâm thất ở dưới.
 
@@ -310,18 +310,18 @@ Phần tâm thất có rãnh gian thất trước chạy giữa hai tâm thất,
 
 Mặt ức sườn liên quan với mặt sau thân xương ức, các sụn sườn thứ 3 đến thứ 6, bó mạch ngực trong phải và trái.
 
-### 1.2. Mặt hoành
+### Mặt hoành
 
 Mặt hoành hay mặt dưới, hướng xuống dưới và hơi ra sau, được tạo chủ yếu bởi hai tâm thất. Mặt dưới cũng có rãnh vành liên tục với rãnh vành từ mặt trước. Giữa hai tâm thất có rãnh gian thất sau đi từ sau ra trước. Trong rãnh gian thất sau có nhánh động mạch gian thất sau và tĩnh mạch tim giữa.
 
 Mặt hoành nằm trên trung tâm gân cơ hoành, qua cơ hoành liên quan với thùy trái gan và đáy vị.
 
-### 1.3. Mặt phổi
+### Mặt phổi
 Mặt phổi còn gọi là mặt trái, hướng sang trái, liên quan với phổi và màng phổi trái. Mặt này chủ yếu là tâm thất trái, một phần tâm nhĩ trái và tiểu nhĩ trái.
 
 Giữa phần ngoại tâm mạc của mặt trái và màng phổi trái có dây thần kinh hoành trái.
 
-### 1.4. Đáy tim
+### Đáy tim
 Đáy tim hướng ra sau và hơi sang phải, được tạo chủ yếu bởi tâm nhĩ trái và phần sau tâm nhĩ phải.
 
 [Hình: Tim nhìn từ phía trước (Nguồn: Theo Brizon J. và Castaing J.)]
@@ -337,10 +337,10 @@ Tâm nhĩ phải có tĩnh mạch chủ trên và tĩnh mạch chủ dưới đ�
 
 Giữa hai tâm nhĩ có rãnh gian nhĩ chạy dọc từ trên xuống.
 
-### 1.5. Đỉnh tim
+### Đỉnh tim
 Đỉnh tim hay mỏm tim, hướng xuống dưới, ra trước và sang trái, được tạo chủ yếu bởi tâm thất trái. Đỉnh tim nằm sau thành ngực, ở vị trí khoang gian sườn 4 hoặc 5 trên đường trung đòn trái. Bên phải đỉnh tim có khuyết đỉnh tim, nơi gặp nhau của rãnh gian thất trước và rãnh gian thất sau.
 
-### 1.6. Các bờ tim
+### Các bờ tim
 Các bờ tim không rõ ràng.
 
 Theo mô tả của các tài liệu về giải phẫu, tim có bốn bờ:
@@ -363,7 +363,7 @@ Tuy nhiên, trên thực tế lâm sàng, tim được mô tả có hai bờ là
 - Rãnh gian thất sau
 - Tâm thất trái
 
-## 2. HÌNH THỂ TRONG
+## HÌNH THỂ TRONG
 
 Tim có bốn buồng, hai tâm nhĩ và hai tâm thất. Các buồng tim ngăn cách nhau bằng các vách như vách gian nhĩ, vách gian thất và các van nhĩ thất.
 
@@ -373,15 +373,15 @@ Vách gian thất ngăn cách giữa hai tâm thất. Phần gần lỗ nhĩ th�
 
 Giữa tâm nhĩ và tâm thất cùng bên là lỗ nhĩ thất, có van nhĩ thất.
 
-## 2.1. Tâm nhĩ phải
+## Tâm nhĩ phải
 
 Thành trong tâm nhĩ phải là mặt phải vách gian nhĩ. Phía trước, tâm nhĩ phải thông với tâm thất phải qua lỗ nhĩ thất phải. Trên lỗ nhĩ thất phải có lỗ tiểu nhĩ phải, thông tâm nhĩ phải với tiểu nhĩ phải. Phía trên tâm nhĩ phải có lỗ đổ của tĩnh mạch chủ trên, phía dưới có lỗ tĩnh mạch chủ dưới. Lỗ tĩnh mạch chủ dưới có van tĩnh mạch chủ dưới, lỗ tĩnh mạch chủ trên không có van. Vì vậy, khi suy tim phải, máu ứ lại ở tâm thất phải và tâm nhĩ phải sẽ dội ngược lên các tĩnh mạch vùng cổ. Gần lỗ nhĩ thất có lỗ đổ của xoang tĩnh mạch vành, lỗ này cũng có van. Ngoài ra, tâm nhĩ phải còn có những lỗ nhỏ nhận máu trực tiếp từ các tĩnh mạch từ thành tim đổ vào.
 
-## 2.2. Tâm nhĩ trái
+## Tâm nhĩ trái
 
 Thành trong tâm nhĩ trái là mặt trái của vách gian nhĩ, có van lỗ bầu dục. Phía trước, tâm nhĩ trái thông với thất trái qua lỗ nhĩ – thất trái, được đậy bởi van nhĩ – thất trái, còn gọi là van hai lá vì có hai lá là lá trước và lá sau. Phía trên, tâm nhĩ trái thông với tiểu nhĩ trái. Tâm nhĩ trái có bốn lỗ tĩnh mạch phổi đổ vào.
 
-## 2.3. Tâm thất phải
+## Tâm thất phải
 
 Tâm thất phải có hình tháp ba mặt (mặt trước, mặt sau và mặt trong), một nền quay ra sau và đỉnh hướng ra trước. Nền thông với tâm nhĩ phải qua lỗ nhĩ – thất phải. Lỗ nhĩ thất phải được đậy bởi van nhĩ – thất phải, van có tác dụng chỉ cho máu chảy từ nhĩ phải xuống thất phải mà không dội ngược từ tâm thất lên tâm nhĩ. Van nhĩ thất phải có ba lá (lá trước, lá sau và lá trong) nên thường được gọi là van ba lá. Mỗi lá van được tạo bởi một nếp nội tâm mạc. Đáy của các lá van dính vào vòng sợi của lỗ nhĩ – thất, đỉnh của lá van hướng vào trong tâm thất. Mỗi lá van có hai mặt, mặt nhĩ và mặt thất. Mặt thất và đỉnh của các lá van có các sợi gân nhỏ bám vào gọi là thừng gân.
 
@@ -389,7 +389,7 @@ Phía trước trên lỗ nhĩ thất phải có lỗ động mạch phổi, có
 
 Mặt trong của mỗi thành tâm thất phải có cơ nhú tương ứng, nền cơ nhú dính vào thành tâm thất, đỉnh lồi vào buồng tâm thất, là nơi bám của các thừng gân của van ba lá.
 
-## 2.4. Tâm thất trái
+## Tâm thất trái
 
 Tâm thất trái lớn hơn và có thành dày hơn tâm thất phải vì tâm thất trái có nhiệm vụ đẩy máu vào động mạch chủ đi nuôi cơ thể.
 
@@ -413,27 +413,27 @@ Trong trường hợp hở van hai lá, van hai lá sẽ không đóng kín hoà
 
 Ví dụ khác, trường hợp hẹp van động mạch chủ chẳng hạn, hạn chế sự tống máu từ thất trái ra động mạch chủ ở thì tâm thu. Hiện tượng này gây ra ứ máu ở thất trái, dần dần làm thất trái to ra.
 
-# 3. CẤU TẠO CỦA TIM
+# CẤU TẠO CỦA TIM
 
 Thành của tim được cấu tạo gồm ba lớp, từ ngoài vào trong là ngoại tâm mạc, cơ tim và nội tâm mạc.
 
-## 3.1. Ngoại tâm mạc
+## Ngoại tâm mạc
 
 Ngoại tâm mạc là một bao kín bọc quanh tim và phần đầu các mạch máu lớn ở tim. **Ngoại tâm mạc gồm hai bao là ngoại tâm mạc sợi và ngoại tâm mạc thanh mạc.**
 
-### 3.1.1. Ngoại tâm mạc sợi
+### Ngoại tâm mạc sợi
 
 Ngoại tâm mạc sợi là bao sợi bao bọc ngoài cùng, liên tiếp với lớp áo ngoài các mạch mạch máu lớn của tim và mạc trước khí quản. Đáy của bao sợi dính với trung tâm gân và một phần cơ bên trái cơ hoành. Mặt ngoài của ngoại tâm mạc sợi dính vào các cơ quan lân cận như xương ức, khí quản, thực quản, cơ hoành, cột sống bởi các thớ sợi (riêng các thớ sợi dính với xương ức gọi là dây chằng ức - ngoại tâm mạc).
 
-### 3.1.2. Ngoại tâm mạc thanh mạc
+### Ngoại tâm mạc thanh mạc
 
 Ngoại tâm mạc thanh mạc bao bọc quanh tim và nằm dưới bao ngoại tâm mạc sợi. Ngoại tâm mạc thanh mạc có hai lá là lá thành ở ngoài và lá tạng ở trong, giữa hai lá là khoang màng ngoài tim. Lá tạng phủ lên bề mặt của tim, khi tới các mạch máu lớn của tim sẽ quặt lại và liên tiếp với lá thành. Lá thành lót mặt trong ngoại tâm mạc sợi.
 
-## 3.2. Cơ tim
+## Cơ tim
 
 Cơ tim là loại cơ đặc biệt, chỉ hiện diện ở tim. Lớp cơ tim dày mỏng tùy vị trí, ở tâm thất dày hơn tâm nhĩ, tâm thất trái dày hơn tâm thất phải. Cơ tim chủ yếu là các sợi cơ co bóp, làm nhiệm vụ co bóp để đẩy máu. Một phần nhỏ cơ tim kém biệt hóa và trở thành hệ thống dẫn truyền tự động ở tim.
 
-## 3.3. Nội tâm mạc
+## Nội tâm mạc
 
 Nội tâm mạc là lớp màng mỏng, trơn láng, phủ mặt trong các buồng tim, van tim và liên tục với lớp nội mạc của mạch máu lớn ở tim.
 
@@ -441,15 +441,15 @@ Khi bị tổn thương, bị viêm, lớp nội tâm mạc có thể bị bong 
 
 [Hình: Cung động mạch chủ, Tĩnh mạch chủ trên, Động mạch phổi, Nhĩ trái, Vách gian thất, Thất trái, Thất phải, Nhĩ phải, Tĩnh mạch chủ dưới]
 
-Hình 1.3. Tim nhìn từ phía trước [4]
+Hình 1.3. Tim nhìn từ phía trước
 
 4. MẠCH VÀ THẦN KINH CỦA TIM
 
-## 4.1. Động mạch
+## Động mạch
 
 Cơ tim, van tim, nội tâm mạc, lá tạng ngoại tâm mạc, phần đầu các mạch máu lớn ở tim được cấp máu bởi hệ thống động mạch là động mạch vành (riêng lá thành ngoại tâm mạc được cấp máu bởi động mạch màng ngoài tim). Động mạch vành đi dưới ngoại tâm mạc, trên bề mặt cơ tim. Có hai động mạch vành là động mạch vành phải và động mạch vành trái.
 
-## 4.1.1. Động mạch vành phải
+## Động mạch vành phải
 
 Động mạch vành phải xuất phát từ lỗ động mạch vành phải nằm trong xoang phải động mạch chủ. Động mạch vành phải đi ra gần như thẳng góc với thành động mạch chủ, giữa thân động mạch phổi ở phía trước và tiểu nhĩ phải ở phía sau. Động mạch đi dưới một lớp mỡ trong rãnh vành đến bờ phải tim, ôm lấy bờ phải rồi tiếp tục đi trong rãnh vành ở mặt hoành của tim đến giao điểm giữa rãnh vành và rãnh gian thất sau (sau đây gọi tắt là "giao điểm").
 
@@ -526,7 +526,7 @@ Các động mạch vành không có sự thông nối với nhau hoặc sự th
 - Nhánh bờ phải
 - Nhánh gian thất sau
 
-## 4.2. Tĩnh mạch
+## Tĩnh mạch
 
 Hầu hết các tĩnh mạch của tim đổ về xoang tĩnh mạch vành (còn gọi là xoang vành). Khác với động mạch, các tĩnh mạch của tim thường thông nối với nhau rất rộng rãi.
 
@@ -551,17 +551,17 @@ Hầu hết các tĩnh mạch của tim đổ về xoang tĩnh mạch vành (cò
 - Nhánh gian thất sau
 - Các nhánh cho bó nhĩ thất
 
-Hình 1.5. Sự cấp máu cho vách gian thất [2]
+Hình 1.5. Sự cấp máu cho vách gian thất
 
-## 4.3. Bạch mạch
+## Bạch mạch
 
 Bạch huyết của tim chạy theo hai dòng chính song song với hai động mạch vành. Dòng trái nhận bạch huyết nửa trái của tim, chạy theo động mạch vành trái và đổ về chuỗi hạch khí – phế quản. Dòng phải nhận bạch huyết ở nửa phải của tim, chạy theo động mạch vành phải và đổ về chuỗi hạch trung thất trước.
 
-## 4.4. Thần kinh
+## Thần kinh
 
 Tim được chi phối bởi hai hệ thống thần kinh:
 
-### 4.4.1. Thần kinh tự động của tim
+### Thần kinh tự động của tim
 
 Hệ thần kinh tự động của tim được tạo nên do các sợi cơ biệt hóa đặc biệt nằm trong các sợi cơ co bóp và có chức năng tạo và duy trì nhịp tim, đảm bảo sự co bóp bình thường của tim. Hệ thống thần kinh tự động của tim gồm:
 
@@ -569,7 +569,7 @@ Hệ thần kinh tự động của tim được tạo nên do các sợi cơ bi
 - Nút nhĩ thất: nằm trong thành trong của tâm nhĩ phải, giữa lá trong van ba lá và lỗ xoang vành.
 - Bó nhĩ thất: từ nút nhĩ thất, bó nhĩ thất chạy lên trên tới bờ sau phần màng vách gian thất, khi đi hết phần màng vách gian thất thì chia thành hai trụ: trụ phải phân nhánh trong thành của thất phải bằng các sợi Purkinji và tận hết ở chân các cơ nhú; trụ trái chui qua vách gian thất, tỏa vào thành tâm thất trái cũng bằng các sợi Purkinji và cũng tận hết ở chân các cơ nhú.
 
-## 4.4.2. Hệ thần kinh tự chủ
+## Hệ thần kinh tự chủ
 
 Hệ thần kinh tự chủ của tim gồm các sợi giao cảm và đối giao cảm.
 
@@ -582,9 +582,9 @@ Các thần kinh giao cảm và đối giao cảm đi tới hạch tim nằm nga
 
 Hình 1.6. Hệ thống dẫn truyền tự động của tim (Nguồn: Lewis R et al, Human Anatomy and Physiology)
 
-# 5. ĐỐI CHIẾU TIM VÀ CÁC VAN TIM LÊN THÀNH NGỰC
+# ĐỐI CHIẾU TIM VÀ CÁC VAN TIM LÊN THÀNH NGỰC
 
-## 5.1. Đối chiếu tim lên thành ngực
+## Đối chiếu tim lên thành ngực
 
 Hình chiếu của tim lên thành ngực là một hình tứ giác, gọi là diện tim. Diện tim có bốn góc:
 
@@ -673,11 +673,11 @@ TS.BS. Nguyễn Hoàng Vũ, ThS.BS. Nguyễn Xuân Anh
 
 Để thuận tiện cho việc mô tả, người ta chia động mạch chủ thành bốn đoạn: động mạch chủ lên, cung động mạch chủ, động mạch chủ ngực và động mạch chủ bụng.
 
-### 1. ĐỘNG MẠCH CHỦ LÊN
+### ĐỘNG MẠCH CHỦ LÊN
 
 Động mạch chủ lên dài khoảng 5 cm bắt đầu từ đáy tâm thất trái, ngang mức bờ dưới sụn sườn trái thứ 3, chạy cong ra trước và sang phải tới ngang mức bờ trên sụn sườn trái thứ 2. Động mạch chủ có hai lỗ động mạch vành, từ đây xuất phát hai động mạch vành là động mạch vành phải và động mạch vành trái.
 
-### 2. CUNG ĐỘNG MẠCH CHỦ
+### CUNG ĐỘNG MẠCH CHỦ
 
 Cung động mạch chủ tiếp theo động mạch chủ lên, bắt đầu từ ngang mức bờ trên của khớp ức sườn phải thứ 2, lúc đầu chạy chéo lên trên và ra sau tới phía trái mặt trước khí quản, rồi bắt chéo phía sau bờ trái khí quản, cuối cùng chạy tới bờ trái đốt sống ngực IV để tiếp nối với động mạch chủ ngực.
 
@@ -753,7 +753,7 @@ Có thể chia các nhánh của động mạch chủ bụng thành bốn nhóm:
 
 Đôi khi, động mạch thân tạng cũng cho một hoặc cả hai động mạch hoành dưới.
 
-## 5.1. Liên quan
+## Liên quan
 
 Phía trước động mạch là hậu cung mạc nối.
 
@@ -763,15 +763,15 @@ Bên trái động mạch là trụ trái cơ hoành và tâm vị.
 
 Phía dưới động mạch có tụy và tĩnh mạch lách.
 
-## 5.2. Phân nhánh
+## Phân nhánh
 
-### 5.2.1. Động mạch vị trái
+### Động mạch vị trái
 
 Động mạch vị trái là nhánh nhỏ nhất trong ba nhánh của động mạch thân tạng. Động mạch đi lên trên, sang trái, đến bờ cong nhỏ dạ dày, động mạch đi giữa hai lá phúc mạc của mạc nối nhỏ. Động mạch vị trái cho các nhánh mặt trước và mặt sau dạ dày, dọc theo bờ cong nhỏ, các nhánh cho tâm vị và thực quản đoạn bụng, nhánh đáy vị trước cấp máu cho mặt trước đáy vị. Cuối cùng, động mạch vị trái cho các nhánh nối với động mạch vị phải.
 
 > Khi ở sau hậu cung mạc nối, động mạch vị trái đội phúc mạc lên tạo thành nếp vị tụy trái (còn gọi là liềm động mạch vị trái).
 
-### 5.2.2. Động mạch gan chung
+### Động mạch gan chung
 
 Động mạch gan chung có đường kính lớn hơn động mạch vị trái. Đường đi của động mạch gan chung có thể chia thành hai đoạn:
 
@@ -783,7 +783,7 @@ Phía dưới động mạch có tụy và tĩnh mạch lách.
 
 [Hình: Động mạch vị trái, Động mạch thân tạng, Động mạch lách, Động mạch gan riêng, Động mạch vị tá tràng, Động mạch gan chung, Động mạch mạc treo tràng trên]
 
-**Hình 2.3.** Động mạch thân tạng [6]
+**Hình 2.3.** Động mạch thân tạng
 
 Động mạch gan chung cho các nhánh sau:
 
@@ -793,7 +793,7 @@ Phía dưới động mạch có tụy và tĩnh mạch lách.
 
 - Động mạch túi mật: thường tách từ nhánh phải của động mạch gan riêng, chạy sang phải, ở phía sau ống gan chung và phía trên ống túi mật để tới mặt trên cổ túi mật.
 
-## 5.2.3. Động mạch lách
+## Động mạch lách
 
 Động mạch lách là nhánh lớn nhất của động mạch thân tạng và có dạng ngoằn ngoèo. Từ nguyên ủy, động mạch đi sang trái, phía sau dạ dày và hậu cung mạc nối, dọc bờ trên tụy, đi vào dây chằng lách thận đến rốn lách. Khi gần đến gần rốn lách thì động mạch tách ra các nhánh để vào lách.
 
@@ -804,23 +804,23 @@ Trên đường đi, động mạch lách cho các nhánh cung cấp máu cho c�
 - Động mạch vị mạc nối trái: thường là nhánh lớn nhất của động mạch lách, xuất phát gần cuống lách, đi ra trước, xuống dưới và sang phải, cho các nhánh chạy qua mạc nối vị lách để cấp máu cho $1/3$ trên bờ cong lớn dạ dày.
 - Động mạch đáy vị sau: đi trong dây chằng vị hoành tới cấp máu cho đáy vị và mặt sau dạ dày.
 
-## 6. ĐỘNG MẠCH MẠC TREO TRÀNG TRÊN
+## ĐỘNG MẠCH MẠC TREO TRÀNG TRÊN
 
 Động mạch mạc treo tràng trên cấp máu cho toàn bộ ruột non, đại tràng lên và nửa phải đại tràng ngang.
 
 Động mạch thân tạng xuất phát từ mặt trước động mạch chủ bụng, khoảng $1\text{ cm}$ dưới động mạch thân tạng, ngang mức đĩa gian đốt thắt lưng 1 và 2.
 
-### 6.1. Đường đi và liên quan
+### Đường đi và liên quan
 
 Từ phía sau tụy, động mạch chạy thẳng xuống dưới và ra trước, ở phía trước mỏm móc tụy và phần ngang tá tràng, rồi chạy vào rễ mạc treo tràng, chạy trong mạc treo tới tận hố chậu phải, cách góc hồi manh tràng khoảng $80\text{ cm}$.
 
 Động mạch mạc treo tràng trên ở bên trái và hơi phía sau tĩnh mạch mạc treo tràng trên suốt đường đi.
 
-### 6.2. Liên quan
+### Liên quan
 
 Động mạch mạc treo tràng trên được mô tả thành làm bốn đoạn là đoạn sau tụy, đoạn trước tá tràng, đoạn trong rễ mạc treo ruột non và đoạn trong mạc treo ruột non.
 
-#### 6.2.1. Đoạn sau tụy
+#### Đoạn sau tụy
 
 Động mạch mạc treo tràng trên nằm giữa động mạch chủ bụng ở phía sau và tụy ở phía trước, trong một tứ giác được tạo bởi các tĩnh mạch. Các tĩnh mạch này xếp theo hai bình diện trước và sau phúc mạc.
 
@@ -898,15 +898,15 @@ Nhánh lên đi dọc kết tràng ngang sang phải để nối với động m
 
 **Ứng dụng:** Cung động mạch Riolan nằm trong hai lá của mạc treo kết tràng ngang nhưng ở gần bờ ruột, vì vậy có một khoảng ở giữa cung mạch và rễ mạc treo có ít mạch máu mà ta có thể chọc thủng để làm phẫu thuật nối vị tràng xuyên mạc treo kết tràng.
 
-## 7.2.2. Các động mạch sigma
+## Các động mạch sigma
 
 Thường có từ $2 - 3$ nhánh, mỗi nhánh lại tách làm hai nhánh lên và xuống. Nhánh lên nối với nhánh xuống của động mạch kết tràng trái và nhánh xuống cuối cùng nối với một nhánh của động mạch trực tràng trên.
 
-## 7.2.3. Động mạch trực tràng trên
+## Động mạch trực tràng trên
 
 Động mạch trực tràng trên là nhánh tận của động mạch mạc treo tràng dưới. Động mạch đi xuống, tách ra hai nhánh cho hai mặt bên trực tràng và nối với động mạch trực tràng giữa (nhánh của động mạch chậu trong) và động mạch trực tràng dưới (nhánh của động mạch thẹn trong).
 
-# 8. ĐỘNG MẠCH THẬN
+# ĐỘNG MẠCH THẬN
 
 Động mạch thận phải và động mạch thận trái đều xuất phát từ mặt bên của động mạch chủ bụng. Thông thường, mỗi thận có một động mạch nhưng đôi khi có hai hay ba động mạch.
 
@@ -916,7 +916,7 @@ Nguyên ủy của động mạch thận ở ngang thân đốt sống thắt l�
 
 Động mạch thận trái chạy sau tĩnh mạch thận trái, thân tuỵ và tĩnh mạch lách, tĩnh mạch mạc treo tràng dưới bắt chéo phía trước động mạch thận trái.
 
-# 9. ĐỘNG MẠCH TINH HOÀN
+# ĐỘNG MẠCH TINH HOÀN
 
 Có hai động mạch tinh hoàn phải và trái, hai động mạch này tương đối nhỏ và khá dài.
 
@@ -932,7 +932,7 @@ Có hai động mạch tinh hoàn phải và trái, hai động mạch này tư�
 - Động mạch mạc treo tràng trên
 - Động mạch mạc treo tràng dưới
 
-Hình 2.4. Động mạch chủ bụng và các nhánh bên [7]
+Hình 2.4. Động mạch chủ bụng và các nhánh bên
 
 Cả hai động mạch đều bắt chéo phía trước thần kinh sinh dục đùi, niệu quản và phần dưới động mạch chậu ngoài, đến tới lỗ bẹn sâu, chui vào thừng tinh, đi qua ống bẹn, đến bìu để cấp máu cho tinh hoàn và mào tinh hoàn.
 
@@ -981,7 +981,7 @@ Từ thân sau tách ra ba nhánh:
 - Các động mạch cùng bên
 - Động mạch mông trên: là nhánh tận của thân sau, chạy ra vùng mông qua khuyết ngồi lớn ở bờ dưới cơ hình lê, cấp máu cho các cơ vùng mông.
 
-## 13. ĐỘNG MẠCH CHẬU NGOÀI
+## ĐỘNG MẠCH CHẬU NGOÀI
 
 Động mạch chậu ngoài lớn hơn động mạch chậu trong, từ chỗ chia đôi của động mạch chậu chung chạy xuống dưới, ra ngoài, dọc theo bờ trong cơ thắt lưng lớn, tới điểm giữa gai chậu trước trên và khớp mu thì chạy vào vùng đùi dưới dây chằng bẹn và đổi tên thành động mạch đùi.
 
@@ -1000,13 +1000,13 @@ Từ thân sau tách ra ba nhánh:
 
 ## TĨNH MẠCH CHỦ
 
-## 1. TĨNH MẠCH CHỦ TRÊN
+## TĨNH MẠCH CHỦ TRÊN
 
 Các tĩnh mạch cảnh nhận máu từ đầu, mặt, cổ cùng với tĩnh mạch dưới đòn nhận máu từ chi trên hợp lại thành tĩnh mạch cánh tay đầu. Mỗi bên có một tĩnh mạch cánh tay đầu.
 
 Hai tĩnh mạch cánh tay đầu hợp lại với nhau tạo nên tĩnh mạch chủ trên đổ vào tâm nhĩ phải. Đổ vào tĩnh mạch chủ trên còn có tĩnh mạch đơn. Đổ vào tĩnh mạch đơn có các tĩnh mạch bán đơn và tĩnh mạch bán đơn phụ. Các tĩnh mạch đơn nhận máu của các tĩnh mạch gian sườn. Các tĩnh mạch đơn được xem là cầu nối giữa tĩnh mạch chủ trên và tĩnh mạch chủ dưới.
 
-## 2. TĨNH MẠCH CHỦ DƯỚI
+## TĨNH MẠCH CHỦ DƯỚI
 
 Tĩnh mạch chậu ngoài nhận máu từ chi dưới cùng với tĩnh mạch chậu trong nhận máu từ thành chậu hông và các tạng trong chậu hông bé hợp lại tạo thành tĩnh mạch chậu chung. Hai tĩnh mạch chậu chung phải và trái hợp lại với nhau ở sườn phải đốt sống thắt lưng IV tạo thành tĩnh mạch chủ dưới.
 
@@ -1020,7 +1020,7 @@ Tĩnh mạch chủ dưới nhận máu từ các tạng và thành bụng:
 - Các tĩnh mạch thận
 - Tĩnh mạch tinh hoàn phải và trái ở nam hoặc tĩnh mạch buồng trứng phải và trái ở nữ.
 
-## 3. TĨNH MẠCH CỬA
+## TĨNH MẠCH CỬA
 
 Tĩnh mạch cửa là tĩnh mạch chức năng, được tạo nên do sự hợp thành giữa tĩnh mạch mạc treo tràng trên và tĩnh mạch lách. Tĩnh mạch lách còn nhận thêm một nhánh lớn là tĩnh mạch mạc treo tràng dưới. Khi đến cửa gan, tĩnh mạch cửa chia làm hai ngành tận phải và trái vào gan.
 
@@ -1035,7 +1035,7 @@ Giữa hệ thống tĩnh mạch cửa và hệ tĩnh mạch chủ hình thành 
 - Tĩnh mạch bán đơn
 - Tĩnh mạch chủ dưới
 
-**Hình 2.5. Tĩnh mạch chủ trên và tĩnh mạch chủ dưới [6]**
+**Hình 2.5. Tĩnh mạch chủ trên và tĩnh mạch chủ dưới**
 
 [Hình: Hệ tĩnh mạch cửa]
 - Tĩnh mạch lách
@@ -1043,7 +1043,7 @@ Giữa hệ thống tĩnh mạch cửa và hệ tĩnh mạch chủ hình thành 
 - Tĩnh mạch mạc treo tràng dưới
 - Tĩnh mạch mạc treo tràng trên
 
-**Hình 2.6. Hệ tĩnh mạch cửa [7]**
+**Hình 2.6. Hệ tĩnh mạch cửa**
 
 CÂU HỎI TỰ LƯỢNG GIÁ
 
@@ -1154,9 +1154,9 @@ Các động mạch cảnh và các tĩnh mạch, thần kinh đi kèm nằm tro
 
 Động mạch cảnh chung, động mạch cảnh trong còn nằm trong bao cảnh cùng với tĩnh mạch cảnh trong và thần kinh lang thang.
 
-## 1. ĐỘNG MẠCH CẢNH CHUNG
+## ĐỘNG MẠCH CẢNH CHUNG
 
-### 1.1. Nguyên ủy
+### Nguyên ủy
 
 Về nguyên ủy, động mạch cảnh chung bên phải và động mạch cảnh chung bên trái xuất phát khác nhau. Động mạch cảnh chung phải xuất phát từ thân động mạch cảnh tay đầu, ngay phía sau khớp ức đòn. Động mạch cảnh chung trái xuất phát trực tiếp từ cung động mạch chủ, trong trung thất trên. Vì vậy, động mạch cảnh chung bên phải chỉ có đoạn cổ, trong khi động mạch cảnh chung bên trái có thêm đoạn trong ngực.
 
@@ -1236,13 +1236,13 @@ Cuối cùng, động mạch mặt tận hết bằng động mạch góc ở g�
 
 Ta có thể ép vào động mạch mặt tại điểm động mạch này bắt chéo xương hàm dưới để cầm máu. Vì sự thông nối giữa động mạch mặt và các động mạch khác ở vùng mặt rất dồi dào nên khi ép động mạch mặt một bên vẫn không xảy ra hiện tượng thiếu máu nuôi. Trong trường hợp vết thương ở môi, cần phải đè ép động mạch mặt ở cả hai bên mới làm ngưng chảy máu.
 
-### 2.2.4. Động mạch hầu lên
+### Động mạch hầu lên
 
 Động mạch hầu lên là nhánh nhỏ nhất, xuất phát từ mặt trong, tại vị trí gần nguyên ủy của động mạch cảnh ngoài, đi thẳng lên trên nền sọ.
 
 Động mạch hầu lên cho các nhánh cấp máu cho các cơ dài đầu, cơ dài cổ. Ngoài ra, nó còn cho các nhánh hầu cấp máu cho các cơ của hầu, các nhánh màng não sau, nhánh nhĩ dưới.
 
-### 2.2.5. Động mạch chẩm
+### Động mạch chẩm
 
 Động mạch chẩm xuất phát từ mặt sau động mạch cảnh ngoài, đi hướng lên trên và ra sau, sâu hơn bụng sau cơ hai thân. Động mạch bắt chéo phía ngoài động mạch cảnh trong, tĩnh mạch cảnh trong, thần kinh lang thang, thần kinh hạ thiệt và thần kinh phụ. Động mạch đi lên mỏm chũm vào mạc cổ sâu và chia nhiều nhánh nhỏ.
 
@@ -1289,7 +1289,7 @@ Vết thương da đầu có thể chảy máu dữ dội, gây mất nhiều m�
 - Động mạch mặt
 - Động mạch hàm
 
-Hình 3.3. Các nhánh của động mạch cảnh ngoài [2]
+Hình 3.3. Các nhánh của động mạch cảnh ngoài
 
 3. ĐỘNG MẠCH CẢNH TRONG (XEM THÊM BÀI MẠCH NÃO, CHƯƠNG THẦN KINH TRUNG ƯƠNG)
 
@@ -1395,7 +1395,7 @@ Thân giáp cổ thường ngắn, xuất phát từ bờ trên của đoạn th
 
 Động mạch ngang cổ có thể xuất phát từ động mạch vai sau. Động mạch bắt chéo phía trước cơ bậc thang trước và thần kinh hoành, động mạch dưới đòn, đám rối cánh tay. Khi đến bờ trên xương vai, động mạch cho hai nhánh là động mạch cổ nông đi ngay dưới cơ thang và động mạch vai sau đi dọc bờ trong xương vai.
 
-### 2.3.3. Động mạch trên vai
+### Động mạch trên vai
 
 [Hình: Hình 3.4. Động mạch dưới đòn và các nhánh bên [2]]
 - Động mạch đốt sống
@@ -1408,7 +1408,7 @@ Thân giáp cổ thường ngắn, xuất phát từ bờ trên của đoạn th
 
 **Động mạch trên vai** có thể chung thân với **động mạch ngang cổ** ra ngoài, thấp hơn **động mạch ngang cổ** của bên đối diện. **Động mạch nối** với **động mạch dưới vai** của **động mạch nách** tạo thành vòng nối quanh vai.
 
-### 2.4. Thần sườn cổ
+### Thần sườn cổ
 
 Thần sườn cổ thường ngắn, xuất phát từ mặt sau của đoạn thứ hai **động mạch dưới đòn** (đối với bên phải) hoặc phần cuối của **đoạn thứ nhất** (đối với bên trái). Lúc đầu, thần sườn cổ đi hướng lên trên và vào trong rồi xuống dưới, tạo thành một cung phía trên đỉnh màng phổi. Thần sườn cổ cho hai nhánh là **động mạch cổ sâu** và **động mạch gian sườn trên cùng**.
 
@@ -1428,19 +1428,19 @@ lượng máu vào động mạch. Tình trạng này có thể gây đau do thi
 
 Tĩnh mạch vùng đầu cổ có thể chia thành hai nhóm: nhóm nông và nhóm sâu. Nhóm nông dẫn lưu máu từ các cấu trúc nông ở vùng mặt, da đầu. Nhóm sâu dẫn lưu máu từ các cấu trúc sâu. Tất cả tĩnh mạch vùng đầu cổ cuối cùng sẽ đổ về tĩnh mạch cảnh trong hay tĩnh mạch dưới đòn hoặc đổ trực tiếp vào tĩnh mạch tay đầu.
 
-## 1. NHÓM TĨNH MẠCH NÔNG
+## NHÓM TĨNH MẠCH NÔNG
 
 Tĩnh mạch nông vùng đầu cổ rất thay đổi. Nói chung, máu tĩnh mạch từ phần trước da đầu, toàn bộ da mặt đổ vào tĩnh mạch mặt và tĩnh mạch sau hàm rồi vào tĩnh mạch mặt chung, sau đó đổ vào tĩnh mạch cảnh trong. Máu từ phần sau da đầu, toàn bộ da cổ đổ về tĩnh mạch cảnh ngoài rồi đổ về tĩnh mạch dưới đòn.
 
-### 1.1. Tĩnh mạch trên ròng rọc
+### Tĩnh mạch trên ròng rọc
 
 Mạng tĩnh mạch trên vùng trán nối với các nhánh trán của tĩnh mạch thái dương nông hình thành tĩnh mạch trên ròng rọc. Từ vùng trán, tĩnh mạch đi xuống, đến sống mũi thì đi gần đường giữa, song song và cho các nhánh nối với tĩnh mạch bên đối diện. Tĩnh mạch trên ròng rọc sau đó nối với tĩnh mạch trên ổ mắt gần góc trong của mắt để hình thành tĩnh mạch mặt.
 
-### 1.2. Tĩnh mạch trên ổ mắt
+### Tĩnh mạch trên ổ mắt
 
 Tĩnh mạch trên ổ mắt bắt đầu gần mỏm gò má của xương trán, nối với các nhánh của tĩnh mạch thái dương giữa và tĩnh mạch thái dương nông. Tĩnh mạch đi hướng vào trong, xuyên qua lỗ trên ổ mắt rồi nối với tĩnh mạch trên ròng rọc.
 
-### 1.3. Tĩnh mạch mặt
+### Tĩnh mạch mặt
 
 Tĩnh mạch mặt là tĩnh mạch chính của vùng mặt. Từ chỗ hợp lưu của tĩnh mạch trên ròng rọc và tĩnh mạch trên ổ mắt ở góc trong của mắt, tĩnh mạch mặt đi chéo xuống dưới, bên cạnh mũi, đi dưới cơ gò má lớn, cơ cười, cơ bám da cổ, đến bờ trước rồi đi ở mặt ngoài cơ cắn. Tiếp theo, tĩnh mạch đi ngang thân xương hàm dưới, xuống nền cổ và nối với tĩnh mạch cảnh trong.
 
@@ -1450,25 +1450,25 @@ Phần đầu của tĩnh mạch, phía trên chỗ đổ vào của tĩnh mạc
 
 Trên đường đi, tĩnh mạch mặt nhận nhiều nhánh, từ trên xuống là tĩnh mạch mí mắt trên, tĩnh mạch mí mắt dưới, tĩnh mạch mặt sâu, tĩnh mạch môi trên, tĩnh mạch môi dưới, các nhánh mang tai, tĩnh mạch cơ cắn, tĩnh mạch dưới cằm.
 
-## 1.4. Tĩnh mạch thái dương nông
+## Tĩnh mạch thái dương nông
 
 Tĩnh mạch thái dương nông bắt đầu từ phía trên cung gò má, do sự tập hợp của mạng tĩnh mạch nông trên da đầu. Các nhánh của mạng tĩnh mạch này cũng thông nối với các tĩnh mạch trên ổ mắt, trên ròng rọc, sau tai, tĩnh mạch chẩm. Tĩnh mạch thái dương nông đi cùng động mạch và thường đi sau động mạch vào tuyến mang tai và nối với tĩnh mạch hàm.
 
 Tĩnh mạch thái dương nông nhận các nhánh từ tuyến mang tai, các nhánh tĩnh mạch từ khớp thái dương hàm, tĩnh mạch tai trước, tĩnh mạch ngang mặt. Sau đó, tĩnh mạch thái dương nông hợp với tĩnh mạch thái dương giữa hình thành tĩnh mạch sau hàm.
 
-## 1.5. Tĩnh mạch sau hàm
+## Tĩnh mạch sau hàm
 
 Tĩnh mạch sau hàm hình thành từ sự hợp lưu giữa tĩnh mạch thái dương nông và tĩnh mạch thái dương giữa tại gốc của mỏm gò má. Tĩnh mạch đi xuống, qua phía sau ngành xương hàm dưới vào tuyến mang tai, tại đây, tĩnh mạch nằm ngoài động mạch thái dương nông và động mạch cảnh ngoài. Đến gần góc hàm, tĩnh mạch chia thành hai nhánh: nhánh trước nối với tĩnh mạch mặt thành tĩnh mạch mặt chung; nhánh sau nối với tĩnh mạch tai sau thành tĩnh mạch cảnh ngoài.
 
-## 1.6. Tĩnh mạch má, tĩnh mạch cằm, tĩnh mạch dưới ổ mắt: nhận máu từ vùng má, cằm và đổ về đám rối tĩnh mạch chân bướm.
+## Tĩnh mạch má, tĩnh mạch cằm, tĩnh mạch dưới ổ mắt: nhận máu từ vùng má, cằm và đổ về đám rối tĩnh mạch chân bướm.
 
-## 1.7. Tĩnh mạch tai sau và tĩnh mạch chẩm
+## Tĩnh mạch tai sau và tĩnh mạch chẩm
 
 Tĩnh mạch tai sau hình thành từ mạng tĩnh mạch vùng đỉnh - chẩm, đi xuống phía sau tai, nối với nhánh sau của tĩnh mạch sau hàm để hình thành tĩnh mạch cảnh ngoài. Tĩnh mạch sau tai nhận máu từ tĩnh mạch trâm chũm, da đầu vùng sau tai, mặt sọ loa tai.
 
 Tĩnh mạch chẩm hình thành từ mạng tĩnh mạch da đầu vùng chẩm, đi xuyên qua chỗ bám của cơ thang vào tam giác chẩm và nối với tĩnh mạch cổ sâu, tĩnh mạch đốt sống.
 
-## 1.8. Tĩnh mạch mặt chung
+## Tĩnh mạch mặt chung
 
 Tĩnh mạch mặt chung ngắn, hình thành ngay dưới góc hàm, do sự nối giữa nhánh trước tĩnh mạch sau hàm và tĩnh mạch mặt. Tĩnh mạch mặt chung bắt chéo phía ngoài động mạch cảnh ngoài, nhận các nhánh tĩnh mạch giáp trên, tĩnh mạch hầu, tĩnh mạch lưỡi, tĩnh mạch dưới lưỡi và đổ vào tĩnh mạch cảnh ngoài. Tĩnh mạch mặt chung còn cho các nhánh nối với tĩnh mạch cảnh trong.
 
@@ -1520,25 +1520,25 @@ Xoang tĩnh mạch đá dưới, tĩnh mạch mặt, tĩnh mạch lưỡi, tĩnh
 - Tỉnh mạch mặt chung
 - Tỉnh mạch tay đầu
 
-**Hình 3.5. Tĩnh mạch vùng đầu mặt cổ [6]**
+**Hình 3.5. Tĩnh mạch vùng đầu mặt cổ**
 
-## 2.2. Các tĩnh mạch của lưỡi
+## Các tĩnh mạch của lưỡi
 
 Các tĩnh mạch vùng lưng lưỡi và hai bên lưỡi nối với các tĩnh mạch đi cùng động mạch lưỡi, giữa cơ móng lưỡi và cơ cằm lưỡi rồi đổ vào tĩnh mạch cảnh trong gần sừng lớn xương móng.
 
 Tĩnh mạch lưỡi sâu bắt đầu từ đỉnh lưỡi, chạy ra sau, sát lớp niêm mạc mặt dưới lưỡi. Khi đến bờ trước cơ móng lưỡi, tĩnh mạch lưỡi sâu nối với một tĩnh mạch dưới lưỡi tạo thành một tĩnh mạch đi cùng với thần kinh hạ thiệt, ra sau và nối với tĩnh mạch mặt hoặc tĩnh mạch cảnh trong.
 
-## 2.3. Các tĩnh mạch hầu
+## Các tĩnh mạch hầu
 
 Các tĩnh mạch hầu hình thành từ đám rối tĩnh mạch bên ngoài hầu, nhận các nhánh tĩnh mạch màng não và một nhánh tĩnh mạch từ ống chân bướm. Tĩnh mạch hầu thường đổ về tĩnh mạch cảnh trong, đôi khi nối với tĩnh mạch mặt, tĩnh mạch lưỡi hoặc tĩnh mạch giáp trên.
 
-## 2.4. Tĩnh mạch giáp trên và tĩnh mạch giáp giữa
+## Tĩnh mạch giáp trên và tĩnh mạch giáp giữa
 
 Tĩnh mạch giáp trên đi cùng động mạch tương ứng, nhận thêm nhánh tĩnh mạch thanh quản trên, tĩnh mạch mảng giáp móng rồi đổ vào tĩnh mạch cảnh trong hoặc tĩnh mạch mặt.
 
 Tĩnh mạch giáp giữa dẫn lưu máu phần dưới tuyến giáp và cũng nhận máu tĩnh mạch từ thanh quản, khí quản. Tĩnh mạch giáp giữa bắt chéo phía trước động mạch cảnh trong và đổ vào tĩnh mạch cảnh trong tại vị trí phía sau bụng trên cơ vai móng.
 
-[Hình: Tỉnh mạch vùng cổ [3] (P: phải; T: trái)
+[Hình: Tỉnh mạch vùng cổ (P: phải; T: trái)
 - Thần kinh hạ thiệt
 - Tỉnh mạch mặt
 - Tỉnh mạch chẩm
@@ -1576,9 +1576,9 @@ Bạch huyết vùng đầu cổ phân bố thành các nhóm như sau:
 
 Tất cả bạch huyết vùng đầu cổ sẽ đổ về các hạch cổ sâu rồi đổi về tuần hoàn hệ thống qua ống bạch huyết bên phải hoặc ống ngực ở bên trái.
 
-## 1. DẪN LƯU BẠCH HUYẾT VÙNG MẶT VÀ DA ĐẦU
+## DẪN LƯU BẠCH HUYẾT VÙNG MẶT VÀ DA ĐẦU
 
-### 1.1. Bạch huyết vùng đầu mặt
+### Bạch huyết vùng đầu mặt
 
 Mạch bạch huyết vùng trán ngay phía trên phần trên gốc mũi sẽ đổ về các hạch bạch huyết dưới hàm.
 
@@ -1594,35 +1594,35 @@ Các hạch dưới hàm dẫn lưu bạch huyết vùng dưới cằm, miệng,
 
 Bạch huyết niêm mạc sàn miệng, phần giữa môi dưới, đỉnh lưỡi dẫn lưu vào hạch dưới cằm ở trên cơ hàm móng, giữa hai bụng trước của cơ hai thân phải và trái.
 
-### 1.2. Các hạch bạch huyết vùng cổ
+### Các hạch bạch huyết vùng cổ
 
 Bạch huyết vùng đầu và cổ đổ vào các hạch cổ sâu nằm dọc theo bao cảnh. Các hạch cổ sâu sau đó hình thành nên thân bạch huyết cổ phải và trái. Thân bạch huyết bên phải còn dẫn lưu bạch huyết vùng cánh tay phải, nửa ngực, đầu, mặt bên phải rồi đổ về hội lưu giữa tĩnh mạch cảnh trong phải và tĩnh mạch dưới đòn phải hoặc về ống bạch huyết phải. Thân bạch huyết bên trái nối với ống ngực, có khi nối với tĩnh mạch cảnh trong trái hoặc tĩnh mạch dưới đòn trái.
 
-### 1.2.1. Các hạch cổ sâu trên
+### Các hạch cổ sâu trên
 
 Các hạch cổ sâu trên nằm tiếp giáp với phần trên tĩnh mạch cảnh trong. Hầu hết các hạch này nằm sâu dưới cơ ức đòn chũm, chỉ có vài hạch nằm xa cơ này. Có một nhóm hạch được giới hạn bởi bụng sau cơ hai thân, tĩnh mạch mặt và tĩnh mạch cảnh trong được gọi là nhóm hạch cảnh – hai thân.
 
-### 1.2.2. Các hạch cổ sâu dưới
+### Các hạch cổ sâu dưới
 
 Các hạch cổ sâu dưới nằm tiếp giáp với phần dưới tĩnh mạch cảnh trong, sâu dưới cơ ức đòn chũm. Có một vài hạch liên quan mật thiết với đám rối thần kinh cánh tay và tĩnh mạch dưới đòn. Có một hạch nằm ngay trên gân trung gian cơ vai móng được gọi là hạch cảnh – vai móng. Các hạch cổ sâu dưới cuối cùng đổ vào thân bạch huyết cổ.
 
-### 1.2.3. Các hạch sau hầu
+### Các hạch sau hầu
 
 Các hạch sau hầu nằm giữa hầu và lá trước cột sống mạc cổ, tập trung thành một nhóm hạch giữa và hai nhóm bên. Hạch sau hầu nhận bạch huyết vùng mũi hầu, vòi tai, khớp giữa xương chẩm – đốt đội, khớp giữa đốt đội – đốt sống trục (đốt sống cổ 2) và đổ về nhóm hạch cổ sâu trên.
 
-### 1.2.4. Các hạch cạnh khí quản
+### Các hạch cạnh khí quản
 
 Các hạch cạnh khí quản nằm hai bên khí quản và thực quản, dọc theo dây thần kinh quặt ngược thanh quản và đổ về các hạch cổ sâu trên và dưới.
 
-### 1.2.5. Các hạch dưới móng, hạch trước thanh quản và hạch trước khí quản
+### Các hạch dưới móng, hạch trước thanh quản và hạch trước khí quản
 
 Các hạch này nằm dưới mạc cổ sâu, nhận bạch huyết từ các hạch trước cột sống và đổ về hạch cổ sâu. Các hạch dưới móng thì nằm dưới màng giáp móng. Các hạch trước thanh quản nằm trên màng nhẫn – thanh âm. Cách hạch trước khí quản nằm ở trước khí quản, gần tĩnh mạch giáp dưới.
 
-### 1.2.6. Các hạch lưỡi
+### Các hạch lưỡi
 
 Các hạch lưỡi thường nhỏ và không hằng định, nằm ở mặt ngoài cơ móng lưỡi và đổ về hạch cổ sâu trên.
 
-## 1.3. Dẫn lưu bạch huyết vùng cổ
+## Dẫn lưu bạch huyết vùng cổ
 
 Bạch huyết mô dưới da vùng cổ, quanh cơ ức đòn chũm dẫn lưu vào nhóm hạch cổ sâu (trên và dưới), các hạch cổ nông, các hạch chẩm. Bạch huyết vùng trên của tam giác cổ trước dẫn lưu vào các hạch dưới hàm và hạch dưới cằm. Bạch huyết da phía dưới tam giác cổ trước, phía dưới xương móng dẫn lưu vào các hạch cổ trước, gần tĩnh mạch cảnh trước rồi đổ vào các hạch cổ sâu.
 
@@ -1702,54 +1702,54 @@ Cơ ngực bé bắt chéo phía trước động mạch nách và chia động 
 
 **1.2. Nhánh bên:** động mạch nách cho sáu nhánh bên, theo thứ tự từ trên xuống là:
 
-### 1.2.1. Động mạch ngực trên
+### Động mạch ngực trên
 
 Động mạch ngực trên thường là một nhánh nhỏ, xuất phát ở đoạn thứ nhất, ngay phía dưới xương đòn. Động mạch ngực trên cấp máu cho cơ dưới đòn, các cơ trong khoảng gian sườn 1 và khoảng gian sườn 2, phần trên cơ răng trước.
 
-### 1.2.2. Động mạch cùng vai ngực
+### Động mạch cùng vai ngực
 
 Động mạch cùng vai ngực xuất phát từ đoạn thứ hai, chui qua mạc đòn ngực và cho 4 nhánh cùng là nhánh cùng vai, nhánh đòn, nhánh delta, nhánh ngực.
 
-### 1.2.3. Động mạch ngực ngoài
+### Động mạch ngực ngoài
 
 Động mạch ngực ngoài xuất phát từ đoạn thứ hai, chạy vào thành bên ngục, cho các nhánh đến cơ ngực lớn, cơ răng trước, các cơ gian sườn trong và cho nhánh vú ngoài.
 
-### 1.2.4. Động mạch dưới vai
+### Động mạch dưới vai
 
 Động mạch dưới vai xuất phát từ đoạn thứ ba, chui qua lỗ tam giác vai tam đầu ra phía sau, đi dọc theo bờ ngoài cơ dưới vai rồi tách ra hai nhánh:
 
 - Động mạch mũ vai đi dọc theo bờ ngoài xương vai, cấp máu cho các cơ mặt sau xương vai và nối với động mạch vai trên của động mạch dưới đòn.
 - Động mạch ngực lưng: đi xuống góc dưới xương vai, cấp máu cho các cơ lân cận, đặc biệt là cơ lưng rộng.
 
-### 1.2.5. Động mạch mũ cánh tay trước
+### Động mạch mũ cánh tay trước
 
 Động mạch mũ cánh tay trước vòng quanh phía trước cổ phẫu thuật xương cánh tay.
 
-### 1.2.6. Động mạch mũ cánh tay sau
+### Động mạch mũ cánh tay sau
 
 Động mạch mũ cánh tay sau lớn hơn động mạch mũ cánh tay trước, đi cùng dây thần kinh nách chui qua lỗ tứ giác để vào thành sau của nách, cấp máu cho khớp ổ chảo – cánh tay và các cơ xung quanh rồi vòng quanh phía sau cổ phẫu thuật xương cánh tay, cho nhánh nối với động mạch mũ cánh tay trước.
 
-## 1.3. Vòng nối
+## Vòng nối
 
 Động mạch nách nối với động mạch dưới đòn và động mạch cánh tay tạo nên ba vòng nối.
 
-### 1.3.1. Vòng nối quanh vai
+### Vòng nối quanh vai
 
 Vòng nối quanh vai do động mạch dưới vai của động mạch nách nối với động mạch vai trên và vai sau của động mạch dưới đòn.
 
-### 1.3.2. Vòng nối quanh ngực
+### Vòng nối quanh ngực
 
 Vòng nối quanh ngực do động mạch ngực ngoài và nhánh ngực của động mạch cùng vai ngực (của động mạch nách) nối với các nhánh gian sườn trước của động mạch ngực trong (của động mạch dưới đòn).
 
-### 1.3.3. Vòng nối quanh xương cánh tay
+### Vòng nối quanh xương cánh tay
 
 Vòng nối quanh xương cánh tay tạo nên do động mạch mũ cánh tay trước và động mạch mũ cánh tay sau nối với động mạch cánh tay sâu của động mạch cánh tay.
 
 Vòng nối quanh xương cánh tay không tiếp nối với vòng nối quanh ngực và vòng nối quanh vai. Vì vậy, không nên thắt động mạch nách ở khoảng giữa các động mạch mũ cánh tay và động mạch dưới vai vì sẽ gây thiếu máu cho vùng cánh tay.
 
-## 2. ĐỘNG MẠCH CÁNH TAY
+## ĐỘNG MẠCH CÁNH TAY
 
-### 2.1. Nguyên ủy, đường đi
+### Nguyên ủy, đường đi
 
 Động mạch cánh tay tiếp theo động mạch nách bắt đầu từ bờ dưới cơ ngực lớn đến dưới nếp gấp khuỷu khoảng 3 cm thì chia thành hai ngành cùng là động mạch quay và động mạch trụ.
 
@@ -1771,83 +1771,83 @@ Thần kinh giữa đi cùng động mạch cánh tay. Lúc đầu, thần kinh 
 
 Trên đường đi, ngoài các nhánh cơ, động mạch cánh tay cho các nhánh bên là động mạch cánh tay sâu, động mạch nuôi xương cánh tay, động mạch bên trụ trên, động mạch bên trụ dưới.
 
-### 2.2.1. Động mạch cánh tay sâu
+### Động mạch cánh tay sâu
 
 Động mạch cánh tay sâu là nhánh bên đầu tiên và lớn nhất của động mạch cánh tay, tách ra ngay dưới các động mạch mũ cánh tay. Động mạch cánh tay sâu cùng với thần kinh quay chui qua lỗ tam giác cánh tay tam đầu ra vùng cánh tay sau rồi đi trong rãnh thần kinh quay của xương cánh tay.
 
 Động mạch cánh tay sâu tận hết bằng cách chia hai nhánh cùng là động mạch bên giữa và động mạch bên quay, góp phần tạo nên vòng nối động mạch quanh khuỷu.
 
-### 2.2.2. Động mạch nuôi xương cánh tay
+### Động mạch nuôi xương cánh tay
 
 Động mạch nuôi xương cánh tay xuất phát từ động mạch cánh tay ở khoảng 1/3 giữa cánh tay và đi vào lỗ nuôi xương của xương cánh tay.
 
-### 2.2.3. Động mạch bên trụ trên
+### Động mạch bên trụ trên
 
 Động mạch bên trụ trên xuất phát từ mặt trong động mạch cánh tay, đi cùng thần kinh trụ chọc qua vách gian cơ trong ra vùng cánh tay sau rồi chạy xuống dưới đến mỏm trên lồi cầu trong xương cánh tay. Động mạch cho nhánh nối với động mạch quặt ngược trụ sau, động mạch bên trụ dưới, góp phần tạo nên vòng nối động mạch quanh khuỷu.
 
-### 2.2.4. Động mạch bên trụ dưới
+### Động mạch bên trụ dưới
 
 Động mạch bên trụ dưới xuất phát từ động mạch trụ ở khoảng 5 cm trên nếp khuỷu. Động mạch đi xuống dưới vào trong và ra trước, đến mỏm trên lồi cầu trong xương cánh tay. Động mạch chia làm hai nhánh: nhánh trước nối với động mạch quặt ngược trụ trước ở trong rãnh nhị đầu trong và nhánh sau nối với động mạch bên trụ trên và động mạch quặt ngược trụ sau ở phía sau mỏm trên lồi cầu trong, góp phần hình thành mạng mạch quanh khuỷu.
 
-## 2.3. Vòng nối
+## Vòng nối
 
 Động mạch cánh tay thông nối với các động mạch khác qua hai vòng nối.
 
-### 2.3.1. Vòng nối với động mạch nách
+### Vòng nối với động mạch nách
 
 Động mạch cánh tay sâu cho nhánh nối với động mạch mũ cánh tay sau của động mạch nách.
 
-### 2.3.2. Vòng nối quanh khuỷu (mạng mạch quanh khuỷu)
+### Vòng nối quanh khuỷu (mạng mạch quanh khuỷu)
 
 Các nhánh động mạch bên giữa và động mạch bên quay (của động mạch cánh tay sâu) và các động mạch bên trụ trên và bên trụ dưới cho nhánh nối với các nhánh quặt ngược của động mạch quay và động mạch trụ tạo thành mạng mạch quanh khớp khuỷu.
 
-## 3. ĐỘNG MẠCH QUAY
+## ĐỘNG MẠCH QUAY
 
-### 3.1. Nguyên ủy, đường đi
+### Nguyên ủy, đường đi
 
 Động mạch quay là một trong hai ngành cùng của động mạch cánh tay, bắt đầu từ dưới nếp gấp khuỷu 3 cm, chạy chếch ra phía ngoài rồi chạy thẳng xuống dọc theo bờ ngoài vùng cẳng tay trước. Khi tới cổ tay, động mạch quay chạy rất nông, ngay mặt trước đầu dưới xương quay (có thể bắt được mạch quay ở đây), sau đó động mạch đi ra sau vào hõm lào rồi chọc qua khoảng gian cốt bàn tay 1 để vào bàn tay nối với nhánh gan tay sâu của động mạch trụ tạo nên cung gan tay sâu.
 
 Ở cẳng tay, đường đi của động mạch quay là đường nối từ giữa nếp khuỷu đến vị trí ngay phía trong mỏm trâm quay.
 
-### 3.2. Nhánh bên
+### Nhánh bên
 
-#### 3.2.1. Động mạch quặt ngược quay
+#### Động mạch quặt ngược quay
 
 Động mạch quặt ngược quay thường tách ngay dưới khuỷu, chạy ngược lên tới rãnh nhị đầu ngoài và nối với động mạch bên quay của động mạch cánh tay sâu.
 
-#### 3.2.2. Nhánh gan cổ tay
+#### Nhánh gan cổ tay
 
 Nhánh gan cổ tay là một nhánh nhỏ, tách ra ngang mức đầu dưới xương quay và nối với nhánh gan cổ tay của động mạch trụ tạo nên cung gan cổ tay.
 
-#### 3.2.3. Nhánh gan tay nông
+#### Nhánh gan tay nông
 
 Nhánh gan tay nông nối với phần tận cùng của động mạch trụ tạo thành cung gan tay nông.
 
-#### 3.2.4. Nhánh mu cổ tay
+#### Nhánh mu cổ tay
 
 Nhánh mu cổ tay nối với nhánh mu cổ tay của động mạch trụ tạo nên cung mu cổ tay (còn gọi là mạng mu cổ tay). Từ cung này tách ra ba động mạch mu đốt bàn tay chạy xuống dưới ở trong khoảng gian cốt 2, 3 và 4. Các động mạch này lại tách đôi tạo thành các động mạch mu đốt ngón tay cấp máu cho 4 ngón tay, trừ ngón cái. Ba động mạch mu đốt ngón tay nối với cung gan tay sâu ở gần chỗ vừa tách ra khỏi cung mu cổ tay bởi ba động mạch xuyên gần và nối với các nhánh gan ngón tay của cung gan tay nông ở gần chỗ tách đôi bởi ba động mạch xuyên xa.
 
-#### 3.2.5. Động mạch ngón cái chính cấp máu cho ngón cái
+#### Động mạch ngón cái chính cấp máu cho ngón cái
 
-#### 3.2.6. Động mạch quay ngón trỏ cấp máu cho nửa ngoài ngón trỏ
+#### Động mạch quay ngón trỏ cấp máu cho nửa ngoài ngón trỏ
 
-## 4. ĐỘNG MẠCH TRỤ
+## ĐỘNG MẠCH TRỤ
 
-### 4.1. Nguyên ủy, đường đi
+### Nguyên ủy, đường đi
 
 Động mạch trụ lớn hơn động mạch quay. Động mạch trụ bắt đầu từ dưới nếp gấp khuỷu 3 cm, chạy chếch xuống dưới và vào trong, tới chỗ nối giữa 1/3 trên và 1/3 giữa cẳng tay thì chạy thẳng xuống dưới dọc theo bờ trong vùng cẳng tay trước. Động mạch trụ đi qua cổ tay vào bàn tay, nối với nhánh gan tay nông của động mạch quay tạo thành cung gan tay nông ở bàn tay.
 
 Ở cẳng tay, đường đi của động mạch trụ được xác định là đường nối từ mỏm trên lồi cầu trong đến bờ ngoài xương đậu.
 
-## 4.2. Phân nhánh
+## Phân nhánh
 
-### 4.2.1. Động mạch quặt ngược trụ
+### Động mạch quặt ngược trụ
 
 Động mạch quặt ngược trụ chia thành hai nhánh trước và sau. Nhánh trước đi ngược lên rãnh nhị đầu trong để nối với nhánh bên trụ dưới của động mạch cánh tay. Nhánh sau đi phía sau mỏm trên lồi cầu trong để nối với động mạch bên trụ trên.
 
 Các nhánh nối này góp phần hình thành mạng mạch quanh khớp khuỷu.
 
-### 4.2.2. Động mạch gian cốt chung
+### Động mạch gian cốt chung
 
 Động mạch gian cốt chung thường ngắn. Ngay sau khi xuất phát, động mạch gian cốt chung chia hai nhánh là động mạch gian cốt trước và động mạch gian cốt sau.
 
@@ -1857,19 +1857,19 @@ Các nhánh nối này góp phần hình thành mạng mạch quanh khớp khu�
 
 Động mạch gian cốt sau tương đối nhỏ, cấp máu cho các cơ vùng cẳng tay sau ở khoảng 1/3 giữa. Ở phần xa cẳng tay, các cơ vùng cẳng tay sau thường được cấp máu bởi các nhánh xuyên của động mạch gian cốt trước xuyên ra sau ở bờ trên cơ sấp vuông.
 
-### 4.2.3. Nhánh mu cổ tay: nối với nhánh mu cổ tay của động mạch quay.
+### Nhánh mu cổ tay: nối với nhánh mu cổ tay của động mạch quay.
 
-### 4.2.4. Nhánh gan cổ tay: nối với nhánh gan cổ tay của động mạch quay.
+### Nhánh gan cổ tay: nối với nhánh gan cổ tay của động mạch quay.
 
-### 4.2.5. Nhánh gan tay sâu: cùng động mạch quay tạo nên cung gan tay sâu.
+### Nhánh gan tay sâu: cùng động mạch quay tạo nên cung gan tay sâu.
 
-### 4.2.6. Nhánh mu cổ tay: nối với nhánh mu cổ tay của động mạch quay.
+### Nhánh mu cổ tay: nối với nhánh mu cổ tay của động mạch quay.
 
-### 4.2.7. Nhánh gan cổ tay: nối với nhánh gan cổ tay của động mạch quay.
+### Nhánh gan cổ tay: nối với nhánh gan cổ tay của động mạch quay.
 
-### 4.2.8. Nhánh gan tay sâu: cùng động mạch quay tạo nên cung gan tay sâu.
+### Nhánh gan tay sâu: cùng động mạch quay tạo nên cung gan tay sâu.
 
-## 5. CUNG GAN TAY NÔNG
+## CUNG GAN TAY NÔNG
 
 Cung gan tay nông được tạo nên do động mạch trụ nối với nhánh gan tay nông của động mạch quay.
 
@@ -1881,7 +1881,7 @@ Cung gan tay nông tách ra bốn động mạch gan ngón tay: nhánh thứ nh�
 
 Tóm lại, cung gan tay nông cấp máu cho ba ngón rưỡi trong.
 
-## 6. CUNG GAN TAY SÂU
+## CUNG GAN TAY SÂU
 
 Cung gan tay sâu được hình thành do động mạch quay nối với nhánh gan tay sâu của động mạch trụ.
 
@@ -1929,13 +1929,13 @@ Tĩnh mạch đầu liên tục mạng tĩnh mạch mu tay ở phía ngoài, nh�
 
 Ở cẳng tay, tĩnh mạch đầu chạy song song với bờ trước cơ cánh tay quay, nhận các nhánh bên từ phía sau cẳng tay. Khi lên tới trước khuỷu thì tĩnh mạch đầu thường tách ra một nhánh nối chạy chếch lên nối tiếp với tĩnh mạch nền gọi là tĩnh mạch giữa khuỷu. Qua khỏi nếp khuỷu, tĩnh mạch đầu đi lên trong rãnh nhị đầu ngoài, rồi chạy dọc bờ ngoài cơ nhị đầu cánh tay. Khi đến vùng vai, tĩnh mạch đi trong rãnh delta – ngực, sau đó chọc qua mạc đòn ngực đổ vào tĩnh mạch nách ngay dưới xương đòn.
 
-## 2.5. Tĩnh mạch nền
+## Tĩnh mạch nền
 
 Tĩnh mạch nền liên tục với mạng tĩnh mạch mu tay ở phía trong, đi lên dọc theo bờ trụ của cẳng tay, nhận các tĩnh mạch từ cả hai mặt trước và sau, đi lên tới hố khuỷu, ở trước mỏm trên lồi cầu trong.
 
 Sau khi nhận tĩnh mạch giữa khuỷu, tĩnh mạch nền tiếp tục đi lên ở trong rãnh nhị đầu trong, rồi chọc qua mạc cánh tay ở khoảng giữa cánh tay, đi phía trong động mạch cánh tay, tới bờ dưới cơ tròn lớn thì đổ vào tĩnh mạch nách.
 
-## 2.6. Tĩnh mạch giữa cẳng tay
+## Tĩnh mạch giữa cẳng tay
 
 Tĩnh mạch giữa bắt nguồn từ đám rối tĩnh mạch gan tay nông, đi lên ở giữa mặt trước cẳng tay và tận hết ở hố khuỷu trước bằng cách đổ vào tĩnh mạch giữa khuỷu hoặc tĩnh mạch nền. Đôi khi tĩnh mạch này chia đôi thành thành tĩnh mạch giữa nền và tĩnh mạch giữa đầu, tạo thành “M tĩnh mạch” ở trước hố khuỷu.
 
@@ -1951,7 +1951,7 @@ Tĩnh mạch giữa bắt nguồn từ đám rối tĩnh mạch gan tay nông, �
 
 Các mạch bạch huyết của chi trên dẫn bạch huyết tới các hạch ở nách. Thường có các mạch bạch huyết nông đi kèm các tĩnh mạch nông và các mạch bạch huyết sâu chạy dọc theo các bó mạch thần kinh sâu.
 
-## 1. CÁC MẠCH BẠCH HUYẾT NÔNG
+## CÁC MẠCH BẠCH HUYẾT NÔNG
 
 Các mạch bạch huyết nông bắt đầu từ các đám rối bạch huyết trong da ở ngón tay, gan tay và mu bàn tay, đi theo các tĩnh mạch nông như tĩnh mạch đầu, tĩnh mạch nền.
 
@@ -1959,33 +1959,33 @@ Phần lớn mạch bạch huyết theo tĩnh mạch đầu, lên vùng cánh ta
 
 Một số ít mạch đi theo tĩnh mạch nền đổ vào các hạch bạch huyết khuỷu tay ở gần mỏm trên lồi cầu trong, phía trong tĩnh mạch nền. Từ các hạch này, các mạch đi sẽ lên vùng cánh tay và đến các hạch nhóm ngoài của nách.
 
-## 2. CÁC MẠCH BẠCH HUYẾT SÂU
+## CÁC MẠCH BẠCH HUYẾT SÂU
 
 Các mạch bạch huyết sâu của chi trên chủ yếu chạy theo các tĩnh mạch sâu của chi trên và tận hết ở các hạch thuộc nhóm ngoài của nách.
 
 Các mạch bạch huyết từ các cơ thuộc vùng vai chạy vào nách tận hết ở các hạch nhóm dưới vai. Bạch huyết từ cơ vùng ngực đổ vào các nhóm ngực, nhóm trung tâm và nhóm đỉnh của nách.
 
-## 3. HẠCH BẠCH HUYẾT Ở NÁCH
+## HẠCH BẠCH HUYẾT Ở NÁCH
 
 Hạch bạch huyết vùng nách có từ 20 đến 30 hạch nằm trong lớp mỡ dưới da, sắp xếp thành năm nhóm.
 
-### 3.1. Nhóm ngoài
+### Nhóm ngoài
 
 Nhóm hạch bạch huyết ngoài, còn gọi là nhóm cánh tay, gồm 4 – 6 hạch nằm ở trong và sau tĩnh mạch nách, nhận các mạch tới dẫn bạch huyết của gần toàn bộ chi trên, trừ phần được dẫn lưu bởi các mạch đi kèm tĩnh mạch đầu. Các mạch đi dẫn bạch huyết tới các nhóm trung tâm và nhóm đỉnh của nách, một phần tới các hạch cổ sâu dưới.
 
-### 3.2. Nhóm trước
+### Nhóm trước
 
 Nhóm hạch bạch huyết trước, còn gọi là nhóm ngực, gồm 4 – 5 hạch nằm dọc theo bờ dưới cơ ngực bé, liên quan với bó mạch ngực ngoài. Các hạch này nhận các mạch tới dẫn lưu bạch huyết của thành trước bên thân mình từ trên rốn. Các mạch đi chạy đến các hạch trung tâm và hạch đỉnh của nách.
 
-### 3.3. Nhóm sau
+### Nhóm sau
 
 Nhóm hạch bạch huyết sau, còn gọi là nhóm dưới vai, gồm 6 – 7 hạch dọc theo bờ dưới thành sau của nách, liên quan với bó mạch dưới vai. Các hạch này nhận bạch huyết của da và các cơ ở phần sau cổ và phần lưng của thân mình. Các mạch đi dẫn bạch huyết tới nhóm đỉnh và nhóm trung tâm của nách.
 
-### 3.4. Nhóm trung tâm
+### Nhóm trung tâm
 
 Nhóm hạch trung tâm gồm 3 – 4 hạch nằm ở trong lớp mỡ ở nền nách, nhận bạch huyết của ba nhóm trên, sau đó bạch huyết theo các mạch đi chạy tới các hạch ở nhóm đỉnh.
 
-### 3.5. Nhóm đỉnh
+### Nhóm đỉnh
 
 Nhóm hạch đỉnh gồm $6-12$ hạch nằm ở đỉnh nách, dọc theo bờ trong tĩnh mạch nách. Nhóm hạch này nhận bạch huyết từ các nhóm trên và các hạch theo tĩnh mạch đầu, các mạch từ phần ngoại vi của tuyến vú.
 
@@ -2102,13 +2102,13 @@ Khoảng giữa dây chằng bẹn và bờ trước xương chậu được chi
 
 Động mạch đùi đi trong ngăn mạch máu. Ở đây động mạch nằm ngoài nhất, rồi đến tĩnh mạch đùi và trong cùng là các hạch bạch huyết bẹn sâu.
 
-## 4.2.2. Đoạn trong tam giác đùi
+## Đoạn trong tam giác đùi
 
 Tam giác đùi được giới hạn phía trên bởi dây chằng bẹn, gọi là đáy, phía ngoài là bờ trong cơ may, phía trong là bờ trong cơ khép dài. Sàn tam giác đùi là cơ thắt lưng chậu và cơ lược. Nơi cơ may bắt chéo cơ khép dài gọi là đỉnh tam giác đùi.
 
 Trong tam giác đùi, từ ngoài vào trong là thần kinh đùi, động mạch đùi, tĩnh mạch đùi. Ở đây, ta có thể bắt mạch động mạch đùi vì động mạch đi rất nông, ngay dưới mạc đùi.
 
-## 4.2.3. Đoạn trong ống cơ khép
+## Đoạn trong ống cơ khép
 
 Ống cơ khép bắt đầu từ đỉnh tam giác đùi đến vòng gân cơ khép. Ống cơ khép được giới hạn bởi cơ may ở phía trước trong, cơ rộng trong ở phía trước ngoài, cơ khép dài và cơ khép ngắn ở mặt sau.
 
@@ -2116,25 +2116,25 @@ Trong tam giác đùi, từ ngoài vào trong là thần kinh đùi, động m�
 
 Động mạch đùi từ phía ngoài bắt chéo phía trước tĩnh mạch đùi rồi đi vào phía trong tĩnh mạch. Thần kinh hiển lúc đầu chạy phía ngoài động mạch, sau đó chạy vào trong động mạch để rồi cuối cùng chọc ra nông ở 1/3 dưới ống cơ khép.
 
-## 4.3. Phân nhánh
+## Phân nhánh
 
-## 4.3.1. Động mạch thượng vị nông
+## Động mạch thượng vị nông
 
 Động mạch thượng vị nông xuất phát từ mặt trước động mạch đùi ở dưới dây chằng bẹn khoảng 1 cm. Động mạch đi xuyên qua mạc sàng để ra nông, đi trước dây chằng bẹn và hướng về phía rốn. Động mạch cấp máu cho hạch bạch huyết bẹn nông, da và mô dưới da; nối với động mạch thượng vị dưới (nhánh của động mạch chậu ngoài) và động mạch thượng vị nông bên đối diện.
 
-## 4.3.2. Động mạch mũ chậu nông
+## Động mạch mũ chậu nông
 
 Động mạch mũ chậu nông thường xuất phát ngang mức với động mạch thượng vị nông, đi về phía gai chậu trước trên. Nó cung cấp máu cho các hạch bạch huyết bẹn nông, da và mô dưới da; nối với động mạch mũ chậu sâu (nhánh của động mạch chậu ngoài).
 
-## 4.3.3. Động mạch thẹn ngoài nông
+## Động mạch thẹn ngoài nông
 
 Động mạch thẹn ngoài nông xuất phát từ mặt trong động mạch đùi, đi ra nông, hướng vào trong, thường đi sâu hơn tĩnh mạch hiển lớn. Động mạch cho các nhánh cấp máu cho da vùng bụng dưới, dương vật, bìu hoặc môi lớn.
 
-### 4.3.4. Động mạch thẹn ngoài sâu
+### Động mạch thẹn ngoài sâu
 
 Động mạch thẹn ngoài sâu đi vào trong, bắt chéo cơ lược, cho các nhánh cấp máu cho da vùng đáy chậu, bìu hoặc môi lớn.
 
-### 4.3.5. Động mạch đùi sâu
+### Động mạch đùi sâu
 
 Động mạch đùi sâu là nhánh lớn nhất của động mạch đùi, cấp máu cho hầu hết cơ vùng đùi. Nó xuất phát ở mặt ngoài hoặc mặt sau động mạch đùi, trong tam giác đùi, dưới dây chằng bẹn khoảng $4\text{ cm}$, đến bờ trên cơ khép dài, rồi chạy sau cơ này, trước cơ khép ngắn và cơ khép lớn.
 
@@ -2150,21 +2150,21 @@ Nhánh xuống đi xuống trước cơ rộng ngoài, nối với động mạc
 
 Các động mạch xuyên thường có ba nhánh hoặc bốn nhánh. Các động mạch xuyên này chọc qua cơ khép lớn ở gần nơi cơ này bám vào đường ráp để ra sau cấp máu cho vùng đùi sau. Mỗi nhánh xuyên lại tách thành hai nhánh lên và xuống nối với nhau. Nhánh lên của động mạch xuyên thứ nhất nối với động mạch mông dưới, động mạch mũ đùi ngoài và động mạch mũ đùi trong. Nhánh xuyên thứ tư còn nối với các nhánh của động mạch khoeo.
 
-### 4.3.6. Động mạch gối xuống
+### Động mạch gối xuống
 
 Động mạch gối xuống là nhánh bên cuối cùng của động mạch đùi, xuất phát ở gần vòng gân cơ khép. Động mạch này tách ra nhánh khớp tham gia tạo nên vòng nối quanh khớp gối.
 
-## 5. ĐỘNG MẠCH BỊT
+## ĐỘNG MẠCH BỊT
 
 Động mạch bịt xuất phát từ thân trước của động mạch chậu trong, cùng với động mạch đùi cấp máu cho các cơ khép đùi.
 
-## 6. ĐỘNG MẠCH KHOEO
+## ĐỘNG MẠCH KHOEO
 
-### 6.1. Nguyên ủy
+### Nguyên ủy
 
 Động mạch khoeo chính là **động mạch đùi** đổi tên khi chui qua vòng gân cơ khép. Động mạch khoeo đi trong hố khoeo, khi đến bờ dưới cơ khoeo thì chia thành hai nhánh là động mạch chày trước và động mạch chày sau.
 
-### 6.2. Đường đi
+### Đường đi
 
 Động mạch khoeo đi xuống dưới và hơi ra ngoài, khi đến hố gian lồi cầu xương đùi thì động mạch đi sát bao khớp gối. Trong hố khoeo, động mạch khoeo đi cùng tĩnh mạch khoeo và dây thần kinh chày. Ba thành phần này sắp xếp thành ba lớp theo bậc thang, gọi là bậc thang Hiersfield. Thứ tự từ sau ra trước, từ ngoài vào trong là thần kinh chày, tĩnh mạch khoeo, động mạch khoeo. Nói cách khác, động mạch khoeo nằm sâu nhất, thần kinh chày nông nhất, tĩnh mạch khoeo nằm giữa hai thành phần này.
 
@@ -2173,9 +2173,9 @@ Các động mạch xuyên thường có ba nhánh hoặc bốn nhánh. Các đ�
 - Động mạch khoeo
 - Thần kinh chày
 
-**Hình 5.2. Động mạch khoeo trong hố khoeo [6]**
+**Hình 5.2. Động mạch khoeo trong hố khoeo**
 
-### 6.3. Phân nhánh
+### Phân nhánh
 
 Ngoài các nhánh cơ bụng chân, động mạch khoeo cho năm động mạch gối là động mạch gối trên trong, động mạch gối trên ngoài, động mạch gối giữa, động mạch gối dưới trong, động mạch gối dưới ngoài. Các động mạch gối cấp máu cho cơ khoeo, bao khớp, các dây chằng khớp gối và tham gia tạo nên mạng mạch khớp gối.
 
@@ -2185,19 +2185,19 @@ Ngoài các nhánh cơ bụng chân, động mạch khoeo cho năm động mạc
 
 Động mạch gối dưới trong và động mạch gối dưới ngoài đi trên bề mặt cơ khoeo, trước hai đầu cơ bụng chân tương ứng rồi đi dưới hai dây chằng bên của khớp gối (dây chằng bên chày và dây chằng bên mác).
 
-## 6.4. Mạng mạch khớp gối
+## Mạng mạch khớp gối
 
 Mạng mạch khớp gối hình thành do các động mạch gối nối với nhau và nối với động mạch gối xuống của động mạch đùi, nhánh xuống của động mạch mũ đùi ngoài, động mạch quặt ngược chày trước của động mạch chày trước, nhánh mũ mác của động mạch chày sau.
 
 Các động mạch này tạo thành hai mạng động mạch, mạng mạch bánh chè ở nông và mạng mạch khớp gối ở sâu.
 
-# 7. ĐỘNG MẠCH CHÀY TRƯỚC
+# ĐỘNG MẠCH CHÀY TRƯỚC
 
-## 7.1. Nguyên ủy
+## Nguyên ủy
 
 Động mạch chày trước là một trong hai nhánh tận của động mạch khoeo. Bắt đầu từ bờ dưới cơ khoeo, đến bờ trên màng gian cốt thì động mạch ra vùng cẳng chân trước và khi đến khớp cổ chân thì đổi tên thành động mạch mu chân.
 
-## 7.2. Đường đi
+## Đường đi
 
 Ở đoạn 2/3 trên, động mạch chày trước đi sát phía trước màng gian cốt, đoạn 1/3 dưới thì động mạch đi ngay trước xương chày đến phía trước khớp cổ chân.
 
@@ -2205,17 +2205,17 @@ Về liên quan với các cơ vùng cẳng chân trước, ban đầu, động 
 
 Thần kinh mác sâu sau khi vòng qua cổ xương mác ra vùng cẳng chân trước thì đi phía trước động mạch. Khi đến 1/3 giữa cẳng chân, thần kinh ra phía ngoài động mạch.
 
-## 7.3. Phân nhánh
+## Phân nhánh
 
-### 7.3.1. Động mạch quặt ngược chày sau
+### Động mạch quặt ngược chày sau
 
 Động mạch quặt ngược chày sau xuất phát khi động mạch chày trước còn ở khu cẳng chân sau. Sau khi xuất phát, nó đi ngược lên nối với động mạch gối dưới trong và động mạch gối dưới ngoài.
 
-### 7.3.2. Động mạch quặt ngược chày trước
+### Động mạch quặt ngược chày trước
 
 Động mạch quặt ngược chày trước xuất phát ngay khi động mạch chày trước qua màng gian cốt ra vùng cẳng chân trước. Sau đó, nó cũng đi ngược lên để nối với các nhánh gối của động mạch khoeo và nhánh mũ mác của động mạch chày sau.
 
-### 7.3.3. Động mạch mắt cá trước ngoài
+### Động mạch mắt cá trước ngoài
 
 Động mạch mắt cá trước ngoài nối với nhánh cổ chân ngoài của động mạch mu chân, các nhánh xuyên và nhánh gót của động mạch mác và các nhánh bên của động mạch gan chân ngoài tạo thành mạng mạch mắt cá ngoài.
 
@@ -2227,27 +2227,27 @@ Thần kinh mác sâu sau khi vòng qua cổ xương mác ra vùng cẳng chân 
 
 Động mạch chày trước cho nhiều nhánh cơ cấp máu cho cơ khu trước. Một số nhánh xuyên qua mạc sâu để cấp máu cho da, một số nhánh xuyên qua màng gian cốt để nối với động mạch chảy sau và động mạch mác.
 
-## 8. ĐỘNG MẠCH MU CHÂN
+## ĐỘNG MẠCH MU CHÂN
 
-### 8.1. Nguyên ủy, đường đi
+### Nguyên ủy, đường đi
 
 Động mạch mu chân tiếp theo động mạch chày trước, từ giữa hai mắt cá, dưới mạc giữ gân duỗi dưới. Từ đây, động mạch chạy ra trước đến khoảng giữa nền của xương bàn chân I và xương bàn II thì tận hết bằng cách tách ra hai nhánh tận là động mạch mu đốt bàn chân và động mạch cung. Ta có thể bắt mạch động mạch mu chân tại điểm giữa của đường nối từ giữa hai mắt cá đến kẽ ngón 1 và 2.
 
-### 8.2. Phân nhánh
+### Phân nhánh
 
 Động mạch mu chân cho các động mạch cổ chân, động mạch cung, động mạch gan chân sâu, động mạch mu bàn chân thứ nhất.
 
-#### 8.2.1. Các động mạch cổ chân
+#### Các động mạch cổ chân
 
 Khi động mạch mu chân đi qua trước xương ghe thì động mạch mu chân cho các nhánh là động mạch cổ chân ngoài và động mạch cổ chân trong.
 
 Động mạch cổ chân ngoài đi ra ngoài, cho nhánh cung cấp máu cho cơ duỗi các ngón chân ngắn và cho khớp cổ chân. Động mạch cổ chân trong phân nhánh đến bờ trong bàn chân và góp phần hình thành mạng mạch mắt cá trước trong.
 
-#### 8.2.2. Động mạch cung
+#### Động mạch cung
 
 Động mạch cung đi ra ngoài, nối với động mạch cổ chân ngoài và động mạch [không rõ] chân ngoài. Nó cho nhánh động mạch mu bàn chân thứ hai đến thứ tư. Động mạch mu bàn chân chạy ra trước đến các kẽ ngón chân chia thành hai nhánh mu ngón chân đi ở hai bên ngón chân. Động mạch mu bàn chân thứ tư chỉ cho một nhánh động mạch mu ngón chân đi ở cạnh ngoài ngón 5.
 
-#### 8.2.3. Động mạch gan chân sâu
+#### Động mạch gan chân sâu
 
 Động mạch gan chân sâu đi xuyên qua cơ gian cốt mu chân thứ I xuống lòng bàn chân [không rõ] nối với động mạch gan chân ngoài hình thành cung động mạch gan chân.
 
@@ -2255,27 +2255,27 @@ Khi động mạch mu chân đi qua trước xương ghe thì động mạch mu 
 
 Động mạch mu bàn chân thứ nhất đi ra trước, đến kẽ ngón 1 và 2 thì chia hai nhánh. Một nhánh cấp máu cho cạnh trong ngón cái; nhánh còn lại chia thành hai nhánh nữa đi ở cạnh ngoài ngón cái và cạnh trong ngón 2.
 
-# 9. ĐỘNG MẠCH CHÀY SAU
+# ĐỘNG MẠCH CHÀY SAU
 
-## 9.1. Nguyên ủy
+## Nguyên ủy
 
 Động mạch chày sau là một trong hai nhánh tận của động mạch khoeo, lớn hơn động mạch chày trước. Bắt đầu từ bờ dưới cơ khoeo, động mạch đi giữa hai lớp cơ nông và sâu ở vùng cẳng chân sau. Khi xuống dưới, động mạch đi dần vào trong, đến giữa mắt cá trong và mỏm gót trong thì chia thành động mạch gan chân trong và động mạch gan chân ngoài.
 
-## 9.2. Đường đi
+## Đường đi
 
 Ở trên, động mạch đi phía trước cơ bụng chân và cơ dép, khi xuống dưới thì động mạch chỉ còn phủ bởi da và mạc nông. Ở cổ chân, động mạch đi song song và phía trong gân gót rồi đi dưới mạc giữ gân gấp cẳng chân. Ta có thể sờ được nhịp đập của động mạch chày sau ở vị trí giữa mặt sau mắt cá trong và bờ trong gân gót.
 
 Động mạch đi cùng hai tĩnh mạch chày sau và thần kinh chày. Lúc đầu thần kinh ở phía trong động mạch, sau đó bắt chéo phía sau động mạch để ra phía sau ngoài động mạch.
 
-## 9.3. Nhánh bên
+## Nhánh bên
 
 Động mạch chày sau cho các nhánh bên là các nhánh cơ cấp máu cho cơ vùng cẳng chân sau, động mạch nuôi xương chày, nhánh mũ mác, các nhánh xuyên, động mạch mác, nhánh mắt cá trong, nhánh gót và cuối cùng chia thành động mạch gan chân trong và động mạch gan chân ngoài.
 
-### 9.3.1. Động mạch mũ mác
+### Động mạch mũ mác
 
 Động mạch mũ mác đi ra ngoài vòng quanh cổ xương mác rồi chạy lên nối với các động mạch gối dưới trong, động mạch gối dưới ngoài, động mạch quặt ngược chày trước.
 
-### 9.3.2. Động mạch mác
+### Động mạch mác
 
 Động mạch mũ mác xuất phát từ động mạch chày sau ở khoảng $2-3\text{ cm}$ dưới bờ dưới cơ khoeo. Lúc đầu, động mạch nằm giữa cơ chày sau và cơ gấp dài ngón cái, càng chạy xuống động mạch càng vào sâu và được cơ gấp dài ngón cái che phủ ở phía sau. Khi đến cổ chân thì động mạch nằm sau khớp chày mác dưới và tận hết bằng cách tách ra các nhánh gót cấp máu cho vùng gót và nối với nhánh mắt cá trước ngoài và các nhánh gót của động mạch chày sau.
 
@@ -2291,7 +2291,7 @@ Các nhánh gót xuất phát gần chỗ chia đôi của động mạch chày 
 
 Ngoài ra, động mạch chày sau còn cho các nhánh cơ cấp máu cho cơ dép và các cơ lớp sâu vùng cẳng chân sau, động mạch nuôi xương chày, các nhánh xuyên, các nhánh nối.
 
-## 10. ĐỘNG MẠCH GAN CHÂN TRONG
+## ĐỘNG MẠCH GAN CHÂN TRONG
 
 Động mạch gan chân trong là một trong hai nhánh tận của động mạch chày sau, nhỏ hơn động mạch gan chân ngoài. Từ nơi xuất phát, động mạch đi thẳng ra trước dọc theo bờ trong gân cơ gấp ngón cái dài, đến nền đốt bàn chân I thì tận hết bằng cách chia ra hai nhánh nông và sâu.
 
@@ -2299,7 +2299,7 @@ Nhánh nông từ nền đốt bàn I tách ra các nhánh nối với các đ�
 
 Nhánh sâu tách sớm trên đường đi của động mạch, cấp máu cho cơ, xương khớp phía trong gan chân.
 
-## 11. ĐỘNG MẠCH GAN CHÂN NGOÀI
+## ĐỘNG MẠCH GAN CHÂN NGOÀI
 
 Động mạch gan chân ngoài là nhánh tận lớn hơn của động mạch chày sau. Từ nơi xuất phát, động mạch đi chếch ra ngoài đến nền xương bàn V thì uốn cong vào trong tới khoang gian cốt I nối với nhánh gan chân sâu của động mạch mu chân tạo thành cung gan chân.
 
@@ -2324,29 +2324,29 @@ Nhánh gan ngón chân riêng cấp máu cho mặt ngoài ngón 5.
 
 Cũng như chi trên, chi dưới có hai hệ tĩnh mạch nông và sâu.
 
-### 1. HỆ TĨNH MẠCH SÂU
+### HỆ TĨNH MẠCH SÂU
 
 Hệ tĩnh mạch sâu gồm các tĩnh mạch cùng tên với động mạch và đi cùng động mạch. Các tĩnh mạch sâu này liên tục từ bàn chân lên đến vùng bẹn. Ở bàn chân, cẳng chân, mỗi động mạch có hai tĩnh mạch đi kèm hai bên. Động mạch khoeo có một tĩnh mạch khoeo đi phía sau ngoài, động mạch đùi có một tĩnh mạch đùi đi phía ngoài động mạch.
 
 Máu tĩnh mạch chi dưới cuối cùng đổ vào tĩnh mạch đùi và tĩnh mạch đùi liên tục với tĩnh mạch chậu ngoài.
 
-### 2. TĨNH MẠCH NÔNG
+### TĨNH MẠCH NÔNG
 
 Các tĩnh mạch nông chi dưới gồm các tĩnh mạch nằm ngay dưới da, không có động mạch đi kèm, bắt đầu từ các tĩnh mạch ở ngón chân, bàn chân.
 
-#### 2.1. Tĩnh mạch nông bàn chân
+#### Tĩnh mạch nông bàn chân
 
 Các tĩnh mạch ở gan chân hình thành mạng tĩnh mạch trong da và dưới da, tập trung về tĩnh mạch bờ trong và bờ ngoài bàn chân rồi đổ về các tĩnh mạch mu chân, tĩnh mạch hiển lớn, tĩnh mạch hiển bé.
 
 Ở mu chân, tĩnh mạch hình thành nên mạng tĩnh mạch mu chân và tập trung thành cung tĩnh mạch mu chân, đổ vào tĩnh mạch hiển bé và tĩnh mạch hiển lớn.
 
-#### 2.2. Tĩnh mạch hiển lớn
+#### Tĩnh mạch hiển lớn
 
 Tĩnh mạch hiển lớn còn gọi là tĩnh mạch hiển dài, là tĩnh mạch dài nhất của cơ thể. Tĩnh mạch hiển lớn tiếp theo đầu trong cung tĩnh mạch mu chân, đi lên qua phía trước mắt cá trong, dọc theo phía trong cẳng chân, gối và đùi, rồi đổ vào tĩnh mạch đùi ở 3 cm dưới dây chằng bẹn.
 
 Trên đường đi tĩnh mạch hiển lớn nhận nhiều các tĩnh mạch nông nhỏ.
 
-#### 2.3. Tĩnh mạch hiển bé
+#### Tĩnh mạch hiển bé
 
 Tĩnh mạch hiển bé bắt đầu từ đầu ngoài cung tĩnh mạch mu chân. Từ bờ ngoài mu chân, tĩnh mạch đi lên ở sau mắt cá ngoài, theo bờ ngoài gân gót, rồi đi chếch dần vào giữa mặt sau cẳng chân lên vùng khoeo, chọc qua mạc khoeo để đổ vào tĩnh mạch khoeo.
 
@@ -2360,7 +2360,7 @@ Trên đường đi, tĩnh mạch hiển bé nhận nhiều tĩnh mạch nhỏ v
 
 Chi dưới có hai nhóm hạch bạch huyết chính, nhóm bạch huyết vùng khoeo và nhóm bạch huyết vùng bẹn.
 
-### 1. CÁC HẠCH BẠCH HUYẾT KHOEO
+### CÁC HẠCH BẠCH HUYẾT KHOEO
 
 Vùng khoeo có từ 3 đến 6 hạch.
 
@@ -2368,11 +2368,11 @@ Một hạch nằm gần nơi tĩnh mạch hiển bé đổ vào tĩnh mạch kh
 
 Từ đây, các mạch đi chạy lên theo tĩnh mạch lên các hạch bẹn sâu và một số chạy theo tĩnh mạch hiển lớn để tới các hạch bẹn nông.
 
-### 2. CÁC HẠCH BẠCH HUYẾT Ở BẸN
+### CÁC HẠCH BẠCH HUYẾT Ở BẸN
 
 Có hai nhóm hạch bẹn nông và hạch bẹn sâu.
 
-## 2.1. Các hạch bạch huyết bẹn nông
+## Các hạch bạch huyết bẹn nông
 
 Các hạch bẹn nông chia thành hai nhóm là gần và xa.
 
@@ -2380,7 +2380,7 @@ Nhóm gần thường gồm 5 – 6 hạch ở ngay dưới dây chằng bẹn, 
 
 Nhóm xa thường gồm 4 – 5 hạch, nằm dọc theo phần tận cùng của tĩnh mạch hiển lớn, nhận bạch huyết của chi dưới.
 
-## 2.2. Các hạch bạch huyết bẹn sâu
+## Các hạch bạch huyết bẹn sâu
 
 Số lượng hạch bẹn sâu thay đổi từ 1 đến 3 hạch, nằm phía trong tĩnh mạch đùi. Một hạch nằm ngay dưới chỗ tĩnh mạch hiển đổ vào tĩnh mạch đùi, một hạch trong ống đùi, một hạch gần nhất nằm phía ngoài ở trong vòng đùi.
 
@@ -2442,7 +2442,7 @@ TS.BS. Trần Nguyễn Quốc Vương, ThS.BS. Đặng Trần Quân
 4. *Mô tả được cấu trúc mô học ba lớp của tim.*
 5. *Phân biệt được động mạch, tĩnh mạch, mao mạch và mạch bạch huyết.*
 
-## 1. THÀNH LẬP VÀ TẠO HÌNH VÙNG TIM NGUYÊN THỦY
+## THÀNH LẬP VÀ TẠO HÌNH VÙNG TIM NGUYÊN THỦY
 
 Hệ tim mạch xuất hiện vào khoảng giữa tuần thứ 3, khi phôi thai không được cung cấp đủ chất dinh dưỡng cần thiết bằng hiện tượng thẩm thấu đơn thuần. Các tế bào tiền thân tim ở lớp thượng bì, nằm gần phần đầu của đường nguyên thủy. Từ đó, các tế bào này di chuyển đến lá tạng của trung bì tấm bên, tại đây chúng được kích thích bởi nội bì hầu ở phía dưới để biệt hóa thành các **nguyên bào cơ tim**. Các đảo máu cũng xuất hiện ở trung bì tấm bên, chúng sẽ hình thành các tế bào máu và các mạch máu bằng quá trình sinh mạch. Các đảo máu này hợp lại hình thành một ống hình móng ngựa, lòng ống được phủ tế bào nội mô và ống được bao xung quanh bởi các nguyên bào cơ tim. Vùng này được gọi là **vùng sinh tim** (Hình 6.1).
 
@@ -2452,7 +2452,7 @@ Hệ tim mạch xuất hiện vào khoảng giữa tuần thứ 3, khi phôi tha
 
 động mạch (truncus arteriosus – T). (B) Mặt cắt ngang cho thấy vị trí của vùng sinh tim trong trung bì lá tạng. (C) Mặt cắt theo chiều đầu đuôi của phôi cho thấy vị trí của vùng sinh tim và khoang quanh tim
 
-## 2. SỰ HÌNH THÀNH VÀ XÁC ĐỊNH VỊ TRÍ ỐNG TIM
+## SỰ HÌNH THÀNH VÀ XÁC ĐỊNH VỊ TRÍ ỐNG TIM
 
 Ống tim phát triển phình ra ngày càng nhiều vào khoang quanh tim. Ban đầu, ống tim vẫn còn nối với phần lưng của khoang quanh tim bằng **mạc treo tim sau**, mạc này là một nếp gấp của mô trung bì. Không có sự hình thành mạc treo tim trước. Khi tiếp tục phát triển, mạc treo tim sau biến mất, tạo nên **xoang ngang màng ngoài tim**, nối hai bên của khoang quanh tim. Lúc này, tim được treo lơ lửng trong khoang quanh tim bởi các mạch máu tại cực đầu và đuôi của nó (Hình 6.2).
 
@@ -2473,7 +2473,7 @@ Trong suốt quá trình này, cơ tim dày lên và tiết một lớp dày **c
 - Áo cơ - màng ngoài tim
 - Ống tim nội mô
 
-## 3. SỰ HÌNH THÀNH QUAI TIM
+## SỰ HÌNH THÀNH QUAI TIM
 
 Ống tim tiếp tục kéo dài và uốn lại vào ngày 23. Phần đầu của ống uốn theo chiều bụng đuôi, về bên phải (Hình 6.4 - D) và phần nhĩ (phần đuôi) của ống được nâng lên theo chiều đầu lưng và về bên trái (Hình 6.4 - D). Sự uốn cong này có thể do sự thay đổi hình dạng tế bào. Quá trình này hoàn thành ở ngày 28, tạo nên **quai tim**.
 
@@ -2515,7 +2515,7 @@ Khi kết thúc sự tạo quai tim, thành trơn láng của ống tim bắt đ
 
 **Hình 6.5.** Tim phôi ở giai đoạn phôi dài khoảng 5 mm (28 ngày). (A) nhìn từ trái sang. (B) nhìn từ trước, hành tim được chia thành thân chung động mạch, nón tim, phần bè cơ của tâm thất phải
 
-## 4. SỰ HÌNH THÀNH CÁC VÁCH NGĂN CỦA TIM
+## SỰ HÌNH THÀNH CÁC VÁCH NGĂN CỦA TIM
 
 Các vách ngăn chính của tim được hình thành khoảng giữa ngày thứ 27 và 37, khi phôi dài từ 5 mm đến khoảng 16 - 17 mm. Có ba cơ chế tạo vách ngăn:
 
@@ -2536,7 +2536,7 @@ Các vách ngăn chính của tim được hình thành khoảng giữa ngày th
 
 **Hình 6.6.** Các cơ chế tạo vách ngăn. (A), (B), (C): tạo vách ngăn do khối mô phát triển tạo thành. (D), (E), (F): vách ngăn do hai cấu trúc phát triển sát với nhau
 
-## 4.1. Sự hình thành vách liên nhĩ
+## Sự hình thành vách liên nhĩ
 
 Cuối tuần thứ 4 của sự phát triển phôi, một màng mỏng hình liềm phát sinh từ nóc tâm nhĩ nguyên thủy, phát triển hướng về gờ nội tâm mạc ở ống nhĩ thất. Màng này sẽ hình thành **vách nguyên phát** (Hình 6.7 – A). Khi vách nguyên phát phát triển, chỗ hở còn lại thông giữa hai tâm nhĩ nguyên thủy được gọi là **lỗ nguyên phát** giới hạn bởi mép dưới của vách nguyên phát và các gờ nội tâm mạc (Hình 5.7 – B). Khi các gờ nội tâm mạc hình thành vách của ống nhĩ thất, vách nguyên phát đến hợp với vách này và lỗ nguyên phát được bít kín. Trước khi được đóng kín hoàn toàn, sự chết tế bào hình thành những lỗ nhỏ ở phần trên của vách nguyên phát. Những lỗ nhỏ này liền lại với nhau hình thành **lỗ thứ phát**, đảm bảo dòng máu đi từ tâm nhĩ nguyên thủy phải sang tâm nhĩ nguyên thủy trái (Hình 6.7 – B, C, D).
 
@@ -2546,7 +2546,7 @@ Khi lòng tâm nhĩ phải mở rộng do sự sáp nhập của các sừng xoa
 
 [Hình: Hình 6.7. Sự hình thành vách liên nhĩ ở các giai đoạn phát triển khác nhau của phôi. A, B: phôi 30 ngày; C, D: phôi 33 ngày; E: phôi 37 ngày; và F, G: ở trẻ sơ sinh. Các hình B, D, G là hình nhìn từ bên phải]
 
-### 4.2. Sự hình thành vách ở vùng nón – thân chung động mạch
+### Sự hình thành vách ở vùng nón – thân chung động mạch
 
 Trong tuần thứ 5, **gờ thân phải trên** và **gờ thân trái dưới** xuất hiện ở thân chung động mạch. Gờ thân phải trên phát triển về bên trái trong khi gờ thân trái phát triển về bên phải, vì vậy, khi phát triển vào túi động mạch chủ, hai gờ này xoắn lại, tạo nên hình dạng xoắn của vách ngăn động mạch chủ – động mạch phổi sau này. Sau khi sáp nhập hoàn toàn, hai gờ này tạo nên **vách động mạch chủ – động mạch phổi**, chia thân chung động mạch thành hai ống: ống động mạch chủ và ống động mạch phổi (Hình 6.8).
 
@@ -2594,23 +2594,23 @@ Tại tâm nhĩ trái, máu trộn lẫn với một lượng nhỏ máu có ít
 
 Trong suốt đoạn đường đi từ bánh nhau đến các cơ quan của thai, máu từ tĩnh mạch rốn mất dần nồng độ oxy cao ban đầu vì trộn lẫn với máu có ít oxy. Trên lý thuyết, sự trộn lẫn này xảy ra ở: (1) gan, trộn với lượng nhỏ máu từ hệ cửa; (2) tĩnh mạch chủ dưới, trộn với máu từ chi dưới, vùng chậu và thận; (3) tâm nhĩ phải, lẫn với máu từ đầu và chi trên; (4) tâm nhĩ trái, lẫn với lượng máu từ phổi và (5) nơi tiếp xúc của ống động mạch và động mạch chủ xuống.
 
-## 5.2. Những thay đổi ở hệ tuần hoàn lúc sinh (Hình 6.11)
+## Những thay đổi ở hệ tuần hoàn lúc sinh (Hình 6.11)
 
 Lúc sinh, hai sự kiện gây ra sự thay đổi ở hệ tuần hoàn là: (1) không còn dòng máu từ bánh nhau đến thai và (2) em bé bắt đầu hoạt động hô hấp. Ống động mạch đóng lại do sự co lại của các sợi cơ ở thành ống, lượng máu đi vào tuần hoàn phổi tăng lên nhanh chóng. Điều này làm tăng áp suất trong tâm nhĩ trái. Tiếp theo đó, áp lực trong tâm nhĩ phải giảm xuống do mất dòng máu từ bánh nhau vào tâm nhĩ phải. Điều này làm cho vách nguyên phát và vách thứ phát áp sát lại với nhau và như vậy, về mặt chức năng, lỗ bầu dục được đóng lại.
 
 Tóm lại, những sự thay đổi sau xảy ra ở hệ tuần hoàn lúc sinh gồm:
 
-### 5.2.1. Hệ động tĩnh mạch rốn được đóng lại
+### Hệ động tĩnh mạch rốn được đóng lại
 
 Động mạch rốn đóng lại do sự co các cơ trơn ở thành động mạch. Điều này được gây ra bởi các kích thích nhiệt, cơ học và sự thay đổi nồng độ oxy. Về chức năng, động mạch rốn đóng lại sau sinh vài phút, mặc dù $2-3$ tháng sau, mô sợi tăng sinh mới làm đóng thực sự lòng ống. Đoạn xa động mạch rốn tạo thành **dây chằng rốn giữa**, đoạn gần vẫn còn chức năng động mạch, trở thành động mạch bàng quang trên.
 
 Vài phút sau sự đóng lại của động mạch rốn, tĩnh mạch rốn và ống tĩnh mạch cũng được đóng lại. Do vậy, trong một khoảng thời gian ngắn sau sinh máu từ bánh nhau vẫn có thể đến trẻ sơ sinh. Sau khi bị bịt kín, tĩnh mạch rốn trở thành **dây chằng tròn gan** ở bờ dưới dây chằng liềm. Ống tĩnh mạch nối từ dây chằng tròn gan đến tĩnh mạch chủ dưới tạo thành **dây chằng tĩnh mạch**.
 
-### 5.2.2. Ống động mạch được đóng lại
+### Ống động mạch được đóng lại
 
 Ống động mạch được đóng lại gần như ngay lập tức sau sinh do sự co lại của các cơ trơn thành ống, điều này được điều hòa bởi bradykinin, chất được sản xuất từ phổi của trẻ sơ sinh trong những lần hô hấp đầu. Trong khoảng 1 đến 3 tháng sau, nội mạc tăng sinh bít hoàn toàn ống động mạch về mặt giải phẫu. Ở người lớn, ống động mạch đã bị bít kín tạo thành **dây chằng động mạch**.
 
-### 5.2.3. Lỗ bầu dục được đóng lại
+### Lỗ bầu dục được đóng lại
 
 Áp suất tâm nhĩ trái tăng lên, cùng với việc áp suất tâm nhĩ phải giảm xuống, vách nguyên phát và thứ phát áp sát với nhau, làm lỗ bầu dục được đóng lại. Cử động thở đầu tiên của trẻ sơ sinh làm vách nguyên phát nằm sát vào vách thứ phát. Khi hai vách này tiếp xúc liên tục sẽ hòa nhập sau khoảng 1 năm và lỗ bầu dục được đóng hoàn toàn, tuy nhiên, ở khoảng 20% dân số không có sự đóng lại hoàn toàn của lỗ bầu dục.
 
@@ -2627,9 +2627,9 @@ Vài phút sau sự đóng lại của động mạch rốn, tĩnh mạch rốn 
 - Động mạch bàng quang trên
 - Dây chằng rốn giữa
 
-## 6. MÔ HỌC HỆ TUẦN HOÀN
+## MÔ HỌC HỆ TUẦN HOÀN
 
-### 6.1. Tổng quan
+### Tổng quan
 
 Hệ tuần hoàn (hệ tim mạch) có nhiệm vụ chính là bơm máu đến toàn bộ các mô trong cơ thể. Nó bao gồm cả hệ mạch máu và hệ mạch bạch huyết. Ở người trưởng thành, chiều dài của toàn bộ các mạch máu được ước tính là khoảng 100.000 đến 150.000 km. Hệ tuần hoàn gồm các cấu trúc sau:
 
@@ -2688,7 +2688,7 @@ Tuần hoàn hệ thống
 
 Hình 6.13. Tổng quan hệ tuần hoàn, gồm tim, các động mạch, các tĩnh mạch, giường vi mạch. Với hai hệ thống tuần hoàn là vòng tuần hoàn lớn (cơ quan) và vòng tuần hoàn nhỏ (phổi). Khi cơ thể ở trạng thái nghỉ ngơi, khoảng 70% lượng máu sẽ nằm ở vòng tuần hoàn lớn, 18% lượng máu nằm ở vòng tuần hoàn nhỏ và 12% lượng máu ở tim
 
-## 6.2. Tim
+## Tim
 
 Tim có ba lớp chính: (1) lớp nội tâm mạc cấu tạo bởi nội mô và mô liên kết dưới nội mô, (2) lớp cơ tim và (3) lớp ngoại tâm mạc, cấu tạo bởi mô liên kết với nhiều tế bào mỡ và được bao phủ bởi trung mạc.
 
@@ -2706,7 +2706,7 @@ Các khối mô liên kết đặc không định hướng tạo nên các phầ
 
 **Hình 6.15.** Ngoại tâm mạc (Ep) có cấu tạo gồm mô liên kết thưa (CT), có chứa mô mỡ (F) và các thần kinh tự động (N). Ngoại tâm mạc của tim được bao phủ bởi một lớp trung mô đơn tầng (Mes), các tế bào ở lớp trung mô này chế tiết một lớp dịch để ngăn sự ma sát giữa lá tạng và lá thành của màng ngoài tim khi tim co bóp
 
-## 6.3. Hệ mạch
+## Hệ mạch
 
 Các mạch máu lớn có thể nhìn thấy được bằng mắt thường, có cấu tạo gồm ba lớp: (1) lớp áo trong bao gồm tế bào nội mô, mô liên kết và một màng ngăn chun trong ở các động mạch lớn, (2) lớp áo giữa gồm các lớp xen kẽ nhau của cơ trơn và sợi collagen/sợi chun và (3) lớp áo ngoài được cấu tạo từ mô liên kết, có chứa các mạch máu nhỏ (mạch máu nuôi mạch) và thần kinh (Hình 6.17 và Hình 6.18).
 
@@ -2773,7 +2773,7 @@ Các tĩnh mạch nhỏ, vừa và lớn với đường kính lòng ống thư�
 
 [Hình: Các tĩnh mạch. Tĩnh mạch thường đi chung với động mạch và phân loại dựa theo kích thước của chúng. (a) Các tĩnh mạch nhỏ (V) cho thấy lòng ống rộng so với các động mạch cơ (A). Thành của các tĩnh mạch nhỏ thường chỉ có cấu tạo gồm 2 - 3 lớp cơ trơn. (b) Mũi tên chỉ vào van trong một tĩnh mạch nhỏ, van là các nếp gấp của lớp áo trong để ngăn chặn sự chảy ngược của dòng máu. (c) Một tĩnh mạch trung bình (MV) với thành dày hơn nhưng mỏng hơn thành của động mạch đi kèm (MA). Các lớp áo của tĩnh mạch trung bình phát triển hơn. (d) Mũi tên chỉ các van ở trong lòng của một tĩnh mạch trung bình.]
 
-## 6.4. Mạch bạch huyết
+## Mạch bạch huyết
 
 Phần dịch mô kẽ không được dẫn lưu theo các tiểu tĩnh mạch bằng áp lực thủy tĩnh sẽ được dẫn lưu theo đường mạch bạch huyết thông qua hệ thống mao mạch bạch huyết. Các mao mạch này có lớp tế bào nội mô rất mỏng và khoảng cách giữa các tế bào nội mô xa nhau (Hình 6.25).
 
@@ -2910,9 +2910,9 @@ Máu chảy qua tim một chiều do sự sắp xếp các van tim. Máu từ ti
 
 Hệ tuần hoàn được điều chỉnh bởi nhiều yếu tố phức tạp, nhằm giữ vững lưu lượng máu tại mao mạch, sao cho thích hợp với hoạt động của từng bộ phận cơ thể, nhất là tại các cơ quan đặc biệt như tim, não. Ngoài ra, còn hệ thống mạch bạch huyết, chuyên chở bạch huyết đến ống ngực rồi đổ vào hệ tĩnh mạch.
 
-## 1. HỆ THỐNG DẪN TRUYỀN TRONG TIM
+## HỆ THỐNG DẪN TRUYỀN TRONG TIM
 
-### 1.1. Nút xoang
+### Nút xoang
 
 Nút xoang còn gọi là nút Keith-Flack, do hai ông Keith và Flack mô tả đầu tiên vào năm 1907, có hình dấu phẩy, dài khoảng 8 mm, rộng khoảng 2 mm, nằm ẩn dưới thượng tâm mạc trong rãnh nơi tĩnh mạch chủ trên đổ vào nhĩ phải. Nút xoang có hai loại tế bào chính: (1) tế bào P tròn nhỏ, có ít bào quan bên trong tế bào và ít sợi tơ cơ, là tế bào tạo nhịp; (2) tế bào dài, có hình dạng trung gian giữa tế bào tròn và tế bào cơ nhĩ bình thường, có chức năng dẫn truyền xung động trong mô nút và đến các vùng lận cận.
 
@@ -2920,21 +2920,21 @@ Nút xoang còn gọi là nút Keith-Flack, do hai ông Keith và Flack mô tả
 
 Bình thường, xung động nút xoang có tính chu kỳ, nhịp nhàng, trung bình 60 – 100 lần/phút. Nút xoang phát xung nhanh nhất nên là nút dẫn nhịp cho toàn tim. Nút xoang phát xung phụ thuộc vào sự chi phối của hệ thần kinh và mạch máu nuôi dưỡng, có thể thay đổi tần số khi cần đáp ứng những hoạt động sinh lý như gắng sức, xúc động,... và sau đó trở lại trạng thái cân bằng, điều đó càng khẳng định tính tự động của nút xoang.
 
-### 1.2. Đường liên nút
+### Đường liên nút
 
 Đường liên nút gồm các tế bào biệt hóa chủ yếu là có khả năng dẫn truyền xung động, nhưng cũng có một số tế bào có khả năng tự động phát xung. Các đường này nối từ nút xoang đến nút nhĩ thất (Tawara) gồm đường trước có một nhánh đi sang nhĩ trái (bó Bachman), đường giữa (bó Wenckebach) và đường sau (bó Thorel).
 
-### 1.3. Nút nhĩ thất
+### Nút nhĩ thất
 
 Nút nhĩ thất, còn được gọi là nút Tawara, được Tawara tìm ra từ năm 1906. Nút nhĩ thất có hình bầu dục, mặt phải lõm, mặt trái lồi, dài khoảng 22 mm, rộng 10 mm và dày 3 mm. Nút nhĩ thất nằm ở mặt phải phần dưới vách liên nhĩ, giữa lá vách van ba lá và xoang vành. Nút nhĩ thất gồm nhiều tế bào biệt hóa đan với nhau chằng chịt làm cho xung động qua đây bị chậm lại và dễ bị nghẽn tắc. Nút nhĩ thất chủ yếu làm nhiệm vụ dẫn truyền và chỉ có ít tế bào tự động. Nút nhĩ thất có khả năng phát xung động
 
 50 – 60 lần/phút. Từ nhĩ xuống thất xung động chỉ truyền qua duy nhất ở nút này, đây là con đường độc đạo. Trong nút nhĩ thất, xung động dẫn truyền từ nhĩ xuống thất qua hai con đường là đường dẫn truyền nhanh (đường $\beta$) và đường dẫn truyền chậm (đường $\alpha$).
 
-## 1.4. Bó His
+## Bó His
 
 Bó His được His mô tả từ năm 1893, rộng $1-3\text{ mm}$, dài khoảng $20\text{ mm}$. Bó His nối tiếp với nút nhĩ thất, có đường đi trong vách liên thất ngay dưới mặt phải của vách, chia thành hai nhánh phải và trái. Cấu tạo bó His gồm các sợi dẫn truyền nhanh đi song song và có tế bào có tính tự động cao. Vì bó His và nút nhĩ thất nối tiếp với nhau không có ranh giới rõ rệt nên rất khó phân biệt về mặt tổ chức học, do đó, được gọi chung là bộ nối nhĩ thất.
 
-## 1.5. Các nhánh và mạng Purkinje
+## Các nhánh và mạng Purkinje
 
 Bó His chia ra hai nhánh: nhánh phải và nhánh trái. Nhánh phải đi trong vách liên thất phải, nhánh phải nhỏ và mảnh và dài nên rất dễ bị nghẽn tắc. Nhánh trái lớn và ngắn hơn, đi trong vách liên thất trái, đến $1/3$ trên và $1/3$ giữa chia ra hai nhánh nhỏ là nhánh trước trên trái và sau dưới trái. Nhánh phải và trái chia nhỏ, đan vào nhau như một lưới bọc hai tâm thất. Mạng này đi ngay dưới màng trong tâm thất và đi sâu vài milimet vào bề dày của lớp cơ. Hai nhánh bó His và mạng Purkinje rất giàu các tế bào có tính tự động cao có thể tạo nên các chủ nhịp tâm thất.
 
@@ -2959,11 +2959,11 @@ Bó His chia ra hai nhánh: nhánh phải và nhánh trái. Nhánh phải đi tr
 
 **Hình 7.2. Hệ thống dẫn truyền trong tim**
 
-# 2. HOẠT ĐỘNG ĐIỆN HỌC CỦA TIM
+# HOẠT ĐỘNG ĐIỆN HỌC CỦA TIM
 
 Galvani và Volta với các thí nghiệm "điện sinh vật", cách đây hai thế kỷ đã khám phá hiện tượng điện học liên quan đến sự co bóp ngẫu nhiên của tim. Năm 1885, Kolliker và Muller thấy rằng khi để đầu dây thần kinh của chế phẩm thần kinh cơ tiếp xúc với mặt ngoài của tim ếch, thì thấy cơ co theo mỗi cơ bóp tim. Các hoạt động điện trong tim khơi mào co bóp tim. Rối loạn hoạt động điện của tim sẽ dẫn đến rối loạn nhịp từ không triệu chứng đến tử vong.
 
-## 2.1. Điện thế màng của tim
+## Điện thế màng của tim
 
 Điện thế màng còn được gọi là điện thế nghỉ. Khi nghỉ, nồng độ ion $\text{K}^+$ bên trong màng tế bào cao hơn ngoài màng, ngược lại nồng độ ion $\text{Na}^+$ và $\text{Ca}^{2+}$ bên trong màng tế bào thấp hơn ngoài màng. Các tế bào cơ tim và hệ thống dẫn truyền ở trạng thái phân cực với điện thế (+) ở phía ngoài và điện thế (-) ở phía trong màng tế bào. Trung bình điện thế âm ở trong màng so với ngoài màng tế bào là -90 mV và trị số điện thế màng này thay đổi tùy vùng, trị số từ -60 đến -90 mV. Sự chênh lệch điện thế âm này được duy trì bằng hoạt động của các bơm protein ở màng tế bào, trong đó quan trọng nhất là bơm $\text{Na}^+-\text{K}^+$-ATPase cho phép vận chuyển 3 ion $\text{Na}^+$ từ trong bào tương ra ngoài dịch kẽ và chỉ có 2 ion $\text{K}^+$ từ dịch kẽ bơm vào bào tương, do đó, phía ngoài màng tích điện dương so với trong màng. Quá trình này sử dụng năng lượng từ sự thủy phân ATP, được gọi là vận chuyển tích cực nguyên phát. Do sự chênh lệch gradient nồng độ, $\text{K}^+$ được thẩm thấu ra ngoài qua kênh $\text{K}^+$ chỉnh lưu nhập bào (kênh $\text{IK}_1$), tuy nhiên, các anion ($\text{A}^-$) như protein không khuếch tán ra ngoài với $\text{K}^+$ làm điện thế bên trong màng âm so với bên ngoài.
 
@@ -2973,7 +2973,7 @@ Nồng độ $\text{Ca}^{2+}$ ngoại bào được duy trì cao hơn nội bào
 
 **Hình 7.3.** Nồng độ các ion ở nội bào và ngoại bào của tế bào lúc nghỉ
 
-## 2.2. Điện thế động của tim
+## Điện thế động của tim
 
 Ngay khi có kích thích, màng tế bào bị khử cực, điện thế màng trở nên dương (từ -90 mV lên +30 mV) do sự vận chuyển các ion qua màng tế bào. Điện thế động gồm 5 pha: pha 0 (pha khử cực nhanh); pha 1 (pha tái cực sớm); pha 2 (pha bình nguyên); pha 3 (pha tái cực nhanh); pha 4 (pha nghỉ hay phân cực, điện thế màng trở về trị số lúc ban đầu và ổn định).
 
@@ -2981,7 +2981,7 @@ Có hai loại điện thế động trong tim: (1) điện thế động loại
 
 [Hình: Hình 7.4. Điện thế động cơ tim]
 
-## 2.2.1. Cơ chế ion của điện thế động loại đáp ứng nhanh
+## Cơ chế ion của điện thế động loại đáp ứng nhanh
 
 Bất cứ kích thích nào làm thay đổi đột ngột điện thế màng đến trị số điện thế ngưỡng đều gây ra điện thế động. Điện thế động của tế bào cơ tim loại đáp ứng nhanh có cơ chế như sau:
 
@@ -2997,7 +2997,7 @@ Bất cứ kích thích nào làm thay đổi đột ngột điện thế màng 
 
 - **Pha 4**: hồi phục nồng độ các ion, điện thế màng trở về trị số lúc ban đầu và ổn định.
 
-## 2.2.2. Cơ chế ion của điện thế động loại đáp ứng chậm
+## Cơ chế ion của điện thế động loại đáp ứng chậm
 
 Điện thế động loại đáp ứng chậm có đặc điểm khác với loại đáp ứng nhanh như sau: (1) phân cực màng yếu, sau tái cực tế bào loại đáp ứng chậm chỉ đạt đến điện thế âm lớn nhất là -65 đến -60 mV, trong khi điện thế âm của tế bào loại đáp ứng nhanh là -90 mV do tế bào loại đáp ứng chậm khi nghỉ không có dòng $K^+$ thấm thấu ra ngoài qua kênh $K^+$ chỉnh lưu nhập bào (kênh $IK_1$) nên không đạt được giá trị cân bằng của ion $K^+$; (2) khử cực chậm hơn, pha 0 ít dốc hơn trên sơ đồ, do sự khử cực không dựa vào dòng ion $Na^+$ qua kênh $Na^+$ nhanh mà dựa vào dòng ion $Ca^{++}$ đi vào tế bào qua kênh $Ca^{++}$ type L (long-lasting); (3) không có pha bình nguyên do xảy ra quá trình tái cực chậm ngay sau khi khử cực; (4) pha 4 không ổn định hay tế bào loại đáp ứng chậm không tồn tại diện thế nghỉ thật sự. Trong pha 4, tế bào sau khi tái cực đạt đến điện thế âm lớn nhất là -65 mV sẽ từ từ khử cực một cách tự phát, được gọi là khử cực tâm trương làm cho đường biểu diễn trên sơ đồ dốc dần lên. Sự khử cực tâm trương được gây ra bởi tế bào giảm tính thấm với $K^+$ do kênh $K^+$ bị bất hoạt làm ion $K^+$ không ra khỏi tế bào và một lượng nhỏ $Na^+$ vào qua kênh If (funny current), ngoài ra còn có ion $Ca^{++}$ đi vào tế bào qua kênh $Ca^{++}$ type T (transient). Khi điện thế màng đạt trị số điện thế ngưỡng (-40 mV), kênh $Ca^{++}$ type L sẽ hoạt hóa gây khử cực và phát sinh điện thế động mới tạo nên tính tự động và nhịp nhàng của tim.
 
@@ -3005,17 +3005,17 @@ Các tế bào nút xoang và nút nhĩ - thất là loại đáp ứng chậm, 
 
 [Hình: Điện thế động tế bào cơ tim loại đáp ứng chậm (a) so với loại đáp ứng nhanh (b)]
 
-## 3. ĐẶC TÍNH SINH LÝ TẾ BÀO CƠ TIM
+## ĐẶC TÍNH SINH LÝ TẾ BÀO CƠ TIM
 
 Cơ tim có khả năng co ngắn như cơ xương, tuy nhiên, chức năng cơ tim có chỗ khác so với cơ xương. Cơ xương có khả năng co theo ý muốn, nhanh, chậm hay giữ nguyên tư thế. Còn cơ tim thì có chức năng co tự động, không theo ý muốn và nhịp nhàng. Để đảm bảo chức năng bơm máu, cơ tim có các đặc tính sau:
 
-### 3.1. Tính tự động của tế bào cơ tim
+### Tính tự động của tế bào cơ tim
 
 Tính hưng phấn tự nhiên của cơ tim hay còn gọi tinh tự động, là tính chất đặc trưng của những tế bào biệt hóa cơ có khả năng tự khử cực mà không cần một xung động kích thích ban đầu. Hệ thần kinh có vai trò điều hòa nhịp và lực co cơ tim. Tuy nhiên, khi bị tách rời ra khỏi cơ thể, được nuôi bằng dung dịch dinh dưỡng thích hợp và cung cấp đủ oxy, tim có thể đập liên tục trong một thời gian lâu. Ở người bệnh mà tim không nhận được xung động thần kinh (như ghép tim), tim vẫn hoạt động tốt và có thể thích ứng với các tình huống stress. Đây chính là tính hưng phấn tự nhiên do khả năng phát sinh điện thế động của tim.
 
 Cơ tim hưng phấn theo nguyên tắc “tất cả hoặc không có gì”, khi kích thích vào cơ tim với cường độ thấp (chưa tới ngưỡng) thì cơ tim hoàn toàn không đáp ứng. Khi tăng cường độ kích thích đến ngưỡng thì cơ tim đáp ứng với biên độ tối đa. Nếu tiếp tục tăng cường độ kích thích lên trên ngưỡng, thì cơ tim cũng chỉ đáp ứng như kích thích ngưỡng. Hiện tượng “tất cả hoặc không có gì” giúp cơ tim hoạt động nhịp nhàng, bền bỉ và kéo dài.
 
-### 3.2. Tính nhịp nhàng
+### Tính nhịp nhàng
 
 Tính nhịp nhàng là khả năng tự phát sinh nhịp kế tiếp làm cho tim có tần số đập ổn định. Tính nhịp nhàng là do nhờ vào đặc điểm điện thế động của các tế bào loại đáp ứng chậm như nút xoang, nút nhĩ thất. Bình thường, nút xoang phát xung với tần số khoảng $60 - 100$ lần/phút và toàn bộ tim hưng phấn theo nhịp này. Khi nút nhĩ thất không nhận được xung từ nút xoang thì nút nhĩ thất sẽ phát xung với tần số khoảng $40 - 60$ lần/phút. Tương tự các sợi Purkinje khi không nhận xung từ nơi khác đến sẽ tự phát xung với tần số từ $15 - 40$ lần/phút. Các trường hợp này gọi là dẫn nhịp lạc chỗ.
 
@@ -3023,11 +3023,11 @@ Tính nhịp nhàng là khả năng tự phát sinh nhịp kế tiếp làm cho 
 
 Bình thường, tần số phát nhịp được điều hòa bởi hoạt động của hệ thần kinh thực vật. Tăng hoạt động giao cảm, tăng phóng thích norepinephrine làm tần số tim tăng. Ngược lại, tăng hoạt động phó giao cảm làm phóng thích acetylcholine làm tần số tim chậm. Tần số nhịp của tế bào tạo nhịp có thể bị thay đổi khi: (1) thay đổi độ dốc của điện thế động ở pha 4; (2) đổi điện thế ngưỡng; (3) thay đổi điện thế nghỉ.
 
-## 3.3. Tính dẫn truyền
+## Tính dẫn truyền
 
 Điện thế động lan dọc sợi cơ tim bởi dòng điện cục bộ giống như tế bào cơ và thần kinh.
 
-### 3.3.1. Tính dẫn truyền của tế bào loại đáp ứng nhanh
+### Tính dẫn truyền của tế bào loại đáp ứng nhanh
 
 Trong loại đáp ứng nhanh, kênh $\text{Na}^+$ bị kích hoạt khi điện thế màng đạt đến trị số ngưỡng vào khoảng $-70\text{ mV}$. Khi đó, ion $\text{Na}^+$ từ ngoài vào trong tế bào làm khử cực tế bào rất nhanh ở vị trí đó. Vùng này trở nên vùng khử cực. Sự khử cực sau đó lại xảy ra ở vùng kế tiếp. Sự kiện được lặp đi lặp lại và điện thế động lan truyền dọc sợi cơ như làn sóng khử cực. Vận tốc dẫn truyền của loại đáp ứng nhanh là $0,3 - 1\text{ m/giây}$ cho tế bào cơ tim và $1 - 4\text{ m/giây}$ cho các sợi dẫn truyền đặc biệt trong nhĩ và thất.
 
@@ -3059,17 +3059,17 @@ Khi đáp ứng nhanh đã được khơi mào, tế bào đang bị khử cực
 
 [Hình: Hình 7.9. Tính trạng của một sợi cơ tim đáp ứng nhanh và chậm. ERP (effective refractory period): thời gian trơ tuyệt đối. RRP (relative refractory period): thời gian trơ tương đối.]
 
-### 3.3.5. Đáp ứng chậm
+### Đáp ứng chậm
 
 Giai đoạn trơ tương đối của loại đáp ứng chậm khá dài, ngay cả sau khi tế bào đã hoàn toàn tái cực, do đó, đôi khi khó gây ra một đáp ứng lan truyền kế tiếp. Điện thế động tạo ra sớm trong thời kỳ trơ tương đối thường nhỏ và có đỉnh thấp. Giai đoạn hồi phục tính hưng phấn hoàn toàn chậm hơn đáp ứng nhanh.
 
-## 4. ĐIỆN TÂM ĐỒ
+## ĐIỆN TÂM ĐỒ
 
 Cũng như mọi tế bào sống, khi cơ tim nghỉ ngơi, ở trạng thái phân cực, mặt ngoài mang điện (+), mặt trong mang điện (-). Khi có kích thích đi qua, có hiện tượng tái cực. Ghi điện tâm đồ tức là ghi những thay đổi điện thế của tim ở nhiều vị trí khác nhau trên bề mặt cơ thể.
 
 Khi phân tích những chi tiết của các dạng động điện thế này, bác sĩ có thông tin về hướng cơ thể học của tim, kích thước tương đối của buồng tim, rối loạn về nhịp và dẫn truyền, tổn thương do thiếu máu ở cơ tim (vị trí, mức độ, sự tiến triển), ảnh hưởng của các rối loạn về nồng độ ion, tác dụng của một số thuốc trên tim.
 
-### 4.1. Các chuyển đạo chuẩn
+### Các chuyển đạo chuẩn
 
 Chuyển đạo được định nghĩa là cách mắc một cặp điện cực, gồm một điện cực dương (hay điện cực thăm dò) và một điện cực âm để ghi nhận sự thay đổi điện thế giữa hai vị trí khác nhau trên bề mặt cơ thể. Để ghi điện tâm đồ bình thường, người ta sử dụng các hệ thống chuyển đạo được định hướng trên một vài mặt phẳng của cơ thể. Lực điện học của tim tại một thời điểm nào đó có thể được biểu diễn bằng một vector ba chiều. Một hệ thống chuyển đạo được định hướng trong một mặt phẳng cho phép ghi được hình chiếu của vector ba chiều ấy trên mặt phẳng đó. ECG gồm 12 chuyển đạo, trong đó có 6 chuyển đạo chi (limb leads) và 6 chuyển đạo trước ngực (precordial leads).
 
@@ -3101,11 +3101,11 @@ Mối quan hệ giữa các chuyển đạo lưỡng cực và chuyển đạo �
 - II
 - aVF
 
-### 4.1.2. Chuyển đạo trước ngực (V1, V2, V3, V4, V5, V6)
+### Chuyển đạo trước ngực (V1, V2, V3, V4, V5, V6)
 
 Điện cực thăm dò để ở các vị trí định trước ở trước ngực: V1 cách bờ phải xương ức 2 cm trên khe liên sườn 4; V2 cách bờ trái xương ức 2 cm trên khe liên sườn 4; V3 giữa V2 và V4; V4 là điểm gặp giữa đường giữa xương đòn với khe liên sườn 5; V5 là điểm gặp giữa đường nách trước và khe liên sườn 5; V6 là điểm gặp giữa đường nách giữa và khe liên sườn 5. Chuyển đạo V1, V2 có điện cực thăm dò đặt ở vùng thành ngực sát ngay trên mặt thất phải, phản ánh các biến đổi điện thế của thất phải nên được gọi là chuyển đạo trước tim phải. Các chuyển đạo V5, V6 đặt ở thành ngực sát trên thất trái, được gọi là chuyển đạo trước tim trái, phản ánh các biến đổi điện thế của thất trái. Các chuyển đạo V3, V4 phản ánh các biến đổi điện thế ở mỏm tim.
 
-### 4.2. Điện tâm đồ bình thường
+### Điện tâm đồ bình thường
 
 - **Sóng P:** sóng khử cực hai nhĩ
 - **Khoảng PR:** thời gian dẫn truyền xung từ nhĩ đến thất
@@ -3173,19 +3173,19 @@ ThS.BS. Đặng Huỳnh Anh Thư
 4. *Định nghĩa cung lượng tim, phân suất tống máu.*
 5. *Trình bày các yếu tố điều hòa cung lượng tim.*
 
-## 1. CHU CHUYỂN TIM
+## CHU CHUYỂN TIM
 
 Có thể chia chuỗi hoạt động co bóp nhịp nhàng liên tục của tim thành từng chu kỳ lặp đi lặp lại riêng rẽ. Mỗi chu kỳ hoạt động này được gọi là một chu chuyển tim. Chu chuyển tim là khoảng thời gian từ cuối kỳ co thắt này đến cuối kỳ co thắt kế tiếp. Tim có vai trò như một máy bơm, vừa hút vừa đẩy máu. Một chu chuyển tim gồm hai giai đoạn: (1) tâm thu có nhiệm vụ co bóp đẩy máu đi và (2) tâm trương với nhiệm vụ hút máu về tim.
 
-### 1.1. Các hiện tượng trong chu chuyển tim
+### Các hiện tượng trong chu chuyển tim
 
-#### 1.1.1. Tâm thu
+#### Tâm thu
 
-##### 1.1.1.1. Tâm nhĩ thu
+##### Tâm nhĩ thu
 
 Tâm nhĩ thu là kết quả của sự lan tỏa sóng điện thế dẫn nhịp từ nút xoang ra toàn bộ hai tâm nhĩ. Hiện tượng tâm nhĩ thu bắt đầu xảy ra ngay đỉnh sóng P trên điện tâm đồ. Thời gian tâm nhĩ thu là 0,1 giây. Có những đợt sóng co thắt gần như sóng nhu động ở tâm nhĩ và tâm nhĩ co lại đẩy máu xuống tâm thất. Lúc này van nhĩ thất vẫn còn đang mở, tâm nhĩ co đẩy 30% tổng lượng máu về tâm thất trong toàn thời kỳ tâm trương. Máu từ tâm nhĩ xuống tâm thất gây ra những dao động nhỏ tạo nên tiếng tim thứ tư trên tâm thanh đồ. Khi tâm nhĩ thu, áp suất của tâm nhĩ tăng lên tạo sóng a trên đường biểu diễn áp suất tâm nhĩ. Sau khi co, tâm nhĩ dãn ra trong suốt thời gian còn lại của chu chuyển tim (0,7 giây).
 
-##### 1.1.1.2. Tâm thất thu
+##### Tâm thất thu
 
 Tâm thất thu là kết quả co cơ khi sóng điện thế lan khắp tâm thất. Thời gian tâm thất thu là 0,3 giây, được tính từ lúc đóng van nhĩ thất đến lúc đóng van bán nguyệt, gồm hai giai đoạn:
 
@@ -3225,7 +3225,7 @@ Hình 8.1. Chu chuyển tim (cardiac cycle). Vòng tròn ngoài tượng trưng 
 
 Hình 8.2. Chu chuyển tim: (A) Tâm thu, (B) Tâm trương
 
-## 1.2. Mối liên hệ áp suất và thể tích trong chu chuyển tim
+## Mối liên hệ áp suất và thể tích trong chu chuyển tim
 
 [Hình: Đường biểu diễn mối quan hệ giữa áp suất và thể tích trong chu chuyển tim]
 Trục tung: Áp suất (mmHg), các mốc 0, 15, 60, 120, 180.
@@ -3245,11 +3245,11 @@ Các chú thích trên biểu đồ:
 
 **Hình 8.3.** Đường biểu diễn mối quan hệ giữa áp suất và thể tích trong chu chuyển tim
 
-## 1.3. Điện tâm đồ trong chu chuyển tim
+## Điện tâm đồ trong chu chuyển tim
 
 Điện tâm đồ bình thường, trong Hình 8.3 có các sóng P, Q, R, S, T. Đây là các điện thế do tim phát ra và ghi được từ các điện cực đặt ở bề mặt cơ thể. Sóng P tạo nên bởi sự khử cực tỏa ra khắp tâm nhĩ, ngay sau sóng P là tâm nhĩ co, làm tăng nhẹ áp suất ở tâm nhĩ. Khoảng 0,16 giây sau khi bắt đầu sóng P, xuất hiện phức bộ QRS do khử cực thất. Khử cực này gây hiện tượng cơ học co tâm thất làm tăng vọt áp suất trong tâm thất. Sự co tâm thất bắt đầu sau một chút so với lúc bắt đầu phức bộ QRS. Cuối cùng là sóng T, đây là giai đoạn tái cực của tâm thất khi các sợi cơ thất bắt đầu dãn. Tuy nhiên, sóng T xuất hiện sớm một chút so với lúc kết thúc giai đoạn tâm thất co.
 
-## 1.4. Các trị số áp suất trong tim, trong các động mạch và tĩnh mạch đồ
+## Các trị số áp suất trong tim, trong các động mạch và tĩnh mạch đồ
 
 Sau đây là trị số áp suất (P) máu trong tim và các động mạch:
 
@@ -3281,7 +3281,7 @@ Sau đây là trị số áp suất (P) máu trong tim và các động mạch:
 
 Đồ thị áp suất ở tâm nhĩ và ở các tĩnh mạch gần tim như ở Hình 8.4 có ba sóng a, c và v. Biến động áp suất ở các tĩnh mạch gần tim phản ánh tình trạng áp suất trong nhĩ trái nên có thể dùng đồ thị tĩnh mạch cảnh để theo dõi chu chuyển tim. Hiện nay, với những kĩ thuật hiện đại, chính xác, tiện lợi như siêu âm, thông tin, người ta ít dùng tĩnh mạch cảnh đó. Sóng a là do tâm nhĩ thu, áp suất ở tâm nhĩ phải tăng $4-6\text{ mmHg}$, áp suất ở tâm nhĩ trái tăng $7-8\text{ mmHg}$. Sóng c xuất hiện khi tâm thất bắt đầu co, áp suất trong tâm thất tăng đẩy van nhĩ thất phồng về phía tâm nhĩ gây nên sự tăng nhẹ áp suất tâm nhĩ. Sóng v xuất hiện cuối giai đoạn tâm thất thu. Trong khi tâm thất thu, van nhĩ thất đóng, dòng máu vẫn được chảy đều đặn từ tĩnh mạch về tim. Khi kết thúc giai đoạn tâm thất thu chuyển sang giai đoạn tâm trương, áp suất tâm thất giảm làm van nhĩ thất mở ra, lượng máu dự trữ ở tâm nhĩ chảy về thất nhanh chóng làm áp suất tâm nhĩ giảm đột ngột, đồ thị đi xuống làm nổi gồ lên sóng v.
 
-## 2. MỐI LIÊN QUAN GIỮA TIẾNG TIM VÀ SỰ CO BÓP CỦA TIM
+## MỐI LIÊN QUAN GIỮA TIẾNG TIM VÀ SỰ CO BÓP CỦA TIM
 
 Khi dùng ống nghe để nghe tim, sẽ không nghe được tiếng mở van, vì quá trình mở van tương đối chậm nên không tạo nên âm thanh. Tuy nhiên, khi van đóng, các lá van và dịch xung quanh rung lên dưới tác động của sự thay đổi áp suất đột ngột sẽ tạo thành tiếng lan đi khắp lồng ngực.
 
@@ -3293,21 +3293,21 @@ Tương tự, tiếng T2 cũng có hai thành phần. Thành phần thứ nhất
 
 Tiếng tim thứ ba T3 và thứ tư T4 ở người khỏe mạnh bình thường chỉ thể hiện trên tâm thanh đồ, không nhận biết được khi nghe. Khi nghe được các tiếng này gợi ý có sự dàn bất thường của thất, thường đi kèm với tình trạng suy tim.
 
-## 3. CUNG LƯỢNG TIM
+## CUNG LƯỢNG TIM
 
-### 3.1. Định nghĩa
+### Định nghĩa
 
 Cung lượng tim ($\text{CO: cardiac output}$) là lượng máu do tim bơm ra trong một phút. Cung lượng tim được tính theo công thức $\text{CO} = \text{HR} \times \text{SV}$; với $\text{HR}$ là nhịp tim ($\text{heart rate}$).
 
 SV là thể tích nhát bóp (stroke volume). Ở người bình thường, $\text{CO} = 80\text{ mL} \times 70\text{ l/ph} = 5.600\text{ mL/ph}$.
 
-## 3.2. Biến đổi sinh lý của cung lượng tim
+## Biến đổi sinh lý của cung lượng tim
 
 Cung lượng tim thay đổi theo hoạt động của cơ thể. Các yếu tố ảnh hưởng trực tiếp đến cung lượng tim là mức chuyển hóa cơ bản của cơ thể, hoạt động thể lực, tuổi và kích cỡ cơ thể. Tuổi ảnh hưởng đến cung lượng tim do tuổi càng tăng thì hoạt động cơ thể càng giảm. Ở người nam, trẻ, khỏe mạnh, cung lượng tim khoảng $5,6\text{ l/phút}$ ($\text{CO} = 80\text{ mL} \times 70\text{ l/phút} = 5.600\text{ mL/phút}$), ở nữ khoảng $4,9\text{ L/phút}$. Cung lượng tim trung bình ở người trưởng thành khi nghỉ ngơi thường ổn định ở khoảng $5\text{ L/phút}$.
 
 Cung lượng tim tăng khi lo lắng, bị kích thích ($50 - 100\%$); ăn ($30\%$); vận động ($70\%$); nhiệt độ môi trường cao; có thai; epinephrine; histamin. Cung lượng tim giảm khi tư thế nằm chuyển sang ngồi hay đứng đột ngột, nhịp tim nhanh, bệnh tim.
 
-## 3.3. Các yếu tố điều hòa cung lượng tim
+## Các yếu tố điều hòa cung lượng tim
 
 **Sơ đồ: Tương tác giữa các yếu tố điều hòa cung lượng tim và huyết áp động mạch**
 - Hậu tải --> Co thắt cơ --> Sự rút ngắn sợi cơ tim
@@ -3317,9 +3317,9 @@ Cung lượng tim tăng khi lo lắng, bị kích thích ($50 - 100\%$); ăn ($3
 
 [Hình: Hình 8.5. Tương tác giữa các yếu tố điều hòa cung lượng tim và huyết áp động mạch]
 
-## 3.4. Phương pháp đo cung lượng tim
+## Phương pháp đo cung lượng tim
 
-### 3.4.1. Phương pháp Fick
+### Phương pháp Fick
 
 Ứng dụng định luật bảo toàn khối lượng: Lượng oxy từ động mạch phổi vào mao mạch phổi cộng với lượng oxy từ phế nang vào mao mạch phổi thì bằng lượng oxy trong tĩnh mạch phổi.
 
@@ -3338,11 +3338,11 @@ Phổi
 
 Theo Hình 8.6 cho thấy máu từ tim phải lên phổi có nồng độ oxy là $160\text{ mL/L}$, máu từ tim trái có nồng độ oxy là $200\text{ mL/L}$. Như vậy, ta thấy mỗi lít máu qua phổi hấp thu được $40\text{ mL}$ oxy. Trong 1 phút, lượng oxy được hấp thụ từ phổi vào mạch máu phổi $200\text{ mL}$, như vậy cần 5 lít máu qua phổi mỗi phút để hấp thu hết $200\text{ mL}$ oxy. Đố chính là cách tính cung lượng tim. Áp dụng phương pháp Fick trên lâm sàng: lượng oxy tiêu thụ được tính khi đo thể tích và nồng độ oxy trong khí thở ra trong một đơn vị thời gian, $C_{aoi}$ được đo từ một mẫu máu động mạch ngoại biên, $C_{v02}$ được đo từ máu tĩnh mạch trộn bằng cách luồn ống thông Swanz Ganz vào tĩnh mạch cánh tay, qua tĩnh mạch dưới đòn, xuống nhĩ phải, thất phải và dừng lại ở động mạch phổi.
 
-## 3.4.2. Phương pháp pha loãng chất chỉ thị
+## Phương pháp pha loãng chất chỉ thị
 
 Phương pháp pha loãng chất chỉ thị màu được dùng rộng rãi để đo cung lượng tim ở người. Một lượng chất chỉ thị màu biết trước được chích nhanh vào một tĩnh mạch lớn hay vào tim phải. Máu động mạch được lấy mẫu liên tục để đo nồng độ chất màu và vẽ đường cong nồng độ chất chỉ thị màu theo thời gian.
 
-## 3.4.3. Phương pháp pha loãng nhiệt (PiCCO)
+## Phương pháp pha loãng nhiệt (PiCCO)
 
 Dùng chất chỉ thị màu có hạn chế là không đo được nhiều lần khi nồng độ chất chỉ thị màu đã tăng cao trong cơ thể. Do đó, phương pháp pha loãng nhiệt được dùng thường xuyên hơn. Nhiệt độ và thể tích nước muối được đo trước khi chích. Cho một ống thông vào tĩnh mạch ngoại biên vào đến động mạch phổi, đầu ống có thiết bị ghi sự thay đổi nhiệt độ, cách đầu ống vài cm có một cái lỗ. Khi đầu ống ở động mạch phổi, lỗ này nằm trong hoặc gần nhĩ phải. Nước muối lạnh được chích nhanh vào nhĩ phải, sự thay đổi nhiệt độ sẽ được ghi lại.
 
@@ -3361,7 +3361,7 @@ Các nhãn trong hình:
 - Cáp huyết áp
 - PiCCO
 
-### 3.4.4. Siêu âm tim
+### Siêu âm tim
 
 Cung lượng tim được tính bằng khối lượng máu bơm ra của mỗi lần đập nhân với tần số tim. Nếu như van tim không bị hở và các shunt ở trong tim thì khối lượng máu chảy qua van hai lá, van ba lá, van động mạch chủ và van động mạch phổi trong mỗi lần đập đều bằng nhau và có thể dùng để tính cung lượng tim. Khi một van tim nào đó bị hở thì không thể dùng khối lượng máu ra qua van đó để tính cung lượng tim được vì dòng máu vào đại tuần hoàn sẽ nhỏ hơn là dòng máu chảy qua van bị hở. Để xác định lượng máu chảy qua một van tim, ta phải dựa vào siêu âm 2D để đo diện tích mà dòng máu chảy qua. Sau đó, dùng siêu âm Doppler để đo tích phân thời gian tốc độ dòng chảy tại chỗ ta đo diện tích và dựa vào phương trình thủy động học để tính lượng máu chảy qua vị trí đó trong mỗi lần đập của tim. Thông thường, người ta hay sử dụng động mạch chủ và van hai lá để tính cung lượng tim, vì mọi sự đo đạc ở trên hai van này dễ dàng hơn là trên các van ba lá và động mạch phổi.
 
@@ -3411,13 +3411,13 @@ ThS.BS. Đặng Huỳnh Anh Thư
 2. Trình bày cơ chế thể dịch trong điều hòa hoạt động nút xoang và co bóp cơ tim.
 3. Trình bày định luật Starling và ảnh hưởng của nhịp tim lên sự co bóp cơ tim.
 
-## 1. ĐIỀU HÒA HOẠT ĐỘNG NÚT XOANG
+## ĐIỀU HÒA HOẠT ĐỘNG NÚT XOANG
 
-### 1.1. Cơ chế thần kinh
+### Cơ chế thần kinh
 
-#### 1.1.1. Hệ thần kinh thực vật
+#### Hệ thần kinh thực vật
 
-##### 1.1.1.1. Phó giao cảm
+##### Phó giao cảm
 
 Các sợi phó giao cảm tim bắt nguồn từ hành não trong các tế bào ở nhân lưng thần kinh X và nhân hoài nghi. Các dây X đi xuống cổ gần với động mạch cảnh chung và sau đó qua trung thất tiếp hợp với các tế bào hạch nằm ở ngoại tâm mạc hay trong thành tim. Hầu hết các tế bào hạch của tim nằm gần nút xoang và mô dẫn truyền nhĩ - thất.
 
@@ -3439,7 +3439,7 @@ Hóa chất trung gian là **norepinephrin**.
 
 Giao cảm bên trái có tác dụng làm tăng co bóp nhiều hơn tăng nhịp. Giao cảm bên phải có tác dụng làm tăng nhịp nhiều hơn tăng co bóp.
 
-## 1.1.2. Các trung tâm cao hơn
+## Các trung tâm cao hơn
 
 - Vỏ não: các trung tâm điều hòa chức năng tim hầu hết ở nửa trước của não, thùy trán, vỏ não thị giác, vỏ não tiền vận động, phần trước thùy thái dương.
 - Đồi thị: kích thích các nhân đường giữa, nhân bụng, nhân trong làm tăng nhịp tim.
@@ -3447,9 +3447,9 @@ Giao cảm bên trái có tác dụng làm tăng co bóp nhiều hơn tăng nh�
 - Gian não: vùng H2 của Forel khi bị kích thích làm tim đập nhanh.
 - Hành não: có vùng có tác dụng kích thích, có vùng có tác dụng ức chế.
 
-## 1.1.3. Các phản xạ
+## Các phản xạ
 
-### 1.1.3.1. Phản xạ thụ thể áp suất (áp thụ quan)
+### Phản xạ thụ thể áp suất (áp thụ quan)
 
 Thụ thể áp suất là các thụ thể nằm ở các động mạch lớn, chủ yếu là ở quai động mạch chủ và xoang cảnh. Các thụ thể này bị kích thích bởi sự tăng áp suất máu trong động mạch. Khi áp suất trong máu tăng, xung động từ thụ thể áp suất sẽ theo dây thần kinh X và IX về hành não, kích thích trung tâm ức chế tim ở hành não, làm tim đập chậm và huyết áp giảm. Khi áp suất trong máu giảm sẽ không kích thích áp thụ quan, làm giảm tín hiệu X, IX về hành não, từ đó giảm tin hiệu của trung tâm ức chế tim nên tim đập nhanh và huyết áp tăng lên.
 
@@ -3459,15 +3459,15 @@ Như vậy, khi huyết áp tăng, nhịp tim sẽ giảm và ngược lại. Tu
 
 **Hình 9.2. Phản xạ thụ thể áp suất**
 
-### 1.1.3.2. Phản xạ do thụ thể ở tâm thất
+### Phản xạ do thụ thể ở tâm thất
 
 Các thụ thể cảm giác nằm gần nội tâm mạc của thất gây phản xạ giống các thụ thể áp suất ở động mạch. Kích thích các thụ thể trong nội tâm mạc làm giảm nhịp tim và sức cản ngoại biên. Các thụ thể tâm thất bị kích thích bởi các kích thích cơ học và hóa học nhưng chức năng sinh lý chưa rõ.
 
-### 1.1.3.3. Phản xạ Bainbridge và phản xạ nhĩ
+### Phản xạ Bainbridge và phản xạ nhĩ
 
 Khi truyền dịch hoặc khi máu dồn về tim nhiều, nếu nhịp tim trước khi truyền nhỏ hơn 140 lần/phút, nhịp sẽ tăng. Sự tăng nhịp tim này xảy ra có kèm theo hoặc không tăng huyết áp. Sự tăng nhịp xảy ra khi áp suất tĩnh mạch trung ương tăng đủ để làm dãn tim phải, làm căng vùng Bainbridge (vùng quanh hai tĩnh mạch chủ đổ vào nhĩ phải) nơi có các thụ thể áp suất. Từ đây phát ra các xung động đi theo các sợi cảm giác của dây X về hành não làm ức chế dây X xuống tim. Do đó, tim đập nhanh để đẩy hết lượng máu ứ ở tim phải. Tác dụng của phản xạ Bainbridge là đẩy máu ứ đọng ở tâm nhĩ phải và tác dụng này bị mất khi cắt đứt dây X ở hai bên.
 
-### 1.1.3.4. Vai trò của hô hấp đối với nhịp tim
+### Vai trò của hô hấp đối với nhịp tim
 
 Nhịp tim tăng khi hít vào, giảm khi thở ra. Có hai yếu tố ảnh hưởng đến nhịp tim do hô hấp:
 
@@ -3502,25 +3502,25 @@ Phản xạ thụ thể hóa học ngoại biên có ở xoang cảnh và quai �
 
 Đáp ứng với thụ thể hóa học ở ngoại biên là do hai cơ chế: (1) cơ chế phản xạ: kích thích thụ thể hóa học có tác dụng kích thích trung tâm X ở hành não, do đó, làm chậm nhịp; (2) cơ chế thứ phát: kích thích thụ thể hóa học ở động mạch cảnh làm tăng thông khí và độ sâu của hô hấp, làm căng phổi và giảm $\text{CO}_2$ trong máu, do đó, gây ức chế trung tâm X ở hành não làm tim đập nhanh. Tác dụng này thay đổi theo kích thích hô hấp.
 
-## 1.2. Cơ chế thể dịch
+## Cơ chế thể dịch
 
-### 1.2.1. Hormone: tủy thượng thận, tuyến giáp, tuyến tụy (glucagon) làm tăng nhịp tim.
+### Hormone: tủy thượng thận, tuyến giáp, tuyến tụy (glucagon) làm tăng nhịp tim.
 
-### 1.2.2. Khí hô hấp trong máu: giảm oxy trong máu làm tim đập nhanh. Tăng $\text{CO}_2$ trong máu làm tim đập nhanh và nếu $\text{CO}_2$ trong máu tăng quá cao thì tim ngưng đập.
+### Khí hô hấp trong máu: giảm oxy trong máu làm tim đập nhanh. Tăng $\text{CO}_2$ trong máu làm tim đập nhanh và nếu $\text{CO}_2$ trong máu tăng quá cao thì tim ngưng đập.
 
-### 1.2.3. Các ion trong máu: $\text{K}^+$ tăng gây rối loạn nhịp, $\text{Ca}^{2+}$ cao gây ngưng đập ở kỳ tâm thu.
+### Các ion trong máu: $\text{K}^+$ tăng gây rối loạn nhịp, $\text{Ca}^{2+}$ cao gây ngưng đập ở kỳ tâm thu.
 
-## 1.3. Cơ chế khác: nhiệt độ tăng làm tăng nhịp tim.
+## Cơ chế khác: nhiệt độ tăng làm tăng nhịp tim.
 
-# 2. ĐIỀU HÒA HOẠT ĐỘNG CƠ TIM
+# ĐIỀU HÒA HOẠT ĐỘNG CƠ TIM
 
 Một người khi nghỉ, tim bơm đi khoảng $4-6$ lít máu mỗi phút. Khi vận động nặng, lưu lượng có thể tăng gấp $4 - 7$ lần. Tim có thể thích nghi với nhu cầu đó là nhờ hai cơ chế cơ bản: (1) tự điều hòa lực co cơ tim theo lượng máu về tim và (2) điều hòa do các yếu tố ngoài tim.
 
-## 2.1. Điều hòa bên trong chức năng cơ tim
+## Điều hòa bên trong chức năng cơ tim
 
 Tim có khả năng phát nhịp mà không cần có điều hòa thần kinh hay thể dịch. Cơ tim có khả năng thích ứng với sự thay đổi các tình huống huyết động học bằng cơ chế nội tại bên trong chức năng tim. Các thực nghiệm trên tim đã cắt thần kinh cho thấy tim có khả năng điều chỉnh tốt khi bị stress.
 
-### 2.1.1. Điều hòa bằng cơ chế Frank–Starling
+### Điều hòa bằng cơ chế Frank–Starling
 
 Năm 1895, Frank mô tả đáp ứng của tim ếch cô lập theo sự thay đổi của tải trọng trên sợi cơ tim ngay trước khi co thắt (tiền tải). Ông nhận xét như sau: khi tiền tải tăng, tim đáp ứng bằng cách co mạnh hơn. Năm 1914, Starling mô tả đáp ứng bên trong tim theo sự thay đổi áp suất ở động mạch chủ và nhĩ phải bằng thí nghiệm tim phổi tách rời.
 
@@ -3560,7 +3560,7 @@ Rối loạn nhịp tim cũng làm thay đổi thể tích tâm thất và liên
 
 Cơ chế Frank - Starling giữ cân bằng chính xác cho lượng máu do thất trái và thất phải bơm ra ngoài. Vì hai tâm thất được sắp xếp trong một chu trình kín, chỉ một sự thay đổi không cân bằng giữa lưu lượng thất trái và thất phải sẽ gây rối loạn huyết động.
 
-## 2.1.2. Điều hòa bởi nhịp tim
+## Điều hòa bởi nhịp tim
 
 Thay đổi tần số co bóp sẽ làm thay đổi lực phát sinh do cơ. Khi nhịp tim giảm, lực co cơ sẽ tăng. Sự tăng từ từ của lực phát sinh khi nhịp tim giảm là do tăng từ từ nồng độ $\text{Ca}^{++}$ trong tế bào. Ion $\text{Ca}^{++}$ vào cơ tim trong giai đoạn bình nguyên. Khi khoảng cách giữa các nhịp kéo dài, thời gian bình nguyên trong một phút tăng, làm tăng $\text{Ca}^{++}$ trong tế bào.
 
@@ -3570,27 +3570,27 @@ Sự thay đổi thoáng qua của khoảng cách giữa các nhịp cũng ảnh
 
 Sự tăng nhịp tim ở mức độ tối ưu sẽ làm tăng lưu lượng tim. Nhịp tim tối ưu đó vào khoảng $150 - 170$ lần/phút. Nếu nhịp tim tăng cao hơn nữa thì lưu lượng tim sẽ giảm do tim đập quá nhanh, chu kỳ tim ngắn lại, thời gian tâm trương quá ngắn không đủ cho máu trở về tim.
 
-## 2.2. Điều hòa ngoại sinh đối với chức năng tim
+## Điều hòa ngoại sinh đối với chức năng tim
 
-### 2.2.1. Điều hòa bằng cơ chế thần kinh
+### Điều hòa bằng cơ chế thần kinh
 
-#### 2.2.1.1. Giao cảm
+#### Giao cảm
 
 Hệ giao cảm làm tăng tính co bóp của tâm nhĩ và tâm thất. Giao cảm bên trái có tác dụng trên co bóp tâm thất mạnh hơn giao cảm bên phải. Chất trung gian là norepinephrine hay catecholamin trong máu tác dụng trên thụ thể $\beta$ ở màng tế bào cơ tim. Phản ứng này kích hoạt adenyl cyclaz làm tăng AMP vòng. Do đó, protein kinaz được kích hoạt làm thuận lợi cho việc phosphoryl hóa nhiều protein trong tế bào cơ tim, điều này kích hoạt các kênh $\text{Ca}^{++}$ trong màng tế bào cơ tim. Kích hoạt kênh $\text{Ca}^{++}$ làm tăng dòng $\text{Ca}^{++}$ đi vào trong giai đoạn bình nguyên, nhiều $\text{Ca}^{++}$ được phóng thích từ lưới nội bào, làm tăng co cơ.
 
-## 2.2.1.2. Phó giao cảm
+## Phó giao cảm
 
 Acetylcholin được phóng thích bởi hệ phó giao cảm tác dụng trên thụ thể muscarinic trong màng tế bào cơ tim, phản ứng này ức chế men adenyl cyclaz. Hậu quả là giảm nồng độ AMP vòng trong tế bào, giảm độ dẫn $\text{Ca}^{++}$ qua màng tế bào và làm giảm tính co bóp của cơ. Acetylcholin từ đầu tận cùng của dây phó giao cảm cũng ức chế sự phóng thích norepinephrine từ đầu tận cùng giao cảm lân cận.
 
 [Hình: 9.9. Kích thích giao cảm làm tăng áp suất tối đa trong thất trái (trái). Kích thích dây X làm giảm áp suất tối đa thất trái (phải)]
 
-## 2.2.1.3. Phản xạ thụ thể áp suất
+## Phản xạ thụ thể áp suất
 
 Kích thích thụ thể áp suất xoang cảnh và quai động mạch chủ có thể làm giảm sức co bóp của cơ tim. Khi áp suất trong máu tăng, xung động từ thụ thể áp suất sẽ theo dây thần kinh X và IX về hành não, kích thích trung tâm ức chế tim ở hành não, làm giảm sức co bóp cơ tim.
 
-## 2.2.2. Điều hòa hóa học (thể dịch)
+## Điều hòa hóa học (thể dịch)
 
-### 2.2.2.1. Hormone
+### Hormone
 
 - **Hormone thượng thận**
 - **Hormone tủy thượng thận**: hormone chính mà tủy thượng thận bài tiết là epinephrin. Nồng độ epinephrin trong máu càng tăng, áp suất tâm thất càng tăng, tính co bóp càng tăng.
@@ -3656,7 +3656,7 @@ ThS.BS. Đặng Huỳnh Anh Thư
 5. Trình bày chức năng tĩnh mạch và các yếu tố giúp máu về tim.
 6. Trình bày chức năng hệ bạch huyết.
 
-## 1. CÁC THÀNH PHẦN CHỨC NĂNG CỦA HỆ MẠCH
+## CÁC THÀNH PHẦN CHỨC NĂNG CỦA HỆ MẠCH
 
 Máu đi nuôi cơ thể là do lưu chuyển trong hệ thống mạch máu. Mạch máu là một hệ thống kín, dẫn máu từ tim đến các tổ chức trong cơ thể và dẫn máu trở lại tim. Thành phần của hệ mạch bao gồm động mạch, mao mạch và tĩnh mạch.
 
@@ -3668,7 +3668,7 @@ Tiểu tĩnh mạch thu gom máu từ mao mạch sau khi đã được trao đ�
 
 Tiểu động mạch, mao mạch và tiểu tĩnh mạch gọi chung là hệ vi tuần hoàn.
 
-### 1.1. Tổng thiết diện (A)
+### Tổng thiết diện (A)
 
 Tổng thiết diện của các phần của hệ mạch phân bố như sau: động mạch chủ 2,5 cm², tiểu động mạch 40 cm², mao mạch 2.500 cm², tiểu tĩnh mạch 250 cm², tĩnh mạch chủ 8 cm². Như vậy, tĩnh mạch có thiết diện rộng hơn động mạch khoảng gấp bốn lần.
 
@@ -3858,15 +3858,15 @@ Hình 10.5. Biểu đồ dao động áp suất ở mạch máu
 
 Trong tăng huyết áp mạn tính, đường biểu diễn áp suất – thể tích của người bệnh không phải là đường thẳng mà là hình cong. Nếu cung lượng tim cũng không đổi, tăng TPR làm tăng huyết áp trung bình (từ P2 lên P5). Nếu độ tăng thể tích (V4 – V3) bằng với độ tăng làm chứng (V2 – V1), hiệu áp (P6 – P4) khi TPR cao lại lớn hơn (P3 – P1) khi TPR bình thường. Độ tăng huyết áp tâm thu (P6 – P3) lớn hơn độ tăng huyết áp tâm trương (P4 – P1). Do đó, tăng TPR sẽ làm tăng huyết áp tâm thu nhiều hơn là huyết áp tâm trương.
 
-## 2.3.5. Những biến đổi sinh lý của huyết áp
+## Những biến đổi sinh lý của huyết áp
 
-### 2.3.5.1. Tuổi: tuổi càng cao, huyết áp càng tăng, mức độ tăng huyết áp song song với độ xơ cứng động mạch, tức là tăng huyết áp tâm trương, sau đó là tăng huyết áp tâm thu.
+### Tuổi: tuổi càng cao, huyết áp càng tăng, mức độ tăng huyết áp song song với độ xơ cứng động mạch, tức là tăng huyết áp tâm trương, sau đó là tăng huyết áp tâm thu.
 
-### 2.3.5.2. Trọng lực: với độ đậm đặc bình thường của máu, ở vị trí đứng thẳng, huyết áp trung bình ở động mạch ngang tim là 100 mmHg. Do ảnh hưởng của trọng lực, động mạch cao hơn tim 1 cm thì huyết áp giảm $0,77\text{ mmHg}$, động mạch thấp hơn tim 1 cm thì huyết áp tăng $0,77\text{ mmHg}$. Ví dụ: huyết áp trung bình của động mạch lớn ở đầu, cách tim $50\text{ cm} = 100 - (0,77 \times 50) = 62\text{ mmHg}$. Huyết áp trung bình của động mạch lớn ở chân, cách tim $105\text{ cm} = 100 + (0,77 \times 105) = 180\text{ mmHg}$.
+### Trọng lực: với độ đậm đặc bình thường của máu, ở vị trí đứng thẳng, huyết áp trung bình ở động mạch ngang tim là 100 mmHg. Do ảnh hưởng của trọng lực, động mạch cao hơn tim 1 cm thì huyết áp giảm $0,77\text{ mmHg}$, động mạch thấp hơn tim 1 cm thì huyết áp tăng $0,77\text{ mmHg}$. Ví dụ: huyết áp trung bình của động mạch lớn ở đầu, cách tim $50\text{ cm} = 100 - (0,77 \times 50) = 62\text{ mmHg}$. Huyết áp trung bình của động mạch lớn ở chân, cách tim $105\text{ cm} = 100 + (0,77 \times 105) = 180\text{ mmHg}$.
 
-### 2.3.5.3. Chế độ ăn: ăn mặn quá, huyết áp tăng. Ăn nhiều thịt, huyết áp tăng do protein trong máu nhiều làm tăng độ nhớt.
+### Chế độ ăn: ăn mặn quá, huyết áp tăng. Ăn nhiều thịt, huyết áp tăng do protein trong máu nhiều làm tăng độ nhớt.
 
-### 2.3.5.4. Vận động: khi vận động, ở giai đoạn đầu huyết áp tăng do nhiều phản xạ xúc cảm trước vận động, sau đó huyết áp giảm dần, nhưng vẫn cao hơn bình thường. Lao động
+### Vận động: khi vận động, ở giai đoạn đầu huyết áp tăng do nhiều phản xạ xúc cảm trước vận động, sau đó huyết áp giảm dần, nhưng vẫn cao hơn bình thường. Lao động
 
 nặng nhọc, huyết áp giảm là dấu hiệu tim không đáp ứng nổi nhu cầu, không đủ hiệu lực hoàn thành chức năng bơm máu.
 
@@ -3941,15 +3941,15 @@ Khuếch tán là phương thức quan trọng nhất của trao đổi chất g
 
 Sự khuếch tán qua màng mao mạch ngoài hai loại áp suất trên còn tùy thuộc: kích thước của vật chất, tính thấm của thành mao mạch: khác nhau tùy loại mô, bậc thang nồng độ và nhịp độ khuếch tán chính qua màng mao mạch.
 
-## 3.2.2. Cơ chế ẩm bào
+## Cơ chế ẩm bào
 
 Nhiều chất có trọng lượng phân tử lớn (lớn hơn 7 nm) như phân tử lipoprotein, các phân tử polysaccharide lớn như dextran, proteoglycan không thể qua các khe. Chúng thường có thể qua màng một ít bằng cơ chế ẩm bào.
 
-## 3.2.3. Cơ chế siêu lọc
+## Cơ chế siêu lọc
 
 Động học của trao đổi chất qua thành mao mạch phụ thuộc bốn loại lực chi phối là áp suất thủy tĩnh mao mạch, áp suất thủy tĩnh dịch kẽ, áp suất keo mao mạch, áp suất keo dịch kẽ.
 
-### 3.2.3.1. Tại mao mạch
+### Tại mao mạch
 
 Áp suất lọc (net filtration pressure) tại mao mạch được tính như sau:
 
@@ -3987,7 +3987,7 @@ Như vậy, dịch và vật chất di chuyển từ mao mạch vào mô ở đ�
 
 Trung bình khoảng 24 lít dịch được lọc qua mao mạch mỗi ngày, chiếm khoảng 0,3% cung lượng tim. 85% dịch lọc được tái hấp thu trở lại mao mạch và phần còn lại qua hệ mạch bạch huyết.
 
-### 3.2.3.2. Tại mao mạch phổi
+### Tại mao mạch phổi
 
 Sự chuyển dịch = $k [(P_c + \pi_i) - (P_i + \pi_c)]$
 
@@ -3997,13 +3997,13 @@ Mao mạch phổi có tính thẩm đối với protein nhiều hơn các mao m�
 
 Do những đặc điểm trên, nước được hút từ phế nang vào mô kẽ và vào mao mạch do áp suất keo (25 – 28 mmHg) nên phế nang luôn được giữ khô ráo. Ngoài ra, một lượng dịch cũng được hút từ phế nang vào mô kẽ do áp suất âm trong mô kẽ. Những yếu tố nào làm tăng áp suất máu trong mao mạch phổi (cao hơn áp suất keo) hoặc làm tăng áp suất kẽ ở phổi, sẽ làm dịch vào phế nang và phế nang bị ứ nước, gây phù phổi.
 
-## 4. SINH LÝ TUẦN HOÀN TĨNH MẠCH
+## SINH LÝ TUẦN HOÀN TĨNH MẠCH
 
-### 4.1. Cấu trúc tĩnh mạch
+### Cấu trúc tĩnh mạch
 
 Thành tĩnh mạch cũng có ba lớp như động mạch. Tuy nhiên, tĩnh mạch có ít cơ trơn hơn động mạch, do đó, tĩnh mạch không thay đổi đường kính một cách chủ động như động mạch, nhưng lớp mô đàn hồi nhiều nên tĩnh mạch có thể nở lớn và có chức năng chứa máu dự trữ cho cơ thể (có đến 64% tổng lượng máu của hệ tuần hoàn nằm trong hệ tĩnh mạch). Ngoài ra, tĩnh mạch còn có chức năng bơm máu khi cần đến, ví dụ như trong trường hợp mất máu đột ngột, tĩnh mạch sẽ co đưa máu dự trữ ra dòng tuần hoàn duy trì áp suất cần thiết cho sự sống.
 
-### 4.2. Áp suất tĩnh mạch
+### Áp suất tĩnh mạch
 
 Máu từ khắp cơ thể đổ về nhĩ phải nên áp suất trong nhĩ phải được gọi là áp suất tĩnh mạch trung ương. Biến động áp suất trung ương sẽ ảnh hưởng đến toàn bộ hệ tĩnh mạch. Áp suất nhĩ phải là kết quả của lượng máu bơm ra khỏi nhĩ phải và lượng máu từ tĩnh mạch ngoại vi về. Áp suất này tăng khi (1) suy tim làm tim bơm yếu; (2) tăng thể tích máu như truyền máu lượng lớn; (3) tăng trương lực những tĩnh mạch lớn gây tăng áp tĩnh mạch ngoại vi; (4) dãn các tiểu động mạch làm tăng lượng máu sang tĩnh mạch. Do đó, điều hòa áp suất tĩnh mạch liên quan chặt chẽ với điều hòa lưu lượng tim.
 
@@ -4040,25 +4040,25 @@ Nhãn trong hình:
 - Áp suất tĩnh mạch (sóng a, c, v)
 - Điện tâm đồ (sóng P)
 
-### 4.3. Các yếu tố giúp máu về tim
+### Các yếu tố giúp máu về tim
 
-#### 4.3.1. Co thắt cơ
+#### Co thắt cơ
 
 Ở chi, tĩnh mạch được cơ xương bao bọc, khi cử động, các cơ co lại ép vào tĩnh mạch, đẩy máu chảy về tim. Khi đứng yên, dưới ảnh hưởng của trọng lực, áp suất tĩnh mạch ở chân là $85 - 90\text{ mmHg}$. Các co thắt nhịp nhàng của cơ chân khi đứng giúp đẩy máu về tim, sẽ làm áp suất tĩnh mạch ở chân thấp hơn $30\text{ mmHg}$. Trong trường hợp các van yếu, máu ứ lại các tĩnh mạch gây phù, nếu ứ thường xuyên sẽ gây dãn các tĩnh mạch ở chân.
 
-#### 4.3.2. Van tĩnh mạch
+#### Van tĩnh mạch
 
 Các van có trong các tĩnh mạch ở chi chỉ cho phép máu chảy một chiều về tim. Các van là những nếp lớn trong thành tĩnh mạch. Các tĩnh mạch lớn, các tĩnh mạch rất nhỏ, tĩnh mạch từ nào về và tĩnh mạch nội tạng không có van.
 
-#### 4.3.3. Cử động hô hấp
+#### Cử động hô hấp
 
 Khi hít vào, áp suất trong màng phổi giảm từ -2,5 mmHg đến -6 mmHg. Áp suất âm này truyền về các tĩnh mạch lớn và tâm nhĩ, làm áp suất tĩnh mạch trung ương dao động từ 6 mmHg khi thở ra đến 2 mmHg khi hít vào. Sự giảm áp suất tĩnh mạch khi hít vào, giúp máu về tim. Ngoài ra, khi hít vào, cơ hoành hạ xuống, áp suất trong bụng tăng ép máu về tim.
 
-#### 4.3.4. Lực bơm, hút của tim
+#### Lực bơm, hút của tim
 
 Ở các tĩnh mạch gần tim, lưu lượng tĩnh mạch dao động. Trong giai đoạn tâm thất thu, áp suất tâm nhĩ giảm đột ngột do van nhĩ – thất bị kéo xuống làm tăng dung tích của nhĩ. Tác dụng này làm hút máu từ tĩnh mạch ngoại biên về nhĩ, đóng góp một phần đáng kể vào việc hút máu về tim, nhất là khi nhịp tim nhanh. Khi tâm trương ở giai đoạn tim hút máu về nhanh, áp suất trong các buồng tim giảm, có tác dụng hút máu từ các tĩnh mạch đổ về tim.
 
-#### 4.3.5. Áp suất tĩnh mạch trong đầu
+#### Áp suất tĩnh mạch trong đầu
 
 Ở vị trí đứng, máu dễ dàng về tim. Áp suất các tĩnh mạch ở trên tim đều giảm do trọng lực. Ở trên vị trí áp suất bằng 0, các tĩnh mạch nông đều xẹp. Mức độ âm của áp suất tỉ lệ với khoảng cách thẳng đứng trên điểm xẹp của tĩnh mạch cổ nông ở cổ.
 
@@ -4076,9 +4076,9 @@ Khi hít vào, áp suất trong màng phổi giảm từ -2,5 mmHg đến -6 mmH
 - Tuần hoàn hệ thống
 - Áp suất máu 15 mmHg
 
-## 5. SINH LÝ TUẦN HOÀN MẠCH BẠCH HUYẾT
+## SINH LÝ TUẦN HOÀN MẠCH BẠCH HUYẾT
 
-### 5.1. Cấu tạo của hệ bạch huyết
+### Cấu tạo của hệ bạch huyết
 
 Hệ bạch huyết bao gồm mạch bạch huyết, mô bạch huyết, hạch bạch huyết, hạch họng, lá lách và tuyến ức.
 
@@ -4134,7 +4134,7 @@ Hầu hết dịch lọc từ mao động mạch vào khoảng kẽ tế bào s�
 
 Các hạch bạch huyết tròn, bầu dục hoặc hình hạt đậu phân bố dọc theo nhiều mạch bạch huyết. Trong các hạch có bạch huyết, bạch huyết vào và ra khỏi hạch thông qua các mạch bạch huyết. Các hạch bạch huyết nối với nhau thành từng chuỗi, nên bạch huyết ra khỏi hạch này sẽ được chuyển đến hạch khác và cứ tiếp tục thế. Các mao mạch bạch huyết tụ lại để tạo thành các mạch bạch huyết lớn hơn. Các mạch bạch huyết tụ vào tạo thành vòi bạch huyết lớn hơn, dẫn lưu cho các vùng chính của cơ thể. Các vòi bạch huyết trực tiếp đổ vào tĩnh mạch ngực hoặc liên kết lại để tạo thành các ống bạch huyết lớn rồi đổ vào tĩnh mạch ngực.
 
-## 5.2. Thành phần dịch bạch huyết
+## Thành phần dịch bạch huyết
 
 Thành phần của dịch bạch huyết tương tự như thành phần của dịch kẽ. Cùng với nước, bạch huyết chứa các chất tan lấy từ hai nguồn: (1) các chất trong huyết tương, như các ion, các chất dinh dưỡng, các khí, một số protein, đi từ mao mạch máu vào dịch kẽ và trở thành thành phần của bạch huyết và (2) các chất lấy từ các tế bào như các hormone, các enzyme và các chất thải, cũng được tìm thấy trong bạch huyết.
 
@@ -4142,31 +4142,31 @@ Nồng độ protein trong dịch kẽ của hầu hết các mô vào khoảng 
 
 Ngoài ra, một số phần tử lớn như vi khuẩn có thể chui qua khe hở giữa các tế bào nội mạc của mao mạch bạch huyết để đi vào bạch huyết. Khi qua các hạch bạch huyết, các phần tử này sẽ bị giữ lại và bị phá hủy. Bạch cầu lympho đi vào hệ thống tuần hoàn chủ yếu qua đường bạch huyết, vì vậy, có một số bạch cầu lympho trong bạch huyết của ống ngực.
 
-## 5.3. Lưu lượng bạch huyết
+## Lưu lượng bạch huyết
 
 Ở một người nghỉ ngơi, lưu lượng bạch huyết vào khoảng 120 mL/giờ nghĩa là bằng 1/120.000 tốc độ khuếch tán của dịch qua mao mạch. Lưu lượng bạch huyết chịu ảnh hưởng của hai yếu tố: áp suất dịch kẽ và mức độ hoạt động của bơm bạch huyết.
 
-### 5.3.1. Ảnh hưởng của áp suất dịch kẽ
+### Ảnh hưởng của áp suất dịch kẽ
 
 Áp suất dịch kẽ càng tăng thì lưu lượng bạch huyết càng tăng. Các yếu tố làm tăng áp suất kẽ sẽ làm tăng lưu lượng bạch huyết như: tăng áp suất thủy tĩnh mao mạch, giảm áp suất keo huyết tương, tăng nồng độ protein trong dịch kẽ, tăng tính thấm của mao mạch.
 
-### 5.3.2. Ảnh hưởng của bơm bạch huyết
+### Ảnh hưởng của bơm bạch huyết
 
 - Các tế bào nội mô của mao mạch bạch huyết chứa các sợi actomyosin làm cho các mao mạch bạch huyết bóp theo nhịp
 - Sự co của thành mạch bạch huyết
 - Các yếu tố bên ngoài ép lên mạch bạch huyết như: sự co cơ, sự vận động của các phần của cơ thể, các vật ở bên ngoài cơ thể đè ép lên các mô.
 
-## 5.4. Chức năng của hệ thống bạch huyết
+## Chức năng của hệ thống bạch huyết
 
-### 5.4.1. Cân bằng thể dịch, hấp thu protein
+### Cân bằng thể dịch, hấp thu protein
 
 Khoảng 24 lít dịch đi từ các mao mạch vào dịch kẽ mỗi ngày, trong đó chỉ có 85% đi từ dịch kẽ trở lại mao mạch. 15% còn lại đi vào các mạch bạch huyết trở về máu, nếu lượng dịch này vẫn ở trong dịch kẽ sẽ gây phù, khiến tổn thương mô. Hệ bạch huyết hoạt động như một cơ chế hỗ trợ đưa protein về lại hệ thống tuần hoàn. Do đó, hệ thống bạch huyết đóng vai trò quan trọng trong việc kiểm soát nồng độ protein trong dịch kẽ, thể tích dịch kẽ và áp suất dịch kẽ. Việc kiểm soát này được tiến hành theo cơ chế điều hòa ngược như sau: một lượng protein qua các lỗ của thành mao mạch thoát vào dịch kẽ, các protein này tích lại trong dịch kẽ làm tăng áp suất keo của dịch kẽ, do đó, kéo dịch từ mao mạch vào dịch kẽ. Áp suất dịch kẽ tăng lên sẽ làm tăng lưu lượng bạch huyết để lấy đi lượng protein ứ lại ở dịch kẽ đồng thời lấy đi khối lượng dịch thừa ra khỏi dịch kẽ.
 
-### 5.4.2. Hấp thu chất béo
+### Hấp thu chất béo
 
 Hệ bạch huyết hấp thụ các chất béo và các chất khác từ đường tiêu hóa. Các mạch bạch huyết gọi là các bạch mạch nằm ở lớp lót ruột non. Mỡ đi vào các bạch mạch và đi qua các mạch bạch huyết vào vòng tuần hoàn tĩnh mạch. Bạch huyết đi qua các mạch bạch huyết này, gọi là dưỡng trấp, có dạng sữa vì có chứa mỡ.
 
-#### 5.4.3. Bảo vệ
+#### Bảo vệ
 
 Các vi thể và các dị vật đổ vào bạch huyết và máu từ các hạch bạch huyết và lá lách. Các tế bào bạch huyết và các tế bào khác có khả năng tiêu hủy các vi thể và các dị vật này.
 
@@ -4220,17 +4220,17 @@ ThS.BS. Đặng Huỳnh Anh Thư
 
 Tuần hoàn ngoại biên chịu sự điều hòa của các cơ chế trung ương qua hệ thần kinh và tại chỗ bởi các điều kiện môi trường chung quanh mạch. Mức độ quan trọng của hai cơ chế này thay đổi tùy loại mô. Trong một vài vùng của cơ thể như da và nội tạng, lưu lượng máu được điều hòa chính yếu bởi cơ chế thần kinh, trong khi ở tim và não, cơ chế thần kinh ít quan trọng hơn. Các tiểu động mạch có sức cản lớn với dòng máu, nên giữ vai trò chính trong việc điều hòa lưu lượng máu vào mô.
 
-## 1. CƠ CHẾ ĐIỀU HÒA TẠI CHỖ
+## CƠ CHẾ ĐIỀU HÒA TẠI CHỖ
 
-### 1.1. Hiện tượng tự điều chỉnh và điều hòa do cơ
+### Hiện tượng tự điều chỉnh và điều hòa do cơ
 
 Trong một số mô, lưu lượng máu được điều hòa bởi hoạt động chuyển hóa của mô. Khi áp suất truyền vào mạch tăng, mạch co lại. Khi áp suất truyền vào mạch giảm, mạch giãn ra. Đây là cơ chế tự điều chỉnh lưu lượng máu vào mô của mạch, được giải thích là do cơ trơn thành mạch khi bị căng sẽ co lại và khi áp suất giảm thì giãn ra. Đáp ứng này độc lập với tế bào nội mô, vì đáp ứng giống nhau ở mạch còn nguyên vẹn và mạch bị lấy đi nội mô. Hiện tượng tự điều chỉnh này thấy rõ ở thận, màng ruột, cơ, não, gan, tim.
 
-### 1.2. Điều hòa qua trung gian tế bào nội mô
+### Điều hòa qua trung gian tế bào nội mô
 
 Kích thích tế bào nội mô gây đáp ứng của cơ trơn thành mạch. Tế bào nội mô thành mạch tiết ra endothelin là một polypeptid có tính co mạch. Khi tăng vận tốc máu, nội mô tiết ra chất gây giãn mạch là EDRF (Endothelial – derived relaxing factor).
 
-### 1.3. Điều hòa do cơ chế chuyển hóa
+### Điều hòa do cơ chế chuyển hóa
 
 Theo cơ chế chuyển hóa, lưu lượng máu được điều hòa bởi hoạt động chuyển hóa của mô.
 
@@ -4242,9 +4242,9 @@ Nhãn:
 - Trục tung 2: Lưu lượng máu động mạch đùi (ml/phút) (20, 40, 60, 80, 100)
 - Trục hoành: thời gian (phút) (2, 4, 6, 8, 10)]
 
-## 2. CƠ CHẾ THẦN KINH
+## CƠ CHẾ THẦN KINH
 
-### 2.1. Trung tâm vận mạch
+### Trung tâm vận mạch
 
 Trung tâm vận mạch nằm ở hai bên chất lưới của hành não và phần ba dưới của cầu não. Trung tâm này phát xung động xuống tủy rồi từ đó qua các sợi giao cảm co mạch đi đến hầu hết các mạch máu cơ thể. Từ trung tâm vận mạch luôn có những tín hiệu giao cảm nhất định xuống mạch làm mạch hơi co lại, tạo trương lực mạch. Khi tín hiệu giao cảm tăng, sẽ gây co động mạch, co tĩnh mạch, tăng nhịp tim và lượng máu do tim bơm ra trong một nhịp làm tăng huyết áp. Ngược lại, nếu giảm xung động giao cảm đến mạch, mạch giãn ra, huyết áp giảm, tăng dự trữ máu ở hệ tĩnh mạch.
 
@@ -4276,49 +4276,49 @@ Nhãn:
 - Mạch máu
 - Thụ thể áp suất động mạch chủ]
 
-### 2.2. Những đường xung động thần kinh vào trung tâm vận mạch
+### Những đường xung động thần kinh vào trung tâm vận mạch
 
-#### 2.2.1. Từ thụ thể áp suất
+#### Từ thụ thể áp suất
 
 Thụ thể áp suất là những thụ thể cảm nhận sự thay đổi của áp suất, có nhiều ở thành tim và mạch máu lớn. Các thụ thể áp suất ở xoang cảnh và quai động mạch chủ giữ vai trò chính trong điều hòa tuần hoàn mạch. Ngoài ra, còn có các thụ thể áp suất ở thành nhĩ phải, nhĩ trái, trong tuần hoàn phổi và thất trái. Từ các thụ thể áp suất ở xoang cảnh, xung động sẽ theo dây thần kinh Hering đến dây thần kinh thiệt hầu rồi về hành não. Từ các thụ thể áp suất ở quai động mạch chủ, xung động sẽ theo dây thần kinh Cyon về đến hành não. Các neuron này tận cùng ở nhân của bó đơn độc, những neuron ức chế trung gian phóng xung động đến trung tâm vận mạch ở bụng bên của hành não.
 
 Khi áp suất máu ở động mạch chủ và xoang cảnh tăng, kích thích các thụ thể áp suất, xung động về hành não, ức chế vùng co mạch làm giảm xung động giao cảm ra ngoại biên, gây giãn mạch, làm huyết áp giảm, đồng thời kích thích trung tâm ức chế tim, làm tim đập chậm. Khi áp suất máu ở quai động mạch chủ và xoang cảnh giảm, giảm xung động thần kinh từ thụ thể áp suất, giảm ức chế trung tâm vận mạch, tăng xung động giao cảm ra ngoại biên, gây co mạch và làm tăng huyết áp, đồng thời giảm kích thích trung tâm ức chế tim làm tim đập nhanh.
 
-#### 2.2.2. Vùng hạ đồi
+#### Vùng hạ đồi
 
 Chức năng của các phản xạ tim mạch cần có sự an toàn của các cấu trúc cầu nào và vùng hạ đồi. Các cấu trúc này chịu trách nhiệm điều hòa hệ tim mạch trong thái độ và cảm xúc. Kích thích vùng hạ đồi trước gây giảm huyết áp, tim đập chậm; trong khi kích thích vùng hạ đồi sau và bên làm tăng huyết áp và tim đập nhanh. Vùng hạ đồi cũng có trung tâm điều hòa nhiệt độ, ảnh hưởng đến các mạch máu ở da. Khi da tiếp xúc với lạnh, hay cho truyền máu lạnh đến vùng hạ đồi, làm co mạch máu ở da, gây phản ứng giữ nhiệt, trong khi kích thích nóng ở da sẽ dãn mạch và mất nhiệt.
 
-### 2.2.3. *Não*
+### *Não*
 
 Vỏ não cũng ảnh hưởng đến phân phối lưu lượng máu qua cơ thể. Kích thích vùng vận động và tiền vận động có thể ảnh hưởng trên huyết áp và thường gây co mạch. Tuy vậy, khi có cảm xúc, cũng có thể gây đáp ứng dãn mạch và gây ngất xỉu.
 
-### 2.2.4. *Da và nội tạng*
+### *Da và nội tạng*
 
 Kích thích đau đớn gây đáp ứng co mạch và dãn mạch tùy theo độ lớn và vị trí của kích thích. Căng nội tạng cũng gây đáp ứng dãn mạch, trong khi kích thích đau đớn ngoài mặt cơ thể thường gây co mạch.
 
-### 2.2.5. *Phản xạ phổi*
+### *Phản xạ phổi*
 
 Căng phổi thường gây **dãn mạch** và **hạ huyết áp**. Ngược lại, **xẹp phổi gây co mạch** ngoại biên. Các kích thích do căng phổi ức chế trung tâm vận mạch.
 
-### 2.2.6. *Từ các thụ thể hóa học ngoại biên*
+### *Từ các thụ thể hóa học ngoại biên*
 
 Thụ thể hóa học ngoại biên là những thụ thể nhỏ ở quai động mạch chủ và ở bên xoang cảnh. Các thụ thể này nhạy cảm chủ yếu với sự thay đổi của $\text{PO}_2$. Chức năng chính của các thụ thể này là điều hòa hô hấp, nhưng chúng cũng ảnh hưởng lên trung tâm vận mạch. Khi $\text{PO}_2$ trong máu động mạch giảm, các thụ thể này bị kích thích, xung động về hành não kích thích vùng co mạch, gây co mạch ngoại biên và làm tăng huyết áp. **Thụ thể hóa học cũng bị kích thích bởi áp suất riêng phần $\text{CO}_2$ trong máu động mạch tăng và giảm pH, gây co mạch.**
 
-### 2.2.7. *Các thụ thể hóa học trung ương*
+### *Các thụ thể hóa học trung ương*
 
 Tăng $\text{PCO}_2$ trong máu động mạch kích thích các vùng hóa cảm thụ ở hành não và gây co mạch và tăng kháng lực ngoại biên. Giảm $\text{PCO}_2$ trong máu động mạch dưới mức bình thường (khi tăng thông khí) gây giảm hoạt động vùng hóa cảm thụ ở hành não nên gây giảm kháng lực ngoại biên. Vùng hóa cảm thụ cũng bị kích thích bởi sự thay đổi pH. Giảm pH thì gây kích thích các vùng hóa cảm thụ, còn tăng pH thì ức chế các vùng này. Áp suất riêng phần oxy ít tác dụng trực tiếp lên trung tâm vận mạch ở hành não. Giảm nhẹ $\text{PO}_2$ trong máu động mạch kích thích vùng vận mạch, nhưng nếu $\text{PO}_2$ giảm nhiều thì sẽ ức chế. Thiếu máu não sẽ làm co mạch mạnh ở ngoại biên.
 
-## 2.3. Thần kinh thực vật
+## Thần kinh thực vật
 
-### 2.3.1. *Giao cảm*
+### *Giao cảm*
 
 Hệ giao cảm cho tín hiệu co mạch đến các động mạch, tiểu động mạch, tĩnh mạch. Tuy nhiên, tác dụng của hệ giao cảm ở các mạch máu lớn ít quan trọng hơn là ở hệ vi tuần hoàn. Khi kích thích giao cảm gây co mạch, giảm thể tích máu tới mô. Hóa chất trung gian là noradrenalin. Cathecholamin là tên chung cho hai chất adrenalin và noradrenalin có cấu trúc hóa học rất giống nhau (noradrenalin chỉ kém một gốc $-\text{CH}_3$) và liên quan nhau mật thiết về chuyển hóa và tác dụng sinh lý. Noradrenalin do dây thần kinh co mạch tiết ra, tác dụng lên các cảm thụ alpha cơ trơn thành mạch gây co mạch. Xung động giao cảm tới các mạch máu gây co mạch, đồng thời tới tuyến thượng thận làm tiết các cathecholamin là adrenalin và noradrenalin, hai hormone này theo dòng máu đến tác dụng trực tiếp lên mạch gây co mạch.
 
-### 2.3.2. *Phó giao cảm*
+### *Phó giao cảm*
 
 Kích thích phó giao cảm gây dãn mạch. Hóa chất trung gian là acetylcholin. Kích thích thần kinh phó giao cảm đến tuyến nước bọt gây dãn mạch, do sự thành lập chất bradykinin ở tại chỗ. Cơ xương và da không nhận thần kinh phó giao cảm.
 
-## 3. CƠ CHẾ THỂ DỊCH
+## CƠ CHẾ THỂ DỊCH
 
 Trong máu có những chất có tác dụng trên hệ mạch:
 - Nhóm kinin: gồm bradykinin trong huyết tương và lysylbradykinin trong mô. Tác dụng là gây co cơ trơn nội tạng, làm dãn cơ trơn mạch máu, tăng tính thấm mao mạch, thu hút bạch cầu và gây đau khi chích dưới da, làm tăng lưu lượng máu đến mô.
@@ -4327,27 +4327,27 @@ Trong máu có những chất có tác dụng trên hệ mạch:
 - Norepinephrine gây co mạch, acetylcholin làm dãn mạch
 - Các chất gây co mạch khác: hormone ADH, angiotensin II, serotonin.
 
-## 4. ĐIỀU HÒA HUYẾT ÁP
+## ĐIỀU HÒA HUYẾT ÁP
 
 Hệ tuần hoàn có nhiều cơ chế điều hòa huyết áp. Khi bị mất máu, huyết áp giảm, cơ thể có hai hệ thống can thiệp: (1) hệ thống thứ nhất đưa huyết áp tăng lên để khắc phục tình trạng tụt huyết áp do mất máu; (2) hệ thống thứ hai đưa thể tích máu về bình thường, tái lập lại hệ thống tuần hoàn và giữ cho huyết áp ổn định lâu dài.
 
-### 4.1. Cơ chế điều hòa huyết áp nhanh
+### Cơ chế điều hòa huyết áp nhanh
 
 Cơ chế điều hòa huyết áp nhanh chủ yếu do vai trò của hệ thần kinh. Để nhanh chóng nâng cao huyết áp khi cần thiết cần cùng lúc kích thích hệ giao cảm với chức năng co mạch, tăng co bóp cơ tim đồng thời ức chế các tín hiệu của dây phó giao cảm đến tim. Do đó, cần có ba loại biến đổi lớn đi song song và tương tác tăng cường với nhau: (1) toàn bộ tiểu động mạch co làm tăng sức cản ngoại vi để giữ máu ở vùng động mạch, do đó, làm tăng huyết áp; (2) các tĩnh mạch và các mạch máu lớn đều phải co mạnh để chuyển máu về tim nhiều, qua cơ chế Starling làm tăng huyết áp; (3) tim cần được hệ giao cảm kích thích trực tiếp để tăng tần số tim, tăng lực co cơ tâm thất, qua đó làm tăng cung lượng tim và huyết áp.
 
 Cơ chế thần kinh có tác dụng nâng huyết áp nhanh nhất trong mọi cơ chế, có khi chỉ từ 5 đến 15 giây có thể tăng huyết áp lên gấp đôi.
 
-### 4.1.1. Cơ chế thần kinh
+### Cơ chế thần kinh
 
-#### 4.1.1.1. Phản xạ thụ thể áp suất
+#### Phản xạ thụ thể áp suất
 
 Các thụ thể áp suất nằm ở thành động mạch lớn vùng ngực và cổ, quan trọng là thụ thể áp suất ở động mạch chủ và động mạch cảnh. Khi áp suất máu tăng sẽ kích thích các thụ thể áp suất. Các xung động từ xoang cảnh qua dây Hering, về dây thần kinh thiệt hầu (IX) đến hành não. Các xung động từ quai động mạch chủ theo dây thần kinh Cyon đến hành não. Thụ thể áp suất ở xoang cảnh chỉ bị kích thích với sự thay đổi áp suất trên 60 mmHg, đáp ứng ngày càng nhanh, tối đa ở áp suất là 180 mmHg. Thụ thể áp suất ở quai động mạch chủ thì giống động mạch cảnh nhưng đáp ứng ở áp suất trên 90 mmHg. Các xung động từ thụ thể áp suất theo các thần kinh đệm về hành não, ức chế trung tâm co mạch ở hành não, hậu quả gây: dãn mạch ngoại biên, tim đập chậm, huyết áp giảm, giảm co bóp tim. Phản xạ thụ thể áp suất có vai trò đệm làm huyết áp ít thay đổi theo hoạt động trong ngày.
 
-#### 4.1.1.2. Phản xạ thụ thể hóa học
+#### Phản xạ thụ thể hóa học
 
 Các thụ thể hóa học bị kích thích bởi sự giảm oxy, tăng $\text{CO}_2$ và tăng $\text{H}^+$ trong máu. Khi thụ thể hóa học bị kích thích do các khí trong máu ($\text{O}_2$ giảm, $\text{CO}_2$ và $\text{H}^+$ tăng, pH giảm), sẽ gây dãn mạch; ngược lại $\text{O}_2$ tăng, $\text{CO}_2$ và $\text{H}^+$ giảm, pH tăng sẽ gây co mạch.
 
-#### 4.1.1.3. Phản xạ do thụ thể ở phổi và nhĩ
+#### Phản xạ do thụ thể ở phổi và nhĩ
 
 (1) *Các cảm thụ vùng áp suất thấp (low pressure receptor) hay cảm thụ căng dãn ở tâm nhĩ và động mạch phổi: tâm nhĩ và động mạch phổi là nơi chứa máu có áp suất thấp.* Trên vách tâm nhĩ và động mạch phổi có các cảm thụ thể căng dãn (stretch receptor) tức là các thụ thể nhạy cảm với sự căng dãn của các cơ quan. Chúng còn được gọi là cảm thụ vùng áp suất thấp. Khi lượng máu về tâm nhĩ nhiều sẽ làm tâm nhĩ và động mạch phổi căng dãn, các thụ thể này sẽ phát xung ngăn chặn sự tăng huyết áp do tăng thể tích máu.
 
@@ -4357,19 +4357,19 @@ Trong thực nghiệm, khi truyền 300 mL máu cho chó nguyên vẹn, huyết 
 
 (3) *Phản xạ Bainbridge:* tăng áp suất trong nhĩ làm tăng nhịp tim, có khi tăng đến 75% do: tác dụng trực tiếp làm căng nút xoang và do phản xạ Bainbridge (40 – 60%).
 
-#### 4.1.1.4. Phản xạ do thiếu máu ở hệ thần kinh trung ương
+#### Phản xạ do thiếu máu ở hệ thần kinh trung ương
 
 Vai trò của các thụ thể áp suất, thụ thể hóa học, cảm thụ vùng áp suất thấp đều là các cơ quan cảm thụ ở ngoại vi. Ngoài ra, khi lưu lượng máu tới não giảm, kích thích các neuron trong trung tâm vận mạch, gây co mạch và làm tăng huyết áp. Đáp ứng này do: (1) kích thích hệ giao cảm và tủy thượng thận; (2) tăng acid lactic và những chất acid khác kích thích trung tâm vận mạch. Đáp ứng này rất mạnh có thể làm huyết áp tăng đến 270 mmHg. Phản xạ này chỉ có khi huyết áp giảm dưới 50 mmHg và mạnh nhất khi huyết áp giảm còn 20 mmHg. Đây là cơ chế điều hòa khẩn cấp, nhanh, mạnh.
 
-#### 4.1.1.5. Co tĩnh mạch
+#### Co tĩnh mạch
 
 Khi huyết áp giảm, phản xạ giao cảm gây co tĩnh mạch, máu dồn qua hệ thống tĩnh mạch chủ trên và tĩnh mạch chủ dưới về tâm nhĩ phải làm tăng cung lượng tim, tăng huyết áp.
 
-#### 4.1.1.6. Co cơ xương
+#### Co cơ xương
 
 Khi có kích thích thụ thể áp suất, thụ thể hóa học, kích thích giao cảm co mạch, trung tâm vận mạch và các vùng khác của chất lưới ở não truyền xung động một cách ngẫu nhiên đến cơ, nhất là cơ bụng, gây co cơ bụng làm tăng cung lượng tim và tăng huyết áp. Phản xạ này được gọi là phản xạ ép bụng. Khi vận động, cơ co sẽ chèn ép mạnh các mạch máu, làm tăng máu chảy về tim.
 
-### 4.1.2. Cơ chế thể dịch
+### Cơ chế thể dịch
 
 - *Tủy thượng thận tiết catecholamin gồm:*
   + **Norepinephrin (noradrenalin)**: làm tăng huyết áp tâm thu, tâm trương, giảm nhịp tim do phản xạ thụ thể áp suất, co mạch hầu hết các cơ quan, làm tăng sức cản ngoại biên.
@@ -4389,20 +4389,20 @@ mạch thận làm giảm lượng máu qua thận, giảm lượng dịch lọc
     - Aldosteron --> Tim
   - --> Động mạch --> Co mạch --> Tăng huyết áp
 
-### 4.1.3. Cơ chế tại chỗ
+### Cơ chế tại chỗ
 - **Di chuyển dịch tại mao mạch:** khi huyết áp thay đổi, áp suất của mao mạch cũng thay đổi cùng chiều, do đó sẽ gây thay đổi trao đổi dịch ở mao mạch. Ví dụ, trong trường hợp tăng huyết áp, áp suất thủy tĩnh trong lòng mạch tăng, làm tăng đẩy dịch ra khỏi lòng mạch, giúp giảm lượng dịch trong lòng mạch, từ đó giảm huyết áp. Cơ chế này giúp đem huyết áp trở về bình thường, nhưng chậm hơn cơ chế thần kinh.
 - **Cơ chế thích ứng của mạch:** sự thay đổi khẩu kính mạch máu giúp mạch máu thích ứng với sự thay đổi thể tích máu. Khi truyền dịch, huyết áp tăng đáng kể lúc đầu trong 10 phút đầu đến 1 giờ, sau đó nhờ cơ chế thích ứng này, mạch máu có khuynh hướng dãn nhẹ giúp huyết áp có khuynh hướng trở về bình thường dù thể tích máu tăng đến 30%. Sau xuất huyết nặng, mạch máu có khuynh hướng co hẹp lại, giúp vào việc tái lập động học của hệ tuần hoàn. Cơ chế thích ứng này có hiệu quả trong giới hạn lượng máu tăng hay giảm cấp tính (tăng dưới 30% và giảm dưới 14%).
 
-## 4.2. Hệ thống điều hòa huyết áp dài hạn
+## Hệ thống điều hòa huyết áp dài hạn
 Khi huyết áp động mạch có biến đổi chậm kéo dài nhiều giờ hay nhiều ngày, vai trò của hệ thống thần kinh giảm dần hiệu lực. Thay vào đó, thận sẽ phát huy vai trò chủ yếu kiểm soát huyết áp dài hạn, hàng ngày, hàng tuần hay hàng tháng.
 
-### 4.2.1. Vai trò của hệ thận – thể dịch
+### Vai trò của hệ thận – thể dịch
 Hệ thận – thể dịch là hệ thống rất đơn giản trong điều hòa huyết áp. Huyết áp tăng khi cơ thể có nhiều dịch ngoại bào. Huyết áp tăng sẽ tác dụng trực tiếp làm thận bài xuất lượng dịch thừa giúp huyết áp trở lại bình thường. Tăng áp suất máu làm tăng thải nước và Na+ ở thận. Đây là hiện tượng bài niệu do áp suất. Khi áp suất máu ở mức bình thường khoảng 100 mmHg, lượng nước tiểu thải ra bình thường. Khi áp suất máu giảm phân nửa (khoảng 50 – 60 mmHg), lượng nước tiểu thải ra bằng 0. Khi áp suất máu tăng gấp đôi (khoảng 200 mmHg), lượng nước tiểu tăng đến 6 – 8 lần.
 
-### 4.2.2. Hệ thống renin – angiotensin – aldosteron
+### Hệ thống renin – angiotensin – aldosteron
 Hệ renin – angiotensin tiếp tục là một cơ chế điều hòa huyết áp dài hạn quan trọng thông qua tác dụng trực tiếp co mạch cơ thể và gián tiếp qua thận bằng con đường giảm lọc cầu thận và tăng tái hấp thu muối nước ở ống thận dưới tác dụng của aldosteron. Hệ renin – angiotensin – aldosteron tác dụng mạnh đưa huyết áp về bình thường sau khi mất máu nặng, đặc biệt trong sốc mất máu. Tuy nhiên, hệ này cần khoảng 20 phút để phát huy hết tác dụng, nên rất chậm khi so sánh với phản xạ thần kinh và hệ giao cảm.
 
-### 4.2.3. Các yếu tố thể dịch khác
+### Các yếu tố thể dịch khác
 Khi huyết áp giảm, vùng hạ đồi tăng tiết vasopressin hay còn gọi hormone chống bài niệu (ADH: antidiuretic hormone). Được gọi là hormone chống bài niệu vì nó làm tăng tái hấp thu dịch ở ống thận từ đó làm giảm bài niệu. Được gọi là vasopressin vì có tác dụng trực tiếp co mạch làm tăng sức cản, tăng áp suất trung bình (vaso là mạch, pressin là tăng áp).
 Bradykinin là các peptid có trong máu và thể dịch; histamine, prostaglandin có trong mô; có tác dụng dãn mạch, tăng tính thấm mao mạch dẫn đến giảm huyết áp.
 Tóm lại, điều hòa huyết áp không đơn giản chỉ là tác động lên áp suất máu động mạch mà là sự tích hợp của nhiều cơ chế liên quan đến chức năng của nhiều cơ quan. Các cơ chế này không hoạt động riêng lẻ mà tương tác lên nhau, phối hợp lẫn nhau để duy trì huyết áp đáp ứng với những biến động tức thì cũng như thích nghi với biến đổi lâu dài của hệ tuần hoàn.
@@ -4453,7 +4453,7 @@ MỤC TIÊU HỌC TẬP
 3. Trình bày được các đáp ứng bù trừ tại tim trong suy tim.
 4. Trình bày được các đáp ứng bù trừ ngoài tim trong suy tim.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Suy tim không phải là một bệnh lý mà là một hội chứng lâm sàng thường gặp trong nhiều bệnh về tim mạch như: bệnh van tim, bệnh cơ tim, bệnh mạch vành, bệnh tim bẩm sinh và một số bệnh khác có ảnh hưởng nhiều đến tim. Biểu hiện của suy tim là tổn thương thực thể và tổn thương chức năng của tim. Suy tim là hậu quả cuối cùng của các bệnh tim mạch và một số bệnh khác. Hiểu được cơ chế gây suy tim, chúng ta sẽ có hướng điều trị đúng, tích cực, ngăn ngừa sự tiến triển của bệnh, cải thiện chất lượng cuộc sống cho người bệnh suy tim.
 
@@ -4462,23 +4462,23 @@ Ngày nay, suy tim là một hội chứng đe dọa sức khỏe cộng đồng
 (2) Ảnh hưởng đến sinh hoạt không chỉ của cá nhân người bệnh mà còn ảnh hưởng đến sinh hoạt chung của gia đình và xã hội.
 (3) Làm tăng chi phí điều trị, tăng gánh nặng cho gia đình và xã hội. Các chuyên gia về tim mạch học Việt Nam cho biết, hiện nay, bệnh tim mạch đã và đang là một gánh nặng cho xã hội với tỉ lệ tử vong và tàn phế cao nhất. Bên cạnh đó, chi phí cho chăm sóc, điều trị bệnh tim mạch cũng là gánh nặng đáng kể với hàng trăm tỉ USD mỗi năm.
 
-## 2. ĐỊNH NGHĨA SUY TIM
+## ĐỊNH NGHĨA SUY TIM
 
 Bình thường khi chúng ta cần làm một hoạt động gắng sức nào đó (lao động, chạy nhảy, tập thể dục,...) thì lập tức tim sẽ tăng tần số và tăng sức co bóp để đưa nhiều oxy đến cho các mô của cơ thể. Khi tim bị suy nghĩa là tim không còn khả năng cung cấp máu theo nhu cầu của cơ thể nữa. Vì vậy, người ta có thể định nghĩa: suy tim là trạng thái bệnh lý trong đó tim không có khả năng bơm một lượng máu thích hợp với đòi hỏi của cơ thể.
 
 Định nghĩa suy tim mới: suy tim là một hội chứng lâm sàng do những rối loạn về cấu trúc hay chức năng (di truyền hay mắc phải) làm suy giảm khả năng đổ đầy hay tống máu của tim và từ đó làm giảm cung lượng tim, không đáp ứng được nhu cầu chuyển hóa của cơ thể.
 
-## 3. NGUYÊN NHÂN GÂY SUY TIM
+## NGUYÊN NHÂN GÂY SUY TIM
 
-### 3.1. Tổn thương nguyên phát trong các thành phần co cơ: thiếu máu cơ tim, bệnh cơ tim nguyên phát,...
+### Tổn thương nguyên phát trong các thành phần co cơ: thiếu máu cơ tim, bệnh cơ tim nguyên phát,...
 
-### 3.2. Nguyên nhân thứ phát
+### Nguyên nhân thứ phát
 
 - Tăng gánh tâm thu: hẹp van động mạch chủ, tăng huyết áp đối với suy tim trái, hẹp van động mạch phổi, tăng áp lực động mạch phổi trước mao mạch nguyên phát hoặc thứ phát sau tắc mạch phổi hay bệnh phổi – phế quản mạn tính, tăng áp lực động mạch phổi sau mao mạch do suy tim trái đối với suy tim phải.
 - Tăng gánh tâm trương: hở van hai lá, hở van động mạch chủ đối với suy tim trái, hở van ba lá, thông liên nhĩ, thông liên thất đối với suy tim phải. Tổn thương sức co bóp cơ tim nói chung đến muộn.
 - Giảm độ dãn tâm trương của thất: bệnh co thắt màng ngoài tim, bệnh hẹp khít van hai lá,... làm máu không về tim đầy đủ, sức co bóp cơ tim cũng giảm.
 
-## 4. NHỮNG YẾU TỐ THÚC ĐẨY SUY TIM
+## NHỮNG YẾU TỐ THÚC ĐẨY SUY TIM
 
 - Nghẽn động mạch phổi: thường hay gặp ở những người bệnh nằm bất động kéo dài dẫn đến sự xuất hiện huyết khối. Huyết khối này có thể làm nghẽn mạch phổi gây nhồi máu phổi, suy tim phải.
 - Nhiễm khuẩn: tình trạng sốt cao làm tăng nhu cầu sử dụng oxy ở mô, làm tăng nhịp tim dẫn đến sự quá tải cho trái tim còn đang bù trừ tốt.
@@ -4490,7 +4490,7 @@ Bình thường khi chúng ta cần làm một hoạt động gắng sức nào 
 - Nhồi máu cơ tim
 - Rối loạn dinh dưỡng (bệnh Beri Beri, thiếu vitamin B1, nghiện rượu, thuốc lá).
 
-## 5. CÁC DẠNG SUY TIM
+## CÁC DẠNG SUY TIM
 
 Có nhiều cách phân loại suy tim, bao gồm:
 - Theo vị trí của buồng tim: suy tim trái, suy tim phải và suy tim toàn bộ
@@ -4517,13 +4517,13 @@ Có nhiều cách phân loại suy tim, bao gồm:
     + Suy tim cấp: suy tim hình thành và tiến triển nhanh, đột ngột, thường do nguyên nhân cấp tính (cơn tăng huyết áp, nhồi máu cơ tim, tắc động mạch phổi cấp tính,...)
     + Suy tim mạn tính: thời gian suy tim kéo dài trong đó có những giai đoạn ổn định, xen kẽ với đó là những đợt suy tim nặng lên gọi là đợt cấp của suy tim mạn tính hay suy tim mạn tính mất bù.
 
-# 6. CƠ CHẾ BỆNH SINH CỦA SUY TIM
+# CƠ CHẾ BỆNH SINH CỦA SUY TIM
 
 Trong suy tim, cung lượng tim giảm. Khi đó, cơ thể đáp ứng bằng các cơ chế bù trừ của tim và của các hệ thống ngoài tim, mục đích là cố gắng duy trì cung lượng tim. Nhưng khi các cơ chế bù trừ này bị quá tải sẽ xảy ra suy tim.
 
 Các yếu tố ảnh hưởng đến cung lượng tim: tiền tải, hậu tải, sức co bóp của cơ tim và tần số tim.
 
-## 6.1. Tiền tải (Preload)
+## Tiền tải (Preload)
 
 Tiền tải được đánh giá bằng thể tích hoặc áp lực cuối tâm trương của tâm thất.
 
@@ -4567,7 +4567,7 @@ Kết quả:
 | :--- | :--- |
 | Lưu lượng tim tăng mà không cần tăng nhịp tim | - Sợi cơ tim biến dạng không hồi phục --> giảm/mất trương lực --> suy tim<br>- Suy tim nặng, chức năng co bóp thất trái giảm nặng: áp lực đổ đầy tăng mà cung lượng tim không tăng thêm --> tăng áp lực cuối tâm trương thất trái --> tăng áp lực ngược dòng lên nhĩ trái, tĩnh mạch phổi, mao mạch phổi --> phù phổi |
 
-### 7.1.2. Phì đại tâm thất
+### Phì đại tâm thất
 
 Tim cũng có thể thích ứng bằng cách tăng bề dày các thành tim, nhất là trong trường hợp tăng áp lực ở các buồng tim. Việc tăng bề dày của các thành tim chủ yếu là để đối phó với tình trạng tăng hậu tải. Vì khi hậu gánh tăng sẽ làm giảm thể tích tống máu, do đó, để bù lại cơ tim phải tăng bề dày lên.
 
@@ -4575,7 +4575,7 @@ Tim cũng có thể thích ứng bằng cách tăng bề dày các thành tim, n
 | :--- | :--- |
 | Giúp lưu lượng máu bơm ra tăng lên với áp lực cao mà không cần tăng nhịp tim | - Nhu cầu oxy và chất dinh dưỡng tăng<br>- Giảm sức căng thành tâm thất --> co bóp giảm --> vòng xoắn bệnh lý --> suy tim tiến triển |
 
-### 7.1.3. Kích thích hệ thần kinh giao cảm
+### Kích thích hệ thần kinh giao cảm
 
 Khi suy tim, hệ thần kinh giao cảm được kích thích, lượng catecholamine từ đầu tận cùng của các sợi giao cảm hậu hạch tiết ra nhiều làm tăng sức co bóp cơ tim và tăng tần số tim.
 
@@ -4585,7 +4585,7 @@ Khi suy tim, hệ thần kinh giao cảm được kích thích, lượng catecho
 
 Như vậy, bằng ba cơ chế thích ứng này, cung lượng tim sẽ được điều chỉnh lại gần với mức bình thường. Tuy nhiên, các cơ chế này cũng chỉ có thể bù trừ ở một mức độ nào đó. Nếu tâm thất đã dãn tới mức tối đa và dự trữ co cơ cũng bị giảm thì định luật Starling sẽ trở nên ít hiệu quả. Tương tự, phì đại các thành tim sẽ làm tăng công cơ tim. Hệ thần kinh giao cảm bị kích thích lâu ngày cũng sẽ dẫn đến giảm mức độ nhạy cảm các thụ thể β trong các sợi cơ tim và giảm dần đáp ứng với catecholamine.
 
-### 7.2. Bù trừ ngoài tim
+### Bù trừ ngoài tim
 
 Trong suy tim, để đối phó với việc cung lượng tim bị giảm, hệ thống mạch máu ngoại vi co lại để tăng thể tích tuần hoàn hữu hiệu. Có ba hệ thống điều khiển co mạch ngoại vi tham gia vào đáp ứng bù trừ này:
 
@@ -4636,11 +4636,11 @@ Hệ thống này có thể được hoạt hóa khi có sự giảm thể tích
   - Men chuyển --> Tiết Aldosterone
   - Angiotensin II --> Noradrenaline, Adrenaline
 
-## 7.2.3. Hệ arginin – vasopressin
+## Hệ arginin – vasopressin
 
 Trong suy tim giai đoạn muộn, vùng dưới đồi – tuyến yên được kích thích để tiết ra arginin – vasopressin làm tăng thêm tác dụng co mạch của AG II, đồng thời làm tăng tái hấp thu nước ở ống thận.
 
-## 7.2.4. Các peptid bài niệu natri (NPs)
+## Các peptid bài niệu natri (NPs)
 
 Đáp ứng với tình trạng tăng áp lực buồng tim
 - ANP (atrial natriuretic peptid) tích trữ trong TB tâm nhĩ, phóng thích khi tâm nhĩ bị căng.
@@ -4747,11 +4747,11 @@ Suy tim làm thay đổi cấu trúc cơ tim, thay đổi cả khối cơ tim. C
 
 [Hình: Mặt cắt ngang của vách tim. So với một trái tim bình thường (trung tâm). Tim bị quá tải áp lực (trái) có khối lượng tăng lên, vách thất dày và buồng thất nhỏ hơn. Tim bị quá tải thể tích (phải) có khối lượng tăng, buồng thất lớn hơn và kích thước to nhưng độ dày vách thất bình thường [4]]
 
-Hình 13.2. Mặt cắt ngang của vách tim. So với một trái tim bình thường (trung tâm). Tim bị quá tải áp lực (trái) có khối lượng tăng lên, vách thất dày và buồng thất nhỏ hơn. Tim bị quá tải thể tích (phải) có khối lượng tăng, buồng thất lớn hơn và kích thước to nhưng độ dày vách thất bình thường [4]
+Hình 13.2. Mặt cắt ngang của vách tim. So với một trái tim bình thường (trung tâm). Tim bị quá tải áp lực (trái) có khối lượng tăng lên, vách thất dày và buồng thất nhỏ hơn. Tim bị quá tải thể tích (phải) có khối lượng tăng, buồng thất lớn hơn và kích thước to nhưng độ dày vách thất bình thường
 
 Khi các đáp ứng thích nghi không còn hiệu quả, người bệnh chuyển sang giai đoạn suy tim mất bù với đầy đủ các triệu chứng của suy tim. Suy tim được phân biệt thành hai loại là suy tim trái và suy tim phải.
 
-## 1.1. Suy tim trái
+## Suy tim trái
 
 Thường do tăng huyết áp, bệnh van tim hai lá và van động mạch chủ, bệnh cơ tim. Để bù cho suy thất trái, áp lực tĩnh mạch nhĩ trái và phổi tăng, dẫn đến tắc nghẽn phổi thụ động. Các mao mạch trong vách ngăn phế nang ứ máu và bế cho phép hồng cầu thoát ra ngoài. Kết quả là, phế nang chứa nhiều đại thực bào chứa hemosiderin (được gọi là tế bào suy tim) (Hình 13.3). Hơn nữa, nếu áp suất thủy tĩnh mao quản vượt quá áp suất thẩm thấu huyết tương, sẽ rò rỉ từ mao mạch vào phế nang, dẫn đến phù phổi. Phổi sung huyết trong thời gian dài sẽ dẫn đến xơ hóa mô kẽ phổi.
 
@@ -4759,7 +4759,7 @@ Thường do tăng huyết áp, bệnh van tim hai lá và van động mạch ch
 
 Hình 13.3. Phù phổi với phế nang chứa nhiều đại thực bào chứa hemosiderin (tế bào suy tim). Nguồn: https://webpath.med.utah.edu/lunghtml/lung101.html
 
-## 1.1.1. Triệu chứng lâm sàng
+## Triệu chứng lâm sàng
 
 Suy tim trái làm cho máu ứ lại trong hệ tiểu tuần hoàn gây ra phù phổi, làm người bệnh tím tái khó thở. Các triệu chứng của suy thất trái bao gồm khó thở khi gắng sức, khó thở theo tư thế (khó thở khi nằm) và khó thở về đêm (chứng suy hô hấp làm cho người bệnh tỉnh giấc trong đêm). Khó thở khi gắng sức cho thấy tình trạng tắc nghẽn phổi ngày càng tăng kèm theo áp lực cuối tâm trương cao hơn ở tâm nhĩ trái và tâm thất trái. Chứng khó thở tư thế và chứng khó thở về đêm khi lượng máu trong phổi tăng lên, do giảm thể tích máu ở các chi dưới trong thời gian nằm ngửa.
 
@@ -4767,21 +4767,21 @@ Hầu hết các người bệnh bị suy tim bên trái đều giữ natri và 
 
 Các biểu hiện khác của suy thất trái bao gồm tim to, nhịp tim nhanh, xuất hiện tiếng tim thứ ba (S3) và ran mịn ở đáy phổi, do phù phế nang. Với sự dãn nở thất tiến triển, các cơ nhú bị dịch chuyển ra ngoài, gây ra thoái hóa van hai lá và tiếng thổi tâm thu. Sự dãn nở mạn tính sau đó của tâm nhĩ trái có thể gây rung tâm nhĩ, biểu hiện bằng nhịp tim bất thường. Các cơn co thắt tâm nhĩ hỗn loạn như vậy có thể gây ứ máu, xu hướng hình thành huyết khối, có thể bong ra và gây ra đột quỵ và các biểu hiện nhồi máu ở các cơ quan khác.
 
-## 1.1.2. Mô bệnh học
+## Mô bệnh học
 
 **Tim:** hình ảnh bệnh lý phụ thuộc vào các bệnh nền, ví dụ, nhồi máu cơ tim hoặc bệnh van tim. Ngoại trừ suy tim do hẹp van hai lá hoặc bệnh cơ tim hạn chế, suy tim trái thường có hình ảnh tâm thất trái bị phì đại và có thể bị dãn. Dãn tâm thất trái có thể dẫn đến suy van hai lá và lớn nhĩ trái, làm tăng tỉ lệ rung nhĩ. Những thay đổi mô học trong suy tim thường không đặc hiệu, chủ yếu là phì đại tế bào cơ với xơ hóa mô kẽ với mức độ nghiêm trọng khác nhau hoặc hình ảnh của bệnh nền như sẹo nhồi máu cũ,...
 
 **Phổi:** áp lực tăng trong các tĩnh mạch phổi được truyền trở lại mao mạch và động mạch phổi, dẫn đến tắc nghẽn, phù cũng như tràn dịch màng phổi do tăng áp lực thủy tĩnh trong tĩnh mạch màng phổi. Phổi tăng trọng lượng, phù nề phế nang và tích tụ dịch phù trong lòng phế nang và quanh mô kẽ.
 
-## 1.2. Suy tim phải
+## Suy tim phải
 
 Thường thứ phát sau suy tim trái, cũng có thể xảy ra ở người bệnh không suy tim trái nhưng có bệnh lý ở nhu mô và mạch máu phổi hoặc bệnh lý của van ba lá và van động mạch phổi. Máu ứ lại trong hệ tuần hoàn ngoại biên gây ra phù nề mô mềm dưới da, gan to, tràn dịch đa màng.
 
-### 1.2.1. Triệu chứng lâm sàng
+### Triệu chứng lâm sàng
 
 Không giống như suy tim bên trái, suy tim bên phải thuần túy thường có rất ít triệu chứng hô hấp. Thay vào đó, biểu hiện lâm sàng chủ yếu liên quan đến sung huyết tĩnh mạch hệ thống và hệ tĩnh mạch cửa, bao gồm gan và lách to, đau, phù ngoại biên, tràn dịch màng phổi và cổ trướng. Khi suy tim sung huyết tiến triển, người bệnh có thể trở nên tím tái và toan hóa máu, do hậu quả của việc giảm tưới máu mô.
 
-### 1.2.2. Mô bệnh học
+### Mô bệnh học
 
 **Tim:** tăng áp phổi nặng, dẫn đến bệnh lý tim phải được gọi là tim phổi mạn tính (cor pulmonale). Trong bệnh tim phổi mạn tính, tâm thất phải và tâm nhĩ có hiện tượng phì đại cơ tim và dãn nở.
 
@@ -4793,13 +4793,13 @@ tim được đặc trưng bởi các tĩnh mạch trung tâm bị dãn rộng, 
 
 [Hình: B]
 
-Hình 13.4. Gan sung huyết trong suy tim phải: A. Gan hạt cau; B. Tĩnh mạch trung tâm dãn rộng sung huyết trong gan sung huyết do suy tim phải [6]
+Hình 13.4. Gan sung huyết trong suy tim phải: A. Gan hạt cau; B. Tĩnh mạch trung tâm dãn rộng sung huyết trong gan sung huyết do suy tim phải
 
 **Khoang màng phổi, màng ngoài tim và phúc mạc.** Tắc nghẽn tĩnh mạch hệ thống do suy tim phải có thể dẫn đến tràn dịch trong khoang màng phổi và màng ngoài tim, nhưng thường không gây phù nể nhu mô phổi. Tràn dịch màng phổi rõ rệt nhất khi có sự gia tăng tĩnh mạch phổi cũng như áp lực tĩnh mạch hệ thống, như xảy ra trong suy tim phải và trái kết hợp. Gan sung huyết (có hoặc không làm giảm tổng hợp albumin) và tăng áp lực tĩnh mạch cửa dẫn đến tràn dịch màng bụng (cổ trướng). Dịch phù trong khoang màng bụng, màng phổi, màng tim thường là dịch thấm với hàm lượng protein thấp và không có tế bào viêm.
 
 **Các mô dưới da.** Phù ngoại biên có thể thấy mắt cá chân và phù nề trước xương chày, là dấu hiệu đặc trưng của suy tim phải.
 
-## 2. NHỒI MÁU CƠ TIM
+## NHỒI MÁU CƠ TIM
 
 **2.1. Định nghĩa:** nhồi máu cơ tim là tình trạng hoại tử một vùng cơ tim do thiếu máu nuôi dưỡng, vùng cơ tim hoại tử được gọi là ổ nhồi máu cơ tim.
 
@@ -4808,9 +4808,9 @@ Hình 13.4. Gan sung huyết trong suy tim phải: A. Gan hạt cau; B. Tĩnh m�
 [Hình: A Nhánh mũ động mạch vành trái; Động mạch vành phải; Động mạch vành trái; Vùng nhồi máu]
 [Hình: Vùng nhồi máu; Tắc động mạch vành; B Vùng nhồi máu; C Vùng nhồi máu]
 
-Hình 13.5. Vị trí nhồi máu thất trái. A. Nhồi máu thành trước do tắc nhánh trước của động mạch vành trái. Vùng nhồi máu nằm ở thành trước và hai phần ba của vách ngăn. B. Nhồi máu thành sau do tắc động mạch vành phải và liên quan đến thành sau, bao gồm cả 1/3 sau của vách liên thất và cơ nhú ở nửa sau của tâm thất. C. Nhồi máu thành sau bên, do tắc nhánh mũ động mạch vành trái và hiện diện trong thành sau bên [5]
+Hình 13.5. Vị trí nhồi máu thất trái. A. Nhồi máu thành trước do tắc nhánh trước của động mạch vành trái. Vùng nhồi máu nằm ở thành trước và hai phần ba của vách ngăn. B. Nhồi máu thành sau do tắc động mạch vành phải và liên quan đến thành sau, bao gồm cả 1/3 sau của vách liên thất và cơ nhú ở nửa sau của tâm thất. C. Nhồi máu thành sau bên, do tắc nhánh mũ động mạch vành trái và hiện diện trong thành sau bên
 
-## 2.3. Vị trí ổ nhồi máu
+## Vị trí ổ nhồi máu
 
 Ổ nhồi máu cơ tim có kích thước thay đổi từ 4 - 10 cm, xuất hiện chủ yếu ở tâm thất trái và vách liên thất, hiếm khi thấy ở tâm thất phải. Tùy theo nhánh động mạch vành nào bị tắc nghẽn, vị trí của ổ nhồi máu cơ tim trên thất trái sẽ khác nhau (Hình 13.5):
 
@@ -4819,13 +4819,13 @@ Hình 13.5. Vị trí nhồi máu thất trái. A. Nhồi máu thành trước d
 - Tắc nhánh mũ của động mạch vành trái (20% các trường hợp nhồi máu cơ tim ), ổ nhồi máu cơ tim ở thành bên thất trái.
 - Tắc động mạch vành phải (30% các trường hợp nhồi máu cơ tim), ổ nhồi máu cơ tim ở thành sau thất trái và 1/3 sau của vách liên thất.
 
-## 2.4. Đặc điểm lâm sàng
+## Đặc điểm lâm sàng
 
 - Nhồi máu cơ tim có triệu chứng kinh điển là đau ngực (hoặc nặng ngực): đau nhói, có thể lan ra cổ, hàm, thượng vị hoặc cánh tay trái. Trái ngược với cơn đau thắt ngực, đau ngực trong nhồi máu cơ tim thường kéo dài vài phút đến vài giờ và không thuyên giảm băng nitroglycerin hoặc nghỉ ngơi. Tuy nhiên, khoảng 10% đến 15% người bệnh nhồi máu cơ tim có các dấu hiệu và triệu chứng không điển hình và thậm chí có thể hoàn toàn không có triệu chứng. Cơn nhồi máu im lặng như vậy thường gặp ở những người bệnh bị đái tháo đường và ở người cao tuổi. Người bệnh thường có mạch nhanh và yếu, có thể buồn nôn (đặc biệt là nhồi máu cơ tim thành sau) và khó thở.
 - Bất thường điện tâm đồ rất quan trọng để chẩn đoán nhồi máu cơ tim: bao gồm sóng Q, đoạn ST chênh và sóng T đảo ngược (hai yếu tố sau đại diện cho sự bất thường trong tái cực cơ tim). Rối loạn nhịp tim gây ra bởi bất thường điện trong cơ tim thiếu máu cục bộ và hệ thống dẫn truyền.
 - Các xét nghiệm khác bao gồm đánh giá lượng myoglobin, troponin T và I (TnT, TnI), creatine kinase (CK-MB) trong máu. Troponin và CK-MB có độ đặc hiệu và độ nhạy cao đối với tổn thương cơ tim. Hoạt động của CK-MB bắt đầu tăng trong vòng 2 đến 4 giờ sau nhồi máu, đạt cực đại sau 24 đến 48 giờ và trở lại bình thường trong khoảng 72 giờ.
 
-## 2.5. Hình thái tổn thương
+## Hình thái tổn thương
 
 Hình ảnh đại thể và vi thể của ổ nhồi máu cơ tim thay đổi tùy vào thời điểm quan sát sau khi xảy ra nhồi máu cơ tim (Hình 13.9):
 
@@ -4837,21 +4837,21 @@ Hình ảnh đại thể và vi thể của ổ nhồi máu cơ tim thay đổi 
 
 [Hình: Ô nhồi máu cơ tim cấp tính (mũi tên); vị trí nhồi máu cũ (đầu mũi tên) [4]]
 
-**Hình 13.6.** Ô nhồi máu cơ tim cấp tính (mũi tên); vị trí nhồi máu cũ (đầu mũi tên) [4]
+**Hình 13.6.** Ô nhồi máu cơ tim cấp tính (mũi tên); vị trí nhồi máu cũ (đầu mũi tên)
 
 [Hình: Sự phát triển của nhồi máu cơ tim. (A) Cơ tim bình thường. (B) Sau khoảng 12 giờ đến 18 giờ, tế bào cơ tim có bào tương đồng nhất ái toan. (C) Khoảng 24 giờ sau khi bắt đầu nhồi máu, bạch cầu đa nhân trung tính thấm nhập trong các tế bào cơ hoại tử ở ngoại vi của nhồi máu (D). Sau khoảng 3 tuần, hiện diện mô hạt viêm và đại thực bào. (E) Sau 3 tháng, vùng nhồi máu đã được thay thế bằng mô sẹo [5]]
 
-**Hình 13.7.** Sự phát triển của nhồi máu cơ tim. (A) Cơ tim bình thường. (B) Sau khoảng 12 giờ đến 18 giờ, tế bào cơ tim có bào tương đồng nhất ái toan. (C) Khoảng 24 giờ sau khi bắt đầu nhồi máu, bạch cầu đa nhân trung tính thấm nhập trong các tế bào cơ hoại tử ở ngoại vi của nhồi máu (D). Sau khoảng 3 tuần, hiện diện mô hạt viêm và đại thực bào. (E) Sau 3 tháng, vùng nhồi máu đã được thay thế bằng mô sẹo [5]
+**Hình 13.7.** Sự phát triển của nhồi máu cơ tim. (A) Cơ tim bình thường. (B) Sau khoảng 12 giờ đến 18 giờ, tế bào cơ tim có bào tương đồng nhất ái toan. (C) Khoảng 24 giờ sau khi bắt đầu nhồi máu, bạch cầu đa nhân trung tính thấm nhập trong các tế bào cơ hoại tử ở ngoại vi của nhồi máu (D). Sau khoảng 3 tuần, hiện diện mô hạt viêm và đại thực bào. (E) Sau 3 tháng, vùng nhồi máu đã được thay thế bằng mô sẹo
 
 [Hình: Hình 13.8. Đặc điểm vi thể của nhồi máu cơ tim. (A) Ổ Nhồi máu 01 ngày cho thấy tế bào cơ tim hoại tử đông. (B) thâm nhiễm bạch cầu trung tính trong vùng nhồi máu khoảng 2 đến 3 ngày sau nhồi máu. (C) Thay thế các tế bào cơ tim hoại tử bằng đại thực bào (7 đến 10 ngày). (D) Mô hạt viêm với nhiều mạch máu tân tạo. (E) Ổ nhồi máu cơ tim được thay thế bằng mô sẹo collagen [4]]
 
 [Hình: Hình 13.9. Hình ảnh cơ tim sau 24 giờ sau nhồi máu: cơ tim hoại tử và thấm nhập nhiều bạch cầu trung tính]
 
-## 2.6. Hậu quả và biến chứng của nhồi máu cơ tim
+## Hậu quả và biến chứng của nhồi máu cơ tim
 
 Nhồi máu cơ tim có thể gây tử vong tức khắc do suy tim cấp, khi thể tích thất trái bị hoại tử hơn 40% hoặc khi có rối loạn dẫn truyền nặng như rung thất. Nếu người bệnh còn sống sót, vẫn còn nguy cơ bị tử vong sau đó do các biến chứng sớm và muộn (Hình 13.10).
 
-### 2.6.1. Các biến chứng sớm: xảy ra trong hai tuần đầu.
+### Các biến chứng sớm: xảy ra trong hai tuần đầu.
 
 - Tiếp tục bị các đợt loạn nhịp tim nặng như rung thất hoặc loạn nhịp tim chậm.
 
@@ -4861,7 +4861,7 @@ Nhồi máu cơ tim có thể gây tử vong tức khắc do suy tim cấp, khi 
 - Huyết khối vách tim được thành lập do nội tâm mạc phủ trên ổ nhồi máu cơ tim cũng bị tổn thương. Huyết khối này có thể vỡ ra tạo thành cục huyết tắc, gây nhồi máu các cơ quan khác như não, lách, thận, ruột, chi dưới.
 - Viêm ngoại tâm mạc phủ ngoài ổ nhồi máu.
 
-## 2.6.2. Các biến chứng muộn
+## Các biến chứng muộn
 - Suy tim trái mạn tính không đáp ứng với điều trị, thường gặp khi nhồi máu cơ tim có diện rộng.
 - Phình vách thất do ổ nhồi máu cơ tim cũ đã hóa sẹo, bị dãn ra dưới tác động của áp lực cao trong tâm thất.
 - Huyết tắc do bong vỡ huyết khối vách thất.
@@ -4920,7 +4920,7 @@ TS.BS. Phan Đặng Anh Thư
 > 3. Phân tích được hình ảnh bệnh lý của mảng xơ vữa.
 > 4. Nêu được diễn tiến của mảng xơ vữa.
 
-## 1. NHẮC LẠI MÔ HỌC
+## NHẮC LẠI MÔ HỌC
 
 Động mạch có thành dày hơn tĩnh mạch để có thể chịu được một áp lực máu cao hơn, ngược lại, tĩnh mạch lại có đường kính tương đối lớn hơn và thành mỏng hơn. Cấu trúc chung của thành mạch gồm ba lớp đồng tâm là lớp áo trong, lớp áo giữa và lớp áo ngoài.
 
@@ -4939,7 +4939,7 @@ Bệnh xơ cứng động mạch gồm ba loại:
 - **Hóa vôi áo giữa động mạch**
 - **Xơ cứng tiểu động mạch**.
 
-## 2. XƠ VỮA ĐỘNG MẠCH (ATHEROSCLEROSIS)
+## XƠ VỮA ĐỘNG MẠCH (ATHEROSCLEROSIS)
 
 **2.1. Định nghĩa:** bệnh xơ vữa động mạch xảy ra ở các động mạch cỡ lớn và trung bình, ít thấy ở động mạch nhỏ có đường kính < 2 mm.
 
@@ -4965,7 +4965,7 @@ Tổn thương cơ bản của bệnh xơ vữa động mạch là các vùng d�
 - Hút thuốc lá
 - Đái tháo đường có liên quan đến việc tăng mức lưu thông cholesterol và làm tăng đáng kể nguy cơ xơ vữa động mạch. Ngoài ra, rối loạn này có liên quan đến việc tăng nguy cơ đột quỵ và tăng gấp 100 lần nguy cơ hoại thư do xơ vữa động mạch ở chi dưới.
 
-## 2.3. Bệnh sinh của xơ vữa động mạch
+## Bệnh sinh của xơ vữa động mạch
 
 Trước đây có hai giả thuyết liên quan đến sự hình thành mảng xơ vữa; một giả thuyết cho rằng sự tăng sinh tế bào áo trong để đáp ứng với tổn thương tế bào nội mô, giả thuyết còn lại nhấn mạnh đến sự hình thành huyết khối lặp đi lặp lại. Hiện tại, người ta cho rằng mảng xơ vữa hình thành do đáp ứng với tổn thương "response to injury"; xem xơ vữa động mạch là phản ứng viêm mạn tính của thành động mạch đối với tổn thương tế bào nội mô. Tiến triển của tổn thương liên quan đến sự tương tác của các lipoprotein biến đổi, đại thực bào đơn bào, tế bào lympho T và các thành phần tế bào của thành động mạch. Theo mô hình này, xơ vữa động mạch là kết quả của chuỗi các sự kiện sau đây (Hình 14.1):
 
@@ -5001,7 +5001,7 @@ Hậu quả của tình trạng viêm mạn tính, bạch cầu hoạt hóa và 
 
 Hình 14.1. Cơ chế hình thành mảng xơ vữa
 
-## 2.4. Hình thái tổn thương
+## Hình thái tổn thương
 
 **2.4.1. Đại thể:** mảng xơ vữa có hình bầu dục, màu trắng hay vàng nhạt; kích thước từ 0,3 – 1,5 cm; nằm rải rác dọc theo chiều dài của động mạch. Mảng xơ vữa thường thấy ở động mạch chủ, động mạch não, động mạch vành tim, động mạch cổ, động mạch mạc treo, động mạch chậu, động mạch đùi (Hình 14.2).
 
@@ -5028,7 +5028,7 @@ Hình 14.1. Cơ chế hình thành mảng xơ vữa
 
 **Hình 14.7.** Hình ảnh vôi hóa thành động mạch trong xơ vữa động mạch
 
-## 2.5. Diễn tiến của mảng xơ vữa và hậu quả
+## Diễn tiến của mảng xơ vữa và hậu quả
 
 Mảng xơ vữa sau khi được hình thành sẽ lớn dần và có thể chịu thêm các biến đổi sau:
 
@@ -5044,7 +5044,7 @@ Mảng xơ vữa sau khi được hình thành sẽ lớn dần và có thể ch
 
 **Hình 14.8. Cục huyết khối bên trong mảng xơ vữa**
 
-## 2.6. Tóm lại
+## Tóm lại
 
 - Xơ vữa động mạch là một tổn thương thành động mạch gồm trung tâm mảng xơ vữa và lớp vỏ bao
 - Xơ vữa động mạch được thúc đẩy bởi quá trình chấn thương và viêm thành mạch. Nhiều yếu tố nguy cơ gây xơ vữa động mạch đều gây ra rối loạn chức năng tế bào nội mô và ảnh hưởng đến việc kích thích tế bào cơ trơn.
@@ -5128,7 +5128,7 @@ TS.BS. Trương Phi Hùng
 > 3. Xác định được mỏm tim và mô tả được tiếng tim, âm thổi.
 > 4. Đánh giá được áp lực tĩnh mạch cảnh và các nghiệm pháp liên quan.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Khám tim cũng như các kĩ năng thăm khám khác trên lâm sàng, để đạt được hiệu quả, phục vụ tốt cho việc chẩn đoán, điều trị và theo dõi người bệnh, cần được thực hiện đúng và luyện tập thật nhiều.
 
@@ -5190,7 +5190,7 @@ Ngoài ra, hoạt động của tim còn liên quan đến hệ thống dẫn tr
 
 Trong thực hành khám tim trên lâm sàng, chúng ta chú trọng vào ba kĩ năng nhìn, sờ, nghe và cần lưu ý kết hợp với thăm khám và đánh giá hệ thống mạch máu.
 
-## 2. NHÌN
+## NHÌN
 
 Người khám có thể đứng ở bên phải hoặc đứng ở chân giường người bệnh để có thể quan sát bao quát cũng như tạo sự thoải mái khi trò chuyện với người bệnh.
 
@@ -5217,7 +5217,7 @@ Ngoài ra, nhìn vùng cổ cũng là một phần quan trọng trong khám tim.
 
 [Hình: Hình 15.6. Đo áp lực tĩnh mạch cảnh]
 
-## 3. SỜ
+## SỜ
 
 Tiếp theo bước nhìn là bước sờ, trong đó quan trọng nhất là xác định mỏm tim, ngoài ra sờ còn giúp xác định các ổ đập bất thường, rung miêu, đánh giá tình trạng dày thất phải qua dấu Harzer cũng như đánh giá động mạch cảnh, tĩnh mạch cảnh, phản hồi bụng – cảnh đã được mô tả ở bước nhìn phía trên.
 
@@ -5237,7 +5237,7 @@ Hình 15.8. Khám dấu Harzer
 
 Thông thường, tiếp theo phần sờ là phần gõ. Tuy nhiên, trong khám tim, trước đây giúp xác định vị trí và kích thước tim thông qua diện đục của tim, hiện tại phần gõ ít có giá trị lâm sàng nên không đề cập đến nữa.
 
-## 4. NGHE
+## NGHE
 
 Đây được xem là phần quan trọng nhất trong thăm khám tim trên lâm sàng. Trong khi nghe tim cần kiểm tra dụng cụ đầy đủ, ống nghe đảm bảo và cần thực hiện nghe theo trình tự nhất định, đầy đủ các ổ van tim để tránh bỏ sót tổn thương. Vị trí bình thường của các ổ van tim như đã đề cập ở trên. Khi nghe tim cần kết hợp bắt mạch để đánh giá chu chuyển của tim cũng như liên quan nhịp tim – nhịp mạch, thường dựa trên bắt mạch cảnh sẽ chính xác hơn bắt mạch quay vì thời gian từ lúc tim bóp đến lúc sóng mạch cảnh dội vào tay ngắn hơn. Thông thường, nghe tim theo trình tự hình chữ Z: từ mỏm – ổ van ba lá – dọc bờ trái xương ức – ổ van động mạch phổi – ổ van động mạch chủ hoặc ngược lại, lưu ý phải nghe cả vùng động mạch cảnh ở cổ.
 
@@ -5417,7 +5417,7 @@ Thuốc dãn mạch làm âm thổi tâm thu của hẹp van động mạch ch�
   - H. Hở van hai lá
 - CƯỜNG ĐỘ, THỜI GIAN
 
-## 5. KẾT LUẬN
+## KẾT LUẬN
 
 - Khám tim phải đánh giá toàn diện bao gồm cả tim và hệ thống mạch máu
 - Khám tim cần phải theo trình tự và có hệ thống để tránh bỏ sót các tổn thương
@@ -5471,9 +5471,9 @@ TS.BS. Trương Phi Hùng
 2. Trình bày được nguyên lý điện tâm đồ và biết cách mắc 12 chuyển đạo chuẩn để đo điện tâm đồ.
 3. Nắm được trình tự phân tích một điện tâm đồ và phân tích được điện tâm đồ.
 
-## 1. HOẠT ĐỘNG ĐIỆN CỦA TIM VÀ NGUYÊN LÝ ĐIỆN TÂM ĐỒ
+## HOẠT ĐỘNG ĐIỆN CỦA TIM VÀ NGUYÊN LÝ ĐIỆN TÂM ĐỒ
 
-### 1.1. Hoạt động điện của tim
+### Hoạt động điện của tim
 
 Sự co cơ liên quan đến những thay đổi về điện gọi là sự khử cực và những điện cực gắn trên bề mặt cơ thể sẽ giúp ghi lại những thay đổi này. Tim có bốn buồng, tuy nhiên, về điện học xem như hai buồng vì hai tâm nhĩ co cùng lúc, sau đó hai tâm thất co cùng lúc.
 
@@ -5496,7 +5496,7 @@ Hoạt động điện của tim liên quan đến hệ thống dẫn truyền t
 
 **Hình 16.1.** Hệ thống dẫn truyền trong tim. Liên quan giữa hoạt động của điện thế động qua mô cơ tim và điện tâm đồ 12 chuyển đạo
 
-### 1.2. Nguyên lý của điện tâm đồ
+### Nguyên lý của điện tâm đồ
 
 Những tín hiệu điện từ tim sẽ được ghi lại thông qua các điện cực gắn trên bề mặt cơ thể và được kết nối với máy ghi điện tâm đồ qua những dây dẫn. Máy ghi điện tâm đồ sẽ so sánh những hoạt động điện thế từ những điện cực khác nhau và hình ảnh ghi được gọi là chuyển đạo. Thông thường, điện tâm đồ có 12 chuyển đạo là đồ thị hoạt động điện được ghi từ 12 vị trí khác nhau, bao gồm 3 chuyển đạo cơ bản I, II, III, 3 chuyển đạo đơn cực chi aVR, aVL, aVF – gọi chung là 6 chuyển đạo ngoại biên, cho thông tin về hoạt động điện của tim theo mặt phẳng trán của cơ thể và 6 chuyển đạo trước tim từ V1 đến V6.
 
@@ -5557,7 +5557,7 @@ Máy ghi điện tâm đồ sẽ ghi lại những hoạt động điện trên 
 
 **Hình 16.8.** Sự hình thành các sóng trên điện tâm đồ
 
-## 1.3. Thành phần của sóng điện tim và liên quan hoạt động điện của tim
+## Thành phần của sóng điện tim và liên quan hoạt động điện của tim
 
 Như đã trình bày, nút xoang nhĩ là nút chủ nhịp, có tự động tính gây co cơ nhĩ, tạo ra sóng P trên điện tâm đồ. Nút nhĩ thất giúp dẫn truyền xung động từ nhĩ xuống thất, tạo ra khoảng PR trên điện tâm đồ, thời gian PR bình thường từ 0,12 đến 0,2 giây. Trong khi đó, khối cơ tâm thất lớn nên khi khử cực sẽ tạo nên sự thay đổi lớn trên điện tâm đồ, gọi là phức bộ QRS liên quan đến hoạt động dẫn truyền từ bó His đến nhánh phải, nhánh trái và mạng Purkinje. Tiếp theo đó là quá trình tái cực – trở về trạng thái nghỉ của cơ tim, hình thành nên sóng T. Trong một số điện tâm đồ, sau sóng T có thể xuất hiện thêm một sóng nữa, gọi là sóng U – nguồn gốc vẫn chưa rõ, có thể là do sự tái cực của cơ nhú. Những kí tự P, Q, R, S và T được chọn ngẫu nhiên từ những ngày đầu của lịch sử điện tâm đồ, biến đổi hình dạng của P, Q, R, S và T được gọi là sóng, các sóng Q, R, S tạo thành một phức bộ, trong đó người ta quy ước sóng âm đầu tiên là sóng Q, sóng dương đầu tiên là sóng R, sóng âm sau sóng R là sóng S, sóng dương xuất hiện sau sóng R là sóng R’, tương tự là sóng S’, nếu không có sóng dương, phức bộ gọi là QS. Biên độ QRS được tính bằng tổng đại số của các sóng Q, R, S. Khoảng PR được đo từ bắt đầu sóng P đến bắt đầu phức bộ
 
@@ -5569,14 +5569,14 @@ QRS là thời gian dẫn truyền xung động từ nhĩ xuống thất, đoạ
 [Hình: RR interval, R, R, PR segment, ST segment, P, T, U, P, Q, Q, S, S, PR interval, QRS interval, ST interval, QT interval, mm/sec., mm/mV, 1 square = 0.04 sec/0.1mV]
 **Hình 16.10. Các sóng trên điện tâm đồ**
 
-## 2. PHÂN TÍCH ĐIỆN TÂM ĐỒ
+## PHÂN TÍCH ĐIỆN TÂM ĐỒ
 
-### 2.1. Hành chính và đánh giá các tiêu chuẩn
+### Hành chính và đánh giá các tiêu chuẩn
 - Thông tin hành chính: đối chiếu xem đúng người bệnh, thời gian đo
 - Xem tốc độ chạy giấy và dấu định chuẩn (test milivolt) để đảm bảo phân tích đúng
 - Xác định mắc đúng điện cực: tổng đại số biên độ điện thế $II = I + III$ với điều kiện máy ghi đồng thời ba chuyển đạo (quy luật Einthoven), nếu DI có tất cả các sóng đều âm thì nhiều khả năng mắc nhầm điện cực hai tay, xem sóng P ở DII và aVF.
 
-### 2.2. Nhịp tim
+### Nhịp tim
 - Nhịp tim có đều hay không? Thường dựa trên chuyển đạo DII đo kéo dài, nhịp đều khi khoảng RR dài nhất trừ RR ngắn nhất nhỏ hơn 4 ô nhỏ (0,16 s).
 - Có phải nhịp xoang không? Nhịp xoang khi sóng P đồng dạng, mỗi sóng P đều đi kèm theo sau là một phức bộ QRS, P dương ở DII, aVF, âm ở aVR, khoảng PR trong khoảng $0,12 - 0,20\text{ s}$; hằng định, tần số $60 - 100\text{ lần/phút}$, nếu $< 60\text{ lần/phút}$ là nhịp chậm xoang, nếu $> 100\text{ lần/phút}$ là nhịp nhanh xoang.
 
@@ -5588,7 +5588,7 @@ QRS là thời gian dẫn truyền xung động từ nhĩ xuống thất, đoạ
 [Hình: 9 đỉnh R; 30 ô lớn]
 *Hình 16.12. Tần số tim = $9 \times 10 = 90\text{ lần/phút}$*
 
-### 2.3. Trục điện tim
+### Trục điện tim
 Trục điện tim là cách xác định tim có được khử cực trong hướng bình thường (hướng xuống dưới và sang trái) không? Trục QRS là tổng các vector điện tim tức thời trong suốt thời gian tâm thất khử cực. Để xác định được trục điện tim trung bình của tâm thất, ta sử dụng hệ thống trục của Bailey. Trục trung gian: $-30\text{ độ đến } +110\text{ độ}$, trục lệch trái: $-30\text{ độ đến } -90\text{ độ}$, trục lệch phải: $+110\text{ độ đến } +180\text{ độ}$, trục vô định: $-90\text{ độ đến } -180\text{ độ}$.
 
 [Hình: Hệ thống trục Bailey]
@@ -5648,7 +5648,7 @@ Hình 16.17. Block nhĩ thất độ I
 [Hình: Hình 16.20. Block nhĩ thất độ III]
 (Nhãn trong hình: P, P, P, P)
 
-### 2.4.3. Phức bộ QRS
+### Phức bộ QRS
 
 Là thành phần quan trọng nhất của điện tâm đồ, biểu hiện sự lan truyền xung động ngang qua cơ thất (khử cực thất) với quy ước sóng âm đầu tiên là sóng Q, sóng dương đầu tiên là sóng R, sóng âm đi sau sóng R là sóng S, các sóng đi sau đó tùy theo sóng âm hay dương được gọi là R’, S’,... Bình thường kéo dài 0,06 – 0,1 s và có biên độ bình thường trong giới hạn rộng, được tính từ đỉnh sóng dương cao nhất đến sóng âm nhất, lưu ý là biên độ sóng R sẽ tăng dần, sóng S sẽ giảm dần từ V1 đến V6 và có vùng chuyển tiếp là chuyển đạo có sóng hai pha dương và âm gần bằng nhau, thường ở V3, V4. Một thông số cũng cần được chú ý là thời gian xuất hiện nhánh nội điện VAT được tính từ đầu sóng Q hay sóng R đến hình chiếu đỉnh sóng R xuống đường đẳng điện ở các chuyển đạo trước ngực là thời gian dẫn truyền xung động từ nội mạc đến thượng tâm mạc tại vị trí đặt điện cực. Thời gian này kéo dài khi có phì đại thất hay chậm dẫn truyền trong thất. Bình thường VAT < 0,035 s ở V1, V2 (thất phải) và 0,045 s ở V5, V6 (thất trái).
 
@@ -5734,7 +5734,7 @@ Nguyên nhân ST chênh xuống: đa số các trường hợp là do thiếu m�
 
 [Hình: ST chênh xuống trong bệnh mạch vành]
 
-### 2.4.5. Sóng T
+### Sóng T
 
 Là giai đoạn tái cực của hai thất. Bình thường sóng T cùng chiều với phức bộ QRS, dạng bất đối xứng nhánh lên dài hơn nhánh xuống, đỉnh tròn, thời gian khoảng 0,2 s; biên độ < 5 mm ở chuyển đạo chi và < 10 mm ở chuyển đạo trước ngực.
 
@@ -5744,7 +5744,7 @@ Sóng T cao gợi ý bệnh lý động mạch vành, tăng kali máu, tai biế
 
 Sóng T âm có thể gặp ở trẻ em, thiếu niên hay trong tiến triển tự nhiên sau nhồi máu, bệnh mạch vành mạn, viêm màng ngoài tim, block nhánh trái, phải, sau cơn nhịp nhanh hoặc do rối loạn điện giải như hạ kali máu,...
 
-### 2.4.6. Khoảng QT
+### Khoảng QT
 
 Được tính từ đầu QRS đến cuối sóng T, là thời gian hoạt hóa và hồi phục tâm thất. QT giảm đi khi nhịp tim gia tăng, do đó khoảng QT phải được hiệu chỉnh theo nhịp tim và được kí hiệu là QTc = QT + 1,75 (tần số thất – 60) hoặc QTc = QT/$\sqrt{RR}$ tính bằng s.
 
@@ -5754,13 +5754,13 @@ Nguyên nhân gây QT dài khá đa dạng: thuốc chống loạn thần như h
 
 [Hình: Hình 16.29. QT dài]
 
-### 2.4.7. Sóng U
+### Sóng U
 
 Bình thường không gặp trên điện tâm đồ, nếu có là một sóng nhỏ đi sau sóng T, sóng U thường cùng chiều với sóng T và bằng khoảng 1/10 sóng T về biên độ. Nguồn gốc sóng U còn chưa chắc chắn, có thể là hiện tượng tái cực của các cấu trúc nội mạc như là cơ nhú hay mạng Purkinje.
 
 2.5. Kết luận: nêu kết luận/cảm nghĩ về điện tâm đồ và đề nghị các bước tiếp theo cần tiến hành nếu có.
 
-## 3. KẾT LUẬN
+## KẾT LUẬN
 
 Cần hiểu rõ điện sinh lý tim và sự hình thành các sóng trên điện tâm đồ.
 
@@ -5814,7 +5814,7 @@ TÀI LIỆU THAM KHẢO
 2. Nhận diện được hình ảnh giải phẫu bình thường của tim trên các phương tiện chẩn đoán hình ảnh.
 3. Nhận diện được giải phẫu bình thường và một số biến thể bình thường của hệ mạch vành trên cắt lớp vi tính.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Để khảo sát hệ tim mạch, ngày nay chúng ta có nhiều phương tiện chẩn đoán hình ảnh:
 - X-quang quy ước
@@ -5842,9 +5842,9 @@ Bài 17. Giải phẫu hình ảnh của tim và hệ mạch vành ♦ 237
 | Chụp mạch số hóa xóa nền | - Can thiệp<br>- Đo huyết động học | - Xâm lấn<br>- Nhiễm xạ<br>- An thần<br>- Chỉ khảo sát các buồng tim | - Khảo sát huyết động<br>- Van tim và tim bẩm sinh |
 | Y học hạt nhân | - Tưới máu cơ tim lúc gắng sức và lúc nghỉ | - Nhiễm xạ<br>- Giới hạn đánh giá cấu trúc và dòng chảy | - Thiếu máu cơ tim và tính sống - còn cơ tim<br>- Phân tầng nguy cơ trước can thiệp |
 
-## 2. GIẢI PHẪU HÌNH ẢNH CỦA TIM VÀ HỆ MẠCH VÀNH
+## GIẢI PHẪU HÌNH ẢNH CỦA TIM VÀ HỆ MẠCH VÀNH
 
-### 2.1. Sơ lược giải phẫu hình ảnh của tim
+### Sơ lược giải phẫu hình ảnh của tim
 
 Nhĩ phải nhận máu từ tĩnh mạch chủ trên, tĩnh mạch chủ dưới và xoang vành. Gồm phần cơ mỏng, trơn láng tại vị trí hợp lưu tĩnh mạch chủ trên và dưới và phần tiểu nhĩ cấu tạo bởi cơ lược, hình tam giác, đáy rộng đổ vào tĩnh mạch chủ dưới. Những phần này nối với nhau bởi một cấu trúc gọi là mào tận. Gồm các van: Eustachian của tĩnh mạch chủ dưới và van Thebesian của xoang vành.
 
@@ -6072,11 +6072,11 @@ PGS. TS. BS. Trần Minh Hoàng
 > 3. Xác định các cấu trúc giải phẫu của tim trên mặt cắt cạnh ức trục dọc, bốn buồng từ mỏm.
 > 4. Mô tả cách đánh giá chức năng tâm thu thất trái trên TM và 2D.
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Siêu âm tim là một phương tiện không xâm lấn có khả năng khảo sát nhiều bất thường về cấu trúc cũng như các rối loạn về huyết động của tim.
 
-### 1.1. Các bất thường về cấu trúc
+### Các bất thường về cấu trúc
 
 - Màng ngoài tim: tràn dịch màng ngoài tim,...
 - Các buồng tim: phì đại thất, dãn nhĩ, dãn thất, huyết khối trong buồng tim
@@ -6096,7 +6096,7 @@ Siêu âm tim là một phương tiện không xâm lấn có khả năng khảo
 [Hình: Hẹp van hai lá với nhĩ trái lớn (A) và hạn chế dòng chảy qua van hai lá (B)]
 **Hình 18.3.** Hẹp van hai lá với nhĩ trái lớn (A) và hạn chế dòng chảy qua van hai lá (B)
 
-## 1.2. Các rối loạn về chức năng
+## Các rối loạn về chức năng
 
 *Đánh giá dòng máu qua van*: hẹp van tim, hở van tim.
 
@@ -6104,9 +6104,9 @@ Siêu âm tim là một phương tiện không xâm lấn có khả năng khảo
 
 *Đánh giá vận động của mô tim*: rối loạn vận động vùng trong bệnh lý mạch vành, Doppler mô đánh giá chức năng tâm trương của tim, siêu âm tim đánh dấu mô (Speckle Tracking Echocardiography) đánh giá sự biến dạng của bản thân cơ tim trong thì tâm thu và tâm trương.
 
-# 2. KĨ THUẬT SIÊU ÂM TIM
+# KĨ THUẬT SIÊU ÂM TIM
 
-## 2.1. Phân loại
+## Phân loại
 
 Dựa theo nguyên lý hoạt động, ta có các kĩ thuật siêu âm: một chiều hay còn gọi là siêu âm TM, hai chiều (2D), ba chiều (3D), siêu âm Doppler. Siêu âm Doppler lại bao gồm nhiều kĩ thuật như siêu âm màu, siêu âm Doppler phổ, Doppler mô, siêu âm tim đánh dấu mô. Siêu âm một chiều sử dụng một chùm tia duy nhất để thăm dò giúp ta thấy được nhát cắt qua các cấu trúc của tim. Siêu âm Doppler vận dụng nguyên lý Doppler cho ta các thông tin về biến đổi hình thái chức năng và hoạt động của tim.
 
@@ -6118,7 +6118,7 @@ Giá trị của Strain được định nghĩa là âm khi cơ tim trong thì t
 
 Dựa theo cách thức siêu âm tim, ta có siêu âm tim qua thành ngực, siêu âm tim qua thực quản, siêu âm tim gắng sức, siêu âm tim với thuốc cản âm.
 
-## 2.2. Nguyên lý tạo ảnh
+## Nguyên lý tạo ảnh
 
 Hồi âm sau khi trở về đầu dò được chuyển thành các tín hiệu điện, qua đó được máy tính mã hóa thành hình ảnh hiển thị trên màn hình. Để nhận biết các cấu trúc cơ thể và phân tích hình ảnh này chúng ta cần biết các quy ước trong tạo ảnh siêu âm. Trong siêu âm tim, chiều của lát cắt được quy ước hướng từ mỏm tim đến đáy tim. Mặt cắt có dạng hình nón với đỉnh gần nơi tiếp xúc với đầu dò. Các cấu trúc ở đỉnh hình nón nằm ở gần đầu dò nhất, tức là nằm ở trước nhất, gần thành ngực nhất khi siêu âm tim qua thành ngực. Trên đầu dò có vị trí đánh dấu thường tương ứng với phần hình ảnh bên phải màn hình siêu âm (Hình 18.4).
 
@@ -6320,7 +6320,7 @@ Khi siêu âm M-mode qua van động mạch chủ, ta đo đường kính gốc 
 
 Trên M-mode qua van hai lá, hai lá van là hai đường mảnh phân tách rộng ở đầu tâm trương (điểm E trên Hình 18.27), xích lại gần nhau rồi tách nhau ra sau kì nhĩ thu (điểm A trên Hình 18.27).
 
-## 3. SIÊU ÂM ĐÁNH GIÁ CHỨC NĂNG TIM
+## SIÊU ÂM ĐÁNH GIÁ CHỨC NĂNG TIM
 
 Đánh giá chức năng thất trái là một phần quan trọng của siêu âm tim, bao gồm đánh giá kích thước, khối lượng thất trái, chức năng tâm thu và tâm trương thất trái. Khi lý giải kết quả thu được cần so sánh với giá trị hiệu chỉnh theo BSA hoặc chiều cao. Các giá trị bình thường về kích thước và chức năng thất trái trên siêu âm 2D có thể tham khảo trên Bảng 18.1.
 
@@ -6378,9 +6378,9 @@ Cùng với ứng dụng của Doppler mô, siêu âm đánh dấu mô ngày cà
 
 Hình 18.31. Siêu âm đánh dấu mộ
 
-## 4. DẤU HIỆU CHẨN ĐOÁN MỘT SỐ BỆNH LÝ THƯỜNG GẶP TRÊN SIÊU ÂM TIM
+## DẤU HIỆU CHẨN ĐOÁN MỘT SỐ BỆNH LÝ THƯỜNG GẶP TRÊN SIÊU ÂM TIM
 
-### 4.1. Hẹp van tim
+### Hẹp van tim
 
 Hẹp van tim do nhiều nguyên nhân như bẩm sinh, vôi hóa và hẹp van hậu thấp. Hai van thường gặp hơn cả là van động mạch chủ và van hai lá.
 
@@ -6416,7 +6416,7 @@ Dấu hiệu và phân độ hẹp van động mạch chủ có thể dựa vào
 
 **Hình 18.34.** Dấu hiệu và phân độ hẹp van động mạch chủ trên siêu âm
 
-## 4.2. Hở van tim
+## Hở van tim
 
 Hở van hai lá và hở van động mạch chủ là hai bệnh hở van tim thường gặp. Nguyên nhân của hở van hai lá mạn rất đa dạng như thấp tim, thoái hóa, vôi hóa vòng van hai lá, viêm nội tâm mạc nhiễm trùng, đứt dây chằng, đứt hay rối loạn chức năng cơ trụ, bệnh cơ tim phì đại,... Hở van động mạch chủ thường do thấp tim, bẩm sinh (van động mạch chủ hai mảnh, thoái hóa dạng mucin, thông liên thất phễu), viêm nội tâm mạc nhiễm khuẩn.
 
@@ -6537,16 +6537,16 @@ PGS.TS.BS. Trần Minh Hoàng
 2. Hình ảnh bình thường của động mạch chủ và các nhánh, chi trên, chi dưới và tĩnh mạch.
 3. Một số hình ảnh mạch máu trong các bệnh thường gặp.
 
-## I. SIÊU ÂM MẠCH MÁU
+## SIÊU ÂM MẠCH MÁU
 
 Siêu âm thường được sử dụng để khảo sát mạch máu trong các bệnh thường gặp như suy tĩnh mạch, hẹp phình động mạch, dị dạng mạch máu. Siêu âm là kĩ thuật đánh giá nhanh, tại chỗ, đơn giản các tổn thương mạch máu nằm ngoại biên và nội tạng. Cho phép đánh giá kích thước, chiều dòng chảy và tốc độ dòng chảy. Từ đó gián tiếp ước lượng mức độ hẹp của động mạch. Các máy siêu âm ngày nay có độ phân giải cao cho phép nhìn rõ lòng mạch, các mảng xơ vữa, độ dày lớp nội - trung mạc mạch máu.
 
 - **Ưu điểm:** không gây hại, có thể thực hiện lại nhiều lần.
 - **Khuyết điểm:** không đánh giá hết toàn bộ cây mạch máu, phụ thuộc rất nhiều vào kĩ năng siêu âm mạch máu của bác sĩ thực hiện.
 
-### 1.1. Các kiểu siêu âm cơ bản
+### Các kiểu siêu âm cơ bản
 
-#### 1.1.1. A-mode
+#### A-mode
 
 Tín hiệu hồi âm được thể hiện bằng các xung hình gai trên dao động ký qua hệ thống trục tung và trục hoành, chiều cao của xung thể hiện độ lớn của biên độ tín hiệu hồi âm, vị trí của xung thể hiện khoảng cách từ đầu dò đến mặt phản hồi. Loại hình này thường được dùng trong đo đạc vì có độ chính xác cao.
 
@@ -6702,7 +6702,7 @@ Các kĩ thuật phức tạp để dựng hình và xử lý hình sau khi ch�
 
 **Hình 19.23.** CTA tái tạo 3D VRT màu, chưa xóa xương: 1. Động mạch mạc treo tràng trên, 2-3. Động mạch thận, 4. Động mạch chủ bụng, 5-6. Động mạch chậu chung, 7. Động mạch chậu trong, 8. Động mạch chậu ngoài
 
-## 3. MRI MẠCH MÁU (MAGNETIC RESONANCE ANGIOGRAPHY)
+## MRI MẠCH MÁU (MAGNETIC RESONANCE ANGIOGRAPHY)
 
 Hiện nay có nhiều chuỗi xung được dùng để chụp mạch máu. Có thể tiêm hoặc không tiêm chất cản từ (gadolinium là phổ biến nhất).
 
@@ -6722,7 +6722,7 @@ Hiện nay có nhiều chuỗi xung được dùng để chụp mạch máu. Có
 
 **Hình 19.26.** MRA tái tạo MIP mặt phẳng coronal và sagittal của động mạch chủ bụng và các nhánh của nó: a. Động mạch lách, b. Động mạch thận, c. Động mạch mạc treo tràng trên, d. Động mạch thân tạng
 
-## 4. CHỤP MẠCH SỐ HÓA XÓA NỀN (DSA - DIGITAL SUBTRACTION ANGIOGRAPHY)
+## CHỤP MẠCH SỐ HÓA XÓA NỀN (DSA - DIGITAL SUBTRACTION ANGIOGRAPHY)
 
 Là một phương pháp cho phép chẩn đoán hình thái, khẩu kính, tính chất lưu thông, tình trạng của thành mạch, hình ảnh của tuần hoàn phụ và mức độ lan rộng của tổn thương, có thể coi đây là tiêu chuẩn vàng trong chẩn đoán tổn thương động mạch và tĩnh mạch.
 
@@ -6730,7 +6730,7 @@ Là một phương pháp cho phép chẩn đoán hình thái, khẩu kính, tín
 
 [Hình: Hình 19.27. DSA động mạch chủ và các nhánh]
 
-## 5. HÌNH ẢNH MỘT SỐ BỆNH LÝ MẠCH MÁU THƯỜNG GẶP
+## HÌNH ẢNH MỘT SỐ BỆNH LÝ MẠCH MÁU THƯỜNG GẶP
 
 [Hình: Hình 19.28. CTA phình động mạch chủ bụng, gồm các ảnh A, B, C]
 
@@ -6788,11 +6788,11 @@ PGS.TS.BS. Trần Minh Hoàng
 > 1. Trình bày các kĩ thuật khảo sát mạch máu ngoại biên.
 > 2. Mô tả hình ảnh bình thường của mạch máu ngoại biên.
 
-## 1. SIÊU ÂM MẠCH MÁU NGOẠI BIÊN
+## SIÊU ÂM MẠCH MÁU NGOẠI BIÊN
 
-### 1.1. Siêu âm động mạch chi dưới
+### Siêu âm động mạch chi dưới
 
-### 1.1.1. Kĩ thuật khảo sát động mạch chi dưới
+### Kĩ thuật khảo sát động mạch chi dưới
 
 Người bệnh phải được thăm khám ở hai tư thế: nằm ngửa và nằm sấp. Do vậy, để người bệnh đỡ phải xoay trở, ta nên tiến hành:
 
@@ -6816,7 +6816,7 @@ Hình 20.1. Hình minh họa siêu âm tầng chậu đùi
 
 **Hình 20.2.** Hình minh họa siêu âm tầng khoeo và cẳng chân sau
 
-### 1.1.2. Hình ảnh giải phẫu siêu âm động mạch chi dưới
+### Hình ảnh giải phẫu siêu âm động mạch chi dưới
 
 [Hình: Hình siêu âm Doppler màu cắt dọc động mạch chậu chung (AIP) và chậu ngoài (AIE)]
 
@@ -6937,11 +6937,11 @@ Thực hiện các nghiệm pháp đánh giá động học:
 
 [Hình: Hình 20.22. Hình ảnh siêu âm Doppler màu động mạch nách]
 
-## 1.4. Siêu âm động mạch cảnh ngoài sọ
+## Siêu âm động mạch cảnh ngoài sọ
 
 Khảo sát siêu âm hệ thống mạch máu động mạch cảnh cần hai kĩ thuật: siêu âm B-mode cho hình ảnh mạch máu và tổn thương thành mạch với đầu dò tần số cao (≥ 7,5 MHz); siêu âm Doppler phân tích các chỉ số huyết động học nội mạch.
 
-### 1.4.1. Tư thế của người bệnh và người khám
+### Tư thế của người bệnh và người khám
 
 Người bệnh nằm ngửa, đầu quay sang bên đối diện với bên cần khám, cằm nâng nhẹ lên cao.
 
@@ -6955,7 +6955,7 @@ Người khám ngồi cạnh giường người bệnh về phía bên phải c�
 
 **Hình 20.23.** Tư thế người bệnh khi khảo sát động mạch cảnh
 
-### 1.4.2. Các mặt cắt và kĩ thuật quét
+### Các mặt cắt và kĩ thuật quét
 
 #### 1.4.2.1 Mặt cắt ngang trục
 
@@ -7013,7 +7013,7 @@ Ngày nay, tia X được giảm thiểu bằng các quy trình chụp với li�
 
 Các kĩ thuật phức tạp để dựng hình và xử lý hình sau khi chụp phải thực hiện tốt bởi kĩ thuật viên khoa X-quang nhằm xử lý tối ưu các thông tin hình ảnh sau khi chụp.
 
-## 2.1. Hình CTA mạch máu chi dưới
+## Hình CTA mạch máu chi dưới
 
 [Hình: Hình tái tạo 3D VRT màu: 1. Động mạch chậu ngoài, 2. Động mạch đùi sâu, 3. Động mạch đùi (đùi nông)]
 
@@ -7027,7 +7027,7 @@ Hình 20.27. Hình tái tạo 3D VRT màu: 1. Động mạch chậu ngoài, 2. �
 
 **Hình 20.29.** Hình CTA tái tạo 3D VRT: 1. Động mạch chày trước, 2. Động mạch mác, 3. Động mạch chày sau, 4. Động mạch mu chân
 
-## 2.2. CTA mạch máu chi trên
+## CTA mạch máu chi trên
 
 [Hình: Hình CTA tái tạo VRT mạch máu chi trên]
 
@@ -7037,13 +7037,13 @@ Hình 20.30. Hình CTA tái tạo VRT mạch máu chi trên
 
 Hình 20.31. Hình CTA tái tạo 3D MIP: 1. Động mạch cánh tay, 2. Động mạch trụ
 
-## 2.3. Hình CT động mạch cảnh
+## Hình CT động mạch cảnh
 
 [Hình: Hình DSA, CTA và MRA của cùng một người bệnh bị hẹp động mạch cảnh trong do mảng xơ vữa vôi hóa]
 
 **Hình 20.32.** Hình DSA, CTA và MRA của cùng một người bệnh bị hẹp động mạch cảnh trong do mảng xơ vữa vôi hóa
 
-## 3. MRI MẠCH MÁU (MAGNETIC RESONANCE ANGIOGRAPHY)
+## MRI MẠCH MÁU (MAGNETIC RESONANCE ANGIOGRAPHY)
 
 Hiện nay có nhiều chuỗi xung được dùng để chụp mạch máu. Có thể tiêm hoặc không tiêm chất cản từ (gadolinium là phổ biến nhất).
 
@@ -7069,7 +7069,7 @@ Cho phép đánh giá được phần lớn các đoạn của mạch máu, đ�
 
 **Hình 20.36.** MIP MRA của động mạch cảnh sử dụng kĩ thuật 2D TOF (A) và 3D CE (B). Cả hai kĩ thuật đều giảm thiểu hiệu ứng bão hòa và cho phép tăng phạm vi phủ sóng vượt trội hơn kém hơn, mặc dù một số mất tín hiệu được nhìn thấy trong khu vực tuần hoàn (mũi tên) lấp đầy sau khi sử dụng thuốc cản quang
 
-## 4. CHỤP MẠCH SỐ HÓA XÓA NỀN (DSA - DIGITAL SUBTRACTION NGIOGRAPHY)
+## CHỤP MẠCH SỐ HÓA XÓA NỀN (DSA - DIGITAL SUBTRACTION NGIOGRAPHY)
 
 Là một phương pháp cho phép chẩn đoán hình thái, khẩu kính, tính chất lưu thông, tình trạng của thành mạch, hình ảnh của tuần hoàn phụ và mức độ lan rộng của tổn thương, có thể coi đây là tiêu chuẩn vàng trong chẩn đoán tổn thương động tĩnh mạch chi dưới.
 
@@ -7129,7 +7129,7 @@ BSCKI. Dương Thị Ngọc Linh
 
 Rối loạn nhịp tim là một trong những nguyên nhân gây tử vong phổ biến nhất ở người bệnh có nhồi máu cơ tim hay suy tim giai đoạn cuối. Rối loạn nhịp tim đặc biệt có tỉ lệ cao hơn ở người già hay người bệnh bị rung nhĩ. Rối loạn nhịp tim cũng là biểu hiện nghiêm trọng nhất của digitalis và thường đi kèm với cường giáp, rối loạn điện giải và trong thủ thuật gây mê. Thuốc điều trị rối loạn nhịp được phân loại vào năm nhóm chính.
 
-## 1. SINH LÝ BỆNH CỦA RỐI LOẠN NHỊP TIM
+## SINH LÝ BỆNH CỦA RỐI LOẠN NHỊP TIM
 
 Chức năng tim điện bình thường (nhịp xoang bình thường) phụ thuộc vào việc tạo ra một xung động trong nút xoang nhĩ đóng vai trò chủ nhịp bình thường (SA) và sự dẫn truyền của xung động này qua cơ tim tâm nhĩ, qua nút nhĩ thất (AV), qua hệ thống dẫn truyền Purkinje, đến cơ tim tâm thất (Hình 21.1) cuối cùng xung động này kết thúc sau khi kích hoạt tất cả các tế bào cơ tim. Một xung động mới phải được phát sinh trong nút xoang nhĩ (SA) để hình thành điện thế động được dẫn truyền sau đó. Sự dẫn truyền bình thường và chủ nhịp bình thường là điều kiện buộc để tạo ra các điện thế động bình thường (phụ thuộc vào sự hoạt động của các kênh natri, calci và kali) dưới sự kiểm soát thích hợp của tự động tính. Chứng loạn nhịp tim (còn gọi là rối loạn nhịp tim) do đó được định nghĩa bằng cách loại trừ, đó là, bất kỳ nhịp tim nào mà không phải là nhịp xoang bình thường sẽ là rối loạn nhịp tim.
 
@@ -7137,7 +7137,7 @@ Bất thường tự động tính và sự dẫn truyền bất thường là h
 
 [Hình: Sơ đồ biểu biểu thị hệ thống dẫn truyền của tim và hoạt động điện tim bình thường. Các nhãn trong hình gồm: Tĩnh mạch chủ trên, Nút xoang, Pha 0, 3, 4, Tâm nhĩ, Nút nhĩ thất, Overshoot, 0, mV, 1, 2, 3, 4, Điện thế nghỉ, Purkinje, Van ba lá, Van hai lá, Tâm thất, Các pha điện thế động: 0: Pha khử cực nhanh, 1: Pha tái cực sớm, 2: Pha bình nguyên, 3: Pha tái cực, 4: Pha tâm trương, 200 ms, ECG, P, Q, R, S, T, PR, QT]
 
-**Hình 21.1.** Sơ đồ biểu biểu thị hệ thống dẫn truyền của tim và hoạt động điện tim bình thường. ECG là đồ thị ghi lại hoạt động của các sóng khử cực và tái cực của tim. Sóng P được tạo ra bởi quá trình khử cực tâm nhĩ, QRS bằng quá trình khử cực cơ ở tim tâm thất và sóng T bằng cách quá trình tái cực cơ tim ở tâm thất. Khoảng PR là đo thời gian dẫn truyền từ tâm nhĩ đến tâm thất thông qua nút nhĩ thất (AV) và thời gian QRS cho biết thời gian cần thiết cho tất cả các tế bào cơ tim ở tâm thất được kích hoạt (tức là thời gian dẫn truyền trong tâm thất). Khoảng QT phản ánh thời gian điện thế động của tâm thất. SA: nút nhĩ thất [1]
+**Hình 21.1.** Sơ đồ biểu biểu thị hệ thống dẫn truyền của tim và hoạt động điện tim bình thường. ECG là đồ thị ghi lại hoạt động của các sóng khử cực và tái cực của tim. Sóng P được tạo ra bởi quá trình khử cực tâm nhĩ, QRS bằng quá trình khử cực cơ ở tim tâm thất và sóng T bằng cách quá trình tái cực cơ tim ở tâm thất. Khoảng PR là đo thời gian dẫn truyền từ tâm nhĩ đến tâm thất thông qua nút nhĩ thất (AV) và thời gian QRS cho biết thời gian cần thiết cho tất cả các tế bào cơ tim ở tâm thất được kích hoạt (tức là thời gian dẫn truyền trong tâm thất). Khoảng QT phản ánh thời gian điện thế động của tâm thất. SA: nút nhĩ thất
 
 Các ví dụ điện tâm đồ (ECG) ghi lại nhịp xoang bình thường và một số những rối loạn nhịp tim phổ biến này được thể hiện trong Hình 21.2. Rung nhĩ (Afib) là rối loạn nhịp tim phổ biến nghiêm trọng nhất, đặc biệt phổ biến ở người bệnh lớn tuổi. Nó thường có triệu chứng và có thể góp phần làm nặng thêm tình trạng suy tim. Xoắn đỉnh (Torsades de pointes) là một rối loạn nhịp thất có tầm quan trọng trong dược lý học lớn bởi vì nó thường được gây ra bởi thuốc chống loạn nhịp và các loại thuốc khác làm thay đổi hình dạng của điện thế động và kéo dài khoảng QT. Xoắn đỉnh có đặc điểm hình thái trên ECG của nhịp nhanh thất đa hình dạng (polymorphic ventricular tachycardia), thay đổi biên độ và hình dạng QRS (xoắn) quanh đường đẳng điện là điểm đặc trưng của loại loạn nhịp này. Xoắn đỉnh cũng liên quan đến hội chứng QT dài, sự kéo dài bất thường có tính di truyền của khoảng QT gây ra bởi đột biến ở một số protein ở kênh $I_K$ hoặc $I_{Na}$.
 
@@ -7145,7 +7145,7 @@ Các ví dụ điện tâm đồ (ECG) ghi lại nhịp xoang bình thường v�
 
 **Hình 21.2.** Các ECG điển hình của nhịp xoang bình thường và một số rối loạn nhịp tim thường gặp. Các sóng chính (P, Q, R, S và T) được dán nhãn trong mỗi bản ghi điện tâm đồ ngoại trừ trong điện tâm đồ 5, trong đó hoạt động điện hoàn toàn vô tổ chức và không có bất kỳ dấu hiệu nào trong số này có thể nhận ra (hiệu chỉnh từ nguồn- Nguyên tắc điện tâm đồ lâm sàng, tái bản lần thứ 11. McGraw-Hill, 1982)
 
-## 2. HOẠT ĐỘNG ĐIỆN BÌNH THƯỜNG TRONG TẾ BÀO TIM
+## HOẠT ĐỘNG ĐIỆN BÌNH THƯỜNG TRONG TẾ BÀO TIM
 
 Các điện thế động của tế bào được hiển thị trong Hình 21.1 là kết quả các dòng ion đi qua các kênh điện thế (voltage-gated channels) và các kênh vận chuyển (carrier mechanisms). Các quy trình này được minh họa trong Hình 21.3.
 
@@ -7159,7 +7159,7 @@ Giai đoạn bình nguyên của điện thế động (AP) (giai đoạn 2) b�
 
 Thời kỳ trơ của tế bào cơ tim phụ thuộc vào kênh natri, được quyết định tùy vào mức độ phục hồi nhanh chóng của các kênh natri từ trạng thái bất hoạt. Sự phục hồi từ trạng thái bất hoạt phụ thuộc vào hai yếu tố như điện thế màng mà điện thế màng thay đổi theo thời gian tái cục và nồng độ kali ngoại bào và tác động của các thuốc liên kết với kênh natri (nghĩa là các thuốc chặn kênh natri). Tương tự, trong nút nhĩ thất (AV) phụ thuộc calci, thời gian trơ phụ thuộc vào tốc độ phục hồi từ sự bất hoạt các kênh calci. Các quá trình vận chuyển (bơm natri và kênh trao đổi natri – calci) đóng góp phần nhỏ tới hình dạng của điện thế động (AP), nhưng chúng rất quan trọng cho việc duy trì trạng thái chênh lệch (gradient) nồng độ của các ion natri, calci và kali. Hầu hết các thuốc chống loạn nhịp tác động trên một hoặc nhiều hơn trong số ba kênh điện thế chính ($I_{\text{Na}}$, $I_{\text{Ca}}$, $I_{\text{K}}$) hoặc trên các thụ thể $\beta$ ($\beta$ adrenoceptors) điều hòa các kênh điện thế này.
 
-## 3. PHÂN LOẠI THUỐC
+## PHÂN LOẠI THUỐC
 
 Các thuốc chống loạn nhịp thường được phân loại theo hệ thống dựa trên các loại kênh tác động hoặc các thụ thể liên quan. Hệ thống này phân loại 4 nhóm hoặc lớp, thường được ký hiệu bằng các chữ số 1 đến 4, cộng với một nhóm khác – không phân loại vào được trong bốn nhóm trên (xem thêm Bảng 21.1).
 
@@ -7186,9 +7186,9 @@ Bảng 21.1. Tóm tắt thuốc: tính chất của các thuốc chống loạn 
 *\*Khoảng PR có thể giảm do tác động kháng muscarinic (antimuscarinic) hoặc tăng do tác động chẹn kênh.*
 *$^b\text{Lidocaine, mexiletine}$ và một số thuốc nhóm 1B khác dẫn truyền chậm ở các tế bào thiếu máu cục bộ, tế bào cơ tim tâm thất khử cực nhưng không xảy ra ở mô bình thường.*
 
-## 3.1. Nhóm 1: Các thuốc chống loạn nhịp (chẹn kênh natri)
+## Nhóm 1: Các thuốc chống loạn nhịp (chẹn kênh natri)
 
-### 3.1.1. Nguyên mẫu và cơ chế hoạt động
+### Nguyên mẫu và cơ chế hoạt động
 
 Một số thuốc nhóm 1 có thể có tác động gây tê tại chỗ ngoài tác động chính là làm chậm pha hướng lên (pha 0) của điện thế động phụ thuộc kênh natri và thường làm kéo dài thời gian QRS. Các thuốc được phân nhóm sâu hơn trên cơ sở ảnh hưởng đến thời gian điện thế động (Hình 21.4). Các thuốc nhóm 1A (Procainamide) có tác dụng kéo dài điện thế động (AP). Các thuốc nhóm 1B (Lidocaine) có tác dụng rút ngắn điện thế động (AP) trong một số mô cơ tim, đặc biệt là sợi Purkinje. Các thuốc nhóm 1C (Flecainide) không ảnh hưởng đến thời gian điện thế động (AP).
 
@@ -7212,7 +7212,7 @@ Amiodarone có tác dụng tương tự đối với kênh natri (chẹn $I_{Na}
 
 (3) **Thuốc có tác dụng nhóm 1C, Flecainide** là thuốc nhóm 1C nguyên mẫu. Những loại thuốc này không có tác dụng lên thời gian điện thế động (AP) của tế bào cơ tim ở tâm thất hoặc khoảng QT. Các thuốc này chẹn rất mạnh kênh natri. Tuy nhiên, chúng có thể làm chậm một cách rõ rệt vận tốc dẫn truyền trong các tế bào cơ tim ở tâm nhĩ và cơ tim ở tâm thất. Các thuốc này tăng thời gian QRS trên ECG.
 
-## 3.1.2. Dược động học, ứng dụng lâm sàng và độc tính
+## Dược động học, ứng dụng lâm sàng và độc tính
 
 Dược động học của các loại thuốc chính được liệt kê trong Bảng 21.2.
 
@@ -7232,19 +7232,19 @@ Lidocaine và Mexiletine đôi khi gây ra ngộ độc trong khi gây tê tại
 
 (3) **Thuốc nhóm 1C - Flecainide** có hiệu quả ở cả rối loạn nhịp nhĩ và thất nhưng chỉ được chấp thuận điều trị cho nhịp nhanh thất trơ không đáp ứng với các thuốc chống loạn nhịp khác và đối với một số rối loạn nhịp tim trên thất nguy kịch. Flecainide và các thuốc cùng loại có nhiều khả năng gây rối loạn nhịp tim hơn thuốc chống loạn nhịp khác (hiệu ứng proarrhythmic effect). Độc tính này đã được chứng minh rõ rệt bằng thử nghiệm ức chế rối loạn nhịp tim (CAST), một thử nghiệm lâm sàng lớn về việc sử dụng thuốc dự phòng nhóm 1C trong những người sống sót sau nhồi máu cơ tim. Kết quả thử nghiệm cho thấy thuốc nhóm 1C gây tử vong cao hơn giả dược. Vì vậy, các thuốc nhóm 1C hiện bị hạn chế sử dụng trong các rối loạn nhịp kéo dài mà không đáp ứng với các thuốc khác. Nhóm 1C thuốc cũng gây độc tính trên hệ thần kinh trung ương (CNS) như các thuốc gây tê tại chỗ. Tình trạng tăng kali máu sẽ làm tăng độc tính trên tim của các thuốc này.
 
-## 3.2. Nhóm 2: Thuốc chống loạn nhịp (chẹn thụ thể beta)
+## Nhóm 2: Thuốc chống loạn nhịp (chẹn thụ thể beta)
 
-### 3.2.1. Nguyên mẫu và cơ chế hoạt động
+### Nguyên mẫu và cơ chế hoạt động
 
 Propranolol và Esmolol là thuốc chống loạn nhịp nguyên mẫu có tác dụng chống loạn nhịp bằng cách chẹn các thụ thể beta ($\beta$ receptors). Cơ chế của các thuốc này trong rối loạn nhịp tim chủ yếu là chẹn các thụ thể beta ($\beta$ receptors) ở tim và giảm cAMP nội bào, điều này dẫn đến giảm nhẹ cả dòng natri và calci và ức chế các ổ phát nhịp bất thường. Nút nhĩ thất (AV) đặc biệt nhạy cảm với các thuốc chẹn $\beta$ và khoảng PR thường được kéo dài bởi thuốc nhóm 2 (Bảng 21.2). Trong một số điều kiện, những loại thuốc này có thể có tác dụng gây tê cục bộ trực tiếp (chẹn kênh natri) ảnh hưởng lên tim, nhưng điều này có lẽ hiếm ở nồng độ đạt được trên lâm sàng. Sotalol và Amiodarone, thường được phân loại như thuốc nhóm 3, cũng có tác dụng như nhóm 2 - chẹn $\beta$.
 
-## 3.2.2. Dược động học, ứng dụng lâm sàng và độc tính
+## Dược động học, ứng dụng lâm sàng và độc tính
 
 Esmolol, một thuốc chẹn $\beta$ tác dụng rất ngắn dùng để tiêm tĩnh mạch, được sử dụng riêng trong rối loạn nhịp tim cấp tính. Propranolol, metoprolol và timolol thường được sử dụng lâu dài để ngăn ngừa rối loạn nhịp tim ở người bệnh đã bị nhồi máu cơ tim.
 
 Độc tính của các thuốc chẹn $\beta$ giống nhau ở người bệnh mắc rối loạn nhịp tim cũng như ở người bệnh mắc các bệnh khác (Bảng 21.2). Trong khi người bệnh bị rối loạn nhịp tim dễ bị tình trạng giảm cung lượng tim gây ra do các thuốc chẹn $\beta$ so với người bệnh có tim bình thường. Cần lưu ý rằng việc sử dụng hợp lý các thuốc này làm giảm sự tiến triển của suy tim mạn tính và giảm tỉ lệ tử vong tiềm tàng do rối loạn nhịp tim trong suy tim mạn tính.
 
-## 3.3. Nhóm 3: Thuốc chống loạn nhịp chẹn kênh kali (potassium ik channel blockers)
+## Nhóm 3: Thuốc chống loạn nhịp chẹn kênh kali (potassium ik channel blockers)
 
 [Hình: Sơ đồ mô tả tác dụng của các thuốc nhóm 3. Tất cả các thuốc nhóm 3 kéo dài thời gian điện thế động (AP) trong các tế bào tim nhạy cảm bằng cách giảm dòng kali thoát ra ngoài trong giai đoạn 3 (quá trình tái cực) ($IK$, đường lượn sóng). Tác dụng chính là kéo dài thời kỳ trơ hiệu quả (ERP). Lưu ý rằng dòng kali tâm trương trong giai đoạn 4 ($IK_1$) không bị ảnh hưởng bởi các loại thuốc này]
 
@@ -7261,17 +7261,17 @@ Esmolol, một thuốc chẹn $\beta$ tác dụng rất ngắn dùng để tiêm
 - ERP
 - Tác động của thuốc nhóm
 
-### 3.3.1. Nguyên mẫu và cơ chế hoạt động
+### Nguyên mẫu và cơ chế hoạt động
 
 Dofetilide và Ibutilide là các thuốc nhóm 3 điển hình. Sotalol có hai đồng phân quang học. Một đồng phân là một thuốc có tác dụng chẹn $\beta$ và cả hai chất đồng phân góp phần vào tác động chống loạn nhịp tim thông qua kênh kali. Các chế phẩm lâm sàng chứa cả hai chất đồng phân. Amiodarone thường được phân loại là một thuốc nhóm 3 vì nó chẹn cùng một kênh kali và kéo dài rõ rệt thời gian điện thế động (AP) cũng như chẹn các kênh khác và thụ thể $\beta$. Dronedarone tương tự như Amiodarone nhưng kém hiệu quả hơn và ít độc hơn.
 
 Đặc trưng của thuốc nhóm 3 là sự kéo dài thời gian điện thế động (AP). Sự kéo dài thời gian điện thế động (AP) này là do chẹn các kênh kali $I_k$, chủ yếu là $I_{kr}$, chịu trách nhiệm cho quá trình tái cực của điện thế động (AP) (Hình 21.5). Sự kéo dài điện thế động (AP) dẫn đến tăng thời gian trơ hiệu quả và giảm khả năng của tim nhằm đáp ứng với các rối loạn nhịp tim nhanh hoặc rung tim (fibrillation). Sotalol, Ibutilide, Dofetilide và Amiodarone (và thuốc nhóm 1A; xem các thảo luận trước đây) tạo ra hiệu ứng này trên hầu hết các tế bào tim. Do đó, tác động của những thuốc này thấy rõ ràng trên ECG chủ yếu là sự gia tăng khoảng QT (Bảng 21.2).
 
-### 3.3.2. Dược động học, ứng dụng lâm sàng và độc tính
+### Dược động học, ứng dụng lâm sàng và độc tính
 
 Xem Bảng 21.2. Vì tỉ lệ mắc bệnh cao của rung nhĩ và hiệu quả vừa phải của các thuốc trong rối loạn nhịp tim này, các thuốc nhóm 3 đang được sử dụng phổ biến. Rung nhĩ cũng là chứng rối loạn nhịp tim thường được điều trị nhất bằng phương pháp đốt bay qua da (percutaneous ablation) bởi vì liệu pháp này, không giống như điều trị bằng thuốc, có khả năng chữa lành bệnh.
 
-### 3.3.3. Amiodarone
+### Amiodarone
 
 Amiodarone hữu ích trong hầu hết các loại rối loạn nhịp tim và được coi là hiệu quả nhất trong tất cả các loại thuốc chống loạn nhịp tim. Điều này là do Amiodarone có phổ tác động rộng: nó chẹn kênh natri, kênh calci, kênh kali và các thụ thể $\beta$. Mặc dù độc tính của thuốc này nhiều, tuy nhiên, Amiodarone vẫn được chấp thuận cho sử dụng chủ yếu trong rối loạn nhịp tim kháng với các thuốc khác. Amiodarone được sử dụng rất rộng rãi, sử dụng trong các chỉ định off-label và trong nhiều loại rối loạn nhịp tim bởi vì hiệu quả vượt trội của nó.
 
@@ -7279,13 +7279,13 @@ Amiodarone gây ra sự lắng đọng vi tinh thể trong giác mạc và da, r
 
 Dronedarone là một analog của Amiodarone, cũng được phê duyệt chỉ định như Amiodarone, thuốc này tác động lên kênh natri, kali và kênh calci, nhưng tới thời điểm này, Dronedarone chỉ được phê duyệt cho điều trị rung nhĩ hay cuồng nhĩ. Dronedarone không hiệu quả bằng Amiodarone nhưng lợi thế là ít độc tính hơn Amiodarone.
 
-## 3.4. Nhóm 4: thuốc chống loạn nhịp chẹn kênh calci (calcium l-type channel blockers)
+## Nhóm 4: thuốc chống loạn nhịp chẹn kênh calci (calcium l-type channel blockers)
 
 [Hình: Sơ đồ mô tả về tác dụng của thuốc nhóm 4 trên tế bào cơ tim phụ thuộc calci trong nút nhĩ thất (AV) (lưu ý rằng điện thế động (AP) giai đoạn đi lên (upstroke) trong hình này chủ yếu là do dòng calci đi vào tế bào). Thuốc nhóm 4 làm giảm dòng calci vào tế bào trong suốt thời gian điện thế động (AP) và trong suốt giai đoạn 4 (đường lượn sóng). Kết quả làm vận tốc dẫn truyền bị chậm lại trong nút nút nhĩ thất (AV) và thời kì trơ bị kéo dài. Sự khử cực của nút chủ nhịp trong giai đoạn 4 cũng chậm lại nếu gây ra bởi quá nhiều calci vào tế bào. Thời gian trơ hiệu quả (ERP)]
 
 **Hình 21.6.** Sơ đồ mô tả về tác dụng của thuốc nhóm 4 trên tế bào cơ tim phụ thuộc calci trong nút nhĩ thất (AV) (lưu ý rằng điện thế động (AP) giai đoạn đi lên (upstroke) trong hình này chủ yếu là do dòng calci đi vào tế bào). Thuốc nhóm 4 làm giảm dòng calci vào tế bào trong suốt thời gian điện thế động (AP) và trong suốt giai đoạn 4 (đường lượn sóng). Kết quả làm vận tốc dẫn truyền bị chậm lại trong nút nút nhĩ thất (AV) và thời kì trơ bị kéo dài. Sự khử cực của nút chủ nhịp trong giai đoạn 4 cũng chậm lại nếu gây ra bởi quá nhiều calci vào tế bào. Thời gian trơ hiệu quả (ERP)
 
-### 3.4.1. Nguyên mẫu và cơ chế hoạt động
+### Nguyên mẫu và cơ chế hoạt động
 
 Verapamil là thuốc nguyên mẫu. Diltiazem cũng là một loại thuốc chống loạn nhịp hiệu quả. Nifedipine và các dihydropyridine khác không có lợi khi sử dụng với vai trò của các thuốc chống loạn nhịp, có lẽ vì chúng làm giảm áp lực động mạch đủ để kích hoạt lên một đáp ứng giao cảm bù trừ lại lên hệ tim mạch. Hiệu ứng sau tạo điều kiện thuận lợi cho các rối loạn nhịp tim hơn là triệt tiêu rối loạn nhịp tim.
 
@@ -7293,25 +7293,25 @@ Verapamil và diltiazem có hiệu quả trong điều trị rối loạn nhịp
 
 Các thuốc này gây ra sự ức chế có chọn lọc lên kênh calci, điều này phụ thuộc vào trạng thái sử dụng của kênh calci (Hình 21.6). Các loại thuốc này làm giảm vận tốc dẫn truyền nhĩ thất (AV) và làm tăng thời gian trơ hiệu quả và khoảng PR (Bảng 21.2).
 
-### 3.4.2. Dược động học, ứng dụng lâm sàng và độc tính
+### Dược động học, ứng dụng lâm sàng và độc tính
 
 Thuốc chẹn kênh calci có hiệu quả để chuyển đổi vòng vào lại ở nút nhĩ thất (AV nodal reentry) (còn được gọi là nhịp nhanh bộ nối) thành lại nhịp xoang bình thường. Công dụng chính của chúng là phòng ngừa chứng loạn nhịp nhanh bộ nối ở trên người bệnh dễ tái phát các rối loạn nhịp nhanh bộ nối này. Những loại thuốc này có sẵn dạng bào chế để sử dụng bằng đường uống và đường tiêm (xem Bảng 21.2). Độc tính quan trọng nhất của những thuốc này là ức chế quá mức sự co bóp cơ tim, dẫn truyền nhĩ thất (AV) và huyết áp. Các thuốc này nên tránh trong các rối loạn nhịp nhanh thất. Amiodarone có tác dụng chẹn kênh calci ở mức độ vừa.
 
-## 3.5. Các thuốc chống loạn nhịp khác
+## Các thuốc chống loạn nhịp khác
 
-### 3.5.1. Adenosine
+### Adenosine
 
 Adenosine là một thành phần bình thường của cơ thể, nhưng khi được cho ở liều cao ($6 - 12\text{ mg}$) dưới dạng bolus tĩnh mạch, thuốc làm chậm rõ rệt hoặc ngăn chặn hoàn toàn sự dẫn truyền ở nút nhĩ thất (Bảng 21.2), có thể bằng cơ chế phân cực quá mức (hyperpolarizing) ở mô của nút nhĩ thất (thông qua tăng $I_k$) và bằng cách giảm dòng calci. Adenosine cực kỳ hiệu quả trong việc xóa bỏ rối loạn nhịp nút nhĩ thất (AV) và vì độc tính rất thấp nên nó đã trở thành thuốc được lựa chọn đầu tay cho rối loạn nhịp tim này. Adenosine có thời gian tác động cực ngắn (khoảng 15 giây). Độc tính bao gồm đỏ bừng mặt và hạ huyết áp, nhưng vì thời gian bán hủy rất ngắn nên các hiệu ứng này không ảnh hưởng nhiều. Đau ngực thoáng qua và khó thở (có thể do co thắt phế quản) cũng có thể xảy ra.
 
-### 3.5.2. Potassium ion
+### Potassium ion
 
 Kali ức chế các ổ phát nhịp ngoại lai (ectopic pacemakers), bao gồm cả trong trường hợp người bệnh loạn nhịp tim do bị ngộ độc digitalis. Hạ kali máu có liên quan đến sự gia tăng tỉ lệ mắc các rối loạn nhịp tim, đặc biệt là ở người bệnh dùng digitalis. Ngược lại, nồng độ kali quá mức làm giảm dẫn truyền và có thể gây rối loạn nhịp tim do vòng vào lại (reentry arrhythmias). Do đó, khi điều trị rối loạn nhịp tim, kali huyết thanh nên được kiểm tra và điều chỉnh bình thường nếu có bất thường.
 
-### 3.5.3. Magnesium ion
+### Magnesium ion
 
 Sự bất thường của nồng độ magiê không xảy ra thường xuyên như tăng hoặc hạ kali máu. Sử dụng magiê đường tiêm tĩnh mạch có tác dụng ức chế trên rối loạn nhịp tim do digitalis gây ra tương tự như kali. Magiê cũng có vẻ có hiệu quả trong một số trường hợp xoắn đỉnh (torsades de pointes arrhythmia). Tăng magie máu có thể gây ra yếu cơ xương hoặc liệt chi.
 
-### 3.5.4. Ranolazine và Ivabradine
+### Ranolazine và Ivabradine
 
 Những thuốc mới hơn được nghiên cứu để sử dụng trong đau thắt ngực. Tuy nhiên, ảnh hưởng của các thuốc này đến dòng ion trong tế bào cơ tim đang được nghiên cứu nhiều hơn để sử dụng trong rối loạn nhịp tim.
 
@@ -7448,7 +7448,7 @@ ThS.BS. Lê Bảo Trân
 
 **NE**: norepinephrine
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 Tăng huyết áp là bệnh tim mạch thường gặp nhất. Xuất độ tăng huyết áp tăng dần theo tuổi, khoảng 50% người ở độ tuổi $60 - 69$ bị tăng huyết áp, suất độ này tăng hơn khi quá tuổi 70. Tăng huyết áp động mạch gây ra những thay đổi bệnh lý trong hệ thống mạch máu và phì đại thất trái. Do đó, tăng huyết áp là nguyên nhân chính gây đột quỵ; là yếu tố nguy cơ chính của bệnh mạch vành và các biến chứng của nó, nhồi máu cơ tim, đột tử do tim; là yếu tố chính góp phần gây suy tim, suy thận và phình bóc tách động mạch chủ.
 
@@ -7472,7 +7472,7 @@ Những thay đổi bệnh lý ở một số cơ quan đích nhất định ch�
 
 Dùng thuốc ở người bệnh tăng huyết áp làm giảm tỉ lệ bệnh và tử vong do tim mạch. Hạ áp hữu hiệu làm giảm đáng kể nguy cơ đột quỵ, suy tim và suy thận do tăng huyết áp, nhưng ít hiệu quả hơn trong giảm nguy cơ nhồi máu cơ tim.
 
-## 2. BỆNH NGUYÊN
+## BỆNH NGUYÊN
 
 Nguyên nhân gây tăng huyết áp chiếm khoảng 10 – 15% người bệnh. Người bệnh tăng huyết áp không có nguyên nhân gọi là tăng huyết áp vô căn hay tiên phát. Người bệnh tăng huyết áp có nguyên nhân gọi là tăng huyết áp thứ phát. Cần phải xem xét nguyên nhân của từng trường hợp, vì có một số có thể phải điều trị phẫu thuật: hẹp động mạch thận, hẹp eo động mạch chủ, pheochromocytoma, bệnh Cushing và chứng tăng aldosterone tiên phát.
 
@@ -7480,7 +7480,7 @@ Trong hầu hết các trường hợp, tăng huyết áp nhìn chung có tăng 
 
 Tính di truyền của tăng huyết áp vô căn vào khoảng 30%. Đột biến một số gen có thể gây ra tăng huyết áp như gen mã hóa angiotensinogen, angiotensin-converting enzyme (ACE), $\beta_2$-adrenoceptor và $\alpha$ adducin (một protein xương tế bào).
 
-## 3. ĐIỀU HÒA HUYẾT ÁP
+## ĐIỀU HÒA HUYẾT ÁP
 
 Huyết áp động mạch (BP) tỉ lệ với cung lượng tim (CO) và tổng kháng lực ngoại biên (PVR-kháng lực dòng máu đi qua tiểu động mạch tiền mao mạch):
 
@@ -7500,15 +7500,15 @@ $$\text{BP} = \text{CO} \times \text{PVR}$$
 
 Huyết áp ở người bệnh tăng huyết áp cũng được kiểm soát bởi cùng cơ chế ở người bình thường, chỉ khác chỗ là thụ thể áp lực và hệ thống kiểm soát áp lực – thể tích máu ở thận được đặt ở mức cao hơn. Tất cả các thuốc hạ áp đều can thiệp vào các cơ chế này.
 
-## 3.1. Phản xạ áp lực theo tư thế
+## Phản xạ áp lực theo tư thế
 
 Phản xạ áp lực đáp ứng với thay đổi huyết áp tức thì, như khi chuyển từ tư thế nằm sang tư thế đứng. Neuron giao cảm trung ương xuất phát từ trung tâm vận mạch ở hành tủy. Áp cảm thụ quan ở xoang cảnh bị kích thích bởi sức căng thành mạch. Hoạt hóa áp cảm thụ quan gây ức chế luồng xung giao cảm trung ương. Ngược lại, giảm sức căng thành mạch làm giảm hoạt hóa áp cảm thụ quan. Vì vậy, khi chuyển thành tư thế đứng, áp cảm thụ quan nhận cảm được giảm huyết áp động mạch, xung giao cảm được thoát ức chế. Tăng phản xạ giao cảm làm tăng kháng lực mạch máu ngoại biên (co tiểu động mạch) và cung lượng tim (kích thích tại tim, giảm dung tích mạch làm tăng hồi lưu máu về tim), do đó phục hồi được huyết áp bình thường. Phản xạ áp lực diễn ra tương tự khi có bất kỳ lý do nào gây hạ áp, như giảm kháng lực mạch ngoại biên (ví dụ, do thuốc dãn mạch) hoặc giảm thể tích nội mạch (ví dụ, xuất huyết, mất muối nước ở thận).
 
-## 3.2. Đáp ứng của thận với hạ áp
+## Đáp ứng của thận với hạ áp
 
 Thông qua kiểm soát thể tích máu, thận kiểm soát huyết áp lâu dài. Giảm áp lực tưới máu thận làm tái phân bố dòng máu nội thận và tăng tái hấp thu muối và nước. Ngoài ra, giảm áp lực tiểu động mạch thận cũng như hoạt hóa thần kinh giao cảm (qua thụ thể $\beta$ adrenergic) gây kích thích tạo renin, làm tăng angiotensin II. Angiotensin II gây (1) co mạch trực tiếp và (2) kích thích tổng hợp aldosterone làm tăng hấp thu muối và thể tích máu nội mạch. Vasopressin tiết ra từ tuyến yên cũng góp phần duy trì huyết áp nhờ điều hòa tái hấp thu nước ở thận.
 
-# 4. NGUYÊN LÝ ĐIỀU TRỊ HẠ ÁP
+# NGUYÊN LÝ ĐIỀU TRỊ HẠ ÁP
 
 Điều trị không dùng thuốc là phần quan trọng trong điều trị người bệnh tăng huyết áp. Với một số người bệnh tăng huyết áp độ 1, huyết áp có thể được kiểm soát tốt nhờ phối hợp giảm cân (ở người thừa cân), hạn chế muối, tăng tập thể dục và chỉ uống rượu vừa phải. Những thay đổi lối sống này, dù khó thực hiện, nhưng nó giúp kiểm soát huyết áp bằng thuốc tốt hơn khi thay đổi lối sống không đủ kiểm soát huyết áp.
 
@@ -7538,7 +7538,7 @@ $\uparrow$: tăng, $\downarrow$: giảm, $\leftrightarrow$: tăng hay không đ�
 
 Thông thường, không thể đoán được đáp ứng của từng người bệnh tăng huyết áp với bất kỳ thuốc nào. Với một số thuốc hạ áp, trung bình có khoảng 2/3 có đáp ứng lâm sàng, trong khi khoảng 1/3 không có đáp ứng. Tuổi và chủng tộc cũng có ảnh hưởng nhất định.
 
-## 5. THUỐC ĐIỀU TRỊ HẠ ÁP
+## THUỐC ĐIỀU TRỊ HẠ ÁP
 
 Thuốc điều trị hạ áp tác động lên một hay nhiều vị trí trong bốn vị trí giải phẫu kiểm soát huyết áp. Phân loại dựa vào vị trí hay cơ chế chủ yếu điều hòa huyết áp rất hữu ích. Phân loại này chia ra:
 
@@ -7570,11 +7570,11 @@ Thuốc ức chế hệ RA
 - Thuốc ức chế thụ thể angiotensin II (losartan, candesartan, irbesartan, valsartan, telmisartan, eprosartan, olmesartan)
 - Thuốc ức chế trực tiếp renin (aliskiren)
 
-## 5.1. Thuốc thay đổi cân bằng muối và nước
+## Thuốc thay đổi cân bằng muối và nước
 
 Một trong những chiến lược xử trí tăng huyết áp sớm nhất là thay đổi cân bằng $\text{Na}^+$ bằng cách hạn chế muối trong chế độ ăn. Thay đổi cân bằng $\text{Na}^+$ do thuốc được dùng vào những năm 1950 với thuốc lợi tiểu thiazide. Thuốc lợi tiểu thiazide và các thuốc lợi tiểu cùng nhóm có tác dụng hạ áp khi dùng đơn độc và làm tăng hiệu quả của các thuốc hạ áp khác.
 
-### 5.1.1. Cơ chế tác dụng và ảnh hưởng huyết động
+### Cơ chế tác dụng và ảnh hưởng huyết động
 
 Chưa rõ cơ chế chính xác làm giảm huyết áp của thuốc lợi tiểu. Ban đầu, thuốc làm giảm thể tích dịch ngoại bào và cung lượng tim, kháng lực ngoại biên có thể tăng. Sau 6 – 8 tuần, cung lượng tim trở về giá trị trước điều trị, thể tích dịch ngoại bào chỉ hơi giảm, nhưng tác dụng hạ áp vẫn còn do giảm kháng lực mạch máu ngoại biên. Có nhiều dữ kiện chứng tỏ rằng $\text{Na}^+$ trong cơ thể giảm kéo dài khi dùng thuốc lợi tiểu dài ngày.
 
@@ -7582,23 +7582,23 @@ Cơ chế làm giảm kháng lực mạch máu do giảm $\text{Na}^+$ trong cơ
 
 Thuốc lợi tiểu làm giảm huyết áp $10 - 15\text{ mmHg}$, thích hợp dùng cho tăng huyết áp nhẹ hoặc trung bình. Tăng huyết áp nhiều hơn, dùng thuốc lợi tiểu phối hợp với thuốc liệt giao cảm hoặc thuốc dẫn mạch.
 
-### 5.1.2. Sử dụng thuốc lợi tiểu
+### Sử dụng thuốc lợi tiểu
 
 Thiazide thích hợp cho người bệnh tăng huyết áp nhẹ hoặc trung bình có chức năng tim và thận bình thường. Thuốc lợi tiểu mạnh hơn (thuốc lợi tiểu quai) cần cho những trường hợp tăng huyết áp nặng có sử dụng nhiều thuốc gây ứ $\text{Na}^+$, trong suy thận có GFR < 30 hay 40/phút, trong suy tim hoặc xơ gan có giữ muối đáng kể. Thuốc lợi tiểu giữ $\text{K}^+$ dùng để tránh giảm $\text{K}^+$ và tăng tác dụng lợi tiểu của thuốc lợi tiểu khác. Thuốc đối vận thụ thể Aldosterone cũng có lợi cho chức năng tim ở người bệnh suy tim.
 
 Thuốc lợi tiểu thiazide có tác dụng lợi niệu natri cao hơn khi sử dụng liều cao (tới $100 - 200\text{ mg}$), nhưng liều thấp ($25 - 50\text{ mg}$) lại có tác dụng hạ áp như liều cao. Ngược lại, thuốc lợi tiểu quai gây hạ áp tăng theo liều, liều cao có đáp ứng nhiều hơn liều điều trị thông thường.
 
-### 5.1.3. Độc tính của thuốc lợi tiểu
+### Độc tính của thuốc lợi tiểu
 
 Hầu hết tác dụng phụ thường gặp nhất của thuốc lợi tiểu (ngoại trừ nhóm thuốc lợi tiểu giữ $\text{K}^+$) là gây mất $\text{K}^+$. Hầu hết người bệnh có thể dung nạp được tình trạng giảm $\text{K}^+$ máu khi điều trị với thuốc lợi tiểu, tuy nhiên, tình trạng này có thể nặng hơn nếu người bệnh có dùng digitalis. Thuốc lợi tiểu có thể gây mất magnesium, giảm dung nạp glucose và tăng lipid máu. Thuốc lợi tiểu làm tăng uric acid, có thể khởi phát cơn gout. Dùng liều thấp tối thiểu được tác dụng ngoại ý mà không làm giảm tác dụng hạ áp. Thuốc lợi tiểu giữ $\text{K}^+$ có thể làm tăng $\text{K}^+$, đặc biệt ở người bệnh suy thận, dùng thuốc ức chế men chuyển Angiotensin hay thuốc ức chế thụ thể angiotensin. Spironolactone có thể gây nữ hóa tuyến vú.
 
-## 5.2. Thuốc thay đổi chức năng thần kinh giao cảm
+## Thuốc thay đổi chức năng thần kinh giao cảm
 
 Với nhiều người bệnh, tăng huyết áp có vai trò của hoạt hóa thần kinh giao cảm. Chế độ thuốc hiệu quả cho người bệnh tăng huyết áp vừa đến nặng thường có thuốc ức chế chức năng hệ thần kinh giao cảm. Phân loại thuốc trong nhóm này theo vị trí tác động trên cung phản xạ giao cảm. Phân loại theo giải phẫu thần kinh giải thích điểm khác nhau nổi trội giữa các thuốc, cho phép thầy thuốc ước đoán tương tác giữa các thuốc này với thuốc khác, cũng như độc tính của nó. Thuốc có tác động lên thần kinh trung ương có khuynh hướng gây an thần, ức chế tâm thần, có thể gây rối loạn giấc ngủ, ác mộng. Thuốc ức chế dẫn truyền qua hạch gây độc do ức chế điều hòa đối giao cảm và ức chế giao cảm nổi trội, nên không còn dùng nữa. Thuốc tác động chủ yếu làm giảm phóng thích norepinephrine từ đầu tận thần kinh giao cảm có tác dụng tương tự phẫu thuật cắt bỏ giao cảm, gồm ức chế phóng tinh, hạ huyết áp tư thế và sau khi vận động. Thuốc ức chế thụ thể sau synapse gây tác dụng tùy thuộc vào thụ thể mà thuốc gắn vào.
 
 Nên lưu ý rằng tất cả các thuốc hạ áp bằng cách thay đổi chức năng giao cảm có thể khởi phát tác dụng bù trừ theo cơ chế không phụ thuộc vào thần kinh giao cảm. Vì vậy, bất kỳ thuốc hạ áp nào trong nhóm này đều có thể bị hạn chế tác dụng hạ áp do giữ muối và nước. Do đó, thuốc liệt giao cảm hữu hiệu nhất khi dùng chung với thuốc lợi tiểu.
 
-### 5.2.1. Thuốc liệt giao cảm tác động trung ương
+### Thuốc liệt giao cảm tác động trung ương
 
 Thuốc liệt giao cảm tác động trung ương đã từng được dùng nhiều.
 
@@ -7630,13 +7630,13 @@ Tác dụng bất lợi quan trọng khác của methyldopa là Coombs test dư�
 
 Methyldopa dùng để điều trị tăng huyết áp trong thai kỳ do hiệu quả và an toàn cho mẹ và thai. Thường khởi đầu 250 mg hai lần trong ngày, với liều > 2 g/ngày hiệu quả cũng tăng thêm ít. Dùng một lần trong ngày, lúc trước khi ngủ, làm hạn chế tác dụng an thần. Một số người bệnh cần phải dùng hai lần trong ngày.
 
-## 5.2.2. Thuốc ngăn cản dẫn truyền qua hạch
+## Thuốc ngăn cản dẫn truyền qua hạch
 
 Thuốc khóa hoạt hóa neuron tự động hậu hạch bởi acetylcholine là một trong những thuốc đầu tiên dùng để điều trị tăng huyết áp. Các thuốc này không còn dùng trên lâm sàng do độc tính không thể dung nạp của chúng.
 
 Thuốc ức chế hạch ức chế cạnh tranh nicotinic cholinoceptors ở neuron hậu hạch của cả hạch giao cảm và đối giao cảm. Ngoài ra, thuốc này còn ức chế trực tiếp kênh nicotinic acetylcholine, cùng kiểu ức chế nicotinic thần kinh – cơ.
 
-## 5.2.3. Thuốc khóa neuron hậu hạch
+## Thuốc khóa neuron hậu hạch
 
 Các thuốc này làm hạ huyết áp bằng cách ngăn phóng thích norepinephrine từ neuron giao cảm hậu hạch.
 
@@ -7730,9 +7730,9 @@ Carvedilol là thuốc ức chế thụ thể $\beta$ có hoạt tính ức ch�
 
 Nebivolol là thuốc ức chế chọn lọc $\beta_1$, gây dãn mạch hơn là ức chế thụ thể $\alpha_1$. Nebivolol làm dãn cơ trơn động mạch qua NO. Ngoài ra, nebivolol còn đồng vận thụ thể $\beta_3$, nhưng chưa rõ ý nghĩa lâm sàng.
 
-## 5.3. Thuốc dãn mạch
+## Thuốc dãn mạch
 
-### 5.3.1. Thuốc chẹn kênh calci
+### Thuốc chẹn kênh calci
 
 Thuốc ức chế kênh $\text{Ca}^{2+}$ là nhóm thuốc quan trọng trong điều trị tăng huyết áp, ngoài tác dụng chống đau thắt ngực và chống loạn nhịp. Thuốc ức chế kênh $\text{Ca}^{2+}$ nhạy cảm điện thế làm hạn chế $\text{Ca}^{2+}$ nhập bào, làm giảm kháng lực ngoại biên, do đó làm giảm huyết áp. Do làm giảm kháng lực ngoại biên nên thuốc ức chế kênh $\text{Ca}^{2+}$ làm tăng xung giao cảm qua trung gian áp cảm thụ quan. Đối với dihydropyridines, có thể có nhịp nhanh do kích thích giao cảm lên nút SA, thường ở mức vừa trừ khi dùng thuốc nhanh. Verapamil và diltiazem thường không hay gây nhịp nhanh do chúng có tác dụng chronotropic âm. Dùng chung thuốc ức chế $\beta$ với verapamil hay diltiazem có thể gây ngưng tim ở người bệnh nhạy cảm.
 
@@ -7761,7 +7761,7 @@ dài thích hợp dùng điều trị tăng huyết áp. Dạng dihydropyridine 
 
 Thuốc ức chế kênh $\text{Ca}^{2+}$ dùng đơn trị kiểm soát huyết áp tốt ở người già, người da đen. Tuy nhiên, đáp ứng của từng cá thể quan trọng hơn khác biệt đáp ứng của nhóm dân số. Thuốc ức chế kênh $\text{Ca}^{2+}$ làm hạ áp và giảm biến cố tim mạch ở người già tăng huyết áp tâm thu đơn độc.
 
-## 5.3.2. Thuốc dãn mạch
+## Thuốc dãn mạch
 
 Thuốc dãn mạch gồm thuốc dãn mạch dùng đường uống hydralazine và minoxidil; thuốc dãn mạch dùng đường tiêm nitroprusside, diazoxide, fenoldopam; thuốc ức chế kênh $\text{Ca}^{2+}$; nitrates, chủ yếu dùng trong đau thắt ngực.
 
@@ -7806,9 +7806,9 @@ Hydralazine không còn là thuốc điều trị tăng huyết áp hàng đầu
 - Angiotensinogen converting enzyme --> Inactive metabolites
 - Angiotensinogen II (active vasoconstrictor) --> Thuốc ức chế thụ thể $AT_1$
 
-## 5.4. Thuốc ức chế hệ RA
+## Thuốc ức chế hệ RA
 
-### 5.4.1. Thuốc ức chế men chuyển
+### Thuốc ức chế men chuyển
 
 Captopril là thuốc đầu tiên trong nhóm dùng điều trị tăng huyết áp. Sau đó là các thuốc như enalapril, lisinopril, quinapril, ramipril, benazepril, moexipril, fosinopril, trandolapril và perindopril. Các thuốc này chứng tỏ rất hữu dụng trong điều trị tăng huyết áp do có hiệu quả và tác dụng bất lợi không nhiều làm cho người bệnh dễ tuân thủ.
 
@@ -7824,7 +7824,7 @@ Phù mạch là tác dụng bất lợi hiếm gặp nhưng nặng, có thể g�
 
 ACEIs làm hạ huyết áp ở nhiều người bệnh. Sau khi dùng liều đầu tiên, một số người bệnh có hạ huyết áp đáng kể, tùy thuộc vào hoạt tính renin huyết tương trước điều trị. Do đó, nên bắt đầu điều trị bằng liều thấp, nhất là ở người bệnh có hoạt tính renin huyết tương cao. Khi dùng liên tục, huyết áp giảm dần ở đa số người bệnh, không liên quan hoạt tính renin huyết tương trước điều trị. Người da đen kháng với tác dụng hạ áp của ACEIs hơn. Hầu hết ACEIs chỉ dùng một lần trong ngày. Một số người bệnh có đáp ứng kéo dài < 24 giờ, cần dùng thuốc hai lần trong ngày.
 
-## 5.4.2. Thuốc ức chế thụ thể $AT_1$
+## Thuốc ức chế thụ thể $AT_1$
 
 Losartan, candesartan, irbesartan, valsartan, telmisartan, olmesartan và eprosartan là thuốc ức chế thụ thể $AT_1$ dùng để điều trị tăng huyết áp. Thuốc làm dãn cơ trơn, tăng thải muối, nước, giảm thể tích huyết tương và giảm phì đại tế bào.
 
@@ -7840,7 +7840,7 @@ Không nên dùng thuốc ức chế thụ thể $\text{AT}_1$ khi có thai, ng�
 
 Thuốc ức chế thụ thể $\text{AT}_1$ có hiệu quả như ACEIs trong điều trị tăng huyết áp. Hiệu quả tối đa đạt được sau 4 tuần. Nếu chưa kiểm soát huyết áp chưa tốt, nên thêm thuốc thứ hai khác cơ chế (thuốc lợi tiểu, thuốc ức chế kênh $\text{Ca}^{2+}$), không khuyến khích kết hợp thuốc ức chế thụ thể $\text{AT}_1$ và ACEI.
 
-### 5.4.3. Thuốc ức chế renin
+### Thuốc ức chế renin
 
 Aliskiren là thuốc uống ức chế renin đầu tiên, được FDA chấp nhận năm 2007. Tuy nhiên, hiệu quả của aliskiren còn chờ kết quả của các thử nghiệm lâm sàng lớn và điều tra dịch tễ.
 
@@ -7864,7 +7864,7 @@ Nhìn chung, aliskiren dung nạp tốt. Có thể bị tiêu chảy, nhất là
 
 Aliskiren dùng đơn trị liệu hiệu quả với liều $150 - 300\text{ mg/ngày}$. Thuốc có tác dụng kéo dài 24 giờ (đánh giá bằng monitor huyết áp). Dùng phối hợp với hydrochlorothiazide hạ áp nhiều hơn dùng đơn trị. Có vẻ dùng phối hợp với thuốc khác có hiệu quả hơn, như ACEIs, thuốc ức chế thụ thể $\text{AT}_1$, thuốc ức chế kênh $\text{Ca}^{2+}$. Nhìn chung, aliskiren có vẻ là thuốc hạ áp có hiệu quả và dung nạp tốt.
 
-## 6. ĐIỀU TRỊ KHÔNG DÙNG THUỐC
+## ĐIỀU TRỊ KHÔNG DÙNG THUỐC
 
 Điều trị không dùng thuốc có thể đủ ở người bệnh tăng huyết áp vừa phải và giúp tăng hiệu quả của thuốc hạ áp ở người bệnh tăng huyết áp đáng kể. Chỉ dẫn và hiệu quả của thay đổi lối sống ở người bệnh tăng huyết áp được JNC (Joint National Committee) tóm tắt.
 
@@ -7873,7 +7873,7 @@ Aliskiren dùng đơn trị liệu hiệu quả với liều $150 - 300\text{ mg
 - Với một số người, hạn chế lượng rượu uống vào có thể làm hạ áp.
 - Tăng tập thể dục sẽ cải thiện huyết áp.
 
-## 7. CHỌN LỰA THUỐC HẠ ÁP THEO TỪNG CÁ THỂ
+## CHỌN LỰA THUỐC HẠ ÁP THEO TỪNG CÁ THỂ
 
 Chọn lựa thuốc hạ áp cho người bệnh rất phức tạp, có nhiều yếu tố ảnh hưởng đến quyết định điều trị. Kết quả từ các thử nghiệm lâm sàng có kiểm soát ngẫu nhiên là dữ liệu tối ưu cho điều trị, nhưng rất khó để sắp xếp vô số kết quả và áp dụng vào từng người bệnh. Các hướng dẫn điều trị dễ tiếp cận, dễ đưa ra quyết định điều trị thích hợp, nhưng hướng dẫn điều trị thường không đủ thông tin về thuốc. Ngoài ra, thị trường thuốc sôi động có thể ảnh hưởng đến quyết định điều trị tối ưu. Người bệnh tin tưởng rằng dùng thuốc đắt tiền có hiệu quả hơn. Thầy thuốc ngại kê toa, người bệnh ngại dùng đủ số lượng thuốc cần thiết để kiểm soát huyết áp. Vì lý do này hay lý do khác, có lẽ chỉ một nửa số người bệnh được điều trị tăng huyết áp đạt được mục tiêu điều trị.
 
@@ -7887,7 +7887,7 @@ Nếu mục tiêu điều trị không đạt với một thứ thuốc, có th�
 
 Những lời khuyên trên là cho người bệnh tăng huyết áp cần điều trị để giảm nguy cơ lâu dài, không phải dùng cho trường hợp cấp cứu đe dọa mạng sống. Rất ít thử nghiệm lâm sàng cho trường hợp cấp cứu, có các quan điểm thích hạ huyết áp nhanh ở người bệnh có biến chứng đe dọa tính mạng như bệnh não do tăng huyết áp, phù phổi do tăng huyết áp. Tuy nhiên, nên nhớ rằng, hạ huyết áp nhanh cũng được xem là nguy cơ cho người bệnh, nếu huyết áp giảm quá nhanh và nhiều, lượng máu tới não có thể giảm do tuần hoàn não thích ứng để bảo vệ não khỏi hậu quả của huyết áp quá cao. Chọn lựa điều trị thích hợp nên xem xét cụ thể nào là tốt cho các cơ quan chính của người bệnh. Có nhiều thuốc dùng đường tiêm để giảm nhanh huyết áp trong cấp cứu (nitroprusside, enalaprilat, esmolol, fenoldapam, labetalol, clevidipine và nicardipine, hydralazine và phentolamine), nhưng ý nghĩa lâm sàng của các hoạt động khác nhau của các thuốc này phần lớn chưa được rõ.
 
-## 8. TĂNG HUYẾT ÁP KHÁNG TRỊ
+## TĂNG HUYẾT ÁP KHÁNG TRỊ
 
 Một số người bệnh tăng huyết áp không đáp ứng với điều trị. Có nhiều cách để diễn giải. Để kiểm soát huyết áp tốt, có thể cần hai, ba, hay bốn thứ thuốc với liều tối ưu. Bác sĩ có thể không thích kê đủ lượng thuốc để đạt hiệu quả tối đa (tính ỳ trong trị liệu) hoặc người bệnh không tuân thủ điều trị. Đôi khi nhiều thuốc trong cùng nhóm được chọn lựa. Ăn quá nhiều muối và một số thuốc hạ áp (đặc biệt là thuốc dãn mạch) có khuynh hướng giữ muối làm hạn chế hạ áp, hậu quả là thường thấy là phải dùng thuốc lợi tiểu không thích đáng ở người bệnh tăng huyết áp kháng trị. Người bệnh có thể được dùng thuốc kê toa, không kê toa, thảo dược đối kháng với tác động của thuốc hạ áp, như NSAIDs, thuốc chống sung huyết giống giao cảm, cyclosporin, erythropoietin, ephedra (cây ma hoàng) hay cam thảo. Thuốc cấm như cocaine và amphetamines có thể làm tăng huyết áp.
 
@@ -7962,7 +7962,7 @@ Trước đây, thuốc điều trị nhắm vào các điểm cuối của hộ
 
 Hiện nay, điều trị suy tim sung huyết nhắm vào cùng lúc các tiêu điểm: rối loạn huyết động, tái cấu trúc tim, tăng tính sinh loạn nhịp, để làm giảm tỉ lệ bệnh và tử vong liên quan đến CHF.
 
-## 1. XÁC ĐỊNH SUY TIM SUNG HUYẾT
+## XÁC ĐỊNH SUY TIM SUNG HUYẾT
 
 Khởi phát và diễn tiến suy tim sung huyết bắt đầu từ rối loạn chức năng cơ tim và sau đó là một chuỗi biến đổi sinh lý bệnh. Giảm cung lượng tim sẽ hoạt hóa hệ thần kinh giao cảm và trục renin – angiotensin – aldosterone để duy trì tưới máu cho các cơ quan sống còn. Hai hệ thống này hoạt động sẽ làm tăng tiền tải LV, tăng co bóp cơ tim và tăng trương lực động mạch. Do đó, cung lượng tim tăng lại (tim hoạt động ở trạng thái tăng thể tích cuối tâm trương) và co mạch ngoại biên làm tái phân bố máu đến CNS, mạch vành, giường mạch máu thận. Tuy nhiên, các hoạt động bù trừ này sẽ thúc đẩy bệnh tiến triển. Tăng thể tích nội mạch làm tăng sức căng thành tâm thu và tâm trương, gây phì đại LV bệnh lý. Co mạch ngoại biên làm tăng hậu tải LV cũng ảnh hưởng đến sức căng thành LV ở thì tâm trương, gây tăng nhu cầu $O_2$ cơ tim. Các ảnh hưởng thần kinh – thể dịch (NE, angiotensin II) làm tế bào cơ tim chết theo chương trình, biểu hiện gen bất thường, thay đổi bất thường chất nền ngoại bào, do đó làm tăng độ cứng của LV.
 
@@ -7974,7 +7974,7 @@ Trên lâm sàng, một số ý kiến cho rằng cần phân biệt suy tim tâ
 
 Theo định nghĩa này, một người bị suy tim sung huyết tức là không tạo được cung lượng tim thích hợp khi áp suất đổ đầy cuối tâm trương bình thường, biểu hiện là giảm khả năng gắng sức kèm với sung huyết tĩnh mạch hệ thống và phổi. Có nhiều bệnh tim mạch đi kèm với CHF như bệnh mạch vành, nhồi máu cơ tim, đột tử.
 
-## 2. THUỐC TRONG ĐIỀU TRỊ SUY TIM
+## THUỐC TRONG ĐIỀU TRỊ SUY TIM
 
 Bất thường về cấu trúc và chức năng cơ tim trong suy tim sung huyết thường không hồi phục được. Suy tim sung huyết là bệnh mạn tính, nhưng những thay đổi huyết động nhỏ (tăng thể tích tuần hoàn do chế độ ăn nhiều muối, tăng huyết áp tâm thu do thuốc) thường thúc đẩy một tình trạng mất bù cấp. Vì thế, thuốc lợi tiểu được dùng trong nhiều năm để kiểm soát quá tải thể tích, tuy nhiên, hậu quả có thể là làm xấu đi chức năng LV. Các thuốc khác tác động lên sức căng thành thất, trục renin – angiotensin – aldosterone, hệ thần kinh giao cảm để làm giảm tái cấu trúc thành thất, giảm tiến triển bệnh và cải thiện khả năng sống còn ở người bệnh suy tim sung huyết nặng và phân suất tống máu LV thấp. Hình 23.1 cho cái nhìn tổng quan về vị trí tác động của các nhóm thuốc chính thường dùng trong lâm sàng. Các thuốc này cải thiện huyết động học và chức năng của tim nhờ vào giảm tiền tải, giảm hậu tải và tăng sức co bóp cơ tim. Ngoài ra, các thuốc ảnh hưởng đến chức năng mạch vành và mạch ngoại biên đang được chú ý hơn trong điều trị toàn diện người bệnh suy tim sung huyết.
 
@@ -8002,7 +8002,7 @@ Bất thường về cấu trúc và chức năng cơ tim trong suy tim sung huy
 
 Hình 23.1. Cơ chế bệnh sinh của suy tim và vị trí tác dụng của thuốc
 
-## 2.1. Thuốc lợi tiểu
+## Thuốc lợi tiểu
 
 Thuốc lợi tiểu vẫn còn giữ vai trò trung tâm trong xử trí triệu chứng sung huyết ở người bệnh suy tim sung huyết. Thuốc lợi tiểu làm giảm thể tích dịch ngoại bào và áp lực đổ đầy thất (tiền tải). Do đường cong Frank - Starling của người bệnh suy tim sung huyết đi theo kiểu bình nguyên (Hình 23.2), nên giảm phần tiền tải dư thừa sẽ không làm giảm cung lượng tim. Tuy nhiên, lợi niệu kéo dài và/hoặc giảm nhanh thể tích nội mạch sẽ dịch chuyển người bệnh về phía trái trên đường cong Frank - Starling, làm giảm cung lượng tim ngoại ý. Lợi niệu quá mức sẽ gây phản tác dụng do hoạt hóa quá mức thần kinh thể dịch với sụt giảm thể tích. Do đó, nên tránh dùng thuốc lợi tiểu ở người bệnh rối loạn chức năng LV không triệu chứng và chỉ dùng liều tối thiểu cần thiết để duy trì cân bằng thể tích ở người bệnh có triệu chứng tăng thể tích. Mặc dù thuốc lợi tiểu quai, thiazide cải thiện triệu chứng suy tim sung huyết và khả năng vận động, nhưng chúng **không làm giảm tỉ lệ tử vong do suy tim sung huyết**.
 
@@ -8010,11 +8010,11 @@ Thuốc lợi tiểu vẫn còn giữ vai trò trung tâm trong xử trí triệ
 
 **Hình 23.2.** Đáp ứng huyết động với thuốc trong suy tim
 
-## 2.1.1. Chế độ ăn hạn chế muối
+## Chế độ ăn hạn chế muối
 
 Tất cả các người bệnh có rối loạn chức năng thất trái có ý nghĩa lâm sàng đều nên hạn chế lượng muối natri ăn vào 2 - 3 g/ngày. Hạn chế muối nghiêm ngặt hơn thì ít khi cần, thậm chí có thể phản tác dụng, vì có thể dẫn tới hạ $\text{Na}^+$ máu, hạ $\text{K}^+$ máu, kiềm chuyển hóa hạ $\text{Cl}^-$ máu khi có dùng thuốc lợi tiểu quai.
 
-## 2.1.2. Thuốc lợi tiểu quai
+## Thuốc lợi tiểu quai
 
 Trong số các thuốc lợi tiểu quai, furosemide, bumetanide, torsemide thường được sử dụng điều trị suy tim sung huyết. Do nguy cơ gây độc trên tai cao nên Ethacrynic acid chỉ được dùng ở người bệnh dị ứng với sulfonamides, không dung nạp với thuốc khác.
 
@@ -8024,25 +8024,25 @@ Sinh khả dụng của furosemide uống dao động từ $40 - 70\%$. Thườn
 
 Furosemide và Bumetanide có tác dụng ngắn, nên có thể gây ứ $\text{Na}^+$ trở lại khi nồng độ thuốc dưới mức ổn định. Do đó, dùng thuốc $\ge 2$ lần/ngày là thích hợp và nên theo dõi cân nặng hàng ngày, theo dõi ion đồ.
 
-### 2.1.3. Thuốc lợi tiểu thiazide
+### Thuốc lợi tiểu thiazide
 
 Thiazide đơn trị liệu ít có vai trò trong suy tim sung huyết, tuy nhiên, kết hợp với thuốc lợi tiểu quai thường hữu hiệu trong các trường hợp trơ với đơn trị thuốc lợi tiểu quai.
 
-### 2.1.4. Thuốc lợi tiểu giữ K^+
+### Thuốc lợi tiểu giữ K^+
 
 Nhóm thuốc này yếu. Vai trò của thuốc đối kháng aldosterone sẽ bàn sau.
 
-### 2.1.5. Thuốc lợi tiểu trong thực hành lâm sàng
+### Thuốc lợi tiểu trong thực hành lâm sàng
 
 Đa số người bệnh suy tim sung huyết cần dùng thuốc lợi tiểu quai lâu dài để duy trì cân bằng thể tích máu. Ở người bệnh có chứng cứ ứ dịch trên lâm sàng, nên bắt đầu bằng furosemide 40 mg, 1 hay 2 lần/ngày, tăng dần liều đến khi đạt được hiệu quả lợi tiểu thích hợp. Khởi đầu với liều lớn có thể cần ở người bệnh suy tim sung huyết tiến triển và tăng ure huyết. Cần theo dõi ion đồ và chức năng thận thường xuyên. Hạ K^+ máu do trị liệu, nếu có, có thể điều chỉnh bằng cách bổ sung K^+ đường uống hoặc truyền, hay dùng kèm thuốc lợi tiểu giữ K^+. Nên giảm thuốc lợi tiểu tới liều nhỏ nhất mà có hiệu quả duy trì cân bằng thể tích máu nếu được.
 
-### 2.1.6. Thuốc lợi tiểu ở người bệnh mất bù
+### Thuốc lợi tiểu ở người bệnh mất bù
 
 Đối với người bệnh suy tim sung huyết mất bù cần nhập viện, có thể cần bolus tĩnh mạch lặp lại nhiều lần hoặc truyền liên tục thuốc lợi tiểu để đạt được hiệu quả lợi tiểu nhanh và bền vững. Điểm thuận lợi của bơm truyền liên tục là đạt được hiệu quả lợi niệu kéo dài và giảm độc tính trên tai so với bolus tĩnh mạch lặp lại nhiều lần.
 
 Có thể bolus tĩnh mạch furosemide 40 mg, sau đó truyền liên tục với tốc độ 10 mg/giờ, tăng liều nếu cần thiết. Nếu tưới máu thận giảm, dùng kèm với thuốc tăng cung lượng tim có thể làm tăng hiệu quả của thuốc.
 
-### 2.1.7. Đề kháng thuốc lợi tiểu
+### Đề kháng thuốc lợi tiểu
 
 Tăng tái hấp thu Na^+ ở ống thận có thể ngăn hiệu quả lợi tiểu khi dùng thuốc mỗi ngày, do đó, dẫn đến giảm khoảng cách giữa các liều. Trong suy tim sung huyết tiến triển, có thể cần đo áp lực đổ đầy trong buồng tim và cung lượng tim để phân biệt tình trạng cung lượng tim thấp hay thể tích nội mạch thấp do dùng thuốc lợi tiểu nhiều, mặc dù cả hai tình trạng trên đều làm giảm phân phối và hiệu quả của thuốc lợi tiểu. Ngoài ra, phù, giảm nhu động ruột, giảm máu tới tạng cũng có thể làm giảm hấp thu và suy yếu hiệu quả lợi tiểu.
 
@@ -8060,17 +8060,17 @@ Nguyên nhân để kháng lợi tiểu thường gặp:
 - Bệnh thận tiên phát (thuyên tắc cholesterol, hẹp động mạch thận, viêm thận mô kẽ do thuốc, tắc đường niệu)
 - Giảm hấp thu thuốc lợi tiểu do phù thành ruột, giảm dòng máu tới tạng.
 
-### 2.1.8. Hậu quả của điều trị lợi tiểu
+### Hậu quả của điều trị lợi tiểu
 
 Tác dụng phụ của thuốc lợi tiểu trong điều trị suy tim sung huyết chủ yếu là rối loạn điện giải như hạ $\text{Na}^+$/máu, hạ $\text{K}^+$/máu, kiềm chuyển hóa hạ $\text{Cl}^-$. Vai trò của thiếu $\text{Mg}^{2+}$ còn đang bàn cãi.
 
-### 2.1.9. Thuốc kháng thụ thể $A1$ (Adenosine $A1$ receptor antagonists)
+### Thuốc kháng thụ thể $A1$ (Adenosine $A1$ receptor antagonists)
 
 Thuốc kháng thụ thể adenosine $A_1$ có thể bảo vệ thận do tăng mức giảm thể tích trong suy tim sung huyết mất bù. Adenosine được tiết ra từ vết đặc, đáp ứng với tăng nồng độ $\text{Na}^+$ và $\text{Cl}^-$ trong lòng ống do thuốc lợi tiểu, do đó, làm tăng hấp thu $\text{Na}^+$. Tái hấp thu $\text{Na}^+$ kết hợp với co tiểu động mạch thận do adenosine phần nào giải thích các biến chứng thường gặp khi dùng thuốc lợi tiểu ở suy tim sung huyết mất bù, đặc biệt là người bệnh có azotemia trước thận. Vai trò của adenosine ở vết đặc và tế bào cạnh quản cầu gợi ý các tác dụng khác của kháng $A_1$ trên hệ renin – angiotensin.
 
 Khi dùng kháng $A_1$ (KW-3902 (ROLOFYLLINE) 30 mg) trên người bệnh suy tim sung huyết mất bù đang dùng lợi tiểu quai sẽ làm tăng giảm thể tích, cải thiện chức năng thận và giảm liều thuốc lợi tiểu, so với placebo (Givertz và cs., 2007). Ảnh hưởng có lợi trên lượng nước tiểu và chức năng thận cũng thấy trên người bệnh tự khi dùng kháng $A_1$ BG9179 (NAXIFYLLINE) (Gottlieb và cs., 2002). Một thử nghiệm lâm sàng lớn không thấy lợi ích của rolofylline ở người bệnh suy tim sung huyết, thuốc này ngưng sử dụng trên lâm sàng năm 2009.
 
-### 2.1.10. Kháng aldosterone và kết quả lâm sàng
+### Kháng aldosterone và kết quả lâm sàng
 
 Rối loạn chức năng tâm thu LV làm giảm dòng máu tới thận, gây tăng hoạt trục renin – angiotensin – aldosterone quá mức và tăng mức aldosterone huyết tương ở suy tim sung huyết tới 20 lần (Hình 23.3). Ảnh hưởng bệnh sinh của cường aldosterone rất khác nhau (Bảng 23.1) và vượt quá ảnh hưởng ứ $\text{Na}^+$ và nước. Tuy nhiên, cơ chế chính xác của thuốc kháng aldosterone gây cải thiện lâm sàng suy tim sung huyết vẫn còn chưa rõ.
 
@@ -8102,7 +8102,7 @@ Trong nghiên cứu ngẫu nhiên đánh giá aldactone, người bệnh suy tim
 
 Chưa xác nhận vai trò của kháng aldosterone ở người bệnh rối loạn chức năng LV không triệu chứng hay có triệu chứng tối thiểu.
 
-## 2.2. Thuốc dãn mạch
+## Thuốc dãn mạch
 
 Lý do căn bản dùng thuốc uống dãn mạch là do kinh nghiệm khi dùng thuốc phentolamine và nitroprusside truyền ở người bệnh bệnh đang tiến triển và tăng kháng lực mạch máu hệ thống (Cohn và Franciosa, 1977). Nhiều thuốc được phát triển từ đó để cải thiện triệu chứng suy tim, nhưng chỉ có phối hợp hydralazine – isosorbide dinitrate, ACEIs, ARBs cải thiện sống còn. Bảng 23.2 tóm tắt thuộc tính của thuốc dãn mạch thường dùng trong suy tim sung huyết.
 
@@ -8123,7 +8123,7 @@ Lý do căn bản dùng thuốc uống dãn mạch là do kinh nghiệm khi dùn
 | CCBs | Amlodipine, nifedipine, felodipine | Ức chế kênh $\text{Ca}^{2+}$ type L | + | +++ |
 | Đồng vận $\beta$ | Isoproterenol | Kích thích thụ thể $\beta_2$ ở mạch máu | + | ++ |
 
-## 2.2.1. Nitrovasodilators
+## Nitrovasodilators
 
 Nitrovasodilators là chất cho **nitric oxide (NO)** hoạt hóa **guanylate cyclase** trong tế bào cơ trơn mạch máu, gây dãn mạch. Cơ chế đáp ứng với nitrovasodilators ở các giường mạch máu khác nhau vẫn còn bàn cãi, ví dụ, nitroglycerin ưu tiên dãn mạch vành thượng tâm mạc. Hơn nữa, cơ chế chuyển thành dạng có hoạt tính *in vivo* tùy thuộc vào từng thuốc đặc biệt. Không như nitroprusside, được chuyển thành NO nhờ các chất trong tế bào như glutathione, nitroglycerin và các nitrates hữu cơ khác trải qua chuyển dạng sinh học do men phức tạp hơn để thành NO hoặc S-nitrosothiols có hoạt tính sinh học. Hoạt động của men và cofactor đặc biệt cho chuyển dạng sinh học này có vẻ khác nhau tùy thuộc cơ quan đích và thậm chí vào giường mạch máu khác nhau trong một cơ quan đặc biệt (Münzel và cs., 2005).
 
@@ -8153,7 +8153,7 @@ Cyanide tạo ra trong suốt quá trình chuyển dạng sinh học của nitro
 
 Nitroglycerin tiêm mạch, giống nitroprusside, là chất cho NO thường dùng trong ICU. Khác với nitroprusside, nitroglycerin tương đối chọn lọc trên tĩnh mạch, đặc biệt khi tốc độ tưới máu thấp. Ở người bệnh suy tim sung huyết, nitroglycerin tiêm mạch thường được dùng để điều trị rối loạn chức năng LV do thiếu máu cơ tim cấp. Nitroglycerin tiêm mạch cũng được dùng điều trị bệnh cơ tim không thiếu máu khi cần giảm nhanh áp lực đổ đầy LV. Khi truyền tốc độ cao, thuốc có thể làm giảm áp lực mạch hệ thống. Nitroglycerin có thể bị giới hạn sử dụng do đau đầu và dung nạp nitrate; có thể tăng liều để khắc phục dung nạp một phần. Cần dùng bơm truyền tự động để dùng thuốc.
 
-### 2.2.2. Hydralazine
+### Hydralazine
 
 Hydralazine là thuốc dãn mạch trực tiếp đã sử dụng từ lâu trên lâm sàng, cơ chế tác dụng chính xác vẫn chưa hiểu rõ. Cơ chế tác dụng của thuốc không thông qua hệ thống thần kinh miễn dịch, cơ chế ở cấp độ bào trên cơ trơn mạch máu chưa được xác định. Trong suy tim sung huyết, hydralazine làm giảm hậu tải LV và RV do giảm kháng lực mạch hệ thống và mạch phổi. Do đó, làm tăng thể tích nhát bóp và giảm sức căng thành thất thì tâm thu. Hydralazine cũng có tác dụng inotrope (+) mức độ trung bình, tác dụng trực tiếp không liên quan đến hiệu quả giảm hậu tải. Hydralazine làm giảm kháng lực mạch máu thận và tăng dòng máu tới thận nhiều hơn các thuốc dãn mạch khác, ngoại trừ ACEIs. Do đó, hydralazine thường được dùng ở người bệnh suy tim sung huyết có rối loạn chức năng thận không dung nạp với ACEIs.
 
@@ -8163,7 +8163,7 @@ Có nhiều vấn đề quan trọng cần xem xét khi dùng hydralazine. Thứ
 
 Sinh khả dụng và đặc tính dược động của hydralazine dùng đường uống không thay đổi nhiều trong suy tim sung huyết, trừ khi có sung huyết gan nặng hoặc giảm tưới máu. Hydralazine tiêm mạch chỉ có lợi hơn dạng đường uống trong cấp cứu ở người bệnh có thai (chống chỉ định với hầu hết các thuốc dãn mạch). Hydralazine thường bắt đầu với liều $10 – 25\text{ mg}$, 3 – 4 lần/ngày, tăng dần liều đến tới $100\text{ mg}$, 3 – 4 lần/ngày. Với tổng liều hydralazine $> 200\text{ mg/ngày}$, thường tăng nguy cơ mắc bệnh lupus do thuốc.
 
-## 2.2.3. Điều hòa thần kinh – thể dịch trúng đích: trục renin – angiotensin – aldosterone và thuốc kháng vasopressin
+## Điều hòa thần kinh – thể dịch trúng đích: trục renin – angiotensin – aldosterone và thuốc kháng vasopressin
 
 ### Thuốc đối vận trục renin – angiotensin – aldosterone
 
@@ -8220,7 +8220,7 @@ Nhiều nghiên cứu nhỏ cho thấy aliskiren hiệu quả hơn placebo hoặ
 
 Tính an toàn của aliskiren trong suy tim sung huyết đã được ghi nhận trong nghiên cứu ALOFT (the Aliskiren Observation of Heart Failure Treatment) (McMurray và cs., 2008). Aliskiren (150 mg/ngày) thêm vào với thuốc ức chế $\beta$ và ACEI hay ARB cũng không làm tăng nguy cơ hạ huyết áp hay tăng K^+ máu. So với placebo, aliskiren làm giảm mức $N$-terminal-proBNP huyết tương, một dấu ấn sinh học trong suy tim sung huyết. Các bằng chứng này cho thấy ức chế hoạt tính renin là mục tiêu quan trọng để cải thiện triệu chứng và chức năng trong suy tim sung huyết. Tuy nhiên, aliskiren chưa được nghiên cứu trong các thử nghiệm lâm sàng ngẫu nhiên, có kiểm soát đủ mạnh để đánh giá hiệu quả của thuốc trong điều trị suy tim sung huyết.
 
-## 2.2.4. Thuốc kháng thụ thể vasopressin
+## Thuốc kháng thụ thể vasopressin
 
 Rối loạn điều hòa thần kinh thể dịch ở người bệnh suy tim huyết vượt ra khỏi trục renin – angiotensin – aldosterone, bao gồm tiết arginine vasopressin (AVP) bất thường, gây xáo trộn cân bằng dịch. AVP được tiết vào tuần hoàn khi có đáp ứng hoạt hóa thụ thể thẩm thấu ở thùy trước tuyến yên do huyết tương ưu trương, hay khi hạ huyết áp tác động lên thụ thể áp suất ở động mạch cảnh, cung động mạch chủ, nhĩ trái.
 
@@ -8234,7 +8234,7 @@ Nhìn chung, các thử nghiệm thiết kế để đánh giá hiệu quả c�
 
 Trong nghiên cứu đối chứng, ngẫu nhiên EVEREST, hiệu quả của tolvaptan (30mg/ngày) thêm vào điều trị chuẩn trên cải thiện triệu chứng tức thì ở người bệnh dùng thuốc $< 48$ giờ sau khi nhập viện (Gheorghiade và cs., 2007). Dữ liệu cho thấy thuốc ức chế AVP làm giảm cân nặng, cảm giác khó thở của người bệnh, phù ngoại biên do bác sĩ đánh giá, rales, mệt mỏi sau một thời gian điều trị ngắn ($< 7$ ngày). Hiệu quả lâu dài (sống còn, nhập viện) khác biệt không có ý nghĩa so với placebo.
 
-## 2.2.5. Thuốc ức chế thụ thể $\beta$
+## Thuốc ức chế thụ thể $\beta$
 
 Hoạt hóa thần kinh giao cảm ở người bệnh suy tim sung huyết trợ giúp chức năng tuần hoàn bằng cách tăng sức co bóp cơ tim (inotropy), tăng thư dãn và đổ đầy thất (lusitropy), tăng nhịp tim (chronotropy). Trong nhiều năm, các tiếp cận dược lý học trong điều trị suy tim sung huyết nhắm vào đặc tính giống giao cảm. Điều này phản ánh quan điểm cho rằng suy tim sung huyết cơ bản là một rối loạn suy giảm thể tích nhát bóp và cung lượng tim. Ví dụ, triệu chứng của suy tim sung huyết giảm sau thời gian ngắn dùng dobutamine và dopamine ở người bệnh rối loạn chức năng thất dẫn đến việc tin tưởng rằng dùng thuốc giống giao cảm thời gian dài sẽ cải thiện hiệu quả lâm sàng hơn nữa. Theo quan điểm này, thuốc ức chế $\beta$ được tin rằng có hại, tuy nhiên, thực tế có vẻ ngược lại. Dùng thuốc giống giao cảm lâu dài làm tăng tỉ lệ tử vong trong suy tim sung huyết, trong khi thuốc ức chế $\beta$ lại cải thiện sống còn khi dùng lâu. Ban đầu, các nghiên cứu lâm sàng dùng thuốc ức chế $\beta$ điều trị suy tim sung huyết bị hoài nghi, nhưng những báo cáo từ đầu những năm 1990 cho thấy ức chế $\beta$ (ví dụ, metoprolol) cải thiện triệu chứng, khả năng gắng sức và chức năng LV qua nhiều tháng ở người bệnh bệnh cơ tim dãn nở vô căn có suy tim sung huyết (Waagstein và cs., 1993; Gottlieb và cs., 1998; Swedberg, 1993; Bristow, 2000). Siêu âm định kỳ cho thấy có giảm chức năng tâm thu ngay sau khi dùng thuốc ức chế $\beta$, nhưng sau đó hồi phục lại và cải thiện hơn sau $2 - 4$ tháng (Hall và cs., 1995). Xu hướng này là do ngăn ngừa hay làm giảm ảnh hưởng có hại thông qua thụ thể $\beta$ của catecholamine trên cơ tim (Eichhorn và Bristow, 1996).
 
@@ -8262,9 +8262,9 @@ Vai trò của thuốc ức chế $\beta$ trong suy tim sung huyết nặng và 
 
 Điều trị với thuốc ức chế $\beta$ nên khởi đầu với liều rất thấp, thường nhỏ hơn $1/10$ liều đích và chỉnh liều tăng dần rất cẩn thận. Cho dù khởi đầu đúng, vẫn có khuynh hướng ứ dịch, có thể cần chỉnh liều lợi tiểu. Không đủ dữ kiện để dùng không hạn chế thuốc ức chế $\beta$ cho người bệnh nặng (NYHA loại III, IV), suy tim sung huyết mất bù cấp hoặc mới mất bù.
 
-## 2.3. Thuốc tăng sức co bóp cơ tim
+## Thuốc tăng sức co bóp cơ tim
 
-### 2.3.1. Glycoside tim
+### Glycoside tim
 
 Nhà vật lý, hóa học, thực vật học người Anh, Ngài William Withering được cho là người đầu tiên công bố (1785) *digitalis purpurea*, một dẫn chất từ cây hoa dương địa hoàng tím, có thể điều trị chứng phù tim hay suy tim sung huyết. Lợi ích của glycoside tim trong suy tim sung huyết đã được nghiên cứu rộng rãi (Eichhorn và Gheorghiade, 2002) và có đặc tính chung sau:
 
@@ -8314,7 +8314,7 @@ Tần suất và độ nặng của ngộ độc digoxin giảm dần trong 2 th
 
 Những biểu hiện điện sinh lý thường gặp trong ngộ độc digoxin là nhịp lạc chỗ xuất phát từ bộ nối AV hay thất, block AV độ 1, đáp ứng dẫn truyền thất với rung nhĩ chậm bất thường, tăng chủ nhịp bộ nối AV. Khi đó, cần chỉnh liều và theo dõi bệnh. Nhịp chậm xoang, ngưng xoang và block AV độ 2, 3 cần atropin hay tạo nhịp thất tạm thời không thường gặp. Trừ khi block AV độ cao, nên xem xét dùng kali cho người bệnh tăng tự động tính thất hay bộ nối AV, thậm chí cả khi mức $\text{K}^+$ huyết thanh trong giới hạn bình thường. Lidocaine hay phenytoin, có ảnh hưởng tới thiểu trên dẫn truyền AV, cũng có thể dùng điều trị loạn nhịp thất gây đe dọa huyết động do digoxin. Sốc điện chuyển nhịp làm tăng nguy cơ gây rối loạn nhịp nặng nề ở người bệnh ngộ độc digitalis và nên cẩn trọng đặc biệt khi dùng. Chú ý rằng ức chế $\text{Na}^+$, $\text{K}^+-\text{ATPase}$ ở cơ xương có thể gây tăng $\text{K}^+$ máu. Antidote hữu hiệu cho ngộ độc digoxin (hay digitoxin) nguy hại đến tính mạng có sẵn. Mảnh Fab tinh chiết từ kháng huyết thanh kháng digoxin của cừu (DIGIBIND) thường dùng liều nhờ ước tính tổng liều digoxin để đạt hiệu quả trung hòa hoàn toàn.
 
-## 2.3.2. Đồng vận adrenergic và dopaminergic
+## Đồng vận adrenergic và dopaminergic
 
 Trong suy tim sung huyết mất bù nặng do giảm cung lượng tim, trọng tâm chính yếu của điều trị khởi đầu là làm tăng sức co bóp cơ tim. **Dopamine** và **dobutamine** là thuốc inotrope (+) thường dùng để đạt được điều trị này. Các thuốc này kích thích thụ thể dopamine ($\text{D}_1$) và $\beta$-adrenergic của cơ tim, do đó kích thích $\text{Gs}-\text{adenylyl\ cyclase}-\text{cyclic}\ \text{AMP}-\text{PKA}\ \text{pathway}$. PKA phosphoryl hóa một số cơ chất làm tăng co cơ tim phụ thuộc vào $\text{Ca}^{2+}$ và tăng thư dãn cơ (Hình 23.5). Isoproterenol, epinephrine và norepinephrine hữu dụng trong một số trường hợp nhất định, nhưng có vai trò nhỏ trong xử trí thường quy suy tim sung huyết. Thật vậy các thuốc inotrope (+) làm tăng $\text{cyclic}\ \text{AMP}$ trong tế bào cơ tim luôn kèm theo tăng nguy cơ nhập viện và tử vong, đặc biệt ở người bệnh NYHA class IV. Ở cấp độ tế bào, tăng $\text{cyclic}\ \text{AMP}$ đi kèm với apoptosis (Brunton, 2005; Yan và cs., 2007).
 
@@ -8330,7 +8330,7 @@ Dobutamine là $\beta$ agonist dùng để xử trí người bệnh suy tim sun
 
 Truyền liên tục dobutamine khởi đầu ở liều $2 - 3\text{ }\mu\text{g/kg/phút}$ không có liều dẫn và chỉnh liều tăng dần cho đến khi đạt được đáp ứng huyết động học mong muốn. Dung nạp thuốc có thể giới hạn hiệu quả trong $4$ ngày, do đó, thêm hoặc thay thế bằng thuốc ức chế PDE class III có thể cần thiết để duy trì hỗ trợ tuần hoàn thích hợp. Tác dụng phụ chủ yếu của dobutamine là nhịp nhanh, loạn nhịp thất và trên thất, khi đó cần phải giảm liều. Việc mới sử dụng thuốc đối vận thụ thể $\beta$ là nguyên nhân thường nhất làm kém đáp ứng với dobutamine.
 
-## 2.3.3. Thuốc ức chế phosphodiesterase
+## Thuốc ức chế phosphodiesterase
 
 Thuốc ức chế cyclic AMP–PDE làm giảm thoái giáng cyclic AMP tế bào, làm tăng mức cyclic AMP trong tế bào cơ trơn và cơ tim, do đó, làm tăng sức co bóp cơ tim và dãn mạch. Nói chung, thuốc ức chế PDE cải thiện cung lượng tim nhờ inotropy (+) và giảm tiền tải và hậu tải (inodilator). Ứng dụng lâm sàng của thuốc ức chế PDE thế hệ đầu (ví dụ, theophylline, caffeine) bị giới hạn do tính chuyên biệt tim mạch thấp và do tác dụng phụ không thích hợp, trong khi inamrinone, milrinone và các thuốc ức chế PDE mới phát hiện gần đây thì thích hợp hơn.
 

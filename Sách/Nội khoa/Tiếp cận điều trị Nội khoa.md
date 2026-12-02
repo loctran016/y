@@ -280,9 +280,9 @@ Trước khi có chiến lược điều trị, cần có một chẩn đoán ho
 - Chẩn đoán tổn thương cơ quan đích (dày thất trái, tiểu đạm,...) và các biến chứng (tai biến mạch máu não, suy tim, suy thận,...)
 - Chẩn đoán các yếu tố nguy cơ tim mạch đi kèm.
 
-## 3. PHÂN TẦNG NGUY CƠ, MỤC TIÊU ĐIỀU TRỊ VÀ NGƯỠNG HUYẾT ÁP BAN ĐẦU CẦN ĐIỀU TRỊ
+## PHÂN TẦNG NGUY CƠ, MỤC TIÊU ĐIỀU TRỊ VÀ NGƯỠNG HUYẾT ÁP BAN ĐẦU CẦN ĐIỀU TRỊ
 
-### 3.1. Phân tầng nguy cơ người bệnh tăng huyết áp
+### Phân tầng nguy cơ người bệnh tăng huyết áp
 
 Phân tầng nguy cơ dựa trên trị số huyết áp, các yếu tố nguy cơ tim mạch, tổn thương cơ quan đích không có triệu chứng, đái tháo đường, bệnh tim mạch có triệu chứng hoặc bệnh thận mạn tính (Bảng 1.1). Đối với những đối tượng bị tăng huyết áp nhưng không có bệnh tim mạch, bệnh thận mạn tính hay đái tháo đường nên phân tầng nguy cơ tim mạch toàn bộ bằng thang điểm SCORE (Bảng 1.2). Tổn thương cơ quan đích dự báo tử vong do tim mạch độc lập với thang điểm SCORE. Do vậy, nên sàng lọc các tổn thương cơ quan đích, đặc biệt ở những đối tượng có nguy cơ trung bình. Quyết định điều trị phụ thuộc vào mức nguy cơ tim mạch toàn bộ ban đầu của người bệnh.
 
@@ -308,7 +308,7 @@ Bảng 1.2. Các mức phân tầng nguy cơ tim mạch
 | Nguy cơ vừa | - Chỉ số nguy cơ 10 năm theo $\text{SCORE}$ từ $1\%$ đến $< 5\%$<br>- Tăng huyết áp độ II<br>- Nhiều người trung niên thuộc về nhóm này |
 | Nguy cơ thấp | Những người có<br>- Chỉ số nguy cơ 10 năm theo $\text{SCORE} < 1\%$ |
 
-## 3.2. Nguyên tắc điều trị tăng huyết áp
+## Nguyên tắc điều trị tăng huyết áp
 
 - Điều trị tăng huyết áp là chọn phương thức điều trị có chứng cứ giảm tối đa nguy cơ lâu dài toàn bộ về bệnh suất và tử suất tim mạch, tử vong chung.
 - Xác định ngưỡng huyết áp ban đầu cần điều trị và đích huyết áp cần đạt theo cá nhân hóa: dựa vào độ tăng huyết áp, bệnh phối hợp và nhóm tuổi.
@@ -316,7 +316,7 @@ Bảng 1.2. Các mức phân tầng nguy cơ tim mạch
 - Điều trị kiểm soát cùng lúc tất cả các yếu tố nguy cơ tim mạch đi kèm các bệnh đồng mắc theo các khuyến cáo hiện hành.
 - Xác định các yếu tố cản trở sự tuân thủ điều trị.
 
-## 3.3. Ngưỡng huyết áp ban đầu cần điều trị
+## Ngưỡng huyết áp ban đầu cần điều trị
 
 - Ngưỡng huyết áp ban đầu cần điều trị thuốc ngay đối với huyết áp bình thường cao, có nguy cơ rất cao với bệnh mạch vành
 - Tăng huyết áp độ I có nguy cơ trung bình, cao, rất cao
@@ -338,7 +338,7 @@ Bảng 1.2. Các mức phân tầng nguy cơ tim mạch
 - Tăng huyết áp độ II (160 - 179/100 - 109) --> Thay đổi lối sống --> Điều trị thuốc ngay trong tất cả người bệnh --> Đích kiểm soát huyết áp trong 2 - 3 tháng
 - Tăng huyết áp độ III ($\ge 180/110$) --> Thay đổi lối sống --> Điều trị thuốc ngay trong tất cả người bệnh --> Đích kiểm soát huyết áp trong 2 - 3 tháng
 
-## 3.4. Khi nào người bệnh tăng huyết áp cần khám chuyên khoa Tim mạch
+## Khi nào người bệnh tăng huyết áp cần khám chuyên khoa Tim mạch
 
 Hầu hết người bệnh tăng huyết áp được quản lý ở tuyến cơ sở chăm sóc sức khỏe ban đầu. Điều trị tăng huyết áp ban đầu theo huyết áp đo được tại phòng khám được trình bày trong Bảng 1.3. Tuy nhiên, các tình huống tăng huyết áp sau cần khám chuyên khoa hoặc chăm sóc tại bệnh viện là:
 
@@ -362,7 +362,7 @@ Hầu hết người bệnh tăng huyết áp được quản lý ở tuyến c�
 | - Thay đổi lối sống |
 | - Xem xét điều trị thuốc ở người bệnh nguy cơ rất cao (như bệnh tim mạch, đặc biệt bệnh mạch vành) |
 
-## 4. ĐIỀU TRỊ NGUYÊN NHÂN GÂY TĂNG HUYẾT ÁP
+## ĐIỀU TRỊ NGUYÊN NHÂN GÂY TĂNG HUYẾT ÁP
 
 Một trong những vấn đề then chốt trong điều trị bệnh tăng huyết áp là tìm nguyên nhân và điều trị nguyên nhân gây tăng huyết áp. Việc tìm được nguyên nhân gây ra tăng huyết áp là rất quan trọng vì nếu tìm ra được nguyên nhân thì việc điều trị sẽ tốt hơn. Tuy nhiên, không phải trường hợp tăng huyết áp nào chúng ta cũng có thể tìm được nguyên nhân của nó. Trong thực tế chỉ có một số ít người bệnh tăng huyết áp là được tìm thấy nguyên nhân. Vì vậy, khi phân loại về nguyên nhân, có tăng huyết áp vô căn (90 – 95%) và tăng huyết áp có nguyên nhân (5 – 10%).
 
@@ -381,9 +381,9 @@ Một số bệnh lý và thuốc có thể gây ra tăng huyết áp thứ phá
 - Nguyên nhân nội tiết: bệnh tuyến thượng thận (hội chứng Cushing, u tủy thượng thận), bệnh tuyến giáp,... Điều trị với liệu pháp nội tiết đặc hiệu, đôi khi phải mổ để loại bỏ khối u gây tăng huyết áp.
 - Một số thuốc như thuốc ngừa thai, cam thảo, corticoid, các thuốc gây nghiện như cocain và amphetamine. Ngưng thuốc là biện pháp giúp huyết áp về trị số bình thường.
 
-## 5. ĐIỀU TRỊ TĂNG HUYẾT ÁP BẰNG PHƯƠNG PHÁP KHÔNG DÙNG THUỐC
+## ĐIỀU TRỊ TĂNG HUYẾT ÁP BẰNG PHƯƠNG PHÁP KHÔNG DÙNG THUỐC
 
-### 5.1. Hiệu quả của điều trị không dùng thuốc
+### Hiệu quả của điều trị không dùng thuốc
 
 Thay đổi lối sống một cách hợp lý là phương pháp chủ yếu để phòng ngừa cũng như điều trị tăng huyết áp.
 
@@ -409,9 +409,9 @@ Thay đổi lối sống một cách hợp lý là phương pháp chủ yếu đ
 
 *\*Một đơn vị cồn chứa 14 g nồng độ tinh khiết tương đương 354 mL bia (5% cồn)/ngày hoặc 150 mL rượu vang (12% cồn) hoặc 45 mL rượu mạnh (40% cồn)*
 
-## 5.2. Các biện pháp điều trị tăng huyết áp không bằng thuốc
+## Các biện pháp điều trị tăng huyết áp không bằng thuốc
 
-### 5.2.1. Giảm lượng muối ăn
+### Giảm lượng muối ăn
 
 Bằng chứng từ các nghiên cứu trên động vật, nghiên cứu dịch tễ học, thử nghiệm lâm sàng và phân tích tổng hợp cho thấy rằng khi tăng lượng muối ăn (natri clorua), huyết áp sẽ tăng. Nghiên cứu của Sacks FM, Svetkey LP và cộng sự (2001) về ảnh hưởng của chế độ ăn giảm natri lên huyết áp, đã kiểm tra tác động của ba liều lượng natri khác nhau trong chế độ ăn lên huyết áp cho thấy rằng mức giảm huyết áp cao nhất ở nhóm có mức natri thấp nhất. Ngoài ra, thử nghiệm lâm sàng của MacGregor G.A., Markandu N.D. và cộng sự nghiên cứu mù đôi về ảnh hưởng lâu dài của việc hạn chế natri trong bệnh tăng huyết áp đã chứng minh rằng lượng natri giảm có thể ngăn ngừa bệnh tăng huyết áp (giảm nguy cơ tương đối khoảng 20% có hoặc không giảm cân đồng thời) và có thể tạo điều kiện kiểm soát tăng huyết áp.
 
@@ -499,25 +499,25 @@ Nếu uống rượu, nên uống rượu vang đỏ, với lượng lý tưởn
 
 **Hình 1.3.** Một số biện pháp thay đổi lối sống (Nguồn: Internet)
 
-## 5.2.4. Vận động, tập luyện, giảm cân
+## Vận động, tập luyện, giảm cân
 
 Các yếu tố lối sống, bao gồm cả lười vận động, là những yếu tố nguy cơ quan trọng có thể thay đổi được trong sự tiến triển của bệnh tăng huyết áp. Lợi ích của hoạt động thể chất đối với bệnh tăng huyết áp và bệnh tim mạch đã được chứng minh rõ ràng. Một số nghiên cứu chứng minh tác dụng có lợi của tập thể dục đối với bệnh tăng huyết áp với việc giảm cả huyết áp tâm thu và huyết áp tâm trương với mức giảm 5 – 7 mmHg ở người bị tăng huyết áp. Theo đó, hoạt động thể chất là một thành phần quan trọng trong hướng dẫn của Hoa Kỳ, châu Âu và Tổ chức Y tế Thế giới về phòng ngừa và điều trị tăng huyết áp. ESC/ESH 2018 khuyến cáo tập thể dục đều đặn ít nhất 30 phút mỗi ngày, 5 – 7 ngày mỗi tuần.
 
 Giảm chỉ số khối cơ thể xuống $< 25 \text{ kg/m}^2$ và vòng bụng $< 90 \text{ cm}$ với nam giới và $< 80 \text{ cm}$ với nữ giới, trừ khi có chống chỉ định.
 
-## 5.2.5. Cai thuốc lá và tránh nhiễm độc khói thuốc
+## Cai thuốc lá và tránh nhiễm độc khói thuốc
 
 Tăng huyết áp và hút thuốc lá là hai yếu tố nguy cơ chính có thể thay đổi được đối với bệnh xơ vữa động mạch và các biến chứng tim mạch của nó. Hút thuốc lá có tác động mạnh hơn đến các biến cố mạch vành, phình động mạch chủ và bệnh động mạch ngoại vi. Hút thuốc có thể thay đổi tạm thời sự điều hòa huyết áp bằng cách tác động nhanh lên hệ thần kinh tự chủ. Hút thuốc cũng làm tăng tốc độ lão hóa động mạch, đóng một vai trò trong tăng huyết áp mạn tính. Kích hoạt giao cảm mạn tính do hút thuốc lá gây ra cũng có một số liên quan đến chuyển hóa lipid và kháng insulin, cả hai đều liên quan đến xơ vữa động mạch. Do đó, hút thuốc có thể góp phần vào sự tiến triển của hẹp động mạch thận do xơ vữa, là nguyên nhân làm nặng thêm bệnh. Hút thuốc cũng có thể làm giảm hiệu quả của hầu hết các loại thuốc hạ huyết áp.
 
 Cai thuốc lá có hiệu quả bất kể tuổi tác và thời gian tiêu thụ thuốc của người bệnh.
 
-## 6. ĐIỀU TRỊ TĂNG HUYẾT ÁP BẰNG THUỐC
-### 6.1. Nguyên tắc
+## ĐIỀU TRỊ TĂNG HUYẾT ÁP BẰNG THUỐC
+### Nguyên tắc
 Cá thể hóa trong chọn lựa thuốc khởi trị: dựa vào phân tầng nguy cơ, tổn thương cơ quan đích, yếu tố tim mạch và các bệnh lý - cơ địa kèm theo.
 
 Các thử nghiệm ngẫu nhiên lớn và các phân tích tổng hợp cho thấy, chúng ta có thể lựa chọn một trong năm nhóm để bắt đầu điều trị đơn trị liệu hoặc kết hợp thuốc: thuốc lợi tiểu thiazide/giống thiazide, chẹn kênh calci, ức chế men chuyển hoặc chẹn thụ thể angiotensin II, chẹn beta giao cảm (Bảng 1.6).
 
-### 6.2. Khởi đầu đơn trị liệu hay phối hợp thuốc
+### Khởi đầu đơn trị liệu hay phối hợp thuốc
 Bắt đầu điều trị tăng huyết áp với đơn trị liệu được khuyến cáo cho các người bệnh tăng huyết áp nhẹ hoặc có nguy cơ tim mạch từ thấp đến vừa. Kết hợp thuốc được khuyến cáo cho người bệnh có tăng huyết áp rõ rệt hoặc có nguy cơ tim mạch cao đến rất cao (Bảng 1.6, Lưu đồ 1.2 và 1.3).
 
 **Bảng 1.6.** Chiến lược chọn lựa thuốc điều trị tăng huyết áp
@@ -556,11 +556,11 @@ Bài 1. Tiếp cận điều trị tăng huyết áp ♦ 15
 - 2 viên --> Bước 3 Kết hợp 4 thuốc --> Tăng huyết áp kháng trị, thêm spironolactone (25 – 50 mg/ngày) hoặc lợi tiểu khác, chẹn alpha hoặc chẹn beta --> Tham khảo chuyên gia về tăng huyết áp
 - Chẹn beta cho bất kì bước nào khi có chỉ định dùng như suy tim, đau thắt ngực, sau nhồi máu cơ tim, rung nhĩ hoặc phụ nữ có kế hoạch hay đang mang thai
 
-## 6.2.1. Thuốc lợi tiểu
+## Thuốc lợi tiểu
 
 Lợi tiểu được chọn là thuốc đầu tiên cho điều trị tăng huyết áp vì làm giảm bệnh suất và tử suất. Nên phối hợp liều nhỏ lợi tiểu với các thuốc hạ áp khác.
 
-### 6.2.1.1. Thuốc lợi tiểu nhóm thiazide/giống thiazide (Bảng 1.7)
+### Thuốc lợi tiểu nhóm thiazide/giống thiazide (Bảng 1.7)
 
 Cơ chế hạ áp: do thải natri qua sự ức chế tái hấp thu natri ở ống thận góp phần vào tác dụng hạ áp. Giảm thể tích máu bằng thuốc lợi tiểu thiazide/giống thiazide có thể đi kèm với sự kích hoạt phản xạ cơ chế co mạch khác nhau gồm cả hệ thống renin – angiotensin – aldosterone mà hệ thống này sẽ làm tăng thoáng qua kháng lực ngoại biên và làm suy giảm tác dụng hạ áp. Tuy nhiên, với liều nhỏ hiện tượng giảm thể tích máu được các cơ chế bù trừ cân bằng làm tác dụng hạ áp tức thời không còn nhưng cơ chế thứ hai bền vững hơn của lợi tiểu là tác động trực tiếp vào thành mạch dẫn đến tác dụng hạ áp diễn ra sau vài ngày dùng thuốc nhờ làm giảm sức cản ngoại biên. Thuốc lợi tiểu thiazide (bendroflumethiazide, hydrochlorthiazide) khác với thuốc lợi tiểu giống thiazide (chlortalidone, indapamide) về cơ chế tác dụng như hoạt tính chẹn kênh ion, thời gian tác dụng và hoạt tính ức chế men carbonic anhydrase.
 
@@ -646,7 +646,7 @@ Nimodipine có tác dụng chống co thắt mạch máu được dùng trong c�
 | | Felodipine (Plendil) | 5 – 10 | 1 |
 | | Lacidipine (Lacipil) | 2 – 6 | 1 |
 
-### 6.2.3. Thuốc ức chế men chuyển
+### Thuốc ức chế men chuyển
 
 Cơ chế hoạt động của thuốc là gắn ion kẽm (Zn) của men chuyển vào các gốc của ức chế men chuyển. Những thuốc này ức chế men angiotensin-converting không cho angiotensin I chuyển thành angiotensin II, kết quả là angiotensin II giảm, dẫn đến giãn mạch và hạ áp. Angiotensin II còn gây các tác hại lên hệ tim mạch và thay đổi cấu trúc tim, mạch máu và thận trong tăng huyết áp cũng như bệnh tim mạch khác. Có các nhóm chính (Bảng 1.9).
 
@@ -671,7 +671,7 @@ Chọn thuốc ức chế men chuyển còn dựa vào tỉ số đáy/đỉnh c
 
 **Tác dụng phụ:** ho khan dai dẳng 10 – 20% và 1% bị phù mạch. Tránh dùng thuốc ở phụ nữ có thai do nguy cơ phát triển thận thai nhi bất thường. Không nên dùng thuốc ở người bệnh hẹp động mạch thận hai bên do làm tình trạng suy thận nặng lên.
 
-### 6.2.4. Thuốc chẹn thụ thể angiotensine II
+### Thuốc chẹn thụ thể angiotensine II
 
 **Cơ chế tác dụng:** những thuốc này cạnh tranh vị trí gắn với thụ thể của angiotensine II trong các cơ xung quanh mạch máu. Điều này khiến angiotensine II không thể gắn với thụ thể, giúp mạch máu được giãn ra và huyết áp hạ xuống.
 
@@ -697,7 +697,7 @@ So với ức chế men chuyển, thuốc không có tác dụng tăng bradykini
 | **Valsartan** <br>(Diovan) | 6 | 80 – 320 mg dùng 1 lần/ngày, giảm nửa liều nếu có thiếu dịch, suy gan, suy thận |
 | **Telmisartan** <br>(Micardis) | 24 | 40 – 80 mg dùng 1 lần/ngày, dùng liều thấp hơn liều 40 mg/ngày khi có thiếu dịch hoặc suy gan |
 
-## 6.2.5. Thuốc chẹn beta giao cảm
+## Thuốc chẹn beta giao cảm
 
 Chẹn beta giao cảm thường được chọn trong điều trị tăng huyết áp, thuốc còn có tác dụng với thiếu máu cục bộ cơ tim, chống loạn nhịp tim và giảm đột tử sau nhồi máu cơ tim.
 
@@ -716,13 +716,13 @@ Chẹn beta giao cảm thường được chọn trong điều trị tăng huy�
 | Carvedilol (Dilatrend) | 0 | 6 | + | Gan | $12,5 - 25\text{ mg}$ dùng 2 lần/ngày |
 | Nebivolol (Nebilet) | ++++ | 10 | +++ | Gan, thận | $5\text{ mg}$ dùng 1 lần/ngày |
 
-## 6.2.6. Một số thuốc khác
+## Một số thuốc khác
 
-### 6.2.6.1. Thuốc chẹn thụ thể alpha
+### Thuốc chẹn thụ thể alpha
 
 Thuốc chẹn thụ thể alpha như prazosin tác dụng ngắn, chẹn hoạt hóa thụ thể giao cảm alpha-1 ở mạch máu, gây giãn mạch nhưng cũng gây hạ áp tư thế nhiều. Những thuốc tác dụng dài hơn như doxazosin và terazosin ít gây rắc rối này. Thuốc có tác dụng khác là làm giảm triệu chứng phì đại tuyến tiền liệt. Không kiềm chế được tiểu tiện do xúc cảm có thể nặng lên ở phụ nữ khi dùng thuốc.
 
-### 6.2.6.2. Các thuốc liệt giao cảm và các thuốc ức chế thần kinh trung ương
+### Các thuốc liệt giao cảm và các thuốc ức chế thần kinh trung ương
 
 - Nhóm tác động trên đồng vận giao cảm alpha trung ương
   + Methyldopa: tác dụng phụ cần lưu ý là có độc tính với gan, hạ huyết áp tư thế đứng, giữ nước trong cơ thể và gây buồn ngủ.
@@ -747,9 +747,9 @@ Thuốc chẹn thụ thể alpha như prazosin tác dụng ngắn, chẹn hoạt
 | Chẹn thụ thể angiotensin | Mang thai<br>Tăng kali máu<br>Hẹp động mạch thận hai bên | Phụ nữ đang cho con bú khi không có biện pháp ngừa thai tin cậy |
 | Đối kháng thụ thể Mineralocorticoid | Suy thận cấp hoặc nặng (eGFR < 30 mL/phút)<br>Tăng kali máu | |
 
-## 7. THUỐC HẠ ÁP ĐƯỢC LỰA CHỌN TRONG CÁC TÌNH HUỐNG LÂM SÀNG CỤ THỂ
+## THUỐC HẠ ÁP ĐƯỢC LỰA CHỌN TRONG CÁC TÌNH HUỐNG LÂM SÀNG CỤ THỂ
 
-### 7.1. Tổn thương cơ quan đích không triệu chứng
+### Tổn thương cơ quan đích không triệu chứng
 
 - **Phì đại thất trái:** ức chế men chuyển, chẹn kênh calci, chẹn thụ thể angiotensin II
 
@@ -757,7 +757,7 @@ Thuốc chẹn thụ thể alpha như prazosin tác dụng ngắn, chẹn hoạt
 - Microalbumin niệu: ức chế men chuyển, chẹn thụ thể angiotensin II
 - Rối loạn chức năng thận: ức chế men chuyển, chẹn thụ thể angiotensin II.
 
-## 7.2. Các biến cố tim mạch trên lâm sàng
+## Các biến cố tim mạch trên lâm sàng
 - Tiền sử đột quỵ: bất cứ thuốc gì có hiệu quả hạ huyết áp
 - Tiền sử nhồi máu cơ tim: chẹn beta giao cảm, ức chế men chuyển, chẹn thụ thể angiotensin II
 - Cơn đau thắt ngực: chẹn beta giao cảm, chẹn kênh calci
@@ -765,18 +765,18 @@ Thuốc chẹn thụ thể alpha như prazosin tác dụng ngắn, chẹn hoạt
 - Phình động mạch chủ: chẹn beta giao cảm
 - Rung nhĩ cơn hoặc phòng ngừa rung nhĩ: ức chế men chuyển, chẹn thụ thể angiotensin II, chẹn beta cảm hoặc kháng aldosterone.
 
-## 7.3. Các tình trạng khác
+## Các tình trạng khác
 - Tăng huyết áp tâm thu đơn độc (người lớn tuổi): lợi tiểu, chẹn kênh calci
 - Hội chứng chuyển hóa: ức chế men chuyển, chẹn thụ thể angiotensin II, chẹn kênh calci
 - Đái tháo đường: ức chế men chuyển, chẹn thụ thể angiotensin II
 - Phụ nữ có thai: methyldopa, chẹn beta giao cảm, chẹn kênh calci.
 
-# 8. THEO DÕI VÀ CẢI THIỆN VIỆC KIỂM SOÁT HUYẾT ÁP
+# THEO DÕI VÀ CẢI THIỆN VIỆC KIỂM SOÁT HUYẾT ÁP
 Trong mọi trường hợp, mục tiêu huyết áp phải đạt được trong vòng 1 tháng kể từ khi bắt đầu điều trị bằng cách tăng liều lượng thuốc ban đầu hoặc bằng cách phối hợp các loại thuốc. Khi bắt đầu sử dụng thuốc cho người bệnh tăng huyết áp, nên tái khám sau 2 đến 4 tuần để đánh giá hiệu quả điều trị hạ huyết áp và phát hiện các tác dụng phụ nếu có. Khi đã đạt được huyết áp mục tiêu, có thể tái khám định kỳ sau vài tháng. Cần điều chỉnh liều và/hoặc kết hợp thuốc để đạt huyết áp mục tiêu trong vòng 1 tháng sau khi phát hiện bệnh. Nếu không đạt huyết áp mục tiêu sau 1 tháng điều trị thì nên tăng liều tối đa một thuốc hoặc phối hợp thuốc thứ hai. Nếu hai thuốc vẫn chưa đạt huyết áp tiêu thì nên tăng liều tối đa hai thuốc hoặc thêm thuốc thứ ba. Nếu sử dụng ba thuốc phối hợp mà chưa đạt huyết áp mục tiêu thì nên tham khảo ý kiến của các chuyên gia tim mạch.
 
 Người bệnh có huyết áp bình thường cao hoặc tăng huyết áp áo choàng trắng, không cần điều trị bằng thuốc, chỉ cần theo dõi định kỳ, ít nhất là mỗi năm kiểm tra huyết áp một lần tại phòng khám và ngoài phòng khám, kiểm tra các yếu tố nguy cơ tim mạch và tăng cường thay đổi lối sống. Nên đánh giá các yếu tố nguy cơ và tổn thương cơ quan đích không triệu chứng ít nhất 2 năm một lần. Phải tìm nguyên nhân không kiểm soát được huyết áp như kém gắn kết với điều trị, hiệu ứng áo choàng trắng, hay sử dụng các chất gây tăng huyết áp.
 
-## 9. KẾT LUẬN
+## KẾT LUẬN
 
 Điều trị bệnh tăng huyết áp là một điều trị toàn diện, đa mô thức. Song song với việc làm giảm trị số huyết áp, người bệnh còn được điều trị loại bỏ các yếu tố nguy cơ tim mạch đi kèm với tăng huyết áp (như đái tháo đường, hút thuốc lá, rối loạn lipid máu,...) cũng như điều trị các biến chứng đã có của tăng huyết áp. Ba vấn đề tiếp cận cơ bản ban đầu trước điều trị gồm: xác định mức huyết áp cần điều trị, xác định mức huyết áp mục tiêu và phân tầng nguy cơ. Ba chiến lược quan trọng trong điều trị: điều trị không bằng thuốc, điều trị nguyên nhân nếu có và chiến lược điều trị thuốc.
 
@@ -946,7 +946,7 @@ Các dạng phóng thích nhanh của nitroglycerin có thể làm giảm tức 
 
 Phòng ngừa các biến cố tim mạch nhắm đến nhồi máu cơ tim và tử vong liên quan đến bệnh mạch vành và tập trung chủ yếu vào việc giảm tỉ lệ biến cố huyết khối cấp tính và suy giảm chức năng buồng thất. Các chiến lược bao gồm điều trị bằng thuốc và can thiệp thay đổi lối sống.
 
-## 2.1. Thay đổi lối sống
+## Thay đổi lối sống
 
 Theo khuyến cáo chung trong điều trị bệnh lý mạch vành nói chung và hội chứng mạch vành mạn nói riêng, vấn đề điều trị không thuốc bằng thay đổi lối sống và các biện pháp khác phải được quan tâm. Các điều trị này gồm:
 
@@ -984,11 +984,11 @@ Phối hợp hai hoặc ba thuốc chống thiếu máu cục bộ với tác d�
 
 Chọn beta giao cảm hoặc chẹn kênh calci được khuyến cáo đầu tay mặc dù không có nghiên cứu ngẫu nhiên có đối chứng nào cho đến nay so sánh chiến lược này với chiến lược thay thế có sử dụng thuốc chống đau ngực khác hoặc so sánh giữa phối hợp chẹn beta giao cảm và chẹn kênh calci. Kết quả từ một nghiên cứu gộp của 46 nghiên cứu và so sánh giữa 71 phương thức điều trị đã ủng hộ khởi đầu điều trị kết hợp giữa chẹn beta giao cảm và chẹn kênh calci. Phân tích gộp này cũng đề xuất nhiều thuốc chống đau ngực bổ trợ, lựa chọn hàng hai (nitrate tác dụng kéo dài, ranolazine, trimetazidine và ivabradine) có thể chứng minh hiệu quả trong phối hợp với chẹn beta giao cảm hoặc chẹn kênh calci trong điều trị đầu tay, nhưng không có dữ liệu nào ủng hộ cho nicorandil. Tuy nhiên, các nghiên cứu ngẫu nhiên có đối chứng sử dụng kết cục là sử dụng nitrate, tần suất đau ngực, thời gian tới lúc đau ngực ST chênh xuống và tổng thời gian gắng sức; không có nghiên cứu hay phân tích gộp nào đủ mạnh đánh giá mức độ ảnh hưởng của phối hợp chẹn beta giao cảm hoặc chẹn kênh calci với một thuốc chống đau thắt ngực hàng hai lên tỉ lệ mắc bệnh và tỉ lệ tử vong. Bất kể khởi đầu bằng chiến lược nào, đáp ứng với điều trị chống đau ngực nên được đánh giá lại sau 2 tới 4 tuần khởi động điều trị.
 
-### 2.2.2. Thuốc chống đau thắt ngực
+### Thuốc chống đau thắt ngực
 
 Thuốc chống đau thắt ngực được chứng minh hiệu quả lên các triệu chứng liên quan đến thiếu máu cơ tim nhưng không phòng được các biến cố tim mạch ở hầu hết các người bệnh hội chứng mạch vành mạn.
 
-#### 2.2.2.1. Nitrate
+#### Nitrate
 
 *Nitrate tác dụng ngắn trong đau thắt ngực cấp*
 
@@ -1040,7 +1040,7 @@ Ranolazine là một ức chế chọn lọc kênh Natri đi vào muộn. Tác d
 
 Trimetazidine có hiệu quả tác động trung tính về huyết động. Trimetazidine 35 mg x 2/ngày thêm vào điều trị với chẹn beta giao cảm (atenolol) cho thấy cải thiện thiếu máu cơ tim khi gắng sức như được nêu ra bởi Cơ quan thuốc Châu Âu (European Medicines Agency) vào tháng 6 năm 2012. Chống chỉ định sử dụng trên người bệnh Parkinson và rối loạn vận động như run, cứng cơ, rối loạn vận động đi lại và hội chứng chân không yên. Một phân tích gộp năm 2014, bao gồm 1.628 người bệnh cho thấy điều trị bằng trimetazidine so với các thuốc chống đau thắt ngực khác làm giảm số lượng cơn đau thắt ngực trung bình mỗi tuần, số lượng lần sử dụng nitroglycerin, kéo dài thời gian đến ST chênh xuống 1 mm, kéo dài thời gian gắng sức và thời gian gắng sức tối đa hơn là điều trị với thuốc kháng đau ngực khác trên người bệnh đau thắt ngực ổn định. Nghiên cứu CHOICE-2 bao gồm 896 người bệnh đau thắt ngực ổn định, trong đó 63% người bệnh đau thắt ngực CCS II, và đang điều trị thuốc chẹn beta hoặc kết hợp với các thuốc chống đau thắt ngực khác (93%). Kết quả cho thấy, việc bổ sung trimetazidine làm giảm tần suất đau thắt ngực và sử dụng nitrat tác dụng ngắn trong vòng 2 tuần, bất kể liệu pháp nền đang điều trị và hiệu quả này duy trì trong 6 tháng. Trimetazidine làm tăng tỉ lệ người bệnh đau thắt ngực CCS I lên gấp sáu lần trong khi giảm tỉ lệ đau thắt ngực CCS III gần bốn lần và cũng cải thiện khoảng cách đi bộ sau 6 tháng. Các kết quả này ủng hộ việc sử dụng trimetazidine như là thuốc chống đau ngực hàng hai ở các người bệnh có hội chứng mạch vành mạn có triệu chứng không được kiểm soát đầy đủ hoặc không dung nạp các thuốc khác.
 
-### 2.2.2.8. Allopurinol
+### Allopurinol
 
 Trong năm 2010, một nghiên cứu chéo ngẫu nhiên trên 65 người bệnh với bệnh mạch vành cho thấy allopurinol 600 mg/ngày tăng thời gian đến khi xuất hiện ST chênh xuống và đến khi khởi phát đau thắt ngực. Một nghiên cứu quan sát qua 29.298 lần sử dụng allopurinol cho thấy mối liên quan giữa allopurinol với việc giảm nguy cơ biến cố nhồi máu cơ tim trên người lớn tuổi đặc biệt nếu sử dụng trên 2 năm. Tuy nhiên, vai trò của allopurinol lên việc giảm các biến cố lâm sàng trong bệnh mạch vành vẫn chưa được làm rõ.
 
@@ -1067,11 +1067,11 @@ d Ivabradine không nên dùng phối hợp với chẹn kênh calci nhóm non-D
 
 e Xem xét thêm một thuốc được chọn tại bước 2 với thuốc đã được cho ở bước 1 nếu huyết áp không thay đổi.
 
-## 2.3. Tiếp cận kim cương
+## Tiếp cận kim cương
 
 Đơn trị liệu hoặc phối hợp thuốc trong điều trị đau thắt ngực ổn định được dựa trên cơ chế sinh lý bệnh đặc hiệu hoặc bệnh đồng mắc của từng cá thể người bệnh.
 
-**Sơ đồ: Hình 2.1. Cơ chế sinh lý bệnh của bệnh tim thiếu máu cục bộ ổn định mạn tính [4]**
+**Sơ đồ: Hình 2.1. Cơ chế sinh lý bệnh của bệnh tim thiếu máu cục bộ ổn định mạn tính**
 
 - Trung tâm: Thiếu máu cục bộ cơ tim
 - Các nhánh xung quanh:
@@ -1091,7 +1091,7 @@ e Xem xét thêm một thuốc được chọn tại bước 2 với thuốc đ�
 
 # TIẾP CẬN ĐIỀU TRỊ BỆNH NỘI KHOA
 
-**Sơ đồ: Phối hợp các thuốc chống đau thắt ngực dựa theo bệnh đồng mắc [4]**
+**Sơ đồ: Phối hợp các thuốc chống đau thắt ngực dựa theo bệnh đồng mắc**
 
 - Chú giải:
   - Ưu tiên
@@ -1103,7 +1103,7 @@ e Xem xét thêm một thuốc được chọn tại bước 2 với thuốc đ�
 
 [Hình: Sơ đồ 2 - Các bệnh đồng mắc liên quan đến Thiếu máu cục bộ cơ tim và các nhóm thuốc phối hợp]
 
-**Hình 2.2. Phối hợp các thuốc chống đau thắt ngực dựa theo bệnh đồng mắc [4]**
+**Hình 2.2. Phối hợp các thuốc chống đau thắt ngực dựa theo bệnh đồng mắc**
 
 Ghi chú: BB: chẹn beta, VER: verapamil, DIL: diltiazem, DHP: dihydropyridine, NITR: nitrate, TRIM: trimetazidine, NIC: nicorandil, IVAB: ivabradine, RAN: ranolazine
 
@@ -1189,11 +1189,11 @@ Bảng 2.4. Khuyến cáo sử dụng thuốc chống đau ngực trên những 
 | Ở người bệnh chọn lọc, kết hợp giữa chẹn beta giao cảm hoặc một chẹn kênh calci với các thuốc hàng hai (nicorandil, ranolazine, ivabradine hoặc trimetazidine) có thể xem xét trong điều trị đầu tay tùy thuộc tần số tim, huyết áp và dung nạp | IIb | B |
 | Nitrate không được khuyến cáo ở người bệnh có bệnh cơ tim phì đại có tắc nghẽn hoặc sử dụng đồng thời với PDE-i | III | B |
 
-## 2.4. Dự phòng biến cố
-### 2.4.1. Kháng kết tập tiểu cầu
+## Dự phòng biến cố
+### Kháng kết tập tiểu cầu
 Kích hoạt và kết tập tiểu cầu là mấu chốt của thành lập huyết khối mạch vành gây triệu chứng, là cơ sở để sử dụng các thuốc kháng kết tập tiểu cầu ở các người bệnh có hội chứng mạch vành mạn theo quan điểm cân bằng giữa phòng ngừa các biến cố thiếu máu cục bộ cơ tim và tăng nguy cơ xuất huyết. Kháng tiểu cầu kép (DAPT), kết hợp aspirin và một ức chế $P2Y_{12}$ là mấu chốt của trị liệu kháng huyết khối sau nhồi máu cơ tim và/hoặc hội chứng mạch vành cấp cần can thiệp mạch vành qua da (PCI).
 
-### 2.4.1.1. Aspirin liều thấp
+### Aspirin liều thấp
 Aspirin hoạt động thông qua việc ức chế không thể đảo ngược enzyme cyclooxygenase-1 của tiểu cầu và vì thế ức chế sản xuất thromboxane. Liều thường dùng lâu dài là ≥ 75 mg/ngày. Tác dụng phụ lên tiêu hóa tăng với liều càng cao và các bằng chứng hiện tại ủng hộ liều hàng ngày là 75 – 100 mg để phòng ngừa các biến cố do thiếu máu ở người bệnh có bệnh mạch vành có hoặc không có tiền sử nhồi máu cơ tim. Vì ức chế cyclooxygenase-1 bởi aspirin là ổn định và có thể dự đoán được ở những người bệnh tuân thủ điều trị, không cần xét nghiệm chức năng tiểu cầu để theo dõi đáp ứng của từng cá thể. Mặc dù các thuốc NSAID không chọn lọc khác như ibuprofen, ức chế enzyme cyclooxygenase-1 có thể đảo ngược được, các phản ứng bất lợi lên nguy cơ tim mạch chỉ ra rằng chúng không thể dùng để thay thế aspirin trong trường hợp không dung nạp.
 
 2.4.1.2. Ức chế $P2Y_{12}$
@@ -1206,13 +1206,13 @@ Prasugrel có hiệu quả nhanh hơn, dễ dự đoán hơn và có tính khán
 
 Thời điểm tối ưu của khởi động ức chế $P2Y_{12}$ là trước khi chụp mạch vành và có thể là PCI đối với người bệnh có hội chứng mạch vành mạn hiện không chắc chắn, nhưng việc tăng số lượng tiếp cận bằng động mạch quay và kinh nghiệm lâm sàng cho phép cân nhắc điều trị trước bằng clopidogrel ở những người bệnh có khả năng cao sẽ phải can thiệp mạch vành. Có khá ít các nghiên cứu cứu được động học ủng hộ việc sử dụng không được cấp phép của prasugrel hoặc ticagrelor ở những người bệnh ổn định can thiệp mạch vành chương trình có nguy cơ huyết khối tắc stent cao, cân bằng hiệu quả/độ an toàn so với clopidogrel vẫn chưa được chứng minh.
 
-### 2.4.1.3. Thời gian điều trị kháng tiểu cầu kép
+### Thời gian điều trị kháng tiểu cầu kép
 
 Sau PCI cho đau thắt ngực ổn định, dùng DAPT trong 6 tháng đạt cân bằng tối ưu về hiệu quả và an toàn ở hầu hết các người bệnh. Ngưng ức chế $P2Y_{12}$ sớm liên quan đến tăng tỉ lệ huyết khối trong stent và không được khuyến cáo. Tuy nhiên, dùng DAPT trong thời gian ngắn hơn có thể được xem xét ở những người bệnh nguy cơ chảy máu cao nguy hiểm đến tính mạng nếu nguy cơ huyết khối trong stent thấp sau 12 tháng. Dựa trên nền tảng của nghiên cứu pha III, cần dùng DAPT sau hội chứng mạch vành cấp trong vòng 12 tháng. Tuy nhiên, thời gian dùng ngắn hơn có thể xem xét trên người bệnh có nguy cơ chảy máu cao. Nghiên cứu DAPT trên người bệnh có can thiệp mạch vành cho thấy kéo dài thời gian điều trị trên 12 tháng với clopidogrel hoặc prasugrel giảm biến cố thiếu máu cơ tim và tắc stent, tuy nhiên, không có lợi ích trên tỉ lệ tử vong và gây tăng nguy cơ xuất huyết. Hiệu quả của việc kéo dài thời gian điều trị với clopidogrel hoặc prasugrel được thấy trên người bệnh điều trị sau nhồi máu cơ tim.
 
 Nghiên cứu PEGASUS-TIMI 54 (*Prevention of Cardiovascular Events in Patients with Prior Heart Attack Using Ticagrelor Compared to Placebo on a Background of AspirinThrombolysis In Myocardial Infarction 54*) cho thấy điều trị dài hạn với ticagrelor 60 mg × 2/ngày trên người bệnh ổn định ≥ 1 năm sau nhồi máu cơ tim, giảm biến cố thiếu máu, tăng nguy cơ chảy máu không nguy hiểm tính mạng. Liều 60 mg × 2/ngày được dung nạp tốt hơn và được công nhận ở nhiều nước cho chỉ định này. Phân tích dưới nhóm cho thấy sự giảm tuyệt đối biến cố thiếu máu cơ tim khi điều trị với ticagrelor 60 mg × 2/ngày ở những người bệnh sau nhồi máu cơ tim nguy cơ cao có đái tháo đường, bệnh mạch máu ngoại biên hoặc bệnh mạch vành nhiều nhánh.
 
-### 2.4.2. Thuốc kháng đông ở người bệnh có nhịp xoang
+### Thuốc kháng đông ở người bệnh có nhịp xoang
 
 Thuốc kháng đông ức chế hoạt động và/hoặc sự hình thành thrombin vốn đóng vai trò then chốt trong quá trình đông máu cũng như hoạt hóa tiểu cầu. Kháng đông được chứng minh làm giảm nguy cơ của biến cố huyết khối động mạch. Hiệu quả và độ an toàn của DAPT vượt trội so với aspirin và kháng đông trong ngăn ngừa biến cố huyết khối trong stent sau PCI. Phối hợp kháng tiểu cầu và kháng đông liều chuẩn của warfarin hoặc apixaban để phòng ngừa thứ phát sau hội chứng mạch vành cấp có sự bất lợi trong việc cân bằng về hiệu quả và nguy cơ chảy máu. Tuy nhiên, các nghiên cứu báo cáo gần đây đã cho thấy sự quan tâm trở lại trong chiến lược phối hợp giữa kháng đông liều thấp và kháng tiểu cầu.
 
@@ -1220,11 +1220,11 @@ Bài 2. Tiếp cận điều trị hội chứng mạch vành mạn ♦ 47
 
 Rivaroxaban là chất ức chế yếu tố Xa, được nghiên cứu ở liều thấp 2,5 mg × 2/ngày. Trong nhiều đoàn hệ dân số người bệnh có nhịp xoang, đây là liều bằng ¼ liều chuẩn dùng trong kháng đông ở người bệnh rung nhĩ. Rivaroxaban 2,5 mg × 2/ngày, so với giả dược làm giảm nhồi máu cơ tim, đột quỵ và tử vong do nguyên nhân tim mạch ở những người bệnh ổn định sau nhồi máu cơ tim cấp điều trị với aspirin và clopidogrel, có khả năng tăng nguy cơ xuất huyết nhưng giảm tử vong do nguyên nhân tim mạch. Kết cục của thử nghiệm COMPASS (Cardiovascular Outcomes for People Using Anticoagulation Strategies), liều rivaroxaban này phối hợp với aspirin được so sánh với aspirin đơn trị cũng như rivaroxaban 5 mg × 2/ngày đơn trị ở những người bệnh có hội chứng mạch vành mạn hoặc bệnh mạch máu ngoại biên, làm giảm các biến cố thiếu máu cơ tim, có tăng nguy cơ chảy máu không nguy hiểm tính mạng. Nguy cơ tuyệt đối giảm nhiều hơn ở nhóm người bệnh nguy cơ cao như đái tháo đường, bệnh mạch máu ngoại biên hoặc bệnh thận mạn trung bình, cũng như người bệnh hút thuốc lá. Trong thử nghiệm GEMINI-ACS (A Study to Compare the Safety of Rivaroxaban Versus Acetylsalicylic Acid in Addition to Either Clopidogrel or Ticagrelor Therapy in Participants With Acute Coronary Syndrome), rivaroxaban 2,5 mg × 2/ngày được so sánh với aspirin ở những người bệnh ổn định sau PCI, đang điều trị ức chế P2Y$_{12}$. Kết quả cho thấy độ an toàn của rivaroxaban so với aspirin là tương đương nhau, nhưng những nghiên cứu lớn cần được thực hiện để củng cố kết quả này. Thêm vào đó, độ an toàn của việc thực hiện PCI không sử dụng aspirin trước đó vẫn chưa được biết.
 
-### 2.4.3. Thuốc kháng đông trong rung nhĩ
+### Thuốc kháng đông trong rung nhĩ
 
 Thuốc kháng đông được khuyến cáo sử dụng ở người bệnh rung nhĩ và hội chứng mạch vành mạn để giảm nhồi máu não và các biến cố thiếu máu cục bộ khác. Kháng đông được chứng minh có tác dụng ưu việt hơn aspirin và kháng tiểu cầu kép (aspirin + clopidogrel) trong phòng ngừa biến cố đột quỵ và vì vậy, được khuyến cáo cho chỉ định này. Khi khởi động kháng đông đường uống ở những người bệnh có thể sử dụng được kháng đông đường uống không kháng vitamin K (NOAC: apixaban, dabigatran, edoxaban hoặc rivaroxaban), thì NOAC được khuyến cáo chọn lựa hơn là kháng vitamin K (VKA).
 
-### 2.4.3.1. Phối hợp giữa kháng đông và kháng tiểu cầu sau can thiệp mạch vành qua da (PCI) ở người bệnh có rung nhĩ hoặc có chỉ định dùng kháng đông khác
+### Phối hợp giữa kháng đông và kháng tiểu cầu sau can thiệp mạch vành qua da (PCI) ở người bệnh có rung nhĩ hoặc có chỉ định dùng kháng đông khác
 
 Không có nghiên cứu nào đến thời điểm hiện tại tập trung đặc biệt vào nhóm người bệnh có hội chứng mạch vành mạn và rung nhĩ có PCI và các quyết định lâm sàng cần dựa trên các thử nghiệm lâm sàng bao gồm số lượng lớn người bệnh có hội chứng mạch vành cấp. Trong giai đoạn quanh thủ thuật, nếu được, không nên ngưng VKA, trong khi NOAC được khuyến cáo phải ngưng trước thủ thuật PCI 12 – 48 giờ, tùy thuộc vào chức năng thận và loại NOAC. Thủ thuật qua đường quay sử dụng heparin không phân đoạn 70 – 100 U/kg hoặc ở liều thấp hơn 30 – 50 U/kg ở những người bệnh đang điều trị với VKA. Điều trị trước với aspirin 75 – 100 mg mỗi ngày và clopidogrel (liều tải 300 – 600 mg nếu hiện không đang dùng liều duy trì) được khuyến cáo hơn so với dùng prasugrel hoặc ticargrelor. Người bệnh đang điều trị VKA, sau PCI điều trị với aspirin và clopidogrel nên chỉnh liều VKA để đạt mục tiêu INR 2,0 – 2,5 và thời gian trong ngưỡng điều trị cao (TTR > 70%). Thử nghiệm AUGUSTUS (An Open-label, 22 Factorial,
 
@@ -1320,11 +1320,11 @@ $^a$Biến cố thiếu máu cục bộ cao được định nghĩa là bệnh m
 $^b$Biến cố thiếu máu cục bộ trung bình được định nghĩa là ít nhất một trong những yếu tố sau bệnh nhiều nhánh mạch vành hoặc bệnh mạch vành lan tỏa, đái tháo đường đang điều trị, nhồi máu cơ tim tái phát, bệnh mạch máu ngoại biên, suy tim hoặc bệnh thận mạn với $\text{eGFR } 15 - 59\text{ mL/phút}/1,73\text{ m}^2$;
 $^c$Nguy cơ chảy máu cao được định nghĩa là có tiền căn xuất huyết nội sọ hoặc nhồi máu não, tiền căn bệnh lý nội sọ khác, xuất huyết tiêu hóa gần đây hoặc thiếu máu khả năng từ đường tiêu hóa, những bệnh lý đường tiêu hóa khác liên quan đến nguy cơ chảy máu cao, suy gan, bệnh lý huyết học liên quan đến đông cầm máu, tuổi cao hoặc suy mòn hoặc suy thận có thay thế thận hoặc với $\text{eGFR} < 15\text{ mL/phút}/1,73\text{ m}^2$.
 
-## 2.5. Statin và các thuốc giảm lipid máu khác
+## Statin và các thuốc giảm lipid máu khác
 
 Rối loạn lipid máu cần được quản lý dựa trên hướng dẫn điều trị tăng lipid máu với thuốc và các biện pháp thay đổi lối sống. Những người bệnh được chẩn đoán bệnh mạch vành được xem như là có nguy cơ tim mạch rất cao, cần xem xét điều trị với statin bất kể mức LDL-C. Mục tiêu điều trị là làm giảm LDL-C ít nhất 50% từ mức nền và tới dưới < 1,4 mmol/L (< 55 mg/dL), ở người bệnh có biến cố tim mạch lần 2 trong vòng 2 năm, không nhất thiết cùng biến cố với lần 1, cần có mục tiêu điều trị LDL-C thấp hơn, < 1,0 mmol/L (< 40 mg/dL), sử dụng liều statin tối đa có thể dung nạp được. Khi mục tiêu này không thể đạt được, phối hợp thêm ezetimibe đã được chứng minh có thể giảm cholesterol và các biến cố tim mạch ở người bệnh sau nhồi máu cơ tim cấp và ở người bệnh đái tháo đường nhưng không có hiệu quả hơn nữa lên tỉ lệ tử vong. Ngoài tập thể dục, ăn kiêng và kiểm soát cân nặng, cần khuyên người bệnh bổ sung thành phần trong chế độ ăn có phytosterol, có thể làm giảm LDL-C, tuy nhiên, không hẳn cải thiện kết cục lâm sàng. Chất này cũng được sử dụng ở người bệnh không dung nạp statin, đây cũng là nhóm người bệnh có nguy cơ biến cố tim mạch cao. Các thử nghiệm được công bố từ năm 2015 đã chứng minh ức chế proprotein convertase subtilisin-kexin type 9 (PCSK9) (evolocumab và alirocumab) giảm cholesterol toàn phần và LDL-C rất hiệu quả và ổn định, $\le 1,3\text{ mmol/L}$ (50 mg/dL), làm giảm chủ yếu các biến cố tim mạch và biến cố thiếu máu cục bộ, hầu như không có hoặc rất ít ảnh hưởng lên tỉ lệ tử vong. Nồng độ cholesterol toàn phần thấp làm giảm tỉ lệ biến cố, tuy nhiên, chi phí của thuốc ức chế PCSK9 rất cao, đối với một số hệ thống y tế khó khả thi trong việc chi trả và độ an toàn lâu dài của thuốc vẫn chưa được chứng minh, nên hiện tại, việc sử dụng nhóm thuốc ức chế PCSK9 còn hạn chế. Tách lọc LDL và các phương pháp mới như mipomersen và lomitapide cần nhiều nghiên cứu hơn nữa. Đối với những người bệnh trải qua PCI, atorvastatin liều cao được cho là có thể giảm biến cố quanh thủ thuật ở người bệnh chưa từng sử dụng statin hoặc đang sử dụng statin kéo dài.
 
-## 2.6. Ức chế hệ renin – angiotensin – adolsterone
+## Ức chế hệ renin – angiotensin – adolsterone
 
 Ức chế men chuyển/ức chế thụ thể angietesin có thể làm giảm tỉ lệ tử vong, nhồi máu cơ tim, nhồi máu não và suy tim ở những người bệnh có suy giảm chức năng thất trái, bệnh mạch máu trước đó và đái tháo đường nguy cơ cao. Ức chế men chuyển (hoặc ức chế thụ thể angiotensin nếu không dung nạp) được khuyến cáo sử dụng cho người bệnh có hội chứng mạch vành kèm tăng huyết áp, suy tim EF giảm $\le 40\%$, đái tháo đường hoặc bệnh thận mạn trừ khi có chống chỉ định (ví dụ suy giảm nặng chức năng thận, tăng kali máu,...). Tuy nhiên, không phải tất cả các thử nghiệm đều chứng minh ức chế men chuyển làm giảm nguy cơ tử vong do mọi nguyên nhân, tử vong do nguyên nhân tim mạch, nhồi máu cơ tim không tử vong, tai biến mạch máu não hoặc suy tim ở những người bệnh có bệnh lý xơ vữa không suy giảm chức năng thất trái. Một phân tích gộp bao gồm 24 thử nghiệm và 61.961 người bệnh ghi nhận ở những người bệnh có hội chứng mạch vành mạn không có suy tim, ức chế men chuyển giảm các biến cố tim mạch và tử vong khi so sánh với giả dược nhưng không giảm biến cố này khi so sánh với nhóm chứng. Vì thế, ức chế men chuyển không được khuyến cáo sử dụng trên nhóm người bệnh hội chứng mạch vành mạn không có suy tim hay nguy cơ tim mạch cao trừ khi cần sử dụng để kiểm soát huyết áp.
 
@@ -1347,11 +1347,11 @@ Spironolactone hoặc eplerenone được khuyến cáo sử dụng trên ngư�
 | Chẹn beta giao cảm được khuyến cáo sử dụng ở những người bệnh có suy giảm chức năng thất trái hoặc suy tim tâm thu | I | A |
 | Ở những người bệnh có nhồi máu cơ tim ST chênh lên trước đó, điều trị lâu dài với chẹn beta giao cảm cần được xem xét | IIa | B |
 
-## 2.7. Hormone thay thế
+## Hormone thay thế
 
 Kết quả của những nghiên cứu ngẫu nhiên số lượng lớn cho thấy thay thế nội tiết tố không mang đến lợi ích và có thể tăng nguy cơ bệnh tim mạch ở những phụ nữ trên 60 tuổi.
 
-# 3. TÁI THÔNG MẠCH VÀNH
+# TÁI THÔNG MẠCH VÀNH
 
 Ở người bệnh có hội chứng mạch vành mạn, điều trị nội khoa là chìa khóa để giảm các triệu chứng, làm chậm quá trình xơ vữa mạch máu và phòng ngừa các biến cố huyết khối xơ vữa. Tái thông mạch vành có vai trò trung tâm trong điều trị hội chứng mạch vành mạn trên nền điều trị nội khoa, nhưng luôn luôn vẫn là điều trị hỗ trợ cho điều trị nội khoa chứ không để thay thế chúng. Hai mục tiêu của tái thông mạch máu là giảm triệu chứng ở những người bệnh đau thắt ngực và hoặc cải thiện tiên lượng.
 
@@ -1516,7 +1516,7 @@ Bảng 3.1. Các thông số thang điểm GRACE để phân tầng nguy cơ h�
 
 Trong thực hành, để tính điểm theo thang điểm này một cách nhanh nhất có thể tham khảo công cụ trên website: www.outcomes.org/grace.
 
-### 1.1.3. Phân tầng nguy cơ
+### Phân tầng nguy cơ
 
 *1.1.3.1. Nhóm nguy cơ rất cao (tỉ lệ tử vong và các biến cố tim mạch rất cao nếu không được xử trí kịp thời). Nhóm này có chỉ định về chiến lược can thiệp cấp cứu trong vòng 2 giờ từ khi xác định chẩn đoán.*
 
@@ -1785,16 +1785,16 @@ Những người bệnh đáp ứng với nitrate ngậm dưới lưỡi nên đ
 
 Hiện nay không khuyến cáo sử dụng các nhóm thuốc chẹn kênh calci, các thuốc tác động trên chuyển hóa nội bào như trimetazidine để kiểm soát đau ngực trong nhồi máu cơ tim cấp có ST chênh lên.
 
-## 2.1.4. Kháng đông
+## Kháng đông
 
-### 2.1.4.1. Khuyến cáo về sử dụng thuốc kháng đông cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
+### Khuyến cáo về sử dụng thuốc kháng đông cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
 
 - Nên sử dụng thuốc kháng đông cho tất cả các người bệnh chuẩn bị được can thiệp mạch vành thì đầu bên cạnh thuốc kháng tiểu cầu
 - Khuyến cáo sử dụng heparin không phân đoạn (heparin) một cách thường quy
 - Cân nhắc sử dụng enoxaparin (tiêm tĩnh mạch) một cách thường quy
 - Không sử dụng fondaparinux trong can thiệp mạch vành thì đầu.
 
-### 2.1.4.2. Khuyến cáo về liều lượng của các thuốc kháng đông cho người bệnh sẽ được can thiệp mạch vành thì đầu
+### Khuyến cáo về liều lượng của các thuốc kháng đông cho người bệnh sẽ được can thiệp mạch vành thì đầu
 
 - **Heparin không phân đoạn:**
   - $70 - 100$ đơn vị/kg (tiêm tĩnh mạch) khi không sử dụng nhóm ức chế Gp IIb/IIIa
@@ -1803,7 +1803,7 @@ Hiện nay không khuyến cáo sử dụng các nhóm thuốc chẹn kênh calc
 - **Enoxaparin:** $0,5\text{ mg/kg}$ (tiêm tĩnh mạch). Sau đó 15 phút, duy trì $1\text{ mg/kg}/12\text{ giờ}$ (tiêm dưới da).
 - **Fondaparinux:** không được khuyến cáo như là kháng đông đơn thuần trong can thiệp mạch vành thì đầu vì gia tăng nguy cơ tạo huyết khối tại đầu catheter. Người bệnh đã được sử dụng fondaparinux thì cần phải tiêm tĩnh mạch heparin không phân đoạn ($85\text{ đơn vị/kg}$) trước khi can thiệp mạch vành.
 
-### 2.1.4.3. Khuyến cáo về sử dụng thuốc kháng đông cho người bệnh được điều trị với tiêu sợi huyết
+### Khuyến cáo về sử dụng thuốc kháng đông cho người bệnh được điều trị với tiêu sợi huyết
 
 Kháng đông được khuyến cáo cho người bệnh được điều trị với tiêu sợi huyết cho đến khi can thiệp mạch vành (nếu có) hoặc trong suốt thời gian nằm viện đến 8 ngày. Có thể sử dụng một trong các thuốc kháng đông sau:
 
@@ -1811,7 +1811,7 @@ Kháng đông được khuyến cáo cho người bệnh được điều trị 
 - **Heparin không phân đoạn** điều chỉnh theo cân nặng: tiêm tĩnh mạch, sau đó truyền tĩnh mạch liên tục
 - Người bệnh được điều trị với **streptokinase:** fondaparinux tiêm tĩnh mạch, sau 24 giờ dùng liều tiêm dưới da.
 
-### 2.1.4.4. Khuyến cáo về liều lượng của các thuốc kháng đông cho người bệnh điều trị với tiêu sợi huyết
+### Khuyến cáo về liều lượng của các thuốc kháng đông cho người bệnh điều trị với tiêu sợi huyết
 
 - **Heparin không phân đoạn:**
   - Tiêm tĩnh mạch liều dựa trên cân nặng và truyền tĩnh mạch liên tục (duy trì $\text{aPTT} = 1,5$ đến $2,0$ lần chứng, tương ứng khoảng $50 - 70$ giây) trong vòng 48 giờ sau dùng tiêu sợi huyết hoặc cho đến khi người bệnh được can thiệp mạch vành
@@ -1824,16 +1824,16 @@ Kháng đông được khuyến cáo cho người bệnh được điều trị 
 + Thời gian sử dụng: trong suốt thời gian nằm viện, kéo dài 8 ngày hoặc cho đến khi người bệnh được can thiệp mạch vành.
 - Fondaparinux: khởi đầu 2,5 mg (bolus tĩnh mạch), sau đó tiêm dưới da 2,5 mg mỗi ngày trong những ngày sau; sử dụng trong 8 ngày hoặc cho đến khi người bệnh được can thiệp mạch vành. Chống chỉ định khi $eGFR < 30\text{ mL/phút/1,73 m}^2$.
 
-### 2.1.5. Kháng kết tập tiểu cầu
+### Kháng kết tập tiểu cầu
 
 Nên được sử dụng càng sớm càng tốt ngay khi có chẩn đoán nhồi máu cơ tim cấp ST chênh lên để giảm nguy cơ tiến triển hoặc tái phát những biến cố thiếu máu cục bộ. Khuyến cáo nên cho kháng kết tập tiểu cầu kép: aspirin kết hợp với một thuốc ức chế thụ thể P2Y12.
 
-#### 2.1.5.1. Khuyến cáo về sử dụng thuốc kháng kết tập tiểu cầu cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
+#### Khuyến cáo về sử dụng thuốc kháng kết tập tiểu cầu cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
 
 - Một thuốc ức chế P2Y12 mạnh (như prasugrel hoặc ticagrelor) hoặc clopidogrel nếu không có hai loại thuốc này hay có chống chỉ định với hai loại thuốc này, được khuyến cáo cho trước khi (hoặc ít nhất là ngay trước thời điểm) can thiệp mạch vành và duy trì tới 12 tháng trừ khi có chống chỉ định như tăng nguy cơ xuất huyết.
 - Aspirin (nhai nuốt hoặc tiêm tĩnh mạch nếu không uống được) được khuyến cáo dùng càng sớm càng tốt cho tất cả người bệnh không có chống chỉ định.
 
-#### 2.1.5.2. Khuyến cáo về liều của các thuốc kháng kết tập tiểu cầu cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
+#### Khuyến cáo về liều của các thuốc kháng kết tập tiểu cầu cho người bệnh có kế hoạch can thiệp mạch vành thì đầu
 
 - Aspirin
   + Liều nạp $150-300\text{ mg}$ (nhai uống) hoặc $75-250\text{ mg}$ (tiêm tĩnh mạch) nếu không uống được
@@ -1914,11 +1914,11 @@ Không nên kiểm soát đường huyết quá nghiêm ngặt trong giai đoạ
 
 Những người bệnh đã được điều trị với metformin và/hoặc ức chế SGLT2, nên kiểm tra chức năng thận ít nhất sau 3 ngày chụp mạch vành.
 
-## 2.2. Điều trị tái tưới máu
+## Điều trị tái tưới máu
 
 Can thiệp mạch vành thì đầu là chiến lược điều trị tái tưới máu được ưu tiên hàng đầu cho những người bệnh nhồi máu cơ tim cấp có ST chênh lên trong vòng 12 giờ đầu từ khi khởi phát triệu chứng. Nếu quyết định điều trị bằng thuốc tiêu sợi huyết thì nên bắt đầu sử dụng tiêu sợi huyết trong vòng 10 phút từ khi có chẩn đoán.
 
-### 2.2.1. Khuyến cáo về điều trị tái tưới máu
+### Khuyến cáo về điều trị tái tưới máu
 
 - Điều trị tái tưới máu được chỉ định cho tất cả người bệnh có triệu chứng của thiếu máu cục bộ ≤ 12 giờ và có ST chênh lên
 
@@ -1940,9 +1940,9 @@ Can thiệp mạch vành thì đầu là chiến lược điều trị tái tư�
 - Có thể can thiệp mạch vành thì đầu một cách thường quy cho người bệnh nhập viện muộn (12 – 48 giờ) sau khởi phát triệu chứng.
 - Với những người bệnh không còn triệu chứng, can thiệp mạch vành thường quy cho động mạch vành thủ phạm sau 48 giờ kể từ khi khởi phát nhồi máu cơ tim không được khuyến cáo.
 
-### 2.2.2. Các chống chỉ định của thuốc tiêu sợi huyết
+### Các chống chỉ định của thuốc tiêu sợi huyết
 
-#### 2.2.2.1. Chống chỉ định tuyệt đối
+#### Chống chỉ định tuyệt đối
 - Bất kỳ xuất huyết nội sọ nào trước đây.
 - Có các bất thường mạch máu não đã biết (như dị dạng động tĩnh mạch).
 - Đã biết có khối tân sinh ác tính nội sọ (nguyên phát hoặc di căn).
@@ -1954,7 +1954,7 @@ Can thiệp mạch vành thì đầu là chiến lược điều trị tái tư�
 - Tăng huyết áp nặng không kiểm soát (không đáp ứng với điều trị cấp cứu).
 - Với streptokinase: đã có điều trị streptokinase trong 6 tháng qua.
 
-#### 2.2.2.2. Chống chỉ định tương đối
+#### Chống chỉ định tương đối
 - Tiền sử có tăng huyết áp mạn tính nặng khó kiểm soát.
 - Tăng huyết áp nặng tại thời điểm nhập viện (huyết áp tâm thu > 180 mmHg, huyết áp tâm trương > 110 mmHg).
 - Tiền sử đột quỵ thiếu máu não trong vòng 3 tháng qua.
@@ -2255,11 +2255,11 @@ Phẫu thuật Maze điều trị rung nhĩ mạn tính có thể kết hợp ng
       - Có --> NVHLBB (IIb)
       - Không --> Theo dõi định kỳ
 
-## 2. HỞ VAN HAI LÁ
+## HỞ VAN HAI LÁ
 
-### 2.1. Hở van hai lá mạn tính nguyên phát
+### Hở van hai lá mạn tính nguyên phát
 
-#### 2.1.1. Theo dõi định kỳ
+#### Theo dõi định kỳ
 
 Hở van hai lá nhẹ không có triệu chứng, không có bằng chứng giãn thất trái, rối loạn chức năng thất trái hoặc tăng áp động mạch phổi: theo dõi đều hàng năm, giáo dục người bệnh đến khám ngay bác sĩ nếu xuất hiện các triệu chứng. Siêu âm tim hàng năm cũng không cần thiết trừ khi có bằng chứng trên lâm sàng cho thấy mức độ hở đang nặng lên.
 
@@ -2267,7 +2267,7 @@ Hở van hai lá cần được theo dõi bằng khám lâm sàng và làm siêu
 
 Hở van hai lá nặng không có triệu chứng cơ năng cần khám lâm sàng và siêu âm tim 6 – 12 tháng/lần để đánh giá tiến triển của các triệu chứng lâm sàng và sự thay đổi chức năng thất trái. Nghiệm pháp gắng sức có thể được tiến hành để đánh giá khả năng dung nạp gắng sức của người bệnh, đánh giá mức độ hở van hai lá và áp lực động mạch phổi khi gắng sức. Các thông số như phân suất tống máu thất trái (ngưỡng là 60%) và đường kính cuối tâm thu thất trái – ít phụ thuộc vào tiền tải như phân suất tống máu (ngưỡng là 40 mm) được dùng để xác định thời điểm mổ nhằm đảm bảo sự hồi phục chức năng thất trái và tiên lượng sống sau mổ. Nếu người bệnh xuất hiện triệu chứng, cần đi mổ ngay cho dù các thông số chức năng thất trái dường như bình thường.
 
-#### 2.1.2. Điều trị nội khoa
+#### Điều trị nội khoa
 
 Hở van hai lá mạn tính chưa có triệu chứng không có phác đồ điều trị nội khoa cụ thể, cũng không có thử nghiệm lâm sàng nào để đánh giá về hiệu quả của điều trị nội khoa bằng các thuốc giãn mạch. Nếu không có tăng huyết áp thì chưa có chỉ định để dùng thuốc giãn mạch hay ức chế men chuyển ở những người bệnh hở van hai lá chưa có triệu chứng, chức năng thất trái còn bù.
 
@@ -2282,9 +2282,9 @@ Dự phòng viêm nội tâm mạc nhiễm khuẩn cho tất cả trường hợ
 
 Cần chú ý phòng thấp thứ phát cho những người bệnh hở van hai lá do thấp.
 
-### 2.1.3. Điều trị can thiệp
+### Điều trị can thiệp
 
-#### 2.1.3.1. Phẫu thuật thay van tim
+#### Phẫu thuật thay van tim
 
 *Chỉ định*
 
@@ -2331,24 +2331,24 @@ Người bệnh không thể phẫu thuật, phẫu thuật nguy cơ cao hoặc 
 - Hình thái van hai lá không phù hợp kĩ thuật kẹp van hai lá
 - Huyết khối tĩnh mạch đùi, huyết khối tĩnh mạch chủ dưới hoặc huyết khối trong buồng tim.
 
-## 2.2. Hở van hai lá thứ phát
+## Hở van hai lá thứ phát
 
-### 2.2.1. Điều trị nội khoa
+### Điều trị nội khoa
 
 Hở van hai lá mạn tính thứ phát thường do nguyên nhân rối loạn chức năng thất trái nặng. Do đó điều trị suy tim là chính yếu. Điều trị tái đồng bộ cơ tim bằng máy tạo nhịp ba buồng trên người bệnh suy tim nặng có triệu chứng (nếu có chỉ định) giúp giảm rối loạn vận động vùng, cải thiện chức năng thất trái và làm giảm mức độ hở van lá.
 
 Tiên lượng chung của những người bệnh hở van lá do bệnh tim thiếu máu cục bộ xấu hơn đáng kể so với các người bệnh hở van hai lá do nguyên nhân khác.
 
-### 2.2.2. Điều trị ngoại khoa
+### Điều trị ngoại khoa
 
 **Chỉ định phẫu thuật sửa/thay van hai lá:**
 
 - Hở van hai lá nặng cần phẫu thuật bắc cầu nối chủ vành hoặc thay van động mạch chủ
 - Hở van hai lá nặng có triệu chứng nặng (NYHA III – IV) dù đã điều trị nội khoa tối ưu.
 
-## 2.3. Hở van hai lá cấp tính
+## Hở van hai lá cấp tính
 
-### 2.3.1. Điều trị nội khoa
+### Điều trị nội khoa
 
 Chỉ có vai trò hạn chế và mục đích chủ yếu chỉ nhằm vào việc ổn định huyết động trong khi chờ mổ.
 
@@ -2358,17 +2358,17 @@ Thuốc vận mạch nếu huyết áp tụt hoặc choáng tim.
 
 Bóng nội động mạch chủ (IABP) tác dụng tăng thể tích tống máu, tăng huyết áp trung bình động mạch, giảm thể tích dòng hở, giảm áp lực đổ đầy thất trái để ổn định tình trạng huyết động trong khi chờ mổ.
 
-### 2.3.2. Phẫu thuật
+### Phẫu thuật
 
 Đa số người bệnh hở van hai lá nặng, cấp tính đều phải mổ cấp cứu. Tùy theo nguyên nhân và hình thái tổ chức bộ máy van hai lá mà phẫu thuật mổ sửa van hay thay van hai lá.
 
 Đối với các trường hợp tổn thương cơ nhú dây chằng có thể cân nhắc sửa chữa van tim ưu tiên hơn so với thay van tim. Những tổn thương nhiễm khuẩn van và dưới van cần cân nhắc thay van tim nhân tạo.
 
-# 3. HẸP VAN ĐỘNG MẠCH CHỦ
+# HẸP VAN ĐỘNG MẠCH CHỦ
 
 Lựa chọn biện pháp điều trị: cốt lõi của điều trị hẹp van động mạch chủ nặng là phẫu thuật thay van động mạch chủ. Phẫu thuật nên dành cho đối tượng chính là những người bệnh đã có triệu chứng cơ năng, do thay van động mạch chủ có nguy cơ biến chứng khá cao và tỉ lệ sống còn chỉ thực sự cải thiện rõ rệt khi người bệnh đã bộc lộ triệu chứng cơ năng. Ngày càng có nhiều bằng chứng cho thấy khi hẹp van động mạch chủ tới mức độ nặng, thì xu hướng sẽ xuất hiện triệu chứng và phải mổ thay van trong vòng 3 năm. Đối với người bệnh lớn tuổi đã hẹp khít van động mạch chủ, việc mổ khi chưa có triệu chứng xem ra có lợi hơn so với việc đợi đến khi xuất hiện triệu chứng cơ năng. Mổ sớm cũng có lợi đối với những người bệnh trẻ mà chênh áp qua van động mạch chủ rất cao vì hạn chế được nguy cơ cao xuất hiện đột tử. Tương tự, người bệnh có diện tích lỗ van động mạch chủ < 1,0 $cm^2$ kèm theo hẹp đáng kể động mạch vành và cần làm cầu nối chủ - vành thì nên tính cả đến việc mổ thay van động mạch chủ phối hợp với mổ bắc cầu nối chủ vành.
 
-## 3.1. Điều trị nội khoa
+## Điều trị nội khoa
 
 Kháng sinh dự phòng viêm nội tâm mạc nhiễm khuẩn cho mọi người bệnh hẹp van động mạch chủ khi làm các thủ thuật có nguy cơ.
 
@@ -2402,7 +2402,7 @@ Chỉ định
 
 Hở van động mạch chủ nặng không triệu chứng với thất trái bình thường: theo dõi định kì bằng siêu âm tim mỗi 6 tháng hoặc sớm hơn nếu xuất hiện triệu chứng.
 
-### 4.1.2. Điều trị nội khoa
+### Điều trị nội khoa
 
 Không có phác đồ điều trị thuốc nào dành riêng cho những người bệnh chưa xuất hiện triệu chứng cơ năng ngoại trừ các chỉ định: (1) điều trị kháng sinh dự phòng viêm nội tâm mạc nhiễm khuẩn trước khi tiến hành các thủ thuật có nguy cơ nhất là đối với hở van động mạch chủ nặng hoặc (2) điều trị phòng thấp thứ phát đối với những người bệnh hẹp van động mạch chủ do thấp tim. Trường hợp người bệnh hẹp van động mạch chủ có tăng huyết áp phải hết sức thận trọng với các thuốc hạ áp. Khi người bệnh đã xuất hiện triệu chứng cơ năng thì phải phẫu thuật chứ không chỉ điều trị nội khoa.
 
@@ -2418,7 +2418,7 @@ Thuốc giãn mạch được chỉ định ở người bệnh hở van động
 - Hở van động mạch chủ nặng, chưa có triệu chứng, thất trái giãn (đường kính cuối tâm trương > 60 – 65 mm) với mục đích cải thiện tiên lượng và trì hoãn thời điểm phải mổ.
 - Ở người bệnh Marfan, chẹn beta và/hoặc losartan có thể làm chậm sự giãn gốc động mạch và giảm biến chứng, nên được xem xét điều trị trước và sau phẫu thuật. Chẹn beta và/hoặc losartan cũng được khuyên sử dụng ở những người bệnh van động mạch chủ hai mảnh.
 
-### 4.1.3. Điều trị can thiệp
+### Điều trị can thiệp
 
 Chống chỉ định đặt bóng trong động mạch chủ (IABP) khi hở van động mạch chủ từ vừa – nhiều.
 
@@ -2450,7 +2450,7 @@ Chỉ định mổ gồm:
   + $\geq 50\text{ mm}$ trong van động mạch chủ hai mảnh
   + $\geq 55\text{ mm}$ ở những bệnh khác.
 
-## 4.2. Hở van động mạch chủ cấp tính
+## Hở van động mạch chủ cấp tính
 
 Tử vong do phù phổi cấp, rối loạn nhịp thất, phân ly điện cơ hoặc sốc tim vẫn thường xảy ra khi hở van động mạch chủ cấp cho dù đã điều trị nội khoa tích cực. Do đó cần chỉ định phẫu thuật cấp cứu nhất là khi chẩn đoán hở van động mạch chủ cấp do phình tách động mạch chủ hoặc do chấn thương.
 
@@ -2496,9 +2496,9 @@ Trường hợp hở van động mạch chủ cấp do viêm nội tâm mạc nh
 - C. Người bệnh kèm phẫu thuật lồng ngực khác
 - D. Đường kính thất trái cuối tâm trương $> 65\text{ mm}$
 
-## 4.1. Những nhóm thuốc được khuyến cáo ở tất cả người bệnh suy tim phân suất tống máu giảm có triệu chứng
+## Những nhóm thuốc được khuyến cáo ở tất cả người bệnh suy tim phân suất tống máu giảm có triệu chứng
 
-### 4.1.1. Thuốc ức chế men chuyển angiotensin
+### Thuốc ức chế men chuyển angiotensin
 
 Sự hiểu biết về hệ RAA cũng như sinh lý bệnh của suy tim, đã thúc đẩy mạnh mẽ sự sử dụng thuốc ức chế men chuyển (ƯCMC) trong điều trị suy tim. Vào hai thập niên cuối thế kỷ XX, các nghiên cứu lớn trên thế giới như CONSENSUS (1987), VHeFTII (1991), SOLVD (1991), SAVE (1992) đều khẳng định lợi ích của thuốc ức chế men chuyển trong việc ngăn ngừa sự tiến triển suy tim, cải thiện tiên lượng suy tim và các triệu chứng lâm sàng (Bảng 5.1).
 
@@ -2510,11 +2510,11 @@ Ngày nay, thuốc ức chế men chuyển được xem là tiêu chuẩn vàng 
 - Hẹp động mạch thận hai bên
 - Tiền căn phù mạch do ức chế men chuyển
 
-### 4.1.2. Thuốc ức chế thụ thể angiotensin II
+### Thuốc ức chế thụ thể angiotensin II
 
 Ức chế tác động của angiotensin II lên thụ thể AT1. Thuốc ức chế thụ thể II (UCTT) được khuyến cáo dùng ở tất cả giai đoạn của suy tim và là thuốc thay thế khi người bệnh không dung nạp với ức chế men chuyển (như ho khan). Các nghiên cứu RESOLD, ELITE II, ValHeFT cho thấy thuốc có hiệu quả tương tự ức chế men chuyển trong việc làm giảm tỉ lệ tử vong hay tỉ lệ bệnh tật nhưng ít tác dụng ho khan.
 
-### 4.1.3. Thuốc chẹn beta
+### Thuốc chẹn beta
 
 Sự hoạt hóa hệ thần kinh giao cảm có vai trò quan trọng trong sinh lý bệnh suy tim, hoạt hóa kéo dài làm diễn tiến suy tim nặng hơn. Các thuốc chẹn beta ức chế sự hoạt hóa giao cảm và với đặc tính chống loạn nhịp, chống thiếu máu cục bộ cơ tim, đã chứng minh được sự lợi ích của thuốc trong điều trị suy tim.
 
@@ -2532,7 +2532,7 @@ Thuốc chẹn beta làm giảm bệnh tật và tử vong ở người bệnh s
 
 Đối với những người bệnh nhập viện vì suy tim cấp, thuốc chẹn beta chỉ nên bắt đầu dùng khi người bệnh đã ổn định về huyết động.
 
-### 4.1.4. Thuốc kháng thụ thể mineralocorticoid/aldosterone (MRA)
+### Thuốc kháng thụ thể mineralocorticoid/aldosterone (MRA)
 
 MRA (spironolactone và eplerenone) ức chế thụ thể kết hợp aldosterone và thụ thể hormone steroid khác (corticosteroid, androgen). Lợi tiểu kháng aldosterone được chứng minh làm giảm tỉ lệ tử vong cho người bệnh suy tim độ III-IV khi phối hợp với các thuốc điều trị suy tim cơ bản, liều từ $25 - 50\text{ mg/ngày}$.
 
@@ -2544,7 +2544,7 @@ Spironolactone và eplerenone được khuyến cáo cho tất cả người b�
 
 > Lưu ý khi dùng MRA ở những người bệnh có giảm chức năng thận và có nồng độ kali huyết thanh $> 5,0\text{ mmol/L}$. Kiểm tra kali huyết thanh và xét nghiệm chức năng thận thường xuyên theo tình trạng lâm sàng của người bệnh.
 
-### 4.1.5. Thuốc ức chế neprilysin và thụ thể angiotensin (ARNI)
+### Thuốc ức chế neprilysin và thụ thể angiotensin (ARNI)
 
 Một nhóm thuốc mới tác động trên hệ RAA và hệ endopeptidase trung tính đã được tìm ra là thuốc ức chế neprilysin và thụ thể angiotensin (ARNI). Thuốc đầu tiên trong nhóm này là LCZ696, là sự kết hợp của valsartan và sacubitril (thuốc ức chế neprilysin) trên cùng một viên thuốc. Bằng cách ức chế neprilysin, sự thoái giáng của các peptide lợi niệu (ANP, BNP), bradykinin và các peptide khác sẽ bị làm chậm lại. Các peptide lợi niệu ANP và BNP lưu hành trong máu sẽ có các tác dụng sinh lý thông qua sự kết hợp với các thụ thể NP và làm tăng nồng độ cGMP, do đó gây tăng lợi tiểu, tăng thải natri qua nước tiểu, gây giãn và chống tái cấu trúc tế bào cơ tim. ANP và BNP cũng ức chế sự bài tiết renin và aldosterone. Ức chế chọn lọc thụ thể AT1 làm giảm co mạch, giảm ứ muối nước và giảm phì đại cơ tim.
 
@@ -2603,7 +2603,7 @@ Khi sử dụng lợi tiểu tiết kiệm kali với ức chế men chuyển, n
 
 Ivabradine làm chậm nhịp tim thông qua ức chế kênh If ở nút xoang và do đó chỉ sử dụng cho người bệnh có nhịp xoang. Nghiên cứu SHIFT đã cho thấy ivabradine làm giảm
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Chiến lược điều trị suy tim đã có những bước đột phá trong hai thập niên qua dựa vào các nghiên cứu lâm sàng, các tiến bộ của can thiệp hỗ trợ cũng như điều trị ngoại khoa. Các lợi ích xuất phát từ cải thiện chức năng thất, điều trị hiệu quả bệnh nền cũng như ngăn ngừa các rối loạn nhịp thất nặng. Trên thực tế, các phương pháp điều trị suy tim có khác nhau giữa các quốc gia tùy theo nguyên nhân suy tim, ngân sách y tế cũng như quan điểm dùng thuốc trong điều trị. Nhưng sự hiểu biết về tiếp cận các vấn đề cơ bản trong điều trị suy tim dựa trên y học chứng cứ giúp thầy thuốc có kiến thức và có những chọn lựa thích hợp có lợi cho người bệnh một cách thích hợp.
 
@@ -2684,21 +2684,21 @@ Nguyễn Văn Sĩ, Trần Kim Trang
 
 Phù phổi cấp là một tình trạng cấp cứu nội khoa cần được chẩn đoán và xử trí kịp thời để giảm thiểu nguy cơ biến chứng và tử vong cho người bệnh. Xét theo cơ chế sinh lý bệnh, phù phổi cấp có thể được phân chia thành hai thể chính: do tim (còn gọi là phù phổi cấp huyết động) và không do tim (phù phổi cấp do tăng tính thấm thành mạch, hội chứng ngập hô hấp cấp – Acute respiratory distress syndrome – ARDS). Việc phân biệt hai thể phù phổi cấp có vai trò rất quan trọng trong quyết định điều trị.
 
-## 1. DỊCH TỄ HỌC
+## DỊCH TỄ HỌC
 
-### 1.1. Phù phổi cấp do tim
+### Phù phổi cấp do tim
 
 Phù phổi cấp do tim là một thể nặng trên lâm sàng của suy tim cấp bên cạnh choáng tim và đợt mất bù cấp của suy tim mạn. Theo nghiên cứu Euro Heart Failure Survey II trên đối tượng người bệnh nhập viện vì suy tim cấp, có 16% được chẩn đoán là phù phổi cấp do tim. Người ta ước tính mỗi người bệnh suy tim mạn sẽ có ít nhất một lần bị phù phổi cấp hoặc suy tim mất bù cấp. Tiên lượng của phù phổi cấp do tim rất xấu, với 50% tử vong trong năm đầu tiên sau chẩn đoán nếu không được điều trị thỏa đáng.
 
-### 1.2. Phù phổi cấp không do tim
+### Phù phổi cấp không do tim
 
 Các khảo sát dân số về phù phổi cấp không do tim cho thấy tần suất lưu hành là $10-86$ trường hợp trên mỗi $100.000$ dân với tỉ lệ cao nhất là ở Úc và Hoa Kỳ. Phù phổi cấp không do tim có thể bị ước tính thấp hơn so với thực tế ở các nước đang phát triển với tỉ lệ là 4/1.000 ở các trường hợp nhập viện.
 
 Một khảo sát cho thấy trong số 29.144 người bệnh nhập viện, 10% cần nhập đơn vị chăm sóc tích cực và 23% số người bệnh thở máy có phù phổi cấp không do tim. Tử vong ở những người bệnh nặng là 46%. Những người bệnh sống sót đều có nguy cơ cao giảm nhận thức, trầm cảm, stress sau sang chấn và yếu xương – cơ kéo dài.
 
-## 2. CƠ CHẾ SINH LÝ BỆNH
+## CƠ CHẾ SINH LÝ BỆNH
 
-### 2.1. Phù phổi cấp do tim
+### Phù phổi cấp do tim
 
 Ở phổi bình thường, việc thoát dịch và protein xảy ra chủ yếu ở các khoảng chặt giữa các tế bào nội mô. Dịch lọc và chất hòa tan từ tuần hoàn chỉ đến vùng khoảng kẽ mà không đi vào phế nang do biểu mô nơi đây có liên kết rất chặt. Thay vào đó, dịch lọc từ khoảng kẽ sẽ đi vào vùng quanh phế quản – mạch máu. Ở điều kiện bình thường, các mạch bạch huyết sẽ dẫn lưu dịch này từ mô kẽ về tuần hoàn hệ thống. Áp lực thủy tĩnh của dịch lọc trong khoảng kẽ tương đương với áp lực thủy tĩnh trong mao mạch phổi. Sự cân bằng này chịu ảnh hưởng một phần bởi chênh lệch áp lực thẩm thấu phụ thuộc vào nồng độ protein giữa hai khoang.
 
@@ -2707,7 +2707,7 @@ Một khảo sát cho thấy trong số 29.144 người bệnh nhập viện, 10
 - Tăng nhẹ (áp lực nhĩ trái từ 18 đến 25 mmHg): phù khoảng kẽ quanh mao mạch và quanh phế quản – mạch máu.
 - Tăng nặng (áp lực nhĩ trái > 25 mmHg): dịch phù vượt qua lớp nội mô và tràn ngập trong phế nang (dịch ít protein).
 
-### 2.2. Phù phổi cấp không do tim
+### Phù phổi cấp không do tim
 
 Đối với phù phổi cấp không do tim, tình trạng tăng tính thấm thành mạch gia tăng, dẫn đến tăng lượng dịch và protein đi vào mô kẽ phổi và phế nang (Hình 6.1). Phù phổi cấp không do tim có dịch phù chứa nhiều protein do màng mạch máu dễ thấm protein.
 
@@ -2765,11 +2765,11 @@ Về mặt tế bào và phân tử, có thể chia diễn tiến của phù ph�
 - Dịch phù giàu Protein
 ]
 
-Hình 6.1. Cơ chế bệnh sinh của phù phổi cấp [4]
+Hình 6.1. Cơ chế bệnh sinh của phù phổi cấp
 
-## 3. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
-### 3.1. Phù phổi cấp do tim
+### Phù phổi cấp do tim
 
 Phù phổi cấp do tim có thể xảy ra do các tình huống sau:
 
@@ -2789,7 +2789,7 @@ Bảng 6.1. Các yếu tố thúc đẩy dẫn đến phù phổi cấp do tim
 - Dùng các thuốc ảnh hưởng đến co bóp thất trái
 - Không tuân thủ điều trị
 
-### 3.2. Phù phổi cấp không do tim
+### Phù phổi cấp không do tim
 
 Một số yếu tố nguy cơ của phù phổi cấp không do tim được liệt kê trong Bảng 6.2. Không phải tất cả những người bệnh nào cũng tiến triển thành phù phổi cấp không do tim khi có các yếu tố nguy cơ này.
 
@@ -2814,15 +2814,15 @@ Bảng 6.2. Các yếu tố nguy cơ của phù phổi cấp không do tim
 
 *: Viêm phổi, hít dịch dạ dày và nhiễm trùng nặng gây ra 85% các trường hợp phù phổi cấp không do tim.
 
-## 4. CHẨN ĐOÁN
-### 4.1. Phù phổi cấp do tim
-#### 4.1.1. Biểu hiện lâm sàng
-##### 4.1.1.1. Bệnh sử và tiền sử
+## CHẨN ĐOÁN
+### Phù phổi cấp do tim
+#### Biểu hiện lâm sàng
+##### Bệnh sử và tiền sử
 Chẩn đoán phù phổi cấp do tim là chẩn đoán lâm sàng do tính chất khẩn cấp đòi hỏi xử trí kịp thời. Điển hình, người bệnh thường khai khó thở dữ dội, cảm giác “chết đuối trên cạn”, không thể nằm được và phải ngồi thở, có thể ho khan hoặc ho khạc ra đàm bọt hồng, tăng lên khi nằm.
 
 Tiền căn cần khai thác các tình trạng lâm sàng dẫn đến phù phổi cấp do tim. Các triệu chứng liên quan bệnh lý cần chú ý bao gồm bệnh tim thiếu máu cục bộ, kể cả nhồi máu cơ tim cấp, đợt mất bù cấp của tình trạng suy tim mạn trước đó. Tình trạng quá tải thể tích cũng nên được xem xét. Tiền sử khó thở kịch phát về đêm và khó thở tư thế rất gợi ý phù phổi cấp do tim.
 
-##### 4.1.1.2. Khám thực thể
+##### Khám thực thể
 Bệnh cảnh điển hình rất rầm rộ với thở nhanh, co kéo cơ hô hấp phụ, tím đầu chi, vã mồ hôi. Vật vã, kích thích và có thể lơ mơ, hôn mê khi suy hô hấp kéo dài. Ho đàm bọt hồng trong những trường hợp nặng.
 
 Khám phổi trong trường hợp điển hình sẽ ghi nhận ran ẩm lan tỏa hai phổi và lan lên dần từ hai đáy. Tuy nhiên, ran rít, ran ngáy vẫn có thể xảy ra trong giai đoạn phù nề khoảng kẽ gây chèn ép tiểu phế quản. Khi đó, trên lâm sàng còn sử dụng một thuật ngữ là “cơn hen tim”.
@@ -2837,9 +2837,9 @@ Các dấu hiệu thực thể khác mặc dù chưa có số liệu về giá t
 
 Huyết áp thường tăng do tình trạng khó thở. Tuy nhiên, cũng cần lưu ý nhận diện trường hợp phù phổi cấp do cơn tăng huyết áp nặng. Huyết áp thấp trên người bệnh phù phổi cấp do tim là một yếu tố dự hậu xấu.
 
-## 4.1.2. Cận lâm sàng
+## Cận lâm sàng
 
-### 4.1.2.1. Xét nghiệm
+### Xét nghiệm
 
 Peptide lợi niệu natri nhóm B (BNP) thường được sử dụng trong đánh giá phù phổi cấp. BNP được tiết ra từ tâm thất khi có sự tăng áp lực trong buồng thất. Ở người bệnh suy tim sung huyết, BNP có tương quan thuận với áp lực cuối tâm trương thất trái và áp lực động mạch phổi bít. $\text{BNP} < 100\text{ pg/mL}$ khiến ít nghĩ đến suy tim sung huyết (giá trị tiên đoán âm > 90%) trong khi $\text{BNP} > 500\text{ pg/mL}$ rất gợi ý phù phổi cấp do tim. Đối với BNP từ 100 đến $500\text{ pg/mL}$, khoảng giá trị này không giúp chẩn đoán phân biệt. Tuy nhiên, đối với trường hợp phù phổi thoáng qua (flash pulmonary edema) liên quan đến cơn tăng huyết áp, BNP có thể không tăng.
 
@@ -2847,11 +2847,11 @@ Troponin tim tăng trong nhồi máu cơ tim cấp, là một nguyên nhân quan
 
 Khảo sát khí máu động mạch rất cần thiết để đánh giá tình trạng suy hô hấp và tình trạng toan kiềm của người bệnh.
 
-### 4.1.2.2. Điện tâm đồ
+### Điện tâm đồ
 
 Điện tâm đồ có thể có các biểu hiện của thiếu máu cơ tim hoặc nhồi máu cơ tim. Các biểu hiện của phì đại buồng tim giúp hỗ trợ chẩn đoán suy tim. Rối loạn nhịp cũng cần phải lưu ý bởi đây là yếu tố thúc đẩy của suy tim vào phù phổi cấp.
 
-### 4.1.2.3. X-quang ngực
+### X-quang ngực
 
 Hình ảnh sớm của tình trạng sung huyết phổi là phù mô kẽ quanh mạch máu với xóa nhòa bờ mạch máu ở phổi, chủ yếu ở rốn phổi và hình ảnh tái phân bố tuần hoàn phổi và giãn gốc động mạch phổi.
 
@@ -2863,9 +2863,9 @@ Bóng tim điển hình thường to với chỉ số tim:ngực $> 0,5$ nhưng 
 
 Các biến đổi trên phim X-quang thường nhưng không nhất thiết phải xảy ra lan tỏa hai phế trường mà có thể khi trú ở thùy dưới hoặc chỉ ở một bên phổi.
 
-[Hình: Hình ảnh X-quang ngực của phù phổi cấp [4]. Hình ảnh X-quang ngực của người bệnh nam 51 tuổi có chẩn đoán là phù phổi cấp do nhồi máu cơ tim cấp thành trước. Lưu ý hình ảnh dày vùng quanh phế quản (đầu mũi tên), đường Kerley B (mũi tên) và hình ảnh đám mờ quần tụ lại hai bên phổi]
+[Hình: Hình ảnh X-quang ngực của phù phổi cấp. Hình ảnh X-quang ngực của người bệnh nam 51 tuổi có chẩn đoán là phù phổi cấp do nhồi máu cơ tim cấp thành trước. Lưu ý hình ảnh dày vùng quanh phế quản (đầu mũi tên), đường Kerley B (mũi tên) và hình ảnh đám mờ quần tụ lại hai bên phổi]
 
-Hình 6.2. Hình ảnh X-quang ngực của phù phổi cấp [4]
+Hình 6.2. Hình ảnh X-quang ngực của phù phổi cấp
 
 4.1.2.4. Siêu âm tim
 
@@ -2879,19 +2879,19 @@ Trước những năm 1990, phổi được xem là cơ quan không thích hợp
 
 [Hình: Hình ảnh đường B trên siêu âm phổi trong phù phổi cấp do tim [3]]
 
-**Hình 6.3.** Hình ảnh đường B trên siêu âm phổi trong phù phổi cấp do tim [3]
+**Hình 6.3.** Hình ảnh đường B trên siêu âm phổi trong phù phổi cấp do tim
 
-### 4.1.2.6. Thông tim
+### Thông tim
 
 Thông tim khảo sát động mạch phổi dùng để đo áp lực phổi bít được xem là tiêu chuẩn vàng để xác định nguyên nhân gây ra phù phổi cấp. Thông tim cũng cho phép theo dõi các áp lực đổ đầy buồng tim, cung lượng tim và kháng lực mạch hệ thống trong suốt quá trình điều trị. Áp lực động mạch phổi bít trên 18 mmHg cho biết phù phổi có nguyên nhân từ tim hoặc do quá tải thể tích.
 
 Thông tim là một khảo sát xâm lấn với tỉ lệ biến chứng thủ thuật là $4,5-9,5\%$. Các biến chứng thường gặp bao gồm tụ máu nơi luồn catheter, đâm kim vào động mạch, chảy máu, rối loạn nhịp, nhiễm trùng máu nhưng hiếm khi có tử vong.
 
-## 4.2. Phù phổi cấp không do tim
+## Phù phổi cấp không do tim
 
-### 4.2.1. Biểu hiện lâm sàng
+### Biểu hiện lâm sàng
 
-### 4.2.1.1. Bệnh sử và tiền sử
+### Bệnh sử và tiền sử
 
 Biểu hiện lâm sàng của phù phổi cấp không do tim rất khó phân biệt với phù phổi cấp do tim. Phù phổi cấp không do tim thường liên quan chủ yếu đến các tình trạng lâm sàng nguyên nhân (Bảng 6.2). Bệnh sử và tiền sử vì vậy cần lưu ý đến các biểu hiện của bệnh nguyên tương ứng, ví dụ như: dấu hiệu nhiễm trùng, giảm ý thức phối hợp với nôn ói, chấn thương và tiền sử sử dụng thuốc. Tuy nhiên, bệnh sử và tiền sử không thực sự tin cậy để phân biệt phù phổi cấp do tim và không do tim. Ngoài ra, có thể có phối hợp hai tình trạng với nhau ví dụ như người bệnh nhồi máu cơ tim có phù phổi cấp do suy bơm và sau đó có biến chứng hít sặc sau ngất do rối loạn nhịp. Tổn thương phổi sau đó bao gồm cả cơ chế do tim và không do tim.
 
@@ -2913,13 +2913,13 @@ Siêu âm tim cho thấy cấu trúc và chức năng thất trái bình thườ
 
 Thông tim đánh giá áp lực động mạch phổi giúp chẩn đoán xác định nguyên nhân ngoài tim của phù phổi cấp với áp lực động mạch phổi bít bình thường hoặc thấp. Thông tim còn cho thấy tình trạng tăng áp phổi tiền mao mạch do phản xạ co mạch ở phổi đối với giảm oxy, chỉ số tim cao, kháng lực ngoại biên thấp và kháng lực mạch máu phổi cao. Áp lực riêng phần oxy trong máu tĩnh mạch $\text{PvO}_2$ bình thường hoặc cao và độ chênh lệch oxy động mạch – tĩnh mạch $\text{PaCO}_2$ thấp.
 
-[Hình: Hình 6.4. Hình ảnh X-quang ngực của phù phổi cấp không do tim [4]. Có chữ B ở góc trên bên trái, các mũi tên chỉ vào các đám mờ dạng đốm trong phổi.]
+[Hình: Hình 6.4. Hình ảnh X-quang ngực của phù phổi cấp không do tim. Có chữ B ở góc trên bên trái, các mũi tên chỉ vào các đám mờ dạng đốm trong phổi.]
 
-**Hình 6.4.** Hình ảnh X-quang ngực của phù phổi cấp không do tim [4]
+**Hình 6.4.** Hình ảnh X-quang ngực của phù phổi cấp không do tim
 
 Hình ảnh X-quang ngực của người bệnh nam 22 tuổi, kết quả cấy máu là *Pneumococcus pneumoniae*, gây ra viêm phổi biến chứng choáng nhiễm trùng và phù phổi cấp không do tim. Lưu ý hình ảnh đám mờ xuất hiện dạng đốm và có khí phế quản đồ (mũi tên). Thùy trên phổi trái không bị ảnh hưởng. Không ghi nhận tăng kích thước và tái phân bố tuần hoàn phổi.
 
-### 4.2.3. Tiêu chuẩn Berlin trong chẩn đoán phù phổi cấp không do tim
+### Tiêu chuẩn Berlin trong chẩn đoán phù phổi cấp không do tim
 
 Do tính thấm thành mạch, tình trạng viêm phù ở phổi không được (và khó có thể) thực hiện trên lâm sàng cũng như không có các chỉ điểm sinh học tin cậy nên chẩn đoán phù phổi cấp không do tim chủ yếu dựa trên các đặc điểm lâm sàng và hình ảnh học. Tiêu chuẩn Berlin được đề nghị vào năm 2012 (Bảng 6.3) bao gồm ba tiêu chuẩn liên quan đến thời gian khởi phát, hình ảnh học và nguyên nhân phối hợp với các mức độ giảm oxy máu dựa trên các thông số oxy và áp lực đường thở. Các đặc điểm về hình học được định nghĩa rõ ràng hơn và cho phép sử dụng chụp cắt lớp vi tính để đánh giá đám mờ ở phổi. Tiêu chuẩn về thời gian dựa trên các phân tích gộp cho thấy phù phổi cấp không do tim hình thành trong vòng 72 giờ trong đa số người bệnh có nguy cơ và trong vòng 1 tuần ở hầu như tất cả người bệnh có nguy cơ. Nguyên nhân do tim hoặc quá tải tuần hoàn cần được loại trừ trước khi chẩn đoán phù phổi cấp không do tim.
 
@@ -2940,11 +2940,11 @@ Bài 6. Tiếp cận điều trị phù phổi cấp ♦ 123
 - $\text{PaO}_2$: Arterial oxygen partial pressure – Áp suất riêng phần của oxy trong máu động mạch
 - $\text{FiO}_2$: Fraction of Inspired Oxygen – Phân suất oxy trong khí hít vào
 
-## 4.3. Chẩn đoán phân biệt phù phổi cấp do tim và không do tim
+## Chẩn đoán phân biệt phù phổi cấp do tim và không do tim
 
 Việc chẩn đoán phân biệt phù phổi cấp do tim và không do tim có vai trò quyết định trong xử trí trên lâm sàng. Do không có tiêu chuẩn vàng thoả đáng cho hai tình trạng nên việc phối hợp các yếu tố lâm sàng và cận lâm sàng để đưa đến chẩn đoán là điều cần thiết (Lưu đồ 6.1).
 
-**Sơ đồ: Lưu đồ 6.1. Lưu đồ chẩn đoán lâm sàng phân biệt phù phổi cấp do tim và không do tim [4]**
+**Sơ đồ: Lưu đồ 6.1. Lưu đồ chẩn đoán lâm sàng phân biệt phù phổi cấp do tim và không do tim**
 - Người bệnh có phù phổi cấp
   - Phù phổi không do tim
     - Bệnh sử, thăm khám lâm sàng, xét nghiệm thường quy
@@ -2972,11 +2972,11 @@ Việc chẩn đoán phân biệt phù phổi cấp do tim và không do tim có
     - Giảm chức năng thất trái
     - Khẳng định được chẩn đoán? --> Thông tim đo áp lực động mạch phổi --> Áp lực động mạch phổi bít $\ge$ 18 mmHg
 
-# 5. ĐIỀU TRỊ
+# ĐIỀU TRỊ
 
-## 5.1. Phù phổi cấp do tim
+## Phù phổi cấp do tim
 
-### 5.1.1. Hỗ trợ thông khí
+### Hỗ trợ thông khí
 
 Bước đầu tiên trong cải thiện thông khí cho người bệnh phù phổi cấp do tim là tư thế nằm đầu cao hoặc ngồi, giúp giảm bớt xứng thông khí – tưới máu và hỗ trợ công thở.
 
@@ -2984,7 +2984,7 @@ Cung cấp oxy và hỗ trợ thông khí chỉ định khi $\text{SpO}_2 < 92\%
 
 Nếu điều trị thông khí không xâm lấn nhưng người bệnh vẫn giảm oxy máu, tăng $CO_2$ máu hoặc nhiễm toan thì cần xem xét đặt nội khí quản. Các chỉ định khác của đặt nội khí quản là mỏi cơ hô hấp, rối loạn tri giác hoặc choáng tim.
 
-### 5.1.2. Nitrate
+### Nitrate
 
 Cơ chế tác động của nitrate là giãn cơ trơn khiến giãn tĩnh mạch, giúp giảm tiền tải ở liều thấp. Khi dùng với liều cao, nitrate gây giãn động mạch làm giảm hậu tải và giảm huyết áp đồng thời làm tăng tưới máu cơ tim nhờ giãn động mạch vành. Những tác dụng này giúp cải thiện oxy máu và giảm công cho cơ tim.
 
@@ -2999,7 +2999,7 @@ Các chống chỉ định của nitrate bao gồm:
 
 Nitrate thường dung nạp tốt với hầu hết người bệnh với tác dụng phụ thường gặp nhất là nhức đầu. Có thể gây ra nhịp nhanh hoặc nhịp chậm phản xạ nên cần thận trọng khi tần số tim $> 115\text{ lần}/\text{phút}$ hoặc $< 50\text{ lần}/\text{phút}$. Có hiện tượng "lờ thuốc" (giảm hiệu quả theo thời gian) khi sử dụng liên tục.
 
-### 5.1.3. Lợi tiểu
+### Lợi tiểu
 
 Lợi tiểu được chỉ định trong phù phổi liên quan đến quá tải thể tích. Lợi tiểu quai furosemide được lựa chọn với các cơ chế tác dụng (1) giãn tĩnh mạch, (2) lợi tiểu và giảm hậu tải nhẹ.
 
@@ -3007,39 +3007,39 @@ Lợi tiểu được chỉ định trong phù phổi liên quan đến quá t�
 
 Lợi tiểu liều cao có liên quan đến giảm khó thở nhưng cũng liên quan đến tổn thương thận cấp và tăng nhập khoa chăm sóc tích cực mặc dù hai hiện tượng sau có thể phần nhiều do tình trạng bệnh nặng có sẵn.
 
-### 5.1.4. Morphine
+### Morphine
 
 Morphine trước đây là điều trị quan trọng trong phù phổi cấp do tim với các cơ chế tác dụng (1) giãn tĩnh mạch giúp giảm tiền tải, (2) giảm hoạt động giao cảm và (3) giảm lo lắng và bứt rứt do khó thở. Tuy nhiên, các cơ chế nói trên hiện vẫn còn bàn cãi. Ngược lại, morphine có nhiều tác dụng phụ như ức chế hô hấp, ức chế hệ thần kinh trung ương, giảm cung lượng tim và gây hạ huyết áp. Morphine dùng trong phù phổi cấp còn có thể liên quan đến tăng hỗ trợ thông khí, tăng nhập khoa chăm sóc tích cực và tăng tử vong. Vì vậy, morphine hiện không được khuyến cáo thường quy trong xử trí phù phổi cấp.
 
-### 5.1.5. Thuốc tăng co bóp cơ tim
+### Thuốc tăng co bóp cơ tim
 
 Thuốc tăng co bóp cơ tim được chỉ định trong phù phổi cấp do tim khi xuất hiện hạ huyết áp và giảm tưới máu cơ quan. Thuốc chỉ dành cho những trường hợp nặng do có liên quan đến kéo dài thời gian nằm viện và tăng tử vong.
 
 Dobutamin được ưu tiên sử dụng khi có rối loạn chức năng thất trái, tác dụng tăng co bóp cơ tim thông qua thụ thể beta 1. Thuốc cũng có tác dụng giãn mạch ngoại biên thông qua thụ thể beta 2 giúp giảm hậu tải nhưng cũng có thể gây ra hạ huyết áp nặng hơn khiến cần sử dụng đến thuốc vận mạch. Tác dụng ngoại ý khác của dobutamine là rối loạn nhịp tim nên thuốc có chống chỉ định khi người bệnh có rối loạn nhịp thất hoặc rung nhĩ đáp ứng thất nhanh.
 
-### 5.1.6. Loại nước bằng phương pháp cơ học
+### Loại nước bằng phương pháp cơ học
 
 Ở những người bệnh không đạt được hiệu quả lợi tiểu với thuốc lợi tiểu, thuốc giãn mạch và thuốc tăng co bóp cơ tim thì cần loại nước bằng phương pháp cơ học ra khỏi cơ thể. Loại nước có thể thực hiện nhờ siêu lọc thông qua lọc máu liên tục hoặc ngắt quãng và lọc màng bụng.
 
-### 5.1.7. Bóng nội động mạch chủ
+### Bóng nội động mạch chủ
 
 Bóng nội động mạch chủ giúp cải thiện huyết động trong thời gian ngắn, tuy nhiên, không cải thiện được tỉ lệ tử vong nên chỉ là biện pháp hỗ trợ tạm thời trong khi chờ các phương thức khác phát huy tác dụng hoặc giải quyết được nguyên nhân của phù phổi cấp do tim.
 
 Bóng được đặt vào động mạch chủ xuống ngay dưới động mạch dưới đòn trái và được bơm lên và xả xuống theo chu kỳ co bóp của tim (đồng bộ hóa với điện tâm đồ). Bóng được bơm lên vào thì tâm trương, ngay sau khi van động mạch chủ đóng giúp tăng huyết áp tâm trương cao hơn huyết áp tâm thu nên cải thiện tưới máu mạch vành và các mỏ khác. Bóng được xả xuống vào cuối kỳ tâm trương ngay trước khi tâm thất co bóp nên làm giảm hậu tải một cách đột ngột, qua đó cải thiện tống máu từ thất trái.
 
-### 5.1.8. Điều trị yếu tố thúc đẩy và điều trị nguyên nhân
+### Điều trị yếu tố thúc đẩy và điều trị nguyên nhân
 
 Các biện pháp điều trị nói trên chỉ đạt hiệu quả khả quan và lâu dài nếu giải quyết được yếu tố thúc đẩy và nguyên nhân của phù phổi cấp. Việc xác định đâu là yếu tố thúc đẩy hoặc đâu là nguyên nhân không phải dễ dàng. Tăng huyết áp có thể là yếu tố thúc đẩy trên một tình trạng rối loạn chức năng thất trái có sẵn hoặc là nguyên nhân gây ra phù phổi cấp ở người bệnh trước đó có tình trạng tim hoàn toàn bình thường. Các yếu tố thúc đẩy thường gặp được liệt kê trong Bảng 6.1. Một số nguyên nhân cần được lưu ý đặc biệt vì cần xử trí triệt để bằng thủ thuật can thiệp hoặc phẫu thuật như hội chứng mạch vành cấp và biến chứng cơ học như hở van cấp, thủng vách liên thất.
 
 Sau khi ổn định được phù phổi cấp do tim, mục tiêu điều trị tiếp theo là cải thiện tiên lượng dài hạn và tránh tái phát. Nếu siêu âm tim cho thấy giảm chức năng thất trái thì việc điều trị tối ưu suy tim phân suất tống máu giảm cần được thực hiện với vai trò của các nhóm thuốc ức chế men chuyển/chẹn thụ thể, chẹn beta và lợi tiểu kháng aldosterone. Chẹn beta cần khởi đầu với liều thấp ở người bệnh không còn sung huyết. Ức chế men chuyển/chẹn thụ thể bắt đầu sử dụng sau nhập viện 24 – 48 giờ khi huyết động ổn định và cần theo dõi huyết áp, chức năng thận và kali máu. Đối với người bệnh có phân suất tống máu bảo tồn, điều trị các tình trạng phối hợp đóng vai trò quan trọng như kiểm soát huyết áp, kiểm soát nhịp/tần số trong rung nhĩ và giảm sung huyết với lợi tiểu.
 
-## 5.2. Phù phổi cấp không do tim
+## Phù phổi cấp không do tim
 
 Điều tiên quyết trong điều trị phù phổi cấp không do tim là tìm và giải quyết bệnh lý nguyên nhân gốc. Điều trị hỗ trợ trong phù phổi cấp không do tim được sử dụng nhằm giúp hạn chế tổn thương phổi. Điều trị hỗ trợ bao gồm phối hợp (1) thông khí bảo vệ phổi nhằm ngăn ngừa tổn thương phổi liên quan đến thở máy và (2) tiết chế dịch để ngăn ngừa phù phổi và thúc đẩy quá trình tái hấp thu dịch phù.
 
-### 5.2.1. Điều trị hỗ trợ
+### Điều trị hỗ trợ
 
-#### 5.2.1.1. Thông khí bảo vệ phổi
+#### Thông khí bảo vệ phổi
 
 Hiện chưa có bằng chứng cho biết mức thể tích lưu thông và áp lực đường thở an toàn cho người bệnh phù phổi cấp không do tim. Các hướng dẫn điều trị đưa ra khuyến cáo cần giảm thể tích lưu thông và áp lực đường thở trong thở máy xâm lấn. Thể tích lưu thông giảm từ 6 mL/kg cân nặng xuống còn tối thiểu 4 mL/kg cân nặng nếu áp lực đường thở bình nguyên vượt quá 30 cm nước. Tần số thở có thể điều chỉnh gia tăng để đảm bảo thông khí phút (thể tích khí thở ra mỗi phút) và lượng carbon dioxide thải ra thích hợp.
 
@@ -3057,7 +3057,7 @@ Thông khí với dao động tần số cao không có lợi hơn so với thô
 
 Thông khí không xâm lấn có thể gia tăng nguy cơ tử vong ở người bệnh có giảm oxy máu nặng. Điều này có thể do tăng thể tích khí lưu thông bởi hậu quả phối hợp của các thiết bị hô hấp và hình thức hỗ trợ hô hấp, gây ra tổn thương phổi do thông khí.
 
-## 5.2.1.2. Tiết chế dịch
+## Tiết chế dịch
 
 Tiết chế dịch giúp rút ngắn thời gian thông khí hỗ trợ, phần lớn nhờ tránh bù dịch sau khi đã ra khỏi choáng. Sử dụng lợi tiểu và truyền albumin sau khi ra khỏi choáng cũng có thể có lợi ích tương tự nhưng không làm giảm tử vong. Albumin còn có thể có hại ở người bệnh có tổn thương não do chấn thương.
 
@@ -3073,7 +3073,7 @@ Bổ sung surfactant, ức chế neutrophil elastase và kháng đông không c�
 
 Phù phổi cấp không do tim có thể phòng ngừa nhờ vào việc thực hiện các biện pháp sau: thở máy sử dụng thể tích lưu thông thấp cho tất cả người bệnh, bồi hoàn dịch và dùng kháng sinh sớm đối với nhiễm trùng huyết, sử dụng huyết tương của người cho là nam, hạn chế truyền máu (nhằm giảm thiểu tổn thương phổi do truyền máu) và phòng chống viêm phổi bệnh viện. Các đối tượng có nguy cơ cần được nhận diện sớm và có chế độ theo dõi thích hợp.
 
-# 6. KẾT LUẬN
+# KẾT LUẬN
 
 Phù phổi cấp do tim và phù phổi cấp không do tim mặc dù có nguyên nhân và cơ chế bệnh sinh khác nhau, dẫn đến điều trị khác nhau nhưng biểu hiện lâm sàng cũng như cận lâm sàng có nhiều điểm trùng lắp khiến cho việc chẩn đoán phân biệt trở thành một thách thức lâm sàng. Thái độ xử trí ban đầu đối với cả hai tình trạng đều cần sự khẩn trương và tích cực nhằm sớm ổn định người bệnh. Điều trị nguyên nhân có vai trò quan trọng cho việc phục hồi lâu dài và cải thiện tiên lượng.
 
@@ -3207,9 +3207,9 @@ Một số bệnh lý có thể dẫn đến hạ huyết áp tư thế dù các
 
 [Hình: Cơ chế điều hòa huyết áp thông qua hệ renin - angiotensin - aldosterone (ACE: men chuyển angiotensin; JGA: bộ máy cận cầu thận; RA: động mạch thận; RV: tĩnh mạch thận) (Nguồn: Neil H., David J. Control of blood vessels: extrinsic control by nerves and hormones. Levick's Introduction to Cardiovascular Physiology 6th. CRC Press 2018, pp.255-273)]
 
-## 4. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
-### 4.1. Giảm thể tích tuần hoàn hữu hiệu
+### Giảm thể tích tuần hoàn hữu hiệu
 
 - Do mất máu (xuất huyết, chấn thương), mất dịch (nôn ói, tiêu chảy, đa niệu,...), giảm thể tích dịch nhập (ăn uống kém, chán ăn tâm lý,...), giảm cung lượng tim (suy tim, sa van hai lá, hẹp khít van động mạch chủ).
 
@@ -3217,13 +3217,13 @@ Một số bệnh lý có thể dẫn đến hạ huyết áp tư thế dù các
 
 - Khám: ngủ gà, lừ đừ, tiểu ít, giảm độ căng của nhãn cầu, da khô, giảm độ căng da, khô các niêm mạc.
 
-## 4.2. Suy thượng thận
+## Suy thượng thận
 
 - Các triệu chứng khởi phát từ từ. Hạ huyết áp tư thế thường đi kèm mệt mỏi, yếu cơ, buồn nôn, nôn, hạ đường huyết, sụt cân, đau bụng, dễ cáu gắt, mạch yếu.
 
 - Khám: tăng sắc tố da tại mặt, môi, nướu, lưỡi, niêm, khuỷu, bàn tay, đốt ngón tay, hông, gối. Người bệnh thèm ăn mặn kèm theo tiêu chảy hoặc táo bón, giảm khả năng tình dục, vô kinh, ngất.
 
-## 4.3. Nghiện rượu
+## Nghiện rượu
 
 - Uống rượu kéo dài sẽ gây tổn thương thần kinh ngoại biên.
 
@@ -3231,25 +3231,25 @@ Một số bệnh lý có thể dẫn đến hạ huyết áp tư thế dù các
 
 - Bệnh não Wernicke (Hội chứng Wernicke-Korsakoff) là một bệnh cảnh nặng do thiếu hụt vitamin B1 (thiamin) trên người nghiện rượu gây tổn thương thần kinh tự chủ, biểu hiện bằng hạ huyết áp tư thế, thất điều, lú lẫn, rung giật nhãn cầu.
 
-## 4.4. Amyloidosis
+## Amyloidosis
 
 - Còn gọi là thoái biến dạng bột, là một bệnh lý do lắng đọng các chuỗi amyloid (một phân tử protein bất thường tổng hợp trong tủy xương) tại các cơ quan. Khi amyloid thâm nhiễm vào các sợi thần kinh tự chủ có thể gây hạ huyết áp tư thế.
 
 - Triệu chứng rất đa dạng: khàn tiếng, đau ngực, nhịp tim nhanh, suy tim do bệnh cơ tim hạn chế, khó thở, suy thận,...
 
-## 4.5. Bệnh lý thần kinh tự chủ do đái tháo đường
+## Bệnh lý thần kinh tự chủ do đái tháo đường
 
 - Thường gặp trên những người bệnh đái tháo đường kiểm soát đường huyết kém. Cơ chế rất phức tạp: do sự lắng đọng của các chất superoxyde và các sản phẩm chuyển hóa tận cùng của glucose (AGEs) trên các sợi thần kinh hoặc do hẹp mạch máu nuôi cho sợi thần kinh.
 
 - Triệu chứng: hạ huyết áp tư thế, ngất, nhịp tim nhanh khi nghỉ, khó nuốt, nhanh đầy hơi sau ăn, tiêu chảy hoặc táo bón, tiểu không kiểm soát, bàng quang thần kinh, bất lực, xuất tinh ngược.
 
-## 4.6. Cường aldosterone
+## Cường aldosterone
 
 - Người bệnh sẽ có hạ huyết áp tư thế đi kèm với huyết áp tăng.
 
 - Các triệu chứng liên quan đến hạ kali máu: chuột rút cơ, yếu cơ, liệt chu kỳ, mệt mỏi, dị cảm.
 
-## 4.7. Hạ natri máu
+## Hạ natri máu
 
 - Hạ natri máu thường gặp trong giảm thể tích tuần hoàn hữu hiệu, gây hạ huyết áp tư thế.
 
@@ -3441,7 +3441,7 @@ Liều: xịt mũi 5 – 40 µg/ngày, uống 100 – 800 µg/ngày. Tác dụng
 
 Các nhóm thuốc khác như Atomoxetine (ức chế tái hấp thu norepinephrine có chọn lọc), Yohimbine (đối kháng thụ thể α-2 trung ương), Paroxetine và Fluoxetine (ức chế tái hấp thu serotonin có chọn lọc), Dihydroergotamine (alkaloid chiết xuất từ nấm cựa gà) và các chất ức chế monoamine oxidase vẫn còn đang trong tiến trình nghiên cứu, hiệu quả chưa thật sự rõ ràng.
 
-## 8.3. Các điều trị khác
+## Các điều trị khác
 
 Xem xét giảm liều của các thuốc hạ áp đang sử dụng (lợi tiểu, chẹn kênh calci) và nitrate. Uống thuốc hạ áp trước giờ đi ngủ.
 
@@ -3841,7 +3841,7 @@ Phẫu thuật nội soi chống trào ngược được xem xét trong các tr�
 
 - Việc quyết định phẫu thuật cần hết sức thận trọng do nguy cơ chẩn đoán nhầm với bệnh trào ngược dạ dày – thực quản kháng trị với các bệnh lý khác, đặc biệt là rối loạn vận động thực quản.
 
-### 1.3.2. Chỉ định nội soi tiêu hóa trên
+### Chỉ định nội soi tiêu hóa trên
 
 - Có triệu chứng báo động.
 
@@ -3853,9 +3853,9 @@ Phẫu thuật nội soi chống trào ngược được xem xét trong các tr�
 
 - Nếu không có thực quản Barrett: không cần nội soi kiểm tra trở lại trừ khi người bệnh xuất hiện triệu chứng báo động hoặc có sự thay đổi về triệu chứng lâm sàng.
 
-## 1.4. Phòng ngừa
+## Phòng ngừa
 
-### 1.4.1. Phòng ngừa nguyên phát
+### Phòng ngừa nguyên phát
 
 Điều chỉnh lối sống và chế độ ăn uống có nguy cơ dễ bị bệnh trào ngược dạ dày – thực quản.
 
@@ -3865,7 +3865,7 @@ Phẫu thuật nội soi chống trào ngược được xem xét trong các tr�
 
 - Tránh ăn gần lúc đi ngủ.
 
-### 1.4.2. Phòng ngừa thứ phát
+### Phòng ngừa thứ phát
 
 Nhằm kiểm soát triệu chứng và tổn thương do trào ngược.
 
@@ -4184,7 +4184,7 @@ Và không có bằng chứng của bệnh thực thể (bao gồm nội soi ti�
 
 Khó tiêu chức năng gồm có hai hội chứng: hội chứng đau thượng vị và hội chứng khó chịu sau ăn với tiêu chuẩn chẩn đoán ở mục 3.1.2 và 3.1.3.
 
-### 3.1.2. Hội chứng khó chịu sau ăn
+### Hội chứng khó chịu sau ăn
 Tiêu chuẩn chẩn đoán phải có một hoặc cả hai triệu chứng (đầy bụng sau ăn, ăn nhanh no) ít nhất 3 ngày/tuần.
 
 Và không kèm với các tình trạng bệnh thực thể, bệnh hệ thống hoặc chuyển hóa có thể giải thích được triệu chứng (bao gồm nội soi tiêu hóa trên).
@@ -4195,7 +4195,7 @@ Và không kèm với các tình trạng bệnh thực thể, bệnh hệ thốn
 > - Nếu có kèm nôn thì xem xét rối loạn khác
 > - Triệu chứng cải thiện sau khi đi tiêu hoặc trung tiện không nên xem xét là triệu chứng của chứng khó tiêu
 
-### 3.1.3. Hội chứng đau thượng vị
+### Hội chứng đau thượng vị
 Tiêu chuẩn chẩn đoán phải có một hoặc cả hai triệu chứng (đau thượng vị, nóng rát thượng vị) ít nhất 1 ngày/tuần.
 
 Và không kèm với các tình trạng bệnh thực thể, bệnh hệ thống hoặc chuyển hóa có thể giải thích được triệu chứng (bao gồm nội soi tiêu hóa trên).
@@ -4207,7 +4207,7 @@ Và không kèm với các tình trạng bệnh thực thể, bệnh hệ thốn
 > - Nếu có kèm nôn thì xem xét rối loạn khác
 > - Triệu chứng cải thiện sau khi đi tiêu hoặc trung tiện không nên xem xét là triệu chứng của chứng khó tiêu
 
-### 3.2. Cơ chế bệnh sinh
+### Cơ chế bệnh sinh
 Cơ chế bệnh sinh khó tiêu chức năng chưa được hiểu rõ. Tuy nhiên, một số cơ chế tiềm năng đã được đề xuất. Các cơ chế này có thể khác nhau giữa các phân nhóm khó tiêu chức năng (bao gồm hội chứng khó chịu sau ăn và hội chứng đau thượng vị).
 
 Rối loạn vận động dạ dày, chậm làm trống dạ dày, giảm nhu động vùng hang vị.
@@ -4222,7 +4222,7 @@ Viêm tá tràng: có mối liên quan giữa khó tiêu chức năng và tăng 
 
 Rối loạn tâm lý xã hội: khó tiêu chức năng có thể xuất phát từ sự tương tác phức tạp của các yếu tố tâm lý và xã hội. Khó tiêu chức năng có liên quan đến rối loạn lo âu toàn thể, rối loạn dạng cơ thể, trầm cảm nặng, tiền sử bị lạm dụng thời thơ ấu.
 
-**Sơ đồ: Hình 9.1. Cơ chế bệnh sinh trong khó tiêu chức năng [15]**
+**Sơ đồ: Hình 9.1. Cơ chế bệnh sinh trong khó tiêu chức năng**
 - Hệ thần kinh trung ương (lo lắng, stress,...) --> Tăng nhạy cảm tạng (H+, căng thành dạ dày,...)
 - Tăng nhạy cảm tạng (H+, căng thành dạ dày,...) --> Trào ngược dạ dày – thực quản (H+, dịch mật,...)
 - Tăng nhạy cảm tạng (H+, căng thành dạ dày,...) --> Viêm dạ dày (H. pylori)
@@ -4241,15 +4241,15 @@ Người bệnh có biểu hiện khó tiêu chức năng nên được xét ngh
 
 PPI điều trị cho người bệnh khó tiêu chức năng có *H. pylori* âm tính và người có triệu chứng dai dẳng 4 tuần sau khi điều trị *H. pylori*. Tuy nhiên, khoảng 90% người bệnh sẽ tiếp tục có các triệu chứng mặc dù điều trị bằng PPI và cần điều trị bổ sung.
 
-### 3.3.1. Xét nghiệm H. pylori và điều trị
+### Xét nghiệm H. pylori và điều trị
 Điều trị H. pylori có thể cải thiện các triệu chứng khó tiêu thông qua cơ chế làm thay đổi bài tiết acid hoặc điều chỉnh hệ vi sinh vật đường ruột.
 
-### 3.3.2. PPI
+### PPI
 PPI có hiệu quả cải thiện triệu chứng ở một số trường hợp khó tiêu chức năng, đặc biệt đối với người bệnh có hội chứng đau thượng vị. PPI ở liều thấp và liều chuẩn có hiệu quả tương tự; liều gấp đôi không có hiệu quả hơn.
 
 > Không nên dùng PPI kéo dài để tránh các tác dụng không mong muốn. Người bệnh đáp ứng với PPI nên xem xét ngừng PPI sau mỗi 6 đến 12 tháng để giảm thiểu rủi ro điều trị lâu dài.
 
-### 3.3.3. Thuốc trợ vận động (Prokinetics)
+### Thuốc trợ vận động (Prokinetics)
 Nhóm này được ưu tiên chọn trong nhóm người bệnh có hội chứng khó chịu sau ăn.
 
 **Bảng 9.11. Các nhóm thuốc trợ vận động trong điều trị khó tiêu chức năng**
@@ -4884,7 +4884,7 @@ Trường hợp nghi nhiễm trùng tụy/quanh tụy:
 
 Kháng sinh phòng ngừa không còn được khuyến cáo ở người bệnh viêm tụy cấp.
 
-## 2.7. Điều trị khác
+## Điều trị khác
 
 Đặt sonde mũi dạ dày không được chỉ định thường quy, chỉ đặt khi người bệnh bị trướng hơi, liệt ruột, buồn nôn và nôn kháng trị.
 
@@ -4894,7 +4894,7 @@ Thuốc giảm tiết tụy như octreotide không được đề cập trong c�
 
 Không có thuốc nào điều trị đặc hiệu ngoại trừ nhằm nâng đỡ các cơ quan và dinh dưỡng.
 
-## 2.8. Điều trị biến chứng
+## Điều trị biến chứng
 
 **2.8.1. Tụ dịch cấp quanh tụy:** phần lớn đều tự biến mất trong 7 – 10 ngày, khoảng 6,8% tồn tại kéo dài sau 4 tuần, hình thành nang giả tụy.
 
@@ -4924,7 +4924,7 @@ Lấy mô hoại tử: nên dùng phương pháp xâm lấn tối thiểu như q
 
 [Hình: Hình 11.4. Hình ảnh khí trong vùng tụy hoại tử, là dấu hiệu của nhiễm trùng. Nguồn: Uptodate 2021]
 
-### 2.8.4. Huyết khối tĩnh mạch tạng
+### Huyết khối tĩnh mạch tạng
 
 Tỉ lệ dao động: 1 – 24% với 16% người bệnh viêm tụy cấp nặng có biến chứng huyết khối tĩnh mạch tạng: 11% ở tĩnh mạch lách; 7,5% ở tĩnh mạch cửa; 1,5% ở tĩnh mạch mạc treo tràng trên; 3% có huyết khối ở nhiều hơn một tĩnh mạch.
 
@@ -4960,7 +4960,7 @@ Người bệnh bị viêm tụy cấp nặng hiếm khi bị hội chứng chè
 
 [Hình: ERCP lấy sỏi ở người bệnh viêm tụy cấp do sỏi mật. Nguồn: Yamada's Textbook of Gastroenterology, 6th edition, Willey Blackwell, 2016]
 
-### 2.9.2. Viêm tụy cấp do tăng triglyceride máu
+### Viêm tụy cấp do tăng triglyceride máu
 
 Bao gồm điều trị viêm tụy cấp và điều trị hạ triglyceride máu với mục tiêu ngăn ngừa tình trạng viêm tụy hoại tử và suy cơ quan.
 
@@ -5054,15 +5054,15 @@ D. Lọc huyết tương khi người bệnh bị nhiễm toan ceton
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐẠI CƯƠNG
+### ĐẠI CƯƠNG
 
 Xuất huyết tiêu hóa là một cấp cứu tiêu hóa thường gặp, trong đó thường gặp nhất là xuất huyết tiêu hóa trên. Dựa trên chiến lược điều trị cấp cứu, xuất huyết tiêu hóa trên được chia thành hai nhóm với những nguyên tắc chung về xử trí ban đầu, nhưng có những điểm khác biệt cơ bản về điều trị theo nguyên nhân: xuất huyết tiêu hóa không do tăng áp lực tĩnh mạch cửa (loét dạ dày – tá tràng, hội chứng Mallory-Weiss, viêm trợt dạ dày xuất huyết,...) và xuất huyết tiêu hóa do tăng áp lực tĩnh mạch cửa (vỡ giãn tĩnh mạch thực quản – dạ dày, bệnh dạ dày tăng áp cửa). Nội dung bài giảng này tập trung về nguyên tắc xử trí chung và các biện pháp điều trị chuyên biệt theo nguyên nhân cho hai nhóm xuất huyết tiêu hóa trên thường gặp này.
 
 Xuất huyết tiêu hóa trên không do tăng áp lực tĩnh mạch cửa có xu hướng tự cầm máu trong $80 - 90\%$. Tuy nhiên, xuất huyết tiêu hóa do tăng áp lực tĩnh mạch cửa có xu hướng tái phát và tử vong rất cao: tỉ lệ xuất huyết tái phát cao nhất xảy ra trong vòng 2 tuần đầu sau nhập viện và tỉ lệ tử vong trong vòng 6 tuần kể từ khi bị xuất huyết tiêu hóa lên đến $25\%$.
 
-### 2. NGUYÊN TẮC XỬ TRÍ BAN ĐẦU
+### NGUYÊN TẮC XỬ TRÍ BAN ĐẦU
 
-#### 2.1. Nguyên tắc chung
+#### Nguyên tắc chung
 
 Lập đường truyền tĩnh mạch lớn. Nên lập hai đường truyền trong trường hợp người bệnh có rối loạn huyết động hoặc nghi ngờ nguyên nhân xuất huyết tiêu hóa do tăng áp lực tĩnh mạch cửa (do tình trạng xuất huyết có thể diễn tiến nặng đột ngột).
 
@@ -5074,13 +5074,13 @@ Không cần đặt ống thông mũi – dạ dày một cách thường quy.
 
 Xét nghiệm thường công thức máu, nhóm máu, đông cầm máu, BUN, creatinine và các xét nghiệm thường quy khác.
 
-## 2.2. Bồi hoàn thể tích tuần hoàn
+## Bồi hoàn thể tích tuần hoàn
 
 Truyền dịch đẳng trương. Chọn lựa đầu tay nên là dung dịch tinh thể (crystalloid) như natri clorua 0,9% hoặc lactate ringer. Trong trường hợp xuất huyết tiêu hóa mức độ nặng có thể cần truyền nhanh $500 - 1.000\text{ mL}$ để nâng mức huyết áp đủ để tưới máu cơ quan đích (huyết áp trung bình đạt $65\text{ mmHg}$ hoặc huyết áp tâm thu đạt từ $80 - 90\text{ mmHg}$) và thể tích nước tiểu đạt $> 0,5\text{ mL/kg/giờ}$.
 
 Các dung dịch cao phân tử (colloid) như dextran, gelatin mặc dù có khả năng giữ nước trong lòng mạch cao hơn các dung dịch tinh thể nhưng có thể làm tăng nguy cơ tổn thương thận cấp dẫn đến tăng nguy cơ tử vong. Ngoài ra, dung dịch dextran còn có thể làm rối loạn chức năng tiểu cầu do vậy thường không dùng trong điều trị choáng mất máu.
 
-## 2.3. Chỉ định truyền máu
+## Chỉ định truyền máu
 
 Ưu tiên truyền hồng cầu lắng hơn máu toàn phần nhằm giảm thiểu các tai biến truyền máu. Người bệnh có chỉ định truyền máu khi có một trong các đặc điểm sau đây:
 
@@ -5090,7 +5090,7 @@ Các dung dịch cao phân tử (colloid) như dextran, gelatin mặc dù có kh
 
 Tuy nhiên, không nâng Hb lên quá $10\text{ g/dL}$ do tăng nguy cơ tử vong. Kiểm tra công thức máu ngay sau truyền máu và theo dõi định kỳ (thường là sau mỗi $6 - 8$ giờ) và quyết định truyền thêm để giữ mức Hb mục tiêu tối thiểu như trình bày ở trên. Truyền một đơn vị hồng cầu lắng làm tăng Hb máu khoảng $1\text{ g/dL}$ (tương ứng tăng hematocrit 3%).
 
-## 2.4. Điều chỉnh đông máu
+## Điều chỉnh đông máu
 
 Chỉ định truyền huyết tương tươi đông lạnh: người bệnh có $\text{fibrinogen} < 1\text{ g/L}$ hoặc $\text{INR} > 2$. Liều truyền huyết tương đông lạnh là $10 - 15\text{ mL/kg}$, tốc độ truyền khoảng $1\text{ mL/kg/giờ}$, cần thận trọng ở những người bệnh có nguy cơ quá tải (người già, bệnh tim sẵn có). Không nên trì hoãn thực hiện nội soi khi $\text{INR} < 2,5$.
 
@@ -5098,15 +5098,15 @@ Chỉ định truyền tiểu cầu nếu tiểu cầu $< 50.000/\text{mm}^3$ v�
 
 Ở những trường hợp xuất huyết tiêu hóa nặng tiến triển cần truyền nhiều máu, cứ mỗi 4 đơn vị hồng cầu lắng được truyền thì nên xem xét truyền thêm tiểu cầu và huyết tương tươi đông lạnh vì hồng cầu lắng không chứa các thành phần này.
 
-## 2.5. Một số lưu ý ở các đối tượng đặc biệt
+## Một số lưu ý ở các đối tượng đặc biệt
 
 Người bệnh lớn tuổi, có tiền căn bệnh tim mạch hoặc có rối loạn huyết động: khi hồi sức nội khoa cần lưu ý đánh giá hội chứng vành cấp.
 
 Phụ nữ có thai: nếu đang còn trong tam cá nguyệt đầu nên thận trọng xem xét chỉ định nội soi và chỉ nên thực hiện nếu như có chỉ định mạnh (xuất huyết tiêu hóa có ảnh hưởng huyết động hoặc tiếp tục diễn tiến dù đã điều trị nội khoa tích cực). Nếu đang ở tam cá nguyệt thứ 2 và thứ 3 thì khi thực hiện nội soi nên có các bác sĩ chuyên khoa gây mê hồi sức và sản phụ khoa để theo dõi người bệnh và thai nhi.
 
-# 3. ĐIỀU TRỊ XUẤT HUYẾT TIÊU HÓA TRÊN KHÔNG DO TĂNG ÁP TĨNH MẠCH CỬA
+# ĐIỀU TRỊ XUẤT HUYẾT TIÊU HÓA TRÊN KHÔNG DO TĂNG ÁP TĨNH MẠCH CỬA
 
-## 3.1. Những yếu tố ảnh hưởng đến quá trình cầm máu tự nhiên ở dạ dày và tá tràng
+## Những yếu tố ảnh hưởng đến quá trình cầm máu tự nhiên ở dạ dày và tá tràng
 
 Các yếu tố tại chỗ ảnh hưởng bất lợi trên quá trình đông cầm máu tại dạ dày tá tràng là HCl và pepsin.
 
@@ -5116,7 +5116,7 @@ Trong môi trường $\text{pH} < 6$, pepsinogen sẽ được hoạt hóa thàn
 
 Ngoài cản trở quá trình hình thành cục máu đông và thúc đẩy quá trình tiêu hủy cục máu đông, acid dạ dày còn làm suy yếu hàng rào bảo vệ được hình thành từ lớp chất nhầy và rào chắn bicarbonate. Vì vậy, nhóm thuốc quan trọng nhất trong điều trị xuất huyết tiêu hóa trên không do tăng áp tĩnh mạch cửa đang được sử dụng hiện nay là ức chế bơm proton (PPI).
 
-## 3.2. Điều trị dùng thuốc ức chế bơm proton
+## Điều trị dùng thuốc ức chế bơm proton
 
 Trước khi người bệnh được đánh giá bằng nội soi: ngay ở thời điểm nhập viện nếu nghĩ nhiều đến xuất huyết tiêu hóa trên do nguyên nhân thuộc nhóm không tăng áp lực tĩnh mạch cửa. Các loại có dạng dùng tĩnh mạch gồm có omeprazole, pantoprazole và esomeprazole với hiệu quả không khác biệt. Liều dùng PPI đường tĩnh mạch là bolus tĩnh mạch 80 mg, sau đó truyền tĩnh mạch liên tục với liều 8 mg/giờ cho đến khi có kết quả nội soi.
 
@@ -5126,7 +5126,7 @@ Sau khi người bệnh được đánh giá bằng nội soi, kế hoạch đi�
 
 - Loét có phân độ Forrest IIc, III (nhóm có nguy cơ tái xuất huyết thấp): người bệnh không có chỉ định điều trị qua nội soi. Có thể chuyển sang PPI đường uống liều chuẩn 1 lần/ngày sau nội soi. Mục tiêu điều trị cho nhóm nguy cơ thấp là điều trị lành loét và điều trị nguyên nhân gây loét.
 
-## 3.3. Nội soi
+## Nội soi
 
 Thời điểm nội soi: cần cân nhắc những trường hợp cụ thể như sau: (**Lưu đồ 12.1**).
 
@@ -5162,8 +5162,8 @@ Chỉ định tuyệt đối của phẫu thuật bao gồm xuất huyết tiêu
 
 Chỉ định tương đối bao gồm người bệnh có nhóm máu hiếm hoặc lớn tuổi không có khả năng chịu được quá trình hồi sức kéo dài, bồi hoàn thể tích lượng lớn và có các đợt hạ huyết áp.
 
-# 4. ĐIỀU TRỊ XUẤT HUYẾT TIÊU HÓA TRÊN DO TĂNG ÁP TĨNH MẠCH CỬA
-## 4.1. Nguyên tắc xử trí
+# ĐIỀU TRỊ XUẤT HUYẾT TIÊU HÓA TRÊN DO TĂNG ÁP TĨNH MẠCH CỬA
+## Nguyên tắc xử trí
 
 Hầu hết các trường hợp xuất huyết tiêu hóa do tăng áp tĩnh mạch cửa là do vỡ các tĩnh mạch giãn ở thực quản và dạ dày. Tuy nhiên, tĩnh mạch giãn cũng có thể quan sát thấy ở tá tràng, trực tràng, đại tràng, ruột non, túi mật và những vùng sau phúc mạc và xuất huyết tiêu hóa từ những tĩnh mạch giãn này chiếm tỉ lệ từ $1 - 5\%$. Giãn tĩnh mạch trực tràng có thể bắt nguồn từ những thông nối của tĩnh mạch cửa chủ nằm giữa đoạn tĩnh mạch trĩ trên và trĩ dưới.
 
@@ -5183,7 +5183,7 @@ Trong các trường hợp kiểm soát tình trạng chảy máu khó khăn v�
 
 Lưu đồ 12.1. Cơ chế tác động của các biện pháp cầm máu trong xuất huyết tiêu hóa do tăng áp lực tĩnh mạch cửa. TMC: tĩnh mạch cửa; TIPS – Transjugular intrahepatic portosystemic shunt: Phương pháp tạo thông nối cửa chủ trong gan qua đường tĩnh mạch cảnh; BRTO – Balloon-occluded retrograde transvenous obliteration: Phương pháp dùng bóng chẹn và gây tắc mạch ngược dòng qua đường tĩnh mạch mạch. Nguồn: Hepatic endothelial dysfunction and abnormal angiogenesis: New targets in the treatment of portal hypertension. Jaume Bosch. Journal of Hepatology 2010; 53(3):558-67
 
-## 4.2. Hồi sức và kháng sinh phòng ngừa
+## Hồi sức và kháng sinh phòng ngừa
 
 Hồi sức trong xuất huyết tiêu hóa do tăng áp lực tĩnh mạch cửa cũng tương tự như nguyên tắc chung trong hồi sức một trường hợp xuất huyết tiêu hóa, tuy nhiên, cần thận trọng tránh bồi hoàn thể tích và nâng huyết áp lên quá cao vượt quá mức cần thiết để tưới máu cơ quan đích do tăng nguy cơ tái xuất huyết và tử vong.
 
@@ -5195,7 +5195,7 @@ Phòng ngừa nhiễm trùng:
 
 Phòng ngừa bệnh não gan nên dùng lactulose 10 g/gói uống $1-3$ lần/ngày, điều chỉnh để người bệnh đi tiêu được $2-3$ lần/ngày.
 
-## 4.3. Thuốc giảm áp tĩnh mạch cửa
+## Thuốc giảm áp tĩnh mạch cửa
 
 Các thuốc làm giảm áp tĩnh mạch cửa bao gồm vasopressin, somatostatin và hai đồng phân của nó là terlipressin và octreotide.
 
@@ -5211,7 +5211,7 @@ Liều dùng
 
 Khi khởi động, tất cả các thuốc thường được dùng trong thời gian 3 – 5 ngày.
 
-## 4.4. Cầm máu bằng nội soi
+## Cầm máu bằng nội soi
 
 Người bệnh nên được thực hiện nội soi càng sớm càng tốt ngay khi tình trạng huyết động cho phép do diễn tiến của xuất huyết tiêu hóa do tăng áp tĩnh mạch cửa có thể diễn tiến đột ngột, nhanh chóng diễn tiến nặng. Thời gian từ lúc nhập viện đến lúc thực hiện nội soi không nên kéo dài quá 12 giờ (xem Lưu đồ 12.2).
 
@@ -5223,7 +5223,7 @@ Người bệnh nên được thực hiện nội soi càng sớm càng tốt ng
 
 [Hình: Kĩ thuật chích keo sinh học cầm máu trong xuất huyết tiêu hóa do vỡ giãn tĩnh mạch phình vị. A: Tỉnh mạch phình vị giãn được tiếp cận bằng ống soi ở tư thế quặt ngược. B: Đầu kim tiêm được đưa qua catheter ra khoảng 1 cm so với đầu catheter và tiêm lên búi tĩnh mạch giãn. Sau khi tiêm thì khoảng 1 mL dung dịch keo sinh học được bơm vào búi tĩnh mạch giãn. C: Đối với tĩnh mạch giãn lớn có thể cần đến 3 mL, kiểm tra búi giãn đông lại bằng cách dùng đầu catheter chạm vào búi giãn, chỗ đâm kim cũng như chỗ chảy máu ban đầu cầm hoàn toàn. Nguồn: Theurapeutic Endoscopy. Nib Soehendra. 2005]
 
-## 4.5. Cầm máu bằng bóng chèn
+## Cầm máu bằng bóng chèn
 
 Chèn bóng là một biện pháp cầm máu tạm thời thường được dùng trong các trường hợp tình trạng xuất huyết tiêu hóa ồ ạt khó ổn định huyết động đã hồi sức nội khoa tích cực, do đó chưa thể thực hiện nội soi cho người bệnh.
 
@@ -5255,21 +5255,21 @@ Một số lưu ý khi sử dụng bóng chèn:
 
 Chỉ nên xem xét đối với một số trường hợp xơ gan còn bù được chọn lọc kỹ, đặc biệt là nếu cơ sở y tế có chuyên gia thực hiện, nhưng chưa triển khai TIPS.
 
-## 5. PHÒNG NGỪA
+## PHÒNG NGỪA
 
-### 5.1. Phòng ngừa xuất huyết tiêu hóa không do tăng áp tĩnh mạch cửa
+### Phòng ngừa xuất huyết tiêu hóa không do tăng áp tĩnh mạch cửa
 
-#### 5.1.1. Phòng ngừa thứ phát
+#### Phòng ngừa thứ phát
 
 Tỉ lệ xuất huyết tiêu hóa tái phát do viêm loét dạ dày – tá tràng khoảng 8,4%. Các yếu tố nguy cơ hàng đầu liên quan đến xuất huyết tiêu hóa tái phát là nhiễm *H. pylori* (chưa được chẩn đoán do xét nghiệm lần đầu âm tính giả hoặc điều trị tiệt trừ thất bại), sử dụng aspirin và thuốc kháng viêm không steroid (NSAID) (người bệnh tự dùng hoặc dùng theo toa kê đơn). Trên một người bệnh có thể có đồng thời các yếu tố nguy cơ nêu trên.
 
 Xét nghiệm chẩn đoán nhiễm *H. pylori* có khả năng âm tính giả cao khi người bệnh đang bị xuất huyết tiêu hóa tiến triển. Do vậy, tình trạng nhiễm *H. pylori* cần phải được xác nhận bằng xét nghiệm chẩn đoán thứ hai nếu xét nghiệm đầu âm tính đối với các trường hợp xuất huyết tiêu hóa cấp. Nghiên cứu trong nước cho thấy tỉ lệ *H. pylori* ở người bệnh xuất huyết tiêu hóa do loét dạ dày – tá tràng trên 90%, trong đó khoảng 1/3 trường hợp vừa có nhiễm *H. pylori* vừa có dùng NSAID.
 
-#### 5.1.2. Phòng ngừa tiên phát: tham khảo phần phòng ngừa loét dạ dày – tá tràng trong bài Tiếp cận điều trị các bệnh liên quan acid dịch vị.
+#### Phòng ngừa tiên phát: tham khảo phần phòng ngừa loét dạ dày – tá tràng trong bài Tiếp cận điều trị các bệnh liên quan acid dịch vị.
 
-### 5.2. Phòng ngừa xuất huyết tiêu hóa do tăng áp tĩnh mạch cửa
+### Phòng ngừa xuất huyết tiêu hóa do tăng áp tĩnh mạch cửa
 
-#### 5.2.1. Phòng ngừa tiên phát
+#### Phòng ngừa tiên phát
 
 - Phát hiện sớm giãn tĩnh mạch ở người bệnh xơ gan bằng nội soi chẩn đoán. Chưa có giãn tĩnh mạch: nội soi tiêu hóa trên sau 2 – 3 năm (nếu có bằng chứng bệnh tiến triển thì có thể phải nội soi kiểm tra sớm hơn, đặc biệt là khi có biểu hiện mất bù).
 
@@ -5756,7 +5756,7 @@ Chiến lược điều trị an toàn và hiệu quả nhất cho hầu hết c
 
 Hai tác dụng phụ thường gặp nhất của can thiệp động mạch phế quản là đau ngực thoáng qua và khó nuốt. Tuy nhiên, biến chứng đáng sợ nhất là viêm tủy cắt ngang do thiếu máu tủy sống sau khi can thiệp nhầm lên động mạch tủy sống (có thể bắt nguồn từ động mạch phế quản).
 
-### 3.5. Phẫu thuật
+### Phẫu thuật
 
 Phẫu thuật cắt thùy phổi chỉ được chọn lựa để điều trị ho ra máu đe dọa tính mạng, khu trú, không đáp ứng với điều trị (nội soi phế quản hay can thiệp nội mạch). Tỉ lệ tử vong khi phẫu thuật dao động từ 2 – 18% nhưng trong tình huống cấp cứu, tùy theo nghiên cứu có thể từ 25 – 50%.
 
@@ -6106,7 +6106,7 @@ TÀI LIỆU THAM KHẢO
 
 Người bệnh có hội chứng tắc nghẽn hô hấp dưới có thể có các triệu chứng như:
 - Ho, khó thở, khò khè, nặng ngực trong đó quan trọng nhất là khò khè
-- Nhịp thở kéo dài thì thở ra, khám phổi có ran rít và ngáy [2], âm phế bào giảm
+- Nhịp thở kéo dài thì thở ra, khám phổi có ran rít và ngáy, âm phế bào giảm
 - Chức năng hô hấp có thể có tắc nghẽn luồng khí với FEV1/FVC < 70% hoặc giới hạn dưới của bình thường (LLN – Lower Limit of Normal)
 - X-quang phổi có thể thấy hình ảnh ứ khí phế nang.
 
@@ -6229,7 +6229,7 @@ Phác đồ sử dụng adrenalin và truyền dịch nhắm đến mục tiêu:
 
 - Đợt cấp nặng có suy hô hấp và đe dọa tính mạng: nhịp thở > 30 lần/phút; có sử dụng cơ hô hấp phụ, có thay đổi tri giác cấp tính, giảm oxy không cải thiện với điều trị oxy qua mặt nạ venturi hoặc cần $FiO_2$ > 40%; tăng $PaCO_2$ so với giá trị cơ bản tăng lên > 60 mmHg hoặc hiện diện của toan hô hấp (pH ≤ 7,25).
 
-### 3.1.2. Cơn hen cấp
+### Cơn hen cấp
 Hội Hô hấp Việt Nam (GINA) 2020 phân độ nặng cơn hen cấp thành ba mức độ:
 
 - Nhẹ/trung bình:
@@ -6251,8 +6251,8 @@ Hội Hô hấp Việt Nam (GINA) 2020 phân độ nặng cơn hen cấp thành 
 - Đe dọa tính mạng:
     + Lơ mơ, lú lẫn hoặc lồng ngực im lặng.
 
-### 3.2. Thành phần điều trị xử trí đợt cấp COPD và cơn hen cấp
-### 3.2.1. Các thành phần điều trị đợt cấp COPD
+### Thành phần điều trị xử trí đợt cấp COPD và cơn hen cấp
+### Các thành phần điều trị đợt cấp COPD
 - Thở oxy có kiểm soát khi có chỉ định: xem bài Tiếp cận xử trí suy hô hấp
 - Hỗ trợ hô hấp – thở máy không xâm lấn, xâm lấn: xem bài Tiếp cận xử trí suy hô hấp
 - Tối ưu thuốc giãn phế quản
@@ -6261,15 +6261,15 @@ Hội Hô hấp Việt Nam (GINA) 2020 phân độ nặng cơn hen cấp thành 
 - Dùng kháng sinh khi có dấu hiệu nhiễm trùng: xem bài Tiếp cận xử trí nhiễm trùng hô hấp dưới
 - Các điều trị hỗ trợ khác.
 
-### 3.2.2. Các thành phần điều trị cơn hen cấp
+### Các thành phần điều trị cơn hen cấp
 - Thở oxy khi có chỉ định: xem bài Tiếp cận điều trị suy hô hấp
 - Tối ưu hóa thuốc giãn phế quản
 - Sử dụng thuốc kháng viêm corticoid.
 
-### 3.3. Sử dụng thuốc giãn phế quản trong đợt cấp COPD và cơn hen cấp
+### Sử dụng thuốc giãn phế quản trong đợt cấp COPD và cơn hen cấp
 Thuốc giãn phế quản hiện nay chủ yếu thuộc nhóm kích thích $\beta_2$ giao cảm hoặc ức chế đối giao cảm cholinergic.
 
-### 3.3.1. Thuốc kích thích $\beta_2$ giao cảm
+### Thuốc kích thích $\beta_2$ giao cảm
 - Cơ chế tác dụng: hoạt hóa các thụ thể $\beta_2$ tại thành phế quản làm tăng tổng hợp cAMP, gây giãn cơ trơn phế quản và sẽ làm giãn phế quản và tăng thông khí
 
 **Sơ đồ: Hình 16.1. Cơ chế tác dụng của các loại thuốc giãn phế quản**
@@ -6286,7 +6286,7 @@ Thuốc giãn phế quản hiện nay chủ yếu thuộc nhóm kích thích $\b
 - Các thuốc kích thích $\beta_2$ tác dụng ngắn (SABA): phổ biến trên lâm sàng hiện nay là Albuterol (Salbutamol), Fenoterol, Terbutaline
 - Tác dụng phụ thường gặp là run cơ do kích thích thụ thể $\beta_2$ ở cơ vân, nhịp tim nhanh là hậu quả của phản xạ kích thích tim trong giãn mạch ngoại vi, kích thích trực tiếp thụ thể $\beta_2$ ở tâm nhĩ (tim người có thụ thể $\beta_2$ tỉ lệ tương đối cao) và có thể cũng từ sự kích thích thụ thể $\beta_1$ ở cơ tim khi dùng liều cao kích thích $\beta_2$. Tác dụng phụ ít gặp hơn là giảm kali máu do tăng hấp thu kali vào cơ vân, loạn nhịp tim, đau đầu, tăng glucose máu, mất ngủ.
 
-### 3.3.2. Thuốc ức chế đối giao cảm cholinergic
+### Thuốc ức chế đối giao cảm cholinergic
 - Cơ chế tác dụng: acetylcholine gây co thắt phế quản. Thuốc ức chế đối giao cảm cholinergic gắn thụ thể muscarinic của acetylcholine, ngăn cản không cho acetylcholine gắn thụ thể. Kết quả là chống co thắt phế quản và giãn phế quản.
 
 **Sơ đồ: Hình 16.2. Cơ chế tác dụng của thuốc ức chế đối giao cảm cholinergic**
@@ -6489,11 +6489,11 @@ Bảng 16.2. Khởi đầu điều trị kiểm soát hen
 | Có triệu chứng hen hầu như mỗi ngày hoặc thức giấc do hen ≥ 1 lần/tuần đặc biệt khi có bất kỳ nguy cơ nào | ICS liều thấp-LABA duy trì và cắt cơn với ICS-formoterol hoặc điều trị duy trì như thông thường với SABA khi cần<br>HOẶC<br>ICS liều trung bình với SABA khi cần (bước 3) |
 | Lần đầu tiên thể hiện là hen nặng không kiểm soát hoặc đợt cấp hen | OCS ngắn hạn và điều trị duy trì kiểm soát với ICS liều cao hoặc ICS liều TB-LABA (bước 4) |
 
-### 5.2. Điều trị nối tiếp kiểm soát hen
+### Điều trị nối tiếp kiểm soát hen
 
 Sau khi khởi đầu điều trị hen, cần tiếp tục đánh giá kiểm soát hen ở mỗi lần khám. Thay đổi tăng bước hoặc giảm bước điều trị hen tùy thuộc mức độ kiểm soát hen. Đồng thời phải xem xét các yếu tố có thể điều chỉnh được.
 
-### 5.2.1. Hen không kiểm soát bao gồm một hoặc cả hai yếu tố sau
+### Hen không kiểm soát bao gồm một hoặc cả hai yếu tố sau
 
 - Kiểm soát kém triệu chứng (có triệu chứng hoặc thường xuyên sử dụng thuốc cắt cơn, giới hạn hoạt động do hen, thức giấc về đêm do hen)
 - Đợt cấp thường xuyên (≥ 2 lần/năm) cần dùng corticoid đường uống hoặc đợt cấp nặng (≥ 1 lần/năm) cần nhập viện.
@@ -6515,7 +6515,7 @@ Bảng 16.3. Đánh giá kiểm soát triệu chứng của hen
 - Tuân thủ điều trị dưới mức tối ưu: 75% người bệnh hen. Hỏi người bệnh về rào cản khi sử dụng thuốc bao gồm cả chi phí, quan ngại về sự cần thiết và tác dụng phụ.
 - Bệnh đồng mắc: như lo lắng, trầm cảm, béo phì, viêm mũi xoang mạn tính, tắc nghẽn thanh quản cảm ứng (thường biết đến là VCD), GERD, COPD, ngưng thở lúc ngủ do tắc nghẽn, giãn phế quản, bệnh lý tim mạch, gù do loãng xương.
 - Các yếu tố nguy cơ và khởi kích có thể điều chỉnh được: hút thuốc lá, tiếp xúc với môi trường khói thuốc lá, tiếp xúc với môi trường khác tại nhà và nơi làm việc bao gồm dị ứng nguyên, ô nhiễm trong nhà và ngoài nhà, các hóa chất độc hại và các thuốc như ức chế beta hoặc các thuốc kháng viêm non-steroid (NSAID).
-- Sử dụng SABA thường xuyên hoặc quá mức: làm giảm điều hòa và kém đáp ứng với thụ thể beta dẫn đến cần phải sử dụng nhiều hơn. Ngưng đột ngột SABA có thể dẫn đến mất kiểm soát hen. Sử dụng quá mức có thể bị lệ thuộc. Sử dụng ≥ 3 lọ SABA/1 năm liên quan đến tăng nguy cơ khám cấp cứu và nhập viện độc lập với độ nặng [8]. Trong một nghiên cứu đoàn hệ được đăng trên ATS đã cho thấy nguy cơ tử vong do hen bắt đầu tăng lên đáng kể khi sử dụng ≥ 1,4 lọ SABA/tháng bất kể loại nào nhưng nhiều hơn đối với fenoterol so với albuterol. Nguy cơ cao hơn khi phun khí dung.
+- Sử dụng SABA thường xuyên hoặc quá mức: làm giảm điều hòa và kém đáp ứng với thụ thể beta dẫn đến cần phải sử dụng nhiều hơn. Ngưng đột ngột SABA có thể dẫn đến mất kiểm soát hen. Sử dụng quá mức có thể bị lệ thuộc. Sử dụng ≥ 3 lọ SABA/1 năm liên quan đến tăng nguy cơ khám cấp cứu và nhập viện độc lập với độ nặng. Trong một nghiên cứu đoàn hệ được đăng trên ATS đã cho thấy nguy cơ tử vong do hen bắt đầu tăng lên đáng kể khi sử dụng ≥ 1,4 lọ SABA/tháng bất kể loại nào nhưng nhiều hơn đối với fenoterol so với albuterol. Nguy cơ cao hơn khi phun khí dung.
 - Lo lắng, trầm cảm và các vấn đề kinh tế xã hội.
 - Tác dụng phụ của thuốc: tác dụng toàn thân đặc biệt khi sử dụng OCS thường xuyên hoặc kéo dài hoặc sử dụng ICS liều cao kéo dài có thể góp phần vào chất lượng cuộc sống kém và tăng khả năng tuân thủ kém. Khi sử dụng ICS liều cao và đặc biệt là ICS mạnh nếu kĩ thuật hít kém có thể gây ra một số tác dụng phụ tại chỗ như khản tiếng, nấm miệng. Xem xét tương tác thuốc bao gồm nguy cơ ức chế tuyến thượng thận khi sử dụng cùng với thuốc ức chế P450 như itraconazole.
 
@@ -6722,8 +6722,8 @@ Suy hô hấp mạn tính phát triển trong vài ngày hoặc lâu hơn, biể
 
 Các dấu hiệu lâm sàng của thiếu oxy mạn như đa hồng cầu hoặc tâm phế mạn chứng tỏ có nền suy hô hấp mạn tính.
 
-## 3. SINH LÝ – SINH LÝ BỆNH
-### 3.1. Sinh lý hô hấp
+## SINH LÝ – SINH LÝ BỆNH
+### Sinh lý hô hấp
 Hoạt động hô hấp chủ yếu bao gồm ba quá trình: (1) chuyển oxy qua phế nang; (2) vận chuyển oxy đến các mô và (3) lấy $CO_2$ từ máu vào phế nang và sau đó thải ra môi trường. Suy hô hấp có thể xảy ra do trục trặc bất kỳ quá trình nào trong số này.
 
 Trao đổi khí: hô hấp chủ yếu xảy ra tại các đơn vị mao mạch phế nang của phổi, nơi trao đổi oxy và $CO_2$ giữa khí phế nang và máu diễn ra. Sau khi khuếch tán vào máu, các phân tử oxy liên kết thuận nghịch với hemoglobin. Mỗi phân tử hemoglobin chứa bốn vị trí để kết hợp với oxy phân tử; 1 g hemoglobin kết hợp tối đa với 1,36 mL oxy.
@@ -6836,7 +6836,7 @@ Ba bối cảnh thường gặp trên lâm sàng: (1) triệu chứng toàn thâ
 
 Các biểu hiện của tình trạng giảm oxy máu và toan hô hấp chủ yếu là ở hệ thần kinh trung ương (kích thích, khó chịu, lo lắng, thay đổi tính cách, suy giảm ý thức, hôn mê,...) và hệ tim mạch (rối loạn nhịp tim, hạ huyết áp, tăng huyết áp,...).
 
-## 4.2. Lâm sàng
+## Lâm sàng
 
 Tiếp cận một người bệnh suy hô hấp, bước đầu cần đánh giá tình trạng suy hô hấp của người bệnh có nguy hiểm đe dọa tính mạng cần phải hồi sức, đặt nội khí quản hay không. Khám đầy đủ các hệ thống cơ quan và cần chú ý các dấu hiệu cần khám trên người bệnh suy hô hấp như:
 
@@ -6920,13 +6920,13 @@ Oxy liệu pháp được xem là một trong các biện pháp xử trí đầu
 - Điều trị ngắn hạn (ngộ độc CO) hoặc sau phẫu thuật (hồi tỉnh sau gây mê)
 - Điều trị hấp thu tràn khí màng phổi lượng ít, tràn khí dưới da,...
 
-### 5.2.2. Chống chỉ định
+### Chống chỉ định
 Không có chống chỉ định tuyệt đối. Chống chỉ định tương đối như:
 - Người bệnh không đồng ý điều trị oxy liệu pháp
 - Ngộ độc thuốc diệt cỏ paraquat
 - Sử dụng các thiết bị cung cấp oxy (ví dụ: cannula mũi hoặc catheter mũi hầu) cho trẻ sơ sinh hoặc nhũ nhi có nguy cơ tắc nghẽn vùng mũi.
 
-### 5.2.3. Dụng cụ cung cấp oxy
+### Dụng cụ cung cấp oxy
 Các thiết bị cung cấp oxy liệu pháp bao gồm hai thành phần chính:
 - Nguồn cung cấp oxy: bình oxy khí nén, oxy lỏng, máy lọc/cô đặc oxy
 - Dụng cụ phân phối oxy: được phân loại dựa theo:
@@ -7096,17 +7096,17 @@ Các chỉ định lâm sàng của thở NIV:
 - Cai máy thở sau rút nội khí quản
 - Ngưng thở tắc nghẽn khi ngủ, giảm thông khí béo phì, giãn phế quản, xơ phổi,...
 
-### 5.3.2. Chống chỉ định
+### Chống chỉ định
 - Ngưng tim ngưng thở, rối loạn huyết động
 - Tràn khí màng phổi không được điều trị
 - Không có khả năng bảo vệ đường thở, nhiều chất tiết đường hô hấp.
 - Chấn thương, bất thường, phẫu thuật gần đây vùng mặt hoặc đường hô hấp trên
 - Giảm oxy máu nặng, đe dọa tính mạng.
 
-## 5.4. Thông khí cơ học xâm lấn
+## Thông khí cơ học xâm lấn
 Thông khí cơ học xâm lấn là hỗ trợ hô hấp của phổi bằng máy thở cơ học trong trường hợp cung cấp oxy đến phổi bị gián đoạn, thất bại hoặc không đủ thông qua đường thở nhân tạo (nội khí quản, khai khí quản).
 
-### 5.4.1. Chỉ định
+### Chỉ định
 - Ngưng tim ngưng thở hoặc thở nhanh (tần số thở > 35 lần/phút) và mệt cơ hô hấp
 - Rối loạn nhịp kèm với mệt cơ hô hấp hoặc toan hô hấp mới xuất hiện
 - Giảm oxy máu kháng trị ($PaO_2 < 60$ mmHg với $FiO_2$ 100%)
@@ -7115,7 +7115,7 @@ Thông khí cơ học xâm lấn là hỗ trợ hô hấp của phổi bằng m�
 - Bệnh lý thần kinh cơ mới chẩn đoán với dung tích sống < 10 – 15 mL/kg
 - $PaCO_2 > 50$ mmHg với pH < 7,35.
 
-### 5.4.2. Các phương thức thở máy
+### Các phương thức thở máy
 Hỗ trợ thông khí có thể được kiểm soát hoặc bắt đầu từ người bệnh. Trong thông khí có kiểm soát, máy thở cung cấp hỗ trợ độc lập với các nỗ lực hô hấp tự phát của người bệnh. Ngược lại, trong quá trình thở do người bệnh bắt đầu, máy thở cung cấp hỗ trợ để đáp ứng với các nỗ lực hô hấp của chính người bệnh. Những nỗ lực hô hấp của người bệnh có thể được cảm nhận bằng áp lực hoặc cơ chế kích hoạt dòng chảy.
 
 Bài 17. Tiếp cận điều trị suy hô hấp ♦ 281
@@ -7330,9 +7330,9 @@ Nên xem xét những biện pháp điều trị khác như nội soi lồng ng�
 
 Không nên đặt ống dẫn lưu màng phổi vì không giải quyết được vấn đề nhưng lại làm mất dịch lượng nhiều gây tổn thương thận cấp thứ phát, có thể dẫn tới tử vong.
 
-### 3.3. Tràn dịch màng phổi do nhiễm khuẩn
+### Tràn dịch màng phổi do nhiễm khuẩn
 
-#### 3.3.1. Kháng sinh
+#### Kháng sinh
 
 Một tỉ lệ đáng kể người bệnh viêm phổi sẽ có tràn dịch màng phổi cận viêm, nhưng điển hình dịch sẽ thoái lui nếu điều trị kháng sinh phù hợp.
 
@@ -7376,7 +7376,7 @@ Bảng 18.2. Tác nhân nhiễm khuẩn màng phổi mắc phải trong cộng �
 | | - *Klebsiella* spp. |
 | | Kỵ khí |
 
-### 3.3.2. Chọc tháo và dẫn lưu màng phổi
+### Chọc tháo và dẫn lưu màng phổi
 
 Khi tình trạng lâm sàng của người bệnh không cải thiện và tràn dịch màng phổi tiến triển đến tràn dịch màng phổi biến chứng hay mủ màng phổi, đây là thời điểm để tháo dịch màng phổi.
 
@@ -7386,13 +7386,13 @@ Thường đặt ống dẫn lưu có đường kính lớn (28 – 36 Fr) và c
 
 Khi đặt ống dẫn lưu màng phổi thất bại, người bệnh có chỉ định can thiệp ngoại khoa như nội soi màng phổi, bóc vỏ phổi,...
 
-### 3.3.3. Thuốc tiêu sợi huyết
+### Thuốc tiêu sợi huyết
 
 Điều trị thuốc tiêu sợi huyết trong khoang màng phổi ở người bệnh tràn dịch màng phổi cận viêm biến chứng hay mủ màng phổi chỉ nên xem xét theo từng trường hợp cụ thể, khi người bệnh thất bại với kháng sinh và dẫn lưu quy ước và không phù hợp hoặc không muốn phẫu thuật.
 
 Phân tích gộp gồm 12 thử nghiệm lâm sàng ngẫu nhiên đã cho thấy điều trị thuốc tiêu sợi huyết trong khoang màng phổi làm giảm nhu cầu can thiệp phẫu thuật và thất bại điều trị chung, nhưng không có bằng chứng cho thấy thay đổi tỉ lệ tử vong.
 
-## 3.4. Tràn dịch màng phổi do lao
+## Tràn dịch màng phổi do lao
 
 Tiếp cận điều trị kháng lao cho tràn dịch màng phổi do lao cũng tương tự như điều trị kháng lao cho lao phổi hoạt động. Phác đồ gồm 2 tháng tấn công với isoniazid, rifampin, pyrazinamide và ethambutol, tiếp theo là 4 tháng duy trì với rifampin, isoniazid ± ethambutol (có thể thay đổi theo hướng dẫn của Chương trình Chống lao Quốc gia).
 
@@ -7404,7 +7404,7 @@ Hiện tại không đủ chứng cứ ủng hộ dùng thuốc tiêu sợi huy�
 
 Thường người bệnh sẽ hết sốt sau 2 tuần, dịch màng phổi thoái lui sau khoảng 6 tuần, tuy nhiên có thể mất tới 2 tháng để hết sốt và 4 tháng để hết dịch màng phổi.
 
-## 3.5. Tràn dịch màng phổi do ung thư
+## Tràn dịch màng phổi do ung thư
 
 Tràn dịch màng phổi do ung thư có thể là hậu quả của ung thư màng phổi nguyên phát như mesothelioma, nhưng phần lớn là thứ phát do ung thư phổi hay ung thư vú di căn. Triệu chứng thường gặp nhất là khó thở, nhưng khó thở có thể do nhiều nguyên nhân khác, do vậy cần tìm các nguyên nhân gây khó thở trước khi kết luận khó thở do tràn dịch màng phổi.
 
@@ -7438,7 +7438,7 @@ Có thể xem xét sử dụng thuốc tiêu sợi huyết trong màng phổi đ
 >
 > Những người bệnh ung thư phổi có tràn dịch màng phổi do ung thư, nội soi lồng ngực phun bột talc được khuyến cáo thay vì bơm hỗn hợp bột talc qua ống dẫn lưu màng phổi tại giường để xơ hóa màng phổi (nếu không có chống chỉ định với nội soi màng phổi) (Mức 1C)
 
-### 3.6. Tràn dịch màng phổi lành tính tái phát
+### Tràn dịch màng phổi lành tính tái phát
 
 Tràn dịch màng phổi lành tính tái phát ít gặp nhưng có thể xảy ra trong các bệnh lý khác nhau như viêm, nhiễm trùng hoặc các bệnh hệ thống khác (như suy tim sung huyết, tràn dịch màng phổi do xơ gan, sau phẫu thuật ghép phổi, sau phẫu thuật bắc cầu động mạch vành và viêm màng phổi xuất tiết mạn tính).
 
@@ -7771,7 +7771,7 @@ Hình 20.1. Bình xịt định liều pMDI và buồng đệm Nguồn: http://p
 - Túi phồng chứa thuốc
 - Vỉ nhôm chứa thuốc
 
-**Hình 20.3. Dụng cụ hít bột khô Accuhaler® [5]**
+**Hình 20.3. Dụng cụ hít bột khô Accuhaler®**
 
 [Hình: Dụng cụ hít Breezhaler®]
 - Nắp
@@ -7799,7 +7799,7 @@ Hình 20.1. Bình xịt định liều pMDI và buồng đệm Nguồn: http://p
 
 **Hình 20.5. Bình hít hạt mịn Respimat® Nguồn: Hướng dẫn các bước sử dụng Respimat® – Boehringer Ingelheim**
 
-**Sơ đồ: Hình 20.6. Dụng cụ hít bột khô Ellipta® [6]**
+**Sơ đồ: Hình 20.6. Dụng cụ hít bột khô Ellipta®**
 - Open --> Inhale --> Close
 
 Bảng 20.1. Ưu và nhược điểm của các dụng cụ hít
@@ -7908,7 +7908,7 @@ Thở nhiều nhịp: hít vào và thở ra bình thường trong 3 – 4 lần
 9. Làm sạch đầu ngậm bằng khăn giấy khô trước khi đóng nắp đậy
 10. Trượt nắp đậy lên trên hết mức có thể để đậy đầu ngậm
 
-## 3.7. Cách dùng bình hít hạt mịn Respimat®
+## Cách dùng bình hít hạt mịn Respimat®
 
 *Chuẩn bị trước lần sử dụng đầu tiên*
 
@@ -8063,9 +8063,9 @@ Rối loạn lipid máu có liên quan với sự tiến triển của bệnh th
 
 Với lợi ích của các phương pháp trên, việc phối hợp các thuốc điều trị và phòng ngừa bệnh tim mạch cũng có thể được áp dụng cho bệnh thận mạn để phòng ngừa, làm chậm tiến triển của bệnh thận mạn và các biến chứng tim mạch liên quan.
 
-### 3. THEO DÕI VÀ ĐIỀU TRỊ LÀM CHẬM TIẾN TRIỂN BỆNH THẬN MẠN
+### THEO DÕI VÀ ĐIỀU TRỊ LÀM CHẬM TIẾN TRIỂN BỆNH THẬN MẠN
 
-#### 3.1. Theo dõi bệnh thận mạn
+#### Theo dõi bệnh thận mạn
 
 **Bảng 21.1. Tần suất theo dõi bệnh thận mạn theo giai đoạn trong 1 năm**
 
@@ -8081,7 +8081,7 @@ Với lợi ích của các phương pháp trên, việc phối hợp các thu�
 | | G4 15 – 29 | 3 | 3 | 4+ |
 | | G5 < 15 | 4+ | 4+ | 4+ |
 
-#### 3.2. Chiến lược điều trị theo giai đoạn bệnh thận mạn
+#### Chiến lược điều trị theo giai đoạn bệnh thận mạn
 
 Điều trị bệnh thận mạn khác nhau giữa các giai đoạn, mỗi giai đoạn có những mục tiêu khác nhau, gồm điều trị các nguyên nhân có thể đảo ngược, ngăn ngừa hoặc làm chậm tiến triển của bệnh thận mạn, điều trị các biến chứng của suy thận, điều chỉnh liều thuốc thích hợp với độ lọc cầu thận ước đoán, xác định và chuẩn bị đầy đủ để điều trị thay thế thận.
 
@@ -8116,15 +8116,15 @@ Thuốc ức chế men chuyển hoặc ức chế thụ thể angiotensin II gi�
 
 Các phương pháp làm chậm tiến triển của bệnh thận như hạn chế protein, ngừng hút thuốc lá, điều chỉnh toan chuyển hóa mạn bằng bicarbonat, kiểm soát đường huyết làm chậm tiến triển đến tiểu albumin, tiến triển từ tiểu microalbumin sang tiểu protein đại thể. Dùng nhóm thuốc SGLT-2 điều trị đái tháo đường cũng giúp làm chậm tiến triển bệnh thận mạn ở đái tháo đường type 2 thông qua tác động hiệp đồng với ức chế men chuyển hoặc ức chế thụ thể trong việc giảm áp lực cầu thận.
 
-## 4. ĐIỀU TRỊ CÁC BIẾN CHỨNG CỦA BỆNH THẬN MẠN
+## ĐIỀU TRỊ CÁC BIẾN CHỨNG CỦA BỆNH THẬN MẠN
 
 Khi mất chức năng thận tiến triển, hàng loạt biến chứng xảy ra ở người bệnh bệnh thận mạn, bao gồm các rối loạn về nước, điện giải như quá tải thể tích, tăng kali, nhiễm toan chuyển hóa và tăng phospho máu, cũng như các rối loạn hệ thống và hormone như chán ăn, buồn nôn, nôn, mệt mỏi, tăng huyết áp, thiếu máu, suy dinh dưỡng và bệnh xương.
 
-### 4.1. Chế độ ăn uống ở người bệnh bệnh thận mạn
+### Chế độ ăn uống ở người bệnh bệnh thận mạn
 
 Chế độ ăn uống ở người bệnh bệnh thận mạn được khuyến cáo như sau, tuy nhiên cần thay đổi dựa trên nhu cầu của từng người bệnh. Nhìn chung, nhu cầu năng lượng ≥ 35 kcal/kg/ngày, ít hơn nếu trọng lượng cơ thể trên 120% so với bình thường hoặc người bệnh trên 60 tuổi. Trong đó, protein nên được tiết chế 0,8 – 1 g/kg/ngày, chọn loại protein giá trị sinh học cao. Chất béo chiếm 30 – 40% tổng năng lượng nhập, tỉ lệ acid béo bão hòa:không bão hòa nên là 1:1. Cần bổ sung khoảng 20 – 25 g chất xơ mỗi ngày, hạn chế natri dưới 2 g, kali 40 – 70 mEq/ngày, lượng nước nhập vào tùy vào khả năng dung nạp của người bệnh và tính trạng phù của người bệnh.
 
-### 4.2. Quá tải thể tích
+### Quá tải thể tích
 
 Cân bằng thể tích nội mạch và natri thường được duy trì thông qua các cơ chế thăng bằng nội môi đến khi eGFR giảm dưới 10 – 15 mL/phút/1,73 m². Tuy nhiên, ở người bệnh bệnh thận mạn nhẹ và trung bình, mặc dù ở trạng thái cân bằng tương đối, nhưng ít có khả năng đáp ứng khi natri và nước nhập vào quá nhanh, do đó dễ bị quá tải thể tích.
 
@@ -8146,11 +8146,11 @@ Tăng phosphate là biến chứng thường gặp của bệnh thận mạn. Xu
 
 Hạn chế thức ăn nhiều phosphat và dùng chất hấp phụ phosphate đường uống (thuốc gắn kết phospho có nguồn gốc calci, sevelamer hoặc hydroxyt nhôm thời gian ngắn khi phospho tăng nặng > 7 mg/dL), hạn chế sự phát triển của cường tuyến cận giáp thứ phát ở người bệnh bệnh thận mạn. Các thức ăn chứa nhiều phosphate như sữa, các loại hạt (trừ đậu phụ), socola, gan, bia,... Mục tiêu điều trị cần làm giảm nồng độ phospho huyết tương xuống 2,7 – 4,6 mg/dL đối với người bệnh bệnh thận mạn giai đoạn 3 – 4, xuống 3,5 – 5,5 mg/dL và tích số Calci × Phospho < 55 mg²/dL² đối với bệnh thận mạn giai đoạn cuối. Duy trì PTH 50 – 300 pg/mL, tránh phì đại tuyến cận giáp bằng các biện pháp như kiểm soát tình trạng tăng phospho, giảm calci, dùng calcitriol, phẫu thuật cắt tuyến cận giáp nếu kháng với điều trị nội khoa.
 
-## 4.6. Tăng huyết áp
+## Tăng huyết áp
 
 Tăng huyết áp xảy ra ở khoảng 80 – 85% người bệnh mắc bệnh thận mạn. Điều trị tăng huyết áp có ý nghĩa vừa làm chậm tiến triển của bệnh thận mạn (nhất là trong những trường hợp kèm tiểu albumin), vừa làm giảm biến chứng tim mạch. Các trị số huyết áp mục tiêu được cá nhân hóa dựa trên các yếu tố như tuổi tác, bệnh đi kèm, bệnh tim mạch tiềm ẩn, nguy cơ tiến triển của bệnh thận và khả năng dung nạp của từng người bệnh.
 
-## 4.7. Thiếu máu
+## Thiếu máu
 
 Hầu hết người bệnh bệnh thận mạn có thiếu máu đẳng sắc đẳng bào do giảm sản xuất erythropoetin ở thận và giảm đời sống hồng cầu. Thiếu máu xảy ra phổ biến ở người bệnh có độ lọc cầu thận dưới 60 mL/phút/1,73 m².
 
@@ -8358,7 +8358,7 @@ Tắc nghẽn niệu quản có thể do nguyên nhân trong lòng ống (như s
 
 Hình 22.2. Giải phẫu hệ tiết niệu và các vị trí có thể bị tắc nghẽn gây AKI sau thận
 
-### 5. CHẨN ĐOÁN
+### CHẨN ĐOÁN
 
 - AKI được chẩn đoán xác định dựa vào định nghĩa với tốc độ tăng của creatinine HT trong 48 giờ và/hoặc tốc độ giảm nước tiểu theo thời gian.
 
@@ -8733,15 +8733,15 @@ Các yếu tố bảo vệ bao gồm đáp ứng miễn dịch, duy trì hệ th
 
 Các yếu tố ảnh hưởng theo nhiều cách khác nhau lên tần suất của nhiễm trùng tiểu ở nam và nữ, bao gồm khoảng cách rất xa từ lỗ hậu môn đến lỗ niệu đạo ở nam giới, môi trường khô ráo quanh miệng niệu đạo ở nam và niệu đạo ở nam cũng dài. Yếu tố nguy cơ kết hợp với nhiễm trùng tiểu ở nam khỏe mạnh bao gồm có quan hệ tình dục với nữ có nhiễm trùng, quan hệ qua đường hậu môn, không cắt bao quy đầu. Hầu hết dòng vi khuẩn gây nhiễm trùng tiểu ở nam trẻ tuổi đều có độc lực cao, gợi ý rằng đường tiểu ở nam khỏe mạnh có khả năng đề kháng khá cao với nhiễm trùng.
 
-### 3.1.2. Nhóm nhiễm trùng tiểu phức tạp
+### Nhóm nhiễm trùng tiểu phức tạp
 
 Yếu tố làm tăng nguy cơ mắc nhiễm trùng tiểu giống nhau ở nhóm nhiễm trùng tiểu phức tạp và không phức tạp. Yếu tố khởi đầu nhiễm trùng tiểu phức tạp thường do tắc nghẽn, ứ đọng dòng nước tiểu, suy giảm miễn dịch, hay các yếu tố làm giảm khả năng bảo vệ bình thường của đường tiểu. Nhiễm trùng tiểu dễ trở thành nhiễm trùng tiểu phức tạp khi người bệnh giảm khả năng đề kháng, đặt thông tiểu, trào ngược bàng quang niệu quản, tắc nghẽn, giảm bạch cầu và bất thường hệ miễn dịch. Đái tháo đường thường kết hợp nhiều yếu tố làm nhiễm trùng tiểu trở nên phức tạp (bàng quang thần kinh, bất thường đường niệu, protein niệu, suy thận, bệnh mạch máu thận,...). Ngoài ra, người bệnh đái tháo đường dễ gặp các biến chứng: áp-xe thận và quanh thận, hoại tử nhũ thận, viêm bàng quang sinh hơi, viêm thận bể thận sinh hơi. Các yếu tố độc lực của tác nhân gây bệnh ở nhóm nhiễm trùng tiểu phức tạp ít quan trọng hơn ở nhóm nhiễm trùng tiểu không phức tạp. Nhiễm trùng vi khuẩn đa kháng thường gặp ở nhóm nhiễm trùng tiểu phức tạp.
 
-## 3.2. Tác nhân gây bệnh
+## Tác nhân gây bệnh
 
 Tác nhân và độ nhạy cảm của các tác nhân gây nhiễm trùng tiểu thường thay đổi theo thể lâm sàng và vùng địa lý, nhưng nhìn chung chiếm đa số vẫn là các chủng trực khuẩn Gram âm đường ruột di chuyển tới và gây bệnh tại đường niệu.
 
-### 3.2.1. Nhiễm trùng tiểu không phức tạp
+### Nhiễm trùng tiểu không phức tạp
 
 Thường khoảng 70 – 95% do *E.coli* và 5 – 20% do *Staphylococcus saprophyticus*. Các tác nhân khác (*Klebsiella, Proteus, Enterococcus, Citrobacter*,...) chiếm khoảng 5 – 10% (Bảng 23.3). *S. saprophyticus* hiếm gây viêm thận bể thận cấp. Ngoài ra, ở người bệnh nữ trẻ không mang thai, người ta còn phân lập được các tác nhân như *lactobacilli*, enterococci, liên cầu tiêu huyết nhóm B và tụ cầu không tiết coagulase; các tác nhân này được xem là dây nhiễm trong mẫu nước tiểu, trừ trường hợp cấy được với số khúm vi khuẩn cao hoặc người bệnh có kèm triệu chứng.
 
@@ -8812,11 +8812,11 @@ Mặc dù β-lactam uống phổ rộng (cefixime, cefpodoxime, cefprozil, cefac
 
 Điều trị triệu chứng đau tại đường tiểu cũng cần thiết đối với một số trường hợp, nhằm giảm triệu chứng khó chịu của bàng quang. Phenazopyridine thường được sử dụng, nhưng có tác dụng phụ gây buồn nôn và nôn. Ngoài ra còn có phối hợp thêm các thuốc giảm co thắt bàng quang (hyoscyamine), các chất kháng khuẩn đường niệu (methenamine, xanh methylene) và các chất acid hóa nước tiểu (natri phosphate).
 
-## 5.2. Viêm bàng quang cấp ở nữ tái phát
+## Viêm bàng quang cấp ở nữ tái phát
 
 Hầu hết viêm bàng quang tái phát ở người nữ khỏe mạnh thường do nhiễm kéo dài dòng vi khuẩn thường trú trong phân. Nếu nhiễm trùng tái lại trong 1 – 2 tuần sau điều trị, cần nghĩ tới nhóm tác nhân kháng kháng sinh, lúc này cần cấy nước tiểu và đổi kháng sinh thay thế. Nếu nhiễm khuẩn tái lại sau 6 tháng, vẫn có thể sử dụng kháng sinh đầu tay, nhưng nếu đã dùng TMP-SMX thì khả năng kháng thuốc rất cao.
 
-## 5.3. Viêm thận bể thận cấp không phức tạp ở nữ
+## Viêm thận bể thận cấp không phức tạp ở nữ
 
 Viêm thận bể thận cấp là tổn thương có xâm lấn nhu mô, do vậy chọn lựa điều trị cần đạt hiệu quả loại trừ nhanh tác nhân và đạt nhanh nồng độ điều trị trong máu.
 
@@ -9110,11 +9110,11 @@ Sự hiện diện của bệnh thận mạn ảnh hưởng nguy cơ và lợi �
 
 **Hình 24.1. Các yếu tố cần cân nhắc khi đặt mục tiêu HbA1c**
 
-### 5.2.2. Các tác động trực tiếp trên thận của các thuốc hạ đường huyết
+### Các tác động trực tiếp trên thận của các thuốc hạ đường huyết
 
 Một số thuốc hạ đường huyết cũng có tác động trên thận trực tiếp, độc lập với tác dụng hạ đường huyết. Ví dụ, thuốc ức chế SGLT2 giảm tái hấp thu glucose ống thận, giảm cân nặng, giảm huyết áp hệ thống, giảm áp lực trong cầu thận, giảm albumin niệu và làm chậm tiến triển bệnh thận mạn bằng các cơ chế độc lập với tác dụng hạ đường huyết. Hơn nữa, số liệu gần đây ủng hộ quan điểm rằng ức chế SGLT2 giảm stress oxy hóa trong thận > 50% và giảm tình trạng tăng tạo angiotensin cũng như hoạt động của NLRP3 inflammasome. Đồng vận thụ thể Glucagon-like peptide 1 (GLP-1 RA) cũng có tác động trực tiếp trên thận và được báo cáo cải thiện kết cục thận khi so sánh với giả dược. Vì vậy, cần xem xét tác động trên thận khi chọn lựa thuốc hạ đường huyết.
 
-### 5.2.3. Lựa chọn thuốc hạ đường huyết cho người bệnh có bệnh thận mạn
+### Lựa chọn thuốc hạ đường huyết cho người bệnh có bệnh thận mạn
 
 Với người bệnh đái tháo đường type 2 và đã chẩn đoán có bệnh thận mạn, cần quan tâm đến các yếu tố bao gồm các thuốc có thể sử dụng khi độ lọc cầu thận ước đoán giảm, các thuốc làm chậm tiến triển bệnh thận mạn, giảm nguy cơ tim mạch và tác dụng hạ đường huyết. Cần chỉnh liều thuốc khi độ lọc cầu thận ước đoán < 60 mL/phút/1,73 m².
 
@@ -9323,7 +9323,7 @@ Một mẫu nước tiểu đúng để có thể thực hiện xét nghiệm ch
 - Kĩ thuật lấy nước tiểu đúng
 - Bảo quản và vận chuyển nước tiểu đúng.
 
-## 1. LỌ CHỨA NƯỚC TIỂU
+## LỌ CHỨA NƯỚC TIỂU
 
 Các mẫu nước tiểu phải chứa trong lọ/bình sạch, khô và không rò rỉ. Nên dùng các lọ/bình chứa dùng một lần vì nó giảm được nguy cơ dây nhiễm do rửa không sạch. Các lọ/bình chứa này có nhiều kích cỡ và hình dạng khác nhau, từ các túi để lấy mẫu nước tiểu ở trẻ em cho đến các bình chứa lớn cho mẫu nước tiểu 24 giờ. Dùng lọ/bình chức nắp vặn sẽ ít nguy cơ rò rỉ hơn là nắp đậy.
 
@@ -9331,7 +9331,7 @@ Các lọ chứa nước tiểu để thực hiện tổng phân tích nước t
 
 Dùng các lọ chứa vô trùng cho cấy nước tiểu. Cũng nên dùng các lọ chứa vô trùng này cho các trường hợp tổng phân tích nước tiểu nhưng thời gian mẫu đến được phòng xét nghiệm trên 2 giờ (kể từ lúc lấy mẫu).
 
-## 2. CÁC KIỂU LẤY NƯỚC TIỂU
+## CÁC KIỂU LẤY NƯỚC TIỂU
 
 Để lấy được một mẫu nước tiểu đúng đại diện cho tình trạng chuyển hóa của người bệnh thì việc lấy nước tiểu đúng là một điều cần thiết. Một mẫu nước tiểu đúng để thực hiện xét nghiệm cần một số điều kiện chuyên biệt như thời điểm lấy, thời khoảng lấy và kĩ thuật lấy. Điều quan trọng là cần hướng dẫn người bệnh để họ lấy mẫu nước tiểu đúng cách. Các kĩ thuật lấy nước tiểu được liệt kê trong Bảng 25.1.
 
@@ -9354,15 +9354,15 @@ Dùng các lọ chứa vô trùng cho cấy nước tiểu. Cũng nên dùng cá
 | | Tế bào học nước tiểu |
 | Nước tiểu ba ly (three-glass collection) | Nhiễm trùng tiền liệt |
 
-### 2.1. Mẫu nước tiểu bất kỳ
+### Mẫu nước tiểu bất kỳ
 
 Đây là mẫu nước tiểu thường lấy nhất vì dễ thu thập và tiện lợi cho người bệnh. Mẫu nước tiểu bất kỳ có thể lấy bất kỳ thời điểm nào trong ngày, tuy nhiên, giờ lấy nên được ghi lại trên bình chứa (để hỗ trợ cho việc giải thích kết quả). Mẫu nước tiểu bất kỳ thường dùng để xét nghiệm tầm soát xác định các bất thường. Tuy nhiên, có thể sai số do chế độ ăn hoặc vận động thể lực ngay trước khi lấy mẫu. Do đó, người bệnh thường được yêu cầu lấy thêm một mẫu có kiểm soát điều kiện.
 
-### 2.2. Mẫu nước tiểu đầu tiên buổi sáng
+### Mẫu nước tiểu đầu tiên buổi sáng
 
 Mặc dù mẫu nước tiểu này đòi hỏi người bệnh phải đến phòng xét nghiệm thêm một lần nữa, tuy nhiên đây là mẫu nước tiểu lý tưởng cho các xét nghiệm tầm soát. Cách thức này cũng giúp phòng ngừa xét nghiệm thai âm tính giả và giúp đánh giá tiểu protein tư thế. Mẫu nước tiểu đầu tiên buổi sáng là mẫu nước tiểu cô đặc, do đó, giúp phát hiện được các thành tố có thể không có trong mẫu nước tiểu bất kỳ. Người bệnh nên được hướng dẫn lấy mẫu nước tiểu ngay sau khi ngồi dậy và đưa đến phòng xét nghiệm trong vòng 2 giờ hay giữ lạnh.
 
-### 2.3. Mẫu nước tiểu 24 giờ (hay mẫu nước tiểu thời khoảng)
+### Mẫu nước tiểu 24 giờ (hay mẫu nước tiểu thời khoảng)
 
 Đo lường chính xác lượng hóa chất trong nước tiểu thường cần thiết hơn là chỉ ghi nhận sự hiện diện trong nước tiểu. Cần giữ nước tiểu đúng cách và cẩn thận để kết quả định lượng được chính xác. Nhiều chất hòa tan thay đổi trong ngày như catecholamine, 17-hydroxysteroids và điện giải. Những chất này có nồng độ thấp nhất vào sáng sớm và cao nhất vào buổi trưa. Khi nồng độ các chất cần đo trong nước tiểu thay đổi trong ngày và thay đổi với hoạt động trong ngày như tập thể dục, ăn uống và chuyển hóa cơ thể thì cần phải lấy nước tiểu 24 giờ. Nếu nồng độ các chất cần đo hằng định thì chỉ cần lấy nước tiểu trong một khoảng thời gian ngắn. Người bệnh cần được hướng dẫn lấy nước tiểu thời khoảng.
 
@@ -9438,7 +9438,7 @@ g. Dán nhãn vào lọ chứa, ghi tên và thời gian lấy mẫu. Đặt m�
 
 **Hình 25.2. Kĩ thuật lấy nước tiểu giữa dòng dành cho nam và nữ (Nguồn: Clinical Nursing Skills and Techniques. 9th edition)**
 
-### 3.3. Kĩ thuật lấy nước tiểu qua thông niệu đạo lưu (sonde Foley)
+### Kĩ thuật lấy nước tiểu qua thông niệu đạo lưu (sonde Foley)
 
 Kĩ thuật này dành cho các người bệnh được đặt thông niệu đạo lưu (sonde Foley). Gồm các bước sau:
 

@@ -216,7 +216,7 @@ Kiểu đau là yếu tố then chốt trong việc đánh giá khả năng mắ
 
 Đau kiểu xé, như dao đâm thường gặp ở những bệnh nhân có bóc tách động mạch chủ cấp. Đau kiểu nóng rát gợi ý bệnh trào ngược dạ dày-thực quản nhưng cũng có thể xảy ra ở bệnh nhân thiếu máu cục bộ cơ tim.
 
-## 2.2. Vị trí đau và hướng lan
+## Vị trí đau và hướng lan
 
 Đau sau xương ức lan lên cổ, hàm, vai hoặc cánh tay điển hình cho đau thắt ngực do thiếu máu cục bộ cơ tim. Đau thắt ngực ít khi khu trú chỉ bằng một đầu ngón tay. Đau thắt ngực cũng có thể đau ở thượng vị nhưng hiếm khi đau vượt quá hàm dưới hoặc dưới rốn.
 
@@ -224,11 +224,11 @@ Kiểu đau là yếu tố then chốt trong việc đánh giá khả năng mắ
 
 Đau ngực dữ dội lan ra sau lưng, đặc biệt giữa hai xương bả vai, nên nghĩ đến bóc tách động mạch chủ cấp.
 
-## 2.3. Yếu tố khởi phát và thời gian đau
+## Yếu tố khởi phát và thời gian đau
 
 Đau ngực do thiếu máu cục bộ cơ tim thường nặng dần trong vài phút, tăng khi gắng sức, giảm khi nghỉ ngơi. Ngược lại, đau ngực có cường độ đạt đỉnh ngay từ đầu thường gợi ý bóc tách động mạch chủ, thuyên tắc phổi, tràn khí màng phổi tự phát. Đau ngực chỉ kéo dài một vài giây hoặc hằng định về cường độ trong một thời gian dài (nhiều giờ đến nhiều ngày) hiếm khi do thiếu máu cục bộ cơ tim. Đau ngực do bệnh trào ngược dạ dày-thực quản thường xảy ra vào sáng sớm do lúc đó không còn thức ăn để trung hòa acid dạ dày.
 
-## 2.4. Yếu tố tăng hay giảm đau
+## Yếu tố tăng hay giảm đau
 
 Bệnh nhân đau ngực do thiếu máu cục bộ cơ tim thường thích ngồi nghỉ ngơi hoặc tạm dừng đi bộ để giảm đau.
 
@@ -238,23 +238,23 @@ Bệnh nhân đau ngực do thiếu máu cục bộ cơ tim thường thích ng�
 
 Đau khởi phát do ăn uống thường do các nguyên nhân tiêu hóa như loét dạ dày, viêm túi mật, viêm tụy. Tuy nhiên, ở những bệnh nhân có bệnh động mạch vành nặng, sự tái phân bố máu đến nội tạng sau bữa ăn có thể khởi phát cơn đau thắt ngực sau ăn. Đau do bệnh trào ngược dạ dày-thực quản có thể khởi phát do rượu, một số loại thức ăn hoặc tư thế nằm ngửa. Đau ngực do bệnh trào ngược dạ dày-thực quản hoặc loét dạ dày thường giảm khi dùng thuốc giảm tiết acid dạ dày và thường không liên quan đến gắng sức. Đau ngực giảm trong vòng vài phút khi dùng nitroglycerin gợi ý thiếu máu cục bộ cơ tim, tuy nhiên cũng có thể gặp trong co thắt thực quản.
 
-## 2.5. Triệu chứng kèm theo
+## Triệu chứng kèm theo
 
 Các triệu chứng kèm theo trong thiếu máu cục bộ cơ tim bao gồm: vã mồ hôi, khó thở, buồn nôn, mệt mỏi, choáng váng, ợ hơi. Khó thở có thể gặp trong nhiều bệnh cảnh khác nhau gây đau ngực nên không giúp chẩn đoán phân biệt, tuy nhiên khó thở là dấu hiệu gợi ý các nguyên nhân đau ngực do bệnh tim phổi. Suy hô hấp khởi phát đột ngột cần nghĩ đến thuyên tắc phổi, tràn khí màng phổi tự phát. Ho ra máu có thể xảy ra ở bệnh nhân thuyên tắc phổi, trong khi ho khạc đàm bọt hồng thường gặp trong suy tim nặng. Sự xuất hiện của ngất hoặc tiền ngất cần nghĩ đến thuyên tắc phổi, bóc tách động mạch chủ, rối loạn nhịp do thiếu máu cục bộ cơ tim. Mặc dù buồn nôn và nôn thường gợi ý bệnh lý tiêu hóa nhưng cũng có thể xảy ra trong bệnh cảnh nhồi máu cơ tim (thường là nhồi máu cơ tim thành dưới) do kích hoạt phản xạ phế vị hoặc kích thích các thụ thể thất trái trong phản xạ Bezold – Jarisch.
 
-## 3. TIỀN CĂN
+## TIỀN CĂN
 
 Tiền căn cần chú ý đánh giá các yếu tố nguy cơ bệnh mạch vành (hút thuốc lá, tăng huyết áp, đái tháo đường, rối loạn lipid máu...), các yếu tố nguy cơ của thuyên tắc huyết khối tĩnh mạch (ung thư, bất động, nằm lâu, hậu phẫu...) hoặc các bệnh lý liên quan (bệnh mạch vành, bệnh tự miễn, bệnh tiêu hóa, hội chứng Marfan, trầm cảm...). Những bệnh nhân trẻ tuổi thường ít có nguy cơ của bệnh lý mạch vành cần khai thác thêm tiền căn sử dụng thuốc gây nghiện (cocaine).
 
-## 4. KHÁM THỰC THỂ
+## KHÁM THỰC THỂ
 
 Khám thực thể cung cấp thêm thông tin để xác định nguyên nhân đau ngực và phát hiện các bệnh lý liên quan. Tuy nhiên, khám thực thể có thể bình thường ở những bệnh nhân bị hội chứng vành cấp.
 
-## 4.1. Tổng quát
+## Tổng quát
 
 Khám tổng quát giúp đánh giá ban đầu mức độ nặng của bệnh. Bệnh nhân bị nhồi máu cơ tim hoặc bệnh tim phổi cấp tính thường lo lắng, khó chịu, xanh tím, vã mồ hôi. Hình dạng cơ thể đôi khi cũng giúp ích. Bệnh nhân hội chứng Marfan thường là nam giới, trẻ tuổi, cao, gầy với tràn khí màng phổi tự phát.
 
-## 4.2. Sinh hiệu
+## Sinh hiệu
 
 Các dấu hiệu sinh tồn như: mạch, huyết áp, nhiệt độ, tần số thở hay độ bão hòa Oxy trong máu ngoại vi (chỉ số $\text{SpO}_2$) rất quan trọng và cần thiết trong đánh giá tình trạng, chẩn đoán cũng như thái độ xử trí bệnh nhân. Những dấu hiệu sinh tồn cần được theo dõi và đánh giá thường xuyên theo diễn tiến của bệnh nhân.
 
@@ -264,11 +264,11 @@ Bóc tách động mạch chủ cấp thường đi kèm tình trạng tăng huy
 
 Nhịp nhanh xoang là biểu hiện quan trọng của thuyên tắc phổi diện rộng. Nhịp tim nhanh và giảm oxy gợi ý nguyên nhân về phổi. Sốt nhẹ không phải là dấu hiệu đặc hiệu vì có thể gặp trong nhồi máu cơ tim hoặc thuyên tắc huyết khối kèm nhiễm trùng.
 
-## 4.3. Phổi
+## Phổi
 
 Khám phổi giúp xác định các nguyên nhân đau ngực liên quan đến phổi như: viêm phổi, tràn khí màng phổi. Suy thất trái và các biến chứng cơ học cấp do nhồi máu cơ tim có thể dẫn đến phù phổi cấp.
 
-## 4.4. Tim
+## Tim
 
 Xung động tĩnh mạch cảnh thường bình thường ở bệnh nhân hội chứng vành cấp nhưng cũng có thể bất thường trong chèn ép tim hoặc suy thất phải cấp tính. Khám tim có thể nghe được tiếng T3, T4 trong suy tim. Âm thổi của hở van hai lá hoặc âm thổi thô ráp của thông liên thất có thể gợi ý đến biến chứng cơ học của nhồi máu cơ tim cấp. Âm thổi của hở van động mạch chủ có thể là biến chứng của bóc tách động mạch chủ đoạn lên. Các âm thổi khác giúp gợi ý bệnh tim nền làm nặng thêm tình trạng thiếu máu cục bộ cơ tim như hẹp van động mạch chủ, bệnh cơ tim phì đại... Tiếng cọ màng ngoài tim gặp trong viêm màng ngoài tim giai đoạn đầu khi chưa có tràn dịch màng ngoài tim.
 
@@ -294,23 +294,23 @@ Cần thăm khám kỹ lưỡng các sang thương da toàn thân, đặc biệt
 
 Điện tâm đồ đóng vai trò then chốt trong việc xác định bệnh nhân đau ngực do thiếu máu cục bộ cơ tim cũng như phát hiện các biến chứng tim mạch của các bệnh lý khác. Điện tâm đồ cần thực hiện trong vòng 10 phút sau nhập viện và nên đo lặp lại mỗi 30-60 phút ở những bệnh nhân nghi ngờ hội chứng vành cấp. Hình ảnh đoạn ST chênh xuống hoặc T âm sâu, đối xứng trên điện tâm đồ giúp gợi ý thiếu máu cục bộ cơ tim. Tuy nhiên, cần lưu ý rằng độ nhạy của điện tâm đồ đo lúc nghỉ trong chẩn đoán thiếu máu cục bộ cơ tim chỉ đạt khoảng 20%. Bất thường về ST, T có thể xảy ra trên nhiều bệnh cảnh khác nhau như: thuyên tắc phổi, phì đại thất trái, viêm màng ngoài tim, viêm cơ tim, rối loạn điện giải, rối loạn chuyển hóa. Tình trạng tăng thông khí trong rối loạn hoảng sợ có thể dẫn đến các bất thường về ST, T không đặc hiệu. Thuyên tắc phổi thường có biểu hiện nhịp nhanh xoang, có thể có trục lệch phải, sóng S ở chuyển đạo DI, sóng Q và T ở chuyển đạo DIII. ST chênh lên lan tỏa không theo giải phẫu mạch vành và đoạn PR chênh lõm xuống giúp phân biệt viêm màng ngoài tim với nhồi máu cơ tim cấp.
 
-## 5.2. X quang ngực
+## X quang ngực
 
 X quang ngực đóng vai trò quan trọng trong việc phát hiện các bất thường về phổi như viêm phổi, áp-xe phổi, tràn khí màng phổi hay u phổi. X quang ngực thường bình thường ở bệnh nhân hội chứng vành cấp nhưng cũng có thể thấy được hình ảnh phù phổi cấp. Ngoài ra, X quang ngực còn có thể thấy được trung thất dãn rộng trong bóc tách động mạch chủ, dấu hiệu Hampton hoặc Westermark trong thuyên tắc phổi, vôi hóa màng ngoài tim trong viêm màng ngoài tim mạn.
 
-## 5.3. Siêu âm tim
+## Siêu âm tim
 
 Ở những bệnh nhân chưa có chẩn đoán xác định, đặc biệt bệnh nhân trên hình ảnh điện tâm đồ có dạng ST chênh lên không đặc hiệu, triệu chứng đau ngực hay khó thở đang tiến triển, rối loạn huyết động học (mạch nhanh, huyết áp tụt hay huyết áp kẹp), siêu âm tim giúp phát hiện những rối loạn vận động vùng gợi ý đến thiếu máu tim cục bộ cấp tính hoặc chèn ép tim cấp trong tràn dịch màng ngoài tim ở bệnh nhân viêm màng ngoài tim. Siêu âm tim qua thành ngực có thể phát hiện dấu hiệu bóc tách động mạch chủ nhưng có độ nhạy thấp.
 
-## 5.4. Điện tâm đồ gắng sức
+## Điện tâm đồ gắng sức
 
 Điện tâm đồ gắng sức thường được sử dụng để phân tầng nguy cơ mắc bệnh động mạch vành ở những bệnh nhân đánh giá ban đầu chưa tìm được nguyên nhân gây đau ngực và có nguy cơ thấp mắc hội chứng vành cấp. Vì đau ngực đang tiến triển là chống chỉ định của nghiệm pháp gắng sức nên điện tâm đồ gắng sức thường được dùng để chẩn đoán bệnh lý động mạch vành mạn.
 
-## 5.5. Chụp cắt lớp vi tính động mạch vành (CT)
+## Chụp cắt lớp vi tính động mạch vành (CT)
 
 Chụp cắt lớp vi tính động mạch vành có độ nhạy cao trong phát hiện bệnh lý động mạch vành. Chụp cắt lớp vi tính cũng giúp loại trừ bóc tách động mạch chủ, tràn dịch màng ngoài tim, thuyên tắc phổi.
 
-## 5.6. Chụp cộng hưởng từ (MRI)
+## Chụp cộng hưởng từ (MRI)
 
 Chụp cộng hưởng từ tim là một phương tiện không xâm lấn giúp đánh giá chức năng và cấu trúc của tim cũng như các mạch máu trong lồng ngực. Chụp cộng hưởng từ tim có thể phát hiện sớm nhồi máu cơ tim, xác định chính xác vùng hoại tử cơ tim, chẩn đoán các dạng bệnh cơ tim. Mặc dù ít được sử dụng trong đánh giá cấp cứu đau ngực nhưng chụp cộng hưởng từ tim có thể giúp đánh giá cấu trúc tim ở những bệnh nhân tăng troponin không do bệnh động mạch vành. Chụp cộng hưởng từ cũng cho phép đánh giá chính xác bóc tách động mạch chủ.
 
@@ -384,47 +384,47 @@ Bệnh nhân khởi phát đau đột ngột, dữ dội ngay từ đầu và k�
 
 Khám thực thể có thể thấy tăng huyết áp, âm thổi của hở van động mạch chủ, mất mạch ngoại biên.
 
-## 6.4. Thuyên tắc phổi
+## Thuyên tắc phổi
 
 Đau ngực kiểu màng phổi khởi phát đột ngột, có thể đau kiểu đè ép trong thuyên tắc phổi diện rộng, thường đau một bên ngực, có thể đau sau xương ức, kèm khó thở. Bệnh nhân có thể ho ra máu, vã mồ hôi.
 
 Khám thực thể có thể thấy thở nhanh nông, nhịp tim nhanh, tím tái, tụt huyết áp.
 
-## 6.5. Tăng áp động mạch phổi
+## Tăng áp động mạch phổi
 
 Đau ngực dưới xương ức kiểu đè ép, thường khởi phát khi gắng sức, kèm khó thở.
 
 Khám có thể thấy các dấu hiệu của suy tim phải.
 
-## 6.6. Viêm phổi, màng phổi
+## Viêm phổi, màng phổi
 
 Đau ngực kiểu màng phổi, đau một bên kèm theo khó thở, ho, sốt.
 
 Khám phổi ghi nhận có ran nổ, có thể có tiếng cọ màng phổi.
 
-## 6.7. Tràn khí màng phổi
+## Tràn khí màng phổi
 
 Đau ngực kiểu màng phổi một bên khởi phát đột ngột kèm khó thở.
 
 Khám thấy âm phế bào giảm ở bên có tràn khí màng phổi.
 
-## 6.8. Loét dạ dày-tá tràng
+## Loét dạ dày-tá tràng
 
 Đau thượng vị hoặc sau xương ức kiểu nóng rát, liên quan đến bữa ăn, giảm đau khi ăn hoặc dùng antacid.
 
-## 6.9. Bệnh trào ngược dạ dày-thực quản
+## Bệnh trào ngược dạ dày-thực quản
 
 Gây viêm thực quản, co thắt thực quản, đau sau xương ức hoặc thượng vị kiểu nóng rát, xảy ra sau khi ăn và khi nằm ngửa, kèm ợ hơi, ợ chua, khó tiêu; giảm đau khi sử dụng antacid hoặc nitroglycerin (nếu có co thắt thực quản).
 
-## 6.10. Bệnh túi mật
+## Bệnh túi mật
 
 Thường đau quặn bụng vùng thượng vị hoặc hạ sườn phải xảy ra sau ăn.
 
-## 6.11. Đau thành ngực
+## Đau thành ngực
 
 Thường đau nhói, khu trú tại một vùng nhỏ trên thành ngực, đau tăng khi ấn vào, khi ho, hít thở hoặc cử động. Viêm dây thần kinh liên sườn do *Herpes zoster* gây tăng cảm và đau theo khoanh da, lan theo rễ thần kinh, xuất hiện bóng nước tại chỗ viêm.
 
-## 6.12. Đau ngực do nguyên nhân tâm lý
+## Đau ngực do nguyên nhân tâm lý
 
 Thường gặp ở bệnh nhân nữ dưới 40 tuổi, có tình trạng lo lắng căng thẳng, tiền căn trầm cảm hoặc cơn hoảng loạn. Cảm giác ê ẩm vùng mỏm tim hoặc sau xương ức kéo dài hàng giờ, có lúc nhói lên $1 - 2$ giây, có thể ấn đau vùng trước tim. Bệnh nhân còn cảm thấy mệt, hồi hộp, khó thở, thở nhanh, chóng mặt, tê đầu chi.
 
@@ -444,7 +444,7 @@ Thường gặp ở bệnh nhân nữ dưới 40 tuổi, có tình trạng lo l�
 | **Thiếu máu cục bộ cơ tim** | **Đau thành ngực** |
 | Liên quan đến gắng sức<br>Xảy ra khi gắng sức<br>Đau từng cơn<br>Đau lan<br>Không điểm đau thành ngực | Liên quan đến tư thế<br>Thường đau nhiều hơn khi nghỉ<br>Đau kéo dài liên tục<br>Đau khu trú<br>Có điểm đau thành ngực |
 
-## 7. SƠ ĐỒ TIẾP CẬN BỆNH NHÂN ĐAU NGỰC
+## SƠ ĐỒ TIẾP CẬN BỆNH NHÂN ĐAU NGỰC
 
 **Sơ đồ: Sơ đồ tiếp cận bệnh nhân đau ngực**
 - Bệnh sử --> Hoàn cảnh khởi phát, kiểu đau, cường độ, vị trí, hướng lan, thời gian, yếu tố tăng giảm đau, triệu chứng đi kèm --> Khám thực thể --> Tổng quát, sinh hiệu, phổi, tim, bụng, mạch máu, cơ xương khớp
@@ -458,7 +458,7 @@ Thường gặp ở bệnh nhân nữ dưới 40 tuổi, có tình trạng lo l�
 
 **Sơ đồ 1. Sơ đồ tiếp cận bệnh nhân đau ngực**
 
-## 8. KẾT LUẬN
+## KẾT LUẬN
 
 Đau ngực gây ra do nhiều bệnh lý khác nhau với các đặc điểm và tính chất khác nhau. Khai thác bệnh sử, tiền căn và thăm khám thực thể cẩn thận giúp gợi ý chẩn đoán nguyên nhân. Đau ngực có thể là biểu hiện của tình trạng bệnh cấp tính, nguy hiểm đến tính mạng. Do đó, việc nắm rõ các bước tiếp cận giúp đưa ra quyết định nhanh chóng và kịp thời.
 
@@ -630,13 +630,13 @@ ThS.BS. Trần Đại Cường, TS.BS. Hoàng Văn Sỹ
 
 ## NỘI DUNG BÀI GIẢNG
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Hồi hộp, đánh trống ngực là một cảm giác chủ quan của bệnh nhân, được mô tả như là cảm giác tim đập mạnh, nhanh hoặc không đều và gây cảm giác khó chịu ở tim. Hồi hộp được định nghĩa là khi bệnh nhân cảm nhận nhịp tim đập của chính mình. Bệnh nhân có thể mô tả cảm giác như rung động nhanh trong tim, tim đập liên hồi, đập mạnh hoặc cảm giác rung rinh ở vùng cổ ngực, cũng có khi làm cảm giác “hụt nhịp tim”. Cảm giác này có thể ngắt quãng hay liên tục, đều hay không đều. Hồi hộp, đánh trống ngực thường được ghi nhận khi bệnh nhân đang nghỉ ngơi yên lặng trong thời điểm đó các kích thích khác là tối thiểu.
 
 Hồi hộp là một lý do khám bệnh thường gặp ở cả phòng khám chăm sóc sức khỏe ban đầu cũng như phòng khám tim mạch, chiếm đến 16% trường hợp bệnh nhân đến khám. Nguyên nhân của hồi hộp rất đa dạng, bao gồm bệnh lý ở tim (43%), tâm thần kinh (31%) và có đến khoảng 16% không rõ nguyên nhân. Mặc dù nhiều bệnh nhân hồi hộp là do rối loạn tâm thần kinh hoặc những tình trạng lành tính, cũng cần lưu ý những bệnh lý hoặc tình trạng rối loạn nhịp nguy hiểm có thể gây tử vong. Khám lâm sàng cần thận và đánh giá đầy đủ, đôi khi cần làm các xét nghiệm xâm lấn để đưa ra chẩn đoán chính xác là quan trọng. Nhiều bệnh nhân có các triệu chứng diễn ra không liên tục, do đó khai thác bệnh sử đóng vai trò quan trọng.
 
-## 2. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Hồi hộp có thể do rối loạn nhịp tim, nhịp nhanh xoang. Hồi hộp cũng có thể liên quan đến một bệnh lý khác ngoài tim hay các rối loạn tâm thần kinh hoặc do cảm giác lo lắng ở bệnh nhân có nhịp xoang bình thường. Trên thực tế, thường cần phân biệt giữa các rối loạn nhịp tim như nhanh xoang hoặc ngoại tâm thu (ngoại tâm thu nhĩ hoặc ngoại tâm thu trọng như nhịp nhanh kịch phát trên thất hay nhịp nhanh thất. Nghiên cứu của Weber và Kapoor trên 190 bệnh nhân hồi hộp vào khoa cấp cứu/phòng khám hoặc nhập viện ghi nhận nguyên nhân do tim là 43,2% (68% là các rối loạn nhịp nghiêm trọng, 25% là ngoại tâm thu nhĩ hoặc thất) trong khi đó nguyên nhân tâm thần kinh chiếm 30,5%. Trong số các bệnh nhân ngoại trú (28% trường hợp), nguyên nhân hồi hộp do tâm thần kinh chiếm 45% trong khi do tim chỉ 21%. Một nghiên cứu khác trên 127 bệnh nhân ngoại trú có hồi hộp ghi nhận rối loạn nhịp tim chiếm 65%, tuy nhiên nếu bỏ các trường hợp nhanh xoang hoặc ngoại tâm thu thì tỷ lệ này chỉ còn 19%. Vì vậy, có thể thấy chỉ có một số trường hợp bệnh nhân hồi hộp có bệnh lý tim mạch nặng tiềm ẩn trong khi đa số các nguyên nhân tương đối lành tính.
 
@@ -669,11 +669,11 @@ Bảng 2. Các nguyên nhân và đặc điểm hồi hộp, đánh trống ng�
 | Nhiễm độc giáp | Dấu hiệu gợi ý: cảm giác lo lắng, kích thích, nóng, đổ mồ hôi, sụt cân, tiêu chảy, tăng phản xạ và các dấu hiệu khác của cường giáp, khởi phát có thể qua nhiều tuần, nhiều tháng. Có thể có hình ảnh nhịp nhanh xoang, rung nhĩ hoặc rối loạn nhịp thất trên điện tâm đồ 12 chuyển đạo. Xác định bằng xét nghiệm tăng FT4 và/hoặc FT3 kèm giảm TSH. |
 | U tủy thượng thận (hiếm) | Dấu hiệu gợi ý: có những cơn đột ngột cảm thấy lo lắng, sợ hãi, nặng ngực, vã mồ hôi, đau đầu và tăng huyết áp. <br> Xác định bằng xét nghiệm sớm catecholamines hoặc free metanephrine tăng trong máu và nước tiểu sau cơn. |
 
-## 3. LÂM SÀNG
+## LÂM SÀNG
 
 Các thông tin lâm sàng là rất quan trọng, đặc biệt khai thác bệnh sử của bệnh nhân sẽ cung cấp cho bác sĩ rất nhiều thông tin có giá trị để chẩn đoán chính xác nguyên nhân. Vì vậy, trong thăm khám cần phải tạo cảm giác thoải mái, tin cậy, phải để bệnh nhân mô tả các triệu chứng với ngôn ngữ của họ trước khi dùng các câu hỏi đóng để xác nhận lại vấn đề, tập trung vào việc phát hiện ra các trường hợp cần các xét nghiệm nhằm chẩn đoán các rối loạn nhịp nghiêm trọng cũng như việc phát hiện ra các rối loạn tâm thần kinh cũng có ích cho bệnh nhân, kể cả trường hợp không liên quan đến triệu chứng hồi hộp.
 
-### 3.1. Triệu chứng báo động
+### Triệu chứng báo động
 
 Phần lớn các nghiên cứu về giá trị của bệnh sử trong phân biệt các rối loạn nhịp tim lành tính với các rối loạn nhịp nguy hiểm (ví dụ như rung nhĩ, nhanh thất) đều không cho thấy một tiêu chuẩn rõ ràng. Tuy nhiên, khi bệnh nhân có những dấu hiệu/triệu chứng trên lâm sàng cho thấy rằng cần phải đánh giá sâu hơn vì nguy cơ rối loạn nhịp tim nguy hiểm. Những dấu hiệu/triệu chứng bao gồm:
 
@@ -683,7 +683,7 @@ Phần lớn các nghiên cứu về giá trị của bệnh sử trong phân bi
 - Sử dụng các thuốc gây kéo dài khoảng QT, ví dụ như methadone, các tác nhân chống rối loạn nhịp hoặc các thuốc chống loạn thần. QT dài mắc phải có thể dẫn đến các rối loạn nhịp thất nguy hiểm.
 - Tiền căn bản thân có bệnh tim, bao gồm bệnh động mạch vành, bệnh tim bẩm sinh, bệnh van tim, bệnh cơ tim phì đại hoặc bệnh cơ tim dãn nở - đây là yếu tố tiên lượng các rối loạn nhịp tim nghiêm trọng. Trong khi đó, không có tiền căn bệnh lý tim mạch hoặc các triệu chứng bệnh lý tim như đau ngực, khó thở ít giúp chẩn đoán hơn bởi vì các trường hợp này thường gặp ở bệnh nhân rối loạn hoảng loạn.
 
-## 3.2. Hỏi bệnh sử và tiền căn
+## Hỏi bệnh sử và tiền căn
 
 Hỏi bệnh sử cần khai thác các thông tin về biểu hiện đặc trưng của hồi hộp, các cảm giác kết hợp, cơn khởi đầu hồi hộp khi bệnh nhân bao nhiêu tuổi.
 
@@ -713,7 +713,7 @@ Hỏi chi tiết về vấn đề điều trị, các thuốc đang dùng, lưu 
 
 Đánh giá và khai thác tiền căn về các rối loạn tâm thần kinh, bao gồm: rối loạn lo âu, trầm cảm, rối loạn lưỡng cực, hội chứng sang chấn sau chấn thương (PTSD), rối loạn hoảng loạn, rối loạn dạng cơ thể.
 
-## 3.3. Thăm khám
+## Thăm khám
 
 Bệnh nhân đến bệnh viện khi đã qua cơn hồi hộp, thăm khám trong cơn thường ít khi thực hiện được. Tuy nhiên, khám thực thể có thể giúp xác định một số vấn đề bao gồm các bệnh lý tim mạch tiềm ẩn hoặc các bệnh lý khác có thể gây hồi hộp, ví dụ như: cường giáp, thiếu máu...
 
@@ -759,7 +759,7 @@ Bảng 4. Giá trị của các dữ liệu lâm sàng hồi hộp do rối lo�
 
 LR+: tỉ số dương tính khả dĩ (tức là tỉ số của tỉ lệ dương tính thật và tỉ lệ dương tính giả)
 
-## 4. CẬN LÂM SÀNG
+## CẬN LÂM SÀNG
 
 **4.1. Điện tâm đồ 12 chuyển đạo:** là phương pháp thăm dò cơ bản ban đầu giúp phát hiện một số bệnh lý tim như thiếu máu cục bộ cơ tim, phì đại thất trái có thể gợi ý nguyên nhân như: tăng huyết áp, bệnh cơ tim phì đại... Vai trò quan trọng của điện tâm đồ 12 chuyển đạo là có thể đánh giá cũng như phát hiện một số rối loạn nhịp tim hoặc các yếu tố nguy cơ đi kèm như: hội chứng kích thích sớm Wolff-Parkinson-White, hội chứng QT dài, Brugada, blốc nhĩ thất, ngoại tâm thu thất, rung nhĩ, nhịp nhanh trên thất hoặc nhanh thất...
 
@@ -771,7 +771,7 @@ LR+: tỉ số dương tính khả dĩ (tức là tỉ số của tỉ lệ dư�
 
 **4.5. Thăm dò điện sinh lý:** là một biện pháp xâm lấn, có thể giúp chẩn đoán cũng như điều trị các bất thường về nhịp tim, giúp phân tích chi tiết về cơ chế tiềm ẩn của các rối loạn nhịp tim cũng như vị trí chính xác phát sinh loạn nhịp.
 
-## 5. TIẾP CẬN CHẨN ĐOÁN
+## TIẾP CẬN CHẨN ĐOÁN
 
 Bệnh nhân hồi hộp nên được đánh giá cẩn thận bằng khai thác bệnh sử - tiền căn, khám thực thể và thực hiện điện tâm đồ 12 chuyển đạo và một số xét nghiệm nhất định tùy theo bệnh cảnh lâm sàng cụ thể, cần lưu ý các triệu chứng báo động như đã đề cập. Nếu không có bằng chứng bệnh tim và hồi hộp là tạm thời, có khả năng dung nạp tốt, việc theo dõi liên tục hoặc kiểm tra lại được khuyến cáo, thường theo dõi khoảng hai tuần. Nếu có bằng chứng gợi ý bệnh tim và hồi hộp chỉ tạm thời, việc theo dõi Holter điện tâm đồ được khuyến cáo. Trong khi nếu hồi hộp dai dẳng hoặc bệnh nhân không dung nạp được, ngoài việc theo dõi Holter điện tâm đồ cần xem xét khả năng thăm dò điện sinh lý để đánh giá, bất kể có hoặc không có bệnh tim.
 
@@ -790,7 +790,7 @@ Bệnh nhân hồi hộp nên được đánh giá cẩn thận bằng khai thá
 
 Hình 1. Lưu đồ tiếp cận chẩn đoán
 
-## 6. KẾT LUẬN
+## KẾT LUẬN
 
 Hồi hộp là một triệu chứng chủ quan của bệnh nhân, phần lớn là lành tính. Tuy nhiên, việc tiếp cận chẩn đoán hồi hộp cần cẩn thận và đầy đủ để tránh bỏ sót các bệnh lý nguy hiểm. Không có dấu hiệu đơn độc nào trong bệnh sử có thể giúp phân biệt nguyên nhân hồi hộp là do rối loạn nhịp tim hay không.
 
@@ -946,39 +946,39 @@ BSCKI. Trần Cao Cường, ThS.BS. Dương Minh Ngọc, PGS.TS.BS. Trần Kim T
 
 **NỘI DUNG BÀI GIẢNG**
 
-## 1. ĐỊNH NGHĨA KHÓ THỞ
+## ĐỊNH NGHĨA KHÓ THỞ
 
 Theo Hiệp hội Lồng ngực Hoa Kỳ, khó thở là cảm giác chủ quan của bệnh nhân biểu hiện sự không thoải mái trong quá trình hít thở với nhiều mức độ khác nhau. Cảm giác này bắt nguồn từ các tương tác của nhiều yếu tố như: sinh lý, tâm lý, xã hội, môi trường và có thể gây ra các đáp ứng thứ phát về mặt sinh lý và hành vi.
 
 Khó thở có thể diễn tiến cấp tính từ vài giờ đến vài ngày, bán cấp từ vài ngày đến vài tuần hay mạn tính khi kéo dài trên 4 đến 8 tuần hay kéo dài hơn nữa.
 
-## 2. CƠ CHẾ KHÓ THỞ
+## CƠ CHẾ KHÓ THỞ
 
 Phần lớn các bệnh nhân khó thở có thể được phân vào một trong hai nhóm lớn: do hô hấp hoặc do tim mạch. Khó thở do hô hấp bao gồm những rối loạn liên quan đến trung tâm điều hòa hô hấp, bơm hô hấp và bộ phận trao đổi khí. Trong khi đó, khó thở do tim mạch lại bao gồm các bệnh lý của tim (ví dụ như thiếu máu cục bộ cơ tim cấp tính, rối loạn chức năng tâm thu, bệnh van tim, bệnh màng ngoài tim), thiếu máu hoặc tình trạng suy mòn thể lực. Có thể có nhiều cơ chế cùng tác động gây khó thở trên cùng một bệnh nhân.
 
-### 2.1. Hệ hô hấp
+### Hệ hô hấp
 
 Hệ hô hấp có vai trò vận chuyển khí từ môi trường vào phế nang, nơi mà $CO_2$ được khuếch tán thụ động qua màng phế nang-mao mạch. Sau đó, $CO_2$ được vận chuyển ra ngoài môi trường. Bất kỳ rối loạn liên quan đến quá trình này cũng có thể gây ra khó thở.
 
-### 2.1.1. Trung tâm hô hấp
+### Trung tâm hô hấp
 
 Trung tâm hô hấp xác định tần số và độ sâu của nhịp thở thông qua các tín hiệu ly tâm gửi đến các trung tâm hô hấp. Các yếu tố gây kích thích trung tâm hô hấp ở thân não sẽ làm tăng thông khí và gây khó thở. Khó thở liên quan đến trung tâm hô hấp thường được mô tả với cảm giác “đói không khí” hoặc “thôi thúc phải thở”.
 
-### 2.1.2. Bơm hô hấp
+### Bơm hô hấp
 
 Bơm hô hấp bao gồm các cơ hô hấp, dây thần kinh ngoại biên truyền xung động từ trung tâm hô hấp đến cơ hô hấp, các xương thành ngực, màng phổi, hệ thống đường dẫn khí đến phế nang. Các tổn thương của bơm hô hấp gây khó thở được mô tả bằng cảm giác “tăng gắng sức để thở”.
 
 Bệnh lý thần kinh cơ (ví dụ bệnh nhược cơ, hội chứng Guillain- Barré) đưa đến tình trạng cần phải gắng sức gần như tối đa để hít vào nhằm tạo đủ áp suất âm trong lồng ngực. Bệnh nhân bị giảm sức đàn hồi của lồng ngực (bệnh gù vẹo cột sống) hay của phổi (bệnh xơ hóa mô kẽ) cần phải gắng sức hơn bình thường để đưa khí vào trong phổi đến phế nang.
 
-### 2.1.3. Bộ phận trao đổi khí
+### Bộ phận trao đổi khí
 
 Bộ phận trao đổi khí bao gồm các phế nang và mao mạch phổi, dùng để khuếch tán $CO_2$ và $O_2$. Khó thở xuất hiện khi có tổn thương màng phế nang-mao mạch hoặc xâm nhập dịch, các chất của quá trình viêm vào giữa phế nang và mao mạch phổi. Các bệnh gây tổn thương bộ phận trao đổi khí thường gây giảm oxy máu hoặc tăng thán khí mạn tính trong những trường hợp nặng. Tổn thương bộ phận trao đổi khí thường kích thích trung tâm hô hấp, đưa đến cảm giác “đói không khí” hoặc “thôi thúc phải thở”.
 
-## 2.2. Hệ tim mạch
+## Hệ tim mạch
 
 Hệ tim mạch được thiết kế để đưa máu đã bão hòa oxy từ phổi đến các mô và nhận $CO_2$ từ mô về lại phổi để thải ra ngoài. Do đó, hệ tim mạch bao gồm tim để bơm máu, hồng cầu để vận chuyển oxy.
 
-### 2.2.1. Suy tim
+### Suy tim
 
 Suy tim là một hội chứng lâm sàng do các bệnh lý về cấu trúc hoặc chức năng của tim làm tổn hại đến khả năng đổ đầy và tống máu của thất.
 
@@ -1019,9 +1019,9 @@ Bảng 1. Mối tương quan giữa mô tả khó thở, lâm sàng và cơ ch�
 | Không có khả năng hít thở sâu, không hài lòng khi hít thở | Hen hoặc COPD từ trung bình đến nặng, bệnh xơ phổi, các bệnh lý lồng ngực | Lồng ngực căng phồng, giới hạn thể tích khí lưu thông |
 | Thở nặng nề, thở nhanh, cần hít thở thêm | Tình trạng ít vận động ở người khỏe mạnh, bệnh nhân có bệnh tim phổi đi kèm | Suy mòn thể lực |
 
-## 3. NGUYÊN NHÂN KHÓ THỞ
+## NGUYÊN NHÂN KHÓ THỞ
 
-### 3.1. Các nguyên nhân gây khó thở cấp
+### Các nguyên nhân gây khó thở cấp
 
 Khó thở cấp diễn tiến trong vòng vài giờ đến vài ngày, có thể do các nguyên nhân sau:
 
@@ -1039,7 +1039,7 @@ Bảng 2. Các nguyên nhân gây khó thở cấp
 | Nhiễm trùng hô hấp: viêm phế quản, viêm phổi |
 | Tắc nghẽn đường dẫn khí trên: dị vật đường thở, phản ứng phản vệ. |
 
-### 3.1.1. Hội chứng vành cấp
+### Hội chứng vành cấp
 
 Ở bệnh nhân lớn tuổi, hội chứng vành cấp đôi khi được biểu hiện bởi triệu chứng duy nhất là khó thở và bác sĩ thường bỏ sót hội chứng vành cấp khi bệnh nhân biểu hiện khó thở hơn là đau ngực. Để chẩn đoán hội chứng vành cấp cần đo điện tâm đồ nhiều lần và xét nghiệm men tim (CK-MB, troponin) nhiều lần cho đến khi chẩn đoán xác định hoặc loại trừ. Hội chứng vành cấp gồm ba thể bệnh: nhồi máu cơ tim cấp có ST chênh lên, nhồi máu cơ tim cấp không ST chênh lên, đau thắt ngực không ổn định. Trong đó, nhồi máu cơ tim cấp làm tăng men tim có tính chất động học.
 
@@ -1083,17 +1083,17 @@ Bảng 3. Tiêu chuẩn Well trong chẩn đoán thuyên tắc phổi
 | Khả năng có thuyên tắc phổi | > 4 |
 | Ít khả năng thuyên tắc phổi | $\le 4$ |
 
-### 3.1.7. Tràn khí màng phổi
+### Tràn khí màng phổi
 
 Bất kỳ tràn khí màng phổi đơn giản nào cũng có thể tiến triển thành tràn khí màng phổi áp lực, gây nguy hiểm đến tính mạng bệnh nhân. Chấn thương và thủ thuật đặt catheter tĩnh mạch trung tâm là nguyên nhân thường gặp gây tràn khí màng phổi.
 
 Yếu tố nguy cơ gây tràn khí màng phổi tự phát bao gồm: hút thuốc lá, tiền căn gia đình, hội chứng Marfan. Tràn khí màng phổi tự phát thường gặp ở người trẻ khoảng 20 tuổi, khó thở đột ngột kèm đau ngực kiểu màng phổi. Một số bệnh phổi cũng có thể gây tràn khí màng phổi như bệnh phổi tắc nghẽn mạn tính, bệnh xơ nang (cystic fibrosis), lao phổi, hội chứng suy giảm miễn dịch mắc phải (AIDS: Acquired Immunodeficiency Syndrome) kèm viêm phổi do *Pneumocystis jiroveci*.
 
-### 3.1.8. Nhiễm trùng hô hấp
+### Nhiễm trùng hô hấp
 
 Nhiễm trùng hô hấp như viêm phế quản nặng, viêm phổi nặng có thể đưa đến khó thở và giảm oxy máu. Ho khạc đàm, sốt và đau ngực kiểu màng phổi là dấu hiệu thường gặp nhưng không đặc hiệu. Khó thở khởi phát ở bệnh nhân nhiễm trùng hô hấp thường ít cấp tính, trừ khi có bệnh lý nền. X quang ngực thẳng cần thiết cho chẩn đoán nhưng hình ảnh cũng có thể bình thường trong giai đoạn sớm của bệnh.
 
-### 3.1.9. Dị vật đường thở
+### Dị vật đường thở
 
 Các dị vật thường gặp là thức ăn, xương, mảnh vỡ của răng, viên thuốc, đồng xu. Bất kỳ vật dụng có thể đưa vào trong miệng đều có khả năng làm tắc nghẽn đường thở. Đây là nguyên nhân gây khó thở ít gặp hơn ở người trưởng thành và nhiều hơn ở trẻ em hay người già trên 75 tuổi.
 
@@ -1101,11 +1101,11 @@ Biểu hiện lâm sàng của dị vật đường thở cũng rất đa dạng
 
 Nội soi phế quản là xét nghiệm nên được thực hiện trong trường hợp nghi ngờ dị vật đường thở. Nội soi có thể bằng ống cứng hoặc ống soi mềm. Bên cạnh mục đích chẩn đoán, nội soi phế quản còn cho phép tiếp cận và loại bỏ dị vật đường thở.
 
-### 3.1.10. Phản ứng phản vệ
+### Phản ứng phản vệ
 
 Phản ứng phản vệ có thể được khởi phát bởi thức ăn, côn trùng đốt, do thuốc. Phản ứng phản vệ gây phù nề lưỡi và đường hô hấp trên gây tắc nghẽn đường hô hấp. Triệu chứng phản vệ xuất hiện trong vòng vài phút đến vài giờ bao gồm các dấu hiệu ở da và niêm mạc (phát ban, phù mặt, sưng vùng hầu họng), rối loạn hệ hô hấp (thở rít, khò khè, giảm oxy máu), rối loạn hệ tuần hoàn (tụt huyết áp, nhịp tim nhanh, ngất) và biểu hiện ở đường tiêu hóa (đau bụng, nôn ói, tiêu chảy).
 
-### 3.1.11. Thiếu máu cấp nặng
+### Thiếu máu cấp nặng
 
 Các trường hợp thiếu máu cấp nặng do nguyên nhân xuất huyết hay tán huyết có thể gây khó thở. Thường có bệnh cảnh lâm sàng liên quan đến nguyên nhân như mất máu cấp hay liên quan đến truyền máu... Biểu hiện lâm sàng thay đổi tùy theo mức độ và nguyên nhân mất máu, thường có hội chứng thiếu máu nổi bật kèm theo các triệu chứng của bệnh lý nguyên nhân. Cần chú ý đến thay đổi về tri giác, mạch, huyết áp, lượng nước tiểu, tình trạng tưới máu các mô, cơ quan và diễn tiến của bệnh. Bên cạnh các thay đổi trên, cần theo dõi thường xuyên Hct, hemoglobine để đánh giá mức độ và diễn tiến bệnh.
 
@@ -1146,7 +1146,7 @@ Triệu chứng khó thở trong suy tim đi từ mức độ nhẹ là khó th�
 
 TIẾP CẬN CÁC VẤN ĐỀ NỘI KHOA THƯỜNG GẶP
 
-# 4.1. Các dạng khó thở trong suy tim
+# Các dạng khó thở trong suy tim
 
 Khó thở khi nằm:
 - Khó thở xảy ra khi bệnh nhân nằm, xuất hiện trễ hơn khó thở do gắng sức. Khó thở khi nằm là kết quả của sự tái phân bố dịch từ tuần hoàn nội tạng và chi dưới vào tuần hoàn trung tâm khi nằm, hậu quả làm tăng áp lực mao quản phổi. Ho về đêm là một biểu hiện thường thấy của quá trình này và thường bị bỏ sót của suy tim. Khó thở khi nằm giảm khi ngồi thẳng dậy hoặc nằm kê cao gối. Mặc dù khó thở nằm là một triệu chứng khá đặc hiệu của suy tim, triệu chứng này vẫn xảy ra ở những người có béo bụng, báng bụng và ở những bệnh nhân có bệnh phổi.
@@ -1160,7 +1160,7 @@ Thở Cheyne-Stokes:
 Phù phổi cấp:
 - Phù phổi cấp là kết quả của sự thấm dịch vào lòng phế nang do tăng áp lực thủy tĩnh mao quản cấp tính thứ phát do suy giảm chức năng tim hoặc do tăng thể tích trong lòng mạch. Phù phổi có thể biểu hiện bằng ho hay khó thở ngày càng tăng. Trong hầu hết các trường hợp nặng, phù phổi biểu hiện khó thở rất nặng nề kèm khạc ra bọt hồng. Nếu không xử trí nhanh chóng bệnh nhân sẽ tử vong.
 
-## 4.2. Các xét nghiệm sử dụng trong suy tim
+## Các xét nghiệm sử dụng trong suy tim
 
 Dấu ấn sinh học:
 
@@ -1194,7 +1194,7 @@ Bảng 6. Phân loại suy tim theo Hội Tim châu Âu 2016
 \*\* Dấu hiệu: tĩnh mạch cảnh nổi, phản hồi bụng tĩnh mạch cảnh dương, tiếng tim T3, mỏm tim lệch ra ngoài...
 PSTM: phân suất tống máu
 
-## 5. SƠ ĐỒ TIẾP CẬN BỆNH NHÂN KHÓ THỞ
+## SƠ ĐỒ TIẾP CẬN BỆNH NHÂN KHÓ THỞ
 
 Sơ đồ tiếp cận bệnh nhân khó thở (theo Harrison's Principle of Internal Medicine, 19th edition, part 2, section 5, pp 47e-2. McGraw-Hill education)
 
@@ -1204,25 +1204,25 @@ Sơ đồ tiếp cận bệnh nhân khó thở (theo Harrison's Principle of Int
   - Gợi ý suy bơm hô hấp hay bất thường trao đổi khí --> Đánh giá chức năng hô hấp. Nếu khả năng khuếch tán giảm xem xét chụp CT scan mạch máu để đánh giá bệnh phổi mô kẽ và thuyên tắc phổi. --> Nếu chẩn đoán chưa chắc chắn cần thực hiện nghiệm pháp gắng sức đánh giá tim phổi.
   - Gợi ý cung lượng tim cao --> Xét nghiệm hematocrit, chức năng tuyến giáp --> Nếu chẩn đoán chưa chắc chắn cần thực hiện nghiệm pháp gắng sức đánh giá tim phổi.
 
-## 6. TIẾP CẬN BỆNH NHÂN KHÓ THỞ
+## TIẾP CẬN BỆNH NHÂN KHÓ THỞ
 
-### 6.1. Bệnh sử
+### Bệnh sử
 
 Bệnh sử quan trọng trong tiếp cận bệnh nhân khó thở, tuy nhiên khó đạt được bệnh sử chi tiết khi bệnh nhân không thể nói được thành câu và bác sĩ thì cần phải đảm bảo cho bệnh nhân vẫn duy trì đủ thông khí và oxy hóa máu. Bệnh sử có thể được ghi nhận từ bệnh nhân, thân nhân, nhân viên cấp cứu, bác sĩ gia đình. Các chi tiết sau đây nên được ghi nhận.
 
-## 6.1.1. Các yếu tố thúc đẩy
+## Các yếu tố thúc đẩy
 
 Cần ghi nhận các yếu tố thúc đẩy khó thở, ví dụ không tuân thủ trong điều trị thuốc và chế độ ăn trong suy tim cấp, tiếp xúc với không khí lạnh hoặc dị nguyên trong cơn hen, khó thở cấp ngay sau khi ăn gợi ý phản ứng dị ứng, ho có đàm mới xuất hiện gợi ý nhiễm trùng hô hấp, vừa trải qua phẫu thuật hoặc bất động tăng nguy cơ thuyên tắc phổi, vừa mới chấn thương gợi ý tràn khí màng phổi, dập phổi.
 
-## 6.1.2. Thời gian
+## Thời gian
 
 Xác định khó thở khởi phát từ từ hay đột ngột. Cần ghi nhớ rằng cùng một bệnh có thể biểu hiện bằng các cách khác nhau và với khoảng thời gian khác nhau. Ví dụ cơn hen có thể phát triển triệu chứng trong vòng vài phút hoặc vài giờ.
 
-## 6.1.3. Mức độ nặng
+## Mức độ nặng
 
 Khi tự đánh giá mức độ nặng của triệu chứng theo thang điểm 1 – 10 (1 = không đáng kể, 3 = nhẹ, 5 = trung bình, 7 = nặng vừa phải, 9 = rất nặng, 10 = mức cao nhất). Bệnh nhân bị hen, bệnh phổi tắc nghẽn mạn tính, suy tim mất bù thường đánh giá là 7 điểm, trong khi đó phụ nữ có thai, bệnh nhân có bệnh lý thần kinh cơ, thuyên tắc phổi thường được đánh giá ở mức 5 điểm.
 
-## 6.1.4. Các triệu chứng đi kèm
+## Các triệu chứng đi kèm
 
 Đau ngực: đau ngực kèm khó thở gặp trong nhiều bệnh như trong hội chứng vành cấp, tràn khí màng phổi, thuyên tắc phổi.
 
@@ -1260,7 +1260,7 @@ Vã mồ hôi là do kích thích quá mức hệ thần kinh giao cảm gặp t
 
 Rối loạn tri giác (kích thích hoặc lơ mơ) ở bệnh nhân khó thở do giảm oxy máu nặng hoặc tăng $CO_2$ máu. Rối loạn tri giác cũng có thể gặp trong quá liều salicylate, ngộ độc carbon monoxide (CO) hoặc bệnh lý nền của bệnh nhân (hạ đường huyết, nhiễm trùng huyết).
 
-## 6.3.2. Khám tổng quát
+## Khám tổng quát
 
 Sau khi đã tầm soát các triệu chứng nguy hiểm và xử trí thích hợp, cần khám toàn diện cho bệnh nhân. Cần lưu ý không nên loại trừ hoàn toàn bệnh tim và phổi nếu khám không ghi nhận bất thường vì độ nhạy và độ đặc hiệu trong khám tim và phổi rất giới hạn trong chẩn đoán viêm phổi và suy tim cấp mất bù.
 
@@ -1274,7 +1274,7 @@ Các dấu hiệu sinh tồn khác cũng cần phải ghi nhận. Khó thở và
 
 Nhìn màu da trở nên sậm màu gợi ý các tình trạng có đa hồng cầu, da xanh tái có thể do giảm oxy máu hoặc giảm tưới máu khi có thiếu máu. Cũng cần quan sát các dấu hiệu của phản ứng dị ứng và tìm các bằng chứng của chấn thương. Phù ngoại biên có thể là dấu hiệu của suy tim. Ngón tay dùi trống gặp trong các bệnh gây giảm oxy máu mạn.
 
-### 6.3.3. Âm thở bất thường
+### Âm thở bất thường
 
 Thở rít xuất hiện khi có tắc nghẽn đường thở. Thở rít khi hít vào gợi ý tắc nghẽn trên dây thanh (đường thở ngoài lồng ngực) (dị vật đường thở, viêm thanh thiệt, phù mạch). Thở rít thì thở ra hoặc thở rít cả hai thì gợi ý tắc nghẽn dưới dây thanh (viêm khí quản do vi trùng, dị vật đường thở).
 
@@ -1284,7 +1284,7 @@ Ran nổ hay ran ẩm gợi ý có dịch trong lòng phế nang, gặp trong su
 
 Rì rào phế nang giảm có thể do các nguyên nhân như: bệnh phổi tắc nghẽn mạn tính nặng, hen nặng, tràn khí màng phổi, tràn khí màng phổi áp lực, tràn máu màng phổi.
 
-### 6.3.4. Các dấu hiệu tim mạch
+### Các dấu hiệu tim mạch
 
 Bất thường về nhịp tim (nhanh, chậm hay không đều) có thể là do phản ứng với tình trạng bệnh nền (nhịp tim nhanh trong thuyên tắc phổi) hoặc là triệu chứng của chính bệnh nền gây khó thở (rối loạn nhịp tim trong suy tim kèm rung nhĩ). Tiếng ngựa phi T3 có thể gặp trong suy tim mất bù cấp tính. Tiếng tim mờ có thể gặp trong chèn ép tim cấp.
 
@@ -1292,11 +1292,11 @@ Tĩnh mạch cảnh nổi có thể gặp trong suy tim, chèn ép tim cấp ho�
 
 Mạch nghịch (Pulsus paradoxus) gặp trong trường hợp cơn hen nặng, chèn ép tim cấp, thuyên tắc phổi nặng.
 
-## 6.4. Các xét nghiệm
+## Các xét nghiệm
 
 Các xét nghiệm được đề nghị phải phù hợp với các chẩn đoán lâm sàng. Việc cho xét nghiệm một cách tổng quát có tính chất tầm soát có thể sẽ làm sai lệch chẩn đoán và làm chậm trễ điều trị thích hợp cho bệnh nhân. Sử dụng hàng loạt các xét nghiệm dấu ấn sinh học không giúp chẩn đoán chính xác hơn so với việc đánh giá lâm sàng và cho xét nghiệm tập trung vào các chẩn đoán phân biệt. Tuy nhiên, phim X quang ngực thẳng và điện tâm đồ là hai xét nghiệm bắt buộc phải có ở phần lớn các bệnh nhân khó thở cấp.
 
-## 6.4.1. X quang ngực thẳng
+## X quang ngực thẳng
 
 X quang ngực thẳng cần được thực hiện khi bệnh nhân nhập cấp cứu. Khi có bất thường nên được so sánh với các phim trước đây của bệnh nhân.
 
@@ -1308,11 +1308,11 @@ Tràn khí màng phổi: khi tràn khí đủ nhiều có thể gây ra khó th�
 
 Bệnh phổi tắc nghẽn mạn tính và hen: bệnh phổi tắc nghẽn mạn tính và hen ở mức độ hoàn toàn có thể gợi ý bẫy khí, gặp trong bệnh phổi tắc nghẽn mạn tính và hen. Tuy nhiên, nhiều bệnh nhân COPD và hen mức độ nhẹ đến trung bình không ghi nhận được trên phim X quang.
 
-## 6.4.2. Điện tâm đồ
+## Điện tâm đồ
 
 Điện tâm đồ với đoạn ST thay đổi là một bằng chứng mạnh trong chẩn đoán bệnh tim thiếu máu cục bộ. Tuy nhiên, việc điện tâm đồ và men tim bình thường cũng không giúp loại trừ bệnh tim ở cấp cứu. Điện tâm đồ ban đầu bình thường chiếm 20% bệnh nhân được chẩn đoán nhồi máu cơ tim sau đó và cũng chỉ có 33% điện tâm đồ ban đầu có dấu hiệu giúp chẩn đoán xác định nhồi máu cơ tim cấp. Điện tâm đồ có thể gợi ý các dấu hiệu giúp chẩn đoán xác định nhờ so sánh với các điện tâm đồ trước đây của bệnh nhân để giúp chẩn đoán bệnh (trong trường hợp rối loạn nhịp mới xuất hiện, bloc nhánh trái mới xuất hiện).
 
-## 6.4.3. Siêu âm
+## Siêu âm
 
 Siêu âm bụng là công cụ hữu ích để đánh giá các nguyên nhân nguy hiểm gây khó thở như: chèn ép tim cấp, tràn khí màng phổi, tràn dịch màng phổi lượng nhiều.
 
@@ -1320,21 +1320,21 @@ Siêu âm tim giúp đánh giá rối loạn vận động các thành tim giúp
 
 Siêu âm mạch máu chi dưới giúp phát hiện huyết khối tĩnh mạch sâu chi dưới có thể giúp ích khi bệnh cảnh lâm sàng gợi ý thuyên tắc phổi.
 
-### 6.4.4. Dấu ấn sinh học nhồi máu cơ tim
+### Dấu ấn sinh học nhồi máu cơ tim
 
 Các dấu ấn sinh học tim tăng giúp chẩn đoán hội chứng vành cấp. Tuy nhiên, mẫu xét nghiệm đầu tiên thực hiện ở cấp cứu thường cho kết quả bình thường. Đo lặp lại nhiều lần xét nghiệm dấu ấn sinh học tim giúp loại trừ nhồi máu cơ tim cấp. Các xét nghiệm này cũng có thể tăng trong bệnh thuyên tắc phổi, nhiễm trùng huyết, viêm màng ngoài tim, viêm cơ tim, suy thận.
 
-### 6.4.5. B-type natriuretic peptide (BNP)
+### B-type natriuretic peptide (BNP)
 
 Thực hiện xét nghiệm BNP máu có thể giúp chẩn đoán suy tim trong trường hợp nghi ngờ, tuy nhiên BNP cũng có thể tăng trong các trường hợp khác. Việc sử dụng xét nghiệm BNP có thể rút ngắn thời gian bệnh nhân phải nằm cấp cứu để chẩn đoán bệnh.
 
 BNP < 100 pg/mL có giá trị tiên đoán âm tính > 90% trong chẩn đoán suy tim. BNP > 500 pg/mL rất gợi ý suy tim với giá trị tiên đoán dương > 90%. Ở mức BNP 100-500 pg/mL không thể phân biệt suy tim mất bù cấp với các nguyên nhân khác. Các nguyên nhân gây tăng BNP gồm: thuyên tắc phổi, tình trạng quá tải dịch (suy gan, suy thận), bệnh lý nặng, các nguyên nhân gây dãn thất phải (tâm phế mạn, tăng áp phổi).
 
-### 6.4.6. D-dimer
+### D-dimer
 
 Việc sử dụng xét nghiệm D-dimer trong chẩn đoán thuyên tắc phổi phụ thuộc vào các thang điểm đánh giá nguy cơ thuyên tắc phổi (thang điểm Well trong chẩn đoán thuyên tắc phổi; tiêu chuẩn loại trừ thuyên tắc phổi: PERC- Pulmonary Embolism Rule-out Criteria). Khi bệnh nhân có nguy cơ thuyên tắc phổi thấp và xét nghiệm D-dimer âm tính có thể loại trừ thuyên tắc phổi. D-dimer không được sử dụng trong trường hợp nguy cơ thuyên tắc trung bình hoặc cao, trong trường hợp này CT scan mạch máu phổi có thuốc cản quang với độ phân giải cao nên được thực hiện. Bệnh nhân kèm bệnh lý ác tính, bệnh nhân lớn tuổi, bệnh nhân mới trải qua phẫu thuật cũng có thể tăng D-dimer.
 
-### 6.4.7. Khí máu động mạch
+### Khí máu động mạch
 
 Khí máu động mạch có vai trò hạn chế trong chẩn đoán ở bệnh nhân khó thở cấp. Độ bão hòa oxy máu có thể đánh giá gián tiếp thông qua máy đo $\text{SpO}_2$. Tình trạng rối loạn toan kiềm có thể được đánh giá thông qua khí máu tĩnh mạch hoặc bicarbonate huyết thanh.
 
@@ -1342,13 +1342,13 @@ Phân tích khí máu tĩnh mạch cũng có thể đánh giá bệnh nhân lơ 
 
 (end-tidal $CO_2$ monitor). $\text{PaCO}_2$ có thể thấp do tình trạng tăng thông khí. Khi $\text{PaCO}_2$ bình thường ở bệnh nhân có nhịp thở nhanh dự đoán bệnh nhân có thể sẽ bị suy hô hấp.
 
-### 6.4.8. Chụp cắt lớp vi tính (Computed tomography scan)
+### Chụp cắt lớp vi tính (Computed tomography scan)
 
 Chụp cắt lớp vi tính ngực có thể được sử dụng trong chẩn đoán thuyên tắc phổi, viêm phổi, bệnh lý ác tính vùng ngực. Tuy nhiên, những bệnh này cũng có thể được chẩn đoán chỉ dựa vào lâm sàng và các xét nghiệm khác mà không cần đến chụp cắt lớp vi tính. Khi chỉ định chụp cắt lớp vi tính cần lưu ý một số nguy cơ như bệnh thận do thuốc cản quang, dị ứng thuốc cản quang và tiếp xúc với tia phóng xạ.
 
 Xét nghiệm xạ hình thông khí - tưới máu (Ventilation- perfusion scan) là một xét nghiệm thay thế trong trường hợp nghi ngờ thuyên tắc phổi mà kết quả chụp cắt lớp vi tính bình thường.
 
-### 6.4.9. Đo lưu lượng đỉnh thì thở ra (Peak expiratory flow rate- PEFR)
+### Đo lưu lượng đỉnh thì thở ra (Peak expiratory flow rate- PEFR)
 
 Lưu lượng đỉnh thì thở ra có thể giúp ích trong chẩn đoán bệnh tim và bệnh phổi. Xét nghiệm cũng giúp xác định mức độ co thắt phế quản trong cơn hen nặng. Giá trị này thay đổi theo giới, tuổi, cân nặng và tùy thuộc vào sự hợp tác của bệnh nhân.
 
@@ -1771,7 +1771,7 @@ Lưu ý:
 
 Tuỳ theo nguyên nhân sẽ có lựa chọn cận lâm sàng khác nhau (phần này sẽ được trình bày ở năm thứ 4).
 
-# 8. THAY ĐỔI LỐI SỐNG
+# THAY ĐỔI LỐI SỐNG
 
 Mục tiêu điều trị tăng huyết áp là làm giảm tỷ lệ mới mắc của các biến cố tim mạch, đặc biệt là bệnh mạch vành, suy tim và đột quỵ. Điều trị tăng huyết áp gồm điều trị dùng thuốc, hoặc không dùng thuốc (thay đổi lối sống). Trong đó, thay đổi lối sống đóng vai trò nền tảng, được khuyến cáo cho tất cả bệnh nhân tăng huyết áp.
 
@@ -1795,7 +1795,7 @@ Ngưng hút thuốc lá là yếu tố làm cải thiện nguy cơ cho các bệ
 | Tập kháng lực đẳng trường | 4 lần, cách nhau 1 phút, mỗi lần 2 phút, đạt 30-40% co cơ tự ý tối đa <br> 3 buổi tập/tuần trong 8-10 tuần | -5 mmHg |
 | Uống rượu vừa phải | Nam ≤ 2 đơn vị mỗi ngày, nữ ≤ 1 đơn vị mỗi ngày | -4 mmHg |
 
-### 9. THEO DÕI BỆNH NHÂN
+### THEO DÕI BỆNH NHÂN
 
 Các yếu tố cần theo dõi bao gồm: đáp ứng với điều trị, các tác dụng phụ, các bệnh đi kèm khác, các triệu chứng và dấu hiệu mới xuất hiện, sự tuân trị và chất lượng cuộc sống của bệnh nhân.
 
@@ -1803,7 +1803,7 @@ Trong giai đoạn đầu, có thể đánh giá lại mỗi 2 tuần - 4 tuần
 
 Tần suất theo dõi khác nhau tùy theo từng bệnh nhân: nguy cơ tim mạch cao hay thấp cao, tăng huyết áp cấp cứu, chưa ổn định hay ổn định qua nhiều lần khám, các bệnh đi kèm được kiểm soát tốt không.
 
-### 10. KẾT LUẬN
+### KẾT LUẬN
 
 Tăng huyết áp là yếu tố nguy cơ tim mạch hàng đầu có thể phòng tránh và điều trị được. Tại Việt Nam, với ngưỡng chẩn đoán là 140/90 mmHg, có gần 50% người trưởng thành mắc bệnh. Việc chẩn đoán chính xác tăng huyết áp, giáo dục bệnh nhân thay đổi lối sống, cải thiện sự tuân trị của bệnh nhân giúp phòng và giảm các biến cố tim mạch, cũng làm giảm các gánh nặng kinh tế - y tế.
 
@@ -2059,7 +2059,7 @@ TIẾP CẬN CÁC VẤN ĐỀ NỘI KHOA THƯỜNG GẶP
     - X quang ngực bất thường
       - Xem xét Dị vật, viêm phổi, dãn phế quản, viêm phế quản tăng eosinophil. Giới thiệu đến chuyên gia.
 
-## 2.2. Tiếp cận bệnh nhân ho ra máu
+## Tiếp cận bệnh nhân ho ra máu
 
 Tiếp cận bệnh nhân hội chứng ho ra máu qua năm câu hỏi: có ho ra máu? --> Lượng nhiều? --> Biến chứng? --> Tiến triển? --> Bên phải hay bên trái? Một khi có thông tin đầy đủ hội chứng ho ra máu, có thể tiếp cận chẩn đoán và điều trị ngay. Câu hỏi nguyên nhân là gì thường cần thời gian để trả lời.
 
@@ -2075,7 +2075,7 @@ Chẩn đoán bên ho ra máu: cho phép can thiệp chẩn đoán điều trị
 
 Tiếp cận hội chứng qua năm câu hỏi giúp định hướng chẩn đoán và điều trị ho ra máu như là một cấp cứu nội khoa: ho ra máu có nặng, cần theo dõi sát và xử trí khẩn cấp không? Chẩn đoán nguyên nhân ho ra máu là bước tiếp cận tiếp theo đôi khi mất nhiều thời gian và vì vậy có lồng ghép hoặc thực hiện sau khi đã sơ cứu ho ra máu tạm ổn.
 
-### 2.2.1. Bệnh sử
+### Bệnh sử
 
 Thu thập bệnh sử đầy đủ và chi tiết rất có giá trị trong chẩn đoán và đánh giá tình trạng ho ra máu. Ho đàm nhầy mủ hay mủ có vấy máu gợi ý nhiễm trùng đường hô hấp dưới là nguyên nhân gây ho máu. Ho đàm mạn tính thay đổi tính chất đàm gần đây gợi ý đợt cấp viêm phế quản mạn. Ho đàm mủ kèm sốt cao hay lạnh run gợi ý viêm phổi, đàm có mùi hôi gợi ý áp xe phổi. Đàm nhầy mủ mạn tính lượng nhiều gợi ý giãn phế quản (đàm ba lớp: lớp bọt, lớp nhầy và lớp mủ đục). Ho ra máu sau khởi phát của đau ngực màng phổi và khó thở gợi ý thuyên tắc phổi. Bệnh sử đau hoặc sưng khớp, tiểu máu, ban da gợi ý bệnh tự miễn.
 
@@ -2361,14 +2361,14 @@ Tác dụng phụ của một số thuốc như kháng sinh, thuốc có chứa 
 - Bệnh Sprue.
 - Giảm gammaglobuline huyết.
 
-### 1.4.3. Bệnh lý đại tràng
+### Bệnh lý đại tràng
 - Viêm: viêm loét đại trực tràng xuất huyết, Crohn’s.
 - U: ung thư đại tràng, u tuyến nhánh đại trực tràng.
 
-### 1.4.4. Tiêu chảy ở bệnh nhân bị suy giảm miễn dịch mắc phải (AIDS)
+### Tiêu chảy ở bệnh nhân bị suy giảm miễn dịch mắc phải (AIDS)
 - Thường do nhiễm trùng.
 
-### 1.4.5. Các nguyên nhân khác
+### Các nguyên nhân khác
 - Rượu hoặc thuốc (antacid, kháng sinh, hạ áp, nhuận trường, thuốc chống trầm cảm, thuốc nhuận trường).
 - Bệnh lý nội tiết: suy thượng thận (bệnh Addison), đái tháo đường, cường giáp, bệnh tuyến phó giáp, u tiết nội tiết tố (u carcinoide, hội chứng Zollinger – Ellison).
 - Hội chứng ruột kích thích.
@@ -2377,9 +2377,9 @@ Tác dụng phụ của một số thuốc như kháng sinh, thuốc có chứa 
 - Rò mật, dạ dày hoặc tá tràng với đại tràng.
 - Viêm nhiễm (Giardia, amip, lao).
 
-## 1.5. Tiếp cận bệnh nhân tiêu chảy
+## Tiếp cận bệnh nhân tiêu chảy
 
-### 1.5.1. Tiêu chảy cấp
+### Tiêu chảy cấp
 Thường tự giới hạn. Nguyên nhân thường gặp nhất là do nhiễm trùng. Chẩn đoán nguyên nhân thường được thiết lập dễ dàng dựa trên bệnh sử và thăm khám thực thể, do đó trong đa số trường hợp không cần phải dùng thuốc và làm các xét nghiệm thăm dò.
 
 Các trường hợp cần đặc biệt lưu ý bao gồm bệnh nhân > 70 tuổi, suy giảm miễn dịch, sốt > 38,5°C, có dấu hiệu mất nước, đau bụng nhiều, có triệu chứng toàn thân, tiêu ra máu, triệu chứng kéo dài hơn 24 giờ mà không cải thiện. Trong trường hợp này, cần làm thêm các xét nghiệm sau để chẩn đoán: công thức máu, ion đồ, chức năng thận, xét nghiệm phân (tìm ký sinh trùng, hồng cầu, bạch cầu), nội soi đại trực tràng (đặc biệt nếu bệnh nhân có biểu hiện tiêu ra máu).
@@ -2506,17 +2506,17 @@ Quá trình làm trống trực tràng không hiệu quả do sự không có s�
 
 Rối loạn thoát phân thường là do mắc phải và xảy ra từ tuổi nhỏ. Đây có thể là hậu quả của thói quen nín đại tiện nhằm tránh đau khi đi tiêu phân lớn, cứng hoặc khi đang bị nứt hậu môn, trĩ viêm. Rối loạn thoát phân cũng đặc biệt phổ biến ở những người già bị táo bón mạn tính, phải rặn nhiều và không đáp ứng với điều trị bằng thuốc.
 
-### 2.2.3. Cảm nhận sai về thói quen đi cầu
+### Cảm nhận sai về thói quen đi cầu
 
 Những bệnh nhân này thường có kèm các rối loạn về tâm lý – xã hội. Tốc độ vận chuyển dọc khung đại tràng bình thường.
 
 Một số bệnh nhân có kèm bất thường chức năng cảm giác và vận động ở vùng hậu môn trực tràng do đó rất khó phân biệt với nhóm bệnh nhân táo bón do chậm vận động đại tràng.
 
-### 2.2.4. Nguyên nhân
+### Nguyên nhân
 
 Táo bón có thể xảy ra do các bệnh lý thuộc hai nhóm là rối loạn đầy trực tràng và rối loạn tống xuất trực tràng.
 
-### 2.2.5. Rối loạn làm đầy trực tràng
+### Rối loạn làm đầy trực tràng
 
 - Bệnh lý đường tiêu hóa gây hẹp lòng ruột:
   + U lành hoặc ác tính.
@@ -2542,7 +2542,7 @@ Táo bón có thể xảy ra do các bệnh lý thuộc hai nhóm là rối lo�
 + Chống trầm cảm.
 + Lợi tiểu.
 
-### 2.2.6. Rối loạn làm trống trực tràng
+### Rối loạn làm trống trực tràng
 
 - Rối loạn phản xạ đi tiêu do bệnh tại chỗ:
   + Bệnh lý hậu môn trực tràng (loét hậu môn, nứt hậu môn, rò hậu môn, viêm trực tràng, trĩ, tăng áp lực cơ thắt hậu môn).
@@ -2553,23 +2553,23 @@ Táo bón có thể xảy ra do các bệnh lý thuộc hai nhóm là rối lo�
   + Lạm dụng thuốc nhuận trường.
   + Nguyên nhân tâm lý.
 
-## 2.3. Tiếp cận bệnh nhân táo bón
+## Tiếp cận bệnh nhân táo bón
 
 Có 90% các trường hợp không có bệnh lý nền và tình trạng táo bón cải thiện khi uống đủ nước, chế độ ăn đủ chất xơ (15 – 25 g/ngày) và vận động.
 
-### 2.3.1. Hỏi bệnh
+### Hỏi bệnh
 
-#### 2.3.1.1. Cần hỏi kỹ thói quen đi cầu và tính chất phân
+#### Cần hỏi kỹ thói quen đi cầu và tính chất phân
 
 Giúp loại trừ các trường hợp bệnh nhân cảm nhận sai về tình trạng táo bón và đồng thời gợi ý cơ chế sinh táo bón. Phân cứng và nhỏ như phân dê thường gặp trong trường hợp chậm vận chuyển đại tràng. Đi tiêu ít lần, cần phải rặn mạnh cũng không hiệu quả và có khi cần phải dùng tay móc phân gợi ý cơ chế rối loạn tống xuất phân.
 
-#### 2.3.1.2. Thời gian bị táo bón
+#### Thời gian bị táo bón
 
 Táo bón kéo dài nhưng không ảnh hưởng đến tổng trạng dù đã dùng đến các biện pháp hỗ trợ như chế độ ăn, uống nước, vận động gợi ý các rối loạn đại trực tràng chức năng.
 
 Táo bón mới xảy ra, đặc biệt là diễn tiến liên tục và tăng dần gợi ý bệnh lý thực thể quan trọng. Nguyên nhân thường gặp nhất là đang sử dụng các thuốc có tác dụng phụ gây táo bón, chứng nghẹt phân, ung thư đại trực tràng, bệnh lý hậu môn trực tràng gây đau khi đi đại tiện, bệnh lý thần kinh và bệnh lý toàn thân.
 
-#### 2.3.1.3. Các triệu chứng báo động
+#### Các triệu chứng báo động
 
 Các triệu chứng báo động:
 
@@ -2785,7 +2785,7 @@ Xuất huyết tiêu hóa có thể gây các biến chứng:
 - Suy đa cơ quan.
 - Tử vong.
 
-# 2. TIẾP CẬN BỆNH NHÂN XUẤT HUYẾT TIÊU HÓA
+# TIẾP CẬN BỆNH NHÂN XUẤT HUYẾT TIÊU HÓA
 
 Tiếp cận bệnh nhân xuất huyết tiêu hóa bao gồm các bước: **hỏi bệnh, thăm khám, chẩn đoán lâm sàng, biện luận, đề nghị cận lâm sàng, chẩn đoán xác định và điều trị.**
 
@@ -2800,11 +2800,11 @@ Tất cả các bước đều có thể tóm gọn theo trình tự “7 câu h
 
 “*”phần riêng, khác nhau ở mỗi bước tiếp cận:
 
-## 2.1. Hỏi bệnh
+## Hỏi bệnh
 
 Trình tự theo 7 câu hỏi + tiền căn.
 
-### 2.1.1. Có xuất huyết tiêu hóa không
+### Có xuất huyết tiêu hóa không
 
 Cần xác định có đúng là xuất huyết tiêu hóa không?
 Hình thức biểu hiện của xuất huyết tiêu hóa thường là:
@@ -2827,7 +2827,7 @@ TIẾP CẬN CÁC VẤN ĐỀ NỘI KHOA THƯỜNG GẶP
 
 Quan sát mũi, khoang miệng, nướu răng, thành sau họng để loại trừ chảy máu từ mũi, các cơ quan trong khoang miệng.
 
-### 2.1.2. Vị trí xuất huyết tiêu hóa
+### Vị trí xuất huyết tiêu hóa
 
 **Sơ đồ: Vị trí xuất huyết tiêu hóa**
 - Nôn ra máu --> Xuất huyết tiêu hóa trên
@@ -2846,13 +2846,13 @@ Ví dụ:
 
 Tiêu phân đỏ thường là xuất huyết tiêu hóa dưới; tuy nhiên, xuất huyết tiêu hóa trên lượng nhiều có thể gây tiêu phân đỏ, khi này, bệnh nhân phải có dấu hiệu gợi ý xuất huyết tiêu hóa nặng.
 
-### 2.1.3. Mức độ xuất huyết tiêu hóa
+### Mức độ xuất huyết tiêu hóa
 
 Lượng máu nôn, đi tiêu ra càng đậm đặc, càng nhiều phản ánh mức độ xuất huyết tiêu hóa càng nặng. Tuy nhiên, cần lưu ý, tùy vị trí, lượng dịch nôn, lượng phân đỏ/đen không phản ánh chính xác lượng máu mất vì có sự tham gia của dịch tiêu hóa và phân.
 
 Cần hỏi các triệu chứng giúp chẩn đoán mức độ xuất huyết tiêu hóa theo bảng phân độ xuất huyết tiêu hóa như: chóng mặt, xây xẩm, vã mồ hôi, da xanh, nước tiểu, số lần đi tiểu giảm đi, khát nước, ngất, li bì, lú lẫn, hôn mê.
 
-### 2.1.4. Nguyên nhân xuất huyết tiêu hóa
+### Nguyên nhân xuất huyết tiêu hóa
 
 **Bảng 2. Những nguyên nhân thường gặp của xuất huyết tiêu hóa**
 
@@ -2874,18 +2874,18 @@ Cần hỏi các triệu chứng gợi ý nguyên nhân xuất huyết tiêu hó
 - Hậu môn, trực tràng: búi trĩ sa, đau hạ vị, hố chậu, đau hậu môn.
 - Bệnh ác tính: thiếu máu không rõ nguyên nhân, gầy sụt, suy kiệt.
 
-### 2.1.5. Diễn tiến xuất huyết tiêu hóa
+### Diễn tiến xuất huyết tiêu hóa
 
 Đang tiếp diễn: những hình thức biểu hiện xuất huyết tiêu hóa vẫn đang diễn ra.
 Tạm ngưng hay ổn: hình thức xuất huyết tiêu hóa đã tạm ngưng, máu trong dịch nôn, phân thay đổi tính chất theo hướng sậm dần, ít dần.
 Tái phát: đã có dấu hiệu tạm ngưng nhưng hình thức xuất huyết tiêu hóa xuất hiện trở lại, các triệu chứng mất máu không cải thiện theo điều trị nặng hơn.
 Những dấu hiệu cho thấy xuất huyết tiêu hóa đang diễn tiến: vẫn nôn máu hoặc tiêu phân đen, chưa thay đổi tính chất, số lần nôn hay tiêu, các dấu hiệu thiếu máu (chóng mặt, khát nước) chưa cải thiện.
 
-### 2.1.6. Biến chứng
+### Biến chứng
 
 Hỏi để tìm các biến chứng xuất huyết tiêu hóa như: lượng nước tiểu, dấu hiệu của choáng.
 
-### 2.1.7. Đánh giá nguy cơ/bệnh kèm theo
+### Đánh giá nguy cơ/bệnh kèm theo
 
 Cần hỏi bệnh nhân về bệnh đang có, triệu chứng bất thường khác kèm theo, hỏi các tiêu chuẩn trong thang điểm muốn áp dụng để tiên lượng (phần này sẽ được trình bày trong chương trình ở năm thứ 4).
 
@@ -2942,7 +2942,7 @@ Khám các triệu chứng thực thể khác:
 
 Da niêm.
 
-### 2.3.4. Nguyên nhân xuất huyết tiêu hóa
+### Nguyên nhân xuất huyết tiêu hóa
 
 Có nhiều cách hệ thống nguyên nhân gây xuất huyết tiêu hóa.
 Ví dụ:
@@ -2971,23 +2971,23 @@ Cần thăm khám tìm triệu chứng gợi ý nguyên nhân xuất huyết ti�
 | Hậu môn, trực tràng | Búi trĩ sa, đau hạ vị, hố chậu, đau hậu môn. | Búi trĩ, ấn đau hạ vị, hố chậu. |
 | Ác tính | Chán ăn, sụt cân. | Suy kiệt, triệu chứng tại cơ quan. |
 
-### 2.3.5. Diễn tiến
+### Diễn tiến
 Diễn tiến xuất huyết tiêu hóa được đánh giá qua diễn tiến hình thức biểu hiện và các triệu chứng thiếu máu.
 Nếu xuất huyết tiêu hóa tạm ngưng, ổn định dần:
 - Hình thức biểu hiện: bệnh nhân sẽ giảm nôn, hết nôn ra máu, phân đen thay đổi theo hướng giảm số lần, chặt dần, nhạt màu dần.
 - Triệu chứng thiếu máu: mạch, huyết áp, niêm cải thiện về bình thường, chóng mặt, khát nước, nước tiểu cải thiện.
 - Các dấu hiệu khác: nhu động ruột giảm về bình thường.
 
-### 2.3.6. Biến chứng
+### Biến chứng
 Khám thực thể tìm biến chứng xuất huyết tiêu hóa nếu có: thiểu niệu, vô niệu, tụt huyết áp, thay đổi tri giác, hô hấp.
 
-### 2.3.7. Đánh giá nguy cơ/bệnh kèm theo
+### Đánh giá nguy cơ/bệnh kèm theo
 Tùy theo tiêu chuẩn muốn áp dụng, ví dụ thang điểm Rockall, thang điểm Blatchford, tùy theo bệnh lý kèm theo hoặc bệnh nguyên nhân, cần khám các triệu chứng có trong tiêu chuẩn đó đánh giá, phân tầng mức độ bệnh.
 Ví dụ:
 Xơ gan: còn bù hay mất bù, các triệu chứng trong phân loại Child – Pugh...
 Khám bụng, khám toàn thân: đặc biệt tìm triệu chứng bệnh gan mật (xơ gan, tăng áp cửa), bệnh ác tính (khối u vùng bụng, suy kiệt...)
 
-## 2.4. Chẩn đoán
+## Chẩn đoán
 Chẩn đoán cần ghi đủ các chi tiết theo 7 câu hỏi đã nêu ở trên:
 - Xuất huyết tiêu hóa
 - Vị trí
@@ -2997,7 +2997,7 @@ Chẩn đoán cần ghi đủ các chi tiết theo 7 câu hỏi đã nêu ở tr
 - Biến chứng
 - Đánh giá nguy cơ/bệnh kèm theo
 
-## 2.5. Biện luận
+## Biện luận
 Biện luận cũng đi theo trình tự 7 câu hỏi sau:
 - Có xuất huyết tiêu hóa không.
 - Vị trí xuất huyết tiêu hóa.
@@ -3240,7 +3240,7 @@ Vàng da chủ yếu do tăng bilirubin gián tiếp (bilirubin gián tiếp chi
 
 Vàng da do tăng bilirubin hỗn hợp (bilirubin toàn phần tăng nhưng không thuộc hai nhóm kể trên).
 
-## 2.3. Phân loại theo cơ chế bệnh sinh
+## Phân loại theo cơ chế bệnh sinh
 
 Tăng bilirubin gián tiếp:
 - Tăng sản xuất bilirubin.
@@ -3406,9 +3406,9 @@ Nơi ở: vùng dịch tễ sốt rét, viêm gan siêu vi.
 
 TIẾP CẬN CÁC VẤN ĐỀ NỘI KHOA THƯỜNG GẶP
 
-### 4.3.2. Tiền căn
+### Tiền căn
 
-#### 4.3.2.1. Bản thân
+#### Bản thân
 
 Nguy cơ lây nhiễm viêm gan siêu vi: tiền căn tiêm chích ma tuý, xăm người, chữa răng, phẫu thuật, truyền máu, quan hệ tình dục không an toàn, chạy thận nhân tạo.
 
@@ -3420,7 +3420,7 @@ Thai kỳ.
 
 Vàng da tái phát nhiều lần: tán huyết, sỏi đường mật.
 
-#### 4.3.2.2. Gia đình
+#### Gia đình
 
 Thiếu máu tán huyết.
 
@@ -3428,9 +3428,9 @@ Bệnh Wilson (bệnh ứ đồng).
 
 Tăng bilirubin bẩm sinh.
 
-### 4.3.3. Hỏi bệnh sử kỹ lưỡng và khám hệ thống
+### Hỏi bệnh sử kỹ lưỡng và khám hệ thống
 
-#### 4.3.3.1. Triệu chứng vàng da
+#### Triệu chứng vàng da
 
 Hoàn cảnh khởi phát: sau truyền máu, sau phẫu thuật đường mật, sau nhiễm siêu vi, sau phẫu thuật u ác tính.
 
@@ -3440,7 +3440,7 @@ Thời gian vàng da.
 
 Mức độ vàng da: vàng nhẹ từng đợt (tán huyết); vàng cam (bệnh gan), vàng sậm hơi ngả xanh (nếu tắc mật kéo dài).
 
-#### 4.3.3.2. Hội chứng tắc mật (Hình 3)
+#### Hội chứng tắc mật (Hình 3)
 
 Vàng da: mức độ nặng tùy vào nguyên nhân và tình trạng tắc mật.
 
@@ -3476,13 +3476,13 @@ Gan to, đau hạ sườn phải có thể gặp trong viêm gan cấp, bệnh t
 
 Hạch ngoại biên, lách to, suy kiệt gợi ý bệnh ác tính.
 
-## 4.4. Những bệnh cảnh lâm sàng điển hình thường gặp
+## Những bệnh cảnh lâm sàng điển hình thường gặp
 
-### 4.4.1. Nhiễm trùng đường mật
+### Nhiễm trùng đường mật
 
 Bệnh nhân thường có tam chứng Charcot, được mô tả là “nay đau hạ sườn phải - mai sốt - mốt vàng da” (nghĩa là ba triệu chứng trên xuất hiện theo trình tự này và triệu chứng sau xuất hiện cách triệu chứng trước 12-24 giờ). Nếu bệnh nhân có tam chứng Charcot kèm tụt huyết áp và rối loạn tri giác (còn được gọi là ngũ chứng Reynolds) thì cần nghĩ đến bệnh nhân đã có choáng nhiễm trùng đường mật.
 
-### 4.4.2. Viêm gan siêu vi cấp thể điển hình
+### Viêm gan siêu vi cấp thể điển hình
 
 Bệnh cảnh điển hình qua 4 giai đoạn:
 - Thời kỳ ủ bệnh không có triệu chứng (vài tuần – vài tháng).
@@ -3511,7 +3511,7 @@ Tùy vào triệu chứng lâm sàng gợi ý nguyên nhân mà đề nghị xé
 - Xét nghiệm tự kháng thể chỉ điểm bệnh tự miễn: ANA, anti-dsDNA, AMA, anti-LKM1.
 - Xét nghiệm hình ảnh học: siêu âm bụng, CT scan bụng, chụp mật tụy ngược dòng qua nội soi (ERCP), chụp cộng hưởng từ mật tụy (MRCP), chụp đường mật xuyên gan qua da (PTC), siêu âm qua nội soi (EUS).
 
-## 6. SƠ ĐỒ TIẾP CẬN CHẨN ĐOÁN BỆNH NHÂN VÀNG DA (sơ đồ 1)
+## SƠ ĐỒ TIẾP CẬN CHẨN ĐOÁN BỆNH NHÂN VÀNG DA (sơ đồ 1)
 
 **Sơ đồ: Sơ đồ tiếp cận chẩn đoán bệnh nhân vàng da**
 - Vàng da
@@ -3690,8 +3690,8 @@ TÀI LIỆU THAM KHẢO
 3. Biện luận lâm sàng để định hướng chẩn đoán bụng to.
 4. Đề nghị cận lâm sàng để chẩn đoán xác định nguyên nhân bụng to.
 
-## 1. TIẾP CẬN BỆNH NHÂN BỤNG TO
-### 1.1. Đại cương
+## TIẾP CẬN BỆNH NHÂN BỤNG TO
+### Đại cương
 Bụng bệnh nhân to ra do sự tích tụ bình thường hoặc bất thường của dịch hoặc mô. Đó có thể là mô mỡ (béo phì), hơi, dịch ổ bụng (còn gọi báng bụng, tràn dịch màng bụng hay cổ trướng), tạng đặc to ra do tăng sinh mô hoặc sự hiện diện của nang (gan to, lách to, thận đa nang, nang buồng trứng...), tắc nghẽn tạng rỗng (dạ dày, ruột non, đại tràng...), các khối tân sinh (lành hoặc ác tính), mang thai.
 
 Một cách dễ nhớ, các nguyên nhân gây bụng to thường bắt đầu bằng từ có phát âm là “F” như là:
@@ -3703,33 +3703,33 @@ Một cách dễ nhớ, các nguyên nhân gây bụng to thường bắt đầu
 - “Filthy” big tumor (ví dụ như u buồng trứng).
 - “Phantom” pregnancy (thai ảo).
 
-### 1.2. Chẩn đoán các nguyên nhân gây bụng to
-#### 1.2.1. Béo phì
+### Chẩn đoán các nguyên nhân gây bụng to
+#### Béo phì
 Triệu chứng bụng to ra thường chậm, kéo dài từ nhiều tháng đến nhiều năm.
 Người béo phì thường có bụng tròn to cân đối, rốn thường lõm sâu vào trong thành bụng.
 Sự tích tụ mỡ có thể thấy cả ở những phần khác của cơ thể. Tuy nhiên, ở nam giới, mỡ thường tập trung nhiều ở các tạng trong ổ bụng và ở mạc treo.
 
-### 1.2.2. Báng bụng
+### Báng bụng
 Bốn dấu hiệu đặc trưng của báng bụng tự do:
 - Bụng bệnh nhân bè ra hai bên ở tư thế nằm ngửa.
 - Vùng trướng hơi tập trung ở phần trên của bụng.
 - Dấu hiệu vùng đục di chuyển (+).
 - Dấu hiệu sóng vỗ (+).
 
-### 1.2.3. Bụng trướng hơi
+### Bụng trướng hơi
 Là khi hơi tập trung quá nhiều trong ống tiêu hóa hoặc có sự hiện diện của hơi tự do trong ổ bụng.
 Nhìn thấy bụng to ra.
 Gõ vang khắp bụng.
 Quan sát bụng ở tư thế nhìn nghiêng: bụng to ra theo hình một đường cong.
 Trường hợp hơi trong ổ bụng lượng ít, khám thực thể có thể không phát hiện được. Khi lượng hơi nhiều hơn, có thể gõ vang khắp bụng, kèm triệu chứng đau, triệu chứng của viêm phúc mạc và thay đổi nhu động ruột.
 
-### 1.2.4. Có thai
+### Có thai
 Bệnh nhân tắt kinh, có cảm giác thai máy, vú to ra.
 Rốn thường bị đẩy về phía trên.
 Cổ tử cung mềm.
 Sờ được các phần của thai, nghe tim thai.
 
-### 1.2.5. U nang buồng trứng
+### U nang buồng trứng
 Những nang buồng trứng lớn có thể chiếm đầy ổ bụng và bị lầm với dịch màng bụng. Do có thành mỏng và chứa đầy dịch, các nang có thể đẩy rốn lồi ra, đồng thời cũng tạo ra dấu hiệu sóng vỗ và dấu hiệu vùng đục di chuyển khi khám bụng.
 Các dấu hiệu giúp nhận ra nang buồng trứng:
 Quan sát kỹ bụng ở tư thế nghiêng sẽ thấy nang buồng trứng tạo ra đường cong chủ yếu ở nửa dưới của bụng.
@@ -3762,7 +3762,7 @@ Bụng to khu trú là dấu hiệu của một tạng nào đó trong ổ bụn
 
 Có nhiều nguyên nhân gây ra triệu chứng bụng to. Muốn chẩn đoán bệnh chính xác, cần kết hợp các thông tin thu được qua phần hỏi bệnh (tiền căn, bệnh sử), Khám thực thể và làm các nghiệm pháp đặc biệt khác.
 
-# 2. TIẾP CẬN BỆNH NHÂN BÁNG BỤNG
+# TIẾP CẬN BỆNH NHÂN BÁNG BỤNG
 
 *2.1. Đại cương*
 
@@ -3770,11 +3770,11 @@ Báng bụng là sự tích tụ dịch trong khoang màng bụng. Dịch này c
 
 Việc tiếp cận một bệnh nhân báng bụng phụ thuộc vào cách khởi phát của bệnh. Ở những bệnh nhân lần đầu tiên bị báng bụng, cần chú trọng vào việc xác định nguyên nhân gây báng bụng. Ở những bệnh nhân báng bụng đã biết nguyên nhân, cần đánh giá giai đoạn của bệnh để có hướng điều trị phù hợp.
 
-## 2.2. Nguyên nhân
+## Nguyên nhân
 
 Có thể chia nguyên nhân gây báng bụng dựa vào cơ chế bệnh sinh như sau:
 
-### 2.2.1. Do tăng áp cửa
+### Do tăng áp cửa
 
 - Xơ gan.
 - Viêm gan do rượu.
@@ -3784,13 +3784,13 @@ Có thể chia nguyên nhân gây báng bụng dựa vào cơ chế bệnh sinh 
 - Viêm màng ngoài tim co thắt.
 - Báng bụng liên quan đến chạy thận nhân tạo.
 
-### 2.2.2. Do giảm albumin máu
+### Do giảm albumin máu
 
 - Hội chứng thận hư.
 - Bệnh ruột mất protein.
 - Suy dinh dưỡng.
 
-### 2.2.3. Do bệnh lý của màng bụng
+### Do bệnh lý của màng bụng
 
 - Nhiễm trùng: vi khuẩn, lao, nấm, ký sinh trùng.
 - Viêm dạ dày ruột tăng bạch cầu ái toan.
@@ -3799,7 +3799,7 @@ Có thể chia nguyên nhân gây báng bụng dựa vào cơ chế bệnh sinh 
     - Ung thư biểu mô màng bụng.
     - Ung thư di căn màng bụng.
 
-### 2.2.4. Các nguyên nhân khác
+### Các nguyên nhân khác
 
 - Báng bụng dưỡng trấp.
 - Báng bụng do tụy.
@@ -3895,7 +3895,7 @@ Phân độ theo hội Báng bụng quốc tế:
 - Độ 2: báng bụng lượng trung bình, biểu hiện bởi bụng to cân đối mức độ vừa.
 - Độ 3: báng bụng lượng nhiều, bụng căng to.
 
-### 2.3.3. Chẩn đoán nguyên nhân báng bụng
+### Chẩn đoán nguyên nhân báng bụng
 
 Triệu chứng lâm sàng và xét nghiệm hình ảnh học có thể giúp gợi ý nguyên nhân, nhưng xét nghiệm dịch báng là quan trọng nhất để chẩn đoán nguyên nhân của báng bụng.
 
@@ -3905,9 +3905,9 @@ Chọc dò dịch báng là một thủ thuật đơn giản, có thể thực h
 - Phát hiện những trường hợp báng bụng nhiễm trùng.
 - Xét nghiệm cấy dịch màng bụng và làm kháng sinh đồ giúp hướng dẫn cho việc điều trị được hiệu quả.
 
-## 2.4. Chọc dò dịch báng
+## Chọc dò dịch báng
 
-### 2.4.1. Chỉ định
+### Chỉ định
 
 - Chẩn đoán:
     + Báng bụng mới khởi phát chưa rõ nguyên nhân.
@@ -3916,7 +3916,7 @@ Chọc dò dịch báng là một thủ thuật đơn giản, có thể thực h
     + Báng bụng gây căng tức khó chịu và gây suy hô hấp.
     + Báng bụng trơ không đáp ứng với điều trị lợi tiểu.
 
-### 2.4.2. Chống chỉ định
+### Chống chỉ định
 
 - Tuyệt đối:
     + Đông máu nội mạch lan tỏa (DIC).
@@ -3925,7 +3925,7 @@ Chọc dò dịch báng là một thủ thuật đơn giản, có thể thực h
     + Tắc ruột.
     + Dính ruột sau mổ.
 
-### 2.4.3. Biến chứng
+### Biến chứng
 
 - Rối loạn huyết động sau chọc báng lượng lớn.
 
@@ -4011,7 +4011,7 @@ Các xét nghiệm chuyên biệt khác được đề nghị dựa vào bệnh 
     + Khi nồng độ biliruin trong dịch báng lớn hơn bilirubin trong huyết thanh --> gợi ý thủng túi mật hoặc thủng ống tiêu hóa vào khoang phúc mạc.
 - Các xét nghiệm trong chẩn đoán lao màng bụng: soi trực tiếp, cấy vi trùng lao, nội soi ổ bụng, đếm tế bào, ADA...
 
-## 2.4.5. Tóm tắt đặc điểm dịch màng bụng theo một số nguyên nhân
+## Tóm tắt đặc điểm dịch màng bụng theo một số nguyên nhân
 
 | Nguyên nhân | Đại thể | Protein (g/l) | SAAG (g/dl) | Hồng cầu > 10000/µl | Bạch cầu / µl | Xét nghiệm khác |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4023,7 +4023,7 @@ Các xét nghiệm chuyên biệt khác được đề nghị dựa vào bệnh 
 | Hội chứng thận hư | Vàng, dưỡng trấp | < 25 | < 1,1 | | < 250, chủ yếu tế bào trung biểu mô, tế bào đơn nhân | |
 | Báng bụng do tụy | Đục, máu, dưỡng trấp | Thay đổi, thường > 25 | < 1,1 | Thay đổi | Thay đổi | Tăng amylase trong dịch báng và trong huyết thanh |
 
-## 3. KẾT LUẬN
+## KẾT LUẬN
 
 Báng bụng là tình trạng bệnh thường gặp ở khoa tiêu hóa. Chẩn đoán bệnh nhân có báng bụng đòi hỏi sự phối hợp của triệu chứng lâm sàng và các xét nghiệm hình ảnh học. Phân tích dịch báng là xét nghiệm quan trọng nhất giúp xác định nguyên nhân của báng bụng.
 
@@ -4120,21 +4120,21 @@ ThS.BS. Bùi Thị Ngọc Yến, ThS.BS. Huỳnh Ngọc Phương Thảo
 
 ## NỘI DUNG BÀI GIẢNG
 
-## 1. THIỂU NIỆU
+## THIỂU NIỆU
 
-### 1.1. Định nghĩa
+### Định nghĩa
 
 Gọi là thiểu niệu khi thể tích nước tiểu dưới $400\text{ ml}/24\text{ giờ}$. Thiểu niệu có thể đi kèm với tổn thương thận cấp do bất kỳ nguyên nhân nào và có tiên lượng xấu hơn cho việc hồi phục chức năng thận trong mọi trường hợp trừ trường hợp trước thận.
 
-### 1.2. Nguyên nhân
+### Nguyên nhân
 
 Thiểu niệu có thể là đáp ứng sinh lý với tình trạng giảm cân bằng nước (lượng nước nhập ít hơn lượng nước xuất) nhưng thường gặp hơn là tình trạng bệnh lý cấp tính cần được chẩn đoán kịp thời để giúp bảo tồn chức năng thận.
 
 Ba nhóm nguyên nhân của thiểu niệu gồm trước thận, tại thận và sau thận.
 
-### 1.2.1. Trước thận
+### Trước thận
 
-#### 1.2.1.1. Mất dịch, thiếu nước, mất cân bằng nước, nhiễm trùng.
+#### Mất dịch, thiếu nước, mất cân bằng nước, nhiễm trùng.
 
 Bất kỳ rối loạn nào gây giảm thể tích lòng mạch đều có thể gây thiểu niệu.
 - Giảm lượng dịch nhập do ăn uống kém, ở người già có thể gặp tình trạng thiếu dịch do giảm cảm giác khát....
@@ -4148,27 +4148,27 @@ Bất kỳ rối loạn nào gây giảm thể tích lòng mạch đều có th�
   + Nhiễm trùng.
   + Viêm tụy cấp.
 
-### 1.2.1.2. Giảm cung lượng tim
+### Giảm cung lượng tim
 
 Giảm cung lượng tim, đặc biệt thông khí cơ học trong đơn vị chăm sóc đặc biệt cũng góp phần làm giảm cung lượng tim.
 
 Suy tim: thiểu niệu có thể xảy ra khi suy tim trái gây giảm cung lượng tim và giảm tưới máu thận.
 
-### 1.2.1.3. Thuốc
+### Thuốc
 
 Thiểu niệu có thể do thuốc gây giảm tưới máu thận (lợi tiểu), độc thận (kháng sinh, hóa trị), ứ đọng nước tiểu (đồng vận giao cảm hay kháng cholinergic) hoặc tắc nghẽn đường niệu kèm lắng đọng tinh thể (sulfonamide, acyclovir).
 
-## 1.2.2. Tại thận
+## Tại thận
 
-### 1.2.2.1. Hoại tử ống thận cấp
+### Hoại tử ống thận cấp
 
 Thiểu niệu là triệu chứng sớm của hoại tử ống thận cấp. Thiểu niệu có thể đột ngột (thiếu máu cục bộ) hay từ từ (độc thận), thường kéo dài khoảng 2 tuần, sau đó là tình trạng đa niệu. Hoại tử ống thận cấp do chất độc thận hoặc do thiếu máu cục bộ thận.
 
-### 1.2.2.2. Viêm cầu thận cấp
+### Viêm cầu thận cấp
 
 Viêm cầu thận cấp: có thể biểu hiện thiểu niệu hoặc vô niệu. Các biểu hiện khác: sốt nhẹ, mệt mỏi, tiểu máu đại thể, tiểu protein, phù toàn thân, tăng huyết áp, đau đầu, buồn nôn, nôn, đau bụng, đau hông lưng, sung huyết phổi (khó thở, ho đàm).
 
-### 1.2.2.3. Viêm mô kẽ thận
+### Viêm mô kẽ thận
 
 Viêm ống thận mô kẽ do thuốc hoặc do tình trạng nhiễm trùng.
 
@@ -4224,19 +4224,19 @@ $- nước\ xuất\ (nước\ tiểu + dẫn\ lưu + nôn\ mửa + tiêu\ chảy
 
 $- 100\ ml\ (nhiệt\ độ - 37\ độ\ C)$
 
-## 1.3.1.2. Bất thường đi tiểu
+## Bất thường đi tiểu
 
 Rối loạn đi tiểu: đau, nóng, gắt khi đi tiểu, tiểu khó, tiểu đêm.
 
 Thay đổi tính chất nước tiểu: màu, mùi, độ đục.
 
-## 1.3.1.3. Tình trạng, thói quen ăn uống
+## Tình trạng, thói quen ăn uống
 
-## 1.3.1.4. Dấu hiệu xuất huyết
+## Dấu hiệu xuất huyết
 
 Dấu hiệu xuất huyết: chấn thương, tiêu máu, đau bụng, chóng mặt, mệt.
 
-## 1.3.2. Tiền căn
+## Tiền căn
 
 Bệnh tim mạch: tăng huyết áp, suy tim.
 
@@ -4254,7 +4254,7 @@ Tiếp xúc các chất độc thận: kim loại nặng, dung môi hữu cơ, t
 
 Các loại thuốc đang dùng: hạ huyết áp (đặc biệt ức chế men chuyển, ức chế thụ thể), thuốc giảm đau kháng viêm non steroid, thuốc cản quang, thuốc lợi tiểu, thuốc kháng sinh (đặc biệt nhóm aminoglycoside, vancomycin....).
 
-## 1.3.3. Khám thực thể
+## Khám thực thể
 
 Đánh giá tri giác, dấu hiệu sinh tồn (mạch, huyết áp, nhiệt độ, nhịp thở).
 
@@ -4288,13 +4288,13 @@ Khám bụng:
 - Bàng quang: tìm cầu bàng quang.
 - Đánh giá dịch ở bụng, phản ứng thành bụng.
 
-## 1.3.4. Theo dõi
+## Theo dõi
 Thể tích nước tiểu mỗi ngày, thay đổi thể tích nước tiểu.
 Cân bằng nước xuất nhập, cân nặng mỗi ngày, so sánh giữa các ngày, ước lượng bệnh nhân thừa hay thiếu nước.
 So sánh sự thay đổi triệu chứng cơ năng, dấu hiệu sinh tồn, triệu chứng thực thể mỗi ngày.
 
-## 1.4. Chẩn đoán
-### 1.4.1. Chẩn đoán thiểu niệu
+## Chẩn đoán
+### Chẩn đoán thiểu niệu
 Dựa vào thể tích nước tiểu 24 giờ đo được.
 
 1.4.2. Chẩn đoán nguyên nhân
@@ -4317,7 +4317,7 @@ Triệu chứng khó thở khi gắng sức, khó thở kịch phát về đêm,
 
 - Thuốc sử dụng trước đó: lợi tiểu, ức chế men chuyển, ức chế thụ thể, kháng viêm non-steroid, thuốc cản quang.
 
-## 1.4.2.3. Chẩn đoán nguyên nhân tại thận
+## Chẩn đoán nguyên nhân tại thận
 
 Hoại tử ống thận cấp: thiểu niệu thường gặp, thường đi trước tình trạng đa niệu. Các dấu hiệu khác kết hợp sẽ gợi ý nguyên nhân (ví dụ: độc chất, thuốc, suy thận cấp trước thận kéo dài) và các dấu hiệu, triệu chứng của biến chứng như của tăng kali máu (yếu cơ, rối loạn nhịp), tăng ure huyết (chán ăn, ói, buồn ói, lú lẫn, lừ đừ, kích thích, co giật, ngứa, thở Kussmaul), suy tim (phù, tĩnh mạch cổ nổi, ran, khó thở).
 
@@ -4329,7 +4329,7 @@ Viêm mạch máu: viêm mạch máu đôi khi gây vô niệu. Các triệu ch�
 
 Nhiễm trùng: bất kỳ tình trạng nhiễm trùng nào cũng có thể gây thiểu niệu, sốt, lạnh run, bồn chồn, lú lẫn, đổ mồ hôi, chán ăn, ói, tiêu chảy, xanh xao, tụt huyết áp, nhịp tim nhanh. Bệnh nhân có thể có dấu hiệu của nhiễm trùng tại chỗ: tiểu gắt, bất thường đi tiểu. Khi nhiễm trùng nặng, bệnh nhân có nhiễm acid lactic, thở Kussmaul. Viêm thận bể thận cấp: thường kèm thiểu niệu đột ngột, sốt cao, lạnh run, mệt, đau hông lưng, đề kháng vùng góc sườn lưng, tiểu đêm, tiểu gắt, tiểu máu, tiểu gấp, tiểu lắt nhắt, cảm giác mắc tiểu, nước tiểu đục. Bệnh nhân có thể chán ăn, buồn nôn, nôn, tiêu chảy.
 
-## 1.5. Cận lâm sàng
+## Cận lâm sàng
 
 Cận lâm sàng thường quy
 
@@ -4343,15 +4343,15 @@ Cận lâm sàng để chẩn đoán:
 - AST, ALT, bilirubin, GGT, albumin, protein, siêu âm bụng trong chẩn đoán nguyên nhân do gan.
 Các xét nghiệm chuyên sâu để chẩn đoán bệnh lý căn nguyên khác.
 
-## 2. VÔ NIỆU
+## VÔ NIỆU
 
-### 2.1. Định nghĩa
+### Định nghĩa
 
 Vô niệu khi thể tích nước tiểu < 100 ml/24h. Thể tích nước tiểu thường dễ đo, do đó vô niệu ít khi bị bỏ sót. Tuy nhiên, nếu không điều trị kịp thời, tình trạng tăng ure huyết hoặc các biến chứng của tắc nghẽn đường tiểu có thể xuất hiện nhanh.
 
 Sau khi xác định có tính trạng vô niệu, việc cần làm đầu tiên là xác định có tạo nước tiểu hay không. Đặt thông tiểu để loại trừ tất cả các trường hợp tắc nghẽn đường tiểu dưới và để kiểm tra nước tiểu tồn lưu. Tình trạng tắc nghẽn làm cản trở việc đặt thông tiểu và nước tiểu trở nên đục và có mùi hôi. Nếu thu được > 75 ml nước tiểu: gợi ý tắc nghẽn đường tiểu dưới. Nếu thu được < 75 ml: gợi ý rối loạn chức năng thận hoặc tắc nghẽn đường tiểu ở vị trí cao hơn.
 
-### 2.2. Nguyên nhân
+### Nguyên nhân
 
 Vô niệu có thể do tắc nghẽn đường tiểu hoàn toàn, tổn thương thận cấp do nhiều nguyên nhân tắc động mạch hoặc tĩnh mạch hoàn toàn, sốc (hạ huyết áp nặng và co thắt mạch máu thận nặng), hoại tử vỏ thận, hoại tử ống thận cấp, suy thận tiến triển nhanh.
 - Hoại tử ống thận cấp, hoại nhú thận cấp.
@@ -4368,13 +4368,13 @@ Các bước hỏi bệnh, thăm khám và chẩn đoán tương tự bệnh nh�
 
 > Lưu ý: nếu đặt thông tiểu không có nước tiểu, chuẩn bị cho bệnh nhân làm các xét nghiệm chẩn đoán như: siêu âm bụng, soi bàng quang, chụp hệ niệu ngược dòng và chụp cắt lớp vi tính thận để xác định các tắc nghẽn trên cao của hệ niệu. Nếu các cận lâm sàng này tìm ra tắc nghẽn, cần can thiệp ngoại khoa để giải quyết tắc nghẽn. Nếu không thấy tắc nghẽn, cần chuẩn bị cho bệnh nhân làm các xét nghiệm đánh giá chức năng thận.
 
-## 3. ĐA NIỆU
+## ĐA NIỆU
 
-### 3.1. Định nghĩa
+### Định nghĩa
 
 Gọi là đa niệu khi thể tích nước tiểu trên 3 lít trong 24 giờ. Trên lâm sàng, cần chú ý phân biệt trường hợp tăng số lần đi tiểu (tiểu nhiều lần nhưng thể tích nước tiểu thấp) và trường hợp đa niệu thật sự (thể tích nước tiểu > 3 L/24 giờ).
 
-### 3.2. Nguyên nhân
+### Nguyên nhân
 
 Đa niệu có thể chỉ là tình trạng đáp ứng sinh lý bình thường của cơ thể khi lượng nước nhập lớn, tuy nhiên đa niệu cũng có thể do bệnh lý.
 
@@ -4384,13 +4384,13 @@ Gọi là đa niệu khi thể tích nước tiểu trên 3 lít trong 24 giờ.
 
 (2) Tăng bài tiết nước (thường do khiếm khuyết trong sản xuất ADH hoặc đáp ứng thận).
 
-### 3.2.1. Đa niệu do bài tiết các chất hòa tan
+### Đa niệu do bài tiết các chất hòa tan
 
-#### 3.2.1.1. Quá tải chất thẩm thấu
+#### Quá tải chất thẩm thấu
 
 Trong một số trường hợp, 'lượng thẩm thấu' cao trong huyết tương được lọc qua thận do sự bài tiết của các chất tan không được tái hấp thu như glucose (trong bệnh cảnh đái tháo đường, lượng glucose tăng quá ngưỡng hấp thu của ống lượng gần), truyền mannitol, thuốc cản quang, ăn nhiều protein.... Các chất thẩm thấu này làm tăng độ thẩm thấu gây tăng lọc cầu thận, tăng hấp thu nước vào ống thận dẫn đến lợi tiểu thẩm thấu.
 
-#### 3.2.1.2. Quá tải muối
+#### Quá tải muối
 
 Dư muối gây cảm giác khát, bệnh nhân uống nhiều nước, kích thích yếu tố bài niệu natri, tăng thải natri qua nước tiểu gây tăng bài tiết nước qua nước tiểu dẫn đến đa niệu.
 
@@ -4429,11 +4429,11 @@ hoặc độc chất (lithium, demeclocycline, methoxyphene, [không rõ], diphe
 
 + Bệnh di truyền bẩm sinh: bệnh thận đa nang, bệnh nang tủy thận.
 
-## 3.3. Hỏi bệnh sử và khám thực thể bệnh nhân đa niệu
+## Hỏi bệnh sử và khám thực thể bệnh nhân đa niệu
 
-### 3.3.1. Hỏi bệnh sử và tiền căn
+### Hỏi bệnh sử và tiền căn
 
-#### 3.3.1.1. Hỏi bệnh sử
+#### Hỏi bệnh sử
 
 Hỏi về lượng nước tiểu, số lần đi tiểu, màu sắc nước tiểu.
 Lượng dịch nhập trong ngày.
@@ -4441,14 +4441,14 @@ Chế độ ăn để đánh giá lượng muối.
 Bốn triệu chứng gợi ý đái tháo đường: ăn nhiều, uống nhiều, tiểu nhiều và sụt cân.
 Triệu chứng lo âu, mất ngủ.
 
-#### 3.3.1.2. Hỏi tiền căn
+#### Hỏi tiền căn
 
 Tiền căn chấn thương, băng huyết, phẫu thuật tuyến yên.
 Bệnh thận.
 Tiền căn gia đình: đái tháo đường, bệnh thận đa nang...
 Các thuốc đã dùng trước đó.
 
-### 3.3.2. Khám thực thể
+### Khám thực thể
 
 Đo thể tích nước tiểu 24 giờ.
 Màu sắc nước tiểu.
@@ -4456,13 +4456,13 @@ Chú ý sinh hiệu.
 Dấu hiệu thiếu nước.
 Khám thận to.
 
-### 3.3.3. Theo dõi
+### Theo dõi
 
 Thể tích nước tiểu mỗi ngày, thay đổi thể tích nước tiểu.
 Cân bằng nước xuất nhập, cân nặng mỗi ngày, so sánh giữa các ngày, ước lượng bệnh nhân thừa hay thiếu nước.
 So sánh sự thay đổi triệu chứng cơ năng, dấu hiệu sinh tồn, triệu chứng thực thể mỗi ngày.
 
-## 3.4. Chẩn đoán
+## Chẩn đoán
 
 **Sơ đồ: Tiếp cận chẩn đoán đa niệu**
 - Đa niệu ($V$ nước tiểu > 3 L/24 giờ) --> Áp lực thẩm thấu nước tiểu
@@ -4482,7 +4482,7 @@ So sánh sự thay đổi triệu chứng cơ năng, dấu hiệu sinh tồn, tr
     - Giai đoạn hồi phục của hoại tử ống thận cấp, tắc nghẽn
     - Thuốc lợi tiểu
 
-## 3.5. Xét nghiệm cận lâm sàng
+## Xét nghiệm cận lâm sàng
 
 Đo áp lực thẩm thấu nước tiểu: để phân biệt đa niệu do tăng bài tiết các chất hòa tan (áp lực thẩm thấu > 300 mosmol/L) hoặc đa niệu do tăng bài tiết nước (áp lực thẩm thấu nước tiểu < 250 mosmol/L).
 
@@ -4648,7 +4648,7 @@ ThS.BS. Lê Nguyễn Xuân Điềm, BSCkII. Nguyễn Thị Ngọc Linh
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐẠI CƯƠNG
+### ĐẠI CƯƠNG
 
 Tiểu máu là sự hiện diện của hồng cầu trong nước tiểu.
 Có 2 loại tiểu máu:
@@ -4675,7 +4675,7 @@ Tiểu porphyrin: ít gặp.
 
 Ngoài ra, cần loại trừ có máu trong nước tiểu do dây nhiễm hồng cầu từ các nguyên nhân khác: kinh nguyệt, xuất huyết âm đạo, trĩ, xuất huyết tiêu hóa dưới.
 
-## 2. CƠ CHẾ GÂY TIỂU MÁU
+## CƠ CHẾ GÂY TIỂU MÁU
 
 Tổn thương bất cứ vị trí nào trong hệ thống thận - tiết niệu đều có thể gây tiểu máu: từ thận, niệu quản, bàng quang cho đến niệu đạo.
 
@@ -4683,11 +4683,11 @@ Nguồn gốc từ cầu thận: màng đáy cầu thận bị tổn thương do
 
 Tổn thương bề mặt niêm mạc đường tiểu: sỏi, bướu, nhiễm trùng.
 
-## 3. CÁCH KHAI THÁC BỆNH SỬ, TIỀN CĂN VÀ KHÁM THỰC THỂ MỘT BỆNH NHÂN BỊ TIỂU MÁU
+## CÁCH KHAI THÁC BỆNH SỬ, TIỀN CĂN VÀ KHÁM THỰC THỂ MỘT BỆNH NHÂN BỊ TIỂU MÁU
 
 Khai thác bệnh sử, tiền căn và khám thực thể một bệnh nhân bị tiểu máu giúp gợi ý tiểu máu có nguồn gốc từ cầu thận hay đường tiết niệu.
 
-### 3.1. Khai thác bệnh sử
+### Khai thác bệnh sử
 
 Hoàn cảnh xuất hiện: tiểu máu bắt đầu từ khi nào, xuất hiện tự nhiên hay sau một hoạt động gắng sức, chấn thương như té ngã, va đập, luyện tập thể thao nặng...
 
@@ -4709,7 +4709,7 @@ Các triệu chứng đi kèm gợi ý vị trí và nguyên nhân tiểu máu:
 - Hội chứng niệu đạo cấp: tiểu gắt buốt, tiểu lắt nhắt, tiểu khó, tiểu ngập ngừng, tiểu gấp, tiểu són, nhỏ giọt.
 - Các triệu chứng gợi ý tiểu máu do nguyên nhân bệnh cầu thận: phù, tăng huyết áp, tiểu ít.
 
-## 3.2. Khai thác tiền căn
+## Khai thác tiền căn
 
 Chú ý tiền căn: tiểu máu, tiểu ra sỏi, nhiễm trùng tiểu, sỏi niệu (phát hiện qua siêu âm, X quang KUB...hoặc đã được điều trị), phẫu thuật lấy sỏi, hoặc u bướu đường tiết niệu.
 
@@ -4725,7 +4725,7 @@ Bệnh nhân tiểu máu liên quan chu kỳ kinh nguyệt: do bệnh nhân đan
 
 Tiền căn gia đình: có bệnh nhân thận mạn, thận đa nang, hội chứng Alport (điếc, giảm thị lực), bệnh thận IgA, bệnh thận màng đáy mỏng... Đây là các bệnh di truyền và có tính chất gia đình. Gia đình có người bị lao.
 
-## 3.3. Khám thực thể một bệnh nhân tiểu máu
+## Khám thực thể một bệnh nhân tiểu máu
 
 Sốt gợi ý nhiễm trùng, nhiễm siêu vi. Tổng trạng gầy suy kiệt gặp trong lao, ung thư hệ tiết niệu.
 
@@ -4757,7 +4757,7 @@ Ly 1 đỏ nhất - tiểu máu đầu dòng: tổn thương ở niệu đạo, 
 
 Tuy nhiên nếu tổn thương nặng bất cứ vị trí nào cũng có thể gây tiểu máu toàn dòng. Ví dụ khối u ác tính ở bàng quang, viêm bàng quang xuất huyết... Do đó nghiệm pháp 3 ly chỉ có giá trị tương đối trong chẩn đoán vị trí tiểu máu.
 
-## 4. TIẾP CẬN MỘT BỆNH NHÂN TIỂU MÁU
+## TIẾP CẬN MỘT BỆNH NHÂN TIỂU MÁU
 
 Để tiếp cận bệnh nhân tiểu máu, cần trả lời các câu hỏi sau:
 
@@ -4767,9 +4767,9 @@ Tuy nhiên nếu tổn thương nặng bất cứ vị trí nào cũng có thể
 - Chẩn đoán nguyên nhân: các nguyên nhân thường gặp của tiểu máu từ cầu thận và ngoài cầu thận là gì?
 - Biến chứng của tiểu máu là gì?
 
-# 5. CHẨN ĐOÁN XÁC ĐỊNH
+# CHẨN ĐOÁN XÁC ĐỊNH
 
-## 5.1. Tổng phân tích nước tiểu 10 thông số bằng que nhúng dipstick
+## Tổng phân tích nước tiểu 10 thông số bằng que nhúng dipstick
 
 Que nhúng có tẩm sẵn chất hóa học sẽ phản ứng với hoạt tính peroxidase của Hem có trong hồng cầu, Hb, myoglobin khiến chất chỉ thị màu chuyển từ màu cam thành màu xanh lục đến xanh đậm.
 
@@ -4791,7 +4791,7 @@ Cần xem xét thời điểm xuất hiện tiểu máu. Nếu tiểu máu mới
 
 Tiểu bạch cầu: tiểu máu nhiều thường kèm tiểu bạch cầu nhưng số lượng ít. Nếu số lượng bạch cầu tương đối nhiều so với hồng cầu, gợi ý nhiễm trùng tiểu, lao niệu, viêm ống thận mô kẽ. Tiểu bạch cầu kèm nitrit (+) gợi ý tiểu máu do nhiễm trùng đường tiểu. Cần cấy nước tiểu (kháng sinh đồ). Nếu nghi ngờ lao niệu sẽ soi trực tiếp sau khi nhuộm Ziehlstiel- Nelson, cấy trên môi trường Loewenstein hoặc thử PCR trong nước tiểu tìm vi khuẩn lao.
 
-## 5.2. Cặn lắng nước tiểu
+## Cặn lắng nước tiểu
 
 Phát hiện hồng cầu qua soi kính hiển vi thường và kính hiển vi quang học. Định lượng cho kết quả chính xác, kiểm tra bệnh nhân thực sự có tiểu máu khi que nhúng có kết quả (+). Chẩn đoán tiểu máu khi $\ge 3$ hồng cầu/QT 40.
 
@@ -4814,7 +4814,7 @@ Ngoài ra, cặn lắng nước tiểu giúp chẩn đoán chắc chắn tiểu 
 
 Sau khi qua màng đáy cầu thận, hồng cầu sẽ kết hợp với đạm Tamm-Horsfall tại ống thận xa, tạo thành trụ hồng cầu. Trụ hồng cầu chứng tỏ tiểu máu có nguồn gốc cầu thận.
 
-## 5.3. Cặn Addis
+## Cặn Addis
 
 Đếm số hồng cầu, bạch cầu, các trụ trong 1 phút. Phương pháp: thường lấy nước tiểu trong 3 giờ. 6 giờ sáng bệnh nhân đi tiểu hết. Sau đó, uống 200 – 300 ml nước, nằm nghỉ. 9 giờ tiểu hết vào cốc thuỷ tinh, đo thể tích nước tiểu (V ml). Lắc đều nước tiểu trong cốc, lấy 10 ml quay ly tâm, hút bỏ 9 ml phần trên, còn 1 ml cặn lắc đều, đem lên buồng đếm.
 
@@ -4822,7 +4822,7 @@ Bình thường: hồng cầu: 1.000/phút, bạch cầu: 2.000/phút, 1 – 3 t
 
 Chẩn đoán tiểu máu khi $\ge$ 5.000 hồng cầu/phút. Tiểu máu đại thể khi $\ge$ 30.000 hồng cầu/phút.
 
-## 5.4. Cấy nước tiểu khi có triệu chứng nhiễm trùng tiểu
+## Cấy nước tiểu khi có triệu chứng nhiễm trùng tiểu
 
 Sốt, hội chứng niệu đạo cấp, đau hông lưng. Đặc biệt khi tiểu máu kèm tiểu bạch cầu, nitrit (+). Xét nghiệm kiểm tra tiểu máu 4 - 6 tuần sau điều trị kháng sinh.
 
@@ -4840,11 +4840,11 @@ Thường không chỉ định trong:
 
 Chỉ sinh thiết khi có bắt đầu có dấu hiệu bệnh thận tiến triển: tiểu protein, tăng huyết áp và suy thận. Một số bệnh lý cầu thận thứ phát cũng cần được sinh thiết như lupus đỏ hệ thống biến chứng thận, hội chứng Henoch Schonlein.
 
-## 6. CÁC XÉT NGHIỆM HÌNH ẢNH HỌC
+## CÁC XÉT NGHIỆM HÌNH ẢNH HỌC
 
 Thực hiện khi nghi ngờ tiểu máu có nguồn gốc ngoài cầu thận để phát hiện bệnh lý tại thận, niệu quản, bàng quang, tuyến tiền liệt, đặc biệt ở bệnh nhân lớn tuổi, tiểu máu đại thể và nguy cơ cao ung thư đường tiết niệu.
 
-### 6.1. Siêu âm thận-tiết niệu
+### Siêu âm thận-tiết niệu
 
 Xét nghiệm không xâm lấn, nhanh chóng, rẻ tiền và phát hiện được nhiều bệnh lý thận, hệ tiết niệu gây tiểu máu. Đặc biệt có lợi ở phụ nữ có thai do không dùng thuốc cản quang.
 
@@ -4900,9 +4900,9 @@ Có thể thấy được máu đang chảy ra từ niệu đạo, bàng quang h
 
 Phát hiện ung thư, sỏi, viêm bàng quang xuất huyết và niệu đạo. Hẹp niệu đạo do phì đại tuyến tiền liệt.
 
-# 7. NGUYÊN NHÂN TIỂU MÁU
+# NGUYÊN NHÂN TIỂU MÁU
 
-## 7.1. Nguyên nhân thường gặp của tiểu máu có nguồn gốc cầu thận
+## Nguyên nhân thường gặp của tiểu máu có nguồn gốc cầu thận
 
 Bệnh thận IgA. Thường gây tiểu máu đại thể tái phát sau nhiễm trùng đường hô hấp trên. Biểu hiện lâm sàng đa dạng, tiểu máu có thể kèm tiểu protein và suy thận.
 
@@ -4916,7 +4916,7 @@ Viêm cầu thận tiến triển nhanh.
 
 Viêm cầu thận nguyên phát và thứ phát khác: viêm cầu thận tăng sinh màng, viêm thận lupus, hội chứng Henoch Schonlein, viêm cầu thận hậu nhiễm liên cầu trùng, viêm mạch máu, hội chứng tán huyết ure huyết.
 
-## 7.2. Nguyên nhân thường gặp của tiểu máu có nguồn gốc không cầu thận
+## Nguyên nhân thường gặp của tiểu máu có nguồn gốc không cầu thận
 
 Nhiễm trùng: viêm đài bể thận cấp, viêm bàng quang, viêm tuyến tiền liệt, lao niệu. Nhiễm ký sinh trùng: sán máng Schistosomiasis haematobium, gây viêm bàng quang, viêm niệu đạo. Có thể tiến triển dẫn đến ung thư bàng quang.
 
@@ -4932,7 +4932,7 @@ Rối loạn đông máu: bệnh hemophilia hay dùng quá nhiều thuốc aspir
 
 Bệnh lý mạch máu: tăng huyết áp ác tính, hồng cầu hình liềm và các bệnh lý động tĩnh mạch thận: thuyên tắc động mạch, thuyên tắc tĩnh mạch, dị dạng động tĩnh mạch, rò động mạch – tĩnh mạch.
 
-## 8. CHẨN ĐOÁN VỊ TRÍ TIỂU MÁU
+## CHẨN ĐOÁN VỊ TRÍ TIỂU MÁU
 
 Các triệu chứng lâm sàng và cận lâm sàng giúp chẩn đoán tiểu máu có nguồn gốc cầu thận và có nguồn gốc ngoài cầu thận.
 
@@ -4958,7 +4958,7 @@ Các triệu chứng lâm sàng và cận lâm sàng giúp chẩn đoán tiểu 
 
 Tiểu máu do cầu thận nước làm tiểu sậm màu, màu coca: do quá trình, thời gian di chuyển của hồng cầu tại nephron kéo dài và pH nước tiểu acid có thể tạo thành methemoglobin khiến nước tiểu chuyển thành màu nâu hoặc coca.
 
-## 9. CÁC YẾU TỐ NGUY CƠ CỦA UNG THƯ ĐƯỜNG TIẾT NIỆU
+## CÁC YẾU TỐ NGUY CƠ CỦA UNG THƯ ĐƯỜNG TIẾT NIỆU
 
 - $> 35$ tuổi.
 - Nam.
@@ -5202,7 +5202,7 @@ ThS.BS. Nguyễn Trường Duy, TS.BS. Hoàng Văn Sỹ
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐẠI CƯƠNG
+### ĐẠI CƯƠNG
 
 Sốt là một triệu chứng thường gặp trên lâm sàng, dễ nhận diện nhưng việc xác định nguyên nhân gây sốt đôi khi lại là một thách thức.
 
@@ -5214,7 +5214,7 @@ Cần hiểu rõ một số thuật ngữ:
 - **Sốt chưa rõ nguyên nhân (FUO - fever of unknown origin):** nhiệt độ cơ thể > $38,3^{\circ}\text{C}$ qua ít nhất 2 lần đo, kéo dài ít nhất 3 tuần trên một cơ địa không có suy giảm miễn dịch, đã được thăm khám và đã làm đầy đủ các xét nghiệm để chẩn đoán nhưng vẫn không tìm ra nguyên nhân.
 - **Tác nhân gây sốt (pyrogen):** tất cả các chất có thể gây ra sốt, bao gồm tác nhân gây sốt ngoại sinh (độc tố vi trùng, lipopolysaccharide, siêu kháng nguyên) và tác nhân gây sốt nội sinh (interleukin-1, interleukin-6, TNF).
 
-### 2. ĐỊNH NGHĨA
+### ĐỊNH NGHĨA
 
 Ở người trưởng thành, thân nhiệt trong ngày dao động trong khoảng $36,8^{\circ} \pm 0,4^{\circ}\text{C}$, thấp nhất vào khoảng 6 giờ sáng và cao nhất vào khoảng $16-18$ giờ chiều. Được gọi là sốt khi nhiệt độ cơ thể đo được $> 37,2^{\circ}\text{C}$ vào ban ngày hoặc $> 37,7^{\circ}\text{C}$ vào buổi chiều và đêm.
 
@@ -5230,7 +5230,7 @@ Tác nhân gây sốt nội sinh kích thích vùng hạ đồi phóng thích pr
 - Nhiễm trùng, độc tố vi trùng, hóa chất trung gian phản ứng --> Đại thực bào, đơn bào, tế bào nội mạc --> Tác nhân gây sốt nội sinh: IL-1, IL-6, TNF, IFN
 - Nội độc tố vi trùng --> Vùng hạ đồi --> PGE2 --> cAMP --> Thay đổi điểm điều nhiệt --> Tăng tạo nhiệt và giữ nhiệt --> Sốt
 
-## 4. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Nhiễm trùng (nguyên nhân thường gặp nhất).
 
@@ -5250,7 +5250,7 @@ Nguyên nhân khác: thuốc (carbamazepine, kháng sinh), tự tạo.
 
 Nguyên nhân gây sốt có thể được khu trú theo kiểu hình sốt. Các kiểu hình sốt thường gặp:
 
-## 4.1. Sốt liên tục (continuous fever, sustained fever)
+## Sốt liên tục (continuous fever, sustained fever)
 
 Nhiệt độ cơ thể luôn trên mức bình thường trong ngày và độ dao động của thân nhiệt không quá $1^0\text{C}$. Nguyên nhân:
 
@@ -5262,7 +5262,7 @@ Nhiệt độ cơ thể luôn trên mức bình thường trong ngày và độ 
 - Sốt phát ban.
 - Sốt mò, sốt triền sông Nhật Bản (do Rickettsia).
 
-## 4.2. Sốt dao động (remittent fever)
+## Sốt dao động (remittent fever)
 
 Nhiệt độ cơ thể luôn trên mức bình thường trong ngày và độ dao động của thân nhiệt hơn $1^0\text{C}$. Nguyên nhân:
 
@@ -5273,7 +5273,7 @@ Nhiệt độ cơ thể luôn trên mức bình thường trong ngày và độ 
 - Nhiễm amip.
 - Nhiễm HIV.
 
-## 4.3. Sốt cơn (intermittent fever)
+## Sốt cơn (intermittent fever)
 
 Nhiệt độ cơ thể tăng trên mức bình thường trong một khoảng thời gian, sau đó trở về bình thường và lặp lại chu kỳ đó. Nguyên nhân:
 
@@ -5315,9 +5315,9 @@ Thở nhanh: thân nhiệt tăng $1^\circ\text{C}$ thì nhịp thở tăng $2 - 
 
 Nhịp tim nhanh: thân nhiệt tăng $1^\circ\text{C}$ thì nhịp tim tăng $10 - 15$ nhịp/phút. Trong thương hàn, thân nhiệt tăng nhưng mạch lại chậm (hiện tượng mạch-nhiệt phân ly).
 
-## 6. CHẨN ĐOÁN
+## CHẨN ĐOÁN
 
-### 6.1. Chẩn đoán xác định: dựa vào đo thân nhiệt bằng nhiệt kế.
+### Chẩn đoán xác định: dựa vào đo thân nhiệt bằng nhiệt kế.
 
 Cần lưu ý:
 - Thân nhiệt ở trực tràng > ở miệng > ở nách.
@@ -5325,21 +5325,21 @@ Cần lưu ý:
 - Nhiệt độ ở trực tràng = nhiệt độ ở miệng $+ 0,5^\circ\text{C}$.
 - Sốt tự tạo: không có triệu chứng ngoài da, không tăng nhịp tim.
 
-### 6.2. Chẩn đoán phân biệt: với tăng thân nhiệt
+### Chẩn đoán phân biệt: với tăng thân nhiệt
 
 Nguyên nhân: do ở trong môi trường nhiệt độ quá cao.
 
 Triệu chứng: da khô, đỏ, nóng, không dao động thân nhiệt trong ngày, không đáp ứng với thuốc hạ sốt. Nặng hơn: sưng môi, cứng cơ, co giật, đồng tử giãn, ly giải cơ gây tiểu myoglobin và rung thất.
 
-### 6.3. Chẩn đoán nguyên nhân
+### Chẩn đoán nguyên nhân
 
-#### 6.3.1. Dựa vào thời gian
+#### Dựa vào thời gian
 
 Dưới 1 tuần (sốt cấp tính): nhiễm trùng cấp, sốt rét ác tính, do thuốc, gout.
 
 Trên 1 tuần (sốt kéo dài): lao, viêm nội tâm mạc nhiễm khuẩn bán cấp, sốt rét, ung thư, bệnh tự miễn.
 
-#### 6.3.2. Dựa vào vùng dịch tễ
+#### Dựa vào vùng dịch tễ
 
 Vùng dịch tễ sốt rét: vùng duyên hải, vùng rừng núi.
 
@@ -5351,7 +5351,7 @@ Sốt + rối loạn tiêu hóa + vùng dịch tễ thương hàn: nghĩ đến 
 
 Sốt + hội chứng nhiễm trùng hô hấp + vùng dịch cúm (có người bị cúm, gia cầm chết hàng loạt): nghĩ đến cúm.
 
-### 6.3.3. Dựa vào khám thực thể
+### Dựa vào khám thực thể
 
 - Đau hạ sườn phải + sốt + vàng da (tam chứng Charcot): nhiễm trùng đường mật.
 - Sốt + đau hạ sườn phải + gan to (tam chứng Fontan): áp-xe gan do amip.
@@ -5359,13 +5359,13 @@ Sốt + hội chứng nhiễm trùng hô hấp + vùng dịch cúm (có người
 - Sốt về chiều + chán ăn + sụt cân + đổ mồ hôi trộm + suy sụp tổng trạng (hội chứng nhiễm lao chung): lao.
 - Sốt kéo dài + hội chứng suy tim + có âm thổi tại tim + các dấu hiệu ngoại biên của viêm nội tâm mạc: viêm nội tâm mạc nhiễm khuẩn.
 
-## 7. CẬN LÂM SÀNG
+## CẬN LÂM SÀNG
 
 - Gợi ý nhiễm trùng, viêm: công thức máu, tốc độ lắng máu, CRP, procalcitonin.
 - Tìm vị trí nhiễm trùng, viêm: các xét nghiệm hình ảnh học, tổng phân tích nước tiểu, xét nghiệm dịch não tủy.
 - Tìm tác nhân gây bệnh: cấy máu, cấy dịch bệnh phẩm, soi đờm tìm AFB, phết máu tìm ký sinh trùng sốt rét, soi phân, huyết thanh chẩn đoán.
 
-## 8. LƯU ĐỒ TIẾP CẬN BỆNH NHÂN SỐT
+## LƯU ĐỒ TIẾP CẬN BỆNH NHÂN SỐT
 
 Có thể tiếp cận bệnh nhân sốt dựa vào yếu tố dịch tễ (đi du lịch, nằm viện, sử dụng thuốc...) theo lưu đồ dưới đây:
 
@@ -5454,7 +5454,7 @@ Có thể tiếp cận bệnh nhân sốt dựa vào yếu tố dịch tễ (đi
 
 Lưu đồ 1B. Tiếp cận bệnh nhân sốt không liên quan du lịch
 
-## 9. KẾT LUẬN
+## KẾT LUẬN
 
 Sốt là triệu chứng khách quan, dễ phát hiện nhưng không đặc hiệu cho nguyên nhân nào. Chính vì vậy, cần phải khai thác kỹ bệnh sử và vùng dịch tễ, hội triệu chứng, diễn tiến sốt, kiểu hình sốt và các dấu hiệu khi thăm khám để tiến hành làm các xét nghiệm phù hợp hỗ trợ tìm nguyên nhân sốt.
 
@@ -5592,9 +5592,9 @@ ThS.BS. Nguyễn Sơn Lâm, PGS.TS.BS. Trần Thị Bích Hương
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐỊNH NGHĨA VÀ CƠ CHẾ GÂY PHÙ
+### ĐỊNH NGHĨA VÀ CƠ CHẾ GÂY PHÙ
 
-#### 1.1. Phân bố dịch trong cơ thể
+#### Phân bố dịch trong cơ thể
 
 Dịch trong cơ thể chiếm khoảng 60% trọng lượng cơ thể (tỷ lệ này thay đổi tùy theo tuổi, giới) được phân bố 2/3 ở khoang nội bào và 1/3 ở ngoại bào. Dịch ngoại bào được phân bố 2/3 trong mô kẽ, 1/3 trong huyết tương (Bảng 1). Mặc dù phù là tăng thể tích dịch ngoại bào, nhưng thể tích lòng mạch có thể tăng, bình thường hoặc giảm.
 
@@ -5610,7 +5610,7 @@ Dịch trong cơ thể chiếm khoảng 60% trọng lượng cơ thể (tỷ l�
 | Tĩnh mạch | 85% thể tích huyết tương | 2,8 |
 | Động mạch | 10% thể tích huyết tương | 0,5 |
 
-#### 1.2. Định nghĩa phù
+#### Định nghĩa phù
 
 Phù là tình trạng tăng thể tích dịch mô kẽ, hình thành khi có sự thay đổi các lực Starling làm tăng lượng dịch từ lòng mạch ra mô kẽ. Khi dùng ngón tay ấn lên vùng phù, nếu để lại dấu ấn lõm trên da gọi là phù mềm (pitting edema), điều này chứng tỏ dịch có thể di chuyển tự do trong mô kẽ. Khi không có dấu ấn lõm, gọi là phù cứng
 
@@ -5622,11 +5622,11 @@ Các lực Starling chi phối sự dịch chuyển của dịch giữa các kho
 
 Hình 1. Các lực Starling
 
-## 1.3. Đáp ứng của cơ thể với phù
+## Đáp ứng của cơ thể với phù
 
 Ở người bình thường, khi truyền nước muối đẳng trương sẽ làm tăng thể tích dịch ngoại bào, tuy nhiên sau đó thận sẽ đảm bảo chức năng thải muối và nước dư giúp kéo thể tích dịch ngoại bào về bình thường. Chức năng này của thận sẽ bị ảnh hưởng khi các yếu tố điều hòa (thể tích lòng mạch hiệu quả, cung lượng tim...) bị thay đổi.
 
-### 1.3.1. Giảm thể tích lòng mạch hiệu quả
+### Giảm thể tích lòng mạch hiệu quả
 
 Phù làm tăng tích dịch mô kẽ và dịch ngoại bào nên dễ dẫn đến giảm thể tích hiệu quả trong lòng mạch. Tình trạng giảm đổ đầy (underfilling) hệ thống động mạch có thể gặp ở bệnh nhân suy tim, xơ gan, nhiễm trùng... dẫn đến hậu quả làm giảm lượng máu đến các cơ quan trong đó có thận. Thận sẽ kích hoạt hệ renin-angiotensin-aldosteron (RAA), hệ thần kinh giao cảm để giữ muối Na kèm theo giữ nước và làm phục hồi thể tích lòng mạch có hiệu quả. Tuy nhiên, sự kích hoạt này đôi khi quá mức sẽ làm nặng thêm tình trạng phù (Sơ đồ 1).
 
@@ -5651,7 +5651,7 @@ Phù làm tăng tích dịch mô kẽ và dịch ngoại bào nên dễ dẫn đ
 - Tăng sức cản động mạch ngoại biên và thận --> Ứ nước
 - Tăng sức cản động mạch ngoại biên và thận --> Ứ muối
 
-### 1.3.2. Các yếu tố tại thận và hệ thống renin – angiotensin – aldosterone (RAA)
+### Các yếu tố tại thận và hệ thống renin – angiotensin – aldosterone (RAA)
 
 Giảm lưu lượng máu tới thận, kích thích các tế bào của phức hợp cận quản cầu tăng tiết renin. Renin chuyển angiotensinogen (do gan tổng hợp) thành angiotensin I (AI), sau đó AI được men chuyển thành angiotensin II (AII). AII có tác dụng làm co mạch hệ thống, đặc biệt ở tiểu động mạch vào của cầu thận làm giảm áp lực thủy tĩnh tại các mao mạch quanh ống. Trong khi đó, phân suất lọc cao sẽ làm tăng áp lực keo bên trong lòng những mao mạch này, do vậy sẽ làm tăng tái hấp thu muối và nước ở ống thận gần cũng như ở cảnh lên quai Henle.
 
@@ -5708,13 +5708,13 @@ Một bệnh nhân có thể có một hoặc nhiều cơ chế phối hợp. Bi
 
 **Cơ chế phù toàn thân trong các bệnh lý sau:**
 
-### 1.4.1. Suy tim
+### Suy tim
 
 Suy tim (tâm thu hoặc tâm trương) gây do giảm cung lượng tim và/hoặc sức cản hệ thống mao mạch dẫn đến giảm khả năng đổ đầy hệ thống động mạch, đồng thời gây ứ đọng máu ở hệ thống tĩnh mạch từ đó gây phù toàn thân. Ngoài ra, tăng trương lực thần kinh giao cảm trong suy tim còn gây co mạch thận, giảm độ lọc cầu thận gây giữ muối và nước tại thận (Sơ đồ 2).
 
 Ở bệnh nhân suy tim nhẹ, tăng nhẹ tổng thể tích dịch cơ thể có thể bù trừ cho sự giảm thể tích tuần hoàn hiệu quả thông qua định luật Starling của cơ tim, nhờ đó duy trì được cung lượng tim. Tuy nhiên, nếu tình trạng suy tim nặng hơn, muối và nước tiếp tục được giữ lại gây tăng thể tích máu nhiều hơn, điều này làm nặng lên tình trạng ứ dịch trong hệ tĩnh mạch, hậu quả làm tăng áp lực thủy tĩnh và gây phù.
 
-### 1.4.2. Suy thận
+### Suy thận
 
 Hầu hết bệnh nhân suy thận phù do ứ muối nước nguyên phát ở thận nhưng cũng có vài bằng chứng cho thấy sự ứ đọng dịch mô kẽ do tăng tính thấm mao mạch. Tình trạng này khác với hầu hết các bệnh nhân phù do suy tim, là cung lượng tim bình thường (một số có tăng cung lượng tim).
 
@@ -5736,9 +5736,9 @@ Phù có thể nặng lên trong những ngày đầu khi bệnh nhân được 
 
 2. ĐẶC ĐIỂM LÂM SÀNG
 
-## 2.1. Bệnh sử và tiền căn
+## Bệnh sử và tiền căn
 
-### 2.1.1. Khai thác bệnh sử và tiền căn
+### Khai thác bệnh sử và tiền căn
 
 Khi điều kiện bệnh nhân cho phép, cần khai thác kỹ các đặc điểm quan trọng sau:
 
@@ -5754,7 +5754,7 @@ Khi điều kiện bệnh nhân cho phép, cần khai thác kỹ các đặc đi
 - Hỏi về chế độ dinh dưỡng, bệnh lý đường tiêu hóa.
 - Phù thường tích tụ dịch ít nhất 3-4 kg trước khi thấy được trên lâm sàng. Phù có thể được nhận ra khi mặt bị sưng, rõ nhất ở vùng quang hốc mắt, khi ấn lên da thì bị lõm dễ dàng. Dạng nhẹ hơn, phù có thể được nhận ra khi lấy ống nghe trong vài phút mà vành chuông để lại vết lõm, bệnh nhân thấy đeo nhẫn chật hơn trước đây, hoặc đi giày chật hoặc khó hơn, nhất là về chiều..
 
-### 2.1.2. Phân bố của phù
+### Phân bố của phù
 
 Sự phân bố của phù là một chỉ điểm quan trọng hướng tới nguyên nhân. Phù ở bệnh nhân suy tim có khuynh hướng nặng hơn ở chân và nặng lên về chiều, phù theo tư thế, khi bệnh nhân nằm tại chỗ, dịch phù sẽ tập trung ở vùng thấp trước xương cùng. Bệnh nhân suy tim nặng có thể có báng bụng, triệu chứng này có thể phân biệt với báng bụng do xơ gan qua áp lực tĩnh mạch cảnh tăng trong suy tim và bình thường trong xơ gan).
 
@@ -5762,7 +5762,7 @@ Phù do giảm protein huyết thanh, như trong hội chứng thận hư, đặ
 
 Phù khu trú ở 1 chân hay 1 hoặc 2 tay thường là hậu quả của tắc nghẽn tĩnh mạch và/hoặc mạch bạch huyết. Liệt nửa người làm giảm lưu thông bạch huyết và hồi lưu tĩnh mạch sẽ gây phù ở bên liệt. Ở bệnh nhân có tắc nghẽn tĩnh mạch chủ trên, phù sẽ khu trú ở đầu, cổ, tay, mặt còn gọi là phù áo khoác. Mặt khác, phù toàn thân có thể biểu hiện rõ ở một vùng xác định, điều này làm dễ lầm với phù khu trú đơn thuần.
 
-## 2.2. Khám thực thể
+## Khám thực thể
 
 Khi khám cần tìm ba đặc điểm quan trọng đối với vùng phù giúp gợi ý nguyên nhân phù:
 
@@ -5778,9 +5778,9 @@ Mức độ phù: dùng ngón tay ấn lên vùng phù, từ 5-10 giây, phù (+
 
 Ngoài ra, khám tổng quát và các hệ cơ quan giúp gợi ý phân biệt các nguyên nhân phù.
 
-# 3. TIẾP CẬN BỆNH NHÂN PHÙ
+# TIẾP CẬN BỆNH NHÂN PHÙ
 
-## 3.1. Phù toàn thân hay phù khu trú?
+## Phù toàn thân hay phù khu trú?
 
 Phù toàn thân thường có tính hệ thống (giảm áp lực keo huyết tương hoặc tăng áp lực thủy tĩnh) gây tăng thể tích dịch toàn cơ thể: mặt, tay chân, có thể kèm tràn dịch đa màng. Phù khu trú là phù tại một vùng của cơ thể, thường do các cơ chế tại chỗ gây nên.
 
@@ -5794,7 +5794,7 @@ Tràn dịch màng phổi, tràn dịch màng tim và báng bụng là các dạ
 
 *Ghi chú:* NSAIDs, *Non-steroid anti-inflammatory drugs* (thuốc kháng viêm không steroid); SIRS: *systemic inflammatory response syndrome* (hội chứng đáp ứng viêm toàn thân).
 
-## 3.1.1. Phù toàn thân
+## Phù toàn thân
 
 Phần lớn các bệnh nhân bị phù toàn thân do bốn nhóm nguyên nhân chính: bệnh lý của tim mạch, thận, gan và suy dinh dưỡng. Vì thế, chẩn đoán phân biệt phù toàn thân nên trực tiếp xác định hoặc loại trừ những nguyên nhân này (Bảng 3).
 
@@ -5810,7 +5810,7 @@ Phần lớn các bệnh nhân bị phù toàn thân do bốn nhóm nguyên nhâ
 | Thận | Suy thận: phù mạn, tái diễn nhiều lần; có thể kèm dấu hiệu và triệu chứng của ure huyết: giảm ngon miệng, thay đổi vị giác (vị kim loại hoặc vị cá), thay đổi giấc ngủ, khó tập trung, chân không yên, rung giật cơ, khó thở thường không rõ rệt như suy tim. Ở bệnh nhân suy thận cấp hoặc mạn, giữ muối và nước có thể nặng dẫn tới tăng huyết áp hoặc phù phổi cấp.<br>Tính chất phù: phù toàn thân, rõ ở các mô mềm như mi mắt, mặt, nặng hơn về buổi sáng.<br>Hội chứng thận hư: bệnh nhân thường phù nhiều, diễn tiến nhanh, đột ngột, thay đổi tính chất nước tiểu.<br>Viêm cầu thận cấp: phù kèm tiểu máu và tăng huyết áp, có thể kèm tiểu ít. | Tăng huyết áp.<br>Mùi hôi ure.<br>Phù quanh hốc mắt có thể rõ rệt.<br>Tiếng cọ màng ngoài tim trong trường hợp nặng có tăng ure huyết.<br>Dấu hiệu thiếu máu. | Có albumin niệu, giảm albumin máu.<br>Đôi khi tăng creatinin huyết thanh và ure<br>Tăng kali-máu, nhiễm acid chuyển hóa, tăng photphat-máu, giảm calci-máu, thiếu máu (thường hồng cầu bình thường).<br>Suy thận cấp: sung huyết phổi trên phim X quang ngực thẳng, thường không có tim to. |
 | Suy dinh dưỡng | Thường ở người lớn tuổi, phụ thuộc chế độ ăn.<br>Tiền căn cắt đoạn ruột, ung thư, tiêu chảy kéo dài, hội chứng kém hấp thu, ăn uống kém.<br>Nhiễm trùng mạn tính.<br>Giảm áp lực keo, gây phù mu bàn tay, bàn chân.<br>Có thể đi kèm bệnh tê phù khi thiếu vitamin B1.<br>Tính chất: xuất hiện từ từ, phù ở vùng mô lỏng lẻo: mu bàn tay, mi mắt. | Teo cơ, thiếu máu. | Nước tiểu không có protein.<br>Giảm protein, albumin máu.<br>Giảm kali và các ion khác, thiếu máu. |
 
-## 3.1.2. Phù do thuốc
+## Phù do thuốc
 
 Cơ chế bao gồm co mạch thận (NSAIDs và cyclosporine), dãn tiểu động mạch (thuốc dãn mạch), tăng tái hấp thu muối nước ở thận (hormone steroid), tổn thương thành mạch. Phù thường khởi phát sau vài ngày tới vài tuần dùng thuốc và mất đi trong vòng vài ngày hoặc lâu hơn sau khi ngưng thuốc. Phù có thể là toàn thân hoặc khu trú (thường ở 2 chân), phù mềm ấn lõm.
 
@@ -5829,7 +5829,7 @@ Bảng 4. Nguyên nhân phù do thuốc
 
 Ghi chú: IMAO, Monoaminooxidase inhibitors; NSAIDs: Non-steroid anti-inflammatory drugs (thuốc kháng viêm không steroid).
 
-### 3.1.3. Phù khu trú
+### Phù khu trú
 
 Phù khu trú do tắc nghẽn tĩnh mạch hay mạch bạch huyết có thể do viêm tắc tĩnh mạch huyết khối, viêm bạch mạch mạn tính, nạo hạch trong phẫu thuật ung thư, giun chỉ. Phù do tắc nghẽn bạch huyết khó cải thiện vì tình trạng thoát huyết tương ra mô kẽ làm nặng hơn tình trạng phù. Phù do tắc nghẽn bạch huyết giai đoạn sớm có thể ấn lõm, nhưng theo thời gian mô dưới da được tổ chức hóa sẽ trở thành phù cứng ấn không lõm.
 
@@ -5845,7 +5845,7 @@ Phù do suy bơm tĩnh mạch thường sẽ giảm khi kê cao chi, tăng lên 
 
 Siêu âm có độ nhạy cao (95%) và đặc hiệu (96%) với huyết khối tĩnh mạch, siêu âm Duplex có thể dùng chẩn đoán suy tĩnh mạch mạn tính. Ngoài ra, có thể chụp mạch bạch huyết, MRI.
 
-## 3.2. Tiếp cận bệnh nhân phù (Lưu đồ 1)
+## Tiếp cận bệnh nhân phù (Lưu đồ 1)
 
 Câu hỏi quan trọng đầu tiên là: phù toàn thân hay phù khu trú.
 
@@ -5874,7 +5874,7 @@ Cặn lắng hoạt động
         - Tăng ure Cận lắng hoạt động --> Không --> Khác: Do thuốc (dãn mạch, estrogen, steroid)
 Suy giáp, thai kỳ...
 
-## 4. KẾT LUẬN
+## KẾT LUẬN
 
 Phù là triệu chứng thường gặp trong nhiều bệnh lý, có thể do nguyên nhân tại chỗ hoặc toàn thân. Hỏi bệnh sử và thăm khám kỹ giúp gợi ý nguyên nhân gây phù. Định lượng albumin máu là xét nghiệm quan trọng trong định hướng chẩn đoán nguyên nhân.
 
@@ -5984,7 +5984,7 @@ ThS.BS. Lưu Ngọc Mai, PGS.TS.BS. Quách Trọng Đức
 
 ## NỘI DUNG BÀI GIẢNG
 
-### 1. ĐỊNH NGHĨA
+### ĐỊNH NGHĨA
 Sụt cân không chủ ý (unintentional, involuntary or unintended weight loss) được định nghĩa là sụt cân không do chủ đích của bệnh nhân, không bao gồm sụt cân do một bệnh lý đã biết hay do tác động của điều trị (ví dụ: điều trị lợi tiểu trong suy tim). Sụt cân có ý nghĩa lâm sàng khi giảm ít nhất 5% cân nặng trong vòng 6 – 12 tháng.
 
 Cần phân biệt với:
@@ -5999,7 +5999,7 @@ Cần phân biệt với:
 
 Bệnh nhân sụt cân không chủ ý có thể có hoặc không có hội chứng suy mòn, tùy thuộc vào nguyên nhân gây sụt cân.
 
-## 2. NGUYÊN NHÂN
+## NGUYÊN NHÂN
 
 Có nhiều nguyên nhân gây ra sụt cân không chủ ý (Bảng 1 và Bảng 2). Khi không có sốt hoặc không có nguyên nhân nào khác làm tăng nhu cầu năng lượng (ví dụ: cường giáp), sụt cân chủ yếu là do giảm lượng nhập thức ăn.
 
@@ -6007,7 +6007,7 @@ Sụt cân không chủ ý tiến triển dần thường là chỉ điểm mộ
 
 Trong các nguyên nhân gây sụt cân không chủ ý, bệnh lý ác tính là nguyên nhân chính chiếm $15 - 37\%$, bệnh lý tiêu hóa lành tính chiếm $10 - 20\%$, các nguyên nhân tâm thần chiếm $10 - 23\%$, $25\%$ không rõ nguyên nhân.
 
-### 2.1. Bệnh lý ác tính
+### Bệnh lý ác tính
 
 Các bệnh lý ác tính thường gặp nhất gây sụt cân không chủ ý là ung thư dạ dày ruột, tụy, máu, phổi, vú, niệu dục, buồng trứng và tuyến tiền liệt.
 
@@ -6017,67 +6017,67 @@ Bệnh nhân sụt cân do bệnh ác tính thường có biểu hiện một ho
 
 Ở bệnh nhân sụt cân không chủ ý, bệnh lý ác tính tiềm ẩn rất hiếm gặp nếu đánh giá tầm soát ban đầu không ghi nhận bất thường.
 
-### 2.2. Bệnh lý tiêu hóa lành tính
+### Bệnh lý tiêu hóa lành tính
 
 Nhiều bệnh lý tiêu hóa lành tính có thể gây sụt cân, chẳng hạn như bệnh lý loét dạ dày tá tràng, các bệnh gây kém hấp thu, bệnh viêm ruột, hội chứng rối loạn vận động, viêm tụy mạn, táo bón, viêm dạ dày mạn teo. Bệnh nhân thường có các triệu chứng tiêu hóa như: chán ăn, đau bụng, ăn nhanh no, nuốt khó, nuốt đau, tiêu chảy, tiêu phân mỡ hoặc biểu hiện của xuất huyết tiêu hóa kéo dài. Bệnh nhân có thể có các triệu chứng liên quan đến quá trình viêm mạn tính, thiếu máu mạn, tắc ruột hoặc rò tiêu hóa. Bệnh viêm ruột có thể có các triệu chứng ngoài tiêu hóa. Bệnh nhân bị hội chứng kém hấp thu có thể sụt cân kèm hoặc không kèm theo tăng cảm giác thèm ăn.
 
 Các vấn đề răng miệng cũng dễ bị bỏ sót và có thể biểu hiện triệu chứng hôi miệng, vệ sinh răng miệng kém, khô miệng, nhai khó, hội chứng khớp thái dương hàm, mất răng, đau do sâu răng hay áp-xe hàm mặt.
 
-## 2.3. Các rối loạn tâm thần
+## Các rối loạn tâm thần
 
 Các rối loạn tâm thần thường gây sụt cân, đặc biệt là trầm cảm, chiếm 31 - 58% nguyên nhân gây sụt cân ở nhóm này.
 
-### 2.3.1. Trầm cảm
+### Trầm cảm
 
 Gây sụt cân do phối hợp nhiều yếu tố, bao gồm sự cô lập với xã hội, tàn tật về mặt thể chất, sa sút trí tuệ, khó nuốt, thuốc sử dụng và nhiều bệnh mạn tính kèm theo.
 
-### 2.3.2. Các rối loạn về ăn uống
+### Các rối loạn về ăn uống
 
 Ở bệnh nhân có cân nặng bình thường hoặc thiếu cân, sự ám ảnh bị thừa cân có thể dẫn đến sụt cân do bệnh nhân giảm ăn uống, tập luyện thể lực quá mức, tự móc họng gây nôn, dùng thuốc/thảo dược để giảm cân, và/hoặc các hành vi gợi ý chứng chán ăn tâm thần/chứng ăn – nôn.
 
-### 2.3.3. Khác
+### Khác
 
 Mất cảm giác thèm ăn và sụt cân không chủ ý cũng có thể xảy ra ở các bệnh nhân bị rối loạn tâm thần. Trong giai đoạn hưng cảm của rối loạn lưỡng cực, sự tăng hoạt động và lo lắng có thể ảnh hưởng đến ăn uống. Trong một số hiểm trường hợp, bệnh nhân có ảo giác hoặc hoang tưởng dẫn đến quan niệm khác thường về thức ăn khiến cho họ ăn ít đi và gây sụt cân.
 
-## 2.4. Bệnh nội tiết
+## Bệnh nội tiết
 
-### 2.4.1. Cường giáp
+### Cường giáp
 
 Sụt cân là triệu chứng kinh điển của cường giáp. Hầu hết bệnh nhân ăn nhiều hơn. Một số bệnh nhân trẻ bị cường giáp nhẹ vẫn ăn lượng đủ để gây tăng cân. Ở bệnh nhân lớn tuổi hơn, cường giáp thường gây chán ăn kèm sụt cân tăng dần.
 
-### 2.4.2. Đái tháo đường
+### Đái tháo đường
 
 Đái tháo đường không kiểm soát có thể gây sụt cân với tăng cảm giác thèm ăn, đặc biệt là đái tháo đường type 1 mới khởi phát. Mặc dù bệnh nhân đái tháo đường type 2 chưa được chẩn đoán hoặc kém kiểm soát đôi khi có thể biểu hiện sụt cân, tăng cân thường gặp hơn ở những bệnh nhân này. Tuy nhiên, một số bệnh nhân đái tháo đường type 2 có thể biểu hiện hội chứng suy mòn do bệnh lý thần kinh đái tháo đường, một hội chứng ít gặp chưa rõ cơ chế được đặc trưng bởi sụt cân nghiêm trọng (có thể tới 60% cân nặng) và thường có biểu hiện đau liên quan thần kinh ở vùng trước đùi.
 
-### 2.4.3. Suy thượng thận
+### Suy thượng thận
 
 Suy thượng thận nguyên phát mạn tính thường biểu hiện triệu chứng sụt cân, mặc dù các triệu chứng khác nổi trội hơn như: mất nước, chán ăn, mệt mỏi, uể oải, yếu ớt. Suy thượng thận cấp hoặc do rối loạn chức năng hạ đồi hoặc tuyến yên thường không gây sụt cân.
 
-### 2.4.4. U tủy thượng thận
+### U tủy thượng thận
 
 Tình trạng tăng hoạt giao cảm ở bệnh nhân u tủy thượng thận về mặt giả thuyết có thể gây sụt cân kèm tăng cảm giác thèm ăn, nhưng chỉ 5% bệnh nhân u tủy thượng thận có biểu hiện sụt cân.
 
-## 2.5. Bệnh nhiễm
+## Bệnh nhiễm
 
-### 2.5.1. Nhiễm HIV
+### Nhiễm HIV
 
 Bệnh nhân nhiễm HIV có nhu cầu năng lượng hàng ngày tương tự như người bình thường. Sụt cân ở người nhiễm HIV thường từng đợt, xảy ra khi có nhiễm trùng thứ phát hoặc có bệnh lý dạ dày ruột xảy ra làm giảm ăn uống. Trạng thái ngủ lịm và mệt mỏi khi có nhiễm trùng có thể giúp duy trì cân bằng năng lượng và cân nặng.
 
-### 2.5.2. Lao
+### Lao
 
 Nhiều bệnh nhân lao hoạt động bị sụt cân. Đối với lao tái hoạt động, sụt cân ý nghĩa là một trong các triệu chứng then chốt gợi ý.
 
-### 2.5.3. Viêm gan virus C
+### Viêm gan virus C
 
 Nhiễm virus viêm gan C mạn tính cũng có thể gây sụt cân, kèm theo buồn nôn, chán ăn và mệt mỏi.
 
-### 2.5.4. Nhiễm giun sán
+### Nhiễm giun sán
 
 Một số bệnh nhiễm giun sán có thể gây suy dinh dưỡng và sụt cân.
 
-## 2.6. Bệnh lý mạn tính tiến triển
+## Bệnh lý mạn tính tiến triển
 
-### 2.6.1. Suy tim sung huyết
+### Suy tim sung huyết
 
 Gần phân nửa các bệnh nhân suy tim phân độ NYHA III và IV có biểu hiện sụt cân và bị suy dinh dưỡng. Sụt cân ở những bệnh nhân này có thể do chán ăn, ăn nhanh no, trầm cảm, sung huyết gan và ruột, tăng nồng độ cytokine và angiotensin II. Tình trạng ứ dịch trong suy tim mạn thường che lấp tình trạng mất khối cơ. Sụt cân ở bệnh nhân suy tim mạn có liên quan tới tăng tỷ lệ tử vong.
 
@@ -6107,17 +6107,17 @@ Sụt cân cũng có thể xảy ra khi lạm dụng một số thuốc/hóa ch�
 - Marijuana (cần sa): cai nghiện cần sa có thể gây các triệu chứng bao gồm chán ăn, sụt cân, dễ kích động, mộng mị.
 - Thuốc lá: nghiện thuốc lá nặng có thể gây sụt cân, trong khi ngưng thuốc lá có thể gây tăng cân.
 
-## 2.9. Bệnh thấp
+## Bệnh thấp
 
 Bệnh nhân bị các bệnh thấp (như viêm khớp dạng thấp, viêm mạch máu thái dương tế bào khổng lồ) thường biểu hiện sụt cân như là một trong các triệu chứng hệ thống.
 
-## 2.10. Nguyên nhân khác
+## Nguyên nhân khác
 
-### 2.10.1. Các yếu tố xã hội dẫn đến chế độ ăn uống thiếu hụt
+### Các yếu tố xã hội dẫn đến chế độ ăn uống thiếu hụt
 
 Ví dụ như không thể tiếp cận với thức ăn, đặc biệt ở người lớn tuổi.
 
-### 2.10.2. Vận động viên
+### Vận động viên
 
 Một số nghề nghiệp đòi hỏi phải có thể hình ốm (như vận động viên chạy đường dài, người mẫu, vũ công ballet, người tập thể dục dụng cụ). Một số người khi tham gia huấn luyện tăng cường phải tăng nhập calo một cách thận trọng để duy trì cân nặng và khối lượng cơ bắp. Tăng lượng thức ăn nhập vào không phải luôn đủ để duy trì trọng lượng cơ thể, dẫn đến sụt cân thoáng qua hoặc kéo dài.
 
@@ -6196,7 +6196,7 @@ Do có rất nhiều nguyên nhân gây sụt cân không chủ ý, không có c
       - Xét nghiệm dựa trên chuẩn đoán nghi ngờ
   - Theo dõi sát nếu sụt cân < 5% (khoảng cách theo dõi tùy thuộc tuổi và bệnh lý đi kèm)
 
-## 3.1. Bước 1: xác định có sụt cân
+## Bước 1: xác định có sụt cân
 
 Nhiều bệnh nhân than phiền sụt cân nhưng khi cân đo lại không thấy có giảm cân. Do đó, việc xác định có sụt cân cần xem xét 3 yếu tố:
 
@@ -6221,48 +6221,48 @@ Nhiều bệnh nhân than phiền sụt cân nhưng khi cân đo lại không th
 
 *Khoảng thời gian xảy ra sụt cân:* trong vòng $6 - 12$ tháng vừa qua.
 
-## 3.2. Bước 2: hỏi bệnh sử
+## Bước 2: hỏi bệnh sử
 
 Bệnh sử bao gồm sụt cân được ghi nhận, đánh giá kiểu sụt cân, đánh giá các rối loạn ăn uống và sụt cân có chủ ý có thể có và loại trừ các yếu tố khác có thể liên quan đến sụt cân.
 
-### 3.2.1. Sụt cân được ghi nhận
+### Sụt cân được ghi nhận
 
 Đánh giá định tính bởi bệnh nhân về mức độ sụt cân của họ thường không đáng tin cậy. Trong một nghiên cứu tiền cứu về sụt cân không chủ ý, chỉ $50\%$ bệnh nhân báo cáo sụt cân là có sụt cân thực sự. Do đó, đối với sụt cân được ghi nhận, quan trọng cần phải xác định cân nặng trước đó, nếu không có, hỏi các thành viên khác trong gia đình về tiền căn cân nặng của bệnh nhân, bao gồm cân nặng bình thường trước khi sụt cân xảy ra. Sụt cân không chủ ý tới $20\%$ cân nặng thường ngày thường liên quan với suy dinh dưỡng nặng liên quan tới năng lượng từ protein, thiếu hụt dinh dưỡng và rối loạn chức năng đa cơ quan.
 
-## 3.2.2. Kiểu sụt cân
+## Kiểu sụt cân
 
 Việc xác định thời gian và kiểu sụt cân là rất quan trọng, bao gồm cả những dao động cân nặng trong quá khứ và việc sụt cân tiến triển dần hay ổn định. Sụt cân mới xảy ra ở một người có cân nặng ổn định trong nhiều năm và sụt cân tiến triển dần thì đáng lo ngại hơn và cần đánh giá tìm nguyên nhân ngay. Các yếu tố khác cần xem xét bao gồm thay đổi cảm giác thèm ăn, lượng calo nhập và hoạt động thể lực.
 
-## 3.2.3. Đánh giá các rối loạn ăn uống và sụt cân có chủ ý
+## Đánh giá các rối loạn ăn uống và sụt cân có chủ ý
 
 Nên hỏi bệnh nhân về khả năng sụt cân có chủ ý (ví dụ như ăn kiêng ở bệnh nhân béo phì).
 
 Bệnh nhân cũng nên được đánh giá về sụt cân có chủ ý do các rối loạn ăn uống. Các đặc điểm lâm sàng của chứng chán ăn tâm thần (anorexia nervosa) bao gồm hạn chế năng lượng nhập vào dẫn đến cân nặng bất thường, sợ tăng cân hoặc béo phì và có nhận thức lệch lạc về cân nặng và hình thể. Các đặc điểm lâm sàng của chứng ăn-nôn (bulimia) bao gồm ăn uống vô độ, hành vi bù trừ không thích hợp để ngừa tăng cân (như tự gây nôn) và lo lắng qua mức về cân nặng và hình thể.
 
-## 3.2.4. Hỏi các triệu chứng và yếu tố khác liên quan tới sụt cân để định hướng nguyên nhân
+## Hỏi các triệu chứng và yếu tố khác liên quan tới sụt cân để định hướng nguyên nhân
 
-### 3.2.4.1. Các triệu chứng liên quan
+### Các triệu chứng liên quan
 
 - Bệnh lý tiêu hóa: cần hỏi tất cả bệnh nhân về các triệu chứng tiêu hóa (như đau bụng, buồn nôn, khó nuốt, tiêu chảy, tiêu phân đen hoặc phân có máu).
 - Bệnh ác tính: bệnh nhân có thể bị đổ mồ hôi đêm, sốt, mệt mỏi. Bệnh nhân cũng nên được đánh giá các triệu chứng của bệnh ác tính dựa trên tuổi và yếu tố nguy cơ (ví dụ: hỏi về tiêu phân đen hoặc tiêu phân máu ở bệnh nhân $\geq 40$ tuổi hoặc có nguy cơ ung thư đại tràng, hoặc hỏi các triệu chứng hô hấp ở bệnh nhân hút thuốc lá hoặc từng hút thuốc lá).
 - Kém hấp thu: các triệu chứng kém hấp thu như tiêu phân mỡ, mất cơ, tiêu lỏng. Bệnh nhân cũng có thể có triệu chứng thiếu hụt dinh dưỡng liên quan đến kém hấp thu (ví dụ xuất huyết dưới da do thiếu vitamin K).
 - Các rối loạn tâm thần: bệnh nhân nên được đánh giá các rối loạn tâm thần, đặc biệt là trầm cảm.
 
-### 3.2.4.2. Thuốc/hóa chất
+### Thuốc/hóa chất
 
 Hỏi bệnh sử kỹ lưỡng để xác định tất cả các thuốc (bao gồm cả thuốc không kê toa và thảo dược), sự thay đổi thuốc và bất kỳ hóa chất nào bệnh nhân sử dụng.
 
-### 3.2.4.3. Các yếu tố chức năng
+### Các yếu tố chức năng
 
 Khó nuốt, chức năng răng kém, nhận thức kém hoặc sa sút trí tuệ có thể góp phần làm sụt cân.
 
-### 3.2.4.4. Các yếu tố xã hội
+### Các yếu tố xã hội
 
 Yêu cầu bệnh nhân mô tả về chế độ ăn của họ và hỏi về các yếu tố xã hội liên quan đến thức ăn (ví dụ: cách bệnh nhân tiếp cận thức ăn, ai nấu ăn). Một số bệnh lý có các nhu cầu vi chất khác nhau mà chế độ ăn thông thường không đáp ứng được. Ở một số bệnh nhân, cần hỏi thêm về tiền căn du lịch và đời sống tình dục để đánh giá nguy cơ mắc các bệnh truyền nhiễm.
 
 Một quá trình xem xét hệ thống là cần thiết nếu nguyên nhân vẫn chưa chắc chắn sau khi đã hỏi bệnh sử như trên.
 
-## 3.3. Bước 3: khám thực thể
+## Bước 3: khám thực thể
 
 Khám thực thể tập trung vào việc đánh giá các triệu chứng liên quan đến các nguyên nhân khác nhau của sụt cân không chủ ý.
 
@@ -6293,7 +6293,7 @@ Các kết quả khám thực thể bất thường khá thường gặp ($55 - 
 | Vitamin A | Dày sừng nang lông, quáng gà. | Retinol huyết thanh giảm. |
 | Vitamin K | Hematoma, các rối loạn xuất huyết. | Thời gian prothrombin kéo dài, yếu tố đông máu phụ thuộc vitamin K giảm. |
 
-## 3.4. Bước 4: xét nghiệm chẩn đoán
+## Bước 4: xét nghiệm chẩn đoán
 
 Ở bệnh nhân ghi nhận sụt cân $\ge 5\%$ cân nặng bình thường và bệnh sử hoặc khám thực thể có bất thường, cần làm thêm xét nghiệm để xác định chẩn đoán nghi ngờ (Lưu đồ 1). Bệnh nhân có bệnh sử hoặc khám thực thể liên quan đến kém hấp thu (Bảng 3) nên được đánh giá thích hợp.
 
@@ -6344,7 +6344,7 @@ Bảng 5. Tầm soát ung thư cho người $\ge 65$ tuổi
 | Ung thư cổ tử cung | Có thể ngưng làm pap smear từ sau tuổi 65 nếu có 3 kết quả liên tiếp bình thường trong 10 năm. <br>Có thể ngưng tầm soát sau khi chỉ định cắt tử cung do nguyên nhân bệnh lý lành tính. |
 | Ung thư phổi | Chụp cắt lớp vi tính ngực liều thấp hàng năm cho những bệnh nhân nguy cơ cao cho đến khi 80 tuổi, ngưng tầm soát nếu bệnh nhân đã bỏ thuốc hơn 15 năm hoặc kỳ vọng sống thấp. |
 
-## 3.5. Bước 5: theo dõi
+## Bước 5: theo dõi
 
 Ngay cả khi đánh giá ban đầu thích hợp, có thể không tìm thấy nguyên nhân rõ ràng gây sụt cân. Nếu không tìm thấy bất thường nào, theo dõi từ 1 tới 6 tháng phù hợp với một bộ các xét nghiệm với khả năng khu trú chẩn đoán thấp (Lưu đồ 1). Vì một bệnh lý cơ quan hiếm khi xảy ra ở những bệnh nhân có kết quả khám thực thể bình thường và xét nghiệm ban đầu bình thường, việc chờ đợi từ 1 tới 6 tháng ít nguy cơ gây ra dự hậu xấu cho bệnh nhân. Khi theo dõi, cần chú ý kỹ tới chế độ ăn, khả năng của các nguyên nhân tâm lý xã hội, lén dùng thuốc và các biểu hiện mới xuất hiện của bệnh lý tiềm ẩn. Bệnh nhân có sụt cân tăng dần được ghi nhận qua nhiều lần thăm khám nên được theo dõi với khoảng cách ngắn hơn. Có thể cần tầm soát thêm ung thư ở người lớn tuổi.
 

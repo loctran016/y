@@ -19,15 +19,15 @@ PGS.TS.BS. § Văn § Thế § Trung
 - Nêu § được § các § thành § phần § trong § các § lớp § của § da.
 - Trình § bày § được § khái § quát § về § các § chức § năng § của § da.
 
-## 1. § MỞ § ĐẦU
+## § MỞ § ĐẦU
 
 Da § là § cơ § quan § lớn § nhất, § bao § phủ § toàn § bộ § cơ § thể. § Một § người § nặng § 70 § kg § thì § da § có § trọng § lượng § hơn § 5 § kg § và § rộng § 2 § mét § vuông. § Da § không § chỉ § là § lớp § bao § bọc § mà § là § một § cơ § quan § có § tổ § chức § với § nhiều § thành § phần, § nhiều § chức § năng. § Trong § bệnh § học § da § liễu, § ngoài § phạm § vi § các § rối § loạn § của § da § còn § bao § gồm § phần § bán § niêm § mạc § và § niêm § mạc § liên § quan § các § lỗ § tự § nhiên § của § cơ § thể. § Kiến § thức § về § cấu § tạo § và § chức § năng § đa § đóng § vai § trò § rất § quan § trọng § giúp § diễn § giải § các § biểu § hiện § thương § tổn § da § (sang § thương § da) § và § triệu § chứng § khác § trên § lâm § sàng § cũng § như § giúp § tiếp § cận § chẩn § đoán § bệnh § lý § da § một § cách § khoa § học.
 
-## 2. § CẤU § TẠO § MÔ § HỌC § CỦA § DA
+## § CẤU § TẠO § MÔ § HỌC § CỦA § DA
 
 Da § gồm § có § ba § tầng, § tầng § ngoài § cùng § là § thượng § bì § (hay § biểu § bì), § kế § đến § là § bì § (hay § trung § bì) § và § hạ § bì § (hay § mô § dưới § da) § (Hình § 1-1). § Ngoài § ra, § da § còn § bao § gồm § các § thành § phần § phụ § là § lông, § tóc, § móng § và § các § tuyến.
 
-### 2.1. § Thượng § bì
+### § Thượng § bì
 
 Thượng § bì § thường § có § độ § dày § $0,4-1,5$ § mm, § trong § đó § lớp § tế § bào § sống § dày § khoảng § 0,05 § - § 0,1 § mm. § Thành § phần § chủ § yếu § của § thượng § bì § là § các § tế § bào § xếp § cạnh § nhau § dày § đặc, § gồm § có § tế § bào § tạo § sừng § (keratinocyte), § tế § bào § hắc § tố § (melanocyte), § tế § bào § Langerhans, § tế § bào § Merkel. § Thượng § bì § có § 4 § lớp, § từ § dưới § lên § là § lớp § đáy, § lớp § gai, § lớp § hạt § và § lớp § sừng § (Hình § 1-2). § Riêng § vùng § da § lòng § bàn § tay, § bàn § chân § thì § có § thêm § lớp § bóng. § Lớp § Malpighi § bao § gồm § lớp § đáy § và § lớp § gai.
 
@@ -41,10 +41,10 @@ Tế bào Langerhans
 Tế bào Merkel
 Tế bào Merkel nằm ở lớp đáy, phân bố nhiều ở vùng da nhạy cảm, da không có lông. Liên kết với đầu tận thần kinh ở lớp bì bên dưới và có chức năng như một thụ thể cảm giác ở da.
 
-## 2.2. Màng đáy
+## Màng đáy
 Ranh giới giữa biểu bì và bì bao gồm một tập hợp các phân tử gắn kết, được gọi chung là màng đáy. Nhiều bệnh bắt nguồn từ các khiếm khuyết di truyền liên quan thành phần của nó; màng đáy cũng còn có thể là một mục tiêu tấn công của bệnh tự miễn.
 
-## 2.3. Lớp bì
+## Lớp bì
 Lớp bì là lớp mô liên kết nằm dưới thượng bì, được ngăn cách bởi màng đáy. Thành phần của lớp bì rất phong phú bao gồm hệ thống mạch máu, thần kinh, các tế bào như nguyên bào sợi, tế bào mast (dưỡng bào), đại thực bào và các thành phần sợi collagen, elastin, chất nền proteoglycan, glycosaminoglycan. Lớp bì bao gồm hai lớp là bì nhủ và bì lưới.
 Bì nhủ, hay là bì nông, giàu mạng lưới mao mạch, có chức năng chính là cung cấp dinh dưỡng để nuôi thượng bì và điều hòa thân nhiệt. Ngoài ra, trong lớp bì nhủ còn chứa đầu tận thần kinh và thụ thể cảm giác là các tiểu thể Meissner để nhận biết cảm giác nông.
 
@@ -162,11 +162,11 @@ ThS.BS. Phạm Quốc Thảo Trang, ThS.BS. Trần Thị Thúy Phượng
 > - Trình bày được sự thay đổi cấu trúc và chức năng của da trong thời kỳ phát triển sau sinh.
 > - Trình bày được sự tương quan giữa lâm sàng và thay đổi của da trong thời kỳ phát triển sau sinh.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Sự phát triển của da là một quá trình phức tạp bắt đầu từ giai đoạn phôi thai và vẫn còn tiếp tục hoàn thiện sau sinh. Kiến thức về các lá mầm phôi, những dòng tế bào khác nhau trong da, các con đường và dòng thác tín hiệu bị phá vỡ trong rối loạn da di truyền cũng như thay đổi sinh lý của da theo tuổi sẽ giúp hiểu rõ hơn về cơ chế bệnh sinh, tiếp cận điều trị tối ưu cho bệnh nhân có các rối loạn da di truyền và mắc phải.
 
-## 2. NGUỒN GỐC PHÔI THAI CỦA DA
+## NGUỒN GỐC PHÔI THAI CỦA DA
 
 Sự phát triển của da bắt đầu trong giai đoạn phôi thai qua tín hiệu gian bào và nội bào giữa các lớp mô gồm sự di chuyển của tế bào, tăng sinh, chết và biệt hóa tế bào. Trong tuần thứ ba thai kỳ, phôi thai hình thành phôi vị, đây là một quá trình phức tạp, dẫn đến sự tạo thành của ba lá mầm phôi gồm nội bì, trung bì và ngoại bì. Da có nguồn gốc từ ngoại bì và trung bì. Nội bì phôi không góp phần vào sự phát triển của da.
 
@@ -212,7 +212,7 @@ Bất thường gien FLG liên quan việc tạo hàng rào bảo vệ da với 
 
 Bất thường lớp sừng không chỉ xuất hiện ở trẻ nhũ nhi với bệnh da vảy cá, mà còn ở trẻ sinh non, đặc biệt trước tuần 28. Sự chưa trưởng thành của lớp sừng dần đến suy giảm chức năng hàng rào bảo vệ da, làm tăng nguy cơ nhiễm trùng, mất nước và hấp thu nhiều thuốc hay hóa chất khi dùng tại chỗ.
 
-## 2.2. Sự phát triển của lớp bì và mỡ dưới da
+## Sự phát triển của lớp bì và mỡ dưới da
 
 Quá trình biệt hóa tế bào trung mô lớp bì rất phức tạp và chưa được hiểu hoàn toàn. Nguồn gốc của lớp bì và mỡ dưới da đa dạng hơn so với lớp thượng bì, phụ thuộc vào vị trí cơ thể. Mô bì ở mặt và phần trước da đầu xuất phát từ mào thần kinh. Điều này giúp giải thích dị dạng mặt trong hội chứng Waardenburg liên quan khiếm khuyết mào thần kinh. Mặt khác, mô bì ở lưng bắt nguồn từ phân đoạn da-cơ của đốt thân phôi, còn ở chi và mặt bụng thành cơ thể có nguồn gốc từ đĩa bên của trung bì phôi. Lmx1B (LIM homeobox transcription factor 1b) và Wnt7a đóng vai trò quan trọng trong quá trình biệt hóa mặt lưng của chi, trong khi đó En-1 (Engrailed-1) và BMP (bone morphogenetic protein) cần thiết cho quá trình biệt hóa mặt bụng của chi.
 
@@ -250,11 +250,11 @@ Nhiều bệnh bóng nước di truyền do tổn thương các protein của v�
 
 Ly thượng bì bóng nước bẩm sinh biểu hiện là (a) và (b) da dễ vỡ và trợt, bóng nước lành để lại sẹo và biến dạng, kèm những bất thường khác như giảm sản nướu, dính ngón tay, ngón chân.
 
-## 2.4. Sự phát triển của phần phụ da
+## Sự phát triển của phần phụ da
 
 Phần phụ da bao gồm tuyến mồ hôi, tuyến bã, lông, tóc và móng. Trong suốt thời kỳ phát triển phôi, sự tương tác giữa lớp bì và thượng bì đóng vai trò quan trọng cho sự hình thành và biệt hóa của các cấu trúc này. Mặc dù có khác biệt trong cấu trúc và chức năng của nhiều loại phần phụ da, nhưng quá trình phát triển và cơ chế điều hòa sự phát triển tương tự nhau.
 
-### 2.4.1. Sự phát triển của lông, tóc
+### Sự phát triển của lông, tóc
 
 Trung bì phôi không chỉ tạo lớp bì mà còn tham gia vào sự biệt hóa của các cấu trúc phần phụ da, chẳng hạn như nang lông ở động vật có vú. Các tín hiệu ở lớp bì chịu trách nhiệm đầu tiên cho việc hướng dẫn các tế bào đáy ở lớp thượng bì bắt đầu tập trung ở các khoảng cách đều đặn trên da đầu, tạo thành đĩa nang lông (follicular placode). Từ da đầu, các đĩa nang lông được hình thành lan dần xuống bụng và chân, cuối cùng là bao phủ khắp cơ thể. Các đĩa nang lông sau đó truyền tín hiệu ngược về lớp bì để hình thành một vùng kết tụ bì (dermal condensate) lúc thai 12 – 14 tuần tuổi (Hình 2-6). Quá trình này được điều hòa bởi sự cân bằng giữa các chất kích thích và chất ức chế hình thành đĩa nang lông. Các phân tử tín hiệu họ Wnt kích thích hình thành đĩa nang lông, trong khi đó các phân tử từ họ BMP ức chế hình thành nang lông. Sự tác động qua lại của tín hiệu giữa các thành phần bì và thượng bì của phần phụ da góp phần cho sự phát triển và trưởng thành của nang lông.
 
@@ -277,19 +277,19 @@ Trong tam cá nguyệt thứ hai, nang lông trưởng thành hơn, có bảy l�
 - Lớp dưới da
 - Ngưng kết lớp bì
 
-## 2.4.2. Sự phát triển của tuyến bã
+## Sự phát triển của tuyến bã
 
 Tuyến bã trưởng thành trong suốt quá trình biệt hóa của nang lông. Quá trình này bắt đầu lúc thai $13 - 16$ tuần tuổi, thời điểm mà tuyến bã sơ khai được thấy đầu tiên. Các tế bào trong tuyến bã lúc đầu chứa glycogen, sau đó các tế bào này trở nên to hơn và tích tụ những giọt lipid. Các tế bào bên ngoài của tuyến bã bắt đầu biệt hóa và tích trữ. Sau khi biệt hóa hoàn toàn, các tế bào này phân hủy và phóng thích các sản phẩm vào phần trên của ống lông, góp phần tạo chất gây.
 
 Các phân tử tín hiệu gây ra sự biệt hóa tuyến bã liên quan đến yếu tố phiên mã $c\text{-Myc}$ cũng như yếu tố phiên mã PPAR-$\gamma$ (adipogen peroxisome proliferator-activated receptor $\gamma$). Trong thời kỳ phôi thai, tuyến bã nhờn phát triển mạnh và có kích thước lớn. Sau khi sinh, kích thước giảm nhanh chóng và chỉ sau tuổi dậy thì mới tăng hoạt trở lại. Sự sản xuất chất bã gia tăng trong 3 tháng giữa và 3 tháng cuối thai kỳ, thời điểm mà hormon steroid của mẹ kích thích tuyến bã.
 
-## 2.4.3. Sự phát triển của móng
+## Sự phát triển của móng
 
 Cấu trúc móng sơ khai bắt đầu xuất hiện ở mặt lưng của đầu ngón lúc thai $8 - 10$ tuần tuổi, hơi sớm hơn so với nang lông. Dấu hiệu đầu tiên là hình thành bề mặt phẳng, hình chữ nhật của giường móng. Giường móng là cấu trúc da đầu tiên trải qua sừng hóa, vào khoảng tuần 11. sự sừng hóa bắt đầu ở phần xa và hướng về phía nếp móng gần. Một phần của ngoại bì phôi hình thành nếp móng gần, ngay sát vùng móng ban đầu. Các tế bào mầm của móng (biệt hóa thành đĩa móng) hiện diện ở mặt bụng của nếp móng gần. Vào tuần 11, mặt lưng của giường móng bắt đầu sừng hóa. Khoảng tháng thứ 4 của thai kỳ, đĩa móng phát triển từ nếp móng gần và che phủ toàn bộ giường móng vào tháng thứ 5.
 
 Quá trình phát triển móng chân xảy ra trễ hơn vào tuần thứ 4 và tương tự với sự phát triển của móng tay.
 
-## 2.4.4. Sự phát triển của tuyến mồ hôi
+## Sự phát triển của tuyến mồ hôi
 
 Tuyến mồ hôi nước bắt đầu phát triển ở bề mặt lòng bàn tay, lòng bàn chân từ các đệm trung bì phôi vào khoảng giữa thai $55 - 65$ ngày tuổi. Thai khoảng $12 - 14$ tuần, lớp tế bào nằm ở bề mặt ngoài của ngoại bì phôi được hình thành bên trên các đệm này. Tuyến mồ hôi nước xuất phát từ lớp tế bào này và phần tiết của tuyến được phát hiện khi thai khoảng 16 tuần. Phần ống tuyến ở lớp bì bắt đầu hình thành khoảng tuần 16, phần ống tuyến ở lớp thượng bì và lỗ mở ra da hình thành lúc thai 22 tuần.
 
@@ -304,11 +304,11 @@ Ngoài đột biến gen cần cho sự phát triển phần phụ, loạn sản
 
 Khiếm khuyết di truyền trong con đường tín hiệu Wnt, quan trọng cho phát triển phần phụ, sẽ có các biểu hiện như giảm lông bẩm sinh, loạn sản lớp bì, răng, móng và hội chứng Schöpf-Schulz-Passarge.
 
-## 3. SỰ THAY ĐỔI CỦA DA TRONG THỜI KỲ PHÁT TRIỂN SAU SINH
+## SỰ THAY ĐỔI CỦA DA TRONG THỜI KỲ PHÁT TRIỂN SAU SINH
 
 Da là một cơ quan phức tạp, thực hiện nhiều chức năng quan trọng, đặc biệt là tạo hàng rào vật lý bảo vệ da khỏi các tác động của môi trường như ánh nắng mặt trời, ngăn sự xâm nhập của các tác nhân gây bệnh, điều hòa nhiệt độ cơ thể và nhận thức cảm giác. Trưởng thành về cấu trúc và chức năng da là một quá trình động học, bắt đầu tại thời điểm thụ tinh và tiếp tục phát triển trong giai đoạn sau sinh. Vì vậy, da trẻ sơ sinh khác với da người trưởng thành cả về mặt cấu trúc lẫn chức năng.
 
-### 3.1. Độ dày thượng bì
+### Độ dày thượng bì
 
 Hình dạng thượng bì ở trẻ sau sinh tương tự người trưởng thành, nhưng chức năng hàng rào bảo vệ da vẫn chưa hoàn chỉnh nên dễ bị tổn thương với các kích thích từ môi trường như hóa chất, vi sinh vật. Do đó, da trẻ sơ sinh có tính thấm cao đối với thuốc thoa, có thể gây độc hệ thống, độc thần kinh, tổn thương cấu trúc cơ quan và thậm chí gây nguy hiểm tính mạng, nhất là khi sử dụng các chất tiêu sừng như lactic acid hay salicylic acid. Ngoài ra, sự hấp thu hệ thống của các chất qua da tăng ở trẻ nhỏ còn do diện tích bề mặt cơ thể lớn hơn so với trọng lượng cơ thể, kích thước tế bào sừng nhỏ hơn, lớp sừng mỏng hơn và có những vùng hay bị bít tắc như vùng tã lót. Vì vậy, các dạng viêm da đặc trưng như viêm da vùng tã lót cũng như tình trạng viêm da cơ địa dễ bùng phát, tái phát thường gặp ở trẻ nhỏ.
 
@@ -316,11 +316,11 @@ Ngay sau sinh, da trẻ tương đối thô ráp và khô hơn so với trẻ l�
 
 Liên kết giữa các tế bào trong thượng bì với vùng màng đáy vẫn còn yếu nên da trẻ dễ tổn thương, tạo mụn nước, bóng nước và mất nước qua da. Ví dụ như da trẻ mới sinh sẽ dễ bị bỏng nặng với nhiệt hơn so với trẻ lớn; trẻ nhỏ dễ mắc các bệnh nhiễm trùng da như chốc lây, chốc bóng nước.
 
-## 3.2. Độ dày lớp bì và mô dưới da
+## Độ dày lớp bì và mô dưới da
 
 Sợi collagen và sợi đàn hồi trong lớp bì ở trẻ nhỏ ít dày đặc hơn so với người lớn và không có sự chuyển tiếp rõ ràng giữa lớp bì lưới và bì nhú. Bề dày lớp mỡ dưới da cũng ít hơn so với người trưởng thành. Do đó, da trẻ nhỏ có khả năng giữ nhiệt và điều hòa nhiệt độ kém, nên dễ tăng thân nhiệt dưới kích thích của môi trường như nhiệt độ phòng, nóng, bít tắc.
 
-## 3.3. Tuyến bã và tuyến mồ hôi
+## Tuyến bã và tuyến mồ hôi
 
 Tuyến bã tăng sản và nồng độ chất bã trong tuần đầu tiên sau sinh có thể cao do ảnh hưởng bởi androgen mẹ truyền qua nhau thai hay sản xuất androgen từ tuyến thượng thận trong giai đoạn phôi thai, nhưng giảm hoạt động 4 – 6 tuần sau sinh. Sự tăng hoạt động thoáng qua của tuyến bã trong giai đoạn đầu sau sinh dẫn đến trẻ sơ sinh hay gặp các rối loạn da như mụn trứng cá sơ sinh, viêm da tiết bã (Hình 2-7). Những bệnh lý này thường thoái lui khi trẻ lớn mà không cần điều trị. Mặt khác, hoạt động của hormon một lần nữa ảnh hưởng lên việc tăng sản xuất chất bã ở tuổi thanh thiếu niên, nên tỉ lệ bệnh mụn trứng cá cao ở tuổi dậy thì.
 
@@ -332,7 +332,7 @@ Biểu hiện thường là dát, mảng tróc vảy nhẹ, đóng mày vàng, b
 
 Tuyến mồ hôi của trẻ sau sinh hoàn chỉnh về cấu trúc giải phẫu nhưng vẫn chưa trưởng thành hoàn toàn về mặt chức năng. Do đó, trẻ nhỏ giảm khả năng thích ứng với tác động nhiệt như chậm đáp ứng tiết mồ hôi khi nhiệt độ tăng, nên dễ bị tăng thân nhiệt.
 
-## 4. KẾT LUẬN
+## KẾT LUẬN
 
 Mặc dù vẫn còn nhiều khoảng trống kiến thức về sự hình thành và phát triển da trong phôi thai, nhiều tiến bộ khoa học đã diễn giải và phác họa quá trình rất phức tạp này một cách hệ thống. Từ đó giải thích các chức năng sinh lý cũng như các rối loạn bệnh lý một cách sáng tỏ hơn. Sau khi sinh, sự phát triển da bao gồm thay đổi về cấu trúc và chức năng da là một quá trình vừa mang đặc tính di truyền vừa thích nghi môi trường. Ở mỗi một độ tuổi có đặc tính đa khác nhau, nên cần có một số lưu ý đặc biệt để chăm sóc da cho từng lứa tuổi được tối ưu.
 
@@ -386,11 +386,11 @@ BS.CKI. Nguyễn Lê Trà Mi
 - Giải thích được mối liên hệ giữa cấu tạo và chức năng của lớp sừng.
 - Mô tả được liên kết desmosome và giải thích sự biểu hiện một số bệnh lý thường gặp.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Thượng bì bao gồm chủ yếu là các lớp tế bào tạo sừng (keratinocyte) xếp tầng một cách trình tự và chúng liên kết với nhau tạo thành hàng rào bảo vệ các chức năng. Sở dĩ có tên gọi là tế bào tạo sừng là vì chức năng sinh tổng hợp nhiều chất sừng keratin, là các protein sợi có vai trò chính là nâng đỡ cấu trúc, ngoài ra còn có vai trò điều hòa chức năng tế bào.
 
-## 2. SỰ PHÂN CHIA VÀ BIỆT HÓA CỦA TẾ BÀO TẠO SỪNG
+## SỰ PHÂN CHIA VÀ BIỆT HÓA CỦA TẾ BÀO TẠO SỪNG
 
 Tế bào tạo sừng có nguồn gốc từ tế bào ngoại bì. Quá trình biệt hóa tế bào là một chuỗi sự thay đổi hình dạng và chuyển hóa tế bào phức tạp do gen điều hòa và quy định, kết quả hình thành các tế bào sừng (chết) gồm các sợi keratin, protein nền, màng bảo tương được gia cố bởi protein và lớp lipid bề mặt.
 
@@ -398,7 +398,7 @@ Keratin là các sợi trung gian có vai trò cấu trúc chính bên trong t�
 
 Ở người, có 54 gen tổng hợp các keratin chức năng khác nhau đã được xác định. Biểu hiện phụ thuộc vào loại tế bào, loại mô, giai đoạn phát triển, giai đoạn biệt hóa và loại bệnh lý.
 
-## 2.1. Lớp đáy
+## Lớp đáy
  Lớp đáy nằm trên màng đáy, gồm chủ yếu các tế bào tạo sừng hình trụ, nhân trục dài, thẳng hay còn gọi là tế bào đáy. Tế bào đáy thông qua các sợi keratin (K5 và K14) gắn với màng đáy tại hemidesmosome và gắn với các tế bào xung quanh qua desmosome. Lớp tế bào đáy bao gồm tế bào gốc, tế bào chuyển tiếp (transit amplifying cell), tế bào sau nguyên phân. Thông qua sự phân chia tế bào không đối xứng, các tế bào gốc sẽ tạo ra một tế bào gốc và một tế bào chuyển tiếp. Những tế bào chuyển tiếp tiếp tục trải qua vài lần phân chia trước khi bắt đầu quá trình biệt hóa. Sau đó, các tế bào chuyển tiếp tạo ra các tế bào sau nguyên phân tiếp tục bước vào quá trình biệt hóa (Hình 3-1).
 
 Thời gian tế bào bắt đầu rời lớp đáy di chuyển lên lớp sừng ít nhất là 14 ngày. Thời gian tế bào đi qua lớp sừng và sau đó tróc ra là 14 ngày.
@@ -411,7 +411,7 @@ SC: stem cell; TA: transit-amplifying; SP: spinous
 
 (a) Mô hình phân chia đối xứng, gồm 3 bước liên quan đến tế bào chuyển tiếp; (b) Mô hình phân chia không đối xứng, gồm 2 bước và không liên quan đến tế bào chuyển tiếp. (Đồ họa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)
 
-## 2.2. Lớp gai
+## Lớp gai
  Lớp gai được đặt tên theo tế bào gai do rìa tế bào giống các gai trên hình ảnh mô học. Tế bào hình đa giác với nhân tròn, nằm trên lớp đáy, xếp từ 6 – 20 hàng.
 
 Khi tế bào biệt hóa và di chuyển lên phía trên thượng bì, nó dẹt hơn và chứa các hạt lamellar.
@@ -426,7 +426,7 @@ Những “gai” của tế bào gồm nhiều cầu nối liên bào (desmosom
 
 Những hạt lamellar chứa glycoprotein, glycolipid, phospholipid, sterol tự do, lipase, protease, acid phosphatase và glycosidase. Glycosylceramide, tiền chất của ceramide, thành phần chính trong lipid lớp sừng nằm trong các thành phần trên. Khi lên đến lớp hạt trên cùng, hạt lamellar sẽ hòa màng và giải phóng lipid vào khoảng gian bào tạo thành lớp lipid gian bào giúp da giữ nước tránh khô da.
 
-## 2.3. Lớp hạt
+## Lớp hạt
 
 Lớp hạt được đặt tên theo tế bào hạt do bên trong tế bào chứa chủ yếu các hạt keratohyalin ưa kiềm. Lớp này là những tế bào dẹt nằm ở trên lớp gai, gồm 3 – 4 hàng tế bào, nhân sáng.
 
@@ -436,7 +436,7 @@ Tại lớp này, profilaggrin chuyển thành filaggrin, sau đó thoái hóa t
 
 Giai đoạn cuối của quá trình biệt hóa từ tế bào hạt thành tế bào sừng chính là sự phá hủy theo chương trình của tế bào. Hầu hết nhân và các thành phần khác của tế bào đều bị phá hủy ngoại trừ sợi keratin và chất nền filaggrin.
 
-## 2.4. Lớp sừng
+## Lớp sừng
 
 Ở lớp ngoài cùng của da, tế bào tạo sừng trở nên dẹt hoàn toàn, màng bào tương dày, nhân biến mất, trong bào tương chỉ còn keratin, được gọi là tế bào sừng.
 
@@ -450,7 +450,7 @@ giúp điều hòa tính thấm, sự bong tróc vảy, hoạt động của cá
 
 Hàng rào bảo vệ da có chức năng ngăn chặn sự mất nước và sự xâm nhập của yếu tố từ bên ngoài. Khi hàng rào bảo vệ da tổn thương, có sự gia tăng mất nước qua da và các yếu tố dị ứng, vi sinh xâm nhập gây bệnh. (Bản quyền của Yomogi1, ID: 1339059230)
 
-## 2.5. Sự biểu hiện một số bệnh lý thường gặp
+## Sự biểu hiện một số bệnh lý thường gặp
 
 Bệnh viêm da cơ địa đặc trưng bởi tổn thương hàng rào bảo vệ da do bất thường biệt hóa bao gồm thay đổi keratin và protein vỏ bao lớp sừng như involucrin, loricrin và filaggrin và thành phần lipid (Hình 3-3). Tổn thương hàng rào bảo vệ da dẫn đến sự xâm nhập các dị nguyên trong không khí vào da kích hoạt phản ứng miễn dịch gây viêm. Đột biến filaggrin được xem là yếu tố di truyền mạnh nhất trong bệnh này. Filaggrin thủy phân có tác dụng giữ ẩm nội sinh, do đó đột biến filaggrin sẽ làm giảm khả năng giữ ẩm tự nhiên dẫn đến khô da. Đây là cơ chế điển hình trong viêm da cơ địa. Ngoài ra, việc giảm đi nồng độ lipid (ceramide) và giảm hoạt động sphingomyelinase cũng làm tăng mất nước qua da.
 
@@ -466,9 +466,9 @@ Vảy nến là bệnh hệ thống mạn tính, có biểu hiện là hồng ba
 
 Hình 3-4. Bệnh vảy nến
 
-## 3. LIÊN KẾT GIAN BÀO
+## LIÊN KẾT GIAN BÀO
 
-### 3.1. Các liên kết gian bào trong thượng bì
+### Các liên kết gian bào trong thượng bì
 
 Những cấu trúc liên kết trong thượng bì bao gồm cầu nối liên bào, bán cầu nối liên bào (hemidesmosome). Những liên kết này giúp các tế bào liên kết với nhau và liên kết với màng đáy một cách vững chắc, cung cấp cho da khả năng bảo vệ chống lại ảnh hưởng cơ học, vật lý hoặc sinh học.
 
@@ -503,7 +503,7 @@ Trong khi đó ở pemphigus lá, tự kháng thể tấn công vào desmoglein 
 
 Hemidesmosome có rất nhiều bệnh da liên quan bộ phận này đặc biệt là nhóm bệnh da bóng nước tự miễn dưới thượng bì như bóng nước dạng pemphigus, viêm da dạng herpes.
 
-## 4. KẾT LUẬN
+## KẾT LUẬN
 
 Kiến thức về sinh học của tế bào tạo sừng, cầu nối liên bào và cấu trúc hàng rào bảo vệ da giúp mang đến sự hiểu biết về sinh bệnh học của nhiều bệnh lý liên quan thượng bì, từ đó giải thích các biểu hiện trên lâm sàng, mô học.
 
@@ -561,10 +561,10 @@ TS.BS. Lê Thái Vân Thanh
 - Trình bày được quá trình tạo hắc tố và các yếu tố ảnh hưởng đến quá trình này.
 - Trình bày được một số rối loạn da liên quan đến tế bào hắc tố.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Để hiểu rõ hơn về sinh bệnh học của các rối loạn sắc tố da cũng như tiến trình sản xuất sắc tố sinh lý bình thường, kiến thức về cấu trúc và chức năng tế bào sắc tố là rất cần thiết. Bất kỳ biểu hiện tăng hoặc giảm sắc tố nào trên da hoặc niêm mạc đều do rối loạn tại một hoặc vài khâu của tiến trình này. Sự rối loạn đó bị tác động bởi các yếu tố di truyền, miễn dịch, môi trường... Như vậy sinh học của sắc tố da sẽ là nền tảng giúp chúng ta quản lý các rối loạn sắc tố da một cách hiệu quả.
 
-## 2. NGUỒN GỐC VÀ SỰ HÌNH THÀNH TẾ BÀO HẮC TỐ
+## NGUỒN GỐC VÀ SỰ HÌNH THÀNH TẾ BÀO HẮC TỐ
 Tế bào hắc tố là tế bào có tua bắt nguồn từ mào thần kinh, có khả năng tạo ra hắc tố cho da cũng như các phần phụ của da. Trong suốt quá trình tạo phôi thai, tế bào hắc tố nguyên thủy di chuyển qua trung mô để tới thượng bì và nang tóc. Tế bào hắc tố nguyên thủy được hình thành từ tuần thứ 8 của thai kỳ. Ngay sau khi ống thần kinh đóng lại, các tế bào hắc tố phát triển thành tế bào hoàn chỉnh và di chuyển đến nhiều nơi khác nhau trong cơ thể như mắt (biểu mô hắc tố võng mạc, mống mắt, màng mạch), tai (dải mạch trong ốc tai), hệ thần kinh trung ương (màng mềm), chất nền của tóc, niêm mạc, da. Ở tai trong, tế bào hắc tố đóng vai trò quan trọng trong sự phát triển nghe. Sự di chuyển bất thường của những tế bào hắc tố ở tai trong, mống mắt và da gây ra những biểu hiện điếc bẩm sinh, loạn sắc tố mống mắt và mảng bạch biến. Hiện tượng này gặp ở những bệnh nhân mắc hội chứng Waardenburg. Ở vùng nang tóc và thân tóc, các tế bào tạo hắc tố dễ dàng được nhận thấy trong chất nền sợi tóc có màu. Trong khi đó, tế bào hắc tố ở lớp vỏ ngoài chân tóc thường không màu và khó nhận biết.
 
 Sinh học của tế bào hắc tố
@@ -649,7 +649,7 @@ Khi có sự hiện diện của thiol (cysteine, glutathione [§*hay*] thioredo
 
 Hắc tố lắng đọng trong túi hắc tố sau khi được tạo thành. Bào quan này sẽ di chuyển bằng vi ống vào đinh tua gai để vận chuyển hắc tố đến các tế bào tạo sừng lân cận trong thượng bì hay trong chất nền lông, tóc ở giai đoạn anagen. Hai loại protein điều hòa quá trình này gồm kinesin và dynein, hoạt động như những cấu trúc cầu nối giúp gắn túi hắc tố vào vi ống. Tiếp theo, túi hắc tố sẽ hòa màng với màng bào tương của tế bào hắc tố và giải phóng hắc tố vào trong khoảng gian bào. Các tế bào tạo sừng lân cận sẽ thực bào những hắc tố này. Quá trình vận chuyển hắc tố từ tế bào hắc tố sang tế bào tạo sừng là yếu tố chính góp phần tạo nên màu sắc da.
 
-## 6.2. Điều hòa quá trình tạo hắc tố
+## Điều hòa quá trình tạo hắc tố
 
 Acid amin tyrosin là nguyên liệu cho khởi đầu quá trình sản xuất hắc tố. Tyrosinase là men điều hòa chính giúp kiểm soát những phản ứng sinh hóa khởi đầu trong con đường sinh tổng hợp hắc tố. Men này được dịch mã bởi gien OCA gồm OCA1A và OCA1B. Đột biến gien OCA1A dẫn đến mất hoàn toàn hoạt động của men, do đó không thể tìm thấy hắc tố trong da, lông, tóc và mắt. Tuy nhiên, đột biến gien OCA1B chỉ dẫn đến giảm hoạt động men, pheomelanin vẫn được sản xuất, đặc biệt trong lông, tóc ở người lớn tuổi vì việc tạo pheomelanin cần hoạt động của men tyrosinase ít hơn trong việc tạo eumelanin. Ngoài ra, tyrosinase còn là men cần nguyên tố đồng và có 2 vùng gắn đồng trong cấu trúc phân tử của men. Trong một số hiếm trường hợp thiếu đồng dẫn đến giảm sắc tố da lan tỏa.
 
@@ -663,11 +663,11 @@ Peptide Endothelin-1 (ET-1) được sản xuất bởi tế bào tạo sừng, 
 
 Bên cạnh các yếu tố kích thích tạo hắc tố, BMP-4 và sphingolipids là một số các chất làm giảm tạo hắc tố. Sphingolipids là một nhóm lipid, hoạt động như những chất dẫn truyền tín hiệu. BMP-4 là một chất ức chế tạo hắc tố khác, làm giảm điều hòa biểu hiện tyrosinase trong tế bào hắc tố. Thực nghiệm cho thấy chiếu tia UV liều sinh lý gây kích thích tạo hắc tố mạnh đồng thời làm giảm biểu hiện thụ thể BMP trên tế bào hắc tố.
 
-# 7. YẾU TỐ ẢNH HƯỞNG TỔNG HỢP HẮC TỐ
+# YẾU TỐ ẢNH HƯỞNG TỔNG HỢP HẮC TỐ
 
 Quá trình tổng hợp sắc tố bị ảnh hưởng trực tiếp bởi ánh sáng mặt trời. Nhiều yếu tố nội sinh và ngoại sinh khác cũng tác động gián tiếp đến quá trình này qua tạo các chất trung gian như yếu tố tăng trưởng, cytokine, các nội tiết tố. Các chất trung gian này gắn vào các thụ thể đặc hiệu trên bề mặt tế bào hắc tố, gây kích hoạt dòng thác tín hiệu, từ đó tác động lên quá trình tạo sắc tố.
 
-## 7.1. Tác động của yếu tố ngoại sinh lên tế bào hắc tố
+## Tác động của yếu tố ngoại sinh lên tế bào hắc tố
 
 ### Tác động của tia cực tím
 
@@ -792,15 +792,15 @@ PGS.TS.BS. Lê Ngọc Diệp
 - Trình bày được cấu tạo, sinh tổng hợp và chức năng các chất nền ngoại bào khác ở da.
 - Nêu được một số biểu hiện lâm sàng liên quan rối loạn chất nền ngoại bào lớp bì.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Phần lớn lớp bì là không có tế bào và bao gồm chủ yếu là chất nền ngoại bào của mô liên kết, một mạng lưới phức tạp của các đại phân tử khác nhau. Có bốn loại chính của các thành phần chất nền ngoại bào: **(i) sợi collagen**, cung cấp độ căng cho phép da bảo vệ chống lại chấn thương bên ngoài; **(ii) elastin**, cung cấp độ đàn hồi và khả năng phục hồi cho da người bình thường; **(iii) glycoprotein không phải collagen**, chẳng hạn như **fibrillin**, **fibulin** và **integrin**, vai trò thúc đẩy tương tác tế bào; và **(iv) các đại phân tử proteoglycan/glycosaminoglycan**, cung cấp nước cho da. Các duy trì số lượng thích hợp và tương tác thích hợp giữa các thành phần ngoại bào là điều kiện tiên quyết cho cân bằng nội môi sinh lý của lớp bì.
 
-## 2. COLLAGEN
+## COLLAGEN
 
 Gia đình protein collagen đóng vai trò quan trọng duy trì sự toàn vẹn của mô. Hiện nay có 28 protein được nhận biết. Chúng chứa ít nhất 45 chuỗi polypeptide khác nhau, mỗi chuỗi được mã hóa bởi một gien riêng biệt và có hơn 15 protein khác chứa vùng giống collagen.
 
-### 2.1. Cấu tạo và sinh tổng hợp collagen
+### Cấu tạo và sinh tổng hợp collagen
 
 Collagen bao gồm chuỗi axit amin gắn kết nhau tạo thành cấu trúc xoắn ba (Hình 5-1). Ở một số loại thì chuỗi $\alpha$ giống nhau (homotrimer), một số lại có hai loại chuỗi khác hoặc ba chuỗi khác (heterotrimer).
 
@@ -814,7 +814,7 @@ Sinh tổng hợp collagen xảy ra bên trong và bên ngoài tế bào. Sự t
 **Hình 5-1. Cấu trúc collagen**
 (Bản quyền của Designua, ID: 1202544856)
 
-## 2.2. Chức năng của collagen ở da và các rối loạn liên quan
+## Chức năng của collagen ở da và các rối loạn liên quan
 
 Năm loại collagen phổ biến gồm I, II, III, IV và V. Các sợi collagen hình thành phần lớn của lớp bì, chiếm khoảng 75% trọng lượng khô và 20 – 30% thể tích lớp bì, và mang lại độ căng và độ đàn hồi cho da, giúp da chống lại các chấn thương từ bên ngoài. Collagen loại III đại diện cho khoảng 10% tổng số collagens ở lớp bì người trưởng thành. Collagen loại I và III chịu trách nhiệm chính cho độ bền kéo của lớp bì của người.
 
@@ -850,7 +850,7 @@ Elastin rất giàu glycine, proline, alanine, leucine và valine và thường 
 
 Microfibrils (đường kính 10 đến 12nm) chèn vào màng đáy theo hướng vuông góc (sợi oxytalan) và kéo dài vào lớp bì nhú, nơi chúng dần dần hợp nhất với các sợi đàn hồi tạo thành một đám rối song song với vùng nối bì-thượng bì (sợi elaunin).
 
-## 3.2. Chức năng của sợi đàn hồi ở da và các rối loạn liên quan
+## Chức năng của sợi đàn hồi ở da và các rối loạn liên quan
 
 Sợi elastin tạo thành một mạng lưới chịu trách nhiệm liên kết độ đàn hồi mô và khả năng phục hồi cơ quan. Sợi elastin đưa da trở lại cấu hình bình thường sau khi da bị kéo căng hoặc bị biến dạng. Sợi elastin cũng hiện diện trong màng các mạch máu ở da và mạch bạch huyết và trong màng bọc nang lông. Mặc dù trọng lượng khô chỉ chiếm khoảng 4% tổng trọng lượng các protein nền lớp bì, elastin thúc đẩy các chức năng quan trọng cho da. Cutis laxa là bệnh di truyền nhóm dị hợp tử có tính trạng lặn và gien lặn liên kết X. Bệnh nhân có biểu hiện da lỏng lẻo, không đàn hồi, già trước tuổi, da chảy nhão với biểu hiện “chó săn” trên mặt. Cutis laxa liên kết X bị gây ra bởi một khiếm khuyết trong gien *ATP7A*, những đột biến này dẫn đến sự thiếu hụt thứ cấp của các enzyme phụ thuộc đồng. Các biểu hiện khác của chứng này gồm có thận ứ nước, túi thừa bàng quang, khí thũng phổi và thoát vị. Trí tuệ của bệnh nhân có thể dao động từ chậm phát triển tâm thần nhẹ đến bình thường. Đột biến gien *ATP7A* cũng gây ra hội chứng Menkes với các rối loạn nghiêm trọng hơn. Da của nam giới bị bệnh thường mỏng, nhợt nhạt, với các đường ven nổi rõ. Những sợi lông tóc mỏng, thưa và xoắn, dễ đứt. Những bất thường thần kinh thường là nghiêm trọng và tiến triển. Có thể chẩn đoán trước sinh cả hai bệnh liên kết X cutis laxa và hội chứng Menkes.
 
@@ -930,10 +930,10 @@ BS.CKI. Trần Thế Viện
 > - Nêu được các chức năng của hệ mạch máu da.
 > - Nêu được quá trình tạo mạch, hình thành mạch máu và các yếu tố điều hòa quá trình hình thành mạch máu.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Các mạch máu của da có liên quan đến việc kiểm soát nhiệt độ cơ thể và chúng cung cấp một ống dẫn để cung cấp chất dinh dưỡng và oxy cho da cũng như xử lý nhanh chóng các chất thải chuyển hóa. Những tiến bộ khoa học gần đây trong lĩnh vực sinh học mạch máu đã cung cấp nhiều bằng chứng cho thấy các mạch máu và mạch bạch huyết cũng đóng vai trò thiết yếu trong: (1) sự phát triển và tiến triển của các khối u da; (2) điều chỉnh và duy trì tình trạng viêm da; và (3) các quá trình sinh lý như sửa chữa mô và phát triển nang lông. Xác định được các kiểu hình chuyên biệt của các loại mạch máu, cùng với các phân tử chính kiểm soát sự phát triển và chức năng của mạch máu đã giúp hiểu rõ hơn về các cơ chế kiểm soát chức năng của hệ thống mạch máu ở da và các bệnh liên quan. Điều này có ý nghĩa quan trọng cho sự phát triển các chiến lược trị liệu mới trong điều trị các bệnh về da.
 
-## 2. CẤU TRÚC MẠNG LƯỚI VI MẠCH MÁU DA
+## CẤU TRÚC MẠNG LƯỚI VI MẠCH MÁU DA
 Mạng lưới vi mạch máu của da gồm ba thành phần chính: tiểu động mạch, mao mạch, tiểu tĩnh mạch. Các tiểu động mạch đi qua lớp cơ sâu và mô mỡ dưới da để tạo ra *đám rối sâu* nằm ngang ở lớp bì – ranh giới giữa lớp bì và mô mỡ. Các mạch máu này có nhiều nhánh, có nhánh cung cấp máu cho các cấu trúc, có nhánh hướng thẳng đứng lên trên để nối với *đám rối nông* nằm ngang ở lớp bì – dưới lớp thượng bì khoảng 1 – 2 µm và phân nhánh vào nhú bì tạo thành các quai mao mạch ở nhú bì.
 
 Các quai mao mạch nhú bì là nơi trao đổi chủ yếu oxy và chất dinh dưỡng, một quai mao mạch nhú bì trải dài ở trong một nhú bì và cung cấp 0,04 – 0,027 mm bề mặt da.
@@ -1086,7 +1086,7 @@ Cấu trúc và chức năng của hệ thống mạch máu da
 **Hình 6-5.** Tế bào nội mô tham gia vào sự di chuyển của bạch cầu
 (Đồ họa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)
 
-## 6. QUÁ TRÌNH TẠO MẠCH MÁU DA
+## QUÁ TRÌNH TẠO MẠCH MÁU DA
 
 Nhiều hiểu biết về quá trình tạo mạch máu ở da được nghiên cứu *in vitro* về cấy tế bào nội mô và bằng các quan sát ở những chuột đột biến gien. Thông qua kỹ thuật được tiến hành trên các gien đối với các yếu tố tăng trưởng và thụ thể chuyên biệt, ảnh hưởng của các chất trung gian và thụ thể của chúng đối với quá trình hình thành mạch máu đã được xác định rõ ràng hơn.
 
@@ -1224,13 +1224,13 @@ d. Viêm mao mạch
 > - Trình bày được cấu trúc và chức năng của móng.
 > - Giải thích được một số biểu hiện bất thường liên quan đến rối loạn cấu trúc lông tóc móng.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Phần phụ của da bao gồm lông, tóc, móng với những vai trò khác nhau trong chức năng tổng thể của da. Lông, tóc, móng là các cấu trúc biểu mô cứng nhất có nguồn gốc từ thượng bì của da và có đặc tính đổi mới thường xuyên. Các phần phụ này đảm nhận nhiều chức năng của cơ thể như bảo vệ, điều hòa nhiệt độ, cảm giác, thẩm mỹ...
 
-## 2. LÔNG TÓC
+## LÔNG TÓC
 
-### 2.1. Phân loại
+### Phân loại
 
 Có hai loại lông (tóc) được phân biệt dựa vào kích thước, đó là lông tận (terminal hair) và lông tơ (vellus hair).
 
@@ -1238,7 +1238,7 @@ Lông tận có đường kính lớn hơn 60 µm, có màu và có một lõi t
 
 Lông tơ có đường kính nhỏ hơn 30 µm, không màu và không có lõi tủy ở trung tâm. Chiều dài của lông tơ thường ngắn hơn 2 cm. Hành của lông tơ trong giai đoạn phát triển nằm ở lớp bì lưới. Lúc dậy thì lông tơ ở vùng sinh dục, thân, nách, quai hàm chuyển thành lông tận dưới ảnh hưởng của hormone giới tính.
 
-### 2.2. Cấu tạo
+### Cấu tạo
 
 Cấu tạo của lông tóc bao gồm hai phần, đó là thân và nang. Trong đó, thân là phần lộ ra ngoài da và nang là phần chìm trong da (Hình 7-1).
 
@@ -1356,7 +1356,7 @@ Tế bào hắc tố (melanocyte) ở mầm móng thường không hoạt độn
 
 **Mạch máu và thần kinh** của móng có rất nhiều, bắt nguồn từ động mạch ngón bên. Mạch máu chạy dọc hai bên ngón, với phần nhánh nuôi dưỡng mầm móng và nếp móng gần và phần cung nuôi dưỡng mầm móng và giường móng. Thần kinh cảm giác chạy dọc mạch máu.
 
-## 3.3. Sự phát triển của móng
+## Sự phát triển của móng
 
 Móng phát triển trong suốt cuộc đời người. Móng tay dài nhanh hơn móng chân, trung bình khoảng $3\text{ mm}$ mỗi tháng đối với móng tay và $1\text{ mm}$ với móng chân. Do đó, để có móng mới hoàn toàn thì cần $100-180$ ngày (sáu tháng). Khi rút đĩa móng ra thì cần $40$ ngày để móng mới mọc dần từ nếp móng gần và $120$ ngày nữa để mọc dài ra đến đầu ngón. Thời gian cần để tái tạo mới móng chân là $12-18$ tháng.
 
@@ -1440,14 +1440,14 @@ BS.CKI. Lê Minh Phúc
 - Trình bày được cấu tạo và chức năng của tuyến bã.
 - Giải thích được một số rối loạn thường gặp liên quan đến hoạt động của các tuyến ở da.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Các tuyến ở da bao gồm tuyến mồ hôi và tuyến bã, có vai trò quan trọng trong quá trình sinh học của cơ thể. Tuyến mồ hôi giúp điều hòa thân nhiệt. Trong khi tuyến bã nhờn giúp da mềm, ức chế sự phát triển của vi khuẩn, có vai trò trong nội tiết và điều hòa miễn dịch. Các rối loạn liên quan đến các tuyến da có thể gây ra những xáo trộn về hoạt động hàng ngày và hạn chế giao tiếp xã hội.
 
-## 2. TUYẾN MỒ HÔI
-### 2.1. Đặc điểm chung
+## TUYẾN MỒ HÔI
+### Đặc điểm chung
 Con người có từ 2 – 4 triệu tuyến mồ hôi phân bố khắp cơ thể, với tổng khối lượng tương đương một quả thận (100 gram). Hàng ngày tuyến mồ hôi ở người bình thường khoẻ mạnh có thể tiết ra đến 10 lít mồ hôi để đáp ứng với tình trạng hoạt động thể lực. Về chức năng, ngoài việc bài tiết nước và điện giải, tuyến mồ hôi còn bài tiết cả các kim loại nặng, thuốc, hợp chất hữu cơ và các đại phân tử.
 
-### 2.2. Cấu tạo và chức năng
+### Cấu tạo và chức năng
 Có ba loại tuyến mồ hôi với đặc điểm cấu trúc, vị trí, chức năng và quá trình hình thành phát triển khác nhau (Bảng 8-1). Đó là tuyến tuyến mồ hôi nước, tuyến mồ hôi dầu và tuyến mồ hôi hỗn hợp. Tuyến mồ hôi nước bài tiết theo kiểu xuất tiết (eccrine), tuyến mồ hôi dầu bài tiết bằng cách mất một phần bào tương và màng tế bào hay còn gọi kiểu tiết cụt đầu (apocrine). Loại thứ ba mang đặc điểm của hai loại trên (apoeccrine).
 
 Hoạt động của tuyến mồ hôi giúp duy trì thân nhiệt, ngăn ngừa sự tăng thân nhiệt trong quá trình vận động thể lực hoặc do nhiệt. Khi suy yếu quá trình này sẽ dẫn đến kiệt sức do nhiệt, đột quỵ do nhiệt, tăng thân nhiệt và tử vong.
@@ -1479,7 +1479,7 @@ Cấu trúc và chức năng các tuyến ở da
 **Hình 8-1.** Cấu trúc của tuyến mồ hôi.
 Tuyến mồ hôi nước (eccrine) có ống tuyến dài, mỏng, đổ ra bề mặt da. Trong khi tuyến mồ hôi dầu (apocrine) có ống tuyến ngắn, dày, đổ vào phần trên của nang lông. (Bản quyền của Timonina, ID: 626528498)
 
-## 2.3. Các rối loạn thường gặp liên quan đến tuyến mồ hôi nước
+## Các rối loạn thường gặp liên quan đến tuyến mồ hôi nước
 
 Mồ hôi là dịch điện giải vô trùng chủ yếu chứa muối NaCl, kali và bicarbonate. Một số thành phần khác gồm có peptide kháng khuẩn (dermcidin), men ly giải protein, glucose, pyruvate, lactate, urea, ammonia, calcium, acid amin, yếu tố tăng trưởng thượng bì, cytokine và globulin miễn dịch. Một số hợp chất hữu cơ và kim loại nặng cũng bài tiết qua mồ hôi.
 
@@ -1487,7 +1487,7 @@ Chất lượng và số lượng của bài tiết qua mồ hôi rất thay đ�
 
 Những rối loạn do tiết mồ hôi thường xảy ra do nhiều nguyên nhân, bao gồm rối loạn trung tâm điều nhiệt tại não, thay đổi tại hạch giao cảm tuỷ sống hoặc rối loạn tại synapse trên tuyến mồ hôi.
 
-### 2.3.1. Tăng tiết mồ hôi nguyên phát (primary hyperhidrosis)
+### Tăng tiết mồ hôi nguyên phát (primary hyperhidrosis)
 
 Tình trạng này ảnh hưởng đến gần sáu triệu người trẻ tuổi trên toàn thế giới và ảnh hưởng nặng nề đến hoạt động hàng ngày cũng như giao tiếp xã hội. Cơ chế được biết là do tăng hoạt động của tuyến mồ hôi nước đáp ứng với kích thích nhiệt hoặc thần kinh.
 
@@ -1532,7 +1532,7 @@ Tuyến bã có nhiều nhất ở vùng mặt, da đầu, ngực trên và lưn
 **Hình 8-2. Cấu trúc của các loại tuyến bã**
 Ba loại đơn vị nang lông tuyến bã bao gồm (a) nang lông tơ (vellus follicle), (b) nang lông bã nhờn (sebaceous follicle) và (c) nang lông tận (terminal follicle) đổ vào các ống nang lông tương ứng. (Đồ họa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)
 
-### 3.2. Chức năng
+### Chức năng
 Chất bã nhờn chứa các axit béo tự do, sáp (wax), sterol ester, triglyceride và squalene. Chất nhờn có chức năng giúp da và lông mềm mượt và chống mất nước.
 
 Tuyến bã sản xuất chất nhờn và có nhiều chức năng sinh học, bao gồm chức năng nội tiết và điều hòa miễn dịch. Sản xuất chất bã nhờn là dấu hiệu nhạy cảm chỉ điểm cho hoạt động nội tiết liên quan đến androgen, tăng trong giai đoạn dậy thì và giảm đi sau khi trưởng thành (đặc biệt là phụ nữ sau mãn kinh).
@@ -1628,10 +1628,10 @@ BS.CKI. Vương Thế Bích Thanh
 > - Nhận diện được một số loại tế bào trong các lớp da trên hình ảnh mô học.
 > - Nhận diện được một số cấu trúc mạch máu, thần kinh và phần phụ trên hình ảnh mô học da.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Da có cấu trúc hai lớp bao bọc bên ngoài toàn bộ cơ thể, gồm lớp thượng bì với tế bào phân tầng và lớp bì là mô liên kết bên dưới. Lớp thượng bì bao gồm chủ yếu là các tế bào tạo sừng và có độ dày thay đổi tùy vị trí từ 0,1 mm ở vùng mi mắt đến 1 mm ở lòng bàn tay, lòng bàn chân. Lớp bì bao gồm collagen, mô đàn hồi và chất nền, độ dày thay đổi từ 1 mm ở vùng mặt đến gần 4 mm ở vùng lưng. Dưới lớp bì là lớp mỡ dưới da có độ dày thay đổi nhiều tùy vùng trên cơ thể (đến vài cm). Trong chuyên khoa da liễu, bên cạnh hình ảnh lâm sàng thì vai trò của mô bệnh học rất quan trọng trong chẩn đoán. Để nhận diện chính xác các bất thường vi thể của thương tổn da, trước hết cần phải có kiến thức và khả năng nhận biết hình ảnh mô học da bình thường.
 
-## 2. LỚP THƯỢNG BÌ VÀ MÀNG ĐÁY
+## LỚP THƯỢNG BÌ VÀ MÀNG ĐÁY
 Lớp thượng bì gồm chủ yếu là các tế bào tạo sừng được phân tầng thành lớp sừng, lớp hạt, lớp gai, lớp đáy (Hình 9-1). Ngoài tế bào tạo sừng, trong thượng bì có một số loại tế bào khác như tế bào hắc tố, tế bào Langerhans, tế bào Merkel. Ngăn cách thượng bì và lớp bì là màng đáy.
 
 Da liễu cơ bản
@@ -1641,7 +1641,7 @@ Da liễu cơ bản
 **Hình 9-1. Lớp thượng bì**
 Các lớp tế bào theo thứ tự từ trên xuống: lớp sừng, lớp hạt, lớp gai và lớp đáy. (Bản quyền của Jose Luis Calvo, ID: 1136062685)
 
-## 2.1. Lớp sừng
+## Lớp sừng
 Là lớp ngoài cùng của da, gồm các tế bào đã chết không còn cấu trúc tế bào chứa chủ yếu là keratin. Bình thường, lớp sừng có cấu trúc trực sừng (orthokeratosis) dạng đan rổ, do tăng lượng lipid trong bào tương (thể Odland) (Hình 9-1). Lớp sừng có thể dày hay mỏng tùy theo vùng của cơ thể. Ở những vùng mà lớp sừng dày, có thêm một lớp xen giữa lớp sừng và lớp hạt, bắt màu hồng ái toan nhạt hơn gọi là lớp bóng hay lớp sáng (Hình 9-2).
 
 [Hình: Lớp sừng và lớp bóng]
@@ -1712,7 +1712,7 @@ Nang tóc giai đoạn telogen: Ở giai đoạn này lõi thượng bì mỏng 
 **Hình 9-7. Nang tóc**
 Từ dưới lên trên: Hành tóc, phần trên hành tóc, phần eo (từ cơ dựng lông cho đến chỗ đổ vào của ống tuyến bã và phần phễu. (Bản quyền của MriMan, ID: 224910319)
 
-### 3.2. Tuyến bã
+### Tuyến bã
 
 Các tuyến bã được phân nhánh thành dạng túi nhỏ, với nhiều tiểu thùy, mỗi tiểu thùy có rìa ngoài cùng là các tế bào mầm hình lập phương bắt màu kiềm, bao quanh nhiều lớp tế bào bên trong với đặc trưng bào tương là hốc không bào đầy lipid và nhân ở trung tâm. Hầu hết tuyến bã đi cùng với một nang lông tạo thành một đơn vị nang lông tuyến bã. Trong đơn vị nang lông tuyến bã, ống tuyến bã đổ vào phần phễu nang lông và nằm trên cơ dựng lông (Hình 9-8).
 
@@ -1723,7 +1723,7 @@ Hình ảnh vi thể cấu trúc da bình thường
 **Hình 9-8. Tuyến bã đổ vào nang lông ở phần phễu**
 *(Bản quyền của BS. Smith Carolina K., ID: 87486181)*
 
-### 3.3. Tuyến mồ hôi nước
+### Tuyến mồ hôi nước
 
 Các tuyến gồm phần tiết không phân nhánh, cuộn lại, thường nằm bao quanh bởi mô mỡ ở lớp bì sâu, và xuất tiết vào phần ống, đầu tiên là cuộn lại và sau đó là thẳng ra và cuối cùng là tận cùng ở thượng bì với cấu trúc cuộn lại gọi là đầu tuyến mồ hôi (acrosyringium). Phần tuyến tiết gồm một lớp tế bào thượng bì hình lập phương bao bọc bởi các tế bào thượng bì cơ, còn phần ống có hai lớp tế bào thượng bì và không có tế bào thượng bì cơ. Bào tương của cả hai phần đều bắt màu ái toan, nhưng ở phần tiết bào tương chứa nhiều glycogen nên màu sáng hơn hoặc không bào hóa (Hình 9-9).
 
@@ -1734,13 +1734,13 @@ Các tuyến gồm phần tiết không phân nhánh, cuộn lại, thường n�
 
 99
 
-## 3.4. Tuyến mồ hôi dầu (tuyến tiết hủy đầu)
+## Tuyến mồ hôi dầu (tuyến tiết hủy đầu)
 
 Số lượng ít hơn tuyến mồ hôi nước. Ở tuyến mồ hôi dầu phần đỉnh nhọn của các tế bào tiết vỡ ra trong quá trình xuất tiết và bị ngắt ra, đưa đến hình ảnh mô học “xuất tiết hủy đầu” vào trong lòng ống. Phần xuất tiết của một tuyến mồ hôi dầu cuộn lại, dạng ống không phân nhánh cấu tạo bởi một hàng các tế bào thượng bì hình lập phương hay hình cột với nhân tròn và bào tương bắt màu ái toan bao quanh bởi một lớp tế bào thượng bì cơ. Về hình thái, không thể phân biệt được phần ống tiết của tuyến mồ hôi dầu với tuyến mồ hôi nước. Tuyến mồ hôi dầu phát triển cùng với nang lông. Ống tuyến mồ hôi dầu đổ ra gần bề mặt da chỗ phần cao nhất của phễu nang lông (Hình 9-10).
 
 [Hình: Hình 9-10. Tuyến mồ hôi dầu. Các tế bào có nhiều bào tương bắt màu ái toan có các đỉnh đầu to ở đỉnh đổ vào khoảng sáng bên trong. (Bản quyền của Jose Luis Calvo, ID: 1113482768)]
 
-# 4. LỚP BÌ
+# LỚP BÌ
 
 Lớp bì nhú (lớp nông) nằm ngay dưới màng đáy. Nhú bì gợn sóng nhấp nhô đan cài vào xen kẽ mào thượng bì. Lớp này chủ yếu gồm các sợi collagen bắt màu ái toan nhạt, mỏng, mịn. Giới hạn dưới của lớp bì nhú gắn với đám rối mạch máu nông (động mạch, tĩnh mạch, bạch mạch).
 
@@ -1773,7 +1773,7 @@ Da liễu cơ bản
 **Hình 9-13. Nguyên bào sợi**
 Tế bào hình thoi bắt màu ái kiềm ở lớp bì xen giữa các bó collagen. (Bản quyền của Jose Luis Calvo, ID: 1113483053)
 
-### 4.1. Mạch máu
+### Mạch máu
 
 Đám rối mạch máu nông tách lớp bì nhú và bì lưới, song song với bề mặt da. Mao mạch kéo dài từ đám rối mạch máu nông vào trong nhú bì. Các mạch máu nuôi có hướng vuông góc với bề mặt thượng bì, nối đám rối mạch máu nông và sâu. Đám rối mạch máu sâu nằm ở chỗ nối bì lưới-mô mỡ dưới da, sắp xếp song song bề mặt da.
 
@@ -1843,13 +1843,13 @@ Có hình trứng ốp-la, tế bào hình tròn, nhân ở trung tâm, có các
 
 105
 
-# 5. MÔ MỠ DƯỚI DA
+# MÔ MỠ DƯỚI DA
 Các tế bào mỡ tập trung thành tiểu thùy ngăn cách nhau bởi vách sợi. Tế bào mỡ có hình dạng nhân lệch tâm với không bào lớn chứa mỡ bên trong bào tương. Thần kinh và mạch máu đi trong vách tiểu thùy tạo một góc gần vuông góc với bề mặt thượng bì (Hình 9-20).
 
 [Hình: Hình 9-20. Mô mỡ dưới da. Được chia thành các thùy mỡ bao quanh bởi vách sợi. (Bản quyền của Jose Luis Calvo, ID: 1136062775)]
 
-# 6. MỘT SỐ VỊ TRÍ ĐẶC BIỆT CỦA DA TRÊN CƠ THỂ
-## 6.1. Da đầu chi
+# MỘT SỐ VỊ TRÍ ĐẶC BIỆT CỦA DA TRÊN CƠ THỂ
+## Da đầu chi
 - Lớp sừng dày hơn các nơi khác.
 - Có hiện diện lớp sáng ngay dưới lớp sừng.
 - Lớp thượng bì dày hơn ở vùng lưng và da tứ chi.
@@ -1858,7 +1858,7 @@ Các tế bào mỡ tập trung thành tiểu thùy ngăn cách nhau bởi vách
 - Tăng collagen lớp bì với giảm khoảng cách giữa các bó với nhau.
 - Không có đơn vị nang lông tuyến bã, nhiều cấu trúc tuyến mồ hôi nước (Hình 9-2).
 
-## 6.2. Mi mắt
+## Mi mắt
 - Lớp thượng bì và lớp sừng rất mỏng.
 - Các tế bào hình chiếc cốc (tế bào sáng lớn) nằm rải rác trong lớp thượng bì.
 - Nhiều lông tơ và tuyến bã.
@@ -1894,7 +1894,7 @@ Không có đơn vị nang lông tuyến bã, trừ hạt Fordyce. Có thể hi�
 
 [Hình: Hình 9-22. Niêm mạc lưỡi. Thiếu lớp hạt và các phần phụ da, các tế bào sừng nhạt màu. (Bản quyền của Christopher Meade, ID: 17689294)]
 
-# 7. KẾT LUẬN
+# KẾT LUẬN
 
 Hình hình ảnh cấu trúc da rất phong phú, mang tính đặc trưng cho từng lớp và vị từng trí giải phẫu. Phân tích hình ảnh các thành phần của da như tế bào, mô liên kết, phần phụ lông tóc móng và các tuyến giúp hiểu rõ hơn về chức năng của các thành phần này ở da bình thường. Đây là kiến thức nền tảng để nhận biết và giải thích sự thay đổi cấu trúc xảy ra trên mô bệnh học.
 
@@ -1951,11 +1951,11 @@ TS.BS. Nguyễn Thị Hồng Chuyên
 - Nêu được một số biến đổi thường gặp ở vùng thượng bì, vùng bì và phân tích được mối liên quan giữa triệu chứng trên lâm sàng và các bất thường trên vi thể.
 - Nêu được một số biến đổi ở tế bào và biến đổi viêm thường gặp; và phân tích được mối liên quan giữa triệu chứng trên lâm sàng và các bất thường trên vi thể.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Giải phẫu bệnh da đóng vai trò rất quan trọng trong chẩn đoán bệnh da. Để chẩn đoán chính xác, các thông tin lâm sàng cần được cung cấp đầy đủ bao gồm vị trí của sang thương, triệu chứng cơ năng, diễn tiến cấp tính hay mạn tính, sắp xếp của các sang thương, hình ảnh và màu sắc của sang thương... Trong giới hạn của bài này sẽ giới thiệu những bất thường da thường gặp trên vi thể và đại thể, từ đó giúp làm rõ sự tương quan giữa những thay đổi trên lâm sàng và giải phẫu bệnh.
 
-## 2. NHỮNG BIẾN ĐỔI THƯỜNG GẶP CỦA THƯỢNG BÌ
-### 2.1. Tăng sản thượng bì (hyperplasia of epidermis)
+## NHỮNG BIẾN ĐỔI THƯỜNG GẶP CỦA THƯỢNG BÌ
+### Tăng sản thượng bì (hyperplasia of epidermis)
 Tăng sản (hyperplasia) định nghĩa là sự tăng độ dày của mô có liên quan đến tăng số lượng tế bào. Đây là tình trạng tăng sản lành tính, khác với tăng sản trong bệnh lý ác tính ở đặc điểm tình trạng lành tính có thể trở về bình thường. Ngoài ra, tăng sản thượng bì cũng có thể là hậu quả của bệnh lý mạn tính và do cào gãi nhiều.
 
 Tăng sừng (hyperkeratosis) là dày lớp sừng của thượng bì.
@@ -2111,7 +2111,7 @@ Bảng 10-1. Các loại tổn thương nang lông chính
 
 **Hình 10-11. Viêm nang lông do vi trùng Staphylococcus aureus**
 
-### 5.2. Dạng lichen hóa (lichenoid)
+### Dạng lichen hóa (lichenoid)
 
 Dạng tổn thương này còn có tên gọi là “viêm da bề mặt” (‘interface dermatitis’) có đặc trưng là sự tổn thương tế bào đáy vùng thượng bì. Các tế bào có hiện tượng chết theo chương trình (apoptosis) với biểu hiện là những tế bào ưa acid bị thu nhỏ lại, với nhân phân nhuyễn nằm rải rác ở lớp màng đáy (gọi là thể Civatte). Thể Civatte rải rác tại lớp tế bào đáy và phản ứng hóa hốc gặp trong các phản ứng da do thuốc.
 
@@ -2152,7 +2152,7 @@ Tổn thương vùng mô mỡ trên mô học chủ yếu chia làm ba loại đ
 
 **Hình 10-13. Hình ảnh lâm sàng và mô bệnh học của hồng ban nút.**
 
-## 5.4. Viêm mạch (vasculitis)
+## Viêm mạch (vasculitis)
 
 Đây là nhóm biểu hiện mô tả sự bất thường mạch máu, mà thường gặp nhất là biểu hiện viêm mạch máu. Viêm mạch máu được định nghĩa là tiến trình viêm xảy ra ở thành mạch máu ở tất cả các kích thước khác nhau. Chẩn đoán viêm mạch máu dựa vào sự thâm nhiễm quanh mạch máu và thành mạch máu của các tế bào viêm.
 
@@ -2226,7 +2226,7 @@ ThS.BS. Võ Quang Đinh
 > - Trình bày được các thành phần của miễn dịch thụ đắc ở da.
 > - Trình bày được chức năng của các thành phần của miễn dịch thụ đắc ở da.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Hệ miễn dịch ở người bao gồm hai phần với chức năng riêng biệt, bao gồm miễn dịch tự nhiên (bẩm sinh) và miễn dịch thích nghi (thụ đắc). Hai thành phần này có nhiều loại thụ thể nhận biết khác nhau và khác nhau về tốc độ phản ứng với các tác nhân đe dọa đến ký chủ.
 
@@ -2365,13 +2365,13 @@ Các tế bào T được phân loại và phân chia theo các cách khác nhau
 
 [Hình: Hình 11-2. Biệt hóa tế bào T (Đồ họa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)]
 
-### 3.1.3. Tế bào T giúp đỡ CD4+ (T helper CD4+)
+### Tế bào T giúp đỡ CD4+ (T helper CD4+)
 
 Các tế bào T CD4+ rất quan trọng trong việc giúp các tế bào B tạo ra các kháng thể bằng cách kích hoạt sự biệt hóa của chúng thành các tương bào trong phản ứng miễn dịch thể.
 
 Tế bào T này được đặt tên là T giúp đỡ (T helper-Th). Các tế bào T CD4+ đại diện cho một quần thể tế bào không đồng nhất với chức năng đa dạng tùy thuộc vào môi trường, đóng vai trò trung tâm trong miễn dịch qua trung gian tế bào và miễn dịch dịch thể. Các tế bào T CD4+ hiệu ứng bảo vệ chống lại mầm bệnh chủ yếu bằng cách sản xuất các cytokine Th1, Th2 hoặc Th17 (IFN-$\gamma$-Interferon, IL-4, IL-17) và ảnh hưởng đến các phản ứng miễn dịch thông qua cả hai chức năng “giúp đỡ” và “hiệu ứng”. Các tế bào T CD4+ điều hòa (regulatory T CD4+) có khả năng làm giảm điều hòa các phản ứng hiệu ứng không tương xứng với tự kháng nguyên.
 
-### 3.1.4. Tế bào T gây độc tế bào CD8+
+### Tế bào T gây độc tế bào CD8+
 
 Trong phản ứng với mầm bệnh nội bào (siêu vi), tế bào T có tác dụng ly giải tế bào nhiễm bệnh. Các tế bào T có khả năng nhận biết và phản ứng với các peptide kháng nguyên được mã hóa bởi mầm bệnh này và hiển thị trên bề mặt tế bào. Để điều này xảy ra, các kháng nguyên có trong chất lỏng nội bào (cytosol) được phân cắt thành các peptide nhỏ bởi một phức hợp men protease, được gọi là proteasome. Các mảnh peptide sau đó được vận chuyển từ cytosol vào trong lòng của mạng lưới nội chất (endoplasmic
 
@@ -2379,17 +2379,17 @@ Da liễu cơ bản
 
 reticulum), nơi chúng liên kết với MHC (major histocompatibility complex-phức hợp tương thích mô chính) nhóm I. Các phức hợp peptide-MHC nhóm I này được đưa đến bộ máy Golgi và sau đó đến bề mặt tế bào. Khi đó, các tế bào T CD8+ trở thành tế bào T sát thủ có khả năng hiển thị tín hiệu kháng nguyên và cung cấp tín hiệu trợ giúp từ các tế bào T CD4+.
 
-### 3.1.5. Tế bào T ngây thơ (naïve T)
+### Tế bào T ngây thơ (naïve T)
 
 Trong tuyến ức, các tế bào T trưởng thành có ái tính thấp với các tự peptide (self-peptide)/phân tử MHC được phóng thích vào máu và hình thành nên các tế bào T ngây thơ tồn tại lâu dài. Trong một phản ứng miễn dịch, các tế bào Th/ Tc ngây thơ có thể biệt hóa thành một số loại tế bào T chức năng: (1) tế bào Th1; (2) tế bào Th2; (3) tế bào Th17; (4) tế bào T diệt tự nhiên (NKT); (5) tế bào T điều hòa (Treg); và (6) tế bào T giúp đỡ ở nang (T follicular helper-Tfh).
 
-### 3.1.6. Tế bào T giúp đỡ loại 1 và 2 (Th1/Th2)
+### Tế bào T giúp đỡ loại 1 và 2 (Th1/Th2)
 
 Các tế bào T tạo ra IL-2, IFN-γ và TNF (Tumor Necrosis Factor-yếu tố hoại tử u) được gọi là các tế bào Th1. Chúng là những chất chuyên chở chính của miễn dịch qua trung gian tế bào (CMI). Các tế bào Th2 tạo ra IL-4, IL-5, IL-6, IL-13 và IL-15 chịu trách nhiệm chính trong miễn dịch ngoại bào.
 
 Khả năng đáp ứng miễn dịch tự nhiên phát triển phản ứng Th1 được thực hiện qua trung gian IL-12. Để đáp ứng với các mầm bệnh khác nhau, các tế bào nhận diện kháng nguyên bao gồm tế bào tua và đại thực bào phóng thích IL-12. IL-12 tác động lên các tế bào NK giải phóng IFN-γ. Sự hiện diện của IL-12, IL-2 và IFN-γ, với việc thiếu IL-4 tương đối, tạo điều kiện cho các phản ứng Th1. Ngược lại, để đáp ứng với các chất gây dị ứng hoặc mầm bệnh ngoại bào, tế bào mast hoặc tế bào ưa kiềm phóng thích IL-4 và không có IFN-γ dẫn đến sự biệt hóa các tế bào T theo con đường Th2. Các tế bào tạo sừng cũng ảnh hưởng đến phản ứng cytokine của tế bào T. Các tế bào tạo sừng có thể sản xuất IL-10, đặc biệt sau khi tiếp xúc với tia UVB. IL-10 được phóng thích làm giảm các phản ứng Th1 và tạo điều kiện phát triển các phản ứng Th2.
 
-### 3.1.7. Tế bào T giúp đỡ loại 17 (Th17)
+### Tế bào T giúp đỡ loại 17 (Th17)
 
 Không phải mọi phản ứng miễn dịch qua trung gian T và/hoặc bệnh có thể được giải thích dễ dàng bằng mô hình Th1/Th2. Một số quần thể tế bào T được đặc trưng bởi sự tiết IL-17. Do đó, các tế bào này được gọi là các tế bào Th17. Các tế bào Th17 có thể bắt nguồn từ một tập hợp nhỏ của các tế bào T CD4+ mang NKP-1A (CD161) lectin loại C liên kết với tế bào NK, có trong máu cuống rốn và tuyến ức trẻ sơ sinh. Sự biệt hóa của tế bào Th17 ở người phụ thuộc mạnh mẽ vào IL-23, một thành viên của gia đình IL-12, cũng như IL-1β, IL-6 và TGF-γ liều thấp.
 
@@ -2399,15 +2399,15 @@ Miễn dịch ở da
 
 Sự hình thành các tế bào Th17 từ các tế bào T ngây thơ có thể bị ức chế bởi IFN-γ và IL-4, qua cơ chế điều hòa chéo giữa các tế bào Th1, Th2 và Th17. Một trong những vai trò sinh lý chính của các tế bào Th17 là thúc đẩy bảo vệ chống lại nấm, động vật nguyên sinh, siêu vi và nhiều loại vi khuẩn ngoại bào, nhưng các tế bào Th17 cũng liên quan với các bệnh tự miễn và viêm nhiễm như viêm thần kinh, hen, lupus, viêm khớp dạng thấp, bệnh Crohn và đặc biệt là bệnh vảy nến. Các tế bào Th17 cũng đóng một vai trò trong khả năng chống ung thư. Điều quan trọng, IL-17 không chỉ giới hạn ở các tế bào T CD4+ mà còn được phát hiện trong các tế bào T CD8+. Các tế bào Th17 thực hiện chức năng của chúng bằng cách sản xuất các cytokine hiệu ứng bao gồm IL-17A, IL-17F, IL-22 và IL-26.
 
-### 3.1.8. Tế bào T điều hòa (Treg)
+### Tế bào T điều hòa (Treg)
 Một loại tế bào T điều hòa miễn dịch quan trọng kiểm soát các phản ứng miễn dịch được gọi là tế bào T điều hòa. Các tế bào Treg được tạo ra bởi các tế bào trình diện kháng nguyên/tế bào tua chưa trưởng thành và đóng vai trò chính trong việc duy trì khả năng dung nạp các tự kháng nguyên ở ngoại vi.
 
 Mất tế bào Treg là nguyên nhân gây tự miễn dịch đặc hiệu cho cơ quan ở chuột dẫn đến viêm tuyến giáp, viêm tuyến thượng thận, viêm bàng quang và viêm tinh hoàn. Các tế bào Treg cũng rất quan trọng trong kiểm soát cường độ và thời gian đáp ứng miễn dịch với vi khuẩn.
 
-### 3.1.9. Tế bào T giúp đỡ ở nang (Tfh)
+### Tế bào T giúp đỡ ở nang (Tfh)
 Các tế bào Tfh đại diện cho một tập hợp con riêng biệt của các tế bào T CD4+ được tìm thấy với số lượng hạn chế, đặc biệt là trong các khu vực tế bào B của hạch bạch huyết và lách. Chúng có vai trò quan trọng trong việc điều phối các phản ứng của tế bào B phụ thuộc vào tế bào T, sản xuất IL-21 và các phân tử đồng kích thích, đồng ức chế tương ứng với sự kích hoạt tế bào T và chết tế bào theo chương trình.
 
-### 3.1.10. Tế bào lympho ở da bình thường và da bệnh
+### Tế bào lympho ở da bình thường và da bệnh
 Da người bình thường chứa khoảng 1 triệu tế bào T trên 1 cm², 2 – 3% trong số đó nằm trong lớp thượng bì, chủ yếu ở lớp đáy và các lớp trên đáy. Các tế bào T ở lớp bì tập hợp chủ yếu xung quanh các tiểu tĩnh mạch sau mao mạch của đám rối nông ở lớp bì nhú và thường nằm ngay bên dưới vùng nối thượng bì và bì hoặc gần với các phần phụ như nang lông và tuyến mồ hôi.
 
 Dấu hiệu trực tiếp nhất của quần thể tế bào T có liên quan với da là xác định số lượng tế bào T đặc hiệu kháng nguyên. Bình thường có 1/1.000 – 1/10.000 tế bào T trong máu ngoại vi, nhưng chỉ 1/50 – 1/100 tế bào T nhận diện kháng nguyên gây bệnh tại các vị trí.
@@ -2416,7 +2416,7 @@ Dấu hiệu trực tiếp nhất của quần thể tế bào T có liên quan 
 
 Cơ chế bệnh sinh của một số bệnh liên quan đến tế bào T mà ban đầu thuộc về Th1 (ví dụ, bệnh vảy nến, viêm da tiếp xúc dị ứng) hoặc Th2 (viêm da cơ địa) rất phức tạp và đôi khi đặc hiệu giai đoạn. Các tế bào Th17 và/hoặc Th22 đóng vai trò chính trong bệnh vảy nến và viêm da tiếp xúc dị ứng. Trong viêm da cơ địa, các tổn thương cấp tính chứa không chỉ các tế bào Th2, mà cả các tế bào Th17 và Th22; tuy nhiên, trong giai đoạn mạn tính, các tế bào Th1 chiếm ưu thế.
 
-## 3.2. Tế bào trình diện kháng nguyên (Antigen presenting cell-APC)
+## Tế bào trình diện kháng nguyên (Antigen presenting cell-APC)
 
 Các tế bào lympho là các tế bào duy nhất có khả năng nhận ra các kháng nguyên. Quá trình nhận biết của các tế bào T phụ thuộc vào sự hiện diện của các tế bào trình diện kháng nguyên. Không giống như tế bào B, tế bào T không thể nhận ra kháng nguyên protein hòa tan; thụ thể kháng nguyên của chúng (TCR) được thiết kế để nhận ra các peptide có nguồn gốc kháng nguyên liên kết với các phân tử được mã hóa theo locus MHC được biểu thị bởi các tế bào trình diện kháng nguyên (Hình 11-3).
 
@@ -2445,33 +2445,33 @@ Hình 11-3. Con đường xử lý kháng nguyên
 
 *MHC: major histocompatibility complex; NKT: natural killer T; TAP = transporter associated with antigen processing; TCR = T-cell receptor. (Đỗ hoa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)*
 
-### 3.2.1. Tế bào tua (dendritic cell – DC)
+### Tế bào tua (dendritic cell – DC)
 
 DC là APC duy nhất có khả năng tương tác với các tế bào T ngây thơ. Tùy thuộc vào trạng thái kích hoạt DC (tức là trưởng thành so với chưa trưởng thành), sự tiếp xúc tế bào sẽ dẫn đến phản ứng tế bào T sinh sản hoặc không sinh sản. Các DC hiện diện ở mọi loại mô trong cơ thể trong điều kiện cân bằng nội môi (DC bản địa) và tình trạng viêm (DC viêm). Cả DC bản địa và DC viêm đều xuất phát từ tế bào gốc tạo máu và tế bào tổ tiên trong tủy xương. Tế bào tiền thân của DC có thể được tìm thấy ở nhiều vị trí trên khắp cơ thể như tủy xương, tuyến ức cũng như các cơ quan bạch huyết ngoại vi bao gồm ca mau. Khi đến nơi cư trú, chúng hoặc trải qua một quá trình biệt hóa hoặc duy trì mật độ của chúng bằng cách tự đổi mới. Các DC viêm chủ yếu được huy động vào các mô từ các tế bào tiền thân ở máu ngoại biên sau khi nhận được tín hiệu nguy hiểm. Chúng có thể không tạo thành một tiểu quần thể DC, nhưng đại diện cho trạng thái kích hoạt của một DC nhất định.
 
 Ở ngoại vi, các DC biệt hóa tập trung ở các khu vực ngoại mạch, tim vi khuẩn xâm nhập trong môi trường xung quanh và luôn cho phép chúng bắt giữ kháng nguyên một cách hiệu quả với sự trợ giúp của các vị trí thực thể đặc hiệu.
 
-### 3.2.2. Tế bào tua ở da bình thường và da bệnh
+### Tế bào tua ở da bình thường và da bệnh
 
 Về cơ bản, da người bình thường tìm thấy một số APC bao gồm tế bào Langerhans (LC) thượng bì và tế bào tua ở lớp bì (dermal DC). LC và DDC là tế bào bạch cầu dòng-âm tính (lineage-negative, Lin-) có nguồn gốc từ tủy xương, có kiểu hình và chức năng giống với các DC khác có trong hầu hết các mô bạch huyết và không phải bạch huyết. Chúng là người gác cổng của hệ thống miễn dịch, kiểm soát phản ứng khi mô bị tổn thương và/hoặc cân bằng nội môi.
 
 Trong tình trạng viêm, các loại DC không cư trú ở da bình thường sẽ xuất hiện trong da. Chúng bao gồm các DC từ dòng tương bào, được gọi là DC dạng tương bào (pDC – plasmacytoid DC) và các tế bào tua ở da viêm (lDSC – inflammatory dendritic skin cells). Chúng có nguồn gốc từ tế bào tiền thân ở tủy và có kiểu hình giống với DC tủy (mDC – myeloid DC) trong máu ngoại vi.
 
-### 3.2.3. Tế bào Langerhans (LC)
+### Tế bào Langerhans (LC)
 
 Sự phân bố LC thay đổi theo vị trí ở da người. Ở da đầu, mặt, cổ, thân và chi, mật độ LC dao động trong khoảng từ 600 – 1000/mm². Mật độ tương đối thấp (khoảng 200/ mm²) ở da lòng bàn tay, lòng bàn chân, hậu môn-sinh dục, vùng xương cùng-cụt và niêm mạc miệng. Mật độ LC của con người giảm dần theo tuổi tác và số LC ở vùng da bị tổn thương mạn tính do nắng thấp hơn đáng kể so với ở vùng da không tiếp xúc với tia UV.
 
 Khi bị xáo trộn cân bằng nội môi da (ví dụ như tiếp xúc với haptens hóa học, thiếu oxy), các LC tiếp cận với kháng nguyên/dị ứng nguyên ở lớp thượng bì bằng cách vươn các tua của chúng tới các cầu nối chặt (tight junction) của lớp thượng bì, tạo sự gắn kết giữa các LC và các tế bào tạo sừng. Sau vài giờ, các LC bắt đầu to ra, gia tăng hiển thị lượng phân tử MHC nhóm II gắn kết bề mặt và di chuyển xuống dưới lớp bì, nơi chúng sẽ xâm nhập vào hạch bạch huyết và cuối cùng đến các vùng tế bào T của hạch bạch huyết.
 
-### 3.2.4. Tế bào tua ở lớp bì (DDC)
+### Tế bào tua ở lớp bì (DDC)
 
 Giống như LC thường trú trong lớp thượng bì, các tế bào tua ở lớp bì tạo thành một quần thể DC thường trú khác ở da bình thường và da viêm, có khả năng kích hoạt hệ thống miễn dịch khi nhận được tín hiệu nguy hiểm.
 
-### 3.2.5. Tế bào Langerhans (LC) và tế bào tua ở lớp bì (DDC) trong miễn dịch da
+### Tế bào Langerhans (LC) và tế bào tua ở lớp bì (DDC) trong miễn dịch da
 
 Kháng nguyên xâm nhập hoặc tiếp xúc với da (sản phẩm vi sinh vật, haptens, v.v...) sẽ được bắt giữ, xử lý và trình diện bởi các tế bào tua trình diện kháng nguyên trong lớp thượng bì và/hoặc tế bào tua ở lớp bì. Khi xuất hiện các tín hiệu nguy hiểm, nhất là các tín hiệu vượt qua vùng nối thượng bì và bì, các DC sẽ trưởng thành và di chuyển nhanh từ da đến các vùng cận vỏ của hạch bạch huyết. Tại vị trí này, các DC có nguồn gốc từ da kích hoạt các tế bào T ngây thơ nghỉ ngơi. Điều này xảy ra theo kiểu đặc hiệu kháng nguyên và dẫn đến việc mở rộng các clone tương ứng. Khi đó, các tế bào T bắt đầu biểu hiện các thụ thể ở da (ví dụ, CLA) cũng như các thụ thể hóa hướng động khác, gắn kết với các tế bào nội mô vi mạch máu ở lớp bì của vùng da bị viêm và đi vào mô.
 
-### 3.2.6. Tế bào tua viêm
+### Tế bào tua viêm
 
 Các DC xuất hiện ở vùng da bị viêm có thể được chia thành hai quần thể chính: (1) tế bào tua viêm ở bì và thượng bì (IDEC/IDDC – inflammatory dendritic epidermal/dermal cells) và (2) tế bào tua dòng dạng tương bào (pDC).
 
@@ -2481,7 +2481,7 @@ Trong lớp thượng bì của thương tổn da bị viêm da cơ địa, sự
 
 Tế bào tua dạng tương bào là các DC được đặc trưng bởi sự phát triển mạng lưới nội chất, nên hình dạng của chúng giống như tương bào. Về mặt chức năng, các DC dạng tương bào có khả năng tạo ra IFN tự nhiên gấp 1.000 lần so với bất kỳ tế bào đơn nhân máu nào khác trong phản ứng với các phối tử TLR và do đó chúng còn được gọi là tế bào sản xuất IFN loại 1 chính.
 
-## 4. KẾT LUẬN
+## KẾT LUẬN
 
 Da là một hàng rào bảo vệ giúp cơ thể đề kháng với những tác nhân vật lý, hóa học cũng như vi sinh vật gây bệnh. Trong đó, da có các tế bào miễn dịch đa dạng và thực hiện nhiều chức năng khác nhau giúp cảm nhận và tạo đáp ứng chống lại các tác nhân gây bệnh hay hoạt hóa đáp ứng miễn dịch, giúp cân bằng nội mô và bảo vệ cơ thể.
 
@@ -2544,7 +2544,7 @@ ThS.BS. Võ Quang Định
 - Trình bày được vai trò của vi sinh vật thường trú trên da trong việc thực hiện chức năng bảo vệ của da.
 - Giải thích được một số biểu hiện bất thường của da khi có biến đổi thảm vi sinh thường trú.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Da là một hệ sinh thái có diện tích khoảng 1,8 m² tiếp xúc với môi trường bên ngoài. Cấu tạo với nhiều nếp gấp, vùng lõm và các hốc là nơi trú ẩn của nhiều loại vi sinh vật. Vai trò chính của da là hàng rào vật lý, bảo vệ cơ thể khỏi sự tấn công tiềm tàng của các sinh vật lạ hoặc các chất độc hại. Da cũng là một giao diện với môi trường bên ngoài do đó được tập trung bởi nhiều vi sinh vật đa dạng bao gồm vi khuẩn, nấm, virus và mạt.
 
 Nhiều vi sinh vật trong số này vô hại và trong một số trường hợp cung cấp các chức năng quan trọng mà bộ gien của con người không phát triển. Các vi sinh vật cộng sinh chiếm một loạt các hốc ở da và bảo vệ chống lại sự xâm nhập của các sinh vật gây bệnh hoặc có hại hơn. Những vi sinh vật này cũng có một vai trò trong việc huấn luyện hàng tỷ tế bào T được tìm thấy trong da, giúp chúng phản ứng lại các vi sinh vật gây bệnh tương tự.
@@ -2573,7 +2573,7 @@ Nhiều mầm bệnh phổ biến, chẳng hạn như *Staphylococcus aureus* v�
 
 *Propionibacterium acnes* (*Cutibacterium acnes*) có nhiều trên da người hơn so với da của các động vật có vú khác.
 
-## 2.2. Vị trí da
+## Vị trí da
 
 Bề mặt da thay đổi theo vị trí do sự khác biệt theo vùng trong giải phẫu da. Theo các nghiên cứu dựa trên nuôi cấy vi sinh vật, các vùng này hỗ trợ các nhóm vi sinh vật khác nhau. Một số vùng của da bị che khuất một phần, chẳng hạn như nếp bẹn, hố nách và kẽ ngón chân. Những vùng này có nhiệt độ và độ ẩm cao hơn khuyến khích sự phát triển của vi sinh vật phát triển mạnh trong điều kiện ẩm ướt (ví dụ như trực khuẩn Gram âm, *Coryneforms* và *S. aureus*).
 
@@ -2581,7 +2581,7 @@ Mật độ của tuyến bã nhờn là một yếu tố khác ảnh hưởng �
 
 So với các vị trí da khác, da cánh tay và chân tương đối hút ẩm và trải qua những biến động lớn về nhiệt độ bề mặt. Sử dụng các phương pháp nuôi cấy, những khu vực này có số lượng sinh vật ít hơn so với các khu vực da ẩm ướt.
 
-## 2.3. Yếu tố ký chủ
+## Yếu tố ký chủ
 
 Các yếu tố đặc trưng cho ký chủ, chẳng hạn như tuổi tác, vị trí và giới tính, góp phần vào sự thay đổi trong thảm vi khuẩn của da. Tuổi tác có ảnh hưởng lớn đến môi trường vi mô của da và thảm vi khuẩn.
 
@@ -2591,7 +2591,7 @@ Trong tử cung, da của thai nhi là vô trùng, nhưng sự xâm lấn xảy 
 
 Sự khác biệt về sinh lý và giải phẫu giữa môi trường da của nam và nữ như mồ hôi, bã nhờn và sản xuất hormone, một phần cho thấy sự khác biệt về vi khuẩn giữa hai giới tính.
 
-## 2.4. Yếu tố môi trường
+## Yếu tố môi trường
 
 Các yếu tố môi trường cụ thể cho từng cá nhân, chẳng hạn như nghề nghiệp, lựa chọn quần áo và sử dụng kháng sinh, có thể điều chỉnh sự xâm lấn của vi khuẩn da. Mỹ phẩm, xà phòng, các sản phẩm vệ sinh và giữ ẩm cũng là những yếu tố tiềm năng góp phần vào sự biến đổi của thảm vi sinh vật da. Những sản phẩm này làm thay đổi các điều kiện của hàng rào bảo vệ da nhưng tác dụng của chúng đối với thảm vi sinh vật trên da vẫn chưa rõ ràng.
 
@@ -2650,7 +2650,7 @@ Một đặc điểm chung của các cộng đồng vi khuẩn đường ruột
 **Hình 12-1. Sự phân bố vi khuẩn theo vị trí da**
 (Nguồn: “The skin microbiome, Nature Review, Vol.9, 2011”)
 
-## 3.1. Biến đổi theo vị trí da
+## Biến đổi theo vị trí da
 
 Các phương pháp tiếp cận phân tử kiểm tra sự đa dạng của vi khuẩn đã nhấn mạnh khái niệm rằng thảm vi sinh vật trên da phụ thuộc vào vị trí cơ thể và cần thận trọng khi lựa chọn và so sánh các vị trí nghiên cứu thảm vi sinh vật da.
 
@@ -2766,13 +2766,13 @@ TS.BS. Nguyễn Thị Hồng Chuyên
 - Phân tích được sự thay đổi cấu trúc và chức năng của da dưới tác động của các yếu tố môi trường kể trên.
 - Nêu được những phương pháp để hạn chế những tác hại của tia cực tím lên da.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Da là cơ quan lớn nhất trong cơ thể với chức năng là bảo vệ chống lại các tác nhân gây hại ví dụ như bức xạ từ ngoại, hóa chất gây độc, tiếp xúc nước kéo dài. Mức độ tiếp xúc với các yếu tố gây hại trong môi trường sẽ quyết định đến mức độ tổn thương da và các cơ quan. Những yếu tố gây hại cho da và thúc đẩy quá trình lão hóa da nhanh hơn được ghi nhận bao gồm ánh sáng mặt trời, khói thuốc lá, nhiệt độ, dinh dưỡng, stress và rối loạn giấc ngủ. Một số bệnh lý có thể xuất phát từ việc tiếp xúc lâu dài và lặp lại các yếu tố gây hại có trong môi trường. Nhận thức được các yếu tố môi trường ảnh hưởng lên da và toàn bộ cơ thể sẽ giúp chúng ta có được kế hoạch chăm sóc toàn diện nhằm phòng ngừa hiệu quả các tác động xấu từ môi trường.
 
-## 2. TÁC ĐỘNG CỦA ÁNH SÁNG MẶT TRỜI LÊN DA
+## TÁC ĐỘNG CỦA ÁNH SÁNG MẶT TRỜI LÊN DA
 
-### 2.1. Phổ ánh sáng mặt trời
+### Phổ ánh sáng mặt trời
 
 Ánh sáng mặt trời đến được bề mặt trái đất là sự kết hợp của nhiều phổ ánh sáng bao gồm: Cực tím, ánh sáng khả kiến và hồng ngoại (Hình 13-1). Mỗi phổ ánh sáng có những đặc điểm riêng về bước sóng và năng lượng, từ đó gây ra những tác động khác nhau trên da.
 
@@ -2897,7 +2897,7 @@ Lão hóa da do nắng là hậu quả của việc tiếp xúc trực tiếp k�
 
 Da liễu cơ bản
 
-### 3.3.2. Ung thư da
+### Ung thư da
 Ung thư da đặc biệt tăng theo tuổi cho thấy mối liên hệ với một quãng thời gian dài tiếp xúc với ánh sáng mặt trời. Ung thư da chia làm hai nhóm chính là u hắc tố bào (melanoma) và ung thư da không phải u hắc tố bào. Ước tính, tia cực tím là tác nhân gây ra ít nhất 65% các trường hợp u hắc tố bào và 90% ung thư da không phải u hắc tố bào. Đột biến gây ra do tia cực tím là yếu tố quan trọng trong sinh bệnh học của ung thư da.
 
 U hắc tố bào ác tính (malignant melanoma) là một trong những loại gây tử vong sớm nhất do kháng trị và khả năng cao có di căn xa. Loại ung thư này thường gặp ở nhóm da trắng, sống tại vùng có nhiều ánh nắng và nóng.
@@ -2906,8 +2906,8 @@ Ung thư da không phải u hắc tố bào thì thường gặp, trong đó th�
 
 [Hình: Hình 13-5. Ung thư da tế bào đáy ở vùng mặt]
 
-### 3.4. Những phương pháp để tránh tác động của tia cực tím
-#### 3.4.1. Hạn chế tiếp xúc với ánh sáng mặt trời
+### Những phương pháp để tránh tác động của tia cực tím
+#### Hạn chế tiếp xúc với ánh sáng mặt trời
 Cần tránh để bị bỏng nắng vì theo nghiên cứu cho thấy nếu bỏng nắng 5 lần sẽ làm tăng gấp đôi nguy cơ ung thư. Cần hạn chế ra ngoài trong thời gian từ 10 giờ sáng đến 4 giờ chiều vì đây là lúc cường độ tia cực tím mạnh nhất trong ngày.
 
 Lưu ý rằng tia cực tím có thể phản xạ trên các bề mặt và gây hại đến da dù có sử dụng dù che hay đứng dưới tán cây. Mặc quần áo bảo vệ, đội nón rộng vành, dùng kính râm có khả năng chống tia cực tím. Cường độ tia cực tím mạnh lên khi ở vùng cao và ít mây, do đó nên theo dõi chỉ số tia cực tím thường xuyên.
@@ -2918,8 +2918,8 @@ Ung thư da nếu phát hiện sớm thì dễ chữa trị hơn rất nhiều. 
 
 Nên đến khám ngay nếu có dấu hiệu sau: Vết loét khó lành, thay đổi tính chất của nốt ruồi như tăng kích thước nhanh, hình dạng bất thường, bất đối xứng, thay đổi màu sắc, gồ lên, đau, ngứa.
 
-# 4. TÁC ĐỘNG CỦA Ô NHIỄM KHÔNG KHÍ
-## 4.1. Thành phần gây hại trong không khí ô nhiễm
+# TÁC ĐỘNG CỦA Ô NHIỄM KHÔNG KHÍ
+## Thành phần gây hại trong không khí ô nhiễm
 Ô nhiễm không khí là sự nhiễm bất kỳ các loại hóa chất, tác nhân vật lý hay sinh học nào xảy ra bên trong hay ngoài không gian sống. Hiện tại, uỷ ban bảo vệ môi trường Hoa Kỳ (The Environmental Protection Agency of the USA) phân loại sáu tác nhân chính gây ô nhiễm không khí bao gồm: Chì (kim loại và cây trồng xử lý công nghiệp), vật chất hạt lơ lửng (bồ hóng, chất thải, công nghiệp), nitrogen oxide (khí thải từ xe cộ), sulphur oxide và ozone tầng mặt đất.
 
 Các chất ô nhiễm trong không khí xâm nhập trực tiếp vào lớp bì xuyên qua thượng bì và các lỗ nang lông. Ngoài ra, còn có sự xâm nhập gián tiếp từ đường hô hấp hoặc tiêu hóa vào lớp bì và lớp màng đáy thông qua hệ thống mạch máu. Hình 13-6 mô tả những tác động sinh hóa và hậu quả gây ra do các tác nhân ô nhiễm không khí. Ô nhiễm không khí gây ra những hệ quả sinh hóa như tăng sản xuất ROS, tăng peroxide hóa lipid, tăng oxide hóa protein và chết tế bào theo chương trình, giảm tăng sinh tế bào, giảm lượng ATP và giảm các chất chống oxy hóa. Hệ quả trên lâm sàng là thúc đẩy nhanh sự lão hóa da, viêm da và rối loạn cân bằng độ ẩm trên da. Sự xâm nhập của tia cực tím vào da gây ra sự tăng sản xuất ROS cùng với sự tác động từ các chất ô nhiễm càng đẩy mạnh hơn các đáp ứng sinh hóa và gây ra các dấu hiệu lâm sàng của ô nhiễm không khí.
@@ -2946,7 +2946,7 @@ Da liễu cơ bản
 **Hình 13-6. Tác động của các yếu tố môi trường**
 Mô hình diễn tả tác động sinh hóa và hệ quả lâm sàng gây ra do tương tác giữa các chất trong không khí ô nhiễm và tia cực tím. (Đồ họa: Bộ môn Da liễu, ĐH Y Dược Tp. HCM)
 
-### 4.2. Tác động của ozone lên da
+### Tác động của ozone lên da
 
 Ozone ở thượng tầng khí quyển là vùng ozone có lợi, có tác dụng ngăn chặn và hấp thụ tia cực tím. Tia UVC bị chặn lại hoàn toàn ở tầng ozone. Phần lớn tia UVA và UVB cũng bị chặn lại hoặc bị hấp thụ bớt ở tầng này. Khí thải môi trường, ô nhiễm không khí gây ảnh hưởng nghiêm trọng đến tầng ozone, cứ mỗi 1% lượng ozone giảm đi sẽ làm tăng nguy cơ ung thư da lên 2%. Một số hóa chất gây ảnh hưởng đến tầng ozone như chlorofluorocarbon gây hủy hoại tầng ozone lâu dài.
 
@@ -3049,29 +3049,29 @@ BS.CKI. Vương Thế Bích Thanh
 - Giải thích được các thay đổi cấu trúc và chức năng da trong tiến trình lão hóa da tự nhiên.
 - Giải thích được các biểu hiện lâm sàng của một số bệnh lý khi da lão hoá.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Ở Việt Nam, số lượng và tỉ lệ người lớn tuổi đang tăng dần trong những năm qua. Theo số liệu đầu năm 2017, tỉ lệ người trên 65 tuổi là 5,5% và đến đầu năm 2019 là 11,3% và theo dự báo của Liên Hiệp Quốc, đến năm 2050 tỉ lệ dân số trên 65 tuổi tại Việt Nam sẽ chiếm 23%. Sự gia tăng tuổi thọ dân số ở Việt Nam và cả các nước đã và đang phát triển trên thế giới thúc đẩy nhu cầu cần thiết những hiểu biết rộng hơn về sự lão hoá.
 
-## 2. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 Lão hóa là tình trạng giảm thiểu chức năng và dự trữ của mọi cơ quan trong cơ thể, bao gồm cả da. Quá trình suy giảm chức năng một cách tự nhiên của da thường được thúc đẩy bởi các tác động mạn tính của môi trường như tia cực tím và bức xạ hồng ngoại cũng như từ các yếu tố sinh ung hiện diện trong không khí ô nhiễm ở các trung tâm đô thị.
 
 Quá trình lão hóa xuất hiện từ mức độ tế bào và là hệ quả của sự lập trình di truyền cũng như của các tổn thương tích lũy từ môi trường. Tế bào của động vật có vú chỉ có thể phân bào một số lần nhất định để rồi chấm dứt phân bào vĩnh viễn, ở vào một trạng thái được gọi là lão hóa sao chép khi đó tế bào lão hóa trơ với những kích thích nguyên phân. Đối với các sinh vật đa bào, lão hóa có vai trò như một cơ chế phòng chống ung thư, vì lão hóa giúp ngăn chặn sự phát triển không kiểm soát của các tế bào già nua mà vốn dĩ DNA đã bị tổn thương nặng nề trong suốt vòng đời. Quá trình sửa chữa DNA của tế bào càng hiệu quả bao nhiêu thì vòng đời của nó càng dài bấy nhiêu.
 
-### 3. CƠ CHẾ LÃO HOÁ
+### CƠ CHẾ LÃO HOÁ
 
 Tiến trình lão hóa trong cơ thể diễn ra dưới ảnh hưởng của ba yếu tố: telomere, sự tổn thương DNA và hệ thống miễn dịch.
 
-#### 3.1. Telomere
+#### Telomere
 
 Telomere là đầu tận cùng của nhiễm sắc thể tế bào nhân chuẩn bao gồm hàng trăm phân đoạn mã được lặp đi lặp lại. Trong quá trình nguyên phân của tế bào sinh dưỡng, men DNA polymerase không thể sao chép các cặp mã cuối cùng của các nhiễm sắc thể, do đó nhiễm sắc thể sẽ ngắn đi sau mỗi chu kỳ phân bào. Telomerase, một transcriptase ngược đặc biệt có thể phục hồi các đầu tận nhiễm sắc thể này. Tuy nhiên ngoại trừ các tế bào gốc, nồng độ của men này trong các tế bào khác là rất thấp.
 
 Ở da, telomerase hiện diện ở các tế bào thượng bì dù ở mức độ thấp. Nguyên bào sợi và hắc tố bào có telomere dài hơn so với tế bào tạo sừng, nhưng quan sát ở cả ba loại tế bào thấy telomere chỉ ngắn đi khoảng 11 – 25 cặp base mỗi năm. Men telomerase được cho là giúp duy trì telomere ở tế bào tạo sừng, trong khi nguyên bào sợi và hắc tố bào duy trì telomere nhờ vào tốc độ phân bào chậm. Khi telomere còn lại rất ngắn thì đó xem như là tín hiệu lão hóa hoặc cái chết có chương trình của tế bào và các gien dưới telomere có khả năng bị tổn hại. Do đó, telomere có thể xem như là chiếc đồng hồ sinh học của tế bào.
 
-#### 3.2. Tổn thương DNA
+#### Tổn thương DNA
 
 Ở người, chỉ những đột biến xuất hiện ở những gien liên quan đến quá trình lão hóa mới gây ra các hội chứng lão hóa sớm. Các bệnh lý và hội chứng lão hóa sớm có sự suy giảm khả năng sửa chữa DNA và những tổn thương DNA tích lũy giữ một vai trò quan trọng trong quá trình lão hóa. Tuy nhiên, vai trò của những gien này trong quá trình lão hóa bình thường vẫn chưa được hiểu rõ.
 
-#### 3.3. Hệ miễn dịch
+#### Hệ miễn dịch
 
 Hệ miễn dịch có hai vai trò là bảo vệ cơ thể trước các tác nhân bên ngoài và bảo vệ bên trong cơ thể. Sự suy giảm trí nhớ miễn dịch của tế bào T, giảm số lượng tế bào T, giảm hormon và tính miễn dịch tế bào là các đặc điểm của lão hóa hệ miễn dịch. Cùng với thời gian, sự gia tăng các gốc tự do bên trong tế bào sẽ gây ra stress oxy hóa và gây viêm ở mức độ thấp. Ngoài ra, sự tổn thương của ti thể sẽ làm phóng thích các gốc tự do vào bào tương. Sự mất cân bằng các gốc tự do góp phần vào sự lão hóa của hệ thống miễn dịch. Điều này làm tăng nguy cơ nhiễm trùng và bệnh ác tính ở người già.
 
@@ -3169,8 +3169,8 @@ Hình 14-3. Các thay đổi khi da lão hoá
 
 Lớp thượng bì và lớp bì khi lão hóa khiến da nhăn, lỏng lẻo, chùng nhão, chảy xệ, đồi mồi. Mô dưới da bị mất mỡ tại vùng trán, miệng, thái dương. Tăng mô mỡ tích tụ ở những vùng như hàm dưới, má, rãnh môi mũi, vùng dưới mắt. Tóc bạc, giảm lông mày, lông mi.
 
-## 4.2. Lão hóa da ngoại sinh
-### 4.2.1. Cơ chế của lão hóa da do ánh sáng
+## Lão hóa da ngoại sinh
+### Cơ chế của lão hóa da do ánh sáng
 
 *Tổn thương ở nhân và màng tế bào*
 
@@ -3219,7 +3219,7 @@ Những thay đổi của da dưới tác hại của ánh sáng khác nhau theo
 
 Lão hóa da do ánh sáng thường biểu hiện rõ ở người da trắng nhưng cũng gặp ở người châu Á, người gốc Tây Ban Nha (Hispanic) và châu Phi. Sự khác biệt về biểu hiện lâm sàng của tổn thương da do ánh sáng giữa dân da trắng và các nhóm chủng tộc khác chủ yếu do khác biệt về khả năng chống chọi trước tia UV. Ở các nhóm còn lại, melanin đóng vai trò chủ chốt trong việc bảo vệ, trong khi ở dân da trắng lớp sừng dày lên đóng vai trò quan trọng hơn melanin. Yếu tố bảo vệ của lớp thượng bì dân da đen là 13.4 trong khi ở dân da trắng là 3.4. Lớp thượng bì dân da đen chỉ cho 6% UVB đi xuống lớp bì trong khi con số này ở dân da trắng là 30%. Tương tự, chỉ có 18% UVA là xuống được lớp bì dân da đen, còn ở dân da trắng con số này là 55%. Đặc điểm chính của tổn thương da do ánh sáng ở dân châu Á là đồi mồi và đốm sắc tố. Nhăn da vừa đến nặng chỉ gặp ở người trên sáu mươi tuổi và thường xuyên tiếp xúc với ánh sáng.
 
-## 4.2.2. Các yếu tố lão hóa da ngoại sinh khác
+## Các yếu tố lão hóa da ngoại sinh khác
 
 Hút thuốc lá làm tác hại của lão hóa da do ánh sáng trầm trọng hơn, đặc biệt ở phụ nữ. Mô học của da người hút thuốc lá cho thấy sợi elastin trở nên dày hơn và đứt đoạn, tương tự lão hóa da do ánh sáng. Tuy nhiên, thoái hóa elastin do ánh sáng chỉ khu trú ở nhú bì, tổn thương thoái hóa elastin ở người hút thuốc lá xuất hiện cả ở lớp bì lưới.
 
@@ -3263,7 +3263,7 @@ Ung thư da gồm cả u hắc tố tăng theo tuổi, do quá trình tiếp xú
 
 Hình 14-7. Ung thư tế bào đáy.
 
-## 4.3.3. Da khô
+## Da khô
 
 Da khô là đặc tính khô và nhám của da hầu như luôn xuất hiện ở người lớn tuổi và được cho là liên quan đến những thay đổi tinh tế của quá trình trưởng thành lớp thượng bì, chẳng hạn thiếu hụt filaggrin và thay đổi hàm lượng lipid thượng bì da. Mô học cho thấy chỉ có những thay đổi nhỏ của lớp thượng bì và lớp sừng theo tuổi. Hiện không thể chứng minh được rằng sự sụt giảm lipid ở lớp sừng cũng như thay đổi thành phần acid amin là yếu tố bệnh sinh của tình trạng này. Lượng nước của lớp thượng bì vẫn bình thường, chỉ có các lớp sừng ngoài cùng bị mất nước. Bề mặt da không còn trơn láng là hệ quả của việc chuyển tiếp chậm các tế bào tạo sừng đến lớp sừng, làm tăng tích tụ các tổn thương tại chỗ. Không có giải thích thỏa đáng nào đối với sự xuất hiện sẩn ngứa vốn thường gặp với da khô. Có thể do sự xâm nhập các chất kích ứng qua lớp sừng trở nên thường xuyên hơn cũng như thay đổi ngưỡng kích ứng của thần kinh cảm giác dẫn đến bệnh lý thần kinh ngoại biên nhẹ.
 
@@ -3271,11 +3271,11 @@ Chàm khô, một tình trạng thường gặp ở người già khi mùa đôn
 
 [Hình: Hình 14-8. Chàm khô. Bề mặt da cẳng chân khô, tróc vảy trắng ít, kèm vết tích mụn nước, ngứa nhiều. (Hình được cung cấp bởi BS. V. T. Trung)]
 
-### 4.3.4. Ngứa
+### Ngứa
 
 Ngứa có thể là than phiền về da gặp nhiều nhất ở người lớn tuổi. Nguyên nhân chính của ngứa mạn tính là da khô, thường nặng hơn do độ ẩm thấp, tắm thường xuyên hoặc bôi các chất gây kích ứng da. Ngoài ra, còn do các nguyên nhân khác như các rối loạn về chuyển hóa và nội tiết như tiểu đường, suy thận, bệnh tuyến giáp, bệnh gan. Ngứa cũng có thể là biểu hiện của các bệnh ác tính như lymphoma, ung thư máu hoặc các bệnh về máu khác, bệnh thần kinh ngoại biên ở người tiểu đường, dị ứng thuốc hoặc ghẻ kèm thêm biểu hiện da có sẵn.
 
-## 5. KẾT LUẬN
+## KẾT LUẬN
 
 Da cũng bị lão hóa theo tiến trình lão hóa chung của cơ thể. Ngoài yếu tố nội sinh thì các yếu tố ngoại sinh từ môi trường ngoài mà chủ yếu là tia UV gây ra tình trạng lão hóa da. Trong quá trình lão hoá, cấu trúc da thay đổi dần đưa đến sự thay đổi về hình thái sinh lý từ đó dẫn đến thay đổi về mặt chức năng của da đối với toàn bộ cơ thể. Với tỉ lệ dân số người cao tuổi ngày càng tăng trên thế giới hiện nay và trong tương lai thì việc hiểu biết sâu và chính xác về những thay đổi mô học và chức năng của da xuất hiện trong quá trình lão hóa là rất quan trọng, góp phần vào việc kiểm soát tốt các biểu hiện lão hóa da cũng như các bệnh liên quan đến da lão hóa, giúp cải thiện chất lượng cuộc sống cho người cao tuổi.
 
@@ -3431,7 +3431,7 @@ Dát màu trắng (giảm sắc tố): bạch biến, lang ben, phong, dát tron
 
 Da liễu cơ bản
 
-## 2.2. Sẩn
+## Sẩn
 
 [Hình: Hình 15-4. Sẩn]
 
@@ -3780,11 +3780,11 @@ trường hợp teo do viêm hay thương tích, da trơn không còn những đ
 
 **Nguyên nhân thường gặp:** Lupus đỏ mạn, xơ cứng bì khu trú (Morphea), lichen xơ cứng – teo, tai biến da do corticoide, lão hóa da, bệnh Pick – Herxheimer.
 
-## 4. PHÂN BỐ SANG THƯƠNG
+## PHÂN BỐ SANG THƯƠNG
 
 Sang thương cơ bản có thể sắp xếp theo nhiều cách đặc biệt. Nhờ vào cách sắp xếp này mà chúng ta có thể chẩn đoán được một số bệnh da thường gặp.
 
-### 4.1. Sắp xếp theo đường thẳng
+### Sắp xếp theo đường thẳng
 
 - **Mạch máu**
   - Chàm liên quan đến tĩnh mạch.
@@ -3823,7 +3823,7 @@ Sang thương cơ bản có thể sắp xếp theo nhiều cách đặc biệt. 
 
 [Hình: Hình 15-36. Phân bố sang thương dạng đường]
 
-## 4.2. Sắp xếp theo đường cong Blaschko
+## Sắp xếp theo đường cong Blaschko
 
 Nhiều bệnh da dạng noevus tuân theo hệ thống đường cong Blaschko. Những đường cong này gợi lên sự di chuyển các tế bào phôi thai xuất phát từ mào thần kinh. Sự tăng trưởng theo trục dọc và đường cong của phôi làm lệch hướng của các dải tăng sinh tế bào đã hình thành nên đường cong Blaschko.
 
@@ -3835,7 +3835,7 @@ Hình 15-37. Phân bố của đường cong Blaschko trên cơ thể
 [Hình: Dát giảm sắc tố phân bố theo đường cong Blaschko]
 Hình 15-38. Dát giảm sắc tố phân bố theo đường cong Blaschko
 
-## 4.3. Sắp xếp theo dermatome
+## Sắp xếp theo dermatome
 
 Nhiều vùng phân bố rễ hạch khác nhau được gọi là dermatome. Ngược với đường cong Blaschko, dermatome là dạng đều đặn. Sự phân bố thần kinh có vẻ được hình thành sau đường cong Blaschko.
 
@@ -3846,7 +3846,7 @@ Ví dụ: zona là bệnh da theo dermatome.
 **Hình 15-39. Phân bố của dermatome trên cơ thể**
 *(Nguồn: “Hướng dẫn chẩn đoán và điều trị bệnh da liễu bằng hình ảnh. Nhà xuất bản Y học, 2001”)*
 
-## 4.4. Sắp xếp dạng vòng
+## Sắp xếp dạng vòng
 
 [Hình: Phân bố sang thương dạng vòng]
 
@@ -3861,7 +3861,7 @@ Ví dụ: zona là bệnh da theo dermatome.
 
 [Hình: Hình 15-41. Nấm thân]
 
-## 4.5. Sắp xếp hình bia
+## Sắp xếp hình bia
 Bệnh thường gặp: Hồng ban đa dạng.
 
 [Hình: Hình 15-42. Hồng ban đa dạng]
@@ -3951,12 +3951,12 @@ BS.CKI. Trần Thế Viện, BS.CKI. Hoàng Văn Minh
 - Nhận biết được một số dấu hiệu thường gặp trong bệnh da thông thường.
 - Thực hiện được một số nghiệm pháp thường gặp trong bệnh da thông thường.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Chẩn đoán trong da liễu phần lớn dựa vào quan sát trực tiếp, trong đó một số dấu hiệu và nghiệm pháp đóng vai trò là những manh mối quan trọng đối với chẩn đoán các bệnh lý da nguyên phát. Dấu hiệu và nghiệm pháp thường được đặt tên của người quan sát đầu tiên. Các dấu hiệu và nghiệm pháp có thể chỉ ra bệnh da liễu hoặc bệnh hệ thống và giúp cho các bác sĩ trong chẩn đoán và tìm ra các dấu hiệu liên quan. Hầu hết các dấu hiệu và nghiệm pháp có liên quan đến sinh bệnh học của bệnh, tuy nhiên nguyên nhân của một số dấu hiệu và nghiệm pháp không rõ ràng. Như bất kỳ các chuyên khoa khác trong y khoa, có một số dấu hiệu lâm sàng quan trọng và đặc trưng trong lĩnh vực da liễu. Những dấu hiệu này trải qua một chặng đường dài trong việc thiết lập chẩn đoán lâm sàng hoặc đánh giá mức độ nghiêm trọng của bệnh ở một bệnh nhân. Một số dấu hiệu và nghiệm pháp quan trọng nhất trong số này được trình bày ở đây sẽ giúp ích cho các sinh viên y khoa.
 
-## 2. SANG THƯƠNG DẠNG MỤN NƯỚC, MỤN MỦ, BÓNG NƯỚC
+## SANG THƯƠNG DẠNG MỤN NƯỚC, MỤN MỦ, BÓNG NƯỚC
 
-### 2.1. Nghiệm pháp Nikolsky
+### Nghiệm pháp Nikolsky
 **Cách thực hiện**
 **Đối với bóng nước còn nguyên:**
 Ấn ngón tay lên vùng da lành kế sát bên rìa của bóng nước, vừa ấn nhẹ vừa kéo trượt ngón tay (Hình 16-1a).
@@ -3995,7 +3995,7 @@ Khi ta kéo nóc của bóng nước sẽ làm phân tách lớp dưới thượ
 
 **Hình 16-2.** Nghiệm pháp pseudo-nikolsky trên bệnh nhân dị ứng thuốc, vết trợt giới hạn kích thước trên nền hồng ban không lan ra vùng da lành
 
-## 2.3. Dấu hiệu Hutchinson ở mũi
+## Dấu hiệu Hutchinson ở mũi
 
 *Dấu hiệu*
 
@@ -4009,9 +4009,9 @@ Do nhánh mũi mi của thần kinh mắt (V1) bị tổn thương và cho thấ
 
 **Hình 16-3.** Dấu hiệu Hutchinson trên bệnh nhân zona
 
-## 3. SANG THƯƠNG DẠNG SẢN VẢY
+## SANG THƯƠNG DẠNG SẢN VẢY
 
-### 3.1. Nghiệm pháp Brocq
+### Nghiệm pháp Brocq
 
 **Cách thực hiện**
 
@@ -4026,7 +4026,7 @@ Dùng curette, cạo nhẹ nhàng trên mặt thương tổn vảy nến từ 30
 **Hình 16-4.** Phết đèn cầy và dấu hiệu Austpitz khi thực hiện nghiệm pháp Brocq  
 *(Nguồn: "Fitzpatrick's Dermatology in General Medicine, 2019")*
 
-### 3.2. Dấu hiệu Austpitz hay giọt sương máu
+### Dấu hiệu Austpitz hay giọt sương máu
 
 **Dấu hiệu**
 
@@ -4040,7 +4040,7 @@ Sự tổn thương tính toàn vẹn của những mao mạch nhỏ li ti này 
 
 **Các bệnh thường gặp:** Không phải hoàn toàn đặc hiệu và nhạy cảm cho vảy nến, bệnh Darier, actinic keratosis.
 
-## 3.3. Dấu hiệu Gottron
+## Dấu hiệu Gottron
 
 ### Dấu hiệu
 
@@ -4057,7 +4057,7 @@ Sẩn Gottron là những sẩn lichen tăng sừng, có màu hơi tím, chỉ �
 
 [Hình: Hình 16-5. Sẩn Gottron và dấu hiệu Gottron. (a) Sẩn gottron gồm các sẩn lichen tăng sừng, màu đỏ tím trên mặt duỗi khớp liên đốt bàn tay; (b) Dấu hiệu Gottron là dát hồng ban kéo dài vắt qua khớp gối.]
 
-## 3.4. Lichen hóa hay hằn cổ trâu
+## Lichen hóa hay hằn cổ trâu
 
 ### Dấu hiệu
 
@@ -4071,7 +4071,7 @@ Da có màu nâu, các rãnh ngang dọc nằm sâu vẽ thành ô vuông không
 
 [Hình: Hình 16-6. Sang thương lichen hóa trên bệnh nhân chàm mạn tính]
 
-## 3.5. Vân Wickham
+## Vân Wickham
 ### Dấu hiệu
 Những đường màu trắng đan xen nhau tạo thành hình lưới hay ren ở trên bề mặt sang thương Lichen phẳng đã phát triển hoàn chỉnh.
 
@@ -4080,7 +4080,7 @@ Trong bệnh lichen phẳng, tăng sừng dạng trực sừng (orthokeratosis) 
 
 Sự tạo thành những đường màu trắng là biểu hiện của tăng sừng vượt trội ở những vị trí này và sự tạo thành dạng lưới phản ánh cách sắp xếp của các cấu trúc nang lông ở da.
 
-## 3.6. Dấu hiệu vỏ bào
+## Dấu hiệu vỏ bào
 ### Dấu hiệu
 Bệnh lang ben đặc trưng với vảy cám mà bình thường rất khó nhìn thấy.
 
@@ -4094,9 +4094,9 @@ Tuy nhiên khi cạo nhẹ nhàng bằng bề mặt sang thương sẽ lấy đi
 
 [Hình: Hình 16-7. Các vảy trắng mịn như vỏ bào rơi ra khi cạo trên bề mặt sang thương trong dấu hiệu vỏ bào trên bệnh nhân lang ben]
 
-## 4. SANG THƯƠNG DẠNG SẢN PHÙ
+## SANG THƯƠNG DẠNG SẢN PHÙ
 
-### 4.1. Dấu hiệu Darier
+### Dấu hiệu Darier
 
 **Cách thực hiện**
 
@@ -4118,7 +4118,7 @@ Sự chà xát lên da gây ra phá hủy tế bào mast, làm phóng thích ra 
 
 [Hình: Trước Sau. Hình 16-8. Sẩn phù kèm ngứa xuất hiện sau khi chà xát trên da của một bệnh nhân mày đay sắc tố]
 
-## 4.2. Da vẽ nổi
+## Da vẽ nổi
 
 ### Cách thực hiện
 Dùng một vật cứng vẽ lên da với một lực đủ mạnh vừa phải nhưng không làm rách da.
@@ -4154,9 +4154,9 @@ Việc giải phóng leukotrien, histamine và các chất trung gian tế bào 
 [Hình: 16-11. Nghiệm pháp cục đá tạo dấu da vẽ nổi màu trắng]
 (1) Trước khi tác động; (2) khi áp đá lạnh lên da; và (3) sang thương là sẩn phù màu trắng tại nơi tiếp xúc đá lạnh.
 
-# 5. SANG THƯƠNG THAY ĐỔI MÀU SẮC
+# SANG THƯƠNG THAY ĐỔI MÀU SẮC
 
-## 5.1. Dấu hiệu tạo ra bằng kính soi da
+## Dấu hiệu tạo ra bằng kính soi da
 
 *Cách thực hiện*
 
@@ -4170,7 +4170,7 @@ Ví dụ, những sẩn màu thạch táo (vàng) trong bệnh lý tạo mô h�
 
 Kính soi da cũng cho phép phân biệt được hồng ban màu đỏ sậm và ban xuất huyết.
 
-## 5.2. Dấu hiệu Crowe
+## Dấu hiệu Crowe
 
 ### Dấu hiệu
 
@@ -4180,7 +4180,7 @@ Kính soi da cũng cho phép phân biệt được hồng ban màu đỏ sậm v
 
 [Hình: Hình 16-12. Dấu hiệu Crowe là những dát màu nâu nhạt như màu cafe sữa ở vùng nách trên bệnh nhân u sợi thần kinh type I]
 
-## 5.3. Dấu hiệu Heliotrope
+## Dấu hiệu Heliotrope
 
 ### Dấu hiệu
 
@@ -4224,7 +4224,7 @@ Do những thay đổi của vi mạch, á sừng, tăng sản dạng vảy nế
 
 **Hình 16-15.** Dấu hiệu giọt dầu trên móng bệnh nhân vảy nến
 
-## 5.6. Hiện tượng Raynaud
+## Hiện tượng Raynaud
 
 ### Dấu hiệu
 
@@ -4240,7 +4240,7 @@ Những thay đổi này được quan sát trên cơ thể chứ không thấy 
 
 **Hình 16-16.** Hiện tượng Raynaud trên bệnh nhân xơ cứng bì
 
-## 6. CÁC DẠNG SANG THƯƠNG KHÁC
+## CÁC DẠNG SANG THƯƠNG KHÁC
 
 ### Hiện tượng Koebner
 
@@ -4266,7 +4266,7 @@ Hiện tượng này do tổn thương lớp thượng bì của da do chấn th
 
 Vảy nến, vảy phấn đỏ nang lông, lichen phẳng, lichen nitidus, bạch biến, lichen sclerosus, elastosis perforans serpiginosa, kaposi sarcoma.
 
-## 7. KẾT LUẬN
+## KẾT LUẬN
 
 Các dấu hiệu và nghiệm pháp trong da liễu góp phần giúp chẩn đoán chính xác bệnh. Học viên nên biết các thực hiện các nghiệm pháp để hỗ trợ trong quá trình hành nghề sau này.
 
@@ -4341,11 +4341,11 @@ BS.CKI. Nguyễn Lê Trà Mi, BS.CKI. Lê Minh Phúc
 - Trình bày được tiếp cách cận chẩn đoán bệnh nhân da liễu.
 - Trình bày được một số quy tắc khi chụp hình sang thương.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 Bệnh da liễu rất đa dạng, có hàng trăm bệnh da liễu được ghi nhận trong y văn. Ở một khía cạnh nhất định thì biểu hiện da là biểu hiện về hình thái với hình ảnh đa dạng và biến động theo thời gian. Một hình ảnh da đơn giản nhưng chỉ thay đổi một chút đã có thể là một chẩn đoán khác với tiên lượng xấu hơn. Hơn nữa, bệnh nhân bệnh da liễu có những vấn đề về tâm lý xã hội và cảm xúc. Một số người xem nhẹ bệnh vì không thấy ảnh hưởng sức khỏe toàn thân, trong khi đó một số khác có những mặc cảm và có khuynh hướng giấu bệnh hoặc một số bệnh nhân cảm thấy chán nản khi mang bệnh mạn tính. Cũng như chuyên khoa khác, bác sĩ lâm sàng cần trang bị kiến thức về bệnh học vững chắc, kỹ năng khai thác và tổng hợp thông tin, cách giao tiếp với sự tôn trọng bệnh nhân. Đặc biệt trong chuyên khoa da liễu, chẩn đoán chủ yếu dựa vào lâm sàng, do đó việc nhận diện và mô tả sang thương da chiếm vai trò thiết yếu.
 
-## 2. KHÁM BỆNH NHÂN DA LIỄU
-### 2.1. Khai thác tiền sử-bệnh sử
+## KHÁM BỆNH NHÂN DA LIỄU
+### Khai thác tiền sử-bệnh sử
 Nên bắt đầu với sức khỏe chung, rồi tập trung vào bệnh sử liên quan bệnh da và triệu chứng hệ thống. Lưu ý rằng bệnh nhân rất hay bỏ qua những chi tiết mà họ cảm thấy không quan trọng với tình trạng bệnh da (Bảng 17-1).
 
 Bảng 17-1. Các yêu cầu cần thiết về tiền căn và bệnh sử

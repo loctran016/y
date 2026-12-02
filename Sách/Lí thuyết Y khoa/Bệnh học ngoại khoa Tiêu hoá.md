@@ -142,7 +142,7 @@ Trước đây người ta cho rằng ruột thừa chỉ là tàn tích, không
 - Các tế bào đài lót trong lòng ruột thừa và manh tràng, đại tràng kế cận tiết ra một loại chất nhày đặc biệt coi như là một lớp sơn kháng khuẩn cho phần ruột tại chỗ. Lớp nhày này có chứa nồng độ cao các immunoglobulins típ A (IgA) tham gia vào hàng rào bảo vệ của niêm mạc ruột.
 - Các tế bào ở nang bạch huyết ruột thừa chế tiết ra kháng thể, giúp kiểm soát các vi khuẩn thiết yếu cư ngụ tại vùng; cũng như dung nhận các kháng nguyên từ vi khuẩn, thức ăn, các men tiêu đạm trong đường tiêu hóa.
 
-## 3. BỆNH SINH
+## BỆNH SINH
 
 Tắc nghẽn lòng ruột thừa được xem là sự kiện chính trong bệnh sinh ở hầu hết bệnh nhân VRT. Lòng ruột thừa có thể bị tắc do nhiều nguyên nhân như sỏi phân, tăng sản mô bạch huyết, dị vật (từ thức ăn như hạt trái cây, sợi rau..., hay barium sau chụp cản quang đường tiêu hóa), ký sinh trùng, khối u hoặc khối hạch phì đại. Tắc nghẽn lòng ruột thừa gây nên tình trạng ứ đọng dịch, làm áp lực trong lòng ruột thừa tăng, có thể đến $50 - 65\text{ mmHg}$. Đồng thời, do ứ đọng, vi khuẩn trong lòng ruột thừa sẽ tăng sinh số lượng, sản sinh độc tố. Một khi áp lực trong lòng ruột thừa tăng quá áp lực của tĩnh mạch, xẹp và huyết khối các tiểu tĩnh mạch sẽ xảy ra. Do cấp máu từ tiểu động mạch vẫn còn nhưng thoát lưu tĩnh mạch bị đình trệ nên mạch máu ở thành ruột thừa bị sung huyết và ứ huyết. Niêm mạc ruột thừa lúc này sẽ bị thiếu ôxy, loét, làm mất chức năng hàng rào niêm mạc. Vi khuẩn trong lòng ruột qua chỗ tổn thương niêm mạc xâm nhập vào thành ruột thừa, làm cho tổn thương thành ruột thừa càng nặng. Cuối cùng đưa đến tình trạng hoại tử và thủng ruột thừa. Cơ chế bệnh sinh này còn gọi là VRT tắc nghẽn (hình 2).
 
@@ -156,9 +156,9 @@ Giải thích cơ chế bệnh sinh VRT như trên có vẻ hợp lý, đã đư
 
 Theo cơ chế bệnh sinh trên, đa số các trường hợp VRT tắc nghẽn sẽ tiến triển đến tình trạng thủng/vỡ ruột thừa và gây viêm phúc mạc, điều này đã được thực tế xác nhận. Trong khi đó, thể VRT xuất tiết có thể diễn tiến đa dạng hơn, phụ thuộc vào sức đề kháng của người bệnh. Ngoài diễn tiến đến hoại tử ruột thừa gây viêm phúc mạc, ruột thừa viêm có thể diễn tiến thành đám quánh ruột thừa (plastron), áp xe ruột thừa; thậm chí, nếu tình trạng viêm của niêm mạc được giải quyết sớm, ruột thừa có thể trở về tình trạng bình thường hoàn toàn hoặc để lại tàn tích xơ hóa, dính, gập góc hay tạo u nhầy ruột thừa.
 
-# 4. CHẨN ĐOÁN VIÊM RUỘT THỪA CẤP
+# CHẨN ĐOÁN VIÊM RUỘT THỪA CẤP
 
-## 4.1. Triệu chứng cơ năng
+## Triệu chứng cơ năng
 
 **Đau bụng:** là triệu chứng xuất hiện đầu tiên và rất thường có (>95% trường hợp). Thường chỉ **đau âm ỉ**, ít khi đau dữ dội hay đau thành cơn. Sau 6-12 giờ, đau có xu hướng **tăng dần**. Kiểu đau di chuyển này là triệu chứng đáng tin cậy của VRT cấp. Tuy nhiên, ở **khoảng 25%** trường hợp, bệnh nhân có thể không có đau di chuyển. Trong các trường hợp khác, bệnh nhân có thể cảm nhận đau ở các vị trí khác như: đau hông lưng (ruột thừa sau thận), đau hạ sườn phải (ruột thừa dưới gan).
 
@@ -166,7 +166,7 @@ Theo cơ chế bệnh sinh trên, đa số các trường hợp VRT tắc nghẽ
 
 Trình tự xuất hiện các triệu chứng có vai trò trong chẩn đoán phân biệt bệnh. Murphy nhấn mạnh trình tự xuất hiện các triệu chứng là: đau bụng dưới phải, rồi đến nôn, sau đó mới có sốt (còn gọi là tam chứng Murphy); nếu trình tự này thay đổi thì phải nghi ngờ chẩn đoán VRT.
 
-## 4.2. Triệu chứng thực thể
+## Triệu chứng thực thể
 
 Đa số bệnh nhân sẽ có **đau khi ấn** (tenderness) ở **vùng bụng 1/4 dưới phải**. Đây là dấu hiệu quan trọng để chẩn đoán và chẩn đoán phân biệt nên cần phải được ghi nhận là có hay không. Các điểm đau thường được ghi nhận là McBurney, Lanz, Clado, nhưng do vị trí giải phẫu của ruột thừa khá thay đổi nên có thể không có điểm đau cố định thật chính xác cho mọi trường hợp. Bệnh nhân cũng có thể dùng ngón tay chỉ đúng vị trí (dấu hiệu ngón tay chỉ). Một số bệnh nhân có điểm đau ở nơi nối rốn với gai chậu trước trên bên phải và có thể dùng ngón tay chỉ đúng vị trí đau (dấu hiệu ngón tay chỉ). Một số bệnh nhân có thể không có điểm đau cố định mà người thầy thuốc khám ghi nhận **tăng cảm da** ở vùng tạo bởi ba đường thẳng nối rốn với gai chậu trước trên bên phải và thành bụng trước.
 
@@ -184,21 +184,21 @@ Nếu các triệu chứng không rõ ràng trong lần thăm khám đầu tiên
 
 **Hình 4.** Một số dấu hiệu và nghiệm pháp trong thăm khám bệnh nhân nghi viêm ruột thừa: (A) Dấu hiệu Rovsing, (B) nghiệm pháp cơ bịt, (C) nghiệm pháp cơ thắt lưng tư thế nghiêng trái, (D) nghiệm pháp cơ thắt lưng tư thế nằm ngửa.
 
-## 4.3. Triệu chứng toàn thân
+## Triệu chứng toàn thân
 
 **Sốt thường nhẹ**, khoảng $37,5^\circ\text{C} - 38^\circ\text{C}$, nhưng 25-50% bệnh nhân VRT cấp có thể có thân nhiệt ở mức bình thường ($<37,5^\circ\text{C}$) khi vào viện. Sốt cao $\ge 39^\circ\text{C}$ gợi ý VRT đã có biến chứng. Trường hợp đến trễ khi đã có viêm phúc mạc hay trường hợp VRT thể nhiễm độc, bệnh nhân có thể có: môi khô, lưỡi dơ, vẻ mặt nhiễm khuẩn-nhiễm độc, thở nhanh, mạch nhanh, huyết áp tụt.
 
-## 4.4. Cận lâm sàng
+## Cận lâm sàng
 
-### 4.4.1. Công thức máu
+### Công thức máu
 
 Số lượng bạch cầu thường tăng ở mức độ vừa phải, với tỷ lệ bạch cầu đa nhân trung tính chiếm đa số (thường $>75\%$ trong $78\%$ các trường hợp). Số lượng bạch cầu tăng cao $>18.000/\text{mm}^3$ gợi ý VRT có thể đã có biến chứng. Một nghiên cứu cho thấy tăng bạch cầu có độ nhạy $76\%$, độ đặc hiệu $52\%$, giá trị tiên đoán dương $42\%$ và giá trị tiên đoán âm $82\%$ trong chẩn đoán VRT. Nói chung, đếm số lượng bạch cầu là xét nghiệm rẻ tiền, nhanh chóng nhưng không đặc hiệu. Không có ngưỡng giá trị nào của công thức bạch cầu có ý nghĩa xác định hay loại trừ chắc chắn chẩn đoán VRT.
 
-### 4.4.2. C-reactive protein (CRP)
+### C-reactive protein (CRP)
 
 CRP là yếu tố phản ứng viêm trong giai đoạn cấp tính do gan tạo ra để đáp ứng lại tình trạng nhiễm khuẩn. Lượng **CRP trong máu tăng** trong vòng 6-12 giờ sau khi có tình trạng viêm mô cấp tính. Một số nghiên cứu tiền cứu ở những bệnh nhân trường thành nghi VRT có triệu chứng kéo dài hơn 24 giờ ghi nhận giá trị tiên đoán âm tính là 100% nếu CRP bình thường.
 
-## 4.4.3. Chẩn đoán hình ảnh
+## Chẩn đoán hình ảnh
 
 **(1) Siêu âm:**
 Siêu âm bụng là phương pháp rẻ tiền, sẵn có ở mọi tuyến, không xâm hại mà lại có giá trị nên cần được áp dụng rộng rãi trong chẩn đoán ở bệnh nhân nghi ngờ VRT. Dấu hiệu VRT trên siêu âm có thể xem như một bằng chứng tương đối khách quan bổ sung thêm cho lâm sàng để quyết định các xử trí phù hợp cũng như thông tin cho người bệnh và thân nhân. Trên siêu âm bụng, hình ảnh ruột thừa viêm là một cấu trúc hình ống thành dày, đường kính ngoài > 6 mm, không xẹp khi ép đầu dò trên siêu âm, có dạng ngón tay (khi cắt dọc) hoặc hình bia (khi cắt ngang). Thay đổi do viêm của mỡ quanh ruột thừa có thể làm cho phần này có echo dày, gặp ở 50% trường hợp. Khi VRT vỡ, siêu âm có thể thấy tụ dịch thành ổ quanh manh tràng hay lan tỏa trong ổ bụng. Dấu hiệu khác có thể thấy là sỏi phân và không có hơi trong lòng ruột thừa. Nhiều nghiên cứu cho thấy độ nhạy của siêu âm là 83%, độ đặc hiệu 93%, giá trị tiên đoán dương 86%, giá trị tiên đoán âm 94% trong chẩn đoán VRT. Siêu âm còn có thể giúp chẩn đoán phân biệt các nguyên nhân gây đau bụng khác, đặc biệt là ở phụ nữ trong độ tuổi sinh đẻ. Nhược điểm của siêu âm là phụ thuộc người đọc. Siêu âm bụng cũng gặp khó khăn ở những bệnh nhân béo phì, hay bệnh nhân đến trễ, bụng trướng hơi nhiều. Đối với phụ nữ mang thai và trẻ nhỏ, siêu âm nên được ưu tiên sử dụng.
@@ -220,24 +220,24 @@ Hình 6. Chụp CLVT bụng: hình ảnh ruột thừa viêm có sỏi phân g�
 
 Hình 7. Chụp CLVT bụng trong VRT vỡ: (A) Ổ áp xe lớn (các mũi tên thẳng) với dịch và khí bên trong, nằm kế ruột thừa viêm (các mũi tên cong); (B) Ruột thừa viêm (các mũi tên đen) với chỗ gián đoạn thành (mũi tên thẳng, trắng), có sỏi phân gốc ruột thừa (mũi tên cong, trắng), dịch tự do ổ bụng (ngôi sao trắng) và ruột non dãn, ứ dịch do viêm phúc mạc.
 
-Hiện nay, Hội Phẫu thuật cấp cứu thế giới và châu Âu khuyên chỉ áp dụng chụp CLVT bụng khi cần thiết cho các trường hợp nghi VRT mà lâm sàng và siêu âm bụng không giúp chẩn đoán được, tránh lạm dụng, nhất là ở phụ nữ có thai và trẻ em. Khi cần sử dụng, một số tác giả khuyên chụp CLVT bụng với liều tia thấp (bằng 1/4 liều chuẩn) và không cần cho uống chất cản quang [2,3].
+Hiện nay, Hội Phẫu thuật cấp cứu thế giới và châu Âu khuyên chỉ áp dụng chụp CLVT bụng khi cần thiết cho các trường hợp nghi VRT mà lâm sàng và siêu âm bụng không giúp chẩn đoán được, tránh lạm dụng, nhất là ở phụ nữ có thai và trẻ em. Khi cần sử dụng, một số tác giả khuyên chụp CLVT bụng với liều tia thấp (bằng 1/4 liều chuẩn) và không cần cho uống chất cản quang.
 
 (3) Chụp cộng hưởng từ:
 Chụp Cộng hưởng từ (CHT) cũng là phương pháp có độ nhạy cao (97-100%) và độ đặc hiệu cao (95-99%) trong chẩn đoán VRT cấp. Nhược điểm của CHT là đắt tiền, không sẵn có ở mọi nơi, và đọc kết quả phải cần chuyên gia. Vì thế, chỉ nên áp dụng nếu có điều kiện và giới hạn cho những trường hợp VRT khó chẩn đoán ở bệnh nhi, phụ nữ có thai hay bệnh nhân bị chống chỉ định chụp CLVT bụng.
 
 Như vậy, chẩn đoán VRT trước hết dựa vào chi tiết bệnh sử và các triệu chứng toàn thân, thực thể phát hiện được khi thăm khám. Xét nghiệm máu thường chỉ giúp xác định đang có hiện tượng viêm nhiễm, còn các phương pháp chẩn đoán hình ảnh sẽ cung cấp thêm thông tin khi bệnh cảnh không điển hình và giúp phân biệt với các bệnh lý khác.
 
-## 4.5. Các bảng hay hệ thống tính điểm trong chẩn đoán viêm ruột thừa
+## Các bảng hay hệ thống tính điểm trong chẩn đoán viêm ruột thừa
 
 Triệu chứng và dấu hiệu lâm sàng điển hình cho VRT chỉ có ở khoảng 60-70% trường hợp, do đó, chẩn đoán sai, chẩn đoán muộn là điều khó có thể tránh tuyệt đối. Với mong muốn hạn chế sai sót và đạt được hiệu quả chẩn đoán cao hơn, nhiều tác giả đã đưa ra những bảng hay hệ thống tính điểm để phân tầng bệnh nhân, từ đó có cách xử trí thích hợp. Sau đây là 2 bảng điểm được dùng nhiều nhất:
 
-### 4.5.1. Bảng điểm Alvarado
+### Bảng điểm Alvarado
 
-Do Alfredo Alvarado ở Florida (Mỹ) đề xuất năm 1986 [4]. Còn gọi là bảng điểm MANTRELS (theo chữ đầu tiếng Anh của 8 thành tố trong bảng: Migration of pain, Anorexia, Nausea/vomiting, Tenderness, Rebound pain, Elevation of temperature, Leukocytosis, Shift to the left). Tổng điểm tối đa là 10. Nếu bệnh nhân có tổng điểm là 9-10 thì rất nhiều khả năng bị VRT; điểm 7-8: có lẽ bị VRT; điểm 5-6: không chắc bị VRT; điểm < 5 (0-4 điểm): dường như không phải VRT.
+Do Alfredo Alvarado ở Florida (Mỹ) đề xuất năm 1986. Còn gọi là bảng điểm MANTRELS (theo chữ đầu tiếng Anh của 8 thành tố trong bảng: Migration of pain, Anorexia, Nausea/vomiting, Tenderness, Rebound pain, Elevation of temperature, Leukocytosis, Shift to the left). Tổng điểm tối đa là 10. Nếu bệnh nhân có tổng điểm là 9-10 thì rất nhiều khả năng bị VRT; điểm 7-8: có lẽ bị VRT; điểm 5-6: không chắc bị VRT; điểm < 5 (0-4 điểm): dường như không phải VRT.
 
-### 4.5.2. Bảng điểm AIR (Appendicitis Inflammatory Response score)
+### Bảng điểm AIR (Appendicitis Inflammatory Response score)
 
-Do Andersson đề xuất năm 2008 [5]. Bảng điểm này chi tiết hơn về mức độ đau, số lượng bạch cầu, và đưa thêm giá trị CRP vào. Tổng điểm tối đa là 12. Nếu tổng điểm là 0 - 4: khả năng bị VRT thấp, 5-8: khả năng bị VRT trung bình, 9-12: khả năng bị VRT rất cao.
+Do Andersson đề xuất năm 2008. Bảng điểm này chi tiết hơn về mức độ đau, số lượng bạch cầu, và đưa thêm giá trị CRP vào. Tổng điểm tối đa là 12. Nếu tổng điểm là 0 - 4: khả năng bị VRT thấp, 5-8: khả năng bị VRT trung bình, 9-12: khả năng bị VRT rất cao.
 
 Bảng 1. Bảng điểm Alvarado/MANTRELS | Bảng 2. Bảng điểm AIR
 ---|---
@@ -257,7 +257,7 @@ Bảng 1. Bảng điểm Alvarado/MANTRELS | Bảng 2. Bảng điểm AIR
 
 Hướng dẫn năm 2016 của Hội Phẫu thuật cấp cứu thế giới về chẩn đoán và điều trị VRT cấp đã phân tầng bệnh nhân theo điểm Alvarado/AIR thành 3 nhóm nguy cơ: thấp ($<5$ điểm), trung bình (5-8 điểm) và cao ($>8$ điểm). Theo đó: nhóm nguy cơ thấp có thể cho theo dõi ngoại trú; nhóm nguy cơ trung bình cần được giữ lại, theo dõi, làm chẩn đoán; nhóm nguy cơ cao cần phải nhập viện ngay. Tuy vậy, các bảng điểm trong thực tế chỉ có tính tham khảo, không thể thay thế hoàn toàn việc khám đi khám lại kỹ lưỡng, theo dõi sát sao để chỉ định các phương pháp chẩn đoán hình ảnh hay biện pháp can thiệp phù hợp.
 
-## 4.6. Chẩn đoán phân biệt
+## Chẩn đoán phân biệt
 
 Chẩn đoán VRT đôi khi không dễ và có thể nhầm với nhiều bệnh nội khoa, ngoại khoa khác ở tại vùng hay thậm chí ngoài vùng bụng dưới bên phải. Các bệnh cần chẩn đoán phân biệt thường là:
 
@@ -265,14 +265,14 @@ Chẩn đoán VRT đôi khi không dễ và có thể nhầm với nhiều bện
 - Ở phụ nữ trong tuổi sinh đẻ: xuất huyết giữa 2 kỳ kinh (hội chứng Mittelschmerz), nang trứng vỡ, u nang buồng trứng xoắn, thai ngoài tử cung vỡ, lạc nội mạc tử cung, viêm phần phụ,...
 - Ở trẻ em: lồng ruột, viêm túi thừa Meckel, xoắn tinh hoàn, viêm phổi thùy bên phải, viêm hạch mạc treo cấp, viêm dạ dày-ruột cấp,...
 
-## 4.7. Nội soi ổ bụng chẩn đoán
+## Nội soi ổ bụng chẩn đoán
 
 Trong trường hợp đã theo dõi lâm sàng và sử dụng các phương tiện chẩn đoán hình ảnh (siêu âm, chụp CLVT,...) mà vẫn chưa xác định hay loại trừ được VRT, vẫn còn nghi ngờ tình trạng bụng ngoại khoa, thì nội soi ổ bụng là cách giúp khảo sát trực tiếp tình trạng ruột thừa và các cơ quan khác trong ổ bụng để chẩn đoán và có thể kết hợp điều trị. Nên nhớ, nội soi ổ bụng dù sao vẫn là một cuộc mổ có gây mê toàn thế nên chỉ được xem là giải pháp sau cùng, khi các tiếp cận chẩn đoán khác không có kết quả.
 
 Năm 2015, dựa trên dấu hiệu ruột thừa và ổ bụng thấy được qua nội soi, kết hợp với dấu hiệu lâm sàng và hình ảnh, Gomes đã đưa ra bảng phân độ VRT cấp liên quan đến lựa chọn cách xử trí như sau:
 
 Bảng 3. Phân độ viêm ruột thừa cấp dựa vào dấu hiệu lâm sàng, hình ảnh và mổ nội soi ổ bụng
-(Nguồn hình: độ 0, 2A, 3B, 4 lấy từ Gomes CA, et al, 2015[6])
+(Nguồn hình: độ 0, 2A, 3B, 4 lấy từ Gomes CA, et al, 2015)
 
 | Định nghĩa | Hình ảnh đại thể trong mổ nội soi ổ bụng |
 | --- | --- |
@@ -319,23 +319,23 @@ Vị trí than đau có nằm cao hơn, ở vùng hông phải. Các dấu hiệ
 
 Bệnh nhân có triệu chứng tiểu lắt nhắt, tiểu gắt (do kích thích bàng quang) hay mót rặn (do kích thích trực tràng). Khám bụng thấy vị trí ấn đau thấp ở hố chậu phải, gần về phía khớp mu. Thăm trực tràng hay âm đạo có thể thấy ấn đau phía bên phải. Nghiệm pháp cơ bịt có thể dương tính: bệnh nhân đau ở hạ vị và mặt trong đùi phải khi ở tư thế nằm ngửa, háng-gối phải gấp $90^0$ và đùi xoay vào trong.
 
-### 5.3.3. Viêm ruột thừa sau hồi tràng
+### Viêm ruột thừa sau hồi tràng
 
 Bệnh nhân có triệu chứng tiêu chảy do hồi tràng bị kích thích hay có khi lại có triệu chứng tắc ruột do tình trạng viêm phúc mạc khu trú làm liệt các quai hồi tràng nằm cạnh ổ viêm.
 
-### 5.3.4. Viêm ruột thừa dưới gan
+### Viêm ruột thừa dưới gan
 
 Do manh tràng quay dở dang trong quá trình phôi thai, nằm dưới sườn phải hay do đầu ruột thừa quặt ngược lên cao (thường gặp khi ruột thừa ở vị trí cạnh/sau manh tràng). Vị trí đau và ấn đau sẽ ở cao, gần về phía gan, dễ nhầm với bệnh cảnh viêm túi mật cấp hay viêm đường mật.
 
 Ngoài các vị trí trên, cần lưu ý VRT ở bệnh nhân đảo ngược phủ tạng (chiếm 0,2% ở người trưởng thành). Khi đó, vị trí đau sẽ ở bên hố chậu trái.
 
-## 5.4. Theo lứa tuổi
+## Theo lứa tuổi
 
-### 5.4.1. Ở trẻ em
+### Ở trẻ em
 
 VRT là cấp cứu ngoại khoa ổ bụng thường gặp nhất ở trẻ em. Biểu hiện có thể không điển hình như ở người lớn, một phần vì trẻ càng nhỏ khai thác bệnh sử càng khó. Các triệu chứng cơ năng điển hình chỉ gặp trong 50 – 68% các trường hợp. Các triệu chứng thực thể điển hình gặp trong 17 – 69% các trường hợp. Trẻ nhỏ có thể sợ hãi hay khóc làm cho nhận định triệu chứng khi khám bụng khó. Trẻ lớn dễ thăm khám và nhận định triệu chứng hơn vì thành bụng mỏng. Nhưng ở trẻ em cũng có những bệnh nội khoa hay gặp cần chẩn đoán phân biệt với VRT như viêm hạch mạc treo, viêm phổi thùy, sốt xuất huyết...
 
-Ở trẻ em, ngoài bảng điểm Alvarado/Manstrels, người ta cũng thường sử dụng bảng điểm PAS (Pediatric appendicitis score) được Samuel đề xuất năm 2002 $^{[7]}$. Bảng điểm này cũng có 8 thành tố tương tự bảng điểm Alvarado, chỉ khác là thay phản ứng dội trực tiếp bằng phản ứng dội gián tiếp (đau hố chậu phải khi ho, nhảy lò cò, gõ) và cho dấu hiệu này 2 điểm, đồng thời giảm điểm tăng bạch cầu còn 1 điểm. Tổng điểm cũng là 10. Nếu PAS $\le$ 5 điểm thì chỉ cần theo dõi, $\ge$ 6 điểm thì nghĩ đến VRT. Cũng có nghiên cứu cho thấy khả năng VRT cấp là > 70% nếu PAS > 7, còn nếu PAS < 2 thì loại trừ VRT cấp đúng 99%.
+Ở trẻ em, ngoài bảng điểm Alvarado/Manstrels, người ta cũng thường sử dụng bảng điểm PAS (Pediatric appendicitis score) được Samuel đề xuất năm 2002 $^{}$. Bảng điểm này cũng có 8 thành tố tương tự bảng điểm Alvarado, chỉ khác là thay phản ứng dội trực tiếp bằng phản ứng dội gián tiếp (đau hố chậu phải khi ho, nhảy lò cò, gõ) và cho dấu hiệu này 2 điểm, đồng thời giảm điểm tăng bạch cầu còn 1 điểm. Tổng điểm cũng là 10. Nếu PAS $\le$ 5 điểm thì chỉ cần theo dõi, $\ge$ 6 điểm thì nghĩ đến VRT. Cũng có nghiên cứu cho thấy khả năng VRT cấp là > 70% nếu PAS > 7, còn nếu PAS < 2 thì loại trừ VRT cấp đúng 99%.
 
 Bảng 4. Bảng điểm viêm ruột thừa cấp trẻ em (PAS)
 
@@ -397,13 +397,13 @@ diễn biến nhanh này thường gặp ở trẻ nhỏ. Ở người lớn, c�
 
 - Viêm phúc mạc ba thì: lúc đầu là các biểu hiện của VRT (thì 1), VRT không được xử lý diễn biến đến áp xe (thì 2), áp xe vỡ gây viêm phúc mạc (thì 3). Bệnh nhân thường bị chẩn đoán nhầm với tắc ruột hay viêm phúc mạc do nguyên nhân khác.
 
-### 5.6.2. Đám quánh ruột thừa
+### Đám quánh ruột thừa
 
 Đám quánh ruột thừa thường xảy ra ở những bệnh nhân có sức đề kháng tốt, có khả năng khu trú ổ nhiễm khuẩn. Ruột thừa viêm được các cấu trúc xung quanh (mạc nối lớn, ruột non) bao bọc lại và hình thành đám quánh khoảng 4 – 5 ngày sau. Đám quánh đạt kích thước tối đa vào khoảng ngày thứ 10, sau đó giảm dần và thường biến mất trước tuần lễ thứ 4. Bệnh nhân thường khai đau hố chậu phải đã vài ngày, đau có giảm hơn lúc đầu nhưng không hết hẳn và bắt đầu thấy xuất hiện một mảng cứng ở hố chậu phải. Khám bụng dưới bên phải phát hiện một mảng chắc, giới hạn không rõ, không di động và ít đau khi ấn. Các biểu hiện nhiễm khuẩn toàn thân không rầm rộ như trong viêm phúc mạc hay áp xe ruột thừa.
 
 Đám quánh ruột thừa được xem là diễn biến thuận lợi của VRT. Có thể tự khỏi hoàn toàn nhưng cũng có thể ruột thừa bị viêm lại về sau. Một số trường hợp diễn tiến thành áp xe ruột thừa. Cần phân biệt với các bệnh như ung thư manh tràng, lao hồi manh tràng.
 
-### 5.6.3. Áp xe ruột thừa
+### Áp xe ruột thừa
 
 Là một ổ mủ có giới hạn rõ rệt với xoang bụng, do ruột thừa vỡ được thành hóa bởi các cấu trúc xung quanh (thành bụng, mạc nối lớn, các quai ruột). Thường bệnh nhân có triệu chứng VRT khoảng 3-5 ngày trước nhập viện, các triệu chứng lúc đầu có thể rõ rệt hay không. Khám có biểu hiện nhiễm khuẩn rõ, sốt cao. Trường hợp áp xe ruột thừa ở hố chậu phải sẽ sờ được một khối giới hạn khá rõ, không di động, mật độ mềm, ấn đau nhiều. Cần phân biệt với tình trạng viêm quanh khối u manh tràng.
 
@@ -428,7 +428,7 @@ Có thể tiến hành phẫu thuật cắt ruột thừa qua mổ mở như tr�
 [Hình: Cắt ruột thừa nội soi: cắt mạc treo ruột thừa (trái) và cột gốc ruột thừa (phải).]
 
 **Hình 9. Cắt ruột thừa nội soi:** cắt mạc treo ruột thừa (trái) và cột gốc ruột thừa (phải).
-(Nguồn hình: Delibegovic S. Emerg Med (Los Angel), 2015[8])
+(Nguồn hình: Delibegovic S. Emerg Med (Los Angel), 2015)
 
 Trong 2 thập niên gần đây, nhiều nghiên cứu đã chứng minh tính khả thi và hiệu quả của điều trị bảo tồn không mổ (bằng kháng sinh và theo dõi) trong VRT cấp. Tuy vậy, các phân tích gộp mới nhất cho thấy: nếu định nghĩa thành công của điều trị không mổ là “giảm triệu chứng VRT mà không có biến chứng hay tái phát cần phải can thiệp về sau” thì tỷ lệ thành công có thể 77- 95%, nhưng sau 1 năm sẽ giảm chỉ còn 62-
 
@@ -442,7 +442,7 @@ Xu hướng điều trị áp xe ruột thừa hiện nay trên Y văn là đi�
 - Áp xe ruột thừa > 4-6 cm: điều trị kháng sinh phối hợp chọc hút/dẫn lưu, nếu không đỡ thì mổ.
 - Áp xe ruột thừa ≥ 7 cm, áp xe giữa các quai ruột: nhiều khả năng thất bại với điều trị bảo tồn, nên mổ.
 
-Gần đây hơn, đề xuất của Richmond [9] không nhắc tới kích thước ổ áp xe nữa. Áp xe ruột thừa mà trên CLVT thấy có thể dẫn lưu qua da được thì điều trị bằng chọc hút/dẫn lưu kết hợp kháng sinh. Nếu thấy không thể dẫn lưu qua da được về mặt kỹ thuật thì mổ dẫn lưu kết hợp kháng sinh. Áp xe ruột thừa tiểu khung thì có thể dẫn lưu ngả trực tràng hay âm đạo. Tác giả không nhấn mạnh đến yêu cầu phải cắt ruột thừa và cho rằng với mục đích chỉ dẫn lưu áp xe thì mổ nội soi cũng là một lựa chọn hữu ích.
+Gần đây hơn, đề xuất của Richmond không nhắc tới kích thước ổ áp xe nữa. Áp xe ruột thừa mà trên CLVT thấy có thể dẫn lưu qua da được thì điều trị bằng chọc hút/dẫn lưu kết hợp kháng sinh. Nếu thấy không thể dẫn lưu qua da được về mặt kỹ thuật thì mổ dẫn lưu kết hợp kháng sinh. Áp xe ruột thừa tiểu khung thì có thể dẫn lưu ngả trực tràng hay âm đạo. Tác giả không nhấn mạnh đến yêu cầu phải cắt ruột thừa và cho rằng với mục đích chỉ dẫn lưu áp xe thì mổ nội soi cũng là một lựa chọn hữu ích.
 
 Thực tế, nhiều phẫu thuật viên hiện nay có thể mổ nội soi điều trị áp xe ruột thừa với nội dung vừa dẫn lưu mủ vừa cắt ruột thừa (hay phần ruột thừa còn lại) nếu bóc tách thấy thuận lợi, để kiểm soát ổ nhiễm trong cùng một lần mổ. Đương nhiên, để giảm thiểu tổn thương và biến chứng, mổ nội soi cho áp xe ruột thừa phải đòi hỏi kỹ năng và kinh nghiệm ở mức cao hơn cắt ruột thừa thông thường.
 
@@ -450,28 +450,28 @@ Thực tế, nhiều phẫu thuật viên hiện nay có thể mổ nội soi đ
 
 Đám quánh ruột thừa được xem như một hàng rào cơ học và sinh học quanh ruột thừa viêm nên không có chỉ định mổ cấp cứu. Mổ lúc này vừa không thực sự cần thiết, vừa có nguy cơ làm tổn thương các quai ruột viêm dính bết trong đám quánh và làm nhiễm khuẩn lan rộng trong xoang phúc mạc. Mục tiêu điều trị là giúp bệnh nhân kiểm soát tình trạng nhiễm khuẩn, theo dõi diễn tiến của đám quánh. Nếu áp xe hóa thì can thiệp thủ thuật hay phẫu thuật, còn nếu triệu chứng giảm dần (88-95% trường hợp) thì có thể lên kế hoạch mổ “nguội” để cắt bỏ ruột thừa, thường là sau khoảng 6-12 tuần. Tuy nhiên, gần đây, nhiều tác giả cũng đề nghị xem xét lại việc mổ cắt ruột thừa thường quy sau điều trị đám quánh ruột thừa, vì tỷ lệ VRT tái phát thực sự cũng không cao, chỉ 7-15% trường hợp. Để tránh bỏ sót một số ít trường hợp ung thư manh tràng hay đại tràng bị chẩn đoán nhầm với đám quánh ruột thừa, cần soi đại tràng kiểm tra lại sau 1 tháng điều trị.
 
-# 7. BIẾN CHỨNG SAU MỔ
-## 7.1. Nhiễm khuẩn vết mổ
+# BIẾN CHỨNG SAU MỔ
+## Nhiễm khuẩn vết mổ
 
 Là biến chứng thường gặp nhất của mổ mở cắt ruột thừa. Nếu mổ sớm khi ruột thừa chưa thủng, với kháng sinh dự phòng trước mổ, tỷ lệ nhiễm khuẩn vết mổ là <5%. Tỷ lệ nhiễm khuẩn vết mổ trong cắt ruột thừa nội soi thấp hơn đáng kể so với mổ mở (0,34% so với 0,59%) bởi vì vết đặt trocar ngắn, da và thành bụng được cách ly khỏi dịch bẩn trong ổ bụng bằng các trocar.
 
-## 7.2. Các biến chứng khác liên quan lỗ trocar
+## Các biến chứng khác liên quan lỗ trocar
 
 Ngoài nhiễm khuẩn vết mổ, có thể có biến chứng thoát vị, chảy máu lỗ trocar hay tụ máu thành bụng do trocar hố chậu phải đâm xuyên bó mạch thượng vị dưới.
 
-## 7.3. Chảy máu trong ổ bụng
+## Chảy máu trong ổ bụng
 
 Nguyên nhân là do lỗi kỹ thuật khi xử lý động mạch ruột thừa (tụt chi/clip động mạch ruột thừa), hiếm khi chảy máu từ các chỗ bóc tách (mạc Told, mạc nối lớn). Đa số các trường hợp phải mổ lại.
 
-## 7.4. Xì mỏm ruột thừa
+## Xì mỏm ruột thừa
 
 Có nhiều nguyên nhân gây xì mỏm ruột thừa. Các lỗi kỹ thuật như tụt nơ chỉ, bung clip thường gây xì mỏm ruột thừa sớm sau mổ và đưa đến bệnh cảnh viêm phúc mạc hậu phẫu, phải mổ lại. Có khi xì mỏm ruột thừa xảy ra muộn, gây áp xe tồn lưu trong ổ bụng hay gây rò manh tràng.
 
-## 7.5. Áp xe tồn lưu
+## Áp xe tồn lưu
 
 Đa số do không làm sạch xoang phúc mạc. Đôi khi, do không cắt hết ruột thừa, mỏm ruột thừa còn lại có thể viêm tiếp diễn gây áp xe tồn lưu. Tỷ lệ áp xe tồn lưu sau mổ nội soi cao hơn so với mổ mở (4,6% so với 1%).
 
-## 7.6. Tắc ruột sau mổ
+## Tắc ruột sau mổ
 
 Tắc ruột có thể xảy ra sớm trong kỳ hậu phẫu. Nguyên nhân là do không làm sạch xoang phúc mạc trong khi mổ. Nhiều trường hợp tắc ruột sớm là biểu hiện của áp xe tồn.
 
@@ -582,11 +582,11 @@ Yếu tố nguy cơ của loét dạ dày tá tràng gồm: nhiễm H. pylori, d
 
 Trước đây, tăng tiết acid ở dạ dày được cho là nguyên nhân chính gây loét dạ dày tá tràng. Tuy nhiên, chúng ta cần hiểu đúng về mối liên quan giữa acid và loét dạ dày tá tràng này vì không phải mọi trường hợp loét đều liên quan đến tăng acid dạ dày.
 
-## 2.1. Loét tá tràng
+## Loét tá tràng
 
 Khi đo acid dạ dày ở những bệnh nhân loét tá tràng và những người bình thường chúng ta thấy có một khoảng trùng lấp lớn. 70% bệnh nhân loét tá tràng có lượng tiết acid dạ dày trong giới hạn bình thường. Nhìn chung, mức acid dạ dày tự nó không cung cấp nhiều thông tin và test tiết acid dạ dày có rất ít giá trị trong chẩn đoán loét tá tràng. Tuy nhiên, khi có bất kỳ yếu tố nào gây kích thích tiết acid thì những bệnh nhân loét tá tràng sẽ tiết nhiều acid dạ dày hơn người bình thường.
 
-## 2.2. Loét dạ dày
+## Loét dạ dày
 
 Ở bệnh nhân loét dạ dày, sự tiết acid rất thay đổi. Để khái quát hóa các dạng loét dạ dày và sự tiết acid, các tác giả thường sử dụng bảng phân loại Johnson cải biên. Phân loại Johnson cải biên gồm 5 típ, với 4 típ được minh họa và mô tả trong hình 1 và típ V là loét lan tỏa ở bất kỳ vị trí nào của dạ dày. Loét típ I thường gặp nhất, chiếm 60% loét lành tính của dạ dày, loét típ I không liên quan đến tăng acid dạ dày, bệnh nhân loét típ I có acid dạ dày bình thường hoặc giảm. Loét típ II và III có liên quan đến acid dạ dày bình thường hoặc tăng. Tương tự loét típ I, loét típ IV cũng không liên quan đến tăng acid dạ dày. Loét típ V là loét lan tỏa ở bất kỳ vị trí nào của dạ dày thường liên quan đến dùng thuốc NSAID hay steroid.
 
@@ -594,51 +594,51 @@ Trong các vị trí loét dạ dày, thủng thường gặp nhất là vị tr
 
 [Hình: Phân loại Johnson cải biên. A, típ I: Loét gần khuyết góc bờ cong nhỏ. B, típ II: Loét đồng thời ở gần khuyết góc bờ cong nhỏ và ở tá tràng. C, típ III: Loét tiền môn vị. D, típ IV: Loét phần cao của bờ cong nhỏ.]
 
-## 3. YẾU TỐ THUẬN LỢI CỦA THỦNG LOÉT DẠ DÀY TÁ TRÀNG
+## YẾU TỐ THUẬN LỢI CỦA THỦNG LOÉT DẠ DÀY TÁ TRÀNG
 
-### 3.1. Nhiễm *Helicobacter pylori*
+### Nhiễm *Helicobacter pylori*
 
 Nhiễm *H. pylori* là yếu tố nguy cơ quan trọng gây loét dạ dày tá tràng. Có đến 60% đến 70% bệnh nhân thủng loét dạ dày tá tràng bị nhiễm *H. pylori*. Ở những bệnh nhân thủng loét dạ dày tá tràng không có tiền căn dùng thuốc kháng viêm non-steroid, tỷ lệ này cao đến 80% đến 90%.
 
-### 3.2. Dùng kháng viêm không steroid (NSAID) kéo dài
+### Dùng kháng viêm không steroid (NSAID) kéo dài
 
 Dùng NSAID kéo dài là yếu tố nguy cơ độc lập với nhiễm *H. pylori* trong thủng loét dạ dày tá tràng.
 
-### 3.3. Các yếu tố khác
+### Các yếu tố khác
 
 Mối liên quan giữa stress và thủng loét dạ dày tá tràng vẫn còn đang được nghiên cứu. Tuy nhiên thực tế ghi nhận thủng loét xảy ra tren người bệnh có nhưng yếu tố stress như: trong giai đoạn hậu phẫu của phẫu thuật lớn phức tạp, bỏng nặng, tổn thương hệ thần kinh trung ương.
 
 Các yếu tố nguy cơ khác gồm: dùng aspirin kéo dài (ngay cả ở liều thấp), dùng corticoid kéo dài và hút thuốc lá.
 
-## 4. DIỄN TIẾN CỦA THỦNG LOÉT DẠ DÀY TÁ TRÀNG
+## DIỄN TIẾN CỦA THỦNG LOÉT DẠ DÀY TÁ TRÀNG
 
 Năm 1997, Silen mô tả 3 giai đoạn lâm sàng của thủng loét dạ dày tá tràng:
 
-### 4.1. Giai đoạn 1: viêm phúc mạc hóa học
+### Giai đoạn 1: viêm phúc mạc hóa học
 
 Trong những giờ đầu, dịch do vết thủng acid cao chảy vào trong phúc mạc gây viêm phúc mạc hóa học (có thể có hoặc không có vi khuẩn). Cần nhớ rằng dịch acid dạ dày có tính acid, gây tan máu và gây tổn thương tế bào da, tá tràng. Việc chảy dịch tiêu hóa ra ở bụng thường lan tỏa hoặc chỉ khu trú ở vùng bụng trên do định vị của ổ thủng. Mức độ lan tỏa của dịch dạ dày. Trường hợp dịch xuống hố chậu phải có thể gây triệu chứng nhầm với viêm ruột thừa cấp. Ở giai đoạn này, bệnh nhân chưa sốt cũng như bạch cầu tăng, bụng bệnh nhân thường co cứng khắp thật sự thường xảy ra sau 6 giờ.
 
-### 4.2. Giai đoạn 2: giai đoạn trung gian
+### Giai đoạn 2: giai đoạn trung gian
 
 Sau 6-12 giờ, nhiều bệnh nhân giảm đau do ổ thủng đã được dạ dày dịch loãng nên giảm kích thích phúc mạc. Giai đoạn này, bệnh nhân có thể không sốt hoặc sốt nhẹ, dịch tiêu hóa thường lan khắp bụng nhưng đau bụng có thể chỉ khu trú ở vùng phúc mạc thường giảm nhưng bệnh nhân vẫn có thể còn co cứng bụng nhẹ, cảm ứng phúc mạc hoặc đề kháng thành bụng.
 
-### 4.3. Giai đoạn 3: giai đoạn nhiễm khuẩn
+### Giai đoạn 3: giai đoạn nhiễm khuẩn
 
 Sau 12-24 giờ, nhiễm khuẩn ổ bụng xảy ra. Thời gian chính xác sau bao lâu bệnh nhân chuyển từ giai đoạn nhiễm khuẩn thực sự chưa được biết rõ. Do đó, nếu thủng loét dạ dày tá tràng được phẫu thuật sau 12 giờ khỏi phát, cần phải xem đây là phẫu thuật nhiễm khuẩn. Những bệnh nhân đến trễ hơn có thể biểu hiện sốc nhiễm khuẩn, thậm chí tử vong. Sốc nhiễm khuẩn trong giai đoạn sớm cũng có thể xảy ra dù khá hiếm. Giai đoạn này, bệnh nhân thường có mạch nhanh, sốt, huyết áp bình thường hoặc giảm, bụng thường không quá co cứng.
 
-## 5. SINH LÝ BỆNH CỦA VIÊM PHÚC MẠC CẤP DO THỦNG LỖT DẠ DÀY TÁ TRÀNG
+## SINH LÝ BỆNH CỦA VIÊM PHÚC MẠC CẤP DO THỦNG LỖT DẠ DÀY TÁ TRÀNG
 
 Khi loét dạ dày tá tràng thủng sẽ gây viêm phúc mạc thứ phát). Viêm phúc mạc tiến nặng dần. Đây là một nhiễm khuẩn nặng và gây tử vong cao nếu không điều trị kịp thời và tích cực. Mức độ diễn tiến nhanh chậm của bệnh có liên quan đến lượng lớn thể tích dịch thoát khỏi lòng mạch vào khoảng kẽ và sự xâm nhập của vi khuẩn từ ống tiêu hóa vào cơ thể này dẫn đến giảm thể tích trong lòng mạch và sốc nhiễm khuẩn. Nếu không điều trị kịp thời sẽ dẫn đến suy đa tạng. Chẩn đoán sớm, hồi sức tích cực và can thiệp phẫu thuật kịp thời là những yếu tố cơ bản giúp làm giảm tỷ lệ biến chứng và tử vong.
 
 Khi viêm phúc mạc xảy ra, một chuỗi các phản ứng xảy ra tại chỗ và toàn thân như sau:
 
-## 5.1. Đáp ứng tại chỗ
+## Đáp ứng tại chỗ
 
 Đáp ứng viêm tại chỗ của phúc mạc tương tự như ở những mô khác. Ngoài ra, những tế bào lót bề mặt phúc mạc có khả năng xuất tiết cũng như hấp thu rất lớn. Tại vị trí kích thích, có xuất tiết dịch vào ổ bụng. Khác với thanh dịch thông thường, dịch xuất tiết này có lượng protein cao (>3 g/dL) và nhiều tế bào mà chủ yếu là bạch cầu đa nhân trung tính để thực bào và tiêu diệt vi sinh vật. Dịch xuất tiết có chứa fibrinogen tổng hợp nên dạng chất xuất tiết có fibrin trên bề mặt phúc mạc viêm. Chất xuất tiết này gây dính các quai ruột, mạc treo và mạc nối lân cận lớn lại với nhau nhằm mục đích khu trú hóa ổ viêm phúc mạc. Sự khu trú hóa này trở nên thuận lợi hơn nữa nhờ vào sự giảm nhu động của các quai ruột lân cận. Mức độ và tốc độ lan rộng của nhiễm khuẩn trong ổ bụng phụ thuộc vào thể tích và bản chất của chất xuất tiết và hiệu quả của quá trình khu trú hóa ổ nhiễm.
 
 Cơ chế tự vệ của phúc mạc được kích hoạt biểu hiện bởi hiện tượng mạc nối lớn và ruột bao bọc dịch dạ dày giúp kiểm soát được quá trình viêm nhiễm, bệnh có thể tự ổn định. Một khả năng thứ hai có thể xảy ra là sự hình thành các ổ áp xe. Khả năng thứ ba có thể xảy ra là khi cơ chế tự vệ của phúc mạc và toàn thân không thể khu trú hóa ổ viêm nhiễm gây viêm phúc mạc lan tỏa. Những yếu tố thuận lợi của viêm phúc mạc lan tỏa gồm: Độc lực mạnh của vi khuẩn, mức độ lây nhiễm ban đầu lớn và thời gian nhiễm kéo dài, bệnh nhân giảm miễn dịch.
 
-## 5.2. Đáp ứng toàn thân
+## Đáp ứng toàn thân
 
 Viêm phúc mạc không chỉ gây thay đổi tại phúc mạc mà còn rộng khắp cơ thể:
 
@@ -653,15 +653,15 @@ Viêm phúc mạc không chỉ gây thay đổi tại phúc mạc mà còn rộn
 
 - **Chuyển hóa:** trong vài ngày đầu viêm phúc mạc, cơ thể tăng tiết cortisol nhưng sau đó mức tiết cortisol về lại bình thường. Sự tăng nhu cầu năng lượng do nhiễm khuẩn sẽ làm giảm nhanh dự trữ glycogen của cơ thể, dẫn đến dị hóa protein (cơ) và mỡ gây sụt cân nhanh ở bệnh nhân nhiễm khuẩn nặng. Nhiễm khuẩn ổ bụng kéo dài sẽ gây suy mòn. Cơ thể không thể sinh thêm nhiệt gây hạ thân nhiệt. Bệnh nhân kiệt sức và có thể tử vong.
 
-## 6. LÂM SÀNG
+## LÂM SÀNG
 
 Sau đây là triệu chứng điển hình của một trường hợp thủng loét mặt trước dạ dày tá tràng (lỗ thủng mặt trước dạ dày tá tràng sẽ thông với túi lớn phúc mạc). Trong trường hợp thủng mặt sau dạ dày tá tràng, lỗ thủng thông vào túi nhỏ phúc mạc, triệu chứng thường mơ hồ.
 
-### 6.1. Dấu hiệu toàn thân
+### Dấu hiệu toàn thân
 
 Bệnh nhân có hội chứng đáp ứng viêm toàn thân gồm: Mạch nhanh, sốt và thở nhanh. Bệnh nhân đến trễ có tình trạng nhiễm khuẩn nhiễm độc với huyết áp tụt, thiểu niệu hoặc vô niệu và rối loạn tri giác gây khó khăn cho việc khám bệnh.
 
-### 6.2. Triệu chứng cơ năng
+### Triệu chứng cơ năng
 
 Đau đột ngột, dữ dội như dao đâm ở $\frac{1}{2}$ trên bụng là triệu chứng đầu tiên của thủng loét dạ dày tá tràng mà người khám cần khai thác được để biết chính xác thời điểm khởi phát. Đau sau đó lan ra khắp bụng và thường khiến bệnh nhân gồng cứng bụng.
 
@@ -703,7 +703,7 @@ dày. Tuy nhiên, phương pháp này ngày nay rất ít được sử dụng v
 
 [Hình: Hình ảnh X quang bụng nghiêng trái của bệnh nhân nam, 79 tuổi, thủng mặt trên sau hành tá tràng ngày thứ 3. Dấu * cho thấy hình ảnh hơi tự do giữa thành bụng phải và gan của bệnh nhân.]
 
-## 7.2.2. Chụp cắt lớp vi tính bụng
+## Chụp cắt lớp vi tính bụng
 
 Với sự tiến bộ của kỹ thuật chụp cắt lớp vi tính (CLVT) nhiều đầu dò, tỷ lệ phát hiện hơi tự do ổ bụng của chụp CLVT trong thủng loét dạ dày tá tràng lên đến 95% đến 98%. Hình ảnh hơi tự do trong ổ bụng trên chụp CLVT thường xung quanh gan và dạ dày. Trong trường hợp bệnh nhân được cho uống cản quang tan trong nước, chụp CLVT có thể phát hiện rất nhạy hình ảnh cản quang hay hơi tự do thoát vào trong ổ bụng.
 
@@ -770,7 +770,7 @@ Một cách cụ thể, điều trị ban đầu gồm:
 - Sử dụng giảm đau ngay sau khi bệnh nhân được thăm khám.
 Phần lớn các trường hợp thủng loét dạ dày tá tràng cần phải phẫu thuật cấp cứu, một số rất ít các bệnh nhân có thể xem xét điều trị bảo tồn không mổ.
 
-## 10.3. Phẫu thuật điều trị thủng
+## Phẫu thuật điều trị thủng
 
 Trước đây, thủng loét dạ dày tá tràng được điều trị bằng phẫu thuật khâu lỗ thủng kết hợp phẫu thuật giảm tiết acid. Khâu lỗ thủng có thể được thực hiện bằng cách khâu đơn thuần hoặc có đệm mạc nối lớn (hình 5). Nội dung của phẫu thuật khâu thủng loét dạ dày tá tràng:
 
@@ -1132,7 +1132,7 @@ Thần kinh thực vật và thần kinh nội tại (intrinsic) chi phối ho�
 
 Ngoài ra, tại lớp cơ vòng ở đoạn giữa bờ cong lớn dạ dày có tế bào kẽ Cajal làm nhiệm vụ phát nhịp. Hoạt động điện của nó lan truyền đến các tế bào cơ lân cận là cơ sở phát sinh và lan truyền sóng nhu động.
 
-## 1.2. Sinh lý vận động dạ dày
+## Sinh lý vận động dạ dày
 
 Dạ dày là một đoạn của ống tiêu hóa, có chức năng bài tiết và vận động, trong đó vận động là chức năng chủ yếu, chịu sự chi phối của các kích thích tại dạ dày và ngoài dạ dày. Ngoài dạ dày, chủ yếu từ thần kinh X thông qua các chất dẫn truyền thần kinh như nitric oxide, VIP (vasoactive intestinal peptide). Tại dạ dày là từ đám rối thần kinh nội tại, chủ đạo trong việc phối hợp, đồng vận nhu động dạ dày với các đoạn ống tiêu hóa khác. Các tế bào Cajal ở dạ dày phát nhịp và phối hợp hoạt động với các tế bào Cajal ở đoạn đầu ruột non để tạo nên nhu động dạ dày - ống tiêu hóa.
 
@@ -1170,9 +1170,9 @@ Hoạt động điện cơ: ở trạng thái nghỉ, mọi tế bào cơ trơn 
 
 Phần dưới của dạ dày tống xuất được nhờ 2 cơ chế: (1). chênh lệch tần số sóng chậm ở giữa các vùng (thân vị > hang vị > môn vị) và (2). khác biệt về tốc độ lan truyền sóng nhu động giữa các vùng (4 cm / giây ở phần dưới của hang vị, 0,5 cm /giây ở thân vị).
 
-## 1.3. Sinh lý bệnh
+## Sinh lý bệnh
 
-### 1.3.1. Sinh lý bệnh hội chứng ứ đọng dạ dày:
+### Sinh lý bệnh hội chứng ứ đọng dạ dày:
 
 Phức hợp sóng nhu động gồm 3 giai đoạn liên tiếp: giai đoạn 1 yên lặng; giai đoạn 2 co bóp chậm, nhẹ, không đều; giai đoạn 3 co bóp mạnh, nhanh và đều. Rối loạn tống xuất dạ dày gồm nhịp chậm, nhịp nhanh, tăng hay giảm cường độ co, không có hoặc giảm giai đoạn 3, gián đoạn giai đoạn 3, sóng nhu động ngược. Hoạt động cơ học của dạ dày liên quan chủ yếu đến sóng chậm nên bất kỳ nguyên nhân nào làm rối loạn hoạt động sóng chậm đều gây rối loạn tống xuất dạ dày.
 
@@ -1217,13 +1217,13 @@ sau phẫu thuật
 
 Thường nhất là vô căn 36%, rồi đến đái tháo đường 29% và sau phẫu thuật 13%. Ngoài ra, còn có nguyên nhân từ bệnh mô liên kết, thần kinh, nội tiết.
 
-### 2.2.1. Vô căn
+### Vô căn
 
 Thường gặp nhất, 36% không xác định được nguyên nhân, 30 - 50% số này có thể có tiền căn nhiễm siêu vi (thủy đậu, Zona, Epstein-Barr, cytomegalovirus, rotavirus, virus Norwalk, virus Hawaii và cả HIV). Giả thuyết cho rằng virus gây tổn thương đám rối thần kinh nội tại, tế bào cơ trơn, tế bào kẽ Cajal gây rối loạn chức năng thần kinh và/hoặc cơ trơn dạ dày.
 
 Gần đây, người ta tranh cãi về mối liên hệ giữa *H. pylori* và ứ đọng dạ dày vô căn. Một số nghiên cứu ghi nhận tần suất ứ đọng dạ dày tăng ở bệnh nhân *H. pylori* (+), số khác thì không. Một số tác giả chứng minh tiệt trừ *H. pylori* giúp cải thiện ứ đọng dạ dày, số khác thì không.
 
-### 2.2.2. Đái tháo đường
+### Đái tháo đường
 
 Ước tính 6% người trưởng thành mắc bệnh đái tháo đường. Sau 10 - 20 năm biểu hiện lâm sàng rõ sẽ có 30 - 60% xuất hiện triệu chứng thần kinh tự chủ ở tạng (visceral autonomic neuropathy), trong đó có ứ đọng dạ dày (tỷ lệ gặp giữa đái tháo đường loại 1 và 2 là bằng nhau). Tuy nhiên, không thấy mối liên quan giữa ứ đọng dạ dày và bệnh thần kinh tự chủ có biểu hiện lâm sàng (clinical autonomic neuropathy).
 
@@ -1231,7 +1231,7 @@ Chưa rõ cơ chế gây giảm nhu động dạ dày ở bệnh nhân đái th�
 
 Rối loạn chức năng giao cảm, giảm đáp ứng cơ trơn dạ dày, bất thường lượng đường trong máu góp phần vào cơ chế bệnh sinh. Thực tế ghi nhận tăng đường huyết ở người không bệnh lý thần kinh, có thể làm thay đổi các cơn co thắt bình thường ở hang vị. Tăng đường huyết làm chậm quá trình tống xuất cả thức ăn lỏng lẫn đặc, khi đường huyết về mức bình thường thì quá trình này cũng trở lại bình thường. Hạ đường huyết gây tăng tống xuất thức ăn lỏng. Tăng đường huyết còn liên quan đến chức năng cảm giác dạ dày, tăng nặng triệu chứng như buồn nôn.
 
-### 2.2.3. Sau phẫu thuật
+### Sau phẫu thuật
 
 Các phẫu thuật thường gây ứ đọng dạ dày nhất: cắt thần kinh X, cắt dạ dày, cuộn đáy vị (fundoplication), ghép phổi, ghép tim... được nghĩ do tổn thương thần kinh X (đoạn ngực – bụng), thần kinh nội tại, đám rối mạc treo (nhất là quai hỗng tràng đầu tiên trong phẫu thuật tụy).
 
@@ -1239,7 +1239,7 @@ Các phẫu thuật thường gây ứ đọng dạ dày nhất: cắt thần ki
 - **Cắt dạ dày, nối vị - tràng Roux-en-Y**: sau mổ, một số bệnh nhân buồn nôn, nôn mà không thể chữa khỏi, trong đó một số có tình trạng ứ đọng dạ dày nhưng chưa hiểu rõ cơ chế bệnh sinh.
 - **Phẫu thuật khác**: cuộn đáy vị, cắt dạ dày điều trị béo phì, cắt thực quản, ghép tim - phổi, cắt khối tá tụy bảo tồn môn vị (pylorus preserving Whipple), phẫu thuật Puestow-Gillesby, cắt túi mật.
 
-### 2.2.4. Nguyên nhân khác
+### Nguyên nhân khác
 
 - Nguyên nhân phối hợp: trào ngược dạ dày - thực quản (10%), viêm teo dạ dày (chỉ ứ đọng chất rắn), táo bón nguyên phát, hội chứng cận ung (ung thư tụy không gây tắc, ung thư phổi tế bào nhỏ, ung thư vú... dẫn đến ứ đọng dạ dày, giả tắc ruột nghi do cơ chế miễn dịch), xạ trị vùng bụng.
 - Bệnh xơ cứng hệ thống: khi có triệu chứng ở dạ dày, người bệnh cũng thường có triệu chứng rõ ở da, phổi và thực quản. Hiếm khi gây buồn nôn và nôn nhưng làm nặng thêm triệu chứng trào ngược dạ dày - thực quản. Một số trường hợp nặng, ứ đọng dạ dày gây giảm cân, suy dinh dưỡng.
@@ -1247,11 +1247,11 @@ Các phẫu thuật thường gây ứ đọng dạ dày nhất: cắt thần ki
 - Bệnh tâm thần: trầm cảm, chứng chán ăn/cuồng ăn, chứng nhai lại, thuốc hướng tâm thần (gây loạn nhịp dạ dày). Khó phân biệt triệu chứng do rối loạn vận động dạ dày và do rối loạn ăn uống.
 - Rối loạn nội tiết và chuyển hóa: ứ đọng dạ dày và giả tắc ruột có thể gặp trong nhược giáp, nhược cận giáp, cường cận giáp (cường giáp thì tống xuất dạ dày bình thường), xơ gan tăng áp cửa, suy tụy mạn, mang thai, suy thận mạn (có lọc máu hoặc không), rượu, thuốc lá, thuốc phiện.
 
-### 2.3. Lâm sàng
+### Lâm sàng
 
 Triệu chứng ở nhiều mức độ là biểu hiện của tình trạng ứ đọng dạ dày, không đặc hiệu, khá giống và chồng lấp với triệu chứng của các bệnh lý khác như chứng khó tiêu chức năng (functional dyspepsia), hẹp môn vị, trào ngược dạ dày - thực quản, viêm loét dạ dày...
 
-### 2.3.1. Triệu chứng cơ năng
+### Triệu chứng cơ năng
 
 - Buồn nôn 98%: thường gặp nhất, tăng lên sau bữa ăn.
 - Nôn 68%: nôn khan hoặc thức ăn chưa được tiêu hóa, thức ăn cũ của bữa ăn trước đó.
@@ -1259,7 +1259,7 @@ Triệu chứng ở nhiều mức độ là biểu hiện của tình trạng �
 - Đau bụng 50-90%: không rõ ràng (trừ khi do một nguyên nhân thực thể khác), thường là cảm giác khó chịu, căng tức/đầy bụng, nhất là sau bữa ăn.
 - Bụng lớn: có khi bệnh nhân thấy bụng mình lớn lên, nhất là sau bữa ăn.
 
-### 2.3.2. Triệu chứng thực thể
+### Triệu chứng thực thể
 
 Thường không phát hiện bất thường khi thăm khám, một vài trường hợp có triệu chứng ứ đọng rõ. Nên khám lúc sáng sớm, người bệnh nhịn ăn qua đêm. Ngoài ra, có thể phát hiện triệu chứng bệnh nền (xơ cứng da, hồng ban cánh bướm, triệu chứng thần kinh...).
 
@@ -1268,16 +1268,16 @@ Thường không phát hiện bất thường khi thăm khám, một vài trư�
 - Có khi sờ thấy một khối vùng thượng vị (u bã thức ăn).
 - Bụng lõm lòng thuyền: khá hiếm gặp trong hội chứng ứ đọng dạ dày.
 
-### 2.3.3. Triệu chứng toàn thân
+### Triệu chứng toàn thân
 
 - Mất nước: nhịp tim nhanh, hạ huyết áp tư thế đứng. Da niêm khô, tiểu ít, mắt trũng gợi ý mất nước nặng cần nhập viện sớm, hồi sức.
 - Sụt cân, suy dinh dưỡng: ở giai đoạn muộn.
 
 Triệu chứng toàn thân rõ khi bệnh kéo dài, nhập viện muộn. Ngoài ra, có thể có triệu chứng của bệnh lý nền.
 
-## 2.4. Cận lâm sàng
+## Cận lâm sàng
 
-### 2.4.1. Xét nghiệm máu
+### Xét nghiệm máu
 
 Hiện nay, chưa xét nghiệm máu nào có độ nhạy và chuyên biệt giúp chẩn đoán bệnh, chủ yếu là đánh giá tình trạng mất nước - điện giải, suy dinh dưỡng và chẩn đoán bệnh nền. Có tình trạng cô đặc máu nên kết quả xét nghiệm máu không chính xác, cần đánh giá lại sau bù đủ dịch. Các xét nghiệm được khuyến cáo:
 
@@ -1308,7 +1308,7 @@ Cần ngưng các thuốc ảnh hưởng đến tống xuất dạ dày trước
 
 và nguyên nhân thần kinh (đái tháo đường, bệnh thần kinh tự trị vô căn, bệnh thần kinh do ứ đọng amyloid). Nguyên nhân cơ trơn có biên độ co bóp thấp, nguyên nhân thần kinh thì biên độ bình thường nhưng rối loạn phối hợp vận động giữa các vùng, các giai đoạn trong phức hợp sóng nhu động. Chỉ định đo áp lực dạ dày tá tràng: các biện pháp điều trị tiêu chuẩn đã thất bại; dự kiến phẫu thuật; buồn nôn không giải thích được.
 
-### 2.4.6. Các phương pháp khác
+### Các phương pháp khác
 
 Siêu âm: được dùng ngày càng nhiều, chỉ khảo sát tống xuất chất lỏng, không khảo sát được thức ăn đặc (do tính chất phản âm). Siêu âm 3 chiều chính xác hơn.
 
@@ -1330,21 +1330,21 @@ Nội soi viên nang (wireless motility capsule): trong quá trình di chuyển,
 
 - Có vài lưu ý: (1). Rối loạn nhịp dạ dày có thể có hoặc không liên quan đến ứ đọng dạ dày. (2). Cả rối loạn nhịp và ứ đọng có thể không diễn ra liên tục, làm tăng thêm sự phức tạp trong chẩn đoán, điều trị và theo dõi bệnh nhân.
 
-# 2.5. Chẩn đoán
-## 2.5.1. Chẩn đoán xác định
+# Chẩn đoán
+## Chẩn đoán xác định
 - Triệu chứng gợi ý: buồn nôn, nôn, no sớm, đầy - căng tức bụng sau ăn, sụt cân... không giúp phân biệt có hoặc không ứ đọng dạ dày.
 
 - Nội soi dạ dày – tá tràng, X quang dạ dày là phương tiện chẩn đoán đầu tay. Sau khi loại trừ nguyên nhân cơ học, cần nghĩ đến hội chứng ứ đọng dạ dày. Để xác định chẩn đoán, cần xạ hình tống xuất dạ dày (và/hoặc thử nghiệm hơi thở, nội soi viên nang nếu có điều kiện).
 
 Những trường hợp vô căn khó chẩn đoán nhất, dễ bị bỏ qua, nhất là khi triệu chứng ứ đọng ở mức độ nhẹ. Nghi ngờ, có nghĩ đến mới có thể chẩn đoán được bệnh. Nhiều trường hợp chỉ biểu hiện bằng đau thượng vị và cần phải loại bệnh lý thường gặp hơn là viêm loét dạ dày. Nếu nghi ngờ sang thương đoạn ống tiêu hóa khác thì chụp lưu thông ruột, nội soi viên nang.
 
-### 2.5.2. Chẩn đoán nguyên nhân
+### Chẩn đoán nguyên nhân
 
 Thường gặp nhất là vô căn, rồi đến đái tháo đường và sau phẫu thuật dạ dày. Ngoài ra, còn có bệnh mô liên kết, thần kinh, nội tiết. Hỏi kỹ bệnh sử và thăm khám cẩn thận là rất quan trọng để chẩn đoán nguyên nhân. Lưu ý các triệu chứng của đái tháo đường, phẫu thuật dạ dày, bệnh thần kinh, khối u, bệnh mô liên kết (xơ cứng hệ thống), bệnh thoái hóa thần kinh (Parkinson), bệnh nội tiết.
 
 Những nguyên nhân dễ chẩn đoán nhất là đái tháo đường (bệnh sử, thử đường huyết, HbA1C), sau phẫu thuật dạ dày (nội soi dạ dày, chụp lưu thông dạ dày – hỗng tràng). Tìm không thấy các nguyên nhân khả dĩ thì nghĩ đến vô căn.
 
-### 2.5.3. Chẩn đoán mức độ
+### Chẩn đoán mức độ
 
 Phân độ triệu chứng ứ đọng dạ dày giúp đánh giá mức độ nặng nhẹ và là căn cứ để đánh giá hiệu quả điều trị. Dùng phổ biến là thang điểm GCSI (Gastroparesis Cardinal Symptom Index), bảng câu hỏi gồm 3 nhóm triệu chứng nổi bật trong 2 tuần qua. PAGI-SYM (Patient Assessment of Gastrointestinal Symptoms questionnaire) thì gồm 24 triệu chứng tiêu hóa trong 2 tuần qua. Ứ đọng dạ dày do đái tháo đường thì dùng DGSSD (Diabetic Gastroparesis Symptom Severity Diary).
 
@@ -1384,22 +1384,22 @@ Dưới đây là thang điểm GCSI. Tổng điểm là điểm trung bình c�
 
 - Hướng nghiên cứu mới: tiêm botulinum vào môn vị (do tăng trương lực môn vị), đặt máy tạo nhịp dạ dày, thuốc mới (sildenafil, levosulpiride, loxiglumide, clonidine, tegaserod, clarithromycin).
 
-# 3. HẸP MÔN VỊ
+# HẸP MÔN VỊ
 
-## 3.1. Dịch tễ
+## Dịch tễ
 Khó xác định chính xác tần suất mắc mới (incidence). Nhiều thập niên trước, 6 - 20% trường hợp phẫu thuật dạ dày là do hẹp môn vị. Những năm gần đây, tần suất mắc mới và điều trị phẫu thuật đã giảm hẳn do bệnh viêm loét dạ dày tá tràng, nguyên nhân chính gây hẹp môn vị đã được điều trị hiệu quả.
 
-## 3.2. Nguyên nhân
+## Nguyên nhân
 Những năm 1970, chủ yếu là nguyên nhân lành tính, ung thư chỉ chiếm 10 - 39%. Tuy nhiên gần đây, hẹp môn vị do nguyên nhân ác tính tăng dần, chiếm 50 - 80%.
 
-### 3.2.1. Nguyên nhân ác tính
+### Nguyên nhân ác tính
 Ung thư hang vị: là nguyên nhân thường gặp nhất, 11 - 35%. Gần đây, nguyên nhân này có xu hướng giảm do tỷ lệ ung thư ở phần trên dạ dày tăng dần, nhất là ở các nước phát triển.
 
 Ung thư đầu tụy: có tần suất cao nhất trong ung thư khối tá tụy. Khối u xâm lấn tá tràng, hang môn vị gây hẹp - tắc lối ra dạ dày, 15 - 25% nguyên nhân. Ngoài hẹp môn vị, còn kèm tắc mật.
 
 Các nguyên nhân ác tính khác: hiếm gặp, gồm lymphoma dạ dày, ung thư nhú Vater, ung thư túi mật hoặc đường mật xâm lấn, ung thư tá tràng, u thần kinh nội tiết ở dạ dày (carcinoid), ung thư nơi khác xâm lấn, di căn đến vùng dạ dày tá tràng.
 
-### 3.2.2. Nguyên nhân lành tính
+### Nguyên nhân lành tính
 Loét dạ dày tá tràng:
 - Trước đây, loét dạ dày tá tràng là nguyên nhân chủ yếu, 80 - 90%. Gần đây, tần suất loét dạ dày – tá tràng ngày càng giảm nhờ phát hiện *Helicobacter pylori* và thuốc ức chế bơm proton. Ngày nay, chỉ 2 - 5% viêm loét dạ dày tá tràng có biến chứng hẹp môn vị. Vị trí ổ loét gây hẹp chủ yếu ở hành tá tràng và hang vị.
 - Ở giai đoạn cấp, phản ứng viêm, phù nề và co thắt cạnh ổ loét gây rối loạn vận động ở lối ra dạ dày. Ở giai đoạn mạn tính, ổ loét tạo xơ sẹo gây hẹp, tắc cơ học.
@@ -1425,10 +1425,10 @@ Hóa chất: vô tình hay chủ ý uống acid/kiềm sẽ gây xơ hẹp môn 
 
 Hình 4. Xoắn dạ dày. Chỗ nối thực quản dạ dày thấp hơn bình thường.
 
-### 3.3. Lâm sàng
+### Lâm sàng
 Biểu hiện lâm sàng tùy thuộc nguyên nhân gây hẹp, tính chất tổn thương và giai đoạn bệnh. Sau đây là triệu chứng điển hình của hẹp môn vị do viêm loét dạ dày - tá tràng.
 
-#### 3.3.1. Triệu chứng cơ năng
+#### Triệu chứng cơ năng
 - **Buồn nôn, nôn:** nôn là triệu chứng nổi bật, thường xuất hiện trễ khi nghẽn tắc hoàn toàn. Ở giai đoạn tăng trương lực, nôn từng đợt, nôn muộn nhiều giờ sau ăn, ra thức ăn cũ chưa tiêu hóa (có khi là ngày hôm trước), có thể có màu vàng mật (tắc dưới nhú Vater). Ở giai đoạn mất trương lực, nôn thưa hơn nhưng mỗi lần nôn thì lượng chất nôn rất nhiều. Đôi khi, bệnh nhân chỉ buồn nôn.
 - **Đau bụng:** ở giai đoạn tăng trương lực, đau trên rốn sau ăn (70%) hoặc về đêm, quặn từng cơn, giảm sau nôn. Về sau, đau có thể giảm do dạ dày mất trương lực. Ngoài hẹp môn vị, đau có thể do nguyên nhân gây hẹp với các tính chất của nó (loét, ung thư, viêm tụy, sỏi mật...).
 - **Cảm giác đầy bụng:** ở giai đoạn rất sớm, triệu chứng nôn và đau chưa rõ, bệnh nhân đói, thèm ăn nhưng ăn thì no sớm, cảm giác đầy bụng, căng tức, khó tiêu.
@@ -1437,7 +1437,7 @@ Biểu hiện lâm sàng tùy thuộc nguyên nhân gây hẹp, tính chất t�
 
 Thời gian và tần suất xuất hiện các triệu chứng tùy thuộc vào nguyên nhân. Ung thư hang vị, triệu chứng phổ biến là đau thượng vị liên tục, nôn và sụt cân. Đầy và trướng bụng rõ thường gặp ở nguyên nhân loét dạ dày – tá tràng. Triệu chứng xuất hiện đột ngột thường do sỏi mật, polyp có cuống ở hang vị, xoắn dạ dày. Các nguyên nhân ít gặp khác thường có thời gian diễn tiến âm ỉ, kéo dài. Ngoài ra, thời gian bệnh ở nguyên nhân ác tính ngắn hơn ở nguyên nhân lành tính.
 
-### 3.3.2. Triệu chứng thực thể
+### Triệu chứng thực thể
 
 - Bụng lõm lòng thuyền: trướng vùng trên rốn, xẹp vùng dưới rốn do thức ăn, hơi ứ đọng ở dạ dày, không xuống được ruột non.
 
@@ -1447,7 +1447,7 @@ Thời gian và tần suất xuất hiện các triệu chứng tùy thuộc và
 
 - Dấu Bouveret: rõ ở giai đoạn tăng trương lực, dạ dày tăng co bóp tống xuất thức ăn, là những đợt nhu động nổi cuộn trên rốn, từ dưới sườn trái sang phải (nhìn thấy hoặc cảm giác dưới tay khám).
 
-### 3.3.3. Triệu chứng toàn thân
+### Triệu chứng toàn thân
 
 Triệu chứng toàn thân rõ khi bệnh kéo dài, nhập viện muộn.
 
@@ -1455,9 +1455,9 @@ Triệu chứng toàn thân rõ khi bệnh kéo dài, nhập viện muộn.
 - Dấu mất nước: môi khô, mắt trũng sâu, dấu véo da, tiểu ít và táo bón.
 - Rối loạn tri giác: do hạ $\text{Na}^+$ máu, suy thận (giảm áp suất lọc cầu thận), kiềm chuyển hóa. Có khi tay chân co quắp do hạ $\text{Ca}^{2+}$ máu.
 
-## 3.4. Cận lâm sàng
+## Cận lâm sàng
 
-### 3.4.1. Xét nghiệm máu
+### Xét nghiệm máu
 
 Thường có tình trạng cô đặc máu nên cần đánh giá lại sau khi bù đủ thể tích tuần hoàn.
 
@@ -1467,7 +1467,7 @@ Thường có tình trạng cô đặc máu nên cần đánh giá lại sau khi
 - Chức năng thận: Ure và Creatinin máu tăng, eGFR giảm.
 - Dinh dưỡng: Protid, albumin và pre-albumin máu giảm.
 
-### 3.4.2. Hình ảnh
+### Hình ảnh
 
 Chụp X quang dạ dày: tùy nguyên nhân, giai đoạn bệnh, chiếu hay chụp để có các hình ảnh khác nhau. Sau đây là triệu chứng hình ảnh điển hình của hẹp môn vị do loét.
 
@@ -1484,7 +1484,7 @@ Chụp CLVT bụng có tiêm thuốc cản quang: rất có giá trị trong ch�
 [Hình: Hẹp môn vị do loét tá tràng (dạ dày giãn lớn, đều ở hang môn vị).]
 [Hình: Hẹp môn vị do ung thư hang vị (khối u vùng hang môn vị).]
 
-### 3.4.3. Nội soi dạ dày tá tràng
+### Nội soi dạ dày tá tràng
 
 Rất quan trọng trong chẩn đoán và xác định nguyên nhân. Phải hút rửa sạch dịch, thức ăn cũ trong dạ dày trước khi nội soi để tránh nguy cơ viêm phổi hít và dễ quan sát sang thương, xác định nguyên nhân. Có thể dùng thuốc ức chế bơm Proton, chống co thắt (Buscopan) trước nội soi để giảm tiết dịch vị, giảm phù nề và co thắt tại chỗ, cho phép ống soi có thể qua được chỗ hẹp.
 
@@ -1493,15 +1493,15 @@ Rất quan trọng trong chẩn đoán và xác định nguyên nhân. Phải h�
 [Hình: Hẹp môn vị do sẹo loét tá tràng.]
 [Hình: Hẹp môn vị do ung thư hang vị.]
 
-### 3.5. Chẩn đoán
+### Chẩn đoán
 
-### 3.5.1. Chẩn đoán xác định
+### Chẩn đoán xác định
 
 Giai đoạn sớm: chỉ cảm giác trướng bụng, khó tiêu sau ăn. Đau, nôn và các triệu chứng thực thể - toàn thân khác chưa rõ nét. Xét nghiệm máu chưa rối loạn. Nội soi dạ dày, ống soi không qua được chỗ hẹp. X quang dạ dày, barium còn đọng trong dạ dày sau 4 - 6 giờ. Cần nhắc chụp CLVT bụng có cản quang nếu nghi ngờ nguyên nhân ác tính.
 
 Giai đoạn trễ: chẩn đoán dễ do có đầy đủ các triệu chứng lâm sàng, sinh hóa, hình ảnh như mô tả ở trên. Lúc này, cần đánh giá toàn trạng bệnh nhân để hồi sức kịp thời. Sau khi hồi sức và nâng đỡ thể trạng, sẽ tiến hành nội soi dạ dày và/hoặc chẩn đoán hình ảnh khác để xác định nguyên nhân.
 
-### 3.5.2. Chẩn đoán nguyên nhân: dựa vào
+### Chẩn đoán nguyên nhân: dựa vào
 
 - Tiền sử: viêm loét dạ dày, uống hóa chất, sỏi mật, viêm tụy...
 - Bệnh sử: đột ngột (polyp hang vị có cuống, xoắn dạ dày, sỏi mật), thời gian ngắn (thường do nguyên nhân ác tính), kéo dài (thường do nguyên nhân lành tính).
@@ -1510,7 +1510,7 @@ Giai đoạn trễ: chẩn đoán dễ do có đầy đủ các triệu chứng 
 - Nội soi dạ dày: vị trí và thương tổn gây hẹp. Lấy bệnh phẩm xác định bản chất giải phẫu bệnh.
 - Chụp CLVT bụng có cản quang: rất giá trị trong chẩn đoán và xác định nguyên nhân.
 
-### 3.5.3. Chẩn đoán biến chứng
+### Chẩn đoán biến chứng
 
 Ở giai đoạn sớm, thường chưa có biến chứng. Ở giai đoạn muộn, cần lưu ý các biến chứng:
 
@@ -1677,7 +1677,7 @@ Hình 1B. Tắc ruột thắt nghẹt ở ruột non do dây thắt (dây dính 
 
 [Hình: C. Lòng ruột chỉ bị tắc ở 1 điểm nhưng có nguy cơ nghẽn mạch mạc treo trong lồng ruột.]
 
-[Hình: 2. Tắc ruột quai kín: Do ung thư đại tràng xuống khi van hồi manh tràng còn hiệu lực (trái); do dính ở hai chân quai ruột non (phải). (Nguồn hình: Balthazar EJ, et al, 1994 [1])]
+[Hình: 2. Tắc ruột quai kín: Do ung thư đại tràng xuống khi van hồi manh tràng còn hiệu lực (trái); do dính ở hai chân quai ruột non (phải). (Nguồn hình: Balthazar EJ, et al, 1994)]
 
 *Phân loại theo vị trí* thì tắc ruột cao là tắc các quai đầu của hổng tràng (không kể tắc tá tràng), tắc ruột thấp là tắc từ các quai cuối hồi tràng trở xuống.
 
@@ -1735,11 +1735,11 @@ Hay gặp là tắc ruột non do dây thắt, lồng ruột, xoắn ruột (th�
 
 Nguyên nhân hay gặp nhất là tắc đại tràng do ung thư đến sớm, khi van hồi manh tràng còn hiệu lực. Tắc hai đầu của một đoạn ruột non do dính mà hoàn toàn không có chẹn mạch máu trong mạc treo ruột rất ít gặp, còn khi đã có chẹn mạch máu thì trở thành TRTN như đã nói trên.
 
-# 4. SINH LÝ BỆNH
+# SINH LÝ BỆNH
 
 Mọi TRCH đều có rối loạn về sinh lý bệnh. Mức độ các rối loạn tùy thuộc loại, vị trí, giai đoạn của tắc ruột và cơ địa người bệnh. Có 2 loại:
 
-## 4.1. Rối loạn tại chỗ
+## Rối loạn tại chỗ
 
 Khi ruột bị tắc, lòng ruột trên chỗ tắc bị dãn ra do ứ đọng hơi và dịch. Hơi ứ đọng chủ yếu là do nuốt vào, một ít là do tác động của vi khuẩn trên các chất trong lòng ruột sinh ra. Hơi ứ đọng làm giảm thông khí lòng ruột, đây là một yếu tố kích hoạt giảm hấp thu và tăng bài tiết của niêm mạc ruột. Dịch ứ đọng bao gồm thức ăn đã qua tiêu hóa, dịch ruột bài tiết ra, dịch thấm từ mao mạch ở thành ruột.
 
@@ -1751,11 +1751,11 @@ Trong tắc ruột quai kín, do cả hai đầu quai ruột đều bị tắc n
 
 Trong TRTN, bản thân nguyên nhân tắc (dây thắt, nút xoắn, lỗ thoát vị,...) chính là yếu tố thúc đẩy tiến trình giảm tưới máu thành ruột xảy ra nhanh hơn, nặng hơn. Thay vì thoát huyết tương, ở đây sẽ là thoát máu qua mao mạch vào thành ruột, mạc treo ruột, lòng ruột và xoang phúc mạc. Biểu hiện thiếu máu nuôi ruột thường là đồng đều ở toàn bộ phần ruột bị thắt và mạc treo, nặng nhất là nhồi máu hoại tử. Phân tích chi tiết hơn, một số tác giả chỉ ra là trong TRTN thường có 2, thậm chí đến 3 hiện tượng sinh lý bệnh chồng lên nhau: TRĐT ở phần ruột trên chỗ thắt, tắc ruột quai kín đoạn ruột thắt.
 
-và tổn thương tuần hoàn mạc treo đoạn ruột thắt (hình 3b, c) [2, 3]. Vì vậy mà bệnh cảnh của TRTN thường nặng nề hơn và cần được xử trí cấp bách hơn.
+và tổn thương tuần hoàn mạc treo đoạn ruột thắt (hình 3b, c). Vì vậy mà bệnh cảnh của TRTN thường nặng nề hơn và cần được xử trí cấp bách hơn.
 
 [Hình: a, b, c]
 
-Hình 3. Tắc ruột đơn thuần: chỉ có ứ đọng lòng ruột trên chỗ tắc (a); Tắc ruột thắt nghẹt: Lúc đầu mới chỉ có tắc quai kín và tổn thương tuần hoàn mạc treo (b), về sau có thêm tắc ruột đơn thuần phía trên quai ruột thắt (c). (Nguồn hình: Mbengue A, et al (2015) [3]).
+Hình 3. Tắc ruột đơn thuần: chỉ có ứ đọng lòng ruột trên chỗ tắc (a); Tắc ruột thắt nghẹt: Lúc đầu mới chỉ có tắc quai kín và tổn thương tuần hoàn mạc treo (b), về sau có thêm tắc ruột đơn thuần phía trên quai ruột thắt (c). (Nguồn hình: Mbengue A, et al (2015)).
 
 Tắc ruột đơn thuần ở đại tràng còn được chia làm 3 típ liên quan đến rối loạn sinh lý bệnh tại chỗ và nguy cơ vỡ đại tràng:
 
@@ -1825,7 +1825,7 @@ Chụp X quang bụng không sửa soạn tư thế đứng thường là khảo
 
 - Có dịch giữa các quai ruột (thể hiện bằng đường mờ giữa các quai ruột ≥ 5 mm hay mờ vùng chậu trên phim bụng đứng)
 
-- Dấu hiệu đặc hiệu cho nguyên nhân như: sỏi trong ruột + hơi trong đường mật trong tắc ruột do sỏi mật, hình hạt cà phê trong xoắn ruột...Tuy nhiên, khả năng thấy được nguyên nhân tắc ruột dựa vào hình ảnh đặc hiệu trên XQBKSS rất thấp [4].
+- Dấu hiệu đặc hiệu cho nguyên nhân như: sỏi trong ruột + hơi trong đường mật trong tắc ruột do sỏi mật, hình hạt cà phê trong xoắn ruột...Tuy nhiên, khả năng thấy được nguyên nhân tắc ruột dựa vào hình ảnh đặc hiệu trên XQBKSS rất thấp.
 
 [Hình: Trái: Tắc ruột non với nhiều quai ruột dãn, mức nước-hơi chênh nhau, không còn hơi đại tràng; Phải: Tắc ruột non với nhiều quai ruột dãn, có mức nước hơi không chênh (đầu mũi tên) và nhiều chuỗi hạt (các mũi tên).]
 
@@ -1857,7 +1857,7 @@ Trong TRTN, XQBKSS đôi khi cho thấy các dấu hiệu đặc thù như: quai
 [Hình: Hình hạt cà phê trên XQBKSS (trái) và trên CLVT (phải) ở 1 bệnh nhân xoắn đại tràng sigma.]
 Hình 10. Hình hạt cà phê trên XQBKSS (trái) và trên CLVT (phải) ở 1 bệnh nhân xoắn đại tràng sigma.
 
-XQBKSS có độ nhạy chỉ 60-80% trong chẩn đoán xác định tắc, 70% trong chẩn đoán vị trí và < 10% trong chẩn đoán nguyên nhân tắc [4]. Tuy nhiên, do là phương pháp chẩn đoán hình ảnh đơn giản, dễ có ở mọi tuyến, nên cho đến nay vẫn là khảo sát hình ảnh đầu tiên nên làm ở một bệnh nhân nghi ngờ TRCH.
+XQBKSS có độ nhạy chỉ 60-80% trong chẩn đoán xác định tắc, 70% trong chẩn đoán vị trí và < 10% trong chẩn đoán nguyên nhân tắc. Tuy nhiên, do là phương pháp chẩn đoán hình ảnh đơn giản, dễ có ở mọi tuyến, nên cho đến nay vẫn là khảo sát hình ảnh đầu tiên nên làm ở một bệnh nhân nghi ngờ TRCH.
 
 5.2.2. Chụp cắt lớp vi tính bụng
 
@@ -2035,11 +2035,11 @@ Trong thời gian điều trị nội, ngoài theo dõi lâm sàng và hình ả
 
 Thời gian hồi sức nội khoa được quyết định tùy trường hợp. Nếu là TRTN hay nghi ngờ TRTN thì phải vừa hồi sức vừa mổ khẩn. Trường hợp TRĐT hoàn toàn không do dính, tiên lượng phải mổ mới giải quyết được nguyên nhân, thì thời gian hồi sức nội khoa chỉ là để chuẩn bị mổ nên có thể chấm dứt điều trị nội và chuyển mổ ngay khi đã tối ưu hóa tình trạng người bệnh, có sẵn phòng mổ và người mổ. Riêng với những TRĐT do dính hay bán tắc ruột do những nguyên nhân khác, có thể điều trị nội khoa và theo dõi đến 48 hay thậm chí 72 giờ miễn là trong quá trình theo dõi không xuất hiện các dấu hiệu của TRTN. Sau thời gian đó mà tình trạng tắc ruột cải thiện, bớt tắc thì có thể xem xét chuẩn bị mổ chương trình; nếu không cải thiện thì nên chuyển mổ.
 
-## 8.2. Điều trị ngoại khoa
+## Điều trị ngoại khoa
 
 Điều trị tắc ruột cơ học nhằm mục đích: (1) Tái lập lưu thông ruột, và (2) Lấy bỏ nguyên nhân tắc nếu được. Lập lại lưu thông ruột là chính còn lấy bỏ nguyên nhân không phải lúc nào cũng làm được, chẳng hạn như khi dính ruột nhiều và chặt, ung thư giai đoạn trễ.
 
-### 8.2.1. Chỉ định mổ
+### Chỉ định mổ
 
 Chỉ định mổ khẩn trong TRCH bao gồm:
 
@@ -2048,7 +2048,7 @@ Chỉ định mổ khẩn trong TRCH bao gồm:
 - Tắc ruột non do dính không giảm sau 48-72 giờ điều trị nội.
 - Tắc ruột non hoàn toàn, do các nguyên nhân khác dính ruột.
 
-### 8.2.2. Phương pháp mổ
+### Phương pháp mổ
 
 Vì TRCH có nhiều nguyên nhân khác nhau nên cách thức xử lý thương tổn cũng rất thay đổi. Sau đây trình bày phương pháp mổ cho một số nguyên nhân thường gặp trong thực tế ở nước ta.
 
@@ -2190,7 +2190,7 @@ Suy gan có thể gặp trong chấn thương gan nặng. Suy gan dẫn đến g
 - Tổn thương phá huỷ cấu trúc giải phẫu và hoại tử phần lớn thể tích gan.
 - Gan bị giảm cung cấp máu và oxy trong tình trạng sốc chấn thương và sốc mất máu, can thiệp thuyên tắc mạch, kẹp cuống gan để kiểm soát chảy máu trong quá trình phẫu thuật.
 
-# 6. PHÂN LOẠI CHẤN THƯƠNG GAN
+# PHÂN LOẠI CHẤN THƯƠNG GAN
 
 Một phương pháp phân loại chấn thương gan chuẩn là cơ sở để đánh giá kết quả các phương pháp điều trị. Trước đây, nhiều bảng phân loại khác nhau đã được đưa ra dựa trên mức độ và tình trạng tổn thương giải phẫu cũng như phương pháp điều trị. Trong đó, một nhóm tác giả đã đưa ra một phân loại chấn thương gan cơ bản gồm chấn thương gan đơn giản (độ I-II) và phức tạp (độ III-IV). Trong phân loại này, các chấn thương gan đơn giản thường tự cầm máu hoặc chỉ cần khâu cột đơn giản, trong khi đó chấn thương gan nặng gây chảy máu đe dọa mạng sống, cần được can thiệp thuyên tắc mạch hoặc phẫu thuật phức tạp.
 
@@ -2341,8 +2341,8 @@ Hình 5. Chụp số hóa xóa nền động mạch gan. Hình a: dấu hiệu t
 
 Lưu đồ 1. Tiếp cận điều trị bệnh nhân chấn thương gan.
 
-# 10. ĐIỀU TRỊ PHẪU THUẬT CHẤN THƯƠNG GAN
-## 10.1. Điều trị phẫu thuật chấn thương gan nhỏ
+# ĐIỀU TRỊ PHẪU THUẬT CHẤN THƯƠNG GAN
+## Điều trị phẫu thuật chấn thương gan nhỏ
 
 Mở bụng đường giữa cho phép tiếp cận nhanh chóng và dễ dàng đến tất cả vùng bụng và chậu để thám sát chấn thương tạng trong ổ bụng. Đường mổ có thể được mở rộng sang phải (đường mổ chữ L hoặc T) để tiếp cận gan và khoang dưới hoành phải. Sử dụng dụng cụ kéo sườn (khung Rochard) giúp ích rất nhiều cho việc bộc lộ phẫu trường.
 
@@ -2592,13 +2592,13 @@ Tổn thương đi kèm với chấn thương bụng có thể là gãy xương 
 
 Những tổn thương liên quan với vết thương xuyên thấu tùy thuộc loại dụng cụ hay vật được phóng ra và đường đi của nó. Các tạng kế cận bị tổn thương đi kèm gồm: tim, thực quản, động mạch chủ, dạ dày, cơ hoành, tụy, ruột non, thận trái.
 
-# 6. CHẨN ĐOÁN
+# CHẨN ĐOÁN
 
-## 6.1. Siêu âm có trọng điểm
+## Siêu âm có trọng điểm
 
 Được sử dụng thường quy để đánh giá bệnh nhân chấn thương bụng, FAST (focused assessment with sonography in trauma, FAST) có lợi thế là có thể thực hiện ở bệnh nhân sinh hiệu không ổn định, thực hiện tại giường, khảo sát nhiều lần nếu cần thiết. Tuy nhiên, FAST không thấy tổn thương không đủ để loại trừ chấn thương lách, đặc biệt là các tổn thương trong nhu mô. Chọc dò hay chọc rửa ổ bụng ít sử dụng để chẩn đoán, và phần lớn được thay thế bằng FAST tại đa số các trung tâm chuyên về chấn thương. Các dấu hiệu gợi ý tổn thương lách khi khảo sát FAST bao gồm: Vệt giảm âm (hypoechic rim) quanh lách, có dịch dưới bao lách hay dịch ổ bụng quanh lách, hay dịch ở rãnh Morrison.
 
-## 6.2. Chụp cắt lớp vi tính
+## Chụp cắt lớp vi tính
 
 Chụp CLVT không tiêm thuốc cản quang: có độ nhạy thấp với các tổn thương nhu mô và không xác định được có chảy máu hoạt động (ví dụ: contrast blush, dấu thoát mạch hoạt động) hay không.
 
@@ -2897,7 +2897,7 @@ Vị trí thường gặp nhất của ung thư thực quản là thực quản 
 
 **Hình 1. Phân chia thực quản theo nội soi.**
 
-### 3.2. Đại thể
+### Đại thể
 
 Theo Hội Thực quản Nhật Bản (Japan Esophageal Society, JES), ung thư thực quản được chia thành 5 típ:
 - Típ 0: dạng nông
@@ -3064,9 +3064,9 @@ Chức năng gan: có thể giúp đánh giá di căn gan.
 
 Alkaline phosphatase có thể tăng nếu có di căn xương
 
-# 6. ĐÁNH GIÁ GIAI ĐOẠN UNG THƯ TẾ BÀO GAI THỰC QUẢN THEO AJCC 8th 2017
+# ĐÁNH GIÁ GIAI ĐOẠN UNG THƯ TẾ BÀO GAI THỰC QUẢN THEO AJCC 8th 2017
 
-## 6.1. Định nghĩa TNM
+## Định nghĩa TNM
 
 Bảng 1. Định nghĩa TNM của ung thư tế bào gai thực quản theo AJCC 8
 
@@ -3190,11 +3190,11 @@ Hình 9. Kỹ thuật ESD. *, u giai đoạn sớm; #, dịch được tiêm là
 
 Với sự phát triển của phẫu thuật xâm lấn tối thiểu cùng hồi sức trước và sau mổ, tỷ lệ biến chứng và tử vong của phẫu thuật cắt thực quản đã giảm đáng kể. Việc áp dụng phẫu thuật nội soi và phẫu thuật robot trong phẫu thuật cắt thực quản, đặc biệt là thì ngực đã mang lại rất nhiều ưu điểm như giảm biến chứng phổi, giảm đau sau mổ, thẩm mỹ, giảm thời gian nằm viện, quan sát phẫu trường tốt hơn với hình ảnh phân giải cao, ít sang chấn mô,... Tuy nhiên, đây là phẫu thuật khó, cần một đội ngũ phẫu thuật được huấn luyện kỹ và nhiều kinh nghiệm.
 
-### 7.1.3. Phẫu thuật khác
+### Phẫu thuật khác
 
 Trong trường hợp bệnh nhân ung thư tiến triển gây ra tắc nghẽn thực quản thì cần phải tiến hành phẫu thuật mở nuôi ăn. Có thể mở dạ dày hoặc mở hỗng tràng nuôi ăn; tuy nhiên, đối với các u dự kiến có khả năng cắt được, chúng ta nên mở hỗng tràng nuôi ăn để giữ dạ dày nguyên vẹn để có thể sử dụng tạo hình trong phẫu thuật cắt thực quản sau này.
 
-### 7.1.4. Hóa xạ trị
+### Hóa xạ trị
 
 Có nhiều hình thức điều trị hóa xạ trị cho bệnh nhân ung thư thực quản. Hóa trị và xạ trị có thể được thực hiện đơn thuần hoặc kết hợp, được thực hiện trước mổ hoặc sau mổ hoặc với mục đích điều trị ngay từ đầu tùy theo giai đoạn bệnh, tổng trạng của bệnh nhân và lựa chọn của bệnh nhân. Nhìn chung, có thể phân chia như sau:
 
@@ -3315,9 +3315,9 @@ Co thắt tâm vị là bệnh ít gặp, tại Mỹ tỉ lệ mới mắc là 6
 
 Bệnh thấy ở cả nam và nữ, một số tài liệu mô tả phụ nữ trẻ có vẻ nhiều hơn. Bệnh có thể ở bất kì lứa tuổi nào nhưng hiếm khi khởi phát trước tuổi trưởng thành, thường gặp ở lứa tuổi 25-60 tuổi.
 
-# 2. ĐẶC ĐIỂM GIẢI PHẪU- SINH LÝ THỰC QUẢN
+# ĐẶC ĐIỂM GIẢI PHẪU- SINH LÝ THỰC QUẢN
 
-## 2.1. Giải phẫu
+## Giải phẫu
 
 Về phương diện giải phẫu, thực quản được chia làm 3 đoạn: đoạn cổ dài khoảng 3 cm; đoạn ngực dài khoảng 20 cm và đoạn bụng dài khoảng 2 cm.
 
@@ -3353,7 +3353,7 @@ Cơ thắt thực quản dưới (chỗ nối tiếp thực quản-dạ dày) đ
 - Nếp dạ dày
 - Cơ thắt dưới thực quản
 
-Hình 1. Chỗ nối thực quản- dạ dày [7].
+Hình 1. Chỗ nối thực quản- dạ dày.
 
 2.2. Sinh lý tiêu hóa tại thực quản
 
@@ -3405,7 +3405,7 @@ Có thể khảo sát hoạt động của cơ thắt thực quản, nhu động
 - Dạ dày
 - Cơ thắt dãn ra cho thức ăn vào dạ dày
 
-Hình 2. Đo áp lực đồ thực quản [7].
+Hình 2. Đo áp lực đồ thực quản.
 
 161
 
@@ -3430,9 +3430,9 @@ Bảng 1. Giá trị bình thường khi đo áp lực ở thực quản
 
 [Hình: A]
 
-Hình 3. Các giai đoạn hoạt động của cơ thắt thực quản dưới [7].
+Hình 3. Các giai đoạn hoạt động của cơ thắt thực quản dưới.
 
-[Hình: Hoạt động bình thường của thực quản trên áp lực đồ có độ phân giải cao [7].]
+[Hình: Hoạt động bình thường của thực quản trên áp lực đồ có độ phân giải cao.]
 
 [Hình: Biểu đồ áp lực đồ thực quản với các nhãn:
 - Swallow
@@ -3465,7 +3465,7 @@ Trong co thắt tâm vị, cơ vân của thực quản và chức năng hầu h
 [Hình: B Thực quản bình thường khi nuốt, Lòng chứa thức ăn, Cơ thắt mở]
 [Hình: C Co thắt tâm vị, Lòng dãn ứ đọng, Dày vách, Cơ thắt không mở]
 
-Hình 5. (A) thực quản bình thường khi nghỉ (B) Thực quản bình thường khi nuốt (C) Thực quản khi bị co thắt tâm vị [3].
+Hình 5. (A) thực quản bình thường khi nghỉ (B) Thực quản bình thường khi nuốt (C) Thực quản khi bị co thắt tâm vị.
 
 3.1. Thương tổn giải phẫu bệnh
 
@@ -3488,7 +3488,7 @@ Co thắt tâm vị thể co thắt mạnh: cơ cơ thành thực quản tái di
 
 Các rối loạn vận động thực quản hiện nay được phân loại theo Bảng phân loại Chicago, dựa trên các dữ kiện thu thập được qua đo áp lực đồ thực quản, do đó phân loại theo thực hành lâm sàng hàng ngày sẽ khó phân biệt các dạng rối loạn vận động này. Theo bảng phân loại này thì Co thắt tâm vị có 3 dạng: Típ I, típ II và típ III.
 
-Bảng 2. Phân loại Chicago về rối loạn vận động thực quản [10]
+Bảng 2. Phân loại Chicago về rối loạn vận động thực quản
 
 | Tắc nghẽn chỗ nối thực quản-dạ dày | |
 |:--- |:--- |
@@ -3648,18 +3648,18 @@ Tắc nghẽn đoạn cuối thực quản do tổn thương thực thể: ung t
 Các bệnh lý lồng ngực, trung thất: cơn đau thắt ngực, hội chứng chèn ép trung thất, viêm động mạch chủ.
 Các bệnh dạ dày khác: viêm loét dạ dày, ung thư tâm vị, hẹp môn vị, ung thư dạ dày.
 
-# 9. ĐIỀU TRỊ
-## 9.1. Nguyên tắc điều trị
+# ĐIỀU TRỊ
+## Nguyên tắc điều trị
 Nguyên tắc điều trị chính là làm giảm trương lực của cơ thắt thực quản dưới (bằng thuốc, thủ thuật hay phẫu thuật), để cơ thắt mở ra tạo thuận lợi cho thức ăn đi qua đoạn dưới thực quản vào dạ dày. Mục tiêu điều trị là làm người bệnh giảm triệu chứng, cải thiện khả năng làm trống thực quản, phòng ngừa thực quản dãn to ra.
 
-## 9.2. Các phương pháp điều trị
-### 9.2.1. Điều trị không phẫu thuật
+## Các phương pháp điều trị
+### Điều trị không phẫu thuật
 - Thuốc Nifedipine: thuốc có tác dụng làm dãn cơ thắt thực quản dưới bằng cách ức chế kênh canxi. Tuy nhiên, thuốc chỉ hiệu quả khoảng 10% trường hợp.
 - Thuốc Nitrat: tác dụng kéo dài như Isosorbide dinitrate làm giảm trương lực cơ thắt thực quản dưới, thuốc có tác dụng kéo dài 60 – 90 phút.
 
 Thuốc chỉ dành cho những trường hợp: Bệnh nhân ở giai đoạn rất sớm chưa giãn thực quản, không thể phẫu thuật hoặc nong bằng bóng hơi được, bệnh nhân từ chối các biện pháp điều trị xâm lấn, bệnh nhân đã thất bại với điều trị bằng chích botulinum toxin.
 
-### 9.2.2. Điều trị bằng thủ thuật
+### Điều trị bằng thủ thuật
 Chích Botulinum Toxin A: thuốc cũng có tác dụng làm dãn tạm thời cơ thắt thực quản dưới thông qua sự ức chế giải phóng acetylcholine từ LES, tạo thế cân bằng giữa các chất dẫn truyền thần kinh kích thích và ức chế LES. Thuốc được tiêm trực tiếp vào cơ thắt thực quản dưới qua nội soi thực quản. Hiệu quả của tiêm Botulinum toxin sẽ giảm dần, bệnh thường tái phát sau 6-8 tháng và tỷ lệ thất bại lâu dài về sau có thể lên tới gần 100%. Tuy vậy cũng có một số bệnh nhân đáp ứng được trên 6 tháng chỉ sau một lần tiêm duy nhất. Vì vậy tiêm Botulinum toxin chỉ được dùng cho những bệnh nhân không thích hợp với các phương pháp điều trị khác hiệu quả hơn chẳng hạn như nong bóng hay phẫu thuật.
 
 Nong thực quản bằng bóng: nong thực quản là phương pháp điều trị đã có từ rất lâu với nhiều loại dụng cụ nong khác nhau. Cơ chế của phương pháp này là làm yếu cơ thắt thực quản dưới bằng cách làm đứt các sợi cơ vòng. Nong thực quản bằng bóng được xem là biện pháp điều trị không phẫu thuật có hiệu quả nhất. Kết quả của nong bằng bóng hơi: 67 – 93% bệnh nhân cải thiện tốt các triệu chứng trong 3 – 4 năm.
@@ -3668,17 +3668,17 @@ nhiên, các kết quả sau đó lại kém dần đi. Eckardt cho biết có 6
 
 [Hình: Bóng nong thực quản Rigiflex với 3 kích cỡ: 3 cm, 3,5 cm và 4 cm [8]]
 
-Hình 7. Bóng nong thực quản Rigiflex với 3 kích cỡ: 3 cm, 3,5 cm và 4 cm [8].
+Hình 7. Bóng nong thực quản Rigiflex với 3 kích cỡ: 3 cm, 3,5 cm và 4 cm.
 
 Rạch mở cơ qua nội soi đường miệng (thủ thuật POEM): thủ thuật này được H. Inoue, người Nhật bản, làm lần đầu tiên năm 2008 và hiện được áp dụng ở nhiều nơi trên thế giới. Thông qua ống soi mềm thực quản, phẫu thuật viên đưa dụng cụ cắt xẻ trực tiếp lớp niêm mạc thực quản và tạo ra một đường hầm phía dưới, qua đó đi vào cắt mở cơ thắt thực quản dưới. Với các kết quả ngắn hạn và dài hạn nói chung là khả quan, kỹ thuật này hiện đang trở thành một trong những phương pháp điều trị co thắt tâm vị và cho các rối loạn co thắt vận động khác.
 
 [Hình: Nội soi thực quản mở đường rạch dọc ở niêm mạc thực quản [8]]
 
-Hình 8. Nội soi thực quản mở đường rạch dọc ở niêm mạc thực quản [8].
+Hình 8. Nội soi thực quản mở đường rạch dọc ở niêm mạc thực quản.
 
 [Hình: Phẫu tích lớp dưới niêm mạc thực quản và cắt mở cơ thắt thực quản dưới [8]]
 
-Hình 9. Phẫu tích lớp dưới niêm mạc thực quản và cắt mở cơ thắt thực quản dưới [8].
+Hình 9. Phẫu tích lớp dưới niêm mạc thực quản và cắt mở cơ thắt thực quản dưới.
 
 9.2.3. Điều trị phẫu thuật
 
@@ -3707,7 +3707,7 @@ Cắt thực quản: chỉ định cho những trường hợp thực quản dã
 
 Đồng thuận Seoul 2019 về Hướng dẫn điều trị co thắt tâm vị đã đưa ra lưu đồ chẩn đoán và xử trí co thắt tâm vị như sau:
 
-**Sơ đồ: Lưu đồ 1. Chẩn đoán và xử trí co thắt tâm vị [4]**
+**Sơ đồ: Lưu đồ 1. Chẩn đoán và xử trí co thắt tâm vị**
 
 - Nghi ngờ co thắt tâm vị --> Nội soi thực quản ± Chụp CLVT/siêu âm nội soi --> Chụp thực quản cản quang Đo áp lực thực quản dưới độ phân giải cao --> Co thắt tâm vị típ I / II / III
   - Nguy cơ phẫu thuật thấp
@@ -4057,9 +4057,9 @@ tái phát tại chỗ hay di căn phúc mạc, nhưng cho thấy có cải thi�
 
 Lưu đồ 1. Điều trị ung thư dạ dày theo Hội (Nghiên cứu) Ung thư Dạ dày Nhật Bản.
 
-### 6.3. Các định nghĩa phẫu thuật điều trị ung thư dạ dày
+### Các định nghĩa phẫu thuật điều trị ung thư dạ dày
 
-#### 6.3.1. Phẫu thuật triệt căn
+#### Phẫu thuật triệt căn
 
 - Phẫu thuật cắt dạ dày tiêu chuẩn: là phẫu thuật cắt dạ dày triệt căn (cắt ít nhất 2/3 dạ dày) cùng với nạo hạch D2.
 - Phẫu thuật cắt dạ dày không theo tiêu chuẩn: mức độ cắt dạ dày và/hoặc nạo hạch thay đổi tùy theo đặc điểm thương tổn.
@@ -4207,100 +4207,100 @@ UTĐT cũng là một trong những nguyên nhân hàng đầu gây tử vong do
 
 Các nghiên cứu dịch tễ cũng cho thấy tần suất UTĐT ngày càng tăng trên toàn thế giới. Ở các nước phương Tây, điều này có thể được giải thích bởi sự già đi của dân số; tuy nhiên, ngay cả ở những nước có dân số trẻ thì tần suất mắc UTĐT cũng gia tăng. Sang những năm đầu của thế kỷ XXI, tần suất UTĐT giảm dần ở các nước phát triển, trung bình giảm từ 2,1-2,8% mỗi năm. Nguyên nhân của hiện tượng này vẫn chưa rõ, có thể do hiệu quả của những chương trình tầm soát UTĐT. Số liệu quốc gia của Việt Nam về các ung thư mới mắc so sánh 2 thời điểm năm 2000 và 2010 cho thấy có sự gia tăng đáng kể tần suất UTĐT. Hiện nay, Việt Nam chưa có chương trình tầm soát ung thư đại trực tràng ở cấp quốc gia.
 
-## 3. CÁC YẾU TỐ NGUY CƠ
+## CÁC YẾU TỐ NGUY CƠ
 
 Gồm các yếu tố bên ngoài như chế độ ăn, sinh hoạt, sử dụng thuốc... và các yếu tố nội tại như cơ địa, tiền sử bản thân và gia đình...
 
-### 3.1. Các yếu tố nguy cơ từ bên ngoài
+### Các yếu tố nguy cơ từ bên ngoài
 
 Đại tràng tiếp xúc thường xuyên với các chất mà chúng ta ăn vào và những sản phẩm của quá trình tiêu hóa. Vì thế vai trò của chế độ ăn là yếu tố bệnh sinh được nghiên cứu rất nhiều trong UTĐT. Tuy nhiên, mối liên quan giữa chế độ ăn và UTĐT vẫn chưa được xác định rõ ràng. Những nghiên cứu trong lĩnh vực này rất khó thực hiện do những yếu tố tiếp xúc thường không đơn lẻ mà cùng lúc nhiều tác nhân, luôn thay đổi theo khẩu phần ăn và theo thời gian. Hơn nữa sự sinh ung ở đại tràng là một quá trình gồm nhiều bước, số lượng và sự kết hợp giữa các tác nhân có thể có ý nghĩa và những yếu tố về gen cũng góp phần trong quá trình này. Mặc dù có thể thấy rằng ở những người không có nguy cơ UTĐT, chế độ ăn nhiều chất xơ, trái cây, rau xanh và ít thịt, mỡ động vật thì nguy cơ UTĐT thấp hơn những người có chế độ ăn ngược lại. Tuy nhiên, rất khó xác định là các thành phần trong khẩu phần ăn hay sự kết hợp là yếu tố làm giảm nguy cơ ung thư.
 
-#### 3.1.1. Chế độ ăn nhiều mỡ
+#### Chế độ ăn nhiều mỡ
 
 Chế độ ăn nhiều mỡ, đặc biệt là mỡ động vật bão hòa, có liên quan đến UTĐT. Những nghiên cứu thực nghiệm trên động vật cho thấy chế độ ăn nhiều mỡ ảnh hưởng đến tình trạng sinh ung của niêm mạc đại tràng. Những quốc gia có thói quen ăn nhiều mỡ thì tần suất UTĐT cao hơn những quốc gia ít ăn mỡ.
 
 Tuy nhiên đến nay, nhiều nghiên cứu ngẫu nhiên có nhóm chứng cũng như nghiên cứu đoàn hệ trên người vẫn không thấy sự liên quan giữa chế độ ăn nhiều mỡ và UTĐT.
 
-### 3.1.2. Chế độ ăn nhiều thịt
+### Chế độ ăn nhiều thịt
 
 Thịt đỏ chứa nhiều sắt, một tiền chất ôxy hóa. Sắt làm gia tăng các gốc tự do trong đại tràng làm tổn thương niêm mạc đại tràng và kích thích các yếu tố sinh ung khác. Tuy nhiên cũng rất khó xác định vai trò của thịt trong UTĐT, có lẽ là sự kết hợp của nhiều yếu tố và liên quan đến gen.
 
-### 3.1.3. Trái cây và rau xanh
+### Trái cây và rau xanh
 
 Trái cây và rau xanh cung cấp các chất chống ôxy hóa. Bằng chứng về sự liên quan giữa chế độ ăn nhiều trái cây, rau xanh và UTĐT vẫn không rõ ràng, khác nhau giữa các nghiên cứu. Có vẻ như sự thiếu hụt đáng kể rau xanh và trái cây trong khẩu phần hay sự bổ sung đáng kể vào khẩu phần các chất trên không ảnh hưởng trực tiếp đến tần suất UTĐT.
 
-### 3.1.4. Chế độ ăn nhiều chất xơ
+### Chế độ ăn nhiều chất xơ
 
 Chế độ ăn nhiều chất xơ được xem là thành phần đầu tiên có vai trò bảo vệ khỏi các tác nhân sinh ung. Năm 1969, Burkit là người đầu tiên đặt vấn đề chế độ ăn nhiều chất xơ giúp giảm nguy cơ UTĐT. Có nhiều cơ chế giải thích cho tác dụng của chất xơ, làm tăng lưu thông ruột do đó giảm thời gian tiếp xúc của đại tràng với các chất sinh ung, hoặc chất xơ làm pha loãng các tác nhân sinh ung. Tuy nhiên các nghiên cứu về vấn đề này dẫn đến các kết luận trái ngược nhau về vai trò bảo vệ của chất xơ.
 
-### 3.1.5. Canxi và Vitamin D
+### Canxi và Vitamin D
 
 Các nghiên cứu thực nghiệm cũng như dịch tễ cho thấy canxi giúp ngăn ngừa UTĐT. Canxi có thể gắn kết và làm kết tủa axit mật, chất gây tăng sinh niêm mạc đại tràng.
 
 Vitamin D cũng đóng vai trò bảo vệ trong bệnh UTĐT.
 
-### 3.1.6. Folate
+### Folate
 
 Folate là một loại Vitamin B, đóng vai trò quan trọng trong tổng hợp ADN và điều tiết những biểu hiện gen của tế bào. Thiếu Folate có thể dẫn đến ung thư do làm gián đoạn quá trình tổng hợp và sửa chữa ADN.
 
-### 3.1.7. Hút thuốc lá
+### Hút thuốc lá
 
 Những người hút thuốc lá kéo dài có nguy cơ UTĐT gấp hai đến ba lần so với những người không hút thuốc lá. Thuốc lá có thể tạo ra những bản sao lỗi của ADN, ảnh hướng đến quá trình sửa lỗi của ADN. Hút thuốc lá đóng vai trò quan trọng trong việc hình thành và phát triển polyp tuyến của đại tràng, đây là một loại tổn thương tiền ung. Độ tuổi trung bình của những người mắc UTĐT có hút thuốc là thấp hơn so với những người không hút thuốc.
 
-### 3.1.8. Rượu
+### Rượu
 
 Rượu làm rối loạn hấp thu folate, do đó làm tăng nguy cơ UTĐT một cách gián tiếp. Ngoài ra, rượu cũng ảnh hưởng trực tiếp đến quá trình tổng hợp ADN và cả các nghiên cứu đều cho thấy uống nhiều rượu liên quan đến UTĐT. Rượu cũng tác động qua lại với thuốc lá. Thuốc lá có thể gây ra đột biến đặc trưng ở ADN và sẽ bị giảm đi khả năng sửa chữa khi có sự hiện diện của rượu.
 
-### 3.1.9. Aspirin và NSAID
+### Aspirin và NSAID
 
 Nhiều nghiên cứu quan sát cho thấy có bằng chứng về việc sử dụng aspirin và NSAID có tác dụng bảo vệ khỏi UTĐT. Cơ chế của hiện tượng này đến nay vẫn chưa rõ. Tuy nhiên việc sử dụng những thuốc này với mục đích phòng ngừa UTĐT rõ ràng không có lợi hơn khi cân nhắc với những tác dụng phụ mà nó mang lại.
 
-### 3.1.10. Điều trị hormone thay thế
+### Điều trị hormone thay thế
 
 Ở phụ nữ được điều trị hormone thay thế ghi nhận sự giảm về tần suất cũng như tỷ lệ tử vong do UTĐT. Có thể do hormone làm giảm tiết axit mật và estrogen có tác dụng lên biểu mô đại tràng. Tuy nhiên vì những tác dụng phụ của hormone thay thế, phương pháp này không nên dùng nhằm làm giảm nguy cơ UTĐT.
 
-## 3.2. Các yếu tố nguy cơ nội tại
+## Các yếu tố nguy cơ nội tại
 
-### 3.2.1. Tuổi $\ge 40-50$
+### Tuổi $\ge 40-50$
 
 Tỷ lệ UTĐT bắt đầu tăng ở những người hơn 40 tuổi và tăng rõ rệt sau tuổi 50. Trên 90% các trường hợp xảy ra ở những người trên 50 tuổi và tỷ lệ mắc bệnh ở độ tuổi 60-79 cao gấp 50 lần so với những người dưới 40.
 
-### 3.2.2. Polyp
+### Polyp
 
 Polyp đại tràng là một sang thương nhô vào lòng ruột xuất phát từ lớp niêm mạc. Dựa theo hình dạng đại thể, polyp thường được chia thành loại có cuống và không có cuống. Theo mô học, polyp được chia thành loại polyp lành tính (polyp tăng sản, hamartoma, polyp viêm) polyp có tiềm năng ác tính (gồm polyp tuyến ống, tuyến nhánh và tuyến ống-nhánh). Khoảng 60-80% các polyp là loại tuyến ống, 10-25% là tuyến ống-nhánh, và khoảng 5-10% là tuyến nhánh. Các polyp tuyến ống thường là loại có cuống, polyp tuyến nhánh thường là loại không có cuống. Polyp tuyến là những polyp có tiềm năng hóa ác, được xem là những tổn thương tiền ung. Các polyp tuyến nhánh có nguy cơ phát triển thành ung thư cao hơn so với các polyp tuyến ống, 50% các polyp tuyến nhánh đường kính hơn 2cm chứa tế bào ung thư. Thời gian để một polyp tuyến phát triển thành ung thư khoảng từ 5 đến 10 năm, tùy thuộc vào loại mô học. Việc phát hiện và cắt bỏ các polyp tuyến trước khi nó biến đổi thành dạng ác tính làm giảm nguy cơ của ung thư đại tràng.
 
 [Hình: Polyp tuyến có cuống của đại tràng.] [Hình: Polyp tuyến ở đại tràng bị carcinôm ở bề mặt.]
 
-## 3.2.3. Béo phì
+## Béo phì
 
 Béo phì làm tăng nguy cơ UTĐT ở nam và phụ nữ tiền mãn kinh. Nhiều nghiên cứu cho thấy sự liên quan chặt chẽ giữa BMI và tần suất UTĐT. Béo phì cũng là yếu tố nguy cơ của những u tuyến ở đại tràng.
 
-## 3.2.4. Hoạt động thể chất
+## Hoạt động thể chất
 
 Những người có hoạt động thể chất nhiều (bao gồm do tính chất nghề nghiệp hoặc do tập luyện) giúp giảm nguy cơ UTĐT, mặc dù hiệu quả bảo vệ này rất nhỏ. Mối liên hệ giữa hoạt động thể chất và UTĐT vẫn chưa rõ, có thể liên quan nhiều tác nhân.
 
-## 3.2.5. Cắt túi mật
+## Cắt túi mật
 
 Chuyển hóa axit mật bất thường có thể dẫn đến UTĐT và sỏi mật. Sau cắt túi mật, lượng axit mật thứ phát gia tăng trong phân, ảnh hưởng đến tình trạng sinh ung ở đại tràng, nhất là ở phần gần của đại tràng.
 
-## 3.2.6. Bệnh ruột do viêm (IBD)
+## Bệnh ruột do viêm (IBD)
 
 Bệnh viêm ruột như bệnh viêm loét đại tràng, bệnh Crohn được xem là những yếu tố nguy cơ cao của UTĐT, mức độ nguy cơ liên quan đến tuổi khởi phát cũng như mức độ lan rộng và diễn tiến của bệnh. Tuy nhiên những nghiên cứu gần đây về vấn đề này cho kết quả rất khác nhau, viêm ruột kéo dài có ảnh hưởng đến UTĐT, nhưng chưa thể xác định nguy cơ chính xác của tình trạng này đối với UTĐT.
 
-### 3.2.7. Tiền sử gia đình
+### Tiền sử gia đình
 
 Những người có một hay nhiều người thân ở thế hệ thứ nhất bị UTĐT sẽ có nguy cơ bị UTĐT cao hơn hai đến bốn lần so với những người không có tiền căn này. Có thể do liên quan đến yếu tố di truyền, chung môi trường tiếp xúc hoặc cả hai.
 
 Ung thư đại trực tràng có thể là kết quả của điều kiện di truyền. Các điều kiện di truyền chủ yếu thường gặp là bệnh đa polyp gia đình (*familial adenomatous polyposis*, FAP) và UTĐT di truyền không đa polyp (*hereditary non-polyposis colorectal cancer*, HNPCC). HNPCC liên quan đến đột biến gen ở con đường sửa chữa DNA, được gọi là gen MLH1 và gen MSH2. FAP là kết quả của đột biến ở gen ngăn ung thư – gen APC.
 
-### 3.2.8. Những yếu tố nguy cơ khác
+### Những yếu tố nguy cơ khác
 
 Tia xạ
 Bệnh to đầu chi
 
 Những rối loạn ở mức độ phân tử: tất cả các ung thư có nền tảng từ gen. Sinh ung là một quá trình gồm nhiều bước, đòi hỏi phải có sự tích tụ những rối loạn gen do di truyền và mắc phải. Những rối loạn di truyền gặp trong UTĐT bao gồm đột biến gen sinh ung K-ras, c-myc, c-erhB2; gen ức chế khối u APC, DCC, p53 và MCC.
 
-## 4. SINH HỌC PHÂN TỬ CỦA UTĐT
+## SINH HỌC PHÂN TỬ CỦA UTĐT
 
 Hầu hết các ung thư đều có cơ sở từ gen, trong đó sinh ung là một quá trình gồm nhiều giai đoạn, đòi hỏi sự tích tụ những biến đổi gen được thừa hưởng cũng như mắc phải. Tế bào bình thường phát triển và nhân đôi trong một quá trình được điều tiết chính xác, sự gián đoạn trong điều tiết quá trình này ở các mức độ khác nhau là nguyên nhân phát triển thành ung thư. Sáu loại rối loạn trong cơ chế điều tiết sinh sản tế bào thường xuất hiện trong các loại ung thư gồm:
 
@@ -4326,9 +4326,9 @@ Gần đây, giả thuyết về tế bào gốc (stem cell) trong UTĐT đượ
 - P53 --> Carcinôm --> Di căn
 - Tế bào bình thường --> Hình thành khối u --> Khối u tiến triển --> Ung thư
 
-## 5. GIẢI PHẪU BỆNH
+## GIẢI PHẪU BỆNH
 
-### 5.1. Đại thể
+### Đại thể
 
 Tùy theo từng giai đoạn mà UTĐT có hình dạng đại thể khác nhau:
 - Giai đoạn ung thư tại chỗ thường có dạng polyp hoặc phẳng
@@ -4370,12 +4370,12 @@ Những loại khác rất hiếm gặp không được đề cập trong bảng
 - G4: không biệt hóa
 WHO đề nghị một phân chia chỉ gồm hai loại là loại thấp (bao gồm G1 và G2) và loại cao (bao gồm G3 và G4). Hệ thống phân loại này đơn giản và đáp ứng được yêu cầu lâm sàng.
 
-## 6. MỘT SỐ DẠNG LÂM SÀNG ĐẶC BIỆT CỦA UTĐT
+## MỘT SỐ DẠNG LÂM SÀNG ĐẶC BIỆT CỦA UTĐT
 Đa polyp tuyến có tính gia đình (*Familial adenomatous polyposis*, FAP).
 UTĐT di truyền không liên quan đến đa polyp (*Hereditary nonpolyposis colon cancer*, HNCC).
 Hội chứng đa polyp hamartoma.
 
-## 7. NHỮNG KHỐI U ĐẠI TRÀNG KHÔNG XUẤT PHÁT TỪ BIỂU MÔ
+## NHỮNG KHỐI U ĐẠI TRÀNG KHÔNG XUẤT PHÁT TỪ BIỂU MÔ
 Các khối u khác ở đại tràng được mô tả trong bảng 2
 
 **Bảng 2. Các khối u khác ở đại tràng**
@@ -4387,15 +4387,15 @@ Các khối u khác ở đại tràng được mô tả trong bảng 2
 | U không biểu mô ác tính<br>- Lymphoma<br><br>- U cơ trơn | Rất ít gặp ở đại tràng, chủ yếu ở manh tràng. Đại thể có hình dạng rất giống ung thư biểu mô tuyến<br>Rất hiếm gặp, Sarcom cơ trơn có độ ác tính cao và phát triển nhanh |
 | U thứ phát<br>- Lạc nội mạc tử cung<br>- Ung thư di căn đại tràng | Có thể phát triển nhô vào lòng ruột giống ung thư biểu mô, liên quan chu kỳ kinh nguyệt<br>Có thể từ vú, dạ dày, buồng trứng, Melanôm ác... |
 
-# 8. SỰ XÂM LÁN VÀ LAN RỘNG CỦA UTĐT
+# SỰ XÂM LÁN VÀ LAN RỘNG CỦA UTĐT
 
 Kiến thức về sự lan rộng và xâm lấn của khối u là rất quan trọng đối với phẫu thuật điều trị UTĐT.
 
-## 8.1. Xâm lấn tại chỗ trong thành ruột
+## Xâm lấn tại chỗ trong thành ruột
 
 Sự lan rộng trong lớp cơ thường xảy ra nhanh theo chiều ngang hơn là chiều dọc, đạt tới ¼ chu vi ruột trong vòng sáu tháng. So với quan sát bằng mắt thường thì trên vi thể tế bào ung thư đã đi xa hơn 1cm. Khi lan rộng hết thành ruột đến mô mềm quanh đại tràng, u có thể xâm lấn vào tạng lân cận tùy vị trí u.
 
-## 8.2. Sự lan rộng xuyên qua phúc mạc
+## Sự lan rộng xuyên qua phúc mạc
 
 UTĐT có thể xâm lấn trực tiếp tới thanh mạc, xuyên qua thành đại tràng vào khoang phúc mạc, sau đó gieo rắc bất kỳ nơi nào trên bề mặt phúc mạc hoặc mạc nối. Khoảng 10% bệnh nhân UTĐT có gieo rắc tế bào ung thư trên bề mặt phúc mạc.
 
@@ -4403,13 +4403,13 @@ UTĐT vị trí đại tràng di động như: manh tràng, đại tràng ngang,
 
 Di căn phúc mạc là nguyên nhân tử vong đứng thứ hai sau di căn gan do UTĐT. Di căn phúc mạc có tiên lượng xấu, việc điều trị với những kỹ thuật hiện có thường không đem lại kết quả.
 
-## 8.3. Sự lan rộng bằng đường bạch huyết
+## Sự lan rộng bằng đường bạch huyết
 
 Xâm nhập mạch bạch huyết thường thấy trong UTĐT hơn trong ung thư trực tràng. Tỉ lệ xâm nhập mạch lymphô vào khoảng từ 8 đến 73% và tăng theo đoạn bệnh cũng như độ mô học của u, tỉ lệ di căn hạch ở carcinôm đại tràng biệt hóa tốt, trung bình và kém lần lượt là 25%, 50% và 80%.
 
 Trong khi hầu hết các phần của đại tràng sẽ được dẫn lưu bạch huyết theo một hướng thì đại tràng góc gan, góc lách và phần ba phải, trái của đại tràng ngang có hai hướng dẫn lưu bạch huyết. Khối u ở đại tràng góc gan hoặc phần ba phải đại tràng ngang sẽ di căn hạch theo bó mạch hồi đại tràng và đại tràng giữa, trong khi đó UTĐT góc lách và phần ba trái của đại tràng ngang sẽ di căn hạch dọc theo bó mạch đại tràng giữa và đại tràng trái.
 
-## 8.4. Sự lan rộng bằng đường máu
+## Sự lan rộng bằng đường máu
 
 Sự xâm nhập của tế bào ung thư vào các nhánh tĩnh mạch cửa trong UTĐT dẫn đến sự gieo rắc bằng đường máu. Sự xâm nhập này có thể xảy ra rất sớm và lan tràn khắp cơ thể.
 
@@ -4419,7 +4419,7 @@ Sự xâm nhập của tế bào ung thư vào các nhánh tĩnh mạch cửa tr
 - Thể xâm nhiễm: các tế bào u phát triển trong lòng mạch, xâm nhiễm vào thành mạch kèm phản ứng viêm trên thành mạch và mô xung quanh.
 Tạng hay bị di căn nhất là gan (77%).
 
-## 8.5. Sự gieo rắc tế bào ung thư
+## Sự gieo rắc tế bào ung thư
 
 Tế bào ung thư có thể bong tróc và gieo rắc vào các bề mặt bị tổn thương như các vết thương do cắt u hoặc qua vết mổ lấy bệnh phẩm.
 
@@ -4432,9 +4432,9 @@ Tế bào ung thư có thể bong tróc và gieo rắc vào các bề mặt bị
 - Bạch huyết --> Hạch vùng --> Hạch xa --> Ông ngực/ Tĩnh mạch chủ --> Di căn phổi
 - Tĩnh mạch --> Tĩnh mạch cửa --> Di căn gan --> Di căn các tạng khác
 
-# 9. ĐÁNH GIÁ GIAI ĐOẠN UNG THƯ ĐẠI TRÀNG
-## 9.1. Chẩn đoán ung thư đại tràng
-## 9.1.1. Vị trí u nguyên phát
+# ĐÁNH GIÁ GIAI ĐOẠN UNG THƯ ĐẠI TRÀNG
+## Chẩn đoán ung thư đại tràng
+## Vị trí u nguyên phát
 
 Khung đại trực tràng bắt đầu từ van hồi manh tràng đến ống hậu môn. Đại tràng được chia làm bốn phần: bên phải (manh tràng và đại tràng lên), ở giữa (đại tràng ngang), bên trái (đại tràng xuống) và đại tràng chậu hông. Đại tràng gồm các phần:
 - Manh tràng (dài 6-9 cm)
@@ -4457,7 +4457,7 @@ Khung đại trực tràng bắt đầu từ van hồi manh tràng đến ống 
 
 **Hình 3. Giải phẫu đại tràng.**
 
-## 9.1.2. Hạch vùng
+## Hạch vùng
 
 Theo Uỷ ban Liên hiệp Ung thư Hoa Kỳ 8 (American Joint Committee on Cancer, AJCC), hạch vùng được phân chia theo các vùng
 
@@ -4547,9 +4547,9 @@ không chỉ đối với việc điều trị cho từng bệnh nhân mà còn 
 
 Thăm khám lâm sàng có thể sờ được khối u hay phát hiện các biến chứng của khối u. Có thể sờ thấy gan to (di căn gan?), bụng trướng và nhu động ruột tăng (trong tắc/bán tắc ruột). Những dấu hiệu phản ứng phúc mạc ở vị trí khối u gợi ý biến chứng thủng u. Hạch thượng đòn trái có thể là dấu hiệu trễ của bệnh ác tính đường tiêu hóa. Thăm hậu môn giúp phát hiện các sang thương ở trực tràng, đánh giá tính chất phân, sự hiện diện của máu.
 
-## 11. CẬN LÂM SÀNG
+## CẬN LÂM SÀNG
 
-### 11.1. Nội soi đại tràng
+### Nội soi đại tràng
 
 Nội soi đại tràng và sinh thiết là tiêu chuẩn vàng để chẩn đoán UTĐT. Nội soi đại tràng được chỉ định trong trường hợp có những triệu chứng lâm sàng nghi ngờ, cần xác minh những bất thường mà hình ảnh học ghi nhận, đánh giá những triệu chứng không lý giải được như thiếu máu, tầm soát và theo dõi những người có nguy cơ UTĐT. Nội soi đại tràng còn là phương tiện điều trị đối với các polyp và ung thư giai đoạn sớm.
 
@@ -4557,7 +4557,7 @@ Nội soi đại tràng và sinh thiết là tiêu chuẩn vàng để chẩn đ
 
 Hình 5. Hình ung thư đại tràng qua nội soi đại tràng.
 
-### 11.2. X quang đại tràng
+### X quang đại tràng
 
 Ưu điểm của X quang đại tràng là có thể định vị chính xác vị trí u trên khung đại tràng. Hạn chế của phương pháp là có thể bỏ sót hoặc nhầm lẫn đối với các u nhỏ, nhất là trong trường hợp đại tràng không sạch. Với các thương tổn nhỏ hơn 1cm, độ nhạy của phương pháp này chỉ là 50%; trong khi với các thương tổn lớn hơn 1cm, độ nhạy có thể đạt 90%. Hình ảnh UTĐT có thể là hình khuyết thuốc hay lõi táo tùy theo hình dạng u. X quang đại tràng ngày càng ít được sử dụng do thông tin mang lại không nhiều và do hiệu quả của các phương tiện chẩn đoán hình ảnh khác.
 
@@ -4582,9 +4582,9 @@ Kháng nguyên ung thư phôi (CEA) không có giá trị trong chẩn đoán un
 
 Những xét nghiệm tìm máu ẩn trong phân gần đây sử dụng công nghệ miễn dịch giúp giảm tỷ lệ dương tính giả. Máu ẩn trong phân chỉ phản ánh một tình trạng chảy máu rỉ rá trong đường tiêu máu, cần phải thực hiện các cận lâm sàng tiếp theo (như nội soi tiêu hóa,...) để xác định chắc chắn tình trạng chảy máu có nguồn gốc từ UTĐT hay từ các bệnh khác của ống tiêu hóa như viêm loét dạ dày, polyp đại tràng, viêm đại tràng, trĩ...
 
-## 12. ĐIỀU TRỊ
+## ĐIỀU TRỊ
 
-### 12.1. Nguyên tắc điều trị
+### Nguyên tắc điều trị
 
 Cho tới nay, phương pháp điều trị UTĐT chủ yếu là phẫu thuật. Các phương pháp điều trị khác mang tính chất hỗ trợ như hóa trị, xạ trị, miễn dịch.
 
@@ -4638,7 +4638,7 @@ Theo hướng dẫn của Mạng lưới Ung thư Quốc gia Hoa kỳ (NCCN) nă
 \*Triệu chứng gồm chảy máu nhiều, thiếu máu nặng, thủng, hoặc hẹp.
 \*\*Phương pháp điều trị khác: phẫu thuật làm sạch, hậu môn nhân tạo trên dòng, hóa trị, xạ trị
 
-## 12.2. Phẫu thuật
+## Phẫu thuật
 
 Có nhiều phương pháp phẫu thuật trong điều trị ung thư đại tràng. Tùy thuộc vào vị trí của khối u có phương pháp phẫu thuật tương ứng.
 
@@ -4666,9 +4666,9 @@ Hiện nay, phẫu thuật nội soi có thể thực hiện được các phư�
 
 - Phẫu thuật nội soi hoàn toàn (total laparoscopic colectomy): toàn bộ thì phẫu tích được thực hiện trong thì nội soi, việc thực hiện cắt nối đại tràng có thể thực hiện bên trong hoặc ngoài cơ thể.
 
-## 13. CÁC TÌNH HUỐNG LÂM SÀNG
+## CÁC TÌNH HUỐNG LÂM SÀNG
 
-### 13.1. Tắc ruột
+### Tắc ruột
 
 Một số bệnh nhân ung thư đại tràng không có biểu hiện lâm sàng cho đến khi xảy ra biến chứng tắc ruột. UTĐT là nguyên nhân của 60% tắc ruột ở những bệnh nhân lớn tuổi, trong đó thường do khối u nằm ở đại tràng trái. Bệnh cảnh lâm sàng thường gặp là bệnh nhân hơn 50 tuổi, không có tiền sử phẫu thuật vùng bụng, nhập viện với triệu chứng tắc ruột cơ học; cần phải nghĩ đến nguyên nhân là UTĐT trong trường hợp này.
 
@@ -4692,12 +4692,12 @@ Phương pháp điều trị bao gồm phẫu thuật cắt đại tràng mang u
 
 Chảy máu tiêu hóa dưới gặp ở 6-17% bệnh nhân UTĐT. Chảy máu nặng trong ung thư đại tràng là hiếm gặp. Biểu hiện lâm sàng thường là đi cầu phân đen. Ngoài ra bệnh nhân cũng có triệu chứng gợi ý ung thư như thay đổi thói quen đi cầu, sụt cân. Nếu bệnh nhân có biểu hiện đi cầu ra máu, nội soi đại tràng giúp đánh giá toàn bộ khung đại tràng và xác định vị trí chảy máu. Điều trị thường là điều trị nội khoa và lên kế hoạch phẫu thuật chương trình. Nếu chảy máu nhiều, ồ ạt, bệnh nhân cần được hồi sức và phẫu thuật cấp cứu.
 
-# 14. THEO DÕI SAU ĐIỀU TRỊ
-## 14.1. Giai đoạn 0 và giai đoạn I
+# THEO DÕI SAU ĐIỀU TRỊ
+## Giai đoạn 0 và giai đoạn I
 
 Nội soi đại tràng sau mổ 1 năm. Nếu nội soi đại tràng ghi nhận có polyp tuyến, thực hiện lại sau 1 năm. Nếu nội soi bình thường, thực hiện lại sau 3 năm và rồi mỗi 5 năm.
 
-## 14.2. Giai đoạn II và giai đoạn III
+## Giai đoạn II và giai đoạn III
 
 Tái khám: mỗi 3-6 tháng trong 2 năm đầu và mỗi 6 tháng trong 3 năm tiếp theo.
 
@@ -4707,7 +4707,7 @@ Chụp cắt lớp vi tính bụng: thực hiện mỗi năm trong 5 năm đầu
 
 Nội soi đại tràng: thực hiện sau phẫu thuật 1 năm. Nếu bệnh nhân không có nội soi đại tràng hoặc chưa khảo sát hết khung đại tràng bằng nội soi trước mổ thì nội soi đại tràng sau mổ 3-6 tháng. Nếu nội soi đại tràng ghi nhận polyp tuyến, thực hiện lại sau 1 năm. Nếu nội soi bình thường, thực hiện lại sau 3 năm và rồi mỗi 5 năm.
 
-## 15. TIÊN LƯỢNG
+## TIÊN LƯỢNG
 
 Trong thời gian gần đây, kết quả điều trị và tiên lượng của bệnh nhân UTĐT được cải thiện rõ rệt. Điều này có thể do kỹ thuật mổ an toàn và hiệu quả hơn cũng như các phương pháp điều trị hỗ trợ tốt hơn.
 
@@ -4799,15 +4799,15 @@ Theo AJCC, tỷ lệ sống còn 5 năm của UTĐT giai đoạn I trên 90%, gi
 
 **Từ khóa:** bảng phân loại mô học của WHO, đánh giá giai đoạn ung thư TNM, phẫu thuật ngả bụng (cắt trước) có bảo tồn cơ thắt, phẫu thuật cắt trước, cắt trước thấp, cắt-nối ống hậu môn, phẫu thuật Miles, đi tiêu phân đờm nhớt.
 
-## 1. DỊCH TỄ
+## DỊCH TỄ
 
-Ung thư đại-trực tràng là một trong các bệnh lý thường gặp và có tỷ lệ tử vong cao trên thế giới. Theo thống kê của Tổ chức Y tế Thế giới năm 2019 tại Việt Nam (GLOBOCAN) thì ung thư đại trực tràng đứng hàng thứ ba, vượt qua ung thư dạ dày và ung thư vú, chỉ đứng sau ung thư gan và phổi. Mặc dù trực tràng là phần ống tiêu hóa dài khoảng 15cm nhưng ung thư trực tràng nhiều gấp 1,5 lần so với ung thư đại tràng và đứng hàng thứ năm với tỷ lệ tử vong là 4,1% [1].
+Ung thư đại-trực tràng là một trong các bệnh lý thường gặp và có tỷ lệ tử vong cao trên thế giới. Theo thống kê của Tổ chức Y tế Thế giới năm 2019 tại Việt Nam (GLOBOCAN) thì ung thư đại trực tràng đứng hàng thứ ba, vượt qua ung thư dạ dày và ung thư vú, chỉ đứng sau ung thư gan và phổi. Mặc dù trực tràng là phần ống tiêu hóa dài khoảng 15cm nhưng ung thư trực tràng nhiều gấp 1,5 lần so với ung thư đại tràng và đứng hàng thứ năm với tỷ lệ tử vong là 4,1%.
 
-Tần suất ung thư đại-trực tràng ở người trẻ tại Việt Nam khác nhau ở một vài nghiên cứu. Nghiên cứu của Bùi Chí Viết và cộng sự tại Bệnh viện Ung Bướu TP. Hồ Chí Minh từ tháng trong 2 năm (1/2006-12/2007), tỷ lệ này chiếm khoảng 30% [2], tương đương tần suất với báo cáo của Đặng Trần Tiến tại bệnh viện E trong 3 năm (từ 4/2004-4/2007) [3]. Tại trung tâm Medic, báo cáo của Nguyễn Sào Trung trong năm 2004 khoảng 24% [4]. Tại bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh, tỷ lệ này là 24,1% ở người nhỏ hơn 50 tuổi, và 11,7% ở người nhỏ hơn 40 tuổi [5].
+Tần suất ung thư đại-trực tràng ở người trẻ tại Việt Nam khác nhau ở một vài nghiên cứu. Nghiên cứu của Bùi Chí Viết và cộng sự tại Bệnh viện Ung Bướu TP. Hồ Chí Minh từ tháng trong 2 năm (1/2006-12/2007), tỷ lệ này chiếm khoảng 30%, tương đương tần suất với báo cáo của Đặng Trần Tiến tại bệnh viện E trong 3 năm (từ 4/2004-4/2007). Tại trung tâm Medic, báo cáo của Nguyễn Sào Trung trong năm 2004 khoảng 24%. Tại bệnh viện Đại học Y Dược Thành phố Hồ Chí Minh, tỷ lệ này là 24,1% ở người nhỏ hơn 50 tuổi, và 11,7% ở người nhỏ hơn 40 tuổi.
 
-## 2. YẾU TỐ THUẬN LỢI
+## YẾU TỐ THUẬN LỢI
 
-### 2.1. Chế độ ăn và sinh hoạt
+### Chế độ ăn và sinh hoạt
 
 Yếu tố tăng nguy cơ: chế độ ăn nhiều mỡ (động vật), thịt đỏ, thức uống có cồn, béo phì, khói thuốc, viêm ruột (inflammatory bowel disease, IBD).
 
@@ -4823,7 +4823,7 @@ Yếu tố giảm nguy cơ: rau, trái cây, nhiều chất xơ, canxi, Folate, 
     - 2% bệnh đa polyp
     - 3% không polyp
 
-Hình 1. Tổng quan về ung thư đại trực tràng [6].
+Hình 1. Tổng quan về ung thư đại trực tràng.
 
 **2.3. Những thương tổn tiền ung thư**
 
@@ -4833,7 +4833,7 @@ Viêm loét đại trực tràng xuất huyết: nguy cơ ung thư hóa gia tăn
 
 Bệnh Crohn: nguy cơ ung thư hóa là $1/500 - 1/200$. Những người bị bệnh Crohn trước 40 tuổi có nguy cơ ung thư hóa nhiều hơn những người mắc sau 40 tuổi.
 
-# 3. GIẢI PHẪU TRỰC TRÀNG THEO QUAN ĐIỂM PHẪU THUẬT
+# GIẢI PHẪU TRỰC TRÀNG THEO QUAN ĐIỂM PHẪU THUẬT
 
 Trực tràng là phần cuối của ống tiêu hóa, tiếp theo đại tràng chậu hông. Ranh giới giữa trực tràng và đại tràng chậu hông được mô tả rất khác nhau
 
@@ -4847,7 +4847,7 @@ Về mặt phẫu thuật, trực tràng có 2 cách chia:
   - 1/3 giữa: 6-10cm cách bờ hậu môn
   - 1/3 trên: 11-15cm cách bờ hậu môn
 
-## 3.1. Các mạc trong chậu hông
+## Các mạc trong chậu hông
 
 [Hình: Các mạc trong vùng chậu]
 - Phúc mạc
@@ -4860,7 +4860,7 @@ Về mặt phẫu thuật, trực tràng có 2 cách chia:
 
 Gồm mạc nội chậu, mạc trước xương cùng, mạc riêng trực tràng, các dây chằng bên trực tràng, mạc cùng-trực tràng (mạc Waldeyer), mạc Denonvilliers.
 
-### 3.1.1. Mạc treo trực tràng
+### Mạc treo trực tràng
 
 Được Heald ứng dụng trong phẫu thuật năm 1982. Ông nhận thấy mặt sau trực tràng nằm trong một bao dày, có một bao mỏng hơn bọc lấy mạc treo trực tràng tạo nên một lớp riêng gọi là mạc riêng trực tràng, phân biệt với mạc trước xương cùng mà nó tựa vào. Mạc riêng trực tràng (perirectal fascia, fascia propria) bao lấy mạc treo trực tràng có những lỗ thủng để động mạch trực tràng giữa và thần kinh trực tràng chui qua.
 
@@ -4875,9 +4875,9 @@ Giới hạn của mạc treo trực tràng:
 
 Tương tự trực tràng, mạc treo trực tràng (mesorectum) cũng được chia làm 3 đoạn: 1/3 trên, 1/3 giữa, và 1/3 dưới. Trên mặt phẳng cắt ngang, mạc treo trực tràng còn được chia thành 4 phần: sau, trước, phải, trái. Hạch trong ung thư trực tràng có trạm đầu tiên là trong mạc treo trực tràng
 
-## 3.2. Mạch máu và thần kinh trực tràng
+## Mạch máu và thần kinh trực tràng
 
-### 3.2.1. Động mạch
+### Động mạch
 
 Động mạch trực tràng (trĩ) trên xuất phát từ động mạch mạc treo tràng dưới đi xuống dưới thành sau và phần trên trực tràng, cung cấp máu cho thành sau, 1/3 trên trực tràng, chia ra các nhánh trái - phải tới thành bên của phần giữa trực tràng.
 
@@ -4887,13 +4887,13 @@ Tương tự trực tràng, mạc treo trực tràng (mesorectum) cũng được
 
 Động mạch cùng giữa xuất phát từ chỗ chia đôi của động mạch chủ rồi đi xuống bên dưới đáy chậu, mặt trước các đốt sống thắt lưng dưới, xương cùng, xương cụt, chia ra nhiều nhánh nhỏ đi tới thành sau trực tràng.
 
-### 3.2.2. Tĩnh mạch
+### Tĩnh mạch
 
 Tĩnh mạch trực tràng trên dẫn lưu máu từ 1/3 trên trực tràng, theo tĩnh mạch mạc treo tràng dưới về tĩnh mạch cửa
 
 Tĩnh mạch trực tràng giữa và dưới dẫn lưu máu từ 2/3 dưới trực tràng, theo tĩnh mạch hạ vị (chậu trong) về tĩnh mạch chủ dưới
 
-### 3.2.3. Bạch huyết
+### Bạch huyết
 
 Dẫn lưu hạch bạch huyết của trực tràng gồm:
 - Bạch huyết ở 2/3 trên trực tràng được dẫn lưu tới các hạch mạc treo tràng dưới và các hạch cạnh động mạch chủ.
@@ -4901,7 +4901,7 @@ Dẫn lưu hạch bạch huyết của trực tràng gồm:
 - Bạch huyết ở 1/3 dưới trực tràng và ống hậu môn trên đường lược được dẫn lưu theo hai hướng: Đến các hạch mạc treo tràng dưới và đến các hạch chậu trong.
 - Bạch huyết ở ống hậu môn dưới đường lược: chủ yếu dẫn lưu đến các hạch bẹn nông
 
-### 3.2.4. Thần kinh
+### Thần kinh
 
 Trực tràng bao gồm bóng trực tràng thuộc về hệ tiêu hóa, còn ống hậu môn thuộc về đáy chậu. Do đó bóng trực tràng được chi phối bởi đám rối thần kinh thực vật (gồm các sợi giao cảm và đối giao cảm), ống hậu môn được chi phối bởi thần kinh gai sống.
 
@@ -4958,9 +4958,9 @@ Bảng 1. Độ biệt hóa của ung thư biểu mô tuyến đại trực trà
 | 3 | Không biệt hóa | >5 % |
 | 4 | | |
 
-## 5. HƯỚNG LAN CỦA UNG THƯ TRỰC TRÀNG
+## HƯỚNG LAN CỦA UNG THƯ TRỰC TRÀNG
 
-### 5.1. Xâm lấn tại chỗ
+### Xâm lấn tại chỗ
 
 Từ lớp niêm mạc, tế bào ung thư ăn lan nhanh vào các lớp sâu hơn, nhưng được lớp bao ngoài cùng ngăn cản nên phát triển chậm lại, lan theo chiều cao rất chậm, mỗi năm chỉ được khoảng 3-4 cm, nhưng theo chu vi rất nhanh, trong 6 tháng có thể được ¼ chu vi.
 
@@ -4970,7 +4970,7 @@ Khi u xâm lấn vượt quá thành trực tràng sẽ xâm lấn các cơ quan
 - Phía sau: xâm lấn vào xương cùng.
 - Hai bên: ở phía trên vào lớp mỡ của khoang chậu hông-trực tràng, ở phía dưới vào lớp mỡ của hố ngồi trực tràng và các cơ nâng hậu môn.
 
-### 5.2. Di căn hạch
+### Di căn hạch
 
 Con đường dẫn lưu bạch huyết của trực tràng và ống hậu môn hình thành nên đám rối ngoại thành khác nhau giữa trên và dưới đường lược. Đám rối trên dẫn lưu qua các hạch trực tràng sau đến một chuỗi hạch dọc theo động mạch trực tràng trên đến hạch chậu và dẫn lưu theo động mạch trực tràng giữa và dưới đến các hạch hạ vị. Bên dưới đường lược, đám rối dẫn lưu theo hạch bẹn
 
@@ -4980,9 +4980,9 @@ Hướng lan của hạch trong thành trực tràng xu hướng lên trên ho�
 
 Di căn xa đến gan và phổi theo con đường tĩnh mạch mạc treo tràng dưới và tĩnh mạch cửa. Di căn cột sống theo con đường tĩnh mạch chậu đến các tĩnh mạch cột sống. Ngoài ra ung thư có thể theo đường máu di căn não, buồng trứng.
 
-# 6. CHẨN ĐOÁN
+# CHẨN ĐOÁN
 
-## 6.1. Triệu chứng lâm sàng
+## Triệu chứng lâm sàng
 
 Triệu chứng của ung thư trực tràng nói chung thường không đặc hiệu, dễ chẩn đoán lầm với các bệnh lý khác của đại tràng như trĩ, kiết lỵ, viêm loét đại tràng trực tràng, táo bón. Những triệu chứng ban đầu điển hình là:
 
@@ -5017,7 +5017,7 @@ Biểu hiện gợi ý của di căn xa trên lâm sàng thường là:
 - Viêm phúc mạc: do vỡ khối u hoặc vỡ đại tràng ngay trên khối u, thậm chí ở manh tràng. Bệnh nhân có dấu hiệu của viêm phúc mạc toàn thể, nhiều khi nhiễm khuẩn-nhiễm độc nặng.
 - Rò: ở nam giới hay gặp rò trực tràng- bàng quang(tiểu ra phân), ở nữ giới gặp rò trực tràng-âm đạo (chảy dịch phân ở âm đạo).
 
-## 6.2. Chẩn đoán phân biệt
+## Chẩn đoán phân biệt
 
 Về lâm sàng, cần chẩn đoán phân biệt với các bệnh lý gây đi cầu ra máu hoặc hoặc thay đổi thói quen đi cầu hàng ngày như trĩ, viêm loét đại trực tràng, hội chứng lị, polyp trực tràng lành tính.
 
@@ -5025,15 +5025,15 @@ Nhìn chung do trực tràng nằm ở phần thấp, có thể tiếp cận đ�
 - Người bệnh ung thư trực tràng có thể có triệu chứng đi cầu khó kéo dài, hậu quả có thể đưa đến trĩ triệu chứng. Vì vậy có thể thăm khám được trĩ đồng thời trên người bệnh có ung thư trực tràng.
 - Polyp ở trực tràng có thể gây nên triệu chứng hoàn toàn tương tự và nên được tiếp cận chẩn đoán như một trường hợp trực tràng giai đoạn sớm. Về mặt lâm sàng, cần nghĩ polyp ung thư hóa khi kích thước lớn, chảy máu, bề mặt sần sùi, kém di động.
 
-## 6.3. Chẩn đoán cận lâm sàng
+## Chẩn đoán cận lâm sàng
 
-### 6.3.1. Nội soi đại trực tràng
+### Nội soi đại trực tràng
 
 U trực tràng ở vị trí thấp, có thể dễ dàng tiếp cận bằng ống soi cứng (60 mm tính từ hậu môn). Qua nội soi, có thể xác định được dạng đại thể của u, kích thước u, có gây tắc hay không, khoảng cách bờ dưới u đến rìa hậu môn, đồng thời sinh thiết u để làm giải phẫu bệnh.
 
 Trên thực tế, bệnh nhân cũng cần được soi toàn bộ khung đại tràng để xác định có u đồng thời khác, tổn thương khác đi kèm.
 
-### 6.3.2. Chụp cắt lớp vi tính
+### Chụp cắt lớp vi tính
 
 Chụp cắt lớp vi tính (CLVT) cho hình ảnh toàn bộ khung chậu, sự tương quan của khối u trực tràng với cơ quan lân cận đặc biệt trong các trường hợp u tiến triển. Thường sử dụng cản quang đường tĩnh mạch. Có thể sử dụng cản quang đường uống hay bơm lòng đại tràng (ít làm), hoặc phối hợp cản quang tĩnh mạch với bơm hơi đại tràng. Ngoài ra, có thể dựng hình đại tràng (nội soi ảo) nhằm phát hiện các tổn thương phối hợp.
 
@@ -5041,7 +5041,7 @@ Chụp cắt lớp vi tính (CLVT) cho hình ảnh toàn bộ khung chậu, sự
 - Thiếu độ phân giải tương phản và không gian làm giảm độ chính xác đối với khối u còn nằm trong thành, khả năng xác định cân mạc treo trực tràng thấp (T1, T2, T3).
 - Khả năng đánh giá di căn hạch mạc treo trực tràng kém, đặc biệt với hạch < 1 cm chụp cắt lớp vi tính rất khó phát hiện.
 
-### 6.3.3. Cộng hưởng từ
+### Cộng hưởng từ
 
 Chụp cộng hưởng từ (CHT) hiện có vai trò tốt nhất trong đánh giá trước mổ và theo dõi tái phát. Ưu điểm là an toàn, chính xác cao nhờ phân biệt được các lớp thành trực tràng, đánh giá xâm lấn tốt hơn chụp cắt lớp vi tính, có thể phát hiện các hạch nhỏ 2-3 mm.
 
@@ -5049,13 +5049,13 @@ Gần đây, cùng với khái niệm mạc treo trực tràng, xâm lấn u tro
 
 Do khả năng dựng trên nhiều mặt phẳng, CHT là phương tiện tốt nhất trong đánh giá xâm lấn cơ nâng và cơ thắt hậu môn.
 
-### 6.3.4. Siêu âm qua lòng trực tràng (TRUS)
+### Siêu âm qua lòng trực tràng (TRUS)
 
 Đây là phương tiện an toàn, tin cậy và rẻ tiền. Tuy nhiên, rất khó phân biệt hình ảnh viêm quanh u hay u xâm lấn, nên khoảng 5% các trường hợp TRUS đánh giá giai đoạn muộn hơn thực tế. Xạ trị trước mổ gây tạo sợi và sẹo làm giảm độ chính xác của siêu âm, vì vậy nên thực hiện TRUS trước khi xạ trị tân hỗ trợ.
 
 Hạn chế của TRUS là trường khảo sát nhỏ, không thực hiện được khi u lớn gây hẹp lòng. Các nghiên cứu so sánh TRUS với CHT, TRUS tốt hơn trong đánh giá u xâm lấn thành ruột nên thường ưu tiên trong các trường hợp u phát triển tại chỗ và còn nhỏ. Chụp CHT chính xác hơn trong đánh giá di căn hạch, CRM.
 
-### 6.3.5. Xét nghiệm CEA
+### Xét nghiệm CEA
 
 Xét nghiệm CEA ít có giá trị trong chẩn đoán ung thư - đại trực tràng nguyên phát do có độ nhạy thấp (khi u giai đoạn sớm) và đặc hiệu thấp (tăng trong một số bệnh lành tính khác như viêm loét dạ dày tá tràng, viêm túi thừa, COPD, đái tháo đường).
 
@@ -5063,7 +5063,7 @@ Trong cùng giai đoạn bệnh, CEA tăng (> 5 ng/ml) có ý nghĩa tiên lư�
 
 Nồng độ CEA giảm sau phẫu thuật tương quan có ý nghĩa với hiệu quả phẫu thuật. Do đó có thể dùng kết quả này để đánh giá. Ngược lại nồng độ CEA tăng liên tiếp sau phẫu thuật cho thấy nguy cơ bệnh vẫn tiếp diễn và cần được đánh giá lại đầy đủ. Hội Ung thư Lâm sàng Hoa Kỳ (ASCO) khuyến cáo thử CEA trước, sau mổ để đánh giá hiệu quả phẫu thuật, theo dõi sau mổ và tiên lượng bệnh.
 
-## 6.4. Phân chia giai đoạn
+## Phân chia giai đoạn
 
 Đánh giá giai đoạn của ung thư trực tràng cung cấp những thông tin chính xác về độ lan rộng của bệnh. Ngoài ra còn giúp xác định tiên lượng, hướng dẫn điều trị, đánh giá đáp ứng điều trị với các phương pháp trị liệu.
 
@@ -5116,17 +5116,17 @@ Bảng 3. Giai đoạn ung thư trực tràng
 | IVB | Bất kì T | Bất kì N | M1b |
 | IVC | Bất kì T | Bất kì N | M1c |
 
-## 7. ĐIỀU TRỊ
+## ĐIỀU TRỊ
 
 Điều trị ung thư trực tràng hiện nay là điều trị đa mô thức gồm phẫu thuật, hóa trị, xạ trị và điều trị nâng đỡ khác,... trong đó phẫu thuật là phương pháp điều trị chủ yếu.
 
-### 7.1. Nguyên tắc điều trị phối hợp
+### Nguyên tắc điều trị phối hợp
 
 Điều trị phối hợp (đa mô thức) vẫn còn nhiều tranh cãi và chưa có sự thống nhất. Các khuyến cáo điều trị vẫn còn khác nhau giữa các trường phái. Nhìn chung, điều trị ung thư hướng tới điều trị cá thể hóa. Điều này đòi hỏi sự đánh giá toàn diện, cũng như phối hợp đa chuyên khoa để đưa ra kế hoạch điều trị tốt nhất cho từng trường hợp.
 
 Hầu hết các trường phái đều thống nhất ung thư giai đoạn I (u nhỏ, chưa di căn hạch) chọn lựa phương pháp phẫu thuật là chủ yếu. Dưới đây là phác đồ điều trị ung thư giai đoạn II, III của châu Âu:
 
-HƯỚNG DẪN CỦA HỘI UNG BƯỚU NỘI KHOA CHÂU ÂU 2016 [7]
+HƯỚNG DẪN CỦA HỘI UNG BƯỚU NỘI KHOA CHÂU ÂU 2016
 
 **Sơ đồ: Ung thư trực tràng**
 - Ung thư trực tràng
@@ -5203,11 +5203,11 @@ Ngày nay, chỉ định phẫu thuật Miles thu hẹp dần, chỉ còn đư�
 
 234
 
-## 8. TIÊN LƯỢNG UNG THƯ TRỰC TRÀNG
+## TIÊN LƯỢNG UNG THƯ TRỰC TRÀNG
 
 Đối với ung thư trực tràng chẩn đoán lần đầu và được điều trị theo tiêu chuẩn, tỷ lệ sống còn toàn bộ sau 5 năm chung cho tất cả giai đoạn là 67% (số liệu từ 2009 - 2015) (bảng 4).
 
-**Bảng 4.** Tỷ lệ sống còn toàn bộ 5 năm của ung thư trực tràng [8]
+**Bảng 4.** Tỷ lệ sống còn toàn bộ 5 năm của ung thư trực tràng
 
 | Giai đoạn | Tỷ lệ sống 5 năm |
 | :--- | :---: |
@@ -5217,26 +5217,26 @@ Ngày nay, chỉ định phẫu thuật Miles thu hẹp dần, chỉ còn đư�
 | Di căn xa | 15% |
 | Chung | 67% |
 
-Tại Nhật Bản, sống còn sau 5 năm sau điều trị tiêu chuẩn cũng được báo cáo trong Hướng dẫn điều trị ung thư đại trực tràng (bảng 5) [9].
+Tại Nhật Bản, sống còn sau 5 năm sau điều trị tiêu chuẩn cũng được báo cáo trong Hướng dẫn điều trị ung thư đại trực tràng (bảng 5).
 
-**Bảng 5.** Kết quả điều trị tại Nhật Bản [9]
+**Bảng 5.** Kết quả điều trị tại Nhật Bản
 
 | Giai đoạn | I | II | IIIa | IIIb | IV | Chung |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | Tỷ lệ còn phẫu thuật triệt căn | 97,9% | 95% | 90,9% | 80,5% | - | 79,9% |
 | Sống còn | 90,6% | 83,1% | 73% | 53,5% | 14,8% | 71,3% |
 
-## 9. TẦM SOÁT
+## TẦM SOÁT
 
-### 9.1. Các phương tiện tầm soát
+### Các phương tiện tầm soát
 
-#### 9.1.1. Tìm máu ẩn trong phân (FOBT)
+#### Tìm máu ẩn trong phân (FOBT)
 
 Là xét nghiệm không xâm lấn. Tuy nhiên dễ cho dương tính giả và âm tính giả. Nếu xét nghiệm dương tính cần chỉ định soi toàn bộ đại tràng.
 
 Phương pháp mới sử dụng kháng thể đơn dòng nhận diện hemoglobin trong phân. Xét nghiệm có độ chính xác cao hơn FOBT truyền thống và có thể thay thế trong tầm soát ung thư đại-trực tràng.
 
-#### 9.1.2. DNA trong phân (sDNA)
+#### DNA trong phân (sDNA)
 
 Sử dụng kỹ thuật PCR để truy tìm các thay đổi về gen có thể đưa đến ung thư của các tế bào niêm mạc bị bong tróc trong mẫu phân. Xét nghiệm có độ nhạy cao tuy nhiên giá thành cao.
 
@@ -5334,7 +5334,7 @@ Lê Huy Lưu, Nguyễn Tuấn Anh
 
 **Từ khóa:** túi thừa thật, viêm túi thừa, phân độ viêm túi thừa, colonic diverticulitis.
 
-## 1. DỊCH TỄ
+## DỊCH TỄ
 Phương Tây, bệnh túi thừa đại tràng rất phổ biến ở Mỹ và Châu Âu. Ước tính hơn một nửa dân số trên 50 tuổi có túi thừa đại tràng. Đại tràng chậu hông là vị trí thường gặp túi thừa nhất. Chỉ khoảng 10-20% bệnh nhân túi thừa đại tràng có triệu chứng, nhưng mỗi năm có khoảng 300.000 ca nhập viện tại Mỹ và 1,5 triệu khám ngoại trú vì các biến chứng của bệnh túi thừa đại tràng, tiêu tốn chi phí y tế hơn 2 tỷ USD.
 
 Châu Á, báo cáo ngày càng nhiều tại các nước Hàn Quốc, Nhật bản, Đài Loan... Bệnh chủ yếu ở đại tràng phải, tỷ lệ viêm túi thừa so với viêm ruột thừa thay đổi trong khoảng 2,7-17 tùy theo báo cáo (cứ 2,7 - 17 ca viêm ruột thừa thì có một ca viêm túi thừa đại tràng phải).
@@ -5357,7 +5357,7 @@ Hình 1. Túi thừa đại tràng.
 
 Mạch máu từ mạc treo sẽ toả ra cung cấp máu cho đại tràng, khi tới thành ruột các động mạch sẽ xuyên qua lớp cơ đi vào lớp dưới niêm. Vị trí mạch máu xuyên qua tạo ra các chỗ yếu của thành đại tràng, niêm mạc có thể chui qua đó tạo thành túi thừa. Mạch máu xuyên ở gần bờ mạc treo thì lớn và nhỏ dần khi ra xa. Như vậy, tại 2 vùng vùng khuyết cơ dọc ở gần mạc treo là nơi thuận lợi cho sự hình thành túi thừa. Trong khi đó, hình thành túi thừa (hình 1).
 
-## 2.1.2. Sự thay đổi cấu trúc của thành ruột
+## Sự thay đổi cấu trúc của thành ruột
 
 Collagen và elastin là các cấu trúc protein dạng sợi quan trọng của mô liên kết. Collagen đảm nhận chức năng chịu lực căng kéo của mô trong khi elastin thì có chức năng co để thu hồi mô về hình dạng ban đầu. Khi nghiên cứu cấu trúc thành của đại tràng có túi thừa, người ta thấy có sự gia tăng các liên kết chéo (cross-linkage) của các sợi collagen và sự tăng lắng đọng elastin tại các dải cơ dọc của đại tràng.
 
@@ -5367,7 +5367,7 @@ Sự gia tăng lắng đọng elastin cũng làm thay đổi cấu trúc của t
 
 Các thay đổi này gia tăng trong quá trình lão hóa tương ứng với việc gia tăng tần suất của bệnh túi thừa đại tràng theo tuổi. Điều này cũng giải thích việc xuất hiện bệnh túi thừa ở người trẻ bị các bệnh của mô liên kết như Ehlers-Danlos, hội chứng Marfan và bệnh thận đa nang di truyền trội trên nhiễm sắc thể thường.
 
-## 2.1.3. Tăng áp lực trong lòng ruột
+## Tăng áp lực trong lòng ruột
 
 Sự hình thành túi thừa được cho là hậu quả của sự gia tăng áp lực trong lòng ruột. Theo định luật Laplace: Pressure = (2 x Thickness x Tension)/ Radius. Như vậy, áp suất P (Pressure) tỷ lệ thuận với sức căng T (Tension) lên thành ruột và tỷ lệ nghịch với bán kính R (Radius) của ruột. Trong tình huống thông thường, đại tràng là một ống dài liên tục thông suốt nên áp lực (P) sẽ như nhau trên khắp đại tràng. Do đó, sức căng (T) lên thành ruột lớn nhất là ở manh tràng và đại tràng phải (vì có bán kính lớn hơn) chứ không phải là đại tràng chậu hông. Nhưng thực tế, đại tràng chậu hông là nơi xuất hiện túi thừa nhiều nhất, cho nên phải có một lý do khác lý giải được sự gia tăng áp lực trong lòng đại tràng chậu hông.
 
@@ -5375,7 +5375,7 @@ Sự hình thành túi thừa được cho là hậu quả của sự gia tăng 
 
 Điều này được làm sáng tỏ khi người ta thấy có sự tồn tại của hiện tượng phân đoạn của đại tràng. Hiện tượng phân đoạn được mô tả là những cơn co cơ mạnh của thành đại tràng nhằm đẩy hoặc ngăn chặn sự đi qua của các thành phần trong lòng của nó. Nếu như 2 cơn co cơ như vậy xảy ra trên 1 đoạn tương đối gần nhau thì sẽ tạo ra 1 buồng kín, áp lực trong buồng này có thể tăng vượt quá $90\text{ mmHg}$. Áp lực tăng cao sẽ thúc đẩy niêm mạc thoát vị qua các chỗ yếu của thành ruột. Hiện tượng như vậy thường gặp ở đại tràng chậu hông (hình 2).
 
-## 2.2. Túi thừa thật
+## Túi thừa thật
 
 Túi thừa thật ít gặp hơn, cấu trúc của nó có đầy đủ các lớp của ống tiêu hóa. Cơ chế hình thành chưa rõ ràng, có khả năng là bẩm sinh, thường xuất hiện ở người trẻ. Túi thừa thật thường được cho là của đại tràng phải, chính xác hơn là của manh tràng. Khác với túi thừa giả, cơ chế bệnh sinh của túi thừa thật chưa được chứng minh bằng thực nghiệm mà chỉ có những ghi nhận và suy luận. Có thể tóm lược một số quan điểm tương đối nổi bật trong y văn về nguồn gốc của túi thừa thật.
 
@@ -5383,19 +5383,19 @@ Quan niệm phổ biến xem túi thừa manh tràng như là 1 túi thừa th�
 
 Các tác giả khác lại cho rằng, dù túi thừa manh tràng là túi thừa thật thì nó cũng có thể là mắc phải. Năm 1914, Bunts báo cáo 1 túi thừa manh tràng xảy ra tại vị trí mỏm cụt của ruột thừa, hiện tượng này là do lông mũi khâu vòng khi khâu lộn mỏm ruột thừa vào trong manh tràng. Năm 1922, Horsely tuyên bố rằng, phương pháp khâu vùi gốc trong cắt ruột thừa là một yếu tố quan trọng hình thành túi thừa manh tràng. Năm 1917, Schlesinger báo cáo 3 trường hợp viêm túi thừa manh tràng, thứ phát do các dây dính hình thành sau lần mổ trước kéo tạo nên. Năm 1929, Greensfelder và Hiller báo cáo nghiên cứu lâm sàng và thực nghiệm xác nhận cả 2 nguyên nhân dính và khâu vùi gốc trong cắt ruột thừa là cơ chế gây ra túi thừa thật mắc phải của manh tràng.
 
-## 3. DIỄN TIẾN CỦA BỆNH TÚI THỪA ĐẠI TRÀNG
+## DIỄN TIẾN CỦA BỆNH TÚI THỪA ĐẠI TRÀNG
 
 Hiểu biết diễn tiến tự nhiên của bệnh túi thừa rất quan trọng để chọn lựa cách điều trị phù hợp cho bệnh nhân. Hầu hết các nghiên cứu về diễn tiến bệnh thường tập trung cho bệnh túi thừa đại tràng trái, theo đó có 70% bệnh nhân túi thừa đại tràng không có biểu hiện triệu chứng, 15 - 25% bệnh nhân sẽ bị viêm và 5-15% bệnh nhân có biến chứng chảy máu.
 
-### 3.1. Viêm túi thừa
+### Viêm túi thừa
 
-#### 3.1.1. Cơ chế viêm
+#### Cơ chế viêm
 
 Viêm túi thừa là hậu quả của thủng vi thể hay đại thể của túi thừa. Trước đây, người ta tin rằng sự tắc nghẽn của túi thừa (do sỏi phân) làm tăng áp lực trong lòng túi thừa là nguyên nhân gây thủng. Hiện nay, người ta cho rằng khả năng đó hiếm khi xảy ra mà là do thành túi thừa bị xói mòn bởi sự tăng áp lực trong lòng đại tràng hoặc do tác động của các mảnh phân cứng. Sự viêm và hoại tử khu trú xảy ra sau đó gây ra thủng túi thừa. Các yếu tố góp phần vào tình trạng viêm là: sự tắc nghẽn của túi thừa, sự ứ đọng, sự thay đổi của hệ vi khuẩn đường ruột và sự thiếu máu cục bộ.
 
 Sau khi túi thừa thủng, một lỗ thủng nhỏ có thể được mỡ quanh đại tràng, mạc treo hoặc các cơ quan kế cận bao bọc lại. Nếu tình trạng nhiễm khuẩn tiếp tục diễn tiến có thể dẫn đến áp xe, viêm phúc mạc hay rò vào các cơ quan kế cận. Tắc đại tràng có thể xảy ra khi hiện tượng viêm làm hẹp lòng đại tràng. Trong trường hợp lỗ thủng lớn hoặc sự bao bọc lỏng lẻo có thể gây thủng tự do vào ổ bụng dẫn đến viêm phúc mạc phân.
 
-#### 3.1.2. Phân độ viêm túi thừa
+#### Phân độ viêm túi thừa
 
 Cho tới nay có rất nhiều bảng phân loại theo diễn tiến cũng như độ nặng của bệnh túi thừa đại tràng nói chung. Hầu hết các bảng phân loại được thay đổi theo thời gian bởi có những điểm mới trong chẩn đoán và điều trị.
 
@@ -5443,19 +5443,19 @@ Bảng 2. Phân loại viêm túi thừa manh tràng
 Hình 3. Phân loại viêm túi thừa manh tràng.
 (Nguồn: Welch J.P. và Cohen J.L., 2007).
 
-## 3.2. Chảy máu túi thừa
+## Chảy máu túi thừa
 
 Khi một túi thừa giả được hình thành, niêm mạc đại tràng thoát ra tại chỗ yếu của thành ruột, mạch máu xuyên tại điểm đó bị đẩy lên vòm của túi thừa và chỉ được ngăn cách với lòng ruột bởi lớp niêm mạc. Theo thời gian, mạch máu này tiếp xúc với các chấn thương tác động từ trong lòng túi thừa, dẫn tới dày không đồng tâm lớp nội mạc và mỏng lớp trung mạc. Các thay đổi này có thể tạo ra các đoạn yếu của động mạch, dần tới vỡ vào trong lòng túi thừa. Chảy máu túi thừa thông thường xảy ra không kèm theo viêm túi thừa.
 
 Mối tương quan về giải phẫu của túi thừa và mạch máu thì giống nhau giữa túi thừa đại tràng phải và đại tràng trái. Tuy nhiên chảy máu ở túi thừa đại tràng phải thường xảy ra hơn, dù thực tế túi thừa chủ yếu nằm ở đại tràng bên trái. Một lý giải khả dĩ cho hiện tượng này đó là túi thừa ở đại tràng phải có cổ và vòm rộng hơn nên khả năng các mạch máu tiếp xúc với tác nhân gây chấn thương kéo dài và mạnh hơn. Một số tác giả khác giải thích là do thành đại tràng phải mỏng hơn.
 
-## 4. THỂ LÂM SÀNG
+## THỂ LÂM SÀNG
 
-### 4.1. Thủng túi thừa
+### Thủng túi thừa
 
 Biến chứng thủng túi thừa là biến chứng nặng, tùy theo mức độ lan rộng của dịch mù hay dịch phân mà dẫn đến hậu quả nhiễm độc và viêm phúc mạc khu trú hay toàn thể. Những trường hợp này cần được phẫu thuật cắt bỏ đoạn đại tràng thủng và có thể phải đưa hậu môn nhân tạo trên dòng. Tỷ lệ tử vong còn cao từ 12-36% và phụ thuộc nhiều vào tình trạng sức khỏe của người bệnh trước phẫu thuật.
 
-### 4.2. Rò túi thừa
+### Rò túi thừa
 
 Thường hay xảy ra túi thừa đại tràng Sigma, túi thừa viêm dính vào các cơ quan lân cận hay thành bụng. Rò được hình thành do quá trình viêm nhiễm của bản thân túi thừa hay do hậu quả của phẫu thuật. Đa số các trường hợp chỉ có 1 đường rò duy nhất từ đại tràng ra 1 tạng lân cận, nhưng có khoảng 8% là có nhiều đường rò. Các dạng đường rò có thể gặp như rò đại tràng ra da, rò đại tràng – bàng quang, rò đại tràng - ruột non, rò đại tràng - âm đạo.
 
@@ -5465,29 +5465,29 @@ Thường hay xảy ra túi thừa đại tràng Sigma, túi thừa viêm dính 
 - Rò đại tràng – ruột non: đoạn ruột non bị dính vào túi thừa viêm, rò được hình thành khi áp xe túi thừa thủng vào thành ruột non và thường không gây triệu chứng. Dạng rò này thường phát hiện trong lúc mổ áp xe trong ổ bụng và thấy đường rò từ đại tràng vào ruột non kế cận.
 - Rò đại tràng âm đạo: người bệnh có triệu chứng nhiễm khuẩn âm đạo, có phân hay mủ chảy ra từ âm đạo và hay gặp ở những trường hợp đã mổ cắt tử cung trước đó. Chẩn đoán dựa vào sự kết hợp giữa khám lâm sàng và chụp cộng hưởng từ vùng chậu để xác định đường rò và loại trừ bệnh lý ác tính của trực tràng và phần phụ.
 
-## 4.3. Chảy máu túi thừa
+## Chảy máu túi thừa
 
 Biến chứng chảy máu túi thừa thường ít gặp, chỉ khoảng 5%, tuy nhiên việc chẩn đoán chảy máu từ túi thừa hay do nguyên nhân khác thì rất khó. Ở người lớn tuổi, hầu hết nguyên nhân xuất huyết tiêu hóa dưới là do dị dạng mạch máu, nhưng 90% trường hợp chảy máu tiêu hóa dưới nặng là do kết hợp giữa dị dạng mạch máu và chảy máu từ túi thừa. Chụp mạch máu dưới cắt lớp vi tính (CT angiography) có thể phát hiện ra chỗ thoát mạch gây chảy máu và can thiệp tắc mạch cầm máu, nhưng hạn chế angiography là chỉ phát hiện được dấu thoát mạch khi lưu lượng máu chảy ít nhất là $0,5\text{ ml/phút}$. Nội soi đại tràng cũng thấy được điểm chảy máu túi thừa tuy nhiên chỉ thực hiện được khi mức độ chảy máu rỉ rả, nội soi can thiệp đóng vai trò ngày càng quan trọng điều trị bằng các phương pháp sử dụng clip hay vòng thắt cầm máu.
 
-## 4.4. Tắc ruột
+## Tắc ruột
 
 Tắc đại tràng do túi thừa chiếm 10-20% ở phương Tây là hậu quả của quá trình viêm túi thừa đại tràng kéo dài, tái đi tái lại nhiều lần dẫn đến viêm mạn tính, dày thành đại tràng gây hẹp lòng ruột. Tắc ruột non cũng có thể gặp do ruột dính vào đại tràng gây viêm dính gập góc làm hẹp lòng ruột. Hầu hết người bệnh vào viện với bệnh cảnh đau bụng, bí trung đại tiện và phát hiện tắc ruột trên chụp cắt lớp vi tính (CLVT) bụng. Trong lúc mổ đôi lúc rất dễ nhầm lẫn giữa nguyên nhân gây hẹp lòng đại tràng là do khối ung thư đại tràng tiến triển hay viêm túi thừa mạn tính, việc xác định nguyên nhân lúc này phải dựa vào kết quả giải phẫu bệnh đoạn đại tràng cắt ra sau mổ.
 
-## 4.5. Áp xe túi thừa
+## Áp xe túi thừa
 
 Áp xe túi thừa là biến chứng thường gặp của viêm túi thừa có biến chứng, khối áp xe được hình thành do hoại tử trung tâm của túi thừa bị viêm và lan rộng ra bên ngoài. Bệnh cảnh lâm sàng là đau bụng, sốt, khối ấn đau ở thành bụng, số lượng bạch cầu tăng. Áp xe túi thừa bên phải rất dễ chẩn đoán nhầm với áp xe ruột thừa do đặc điểm đau, thời gian bệnh cũng như khám lâm sàng có khối ấn đau ở hố chậu phải tương tự nhau. Chụp CLVT bụng giúp xác định chẩn đoán, vị trí ổ áp xe, kích thước ổ áp xe, hình ảnh của túi thừa viêm và xác định có khí trong ổ bụng hay không, dựa vào kết quả đó sẽ phân độ túi thừa có biến chứng theo bảng phân loại WSES 2020 và có hướng xử trí theo hướng dẫn điều trị được trình bày ở phần tiếp theo.
 
-## 4.6. Ung thư
+## Ung thư
 
 Chưa có bằng chứng rõ ràng khẳng định viêm túi thừa đại tràng sẽ dẫn đến ung thư đại tràng, tuy nhiên nghiên cứu tại Thuỵ Điển (2004) cho thấy có mối liên quan giữa viêm túi thừa đại tràng Sigma và tăng nguy cơ ung thư đại tràng bên trái trong thời gian dài (OR = 4,2; 95% CI).
 
-# 5. CHẨN ĐOÁN VIÊM TÚI THỪA ĐẠI TRÀNG
+# CHẨN ĐOÁN VIÊM TÚI THỪA ĐẠI TRÀNG
 
 Túi thừa đại tràng không biểu hiện lâm sàng khi không có các biến chứng, có thể được phát hiện tình cờ khi nội soi đại tràng, chụp đại tràng cản quang, chụp CLVT bụng... Hai biến chứng phổ biến nhất là viêm túi thừa và chảy máu túi thừa. Phần bên dưới mô tả các triệu chứng và dấu hiệu của viêm túi thừa đại tràng
 
-## 5.1. Lâm sàng
+## Lâm sàng
 
-### 5.1.1. Viêm túi thừa đại tràng ở mọi vị trí
+### Viêm túi thừa đại tràng ở mọi vị trí
 
 Biểu hiện lâm sàng của viêm túi thừa (túi thừa trở nên viêm và nhiễm khuẩn) tùy thuộc vào vị trí của túi thừa bị viêm, mức độ nặng của tình trạng viêm và sự xuất hiện các biến chứng. Đau ¼ dưới trái là biểu hiện phổ biến nhất và chiếm 70% các trường hợp, đau kiểu quặn và thường kèm theo thay đổi thói quen đi cầu. Viêm túi thừa của manh tràng hoặc đại tràng lên có thể gây đau ở ¼ dưới, dễ gây nhầm lẫn với viêm ruột thừa.
 
@@ -5509,7 +5509,7 @@ Bởi vì túi thừa có thể ở bất cứ vị trí nào nên khi viêm có
 - Viêm các túi thừa đại tràng nằm sau phúc mạc có thể nhầm lẫn với bệnh lý hệ niệu
 - Viêm túi thừa đại tràng ở phụ nữ có thể nhầm với các bệnh lý phụ khoa
 
-## 5.1.2. Viêm túi thừa đại tràng phải
+## Viêm túi thừa đại tràng phải
 
 Túi thừa đại tràng phải khi viêm thường biểu hiện đau tại vùng bụng phải. Có khá nhiều bệnh lý biểu hiện triệu chứng đau ở vùng này như các bệnh lý của gan mật, đại tràng phải, hồi manh tràng, thận niệu quản phải... mà phổ biến nhất là viêm ruột thừa. Thực tế, ở nước ta hiện nay, túi thừa đại tràng vẫn được xem là bệnh quá hiếm nên ít khi được nghĩ tới. Chính vì vậy khi một bệnh nhân đến khám với biểu hiện đau hố chậu phải thì thường được nghĩ tới viêm ruột thừa chứ ít ai nghĩ tới viêm túi thừa.
 
@@ -5541,7 +5541,7 @@ Chou và cộng sự báo cáo $934$ bệnh nhân với lâm sàng đau bụng b
 
 Siêu âm nên là phương tiện hình ảnh đầu tiên chỉ định cho bệnh nhân nghi ngờ viêm túi thừa. Thuận lợi của siêu âm là an toàn, dễ tiếp cận, được sử dụng rộng rãi, giá cả phải chăng, thực hiện được trong nhiều tình huống, có thể lặp lại dễ dàng, cho các hình ảnh có giá trị để chẩn đoán nhất là khi kết hợp chặt chẽ với lâm sàng.
 
-## 5.3. Chụp cắt lớp vi tính
+## Chụp cắt lớp vi tính
 
 Chụp cắt lớp vi tính (CLVT) và các phương tiện hình ảnh cắt ngang (cross-sectional imaging) được xem là phương tiện tốt nhất dùng để chẩn đoán và theo dõi diễn tiến viêm túi thừa đại tràng Tương tự như siêu âm, chụp CLVT cho những hình ảnh cắt qua cơ quan nên có thể đánh giá tất cả trong và bên ngoài đại tràng, là những chi tiết mà nội soi hay chụp đại tràng không thể có được. Chụp CLVT có ưu điểm hơn siêu âm là cho những hình ảnh khách quan và toàn diện hơn trong khi siêu âm phụ thuộc rất nhiều vào người làm siêu âm. Chính vì vậy, chụp CLVT không những có thể chẩn đoán tốt túi thừa đại tràng mà còn đánh giá tốt các biến chứng và độ nặng của nó.
 
@@ -5555,7 +5555,7 @@ Sự hiện diện hình ảnh túi thừa viêm được cho là bằng chứng
 
 Tuy nhiên, có nhiều ý kiến cho rằng việc áp dụng chụp CLVT để chẩn đoán tất cả các trường hợp đau hố chậu phải hoặc tất cả các trường hợp nghi ngờ viêm ruột thừa để phân biệt với viêm túi thừa là khó khả thi và làm tăng chi phí y tế đồng thời ít nhiều khiến bệnh nhân tiếp xúc với tia xạ, do vậy hiện nay hầu hết viêm ruột thừa vẫn được chẩn đoán dựa vào lâm sàng, xét nghiệm máu và siêu âm bụng, như vậy khả năng lầm với viêm túi thừa vẫn có thể xảy ra. Để hạn chế điều này, người lâm sàng phải hỏi và khám kỹ lâm sàng và chỉ định chụp CLVT khi nghi ngờ như thời gian đau, vị trí đau bất thường, mức độ đau không tương xứng thời gian đau, biểu hiện toàn thân không rõ...
 
-## 5.4. Chụp X quang đại tràng
+## Chụp X quang đại tràng
 
 Khi bơm thuốc cản quang vào đại tràng, thuốc đi vào trong túi thừa tạo ra ổ đọng thuốc. Ổ đọng thuốc thường có hình cầu hay bầu dục, bờ trơn láng, lớn hay nhỏ tùy kích thước túi thừa. Chụp đại tràng cản quang cho hình ảnh với độ đặc hiệu rất cao, và cũng rất nhạy đối với những bệnh nhân bị đa túi thừa. Tuy nhiên nếu bệnh nhân chỉ có ít túi thừa thì phương pháp này có thể bỏ sót. Nguyên nhân bỏ sót túi thừa có thể là do thuốc không chảy vào trong túi thừa được trong trường hợp túi thừa bị lấp đầy bởi phân, cổ túi thừa nhỏ, áp lực bơm thuốc cản quang không đủ (nhất là đại tràng bên phải cách xa vị trí bơm). Khi túi thừa viêm, hiện tượng phù nề cũng có thể khiến cho thuốc cản quang không vào lòng túi thừa được. Thậm chí, ngay cả khi thuốc có vào trong túi thừa nhưng hướng chụp bị chồng với thuốc trong lòng đại tràng nên túi thừa bị che lấp (hình 6). Như vậy, túi thừa đại tràng phải dễ bị bỏ sót với phương pháp chụp đại tràng cản quang vì số lượng túi thừa ít, xa nơi bơm thuốc cản quang. Để cải thiện khả năng phát hiện, cần chụp đại tràng nhiều hướng để có thể phát hiện các túi thừa ở các vị trí khác nhau, chụp đối quang kép...
 
@@ -5567,19 +5567,19 @@ Không có nhiều nghiên cứu về phương pháp này trong chẩn đoán t�
 
 Tóm lại, chụp đại tràng cản quang hoặc tốt hơn là đối quang kép nên được áp dụng khi muốn tầm soát hoặc khảo sát sự phân bố cũng như mật độ của túi thừa trên đại tràng. Nên thực hiện ngoài giai đoạn cấp do đó không có vai trò trong tình huống cấp cứu.
 
-## 5.5. Nội soi đại tràng
+## Nội soi đại tràng
 
 Nội soi đại tràng cũng là phương pháp chẩn đoán với độ đặc hiệu cao. Tuy nhiên, cũng như chụp đại tràng, nội soi cũng rất dè dặt chỉ định trong khi túi thừa viêm vì nguy cơ xì dịch vào bụng gây nhiễm bẩn. Hình ảnh túi thừa thể hiện qua nội soi là các hốc lõm ra ngoài thành đại tràng. Sẽ rất dễ dàng phát hiện nếu bệnh nhân có nhiều túi thừa (sót cái này thì thấy cái khác). Tuy nhiên, nếu túi thừa ít, túi thừa ở đại tràng phải, thao cùng rất dễ bị bỏ sót, đặc biệt là khi chúng ta không có ý muốn tìm.
 
 Mặc dù không có vai trò trong tình huống cấp tính hoặc thậm chí bị chống chỉ định trong các trường hợp nghi ngờ viêm có biến chứng, nhưng phương pháp này gần như là bắt buộc phải làm sau giai đoạn cấp để xác định chẩn đoán và quan trọng hơn là để phân biệt với các bệnh lý khác của đại tràng, đặc biệt là loại trừ ung thư đại tràng.
 
-## 6. ĐIỀU TRỊ
+## ĐIỀU TRỊ
 
-### 6.1. Nguyên tắc điều trị
+### Nguyên tắc điều trị
 
 Tùy thuộc vào phân độ giai đoạn viêm túi thừa, điều trị nội khoa bằng kháng sinh hoặc kết hợp với chọc hút ổ áp xe được ưu tiên lựa chọn, phẫu thuật được đặt ra khi điều trị nội khoa thất bại hoặc có biến chứng viêm phúc mạc.
 
-### 6.2. Điều trị viêm túi thừa đại tràng trái
+### Điều trị viêm túi thừa đại tràng trái
 
 Hiện nay có khá nhiều hướng dẫn điều trị viêm túi thừa đại tràng. Các hướng dẫn có thể là của riêng các quốc gia như Đức, Ý, các quốc gia vùng bán đảo Scandinavia... hoặc của các hiệp hội như Hội Phẫu thuật Nội soi Châu Âu (EAES), Hội Phẫu thuật (viên) Đại Trực tràng Hoa Kỳ hoặc do các tổ chức quốc tế xây dựng... Tất cả các hướng dẫn này đều là từ các nước phương Tây và đối tượng bệnh nhân đều là túi thừa bên trái. Dù mức độ khuyến cáo có khác nhau nhưng hầu hết nội dung khuyến cáo của các hướng dẫn này khá tương đồng và càng về sau thì độ mạnh của khuyến cáo càng lớn. Một cách khái quát thì tất cả đều khuyến cáo điều trị bảo tồn khi chưa có biến chứng nặng, bảo tồn kết hợp với thủ thuật dẫn lưu khi áp xe lớn, chỉ phẫu thuật cắt đại tràng khi viêm phúc mạc hoặc bảo tồn thất bại. Việc mổ cắt đại tràng sau khi qua giai đoạn cấp cũng chỉ định dè dặt tùy từng trường hợp cụ thể chứ không áp dụng thường quy. Như vậy, xu hướng chung là ưu tiên điều trị bảo tồn, điều này khá hợp lý không phải chỉ vì diễn tiến của bệnh khá ôn hòa mà còn là vì đối tượng bị bệnh thường là người lớn tuổi, nhiều bệnh kèm theo, rủi ro xảy ra khi phải can thiệp mổ là rất lớn. Hơn nữa, vì cao tuổi nên thời gian sống cũng không còn dài, nguy cơ bệnh tái phát cũng vì vậy mà thấp đi hơn.
 
@@ -5612,7 +5612,7 @@ trường hợp bệnh nhân ổn định và không có bệnh kèm theo thì c
 - Lựa chọn kháng sinh tùy thuộc tình trạng lâm sàng, chủng vi khuẩn và tình trạng kháng thuốc.
 - Mặc dù việc ngưng kháng sinh nên dựa vào các tiêu chuẩn lâm sàng và xét nghiệm, tuy nhiên nếu sau mổ đã kiểm soát được nguồn nhiễm đầy đủ thì chỉ cần dùng kháng sinh 4-6 ngày sau mổ.
 
-## 6.3. Điều trị viêm túi thừa đại tràng phải
+## Điều trị viêm túi thừa đại tràng phải
 
 Chưa có hướng dẫn cho viêm túi thừa đại tràng phải, tuy nhiên đã có khuyến cáo áp dụng hướng dẫn điều trị viêm túi thừa đại tràng trái dùng cho viêm túi thừa đại tràng phải. Một số nghiên cứu cho thấy viêm túi thừa đại tràng phải chưa biến chứng nên được khởi đầu điều trị bảo tồn, có thể không cần sử dụng kháng sinh. Tuy nhiên, bản chất túi thừa đại tràng phải và trái có thể khác nhau, diễn tiến cũng chưa chắc tương tự và đặc biệt là túi thừa bên phải có số lượng ít (có thể cắt túi thừa chứ không phải chỉ duy nhất cắt đại tràng), gặp ở người trẻ hơn (khả năng chịu được cuộc mổ với rủi ro ít hơn), thời gian sống còn dài nên nguy cơ gặp tái phát hay biến chứng sẽ cao hơn. Đặc biệt, bệnh dễ bị chẩn đoán nhầm lẫn nên có thể gặp tình huống chẩn đoán trong mổ hoặc thậm chí không chẩn đoán được dẫn đến xử trí sai lầm. Vì vậy, thái độ xử trí người bệnh có túi thừa bên phải có khác so với bên trái không và có nên áp dụng các hướng dẫn của viêm túi thừa như bên trái hay không là các vấn đề cần bàn.
 
@@ -5682,13 +5682,13 @@ D. Độ 4
 
 Từ khóa: sỏi đường mật chính, sỏi ống mật chủ, sỏi đường mật trong gan, tam chứng Charcot, chẩn đoán và phân độ viêm đường mật cấp theo Tokyo Guidelines, sỏi đường mật chính tái phát.
 
-## 1. MỞ ĐẦU
+## MỞ ĐẦU
 
 Sỏi mật bao gồm sỏi túi mật và sỏi đường mật chính. Trong bài này, chúng tôi chỉ đề cập đến sỏi đường mật chính.
 
 Sỏi đường mật chính là bệnh khá phổ biến ở tất cả các quốc gia, đặc biệt gặp nhiều ở các nước phương Đông. Sỏi đường mật chính gồm sỏi đường mật trong gan và sỏi đường mật ngoài gan. Sỏi đường mật trong gan được định nghĩa là sỏi nằm trong đường mật phía trên chỗ hợp lưu ống gan phải và trái. Sỏi đường mật ngoài gan là sỏi nằm trong ống gan chung và ống mật chủ, thường được gọi chung là ống mật chủ.
 
-## 2. DỊCH TỄ
+## DỊCH TỄ
 
 Tỷ lệ mắc sỏi đường mật trong gan ở các nước phương Tây rất thấp, khoảng 0,6-1,3%. Tại châu Mỹ La Tinh, tỷ lệ sỏi đường mật trong gan là 2-7%. Ngược lại, tỷ lệ sỏi đường mật trong gan tại nhiều nước phương Đông rất cao: 30% ở Đài Loan, 10% ở Malaysia, 17% ở Hàn Quốc. Sự khác biệt này có thể có vai trò của các yếu tố chủng tộc và môi trường.
 
@@ -5698,40 +5698,40 @@ Tỷ lệ mắc sỏi đường mật trong gan ở các nước phương Tây r
 
 Khi đời sống kinh tế và xã hội ở châu Á thay đổi thì hình thái sỏi đường mật chính cũng có những biến đổi tương ứng: Tỷ lệ sỏi đường mật trong và ngoài gan giảm trong khi tỷ lệ sỏi túi mật ngày một tăng. Trước đây, sỏi đường mật trong gan đã số là sỏi sắc tố đen. Tuy nhiên, trong mấy thập niên qua đã có sự giảm đều đặn tỷ lệ sỏi sắc tố đen ở nhiều nước. Tuy nhiên, trong mấy thập niên qua đã có sự giảm đều đặn tỷ lệ sỏi sắc tố đen ở một số nơi như Hàn Quốc, Đài Loan, Nhật Bản,...
 
-## 3. PHÂN LOẠI SỎI ĐƯỜNG MẬT CHÍNH
+## PHÂN LOẠI SỎI ĐƯỜNG MẬT CHÍNH
 
 Có nhiều cách phân loại sỏi đường mật chính, dựa trên sinh bệnh học, sinh hóa, giải phẫu.
 
-### 3.1. Sinh bệnh học
+### Sinh bệnh học
 
 Có 2 loại:
 
 - Sỏi đường mật nguyên phát: sỏi đường mật hình thành tại các ống mật trong hoặc ngoài gan, thường gặp ở các nước phương Đông như Đài Loan, Trung Quốc, Việt Nam,...
 - Sỏi đường mật thứ phát: sỏi đường mật hình thành tại túi mật, sau đó di chuyển vào đường mật chính qua ống túi mật. Loại sỏi đường mật này thường gặp ở các nước phương Tây.
 
-### 3.2. Sinh hóa
+### Sinh hóa
 
 Có 3 loại: sỏi sắc tố đen, sỏi sắc tố nâu, sỏi cholesterol.
 
 Sỏi đường mật chính gồm chủ yếu là bilirubin, trong khi sỏi túi mật có thành phần chính là cholesterol. Do đó các sỏi ống mật chủ nguyên phát thường có thành phần bilirubin cao hơn và thành phần cholesterol thấp hơn sỏi ống mật chủ thứ phát.
 
-#### 3.2.1. Sỏi sắc tố đen
+#### Sỏi sắc tố đen
 
 Sỏi sắc tố đen (hình 1) điển hình giống đất, chủ yếu gồm **calci bilirubinat** (với bilirubin trung hợp lớn hơn các sỏi nâu), thường gặp trong các tình trạng bệnh như tán huyết, tạo huyết cầu không hiệu quả, xơ gan. Sỏi sắc tố đen cũng chứa vi khuẩn và
 
-#### 3.2.2. Sỏi sắc tố nâu
+#### Sỏi sắc tố nâu
 
 Sỏi sắc tố nâu (hình 2) màu nâu thẫm, mềm và bở, trên mặt vỡ của sỏi nhìn thấy cấu trúc nhiều lớp, chủ yếu gồm calci bilirubinat, hầu như luôn luôn kết hợp với calci palmitat, còn kết hợp với mucus glycoprotein, một lượng nhỏ cholesterol, các mảnh vụn tế bào, các vi khuẩn chết và các chất không kết tinh. Ở phương Đông, sỏi sắc tố nâu rất phổ biến thường đi kèm với nhiễm ký sinh trùng đường mật rất cao và có khi do giun sán (*Ascaris lumbricoides*, *Clonorchis sinensis*, *Schistosoma japonicum*).
 
 Enzym của các vi khuẩn ly giải liên kết và đẩy nhanh sự kết tủa của bilirubin, cholesterol, các axit béo và glycoprotein.
 
-### 3.2.3. Sỏi cholesterol
+### Sỏi cholesterol
 
 Sỏi cholesterol (hình 3) thường có màu vàng và cứng hơn so với sỏi sắc tố nâu. Thực tế sỏi cholesterol thuần khiết rất hiếm, đa số có thành phần hỗn hợp tuy vẫn giàu cholesterol, vi khuẩn không chỉ có mặt ở sỏi sắc tố nâu mà cả ở sỏi cholesterol. Ban đầu là sự tạo ra sỏi sắc tố nâu do nhiễm khuẩn, tiếp theo là sự ly giải liên kết bilirubin và cuối cùng thành phần của mật có thể thay đổi để tạo ra sỏi sắc tố nâu hay sỏi cholesterol.
 
 [Hình: Hình 1. Sỏi sắc tố đen. Hình 2. Sỏi sắc tố nâu. Hình 3. Sỏi cholesterol.]
 
-## 3.3. Theo giải phẫu
+## Theo giải phẫu
 
 Có 2 loại theo vị trí sỏi: sỏi ống mật chủ (gồm sỏi ống mật chủ, ống gan chung), sỏi đường mật trong gan (sỏi nằm trong đường mật phía trên chỗ hợp lưu ống gan phải và trái) (hình 4).
 
@@ -5767,7 +5767,7 @@ Sinh bệnh học của sỏi cholesterol trong gan nguyên phát vẫn chưa r�
 
 Các nguyên nhân gây ra ứ đọng mật kết hợp với nhiễm khuẩn đường mật là những yếu tố nguy cơ chủ yếu. Các yếu tố nguy cơ về mặt giải phẫu cũng góp phần quan trọng cho việc tạo sỏi túi mật nguyên phát lẫn thứ phát: ở phương Tây, dãn ống mật chủ phối hợp với sỏi ống mật chủ nguyên phát thường gặp ở những bệnh nhân đã cắt túi mật thời trẻ, người có sỏi túi mật kèm dãn ống túi mật có nguy cơ cao bị sỏi ống mật chủ thứ phát. Các yếu tố nguy cơ khác bao gồm: chủng tộc, tuổi, giới, rối loạn chuyển hóa mỡ, dinh dưỡng, béo phì, chế độ luyện tập, các tình trạng viêm nhiễm mạn tính như giảm chức năng cơ vòng Oddi, viêm đường mật xơ hóa nguyên phát, hội chứng suy giảm miễn dịch mắc phải và nhiễm các loại ký sinh trùng,...
 
-## 5.2. Yếu tố nguy cơ sỏi đường mật trong gan
+## Yếu tố nguy cơ sỏi đường mật trong gan
 
 Sự tạo sỏi đường mật trong gan chịu ảnh hưởng của nhiều yếu tố nguy cơ bẩm sinh cùng như mắc phải.
 
@@ -5775,11 +5775,11 @@ Các yếu tố bẩm sinh bao gồm: các bất thường về giải phẫu nh
 
 Các yếu tố mắc phải bao gồm: hẹp đường mật do bệnh lành tính (viêm đường mật mạn tính trong suy giảm miễn dịch mắc phải, viêm đường mật xơ hóa thứ phát, xơ gan) hay ác tính, hẹp đường mật sau mổ như sau cắt túi mật, cắt gan. Các yếu tố môi trường có liên quan đến sỏi đường mật trong gan nhiều hơn là các yếu tố chủng tộc. Trong các yếu tố môi trường này, thói quen ăn uống, nhiễm khuẩn, nhiễm ký sinh trùng đường mật là quan trọng.
 
-# 6. LÂM SÀNG
+# LÂM SÀNG
 
 Sỏi đường mật có biểu hiện lâm sàng đa dạng: có thể không có triệu chứng, bệnh nhân phát hiện tình cờ qua siêu âm vì một bệnh lý khác hoặc có thể có các dấu hiệu như đau bụng, sốt, hội chứng vàng da.
 
-## 6.1. Đau bụng
+## Đau bụng
 
 Đường mật tắc nghẽn cấp tính, tăng áp lực đột ngột sẽ gây cơn đau quặn mật. Đau bụng của sỏi đường mật thường biểu hiện bằng đau tức vùng trên rốn hoặc dưới sườn phải, lan lên bả vai phải hoặc ra sau lưng. Cơn đau thường khởi phát đột ngột, đau liên tục, kéo dài trong nhiều giờ và tăng dần khi áp lực đường mật tăng cao do mức độ tắc mật nặng lên, đặc biệt là tắc ở đoạn thấp ống mật chủ như sỏi kẹt cơ vòng Oddi. Mức độ đau nhiều khi rất dữ dội khiến bệnh nhân ói mửa, đổ mồ hôi, có khi đau lăn lộn không thể nằm yên. Sau khi đau 12 đến 24 giờ, triệu chứng sốt, vàng da mới xuất hiện.
 
@@ -5797,7 +5797,7 @@ Hội chứng vàng da tắc mật có thể biểu hiện bằng: da vàng sậ
 
 Trước đây, tam chứng Charcot (gồm đau bụng, sốt, vàng da) được sử dụng để chẩn đoán viêm đường mật cấp. Tuy nhiên, các nghiên cứu cho thấy tam chứng Charcot có độ nhạy khá thấp (khoảng 26,4%), nhưng độ đặc hiệu khá cao (95,6%). Điều này có nghĩa: nếu có đủ tam chứng Charcot, chẩn đoán viêm đường mật cấp gần như chắc chắn; nhưng nếu không có đủ tam chứng Charcot, cũng không thể loại trừ viêm đường mật cấp. Câu hỏi đặt ra là những bệnh nhân không có đủ tam chứng Charcot, làm sao để chẩn đoán bệnh nhân có viêm đường mật cấp hay không? Để trả lời câu hỏi trên, các tác giả đã xây dựng hướng dẫn chẩn đoán và điều trị viêm đường mật cấp Tokyo Guidelines 2007 sau đó cập nhật năm 2013, 2018 và được áp dụng ngày càng rộng rãi, sẽ được trình bày ở phần sau.
 
-# 7. CẬN LÂM SÀNG
+# CẬN LÂM SÀNG
 
 Để chẩn đoán sỏi đường mật chính, chúng ta phải sử dụng các phương tiện hình ảnh: Siêu âm bụng, chụp cắt lớp vi tính (CLVT) bụng, cộng hưởng từ đường mật (MRCP), chụp mật tụy ngược dòng qua nội soi (ERCP), chụp X quang đường mật xuyên gan qua da (PTC), chụp X quang đường mật qua ống dẫn lưu Kehr, chụp X quang đường mật trong mổ, siêu âm trong mổ. Các phương tiện hình ảnh có chỉ định, chống chỉ định được trình bày trong bảng 1.
 
@@ -5814,7 +5814,7 @@ Bảng 1. Chỉ định, chống chỉ định các phương tiện hình ảnh 
 | Siêu âm trong mổ | - Bệnh nhân có chỉ định cắt túi mật + nghi ngờ sỏi ống mật chủ. | |
 | MRCP | - Xác định có sỏi và vị trí sỏi đường mật chính nhất là sỏi đường mật trong gan tái phát nhiều lần.<br>- Nghi ngờ ung thư đường mật, hẹp đường mật. | - Trong cơ thể có kim loại (máy tạo nhịp,...).<br>- Dị ứng chất cản từ. |
 
-## 7.1. Chẩn đoán hình ảnh trong chẩn đoán sỏi ống mật chủ:
+## Chẩn đoán hình ảnh trong chẩn đoán sỏi ống mật chủ:
 
 Độ nhạy, độ đặc hiệu, ưu điểm và khuyết điểm của các phương tiện chẩn đoán hình ảnh được trình bày trong bảng 2.
 
@@ -5822,25 +5822,25 @@ Bảng 2. Các phương tiện hình ảnh chẩn đoán sỏi ống mật chủ
 
 | | Độ nhạy | Độ đặc hiệu | Ưu điểm | Khuyết điểm |
 | --- | --- | --- | --- | --- |
-| Siêu âm [19] | 73 % | 91 % | - Có thể phát hiện sỏi hoặc cho hình ảnh tắc nghẽn đường mật (dãn đường mật trong và ngoài gan).<br>- Nhanh. | - Giới hạn do hơi đường ruột.<br>- Khó phát hiện sỏi khi đường mật không dãn hay dãn ít.<br>- Không tái tạo giải phẫu đường mật.<br>- Độ phân giải không cao. |
+| Siêu âm | 73 % | 91 % | - Có thể phát hiện sỏi hoặc cho hình ảnh tắc nghẽn đường mật (dãn đường mật trong và ngoài gan).<br>- Nhanh. | - Giới hạn do hơi đường ruột.<br>- Khó phát hiện sỏi khi đường mật không dãn hay dãn ít.<br>- Không tái tạo giải phẫu đường mật.<br>- Độ phân giải không cao. |
 
 | Độ nhạy | Độ đặc hiệu | Ưu điểm | Khuyết điểm |
 | --- | --- | --- | --- |
 | | | - Không xâm lấn. | - Chủ quan: phụ thuộc người thực hiện. |
-| Chụp CLVT [9] | 65 % | 84 % | | - Khó phát hiện sỏi cùng đậm độ dịch mật (sỏi cholesterol). |
+| Chụp CLVT | 65 % | 84 % | | - Khó phát hiện sỏi cùng đậm độ dịch mật (sỏi cholesterol). |
 | - Không cản quang | 92 % | 92 % | - Không giới hạn do hơi. | - Không tái tạo giải phẫu đường mật (trừ chụp CLVT xoắn ốc). |
 | - Có cản quang | | | - Phát hiện sỏi ngay khi đường mật không dãn. | - Hình ảnh không rõ khi có kim loại gần vùng cần khảo sát. |
 | | | - Khách quan. | |
 | | | - Không xâm lấn. | |
-| X quang đường mật trong mổ [9] | 68 – 99 % | 92 – 99 % | - Phát hiện sỏi ngay khi đường mật không dãn. | - Không thấy phần giải phẫu đường mật phía sau tắc nghẽn (nếu tắc nghẽn hoàn toàn). |
+| X quang đường mật trong mổ | 68 – 99 % | 92 – 99 % | - Phát hiện sỏi ngay khi đường mật không dãn. | - Không thấy phần giải phẫu đường mật phía sau tắc nghẽn (nếu tắc nghẽn hoàn toàn). |
 | | | - Tái tạo giải phẫu đường mật. | - Chỉ đánh giá cây đường mật, không khảo sát được cấu trúc xung quanh. |
 | | | - Cho hình ảnh động dưới màn hình huỳnh quang. | |
-| Siêu âm trong mổ [9] | 95 % | 99 % | - Không giới hạn do hơi. | - Không tái tạo giải phẫu đường mật. |
+| Siêu âm trong mổ | 95 % | 99 % | - Không giới hạn do hơi. | - Không tái tạo giải phẫu đường mật. |
 | | | - Phát hiện sỏi ngay khi đường mật không dãn. | - Chủ quan: phụ thuộc người thực hiện. |
-| ERCP [9] | 80 – 93 % | 99 % | - Không giới hạn do hơi. | - Không thấy phần đường mật phía sau tắc nghẽn. |
+| ERCP | 80 – 93 % | 99 % | - Không giới hạn do hơi. | - Không thấy phần đường mật phía sau tắc nghẽn. |
 | | | - Phát hiện sỏi ngay khi đường mật không dãn. | - Chỉ đánh giá cây đường mật, không khảo sát được cấu trúc xung quanh. |
 | | | - Tái tạo giải phẫu đường mật. | - Xâm lấn, có biến chứng: viêm tụy cấp, thủng tá tràng, viêm đường mật ngược dòng, chảy máu đường mật. |
-| MRCP [9] | 93 – 96 % | 94 – 99 % | - Không giới hạn do hơi. | - Không sẵn có. |
+| MRCP | 93 – 96 % | 94 – 99 % | - Không giới hạn do hơi. | - Không sẵn có. |
 | | Độ nhạy còn 57,1 % (nếu sỏi nhỏ hơn 6mm) | | - Phát hiện sỏi ngay khi đường mật không dãn. | - Giá thành cao. |
 | | | | - Tái tạo giải phẫu đường mật. | |
 | | | | - Thấy phần đường mật phía sau tắc nghẽn. | |
@@ -5855,7 +5855,7 @@ Bảng 2. Các phương tiện hình ảnh chẩn đoán sỏi ống mật chủ
 
 [Hình: Hình 9. Sỏi ống mật chủ (mũi tên) trên phim MRCP T2.]
 
-## 7.2. Hình ảnh trong chẩn đoán sỏi đường mật trong gan
+## Hình ảnh trong chẩn đoán sỏi đường mật trong gan
 
 Độ nhạy, độ đặc hiệu của các phương tiện chẩn đoán hình ảnh được trình bày trong bảng 3.
 
@@ -5863,9 +5863,9 @@ Bảng 2. Các phương tiện hình ảnh chẩn đoán sỏi ống mật chủ
 
 | | Độ nhạy | Độ đặc hiệu |
 | --- | --- | --- |
-| Siêu âm [4] | 95,7 % | 97,3 % |
-| Chụp CLVT [4] | 78 % | 99 % |
-| MRCP [4] | 93 – 94 % | 88 – 95 % |
+| Siêu âm | 95,7 % | 97,3 % |
+| Chụp CLVT | 78 % | 99 % |
+| MRCP | 93 – 94 % | 88 – 95 % |
 
 Tùy theo từng trường hợp cụ thể mà ta sử dụng các phương tiện hình ảnh khác nhau một cách linh hoạt.
 
@@ -5877,7 +5877,7 @@ Tùy theo từng trường hợp cụ thể mà ta sử dụng các phương ti�
 
 [Hình: Hình 13. Sỏi đường mật trong gan (mũi tên) trên phim MRCP T2.]
 
-## 8. CHẨN ĐOÁN XÁC ĐỊNH
+## CHẨN ĐOÁN XÁC ĐỊNH
 
 Khi tiếp cận bệnh nhân nghi sỏi đường mật chính, chúng ta phải trả lời các câu hỏi sau:
 
@@ -5885,11 +5885,11 @@ Khi tiếp cận bệnh nhân nghi sỏi đường mật chính, chúng ta phả
 - Sỏi lần đầu, sỏi tái phát hay sỏi sót?
 - Có biến chứng không?
 
-### 8.1. Có sỏi đường mật chính không? Vị trí sỏi?
+### Có sỏi đường mật chính không? Vị trí sỏi?
 
 Khi bệnh nhân có triệu chứng nghi ngờ sỏi đường mật chính, siêu âm là phương tiện đầu tiên được thực hiện, tùy theo kết quả siêu âm mà ta sẽ sử dụng các phương tiện hình ảnh khác (bảng 1) để chẩn đoán sỏi, biến chứng hoặc tổn thương kèm theo (hẹp đường mật, ung thư đường mật,...).
 
-## 8.2. Sỏi lần đầu, sỏi tái phát hay sỏi sót?
+## Sỏi lần đầu, sỏi tái phát hay sỏi sót?
 
 Sỏi lần đầu khi bệnh nhân mới phát hiện sỏi và trước đó chưa có điều trị sỏi đường mật chính.
 
@@ -5899,11 +5899,11 @@ Sỏi sót khi bệnh nhân đã được chẩn đoán và điều trị sỏi 
 
 Thực tế, đôi khi rất khó xác định sỏi tái phát hay sỏi sót vì các phương tiện chẩn đoán hình ảnh có một tỷ lệ âm tính giả nhất định, làm chúng ta nghĩ đã sạch sỏi nhưng thực tế sỏi vẫn còn đó và sau này bệnh nhân tái khám vì triệu chứng của chính sỏi đường mật ở vị trí này gây ra. Tình huống này là sót sỏi nhưng chúng ta nghĩ đó là sỏi tái phát. Trong trường hợp không có được những thông tin xác thực về kiểm tra sạch sỏi sau điều trị trước đây thì không phân biệt được sỏi sót hay tái phát nhưng nên xử trí như là sỏi tái phát. Trường hợp phát hiện triệu chứng tái lại trong vòng dưới 3 tháng sau điều trị, nhiều khả năng là do sỏi sót. Sử dụng mốc thời gian 6 tháng đến 1 năm không triệu chứng sau điều trị để khẳng định sỏi tái phát hay sỏi sót là không chính xác vì thực tế cho thấy sỏi sót có thể tồn tại không triệu chứng lâu hơn thời gian trên trong khi tái phát sỏi sớm nhất có thể gặp là sau 3 tháng.
 
-## 8.3. Có biến chứng không?
+## Có biến chứng không?
 
 Sỏi đường mật chính có thể gây các biến chứng sớm như: viêm đường mật cấp, áp xe gan đường mật, viêm tụy cấp. Biến chứng muộn có thể gặp của sỏi mật là viêm hẹp đường mật, xơ gan do sỏi mật, ung thư đường mật.
 
-### 8.3.1. Viêm đường mật cấp
+### Viêm đường mật cấp
 
 Khi nghi ngờ có viêm đường mật cấp, chúng ta phải trả lời 2 câu hỏi sau:
 
@@ -5911,7 +5911,7 @@ Khi nghi ngờ có viêm đường mật cấp, chúng ta phải trả lời 2 c
 
 Để chẩn đoán viêm đường mật cấp, nhiều nơi trên thế giới đã áp dụng tiêu chuẩn chẩn đoán viêm đường mật cấp theo Tokyo Guidelines 2018 trong thực hành lâm sàng (bảng 4).
 
-Bảng 4. Các tiêu chuẩn chẩn đoán viêm đường mật cấp theo Tokyo Guidelines 2018 [6]
+Bảng 4. Các tiêu chuẩn chẩn đoán viêm đường mật cấp theo Tokyo Guidelines 2018
 
 | A. Dấu hiệu viêm toàn thân | |
 | :--- | :--- |
@@ -5927,18 +5927,18 @@ Bảng 4. Các tiêu chuẩn chẩn đoán viêm đường mật cấp theo Toky
 Chẩn đoán xác định có viêm đường mật cấp khi: 1 tiêu chuẩn A + 1 tiêu chuẩn B + 1 tiêu chuẩn C
 Nghi ngờ có viêm đường mật cấp khi: 1 tiêu chuẩn A + 1 tiêu chuẩn B (hoặc 1 tiêu chuẩn C)
 
-\* *Kích thước đường mật trong gan bình thường $< 3\text{ mm}$ nên không thấy. Đối với bệnh nhân $< 60$ tuổi, ống gan chung thường $\le 4\text{ mm}$ và ống mật chủ $\le 6\text{ mm}$. Đối với bệnh nhân $> 60$ tuổi, các số đo trên cộng thêm $1\text{ mm}$ cho mỗi thập niên* [4].
+\* *Kích thước đường mật trong gan bình thường $< 3\text{ mm}$ nên không thấy. Đối với bệnh nhân $< 60$ tuổi, ống gan chung thường $\le 4\text{ mm}$ và ống mật chủ $\le 6\text{ mm}$. Đối với bệnh nhân $> 60$ tuổi, các số đo trên cộng thêm $1\text{ mm}$ cho mỗi thập niên*.
 
 **(2) Mức độ viêm đường mật cấp?**
 
-Bảng 5. Phân độ viêm đường mật cấp theo Tokyo Guidelines 2018 [6]
+Bảng 5. Phân độ viêm đường mật cấp theo Tokyo Guidelines 2018
 
 | Viêm đường mật cấp nặng (Độ III) | Khi có 1 trong 6 tiêu chuẩn sau: <br>- Rối loạn chức năng thần kinh: rối loạn tri giác <br>- Rối loạn chức năng tuần hoàn: tụt huyết áp cần dopamin $\ge 5\text{ }\mu\text{g/phút}$ hoặc bất kỳ liều nào của norepinephrine <br>- Rối loạn chức năng hô hấp: $\text{PaO}_2/\text{FiO}_2 < 300$ <br>- Rối loạn chức năng thận: thiểu niệu, creatinine máu $> 2,0\text{ mg/dL}$ <br>- Rối loạn chức năng gan: PT-INR $> 1,5$ <br>- Rối loạn huyết học: tiểu cầu $< 100.000/\text{mm}^3$ |
 | :--- | :--- |
 | Viêm đường mật cấp trung bình (Độ II) | Khi có 2 trong 5 tiêu chuẩn sau: <br>- Bạch cầu $> 12.000/\text{mm}^3$ hoặc $< 4.000/\text{mm}^3$ <br>- Sốt cao $\ge 39^\circ\text{C}$ <br>- $\ge 75$ tuổi <br>- Bilirubin máu toàn phần $\ge 5\text{ mg/dL}$ <br>- Albumin máu $< 0,7 \times$ giới hạn dưới |
 | Viêm đường mật cấp nhẹ (Độ I) | Khi không đủ tiêu chuẩn chẩn đoán viêm đường mật cấp nặng và trung bình, sẽ được chẩn đoán là viêm đường mật cấp nhẹ |
 
-### 1.3.2. Áp xe gan đường mật
+### Áp xe gan đường mật
 
 Áp xe gan đường mật tạo nên do sự tắc nghẽn đường mật và vi khuẩn trong dịch mật. Áp xe gan đường mật cần được chẩn đoán sớm và can thiệp kịp thời vì những biến chứng nặng của nó có thể gây ra như: Sốc nhiễm khuẩn, chảy máu đường mật, áp xe gan vỡ lên lồng ngực (tràn mủ màng phổi, tràn mủ màng ngoài tim), áp xe gan vỡ vào ổ bụng gây áp xe dưới hoành hoặc viêm phúc mạc toàn thể.
 
@@ -5946,11 +5946,11 @@ Bệnh nhân cũng có biểu hiện tương tự các trường hợp áp xe ga
 
 Siêu âm và chụp CLVT bụng giữ vai trò quan trọng trong chẩn đoán áp xe gan đường mật với độ nhạy tương ứng là 85% và 95%. Siêu âm có ích trong việc phân biệt các tổn thương dạng đặc hay lỏng, nhanh hơn và giúp hướng dẫn điều trị chọc hút hay dẫn lưu áp xe gan.
 
-### 1.3.3. Viêm tụy cấp
+### Viêm tụy cấp
 
 Viêm tụy cấp là một trong những biến chứng thường gặp, nhất là đối với sỏi ống mật chủ. Khi bệnh nhân có sỏi ống mật chủ, chúng ta phải đánh giá xem bệnh nhân có biến chứng viêm tụy cấp không. Tiêu chuẩn chẩn đoán viêm tụy cấp, đánh giá độ nặng sẽ được trình bày trong một bài riêng.
 
-### 1.3.4. Viêm hẹp đường mật
+### Viêm hẹp đường mật
 
 **(1) Nguyên nhân:**
 
@@ -5972,7 +5972,7 @@ Chụp X quang đường mật cản quang (chụp xuyên gan qua da, chụp tro
 
 MRCP có khả năng dựng hình đường mật, giúp chẩn đoán có hẹp đường mật, vị trí hẹp đường mật, đánh giá đường mật phía sau chỗ tắc nghẽn, xác định u đường mật. Đây là phương tiện giá trị nhất trong chẩn đoán viêm hẹp đường mật trước mổ.
 
-## 8.3.5. Xơ gan do sỏi mật
+## Xơ gan do sỏi mật
 
 Khi tình trạng tắc mật lâu ngày sẽ dẫn đến bệnh lý gan mà thường gặp nhất là xơ gan thứ phát do sỏi mật. Chức năng bài tiết mật có thể phục hồi trong 24-48 giờ sau khi ống mật được giải áp. Tuy nhiên, nếu tắc nghẽn và viêm nhiễm quá lâu có thể làm hư hại không hồi phục khả năng bài tiết mật của tế bào gan và phần gan này được xem như “gan câm” không còn chức năng. Sau nhiều lần viêm nhiễm, phần gan này trở nên xơ hóa, teo nhỏ. Khi toàn bộ gan bị tổn thương sẽ đưa đến xơ gan và tăng áp lực tĩnh mạch cửa.
 
@@ -6125,9 +6125,9 @@ Khi sỏi gan hoặc sỏi ống mật chủ quá nhiều không thể lấy h�
 (2) Không còn ống dẫn lưu Kehr:
 Nếu không còn ống dẫn lưu trong lòng ống mật chủ, bệnh nhân sẽ được điều trị giống sỏi đường mật chính tái phát.
 
-## 9.4. Điều trị biến chứng
+## Điều trị biến chứng
 
-### 9.4.1. Sỏi đường mật chính có biến chứng viêm đường mật cấp
+### Sỏi đường mật chính có biến chứng viêm đường mật cấp
 
 **Nguyên tắc điều trị viêm đường mật cấp:**
 - Kháng sinh.
@@ -6146,13 +6146,13 @@ Nếu không còn ống dẫn lưu trong lòng ống mật chủ, bệnh nhân s
   - Dẫn lưu đường mật sớm --> Điều trị nguyên nhân sinh bệnh nếu vẫn còn cần thiết (can thiệp qua nội soi, qua da hay phẫu thuật)
 - Độ III (Nặng) --> Dẫn lưu đường mật khẩn, Kháng sinh, Hồi sức tích cực --> Điều trị nguyên nhân sinh bệnh nếu vẫn còn cần thiết (can thiệp qua nội soi, qua da hay phẫu thuật)
 
-Lưu đồ 1. Hướng dẫn điều trị viêm đường mật cấp theo Tokyo Guidelines 2018 [8].
+Lưu đồ 1. Hướng dẫn điều trị viêm đường mật cấp theo Tokyo Guidelines 2018.
 ※ Cấy máu nên được thực hiện trước khi sử dụng kháng sinh. Cấy dịch mật nên được thực hiện trong quá trình dẫn lưu mật.
 † Đối với bệnh nhân viêm đường mật cấp nhẹ hay trung bình, điều trị lấy sỏi đường mật nên được làm đồng thời với dẫn lưu đường mật nếu có thể.
 
-**Kháng sinh điều trị:** Khi chưa có kết quả kháng sinh đồ, kháng sinh được lựa chọn theo Tokyo Guidelines 2018 (bảng 7) [5].
+**Kháng sinh điều trị:** Khi chưa có kết quả kháng sinh đồ, kháng sinh được lựa chọn theo Tokyo Guidelines 2018 (bảng 7).
 
-**Bảng 7. Lựa chọn kháng sinh khi chưa có kết quả kháng sinh đồ** [5]
+**Bảng 7. Lựa chọn kháng sinh khi chưa có kết quả kháng sinh đồ**
 
 | Nhóm | Viêm đường mật mắc phải từ cộng đồng | Viêm đường mật mắc phải trong bệnh việnᵃ |
 | :--- | :--- | :--- |
@@ -6173,15 +6173,15 @@ Lưu đồ 1. Hướng dẫn điều trị viêm đường mật cấp theo Toky
 
 Khi có kết quả kháng sinh đồ, việc lựa chọn kháng sinh tùy thuộc kháng sinh đồ và đáp ứng của bệnh nhân với kháng sinh ban đầu.
 
-Thời gian sử dụng kháng sinh được trình bày trong bảng 8 [5].
+Thời gian sử dụng kháng sinh được trình bày trong bảng 8.
 
-| Bảng 8. Thời gian sử dụng kháng sinh theo Tokyo Guidelines 2018 [5] | |
+| Bảng 8. Thời gian sử dụng kháng sinh theo Tokyo Guidelines 2018 | |
 | --- | --- |
 | | **Viêm đường mật mắc phải từ cộng đồng** | **Viêm đường mật mắc phải trong bệnh viện** |
 | **Thời gian dùng kháng sinh** | Một khi nguồn gốc nhiễm khuẩn đã được kiểm soát, thời gian sử dụng kháng sinh được khuyến cáo từ 4 đến 7 ngày.<br>Nếu cấy máu ra cầu trùng Gram dương như Enterococcus spp., Streptococcus spp., thời gian sử dụng kháng sinh ít nhất là 2 tuần. | Nếu cấy máu ra cầu trùng Gram dương như Enterococcus spp., Streptococcus spp., thời gian sử dụng kháng sinh ít nhất là 2 tuần. |
 | **Các trường hợp đặc biệt cần kéo dài thời gian dùng kháng sinh** | Nếu còn tắc nghẽn đường mật, kháng sinh nên được tiếp tục đến khi tắc nghẽn được điều trị.<br>Nếu có áp xe gan, kháng sinh nên được tiếp tục đến khi lâm sàng, xét nghiệm sinh hóa, hình ảnh học cho thấy ổ áp xe đã đáp ứng điều trị. | |
 
-## 9.4.2. Sỏi đường mật chính có biến chứng áp xe gan đường mật
+## Sỏi đường mật chính có biến chứng áp xe gan đường mật
 
 **Nguyên tắc điều trị:**
 
@@ -6190,9 +6190,9 @@ Thời gian sử dụng kháng sinh được trình bày trong bảng 8 [5].
 - Dẫn lưu ổ áp xe gan khi cần thiết.
 - Điều trị lấy sỏi đường mật chính vào thời điểm thích hợp.
 
-## 9.4.3. Sỏi đường mật chính có biến chứng viêm tụy cấp
+## Sỏi đường mật chính có biến chứng viêm tụy cấp
 
-Y sĩ đoàn ngành Tiêu hóa Hoa kỳ (*American College of Gastroenterology, ACG*) [10] năm 2013, Hội Ngoại khoa Cấp cứu Thế Giới (WSES) [7] năm 2019, điều trị viêm tụy cấp do sỏi đường mật chính cần lưu ý một số vấn đề sau:
+Y sĩ đoàn ngành Tiêu hóa Hoa kỳ (*American College of Gastroenterology, ACG*) năm 2013, Hội Ngoại khoa Cấp cứu Thế Giới (WSES) năm 2019, điều trị viêm tụy cấp do sỏi đường mật chính cần lưu ý một số vấn đề sau:
 
 - Chỉ định ERCP trong vòng 24 giờ sau nhập viện nếu bệnh nhân có viêm tụy cấp kèm viêm đường mật cấp.
 - Chỉ định ERCP nếu bệnh nhân có viêm tụy cấp kèm tắc nghẽn ống mật chủ.
@@ -6201,7 +6201,7 @@ Y sĩ đoàn ngành Tiêu hóa Hoa kỳ (*American College of Gastroenterology, 
 
 - Trong trường hợp sỏi ống mật chủ thứ phát từ sỏi túi mật, khuyến cáo nên cắt túi mật trong thời gian nằm viện, khi tình trạng viêm tụy ổn định, để ngừa viêm tụy cấp tái phát.
 
-## 10. KẾ LUẬN
+## KẾ LUẬN
 
 Sỏi đường mật chính là bệnh khá phổ biến ở nước ta. Ngày nay, sự tiến bộ của các phương tiện chẩn đoán hình ảnh đã giúp ích rất nhiều trong việc chẩn đoán sớm bệnh sỏi đường mật cũng như các thương tổn hẹp đường mật, ung thư đường mật đi kèm. Điều trị sỏi đường mật chính là sự phối hợp của nhiều phương pháp khác nhau từ nội soi, phẫu thuật đến can thiệp qua da.
 
@@ -6307,7 +6307,7 @@ mật và dịch mật sẽ được đưa xuống tá tràng ở pha III của 
 
 Tiếp theo bữa ăn, túi mật co thắt để đáp ứng với kích thích thần kinh phó giao cảm và sự giải phóng CCK (cholecystokinin), đây là cơ chế điều hòa chính của túi mật. Trong 60-120 phút tiếp theo, khoảng 50%-70% dịch mật được đưa vào ruột non. CCK ở những đoạn ruột non gần, đặc biệt là tế bào biểu mô tá tràng, được giải phóng đáp ứng với kích thích của chất béo, amino acids, và acid dạ dày và bị ức chế bởi dịch mật. Thêm vào đó là sự kích thích co thắt túi mật, CCK cũng hoạt động như là một chất ức chế cơ vòng Oddi. Sự làm đầy túi mật được lặp lại sau 60-90 phút.
 
-## 3. BỆNH SINH SỎI TÚI MẬT
+## BỆNH SINH SỎI TÚI MẬT
 
 Sỏi có thể được chia thành hai nhóm chính, tùy thuộc vào thành phần chất kết tủa trong viên sỏi. Hơn 70% sỏi túi mật ở người dân Mỹ được hình thành từ sự kết tủa của cholesterol và calcium, trong khi sỏi cholesterol đơn thuần chỉ chiếm một phần nhỏ (<10%).
 
@@ -6341,7 +6341,7 @@ Mặc dù gọi là xét nghiệm chức năng gan, bộ xét nghiệm gan thư�
 
 Bilirubin có thể chia làm 2 dạng: liên hợp và không liên hợp, cho phép phân biệt nguyên nhân dựa vào vị trí tổn thương. Nói cách khác, tăng bilirubin máu có thể do tăng tổng hợp bilirubin, giảm khả năng tiếp nhận bilirubin không liên hợp của tế bào gan, giảm liên hợp trong tế bào, giảm vận chuyển nội bào và giảm tiết bilirubin liên hợp, hoặc tắc nghẽn đường mật. Nói một cách đơn giản, rối loạn trước gan và tại gan sẽ biểu hiện tăng bilirubin không liên hợp.
 
-## 4.2.2. Chẩn đoán hình ảnh
+## Chẩn đoán hình ảnh
 
 ### (1) X quang bụng không sửa soạn:
 
@@ -6389,7 +6389,7 @@ Hình 10. Hình sỏi túi mật trên MRI và MRCP.
 
 Nguyên tắc điều trị: việc điều trị sỏi túi mật không triệu chứng rất đa dạng, phụ thuộc vào kích thước viên sỏi, số lượng sỏi, bệnh lý đi kèm và đôi khi một số trường hợp phụ thuộc vào sự lựa chọn của bệnh nhân. Có thể chọn lựa một trong 2 phương pháp dùng thuốc tan sỏi hay phẫu thuật.
 
-## 5.1. Điều trị không phẫu thuật
+## Điều trị không phẫu thuật
 
 Điều trị nội khoa của bệnh lý sỏi mật thường không thành công và hiếm khi được áp dụng. Các biện pháp được lựa chọn như làm tan sỏi bằng liệu pháp muối mật đường uống chỉ có hiệu quả đối với sỏi có các đặc điểm như kích thước dưới 5 mm, 1 viên duy nhất và không ngấm canxi. Tán sỏi ngoài cơ thể có tỷ lệ tái phát thấp hơn, khoảng 20% và có thể sử dụng ở nhóm bệnh nhân có 1 viên sỏi kích thước từ 0,5 đến 2 cm. Nhìn chung các liệu pháp làm tan sỏi có tỷ lệ thất bại và tái phát lên đến 50%.
 
@@ -6397,9 +6397,9 @@ Tuy nhiên một số nhóm bệnh nhân có nguy cơ cao được khuyến cáo
 
 Bệnh nhân có vách túi mật bị vôi hóa (túi mật sứ), những người có sỏi túi mật lớn (>2,5 cm) và những người có kênh chung mật tụy dài làm tăng nguy cơ ung thư túi mật và nên xem xét cắt túi mật. Cuối cùng, bởi vì nhiễm khuẩn nặng do viêm túi mật cấp có thể ảnh hưởng tính mạng ở bệnh nhân dùng thuốc ức chế miễn dịch, cắt túi mật dự phòng được thực hiện trước phẫu thuật ghép tạng.
 
-## 5.2. Điều trị phẫu thuật
+## Điều trị phẫu thuật
 
-### 5.2.1. Phẫu thuật nội soi cắt túi mật
+### Phẫu thuật nội soi cắt túi mật
 
 Sự ra đời của phẫu thuật nội soi với các vết mổ nhỏ hơn, ít đau hơn và thời gian nằm viện ngắn hơn, các phẫu thuật viên đã thực hiện ngày càng nhiều ca phẫu thuật nội soi cắt túi mật. Ngày nay việc áp dụng rộng rãi, an toàn và hiệu quả của phẫu thuật nội soi cắt túi mật đã loại bỏ điều trị sỏi túi mật bằng phương pháp không phẫu thuật.
 
@@ -6412,19 +6412,19 @@ Chỉ định chụp hình đường mật trong mổ bao gồm bất kỳ dấu
 [Hình: Chụp X quang đường mật trong mổ qua ống túi mật.]
 **Hình 11.** Chụp X quang đường mật trong mổ qua ống túi mật.
 
-## 5.2.2. Cắt túi mật mổ mở
+## Cắt túi mật mổ mở
 
 Phẫu thuật nội soi cắt túi mật đã thành phẫu thuật tiêu chuẩn trong điều trị hầu hết các bệnh lý về túi mật nên phẫu thuật cắt túi mật mở đã giảm mạnh. Phẫu thuật cắt túi mật mở thường được thực hiện sau khi chuyển đổi từ phẫu thuật nội soi hoặc là một bước trong một phẫu thuật khác như phẫu thuật cắt khối tá tụy.
 
-# 6. CÁC BIẾN CHỨNG CỦA SỎI TÚI MẬT
+# CÁC BIẾN CHỨNG CỦA SỎI TÚI MẬT
 
-## 6.1. Viêm túi mật cấp sỏi túi mật
+## Viêm túi mật cấp sỏi túi mật
 
-### 6.1.1. Bệnh sinh
+### Bệnh sinh
 
 Sinh lý bệnh của viêm túi mật cấp là tình trạng tắc nghẽn của ống túi mật. Sự nhiễm khuẩn dịch mật là một hiện tượng thứ phát. Khi tình trạng tắc nghẽn xảy ra do sỏi chẩn đoán là viêm túi mật cấp do sỏi (Acute Calculous Cholecystitis). Sự tắc nghẽn kéo dài, túi mật sẽ bị thiếu máu và dẫn đến hoại tử. Cuối cùng, viêm túi mật cấp thành viêm túi mật hoại tử. Tình trạng hoại tử túi mật có thể dẫn đến thủng túi mật, viêm phúc mạc khu trú và viêm phúc mạc toàn thể.
 
-## 6.1.2. Triệu chứng lâm sàng
+## Triệu chứng lâm sàng
 
 Các triệu chứng thường gặp ở bệnh nhân viêm túi mật cấp là sốt, đau 1/4 trên phải. Khám bụng bằng cách ấn điểm Murphy làm bệnh nhân đau. Trong một số trường hợp, sờ thấy đáy túi mật căng to dưới sườn phải và người bệnh biểu hiện rất đau khi bác sĩ khám ấn lên đáy túi mật.
 
@@ -6432,7 +6432,7 @@ Vàng da rất hiếm gặp trong viêm túi mật cấp, nếu có vàng da kè
 
 [Hình: A. vị trí đau trong cơn đau quặn mật (Tỷ lệ theo % và có tổng lớn hơn 100% do có bệnh nhân đau hai vị trí). B: hướng lan của cơn đau. (Nguồn: Schwartz's Principles Surgery 2019)]
 
-## 6.1.3. Cận lâm sàng
+## Cận lâm sàng
 
 Siêu âm bụng là một phương tiện nhạy, không đắt tiền, và đáng tin cậy trong chẩn đoán viêm túi mật cấp, với độ nhạy 85% và độ đặc hiệu 95%.
 
@@ -6686,23 +6686,23 @@ MỤC TIÊU
 
 Từ khóa: Ung thư quanh bóng Vater, đánh giá giai đoạn ung thư TNM, phẫu thuật cắt khối tá tụy, đánh giá dinh dưỡng theo SGA, u tụy giáp biên, đái tháo đường sau phẫu thuật tụy.
 
-## 1. GIỚI THIỆU
+## GIỚI THIỆU
 
 Ung thư quanh bóng Vater là tập hợp những tân sinh ác tính của vùng quanh bóng Vater. Do ung thư quanh bóng Vater xét về mặt vi thể có thể gồm nhiều loại như ung thư biểu mô tuyến, u thần kinh nội tiết, u mô đệm (GIST).... Trong phạm vi bài giảng này, chúng tôi chủ yếu đề cập đến ung thư biểu mô tuyến (adenocarcinoma), là loại ung thư thường gặp nhất. Các ung thư quanh bóng Vater được mô tả chung do biểu hiện lâm sàng, chẩn đoán và điều trị giống nhau.
 
-Halsted năm 1898 định nghĩa vùng quanh bóng Vater được giới hạn trong vòng bán kính 2 cm quanh nhú tá lớn [8]. Ông cũng là người đầu tiên thực hiện ca phẫu thuật cắt u vùng quanh bóng Vater [2]. Theo đó, ung thư quanh bóng Vater bao gồm ung thư biểu mô tuyến của đầu tụy, bóng Vater, đoạn cuối ống mật chủ và tá tràng D2.
+Halsted năm 1898 định nghĩa vùng quanh bóng Vater được giới hạn trong vòng bán kính 2 cm quanh nhú tá lớn. Ông cũng là người đầu tiên thực hiện ca phẫu thuật cắt u vùng quanh bóng Vater. Theo đó, ung thư quanh bóng Vater bao gồm ung thư biểu mô tuyến của đầu tụy, bóng Vater, đoạn cuối ống mật chủ và tá tràng D2.
 
-Tỷ lệ sống còn sau 5 năm của các ung thư quanh bóng Vater khá thấp: ít hơn 15% đối với ung thư đầu tụy, ung thư đoạn cuối ống mật chủ (27%), ung thư bóng Vater (39%) và ung thư tá tràng (59%). Trong đó, chỉ có khoảng 10-20% bệnh nhân được phẫu thuật triệt để [9]. Tại bệnh viện Chợ Rẫy, theo số liệu thống kê trong 5 năm 2012 – 2016, có tổng số 226 bệnh nhân được phẫu thuật cắt khối tá tụy do ung thư quanh bóng Vater, trong số đó ung thư bóng Vater được phẫu thuật chiếm đa số [2].
+Tỷ lệ sống còn sau 5 năm của các ung thư quanh bóng Vater khá thấp: ít hơn 15% đối với ung thư đầu tụy, ung thư đoạn cuối ống mật chủ (27%), ung thư bóng Vater (39%) và ung thư tá tràng (59%). Trong đó, chỉ có khoảng 10-20% bệnh nhân được phẫu thuật triệt để. Tại bệnh viện Chợ Rẫy, theo số liệu thống kê trong 5 năm 2012 – 2016, có tổng số 226 bệnh nhân được phẫu thuật cắt khối tá tụy do ung thư quanh bóng Vater, trong số đó ung thư bóng Vater được phẫu thuật chiếm đa số.
 
 Điều trị ung thư quanh bóng Vater là phối hợp giữa các chuyên khoa Chẩn đoán hình ảnh, Ngoại khoa và Ung thư học. Vài năm gần đây, những tiến bộ về chất lượng chẩn đoán và hiệu quả điều trị đã góp phần nâng cao tỷ lệ điều trị triệt để và thời gian sống thêm đối với bệnh nhân ung thư quanh bóng Vater.
 
-## 2. DỊCH TỄ
+## DỊCH TỄ
 
-Tỷ lệ lưu hành bệnh khoảng 10/100.000 dân số [2]. Tại Hoa Kỳ, ước tính có trên 30.000 bệnh nhân mới mắc ung thư quanh bóng Vater hàng năm. Trong đó ung thư đầu tụy chiếm hơn 95%, đứng hàng thứ tư trong các nguyên nhân gây tử vong do ung thư tại Hoa Kỳ. Tỷ lệ mắc ung thư quanh bóng Vater gia tăng theo tuổi, đa phần bệnh nhân ở độ tuổi 60 hay lớn hơn, và thường nam mắc bệnh nhiều hơn nữ. Tần suất của bốn loại ung thư theo thứ tự: ung thư đầu tụy chiếm 40-60%, ung thư bóng Vater 10-20%, ung thư đoạn cuối ống mật chủ 10% và ung thư tá tràng chiếm 5-10%.
+Tỷ lệ lưu hành bệnh khoảng 10/100.000 dân số. Tại Hoa Kỳ, ước tính có trên 30.000 bệnh nhân mới mắc ung thư quanh bóng Vater hàng năm. Trong đó ung thư đầu tụy chiếm hơn 95%, đứng hàng thứ tư trong các nguyên nhân gây tử vong do ung thư tại Hoa Kỳ. Tỷ lệ mắc ung thư quanh bóng Vater gia tăng theo tuổi, đa phần bệnh nhân ở độ tuổi 60 hay lớn hơn, và thường nam mắc bệnh nhiều hơn nữ. Tần suất của bốn loại ung thư theo thứ tự: ung thư đầu tụy chiếm 40-60%, ung thư bóng Vater 10-20%, ung thư đoạn cuối ống mật chủ 10% và ung thư tá tràng chiếm 5-10%.
 
-## 3. YẾU TỐ NGUY CƠ
+## YẾU TỐ NGUY CƠ
 
-### 3.1. Ung thư đầu tụy
+### Ung thư đầu tụy
 
 *Yếu tố di truyền:*
 
@@ -6718,7 +6718,7 @@ Béo phì làm tăng nguy cơ mắc ung thư tụy gấp ba lần so với ngư�
 
 Viêm tụy mạn cũng là yếu tố liên quan đến ung thư tụy.
 
-### 3.2. Ung thư bóng Vater và ung thư tá tràng
+### Ung thư bóng Vater và ung thư tá tràng
 
 Ung thư bóng Vater và ung thư tá tràng thường gặp hơn ở những bệnh nhân có hội chứng đa polyp có tính di truyền bao gồm ung thư đại trực tràng di truyền không đa polyp, hội chứng Peutz – Jeghers, đa polyp tuyến gia đình và hội chứng Gardner.
 
@@ -6747,7 +6747,7 @@ Bảng 1. Triệu chứng cơ năng trong u quanh bóng Vater
 
 Triệu chứng thực thể: kết mạc mắt vàng, sang thương ở da do cào gãi, túi mật to sờ thấy là triệu chứng hay gặp, các dấu hiệu ít gặp hơn như sờ được nốt ở gan, hạch thượng đòn (Virchow), nốt di căn ở vùng quanh rốn (Sister Mary Joseph), và di căn tiểu khung khi thăm khám trực tràng (Blumer’s shelf).
 
-Đánh giá tổng trạng người bệnh bao gồm mức độ sụt cân, tình trạng dinh dưỡng, các triệu chứng ảnh hưởng tình trạng dinh dưỡng (chán ăn, buồn nôn, nôn ói), tiền căn (bệnh lý tim phổi, suy thận, suy giảm miễn dịch...) qua bảng câu hỏi PG-SGA (Patient-Generated Subjective Global Assessment). Tình trạng dinh dưỡng có liên quan tới giai đoạn bệnh trong ung thư quanh bóng Vater và ảnh hưởng đến quyết định thực hiện phẫu thuật cắt khối tá tụy [9].
+Đánh giá tổng trạng người bệnh bao gồm mức độ sụt cân, tình trạng dinh dưỡng, các triệu chứng ảnh hưởng tình trạng dinh dưỡng (chán ăn, buồn nôn, nôn ói), tiền căn (bệnh lý tim phổi, suy thận, suy giảm miễn dịch...) qua bảng câu hỏi PG-SGA (Patient-Generated Subjective Global Assessment). Tình trạng dinh dưỡng có liên quan tới giai đoạn bệnh trong ung thư quanh bóng Vater và ảnh hưởng đến quyết định thực hiện phẫu thuật cắt khối tá tụy.
 
 [Hình: (A) Kết mạc mắt vàng, (B) Vết cào gãi da.]
 
@@ -6755,7 +6755,7 @@ Triệu chứng thực thể: kết mạc mắt vàng, sang thương ở da do c
 
 4.2.1. Xét nghiệm sinh hóa
 
-Nồng độ CA19-9: tăng trong 75% trường hợp ung thư quanh bóng Vater [2]. Tuy nhiên, CA 19-9 cũng tăng trong các bệnh lành tính khác của tụy, gan và đường mật. CA 19 – 9 là kháng nguyên có độ nhạy và độ đặc hiệu cao hơn CEA trong chẩn đoán ung thư quanh bóng Vater với độ nhạy 81% và độ đặc hiệu 90%, giá trị tiên đoán dương khoảng 72% ở ngưỡng 37 IU/L. Khi nồng độ CA 19-9 trên 100 UI/mL, độ nhạy cho ung thư tụy là 68%, độ đặc hiệu 98%, giá trị tiên đoán dương là 97%, giá trị tiên đoán âm là 89%. Vai trò chính yếu của CA 19 – 9 là theo dõi và tiên lượng vì CA 19 – 9 trở về gần bình thường sau phẫu thuật 2 tuần, gia tăng trở lại khi u tái phát.
+Nồng độ CA19-9: tăng trong 75% trường hợp ung thư quanh bóng Vater. Tuy nhiên, CA 19-9 cũng tăng trong các bệnh lành tính khác của tụy, gan và đường mật. CA 19 – 9 là kháng nguyên có độ nhạy và độ đặc hiệu cao hơn CEA trong chẩn đoán ung thư quanh bóng Vater với độ nhạy 81% và độ đặc hiệu 90%, giá trị tiên đoán dương khoảng 72% ở ngưỡng 37 IU/L. Khi nồng độ CA 19-9 trên 100 UI/mL, độ nhạy cho ung thư tụy là 68%, độ đặc hiệu 98%, giá trị tiên đoán dương là 97%, giá trị tiên đoán âm là 89%. Vai trò chính yếu của CA 19 – 9 là theo dõi và tiên lượng vì CA 19 – 9 trở về gần bình thường sau phẫu thuật 2 tuần, gia tăng trở lại khi u tái phát.
 
 Đối với ung thư đầu tụy: theo Marius (2013) và Reitz (2015), sự kết hợp giữa CEA và CA 19 – 19 trước mổ thông qua trị số (CEA x 85 + CA 19 – 9) lớn hơn 845 có ý nghĩa tiên lượng làm giảm thời gian sống còn sau mổ.
 
@@ -6765,7 +6765,7 @@ Các xét nghiệm sinh hóa khác: bệnh nhân vàng da tắc mật có tăng 
 
 4.2.2. Hình ảnh học trong ung thư quanh bóng Vater
 
-Hình ảnh học được sử dụng cho bệnh nhân nghi ngờ tân sinh quanh bóng Vater gồm: siêu âm bụng, chụp cắt lớp vi tính bụng chậu có cản quang, chụp cộng hưởng từ mật tụy, chụp mật tụy ngược dòng qua nội soi, chụp đường mật xuyên gan qua da, ngoài ra còn có siêu âm qua ngả nội soi, chụp xạ hình cắt lớp [1].
+Hình ảnh học được sử dụng cho bệnh nhân nghi ngờ tân sinh quanh bóng Vater gồm: siêu âm bụng, chụp cắt lớp vi tính bụng chậu có cản quang, chụp cộng hưởng từ mật tụy, chụp mật tụy ngược dòng qua nội soi, chụp đường mật xuyên gan qua da, ngoài ra còn có siêu âm qua ngả nội soi, chụp xạ hình cắt lớp.
 
 Siêu âm bụng: siêu âm có độ nhạy khoảng 25% trong phát hiện u quanh bóng Vater. Siêu âm cho biết có dãn đường mật, ghi nhận nốt di căn ở gan, khối u quanh bóng Vater, hạch vùng quanh tụy, hạch rốn gan và dịch báng. Độ nhạy trong phát hiện u quanh bóng Vater không cao.
 
@@ -6801,21 +6801,21 @@ Chụp CLVT còn giúp đánh giá ung thư đầu tụy có thể phẫu thuậ
 
 Chụp mật tụy ngược dòng qua nội soi - ERCP: cũng thường được chỉ định trong chẩn đoán ung thư quanh bóng Vater. ERCP hữu ích khi có tắc nghẽn ống tụy, nhưng không phát hiện khối u trên chụp CLVT hoặc cộng hưởng từ (CHT). ERCP giúp ghi nhận sự chít hẹp bất thường của ống tụy, sự dãn phần xa ống tụy hoặc dãn cả ống tụy và ống mật chủ. ERCP có thể giúp đặt stent giải áp đường mật.
 
-Chụp cộng hưởng từ mật tụy - MRCP: giúp ghi nhận hình ảnh cây đường mật và ống tụy. Cung cấp các thông tin về kích thước u và độ lan rộng của u, giải phẫu đường mật, giải phẫu ống tụy, mạch máu liên quan và là một phương tiện không xâm lấn. MRCP có tiêm chất cản từ làm tăng độ nhạy trong phát hiện u quanh bóng Vater so với CLVT (86% trong MRCP so với 84% trong CLVT) [3]. Điểm mạnh của MRCP là đánh giá kích thước và hình dáng của hẹp đoạn cuối ống mật chủ giúp gợi ý chẩn đoán lâm sàng. MRCP giúp phân biệt với hình ảnh viêm tụy mạn nhờ hình ảnh ống tụy thông suốt (duct - penetrating sign), không có tắc nghẽn trong ống tụy chính. MRCP giúp tránh các biến chứng trên đường mật do ERCP gây ra. Tuy nhiên, MRCP không thể thay thế ERCP trong vai trò chẩn đoán tế bào học.
+Chụp cộng hưởng từ mật tụy - MRCP: giúp ghi nhận hình ảnh cây đường mật và ống tụy. Cung cấp các thông tin về kích thước u và độ lan rộng của u, giải phẫu đường mật, giải phẫu ống tụy, mạch máu liên quan và là một phương tiện không xâm lấn. MRCP có tiêm chất cản từ làm tăng độ nhạy trong phát hiện u quanh bóng Vater so với CLVT (86% trong MRCP so với 84% trong CLVT). Điểm mạnh của MRCP là đánh giá kích thước và hình dáng của hẹp đoạn cuối ống mật chủ giúp gợi ý chẩn đoán lâm sàng. MRCP giúp phân biệt với hình ảnh viêm tụy mạn nhờ hình ảnh ống tụy thông suốt (duct - penetrating sign), không có tắc nghẽn trong ống tụy chính. MRCP giúp tránh các biến chứng trên đường mật do ERCP gây ra. Tuy nhiên, MRCP không thể thay thế ERCP trong vai trò chẩn đoán tế bào học.
 
 Chụp đường mật xuyên gan qua da – PTC: Trong trường hợp ống mật chít hẹp, cho thấy hình ảnh phía trên của ống mật chủ. Bất lợi là phương tiện chẩn đoán xâm lấn, chảy máu, rò máu-đường mật, không đánh giá được ống tụy.
 
-Siêu âm nội soi – EUS: ngày càng được sử dụng phổ biến trong những trường hợp tổn thương quanh bóng Vater do có thể kết hợp với sinh thiết hay lấy mẫu làm mô bệnh học trước khi hóa trị tân hỗ trợ (EUS – FNA). EUS còn có vai trò nổi trội hơn CLVT khi đánh giá xâm lấn mạch máu, di căn hạch và khảo sát được những khối u dưới 2 cm mà CLVT có thể bỏ soát. Độ nhạy của EUS – FNA trong chẩn đoán ung thư tụy là 80-95%, 92,5% trong các trường hợp không có tắc mật. Độ nhạy giảm còn T là 78-94%, trong đánh giá giai đoạn N là 64-82% [3]. Hạn chế của EUS là tùy thuộc vào người thực hiện nội soi cũng như đọc kết quả siêu âm. Vì đây là thủ thuật xâm lấn, EUS có nguy cơ gây biến chứng chảy máu, thủng tá tràng, viêm tụy (0,1-1%).
+Siêu âm nội soi – EUS: ngày càng được sử dụng phổ biến trong những trường hợp tổn thương quanh bóng Vater do có thể kết hợp với sinh thiết hay lấy mẫu làm mô bệnh học trước khi hóa trị tân hỗ trợ (EUS – FNA). EUS còn có vai trò nổi trội hơn CLVT khi đánh giá xâm lấn mạch máu, di căn hạch và khảo sát được những khối u dưới 2 cm mà CLVT có thể bỏ soát. Độ nhạy của EUS – FNA trong chẩn đoán ung thư tụy là 80-95%, 92,5% trong các trường hợp không có tắc mật. Độ nhạy giảm còn T là 78-94%, trong đánh giá giai đoạn N là 64-82%. Hạn chế của EUS là tùy thuộc vào người thực hiện nội soi cũng như đọc kết quả siêu âm. Vì đây là thủ thuật xâm lấn, EUS có nguy cơ gây biến chứng chảy máu, thủng tá tràng, viêm tụy (0,1-1%).
 
 [Hình: Hình 6. EUS ghi nhận hẹp đoạn cuối OMC (Nguồn: Bệnh viện Chợ Rẫy). (Dấu *: Ống tụy chính, Dấu mũi tên: Bóng Vater).]
 
-PET/CT (Positron emission tomographic, PET/CT): giúp đánh giá di căn với độ nhạy là 87-95%, và độ đặc hiệu 51-81%. PET/CT đánh giá giai đoạn ung thư và phát hiện di căn xa tốt hơn chụp CLVT hay EUS: độ nhạy của PET/CT là 89% so với chỉ 56% của CLVT, độ nhạy trong phát hiện di căn xa của PET/CT là 95% so với chỉ 85% trong EUS [3].
+PET/CT (Positron emission tomographic, PET/CT): giúp đánh giá di căn với độ nhạy là 87-95%, và độ đặc hiệu 51-81%. PET/CT đánh giá giai đoạn ung thư và phát hiện di căn xa tốt hơn chụp CLVT hay EUS: độ nhạy của PET/CT là 89% so với chỉ 56% của CLVT, độ nhạy trong phát hiện di căn xa của PET/CT là 95% so với chỉ 85% trong EUS.
 
 4.3. Phân giai đoạn ung thư
 
 Giai đoạn ung thư quanh bóng Vater được xếp theo Hiệp hội ung thư Hoa Kỳ (AJCC) lần thứ tám (2016) dựa trên mức độ xâm lấn (T), di căn hạch (N) và di căn xa (M). Sau khi có bằng chứng mô học là ung thư (dựa trên sinh thiết qua ERCP hay EUS – FNA) bệnh nhân sẽ được chụp CLVT bụng chậu có tiêm cản quang kèm dựng hình để đánh giá giai đoạn chính xác. CLVT ngực được chỉ định để tầm soát khi nghi ngờ di căn phổi.
 
-### 4.3.1. Ung thư đầu tụy
+### Ung thư đầu tụy
 
 Giai đoạn T:
 Tx - Không xác định được u nguyên phát, T0 - Không có bằng chứng của u nguyên phát, Tis - Ung thư tại chỗ (bao gồm các tăng sinh trong biểu mô tụy biệt hóa tốt - PanIN, tăng sinh chế tiết dịch nhầy dạng nhú trong lòng ống tụy biệt hóa tốt - IPMNs, tăng sinh dạng nang chế tiết dịch nhầy biệt hóa tốt - MCNs), T1 - Ung thư giới hạn trong tụy, đường kính tối đa của u ≤ 2 cm (T1a: đường kính u ≤ 0,5 cm, T1b: đường kính u > 0,5 cm và < 1 cm, T1c: đường kính u từ 1-2 cm), T2 - Ung thư giới hạn trong tụy, đường kính tối đa của u > 2 cm và ≤ 4 cm), T3 - đường kính > 4 cm), T4 - Ung thư xâm lấn ĐM thân tạng hay ĐM mạc treo tràng trên và/hoặc ĐM gan chung, bất kể kích thước, T(m): hai u nguyên phát đồng thời (synchronous primary tumor) tại tụy.
@@ -6837,7 +6837,7 @@ M0 - Không di căn xa, M1 - Có di căn xa.
 | | T4 | Bất kì N | M0 |
 | IV | Bất kì T | Bất kì N | M1 |
 
-### 4.3.2. Ung thư bóng Vater
+### Ung thư bóng Vater
 
 Giai đoạn T:
 Tx - U nguyên phát không đánh giá được, T0 - Không có bằng chứng của u nguyên phát, Tis - Ung thư tại chỗ, T1a - U khu trú tại bóng Vater hay cơ vòng Oddi, T1b - U xâm lấn ngoài cơ vòng Oddi đến dưới niêm mạc tá tràng, T3a - U xâm lấn tụy (0,5 cm), T3b: U xâm lấn tụy (hơn 0,5 cm) hoặc ngoài nhu mô tụy hoặc thanh mạc tá tràng, T4 - U xâm lấn ĐM thân tạng, ĐM mạc treo tràng trên hay ĐM gan chung, T(m): hai u nguyên phát đồng thời (synchronous primary tumor).
@@ -6910,33 +6910,33 @@ Bảng 5. Giai đoạn ung thư tá tràng
 
 4.4. U tân sinh giáp biên (Borderline tumor)
 
-Định nghĩa u tân sinh giáp biên dựa vào hình ảnh CLVT và MRCP như sau: (a) giảm trên 50% bán kính tĩnh mạch (chỉ tĩnh mạch cửa hoặc kèm TMMTTT) còn khả năng cắt nối được hoặc thuyên tắc một đoạn ngắn chiều dài tĩnh mạch, còn khả năng cắt nối được (b). Xâm lấn dưới 180 độ chu vi ĐMMTTT (c) xâm lấn động mạch thân tạng hoặc động mạch gan chung nhưng không làm giãn cấu trúc mạch máu, không có bất thường giải phẫu mạch máu, và không liên quan tới vị trí chia nhánh mạch máu [10].
+Định nghĩa u tân sinh giáp biên dựa vào hình ảnh CLVT và MRCP như sau: (a) giảm trên 50% bán kính tĩnh mạch (chỉ tĩnh mạch cửa hoặc kèm TMMTTT) còn khả năng cắt nối được hoặc thuyên tắc một đoạn ngắn chiều dài tĩnh mạch, còn khả năng cắt nối được (b). Xâm lấn dưới 180 độ chu vi ĐMMTTT (c) xâm lấn động mạch thân tạng hoặc động mạch gan chung nhưng không làm giãn cấu trúc mạch máu, không có bất thường giải phẫu mạch máu, và không liên quan tới vị trí chia nhánh mạch máu.
 
-# 5. ĐIỀU TRỊ
-## 5.1. Nguyên tắc điều trị
+# ĐIỀU TRỊ
+## Nguyên tắc điều trị
 Phẫu thuật cắt khối tá tụy kèm nạo hạch là phương pháp điều trị triệt để cho các khối u còn khả năng phẫu thuật.
 
 Điều trị đa mô thức cho các khối ung thư giáp biên: kết hợp hóa xạ trị tân bổ trợ trước phẫu thuật, phẫu thuật cắt khối tá tụy và hóa xạ trị hỗ trợ sau phẫu thuật.
 
 Điều trị giảm nhẹ cho các khối u không còn khả năng phẫu thuật và/hoặc di căn xa.
 
-## 5.2. Chỉ định phẫu thuật
-### 5.2.1. Trường hợp giải phẫu bệnh trước mổ là ung thư và còn khả năng cắt được
+## Chỉ định phẫu thuật
+### Trường hợp giải phẫu bệnh trước mổ là ung thư và còn khả năng cắt được
 Phẫu thuật cắt khối tá tụy vẫn là phương pháp điều trị triệt để duy nhất đối với ung thư quanh bóng Vater. Tuy nhiên, phẫu thuật này chỉ có thể thực hiện khi khối u vẫn còn khu trú, chưa xâm lấn các cấu trúc xung quanh và chưa di căn xa. Đánh giá khả năng cắt khối tá tụy phải dựa trên rất nhiều yếu tố: tổng trạng của bệnh nhân, các bệnh lý đi kèm, đánh giá trên hình ảnh học, đánh giá trong mổ.
 
-### 5.2.2. Trường hợp chưa có giải phẫu bệnh trước mổ, hình ảnh học nghi ngờ ung thư
+### Trường hợp chưa có giải phẫu bệnh trước mổ, hình ảnh học nghi ngờ ung thư
 Phẫu thuật thám sát, sinh thiết tức thì trong mổ, nếu kết quả là ung thư và khả năng còn cắt được u: tiến hành phẫu thuật cắt khối tá tụy.
 
 Nếu sinh thiết tức thì cho kết quả viêm mạn tính: thực hiện nối tắt mật ruột, vị tràng. Trong trường hợp bệnh nhân có tắc nghẽn đường mật là hậu quả của một khối tổn thương sờ thấy rõ tại vùng quanh bóng Vater, phẫu thuật viên dựa trên kinh nghiệm để đưa ra quyết định có thực hiện cắt khối tá tụy dù kết quả sinh thiết tức thì là viêm mạn tính hay nghịch sản.
 
-### 5.2.3. Hình ảnh học ghi nhận u tân sinh giáp biên
+### Hình ảnh học ghi nhận u tân sinh giáp biên
 Theo NCCN guidelines năm 2019, đối với u tân sinh giáp biên ở tụy, hóa trị tân bổ trợ trước phẫu thuật với FOLFIRINOX hoặc Gemcitabine kết hợp xạ trị liều 30 Gray trong 2 tuần.
 
 Sau hóa xạ trị 4 - 6 tuần, chụp lại CLVT nhằm đánh giá khả năng cắt được u.
 
 Tiến hành phẫu thuật cắt khối tá tụy nếu u còn khả năng cắt được, có thể kèm thực hiện cắt nối mạch máu.
 
-Tiếp tục hóa trị bổ trợ sau phẫu thuật với FOLFIRINOX hoặc Gemcitabine trong 7 tuần (4 chu kỳ), kèm xạ trị với liều 30 Gray [4].
+Tiếp tục hóa trị bổ trợ sau phẫu thuật với FOLFIRINOX hoặc Gemcitabine trong 7 tuần (4 chu kỳ), kèm xạ trị với liều 30 Gray.
 
 5.2.4. Trường hợp ung thư giai đoạn tiến xa: điều trị giảm nhẹ
 
@@ -6948,7 +6948,7 @@ Các phương pháp điều trị giảm nhẹ khác:
 
 Điều trị giảm nhẹ bao gồm giảm đau, giải áp đường mật và tránh tình trạng hẹp đường thoát dạ dày, những cách này đều không giúp cải thiện thời gian sống nhưng giúp cải thiện chất lượng sống của bệnh nhân:
 
-A. Phong bế đám rối thần kinh tạng: được giới thiệu từ những năm 1960, thực hiện trên các bệnh nhân ung thư quanh bóng Vater không còn khả năng cắt được. Thủ thuật được thực hiện bằng cách bơm 20 ml Ethanol nồng độ từ 50%-97% bằng kim nhỏ dọc động mạch chủ bụng ngay vị trí đám rối tạng [7].
+A. Phong bế đám rối thần kinh tạng: được giới thiệu từ những năm 1960, thực hiện trên các bệnh nhân ung thư quanh bóng Vater không còn khả năng cắt được. Thủ thuật được thực hiện bằng cách bơm 20 ml Ethanol nồng độ từ 50%-97% bằng kim nhỏ dọc động mạch chủ bụng ngay vị trí đám rối tạng.
 
 B. Giải áp đường mật: có thể giải áp qua ERCP đặt stent, nối tắt mật - ruột hay giải áp qua PTBD.
 
@@ -6960,9 +6960,9 @@ C. Giải quyết hẹp đường thoát dạ dày bằng cách nối tắt vị
 
 Phẫu thuật cắt khối tá tụy là phẫu thuật phức tạp và thời gian mổ kéo dài. Vì tụy là cơ quan thành hóa sau phúc mạc, mạng lưới mạch máu quanh khối tá tụy nhiều và có biến thể, nhiều miệng nối được thực hiện, biến chứng sau mổ còn cao; do đó, phẫu thuật này thường được thực hiện bởi các phẫu thuật viên có kinh nghiệm tại các trung tâm hồi sức tốt. Việc chọn bệnh, chuẩn bị bệnh trước phẫu thuật và theo dõi sau mổ phải được thực hiện tốt.
 
-### 5.3.1. Chuẩn bị bệnh nhân trước phẫu thuật
+### Chuẩn bị bệnh nhân trước phẫu thuật
 
-Hiện chưa có khuyến cáo dẫn lưu đường mật thường quy trước mổ vì lợi ích chưa rõ ràng nhưng lại có nguy cơ tăng các biến chứng [3]. Khi Bilirubin toàn phần trong máu tăng gây vàng da, thường dẫn đến rối loạn đông máu (do kém hấp thu vitamin K), viêm đường mật, khi đó thường đặt vấn đề ERCP hoặc PTBD để giải áp đường mật. Tuy nhiên, nhiều nghiên cứu cho thấy ERCP làm tăng biến chứng nhiễm khuẩn vết mổ và làm thay đổi chủng vi khuẩn đường mật, một vài tác giả do đó khuyến cáo ưu tiên dùng PTBD. Sau khi dẫn lưu giải áp đường mật, mỗi ngày Bilirubin toàn phần trong máu giảm trung bình 1-2 mg/dL.
+Hiện chưa có khuyến cáo dẫn lưu đường mật thường quy trước mổ vì lợi ích chưa rõ ràng nhưng lại có nguy cơ tăng các biến chứng. Khi Bilirubin toàn phần trong máu tăng gây vàng da, thường dẫn đến rối loạn đông máu (do kém hấp thu vitamin K), viêm đường mật, khi đó thường đặt vấn đề ERCP hoặc PTBD để giải áp đường mật. Tuy nhiên, nhiều nghiên cứu cho thấy ERCP làm tăng biến chứng nhiễm khuẩn vết mổ và làm thay đổi chủng vi khuẩn đường mật, một vài tác giả do đó khuyến cáo ưu tiên dùng PTBD. Sau khi dẫn lưu giải áp đường mật, mỗi ngày Bilirubin toàn phần trong máu giảm trung bình 1-2 mg/dL.
 
 Chuẩn bị bệnh nhân trước mổ ngoài xem xét khả năng cắt được u, còn đánh giá các yếu tố nguy cơ rò tụy sau mổ.
 
@@ -7016,7 +7016,7 @@ Mổ robot: năm 2003, Giulianotti thực hiện phẫu thuật robot cắt kh�
 
 5.3.3. Hóa mô miễn dịch sau phẫu thuật
 
-Các khối u có kích thước lớn thường khó xác định xuất phát từ cơ quan nào do đã xâm lấn xung quanh. Khi đó thường dùng đến hóa mô miễn dịch để phân biệt, mục đích hỗ trợ cho điều trị hóa trị bổ trợ sau phẫu thuật. Các marker sử dụng thường là CK17 (dương tính trên 50% trong ung thư tụy, ống mật chủ, nhưng chỉ dương tính dưới 5% trong ung thư tá tràng và ung thư bóng Vater). MUC2 và CDX2 dương tính nhiều trong ung thư tá tràng (82% và 100%). MUC2 chỉ dương tính khoảng 2% trong ung thư tụy, CDX 2 chỉ dương tính 17% trong ung thư bóng Vater. MUC1 và CK17 cùng dương tính gợi ý ung thư đầu tụy hoặc ung thư bóng Vater [5].
+Các khối u có kích thước lớn thường khó xác định xuất phát từ cơ quan nào do đã xâm lấn xung quanh. Khi đó thường dùng đến hóa mô miễn dịch để phân biệt, mục đích hỗ trợ cho điều trị hóa trị bổ trợ sau phẫu thuật. Các marker sử dụng thường là CK17 (dương tính trên 50% trong ung thư tụy, ống mật chủ, nhưng chỉ dương tính dưới 5% trong ung thư tá tràng và ung thư bóng Vater). MUC2 và CDX2 dương tính nhiều trong ung thư tá tràng (82% và 100%). MUC2 chỉ dương tính khoảng 2% trong ung thư tụy, CDX 2 chỉ dương tính 17% trong ung thư bóng Vater. MUC1 và CK17 cùng dương tính gợi ý ung thư đầu tụy hoặc ung thư bóng Vater.
 
 5.4. Các biến chứng sớm của phẫu thuật cắt khối tá tụy
 
@@ -7039,7 +7039,7 @@ Chảy máu sau phẫu thuật:
 - Các vị trí hay gặp của áp xe trong ổ bụng là vùng dưới gan phải hoặc dưới hoành trái. Cần xác định biến chứng rò tụy đi kèm với áp xe trong ổ bụng hay không. Điều trị bằng dẫn lưu dưới hướng dẫn siêu âm hoặc đôi khi phải phẫu thuật lại.
 
 Nhiễm khuẩn vết mổ:
-- Nhiễm khuẩn vết mổ chiếm khoảng 5-20% [7]. Biểu hiện lâm sàng của nhiễm khuẩn vết mổ: sưng, nóng, đỏ, đau quanh vết mổ; chảy dịch mủ từ vết mổ; cấy dịch vết mổ dương tính với vi trùng; bệnh nhân có biểu hiện triệu chứng đáp ứng viêm toàn thân.
+- Nhiễm khuẩn vết mổ chiếm khoảng 5-20%. Biểu hiện lâm sàng của nhiễm khuẩn vết mổ: sưng, nóng, đỏ, đau quanh vết mổ; chảy dịch mủ từ vết mổ; cấy dịch vết mổ dương tính với vi trùng; bệnh nhân có biểu hiện triệu chứng đáp ứng viêm toàn thân.
 - Điều trị bằng thay băng vết mổ, dẫn lưu, điều trị kháng sinh theo kết quả cấy vi khuẩn tại vết mổ và kháng sinh đồ. Đối với nhiễm khuẩn sâu hay nhiễm khuẩn ổ bụng, nguyên tắc điều trị tương tự như xử trí áp - xe trong ổ bụng.
 
 Rò mật:
@@ -7053,7 +7053,7 @@ Theo định nghĩa của Nhóm nghiên cứu quốc tế về phẫu thuật t�
 
 5.5. Đái tháo đường sau phẫu thuật
 
-Sau phẫu thuật cắt khối tá tụy, sẽ làm rối loạn cân bằng glucose nội môi bởi vì tụy là cơ quan chịu trách nhiệm điều chỉnh các hormon và điều chỉnh glucose máu. Đái tháo đường liên quan đến phẫu thuật tụy được định nghĩa là các trường hợp đái tháo đường xuất hiện sau các phẫu thuật cắt nhu mô tụy, tỷ lệ dao động từ 20-50%, tùy thuộc vào loại phẫu thuật cũng như bệnh lý nền [6]. Phẫu thuật cắt khối tá tụy có cắt vùng đầu tụy, mang theo các tiểu đảo tụy và làm xấu đi tình trạng ổn định đường huyết. Đái tháo đường thứ phát sau phẫu thuật thường được gọi là đái tháo đường típ 3c (để phân biệt với đái tháo đường típ 1 và 2 như đã biết).
+Sau phẫu thuật cắt khối tá tụy, sẽ làm rối loạn cân bằng glucose nội môi bởi vì tụy là cơ quan chịu trách nhiệm điều chỉnh các hormon và điều chỉnh glucose máu. Đái tháo đường liên quan đến phẫu thuật tụy được định nghĩa là các trường hợp đái tháo đường xuất hiện sau các phẫu thuật cắt nhu mô tụy, tỷ lệ dao động từ 20-50%, tùy thuộc vào loại phẫu thuật cũng như bệnh lý nền. Phẫu thuật cắt khối tá tụy có cắt vùng đầu tụy, mang theo các tiểu đảo tụy và làm xấu đi tình trạng ổn định đường huyết. Đái tháo đường thứ phát sau phẫu thuật thường được gọi là đái tháo đường típ 3c (để phân biệt với đái tháo đường típ 1 và 2 như đã biết).
 
 Đa số đái tháo đường sau phẫu thuật cắt khối tá tụy có thể kiểm soát được. Các nghiên cứu cho thấy phẫu thuật cắt khối tá tụy cho các ung thư adenocarcinoma tuyến ống ở tụy, gây đái tháo đường tiến triển trong vòng 2 năm sau mổ. Các trường hợp có kèm viêm tụy mạn trước đó làm xấu hơn tình trạng dinh dưỡng và khó khăn trong điều chỉnh đường huyết sau mổ. Việc kém hấp thu dinh dưỡng lại càng làm giảm tiết incretin và giảm bài tiết insulin từ các tế bào Beta tụy.
 
@@ -7061,7 +7061,7 @@ Sau phẫu thuật cắt khối tá tụy, sẽ làm rối loạn cân bằng gl
 
 6. TIÊN LƯỢNG
 
-Tỷ lệ sống còn 5 năm sau mổ đối với ung thư quanh bóng Vater có khả năng phẫu thuật triệt để là: 15% đối với ung thư đầu tụy, ung thư bóng Vater (39%), ung thư đoạn cuối ống mật chủ (27%) và ung thư tá tràng (59%) [10]. Tỷ lệ sống còn 10 năm sau mổ đối với các ung thư quanh bóng Vater được phẫu thuật triệt để là: 5% đối với ung thư tụy (tỷ lệ này cao hơn ở trường hợp giải phẫu bệnh sau mổ là u biệt hóa tốt và diện cắt không còn tế bào ung thư (14%) ), 25% đối với ung thư bóng Vater, 21% đối với ung thư đoạn cuối ống mật chủ và 59% đối với ung thư tá tràng.
+Tỷ lệ sống còn 5 năm sau mổ đối với ung thư quanh bóng Vater có khả năng phẫu thuật triệt để là: 15% đối với ung thư đầu tụy, ung thư bóng Vater (39%), ung thư đoạn cuối ống mật chủ (27%) và ung thư tá tràng (59%). Tỷ lệ sống còn 10 năm sau mổ đối với các ung thư quanh bóng Vater được phẫu thuật triệt để là: 5% đối với ung thư tụy (tỷ lệ này cao hơn ở trường hợp giải phẫu bệnh sau mổ là u biệt hóa tốt và diện cắt không còn tế bào ung thư (14%) ), 25% đối với ung thư bóng Vater, 21% đối với ung thư đoạn cuối ống mật chủ và 59% đối với ung thư tá tràng.
 
 7. KẾT LUẬN
 
@@ -7137,17 +7137,17 @@ Ung thư gan đứng vị trí thứ sáu trong bảng xếp hạng các loại 
 
 Tại Việt Nam, theo thống kê của Tổ chức thống kê Ung thư toàn cầu (GLOBOCAN) năm 2018, ung thư tế bào gan là bệnh ác tính có tỷ lệ mới mắc cao nhất khi tính chung cho cả hai giới (cao nhất ở giới nam và xếp thứ năm ở giới nữ) đồng thời cũng là nguyên nhân gây tử vong nhiều nhất trong các loại ung thư. Hầu hết ung thư tế bào gan cũng liên quan đến viêm gan siêu vi, khoảng 60% liên quan đến viêm gan B, 20% liên quan đến viêm gan C và 20% liên quan đến các yếu tố nguy cơ còn lại như rượu, nấm mốc Aflatoxin, độc chất, bệnh gan nhiễm mỡ...)
 
-## 2.1. Nhiễm siêu vi viêm gan B
+## Nhiễm siêu vi viêm gan B
 
-Người nhiễm siêu vi viêm gan B có khả năng mắc ung thư tế bào gan cao hơn người bình thường 15-20 lần (dao động từ 5-103 lần) [9].
+Người nhiễm siêu vi viêm gan B có khả năng mắc ung thư tế bào gan cao hơn người bình thường 15-20 lần (dao động từ 5-103 lần).
 
-Các yếu tố làm tăng nguy cơ ung thư trên người mang siêu vi B bao gồm giới nam, lớn tuổi, người gốc Á hoặc Phi, tiền sử gia đình ung thư tế bào gan, Nhiễm HBV từ mẹ truyền sang con, nồng độ virus cao (HBsAg trên 1000 IU/mL, HBV-DNA trên 2000 IU/mL), típ gen HBV (Genotype C có nguy cơ cao hơn genotype A, B và D), thời gian nhiễm HBV, kháng nguyên vỏ HBeAg dương tính kéo dài, đồng nhiễm HCV, HIV hoặc HDV, xơ gan, một số yếu tố liên quan môi trường và lối sống (aflatoxin, uống rượu, hút thuốc lá) [3].
+Các yếu tố làm tăng nguy cơ ung thư trên người mang siêu vi B bao gồm giới nam, lớn tuổi, người gốc Á hoặc Phi, tiền sử gia đình ung thư tế bào gan, Nhiễm HBV từ mẹ truyền sang con, nồng độ virus cao (HBsAg trên 1000 IU/mL, HBV-DNA trên 2000 IU/mL), típ gen HBV (Genotype C có nguy cơ cao hơn genotype A, B và D), thời gian nhiễm HBV, kháng nguyên vỏ HBeAg dương tính kéo dài, đồng nhiễm HCV, HIV hoặc HDV, xơ gan, một số yếu tố liên quan môi trường và lối sống (aflatoxin, uống rượu, hút thuốc lá).
 
 Điều trị kháng virus làm giảm nhưng không loại trừ nguy cơ ung thư tế bào gan ở bệnh nhân nhiễm HBV mạn có hoặc chưa có xơ gan.
 
-## 2.2. Nhiễm siêu vi viêm gan C
+## Nhiễm siêu vi viêm gan C
 
-Các bệnh nhân có anti - HCV dương tính có nguy cơ bị ung thư tế bào gan cao gấp 17 lần người âm tính. Nhiễm siêu vi viêm gan C làm tăng nguy cơ ung thư tế bào gan thông qua quá trình xơ hóa gan. Nhiều nghiên cứu cho thấy từ khi nhiễm siêu vi viêm gan đến lúc xơ gan phải trải qua quá trình lâu dài. Sau 25-30 năm theo dõi những trường hợp nhiễm siêu vi viêm gan C người ta thấy tỷ lệ bệnh nhân có xơ gan là 15-35%. Từ khi xuất hiện xơ gan do siêu vi viêm gan C, tỷ lệ hình thành ung thư tế bào gan mỗi năm là 1 – 7% [9].
+Các bệnh nhân có anti - HCV dương tính có nguy cơ bị ung thư tế bào gan cao gấp 17 lần người âm tính. Nhiễm siêu vi viêm gan C làm tăng nguy cơ ung thư tế bào gan thông qua quá trình xơ hóa gan. Nhiều nghiên cứu cho thấy từ khi nhiễm siêu vi viêm gan đến lúc xơ gan phải trải qua quá trình lâu dài. Sau 25-30 năm theo dõi những trường hợp nhiễm siêu vi viêm gan C người ta thấy tỷ lệ bệnh nhân có xơ gan là 15-35%. Từ khi xuất hiện xơ gan do siêu vi viêm gan C, tỷ lệ hình thành ung thư tế bào gan mỗi năm là 1 – 7%.
 
 Các yếu tố làm tăng nguy cơ ung thư tế bào gan trên bệnh nhân nhiễm HCV bao gồm giới nam, lớn tuổi, đồng nhiễm HIV, HBV, genotype 1b, đái tháo đường và béo phì cũng như uống rượu nhiều. Chưa có bằng chứng rõ ràng nồng độ HCV cao làm tăng nguy cơ tiến triển HCC.
 
@@ -7169,11 +7169,11 @@ Aflatoxin là độc tố được sản sinh tự nhiên bởi một số loài
 
 Aflatoxin có đặc tính là bền với nhiệt độ. Với nhiệt độ lớn hơn $160^{\circ}\text{C}$ thì Aflatoxin mới phân huỷ hoàn toàn. Điều này chứng tỏ là Aflatoxin vẫn tồn tại trong thức ăn đã qua chế biến. Những hạt lạc, ngô bị mốc khi được rang với nhiệt độ cao sẽ làm cho các bào tử nấm mốc bị tiêu diệt nhưng độc tố của chúng vẫn không bị phá hủy hoàn toàn. Chính vì thế, khi ngũ cốc đã bị mốc thì nên loại bỏ, vì dù có chế biến ở nhiệt độ cao thì ăn vào vẫn gây nguy hiểm. Con người bị phơi nhiễm với Aflatoxin không chỉ qua con đường trực tiếp là tiếp xúc với sản phẩm bị mốc, mà còn gián tiếp thông qua việc tiêu thụ thực phẩm từ gia súc, gia cầm ăn thức ăn chứa Aflatoxin.
 
-Aflatoxin cũng làm tăng nguy cơ mắc ung thư tế bào gan ở người nhiễm viêm gan B hay nghiện rượu [2, 8].
+Aflatoxin cũng làm tăng nguy cơ mắc ung thư tế bào gan ở người nhiễm viêm gan B hay nghiện rượu.
 
 **2.6. Rượu**
 
-Có nhiều nghiên cứu cho thấy sử dụng rượu thường xuyên và kéo dài cũng là yếu tố nguy cơ ung thư tế bào gan [3]. Dùng rượu trên 80 gam mỗi ngày hơn 10 năm làm tăng nguy cơ mắc ung thư tế bào gan gấp 5 lần [8]. Một nghiên cứu ở đại học Michigan của Hoa Kỳ ghi nhận uống rượu 26 gam mỗi ngày trong ít nhất 25 năm là yếu tố độc lập làm tăng nguy cơ ung thư tế bào gan. Người nữ uống 2,3 gam rượu mỗi ngày đã làm tăng nguy cơ ung thư gan so với người bình thường. Người mắc viêm gan C uống rượu làm tăng nguy cơ xuất hiện ung thư gan [2].
+Có nhiều nghiên cứu cho thấy sử dụng rượu thường xuyên và kéo dài cũng là yếu tố nguy cơ ung thư tế bào gan. Dùng rượu trên 80 gam mỗi ngày hơn 10 năm làm tăng nguy cơ mắc ung thư tế bào gan gấp 5 lần. Một nghiên cứu ở đại học Michigan của Hoa Kỳ ghi nhận uống rượu 26 gam mỗi ngày trong ít nhất 25 năm là yếu tố độc lập làm tăng nguy cơ ung thư tế bào gan. Người nữ uống 2,3 gam rượu mỗi ngày đã làm tăng nguy cơ ung thư gan so với người bình thường. Người mắc viêm gan C uống rượu làm tăng nguy cơ xuất hiện ung thư gan.
 
 **2.7. Thuốc lá**
 
@@ -7203,7 +7203,7 @@ AFP là một loại protein do tế bào gan tiết ra trong giai đoạn nhau 
 
 Trong các phác đồ của Hội Nghiên cứu Bệnh Gan Châu Á Thái Bình Dương và Âu Mỹ, AFP không được xem có vai trò chẩn đoán xác định ung thư tế bào gan mặc dù ngưỡng nồng độ 200 ng/mL được cho có khả năng cảnh báo ung thư tế bào gan xuất hiện.
 
-Theo phác đồ chẩn đoán và điều trị ung thư tế bào gan của Bộ Y Tế Việt Nam năm 2020 [1], ngưỡng 400 ng/ml được xem mang giá trị chẩn đoán khi kết hợp với hình ảnh CLVT hay CHT điển hình ở những bệnh nhân không có viêm gan B hay C.
+Theo phác đồ chẩn đoán và điều trị ung thư tế bào gan của Bộ Y Tế Việt Nam năm 2020, ngưỡng 400 ng/ml được xem mang giá trị chẩn đoán khi kết hợp với hình ảnh CLVT hay CHT điển hình ở những bệnh nhân không có viêm gan B hay C.
 
 Hầu hết các tác giả trên thế giới cũng đồng thuận AFP có vai trò trong tiên lượng bệnh, AFP càng cao, tiên lượng bệnh càng xấu.
 
@@ -7249,7 +7249,7 @@ Chức năng thanh lọc của gan có thể được đánh giá gián tiếp b
 
 Tình trạng tăng áp lực tĩnh mạch cửa có thể được đánh giá gián tiếp qua độ dãn của tĩnh mạch thực quản, kích thước lách, số lượng tiểu cầu trong máu...
 
-## 3.2. Chẩn đoán phân biệt
+## Chẩn đoán phân biệt
 
 Một khối u ở gan có thể lành tính hay ác tính. Khối u ác tính có thể nguyên phát (phần lớn xuất phát từ tế bào gan hay ống mật) hay thứ phát do các ung thư từ nơi khác di căn đến như dạ dày, đại tràng, tụy...
 
@@ -7257,7 +7257,7 @@ Trước đây, chẩn đoán ung thư tế bào gan dựa trên dấu hiệu l�
 
 Ngày nay, chẩn đoán dựa trên tính chất bắt thuốc của khối u trên phim chụp cắt lớp điện toán hay phim cộng hưởng từ. Một vài trường hợp khối u nhỏ hay tính chất bắt thuốc không điển hình, sinh thiết gan được chỉ định thực hiện để xác định bản chất bệnh.
 
-### 3.2.1. Chẩn đoán phân biệt với một số loại u lành tính thường gặp trong gan
+### Chẩn đoán phân biệt với một số loại u lành tính thường gặp trong gan
 
 (1) U mạch máu gan (Hepatic Hemangioma):
 Là loại u lành tính hay gặp nhất ở gan, chiếm tỷ lệ 1-20% dân số, hay gặp ở giới nữ (tỷ lệ nữ/nam: 5/1). Cơ chế sinh bệnh của khối u không được biết rõ. Bên trong u mạch máu chủ yếu là các xoang tĩnh mạch và mô sợi. Loại khối u này có thể tăng kích thước nhưng rất chậm, không bao giờ hóa ác.
@@ -7313,9 +7313,9 @@ Chẩn đoán thường dựa vào bệnh cảnh ung thư tiêu hóa đã đư�
 
 3.3. Các phác đồ chẩn đoán ung thư tế bào gan
 
-Dựa trên các đặc tính về dịch tễ, bệnh học, lâm sàng và biểu hiện hình ảnh của ung thư tế bào gan trên các phương tiện chẩn đoán, Hiệp hội Nghiên cứu Bệnh gan Hoa Kỳ đã đưa ra phác đồ chẩn đoán một khối u trong gan [5, 8]. Chúng tôi nhận thấy đây là phác đồ hướng dẫn chẩn đoán tương đối dễ áp dụng vào thực tiễn hiện nay ở nước ta.
+Dựa trên các đặc tính về dịch tễ, bệnh học, lâm sàng và biểu hiện hình ảnh của ung thư tế bào gan trên các phương tiện chẩn đoán, Hiệp hội Nghiên cứu Bệnh gan Hoa Kỳ đã đưa ra phác đồ chẩn đoán một khối u trong gan. Chúng tôi nhận thấy đây là phác đồ hướng dẫn chẩn đoán tương đối dễ áp dụng vào thực tiễn hiện nay ở nước ta.
 
-**Sơ đồ: Lưu đồ 1. Hướng dẫn chẩn đoán ung thư tế bào gan tế bào gan theo AASLD, 2011 [2]**
+**Sơ đồ: Lưu đồ 1. Hướng dẫn chẩn đoán ung thư tế bào gan tế bào gan theo AASLD, 2011**
 
 - U GAN
   - < 1 cm
@@ -7337,7 +7337,7 @@ Không giống các loại ung thư khác, hầu hết ung thư tế bào gan xu
 
 Trên thế giới có rất nhiều bảng phân loại đánh giá giai đoạn ung thư tế bào gan: bảng phân loại của Okuda được giới thiệu năm 1985, bảng phân loại Ung thư gan của Ý (CLIP) năm 1998, bảng phân loại của Hội Gan Mật Nhật Bản năm 2002, bảng phân loại của Ủy ban Liên hiệp Ung thư Hoa kỳ 7 (AJCC), bảng phân loại của Tây Ban Nha (Barcelona Clinic Liver Center)... Mỗi bảng phân loại có những ưu nhược điểm riêng và được sử dụng phổ biến tùy theo địa phương.
 
-Hiện nay, bảng phân loại ung thư tế bào gan của Hội ung thư gan Tây Ban Nha (BCLC) có khuynh hướng được sử dụng phổ biến nhất vì đáp ứng được nhiều tiêu chuẩn đánh giá bệnh ung thư tế bào gan. Đây là bảng phân loại được các nước Âu Mỹ sử dụng và ngày càng được áp dụng rộng rãi tại nhiều quốc gia trên thế giới [2, 4, 6, 7].
+Hiện nay, bảng phân loại ung thư tế bào gan của Hội ung thư gan Tây Ban Nha (BCLC) có khuynh hướng được sử dụng phổ biến nhất vì đáp ứng được nhiều tiêu chuẩn đánh giá bệnh ung thư tế bào gan. Đây là bảng phân loại được các nước Âu Mỹ sử dụng và ngày càng được áp dụng rộng rãi tại nhiều quốc gia trên thế giới.
 
 **Sơ đồ: Lưu đồ 2. Giai đoạn ung thư tế bào gan theo BCLC 2018.**
 
@@ -7483,7 +7483,7 @@ Các hạt vi cầu phóng xạ Ytrium-90 (Y) được đưa vào khối u gan q
     + Xơ gan mất bù, bệnh não gan.
     + Thể trạng quá yếu, dự kiến thời gian sống thêm dưới 3 tháng.
 
-### 4.2.2. Liệu pháp điều trị toàn thân
+### Liệu pháp điều trị toàn thân
 
 *(1) Liệu pháp nhắm trúng đích:*
 
@@ -7504,7 +7504,7 @@ Hiện nay có 2 phác đồ hướng dẫn điều trị ung thư tế bào gan
 
 Chúng tôi nhận thấy phác đồ điều trị của Hội Nghiên cứu Bệnh Gan Châu Á Thái Bình Dương tương đối phù hợp với đặc điểm bệnh và hoàn cảnh chung của Việt Nam.
 
-**Sơ đồ: Hướng dẫn điều trị ung thư tế bào gan của APASL năm 2017 [10]**
+**Sơ đồ: Hướng dẫn điều trị ung thư tế bào gan của APASL năm 2017**
 
 - Ung thư tế bào gan
   - Di căn ngoài gan
@@ -7576,7 +7576,7 @@ Nhóm này cần tầm soát mỗi 6 tháng (siêu âm khảo sát gan và xét 
 Ung thư tế bào gan là một trong những loại ung thư hay gặp nhất ở nước ta và có tiên lượng xấu. Bệnh gần như không có biểu hiện lâm sàng nên thường được phát hiện ở giai đoạn trễ. Tuy vậy, bệnh lại có một số đặc điểm đặc trưng về dịch tễ và có yếu tố nguy cơ mắc bệnh rất rõ như viêm gan B, C, xơ gan... Nắm rõ các đặc điểm này giúp tư vấn tầm soát nhằm phát hiện sớm ung thư. Phương tiện hình ảnh hiện đại cho phép xác định chẩn đoán khi khối u còn nhỏ nếu thể hiện các tính chất điển hình mà không cần sinh thiết. Nhiều phương pháp điều trị mới, cho phép thầy thuốc có thể chọn lựa, kết hợp sao cho phù hợp và mang kết quả tốt nhất với mỗi bệnh nhân riêng biệt. Nắm rõ các kiến thức về bệnh ung thư tế bào gan, áp dụng trong thực tiễn lâm sàng góp phần làm cải thiện tiên lượng của loại bệnh ác tính hay gặp này.
 
 # HƯỚNG DẪN ĐIỀU TRỊ CỦA HỘI NGHỊÊN CỨU BỆNH GAN HOA KỲ 2018
-(Dựa theo bảng phân loại giai đoạn của BCLC)$^{[8]}$
+(Dựa theo bảng phân loại giai đoạn của BCLC)$^{}$
 
 **Sơ đồ: UNG THƯ BIỂU MÔ TẾ BÀO GAN**
 
@@ -7633,7 +7633,7 @@ Ung thư tế bào gan là một trong những loại ung thư hay gặp nhất 
   - > 1 năm
   - 3 tháng
 
-HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ UNG THƯ BIỂU MÔ TẾ BÀO GAN CỦA BỘ Y TẾ VIỆT NAM 2020 [1]
+HƯỚNG DẪN CHẨN ĐOÁN VÀ ĐIỀU TRỊ UNG THƯ BIỂU MÔ TẾ BÀO GAN CỦA BỘ Y TẾ VIỆT NAM 2020
 
 **Sơ đồ: Chẩn đoán và điều trị ung thư biểu mô tế bào gan**
 
@@ -7777,9 +7777,9 @@ Hỏi bệnh --> sờ nắn --> n. pháp --> CĐHA
 
 Các bệnh lý ở khu vực này có thể được chẩn đoán chính xác nhờ vào sự hỏi bệnh, thăm khám cẩn thận bằng sờ nắn, làm các nghiệm pháp và chẩn đoán hình ảnh.
 
-# 2. GIẢI PHẪU VÙNG BẸN
+# GIẢI PHẪU VÙNG BẸN
 
-## 2.1. Giải phẫu vùng bẹn nhìn từ trước
+## Giải phẫu vùng bẹn nhìn từ trước
 
 Vùng bẹn: được giới hạn phía trên là đường nối hai gai chậu trước trên, phía dưới là đường kẻ ngang qua hai củ mu, bên trong là bờ ngoài cơ thẳng bụng và bao của nó. Nếp bẹn nằm trong vùng này, bên dưới nếp bẹn tương ứng là dây chằng bẹn (hình 19). Thành bụng trong vùng này bao gồm: da, mô dưới da, cân nông, cân cơ chéo bụng ngoài, cơ chéo bụng trong, cơ ngang bụng, mạc ngang, khoang tiền phúc mạc và phúc mạc; vùng giữa bụng có cơ thẳng bụng và hai lá cân trước và sau kết nối với hai lá cân cơ thẳng bụng bên kia tạo thành đường trắng giữa (hình 18).
 
@@ -7820,7 +7820,7 @@ Ranh giới của ống đùi là dải chậu mu ở trước, dây chằng lư
 
 [Hình: Hình 5. Tam giác Hesselbach. 1-cân chéo bụng ngoài (đã cắt), 2-bờ dưới cơ chéo bụng trong, 3-bờ ngoài cơ thẳng bụng, 4-lỗ bẹn sâu, 5-bó mạch thượng vị dưới, 6-thừng tinh, 7-dây chằng bẹn, 8-tam giác Hesselbach, 9-củ mu.]
 
-### 2.2.1. Phúc mạc (hình 6)
+### Phúc mạc (hình 6)
 
 Phúc mạc của thành bụng trước có các nếp gấp, do hậu quả của các cấu trúc nằm bên dưới. Các nếp gấp này cấu tạo bởi: (1) Dây chằng rốn giữa (dây treo bàng quang): là di tích của ống niệu rốn, nằm từ đỉnh bàng quang đến rốn trên đường giữa; (2) Dây chằng rốn trong: là động mạch rốn trong thời kỳ phôi thai, bị tắc lại sau khi sinh; và (3) Dây chằng rốn ngoài: cấu tạo bởi mạch máu thượng vị dưới. Giữa các nếp gấp này là các hố: Hố trên bàng quang, nằm giữa nếp gấp của ống niệu rốn (nếp rốn giữa) và nếp gấp của động mạch rốn (nếp rốn trong); Hố bẹn trong (hố giữa), nằm giữa nếp rốn trong và nếp gấp mạch máu thượng vị dưới (nếp rốn ngoài), đây là nơi xảy ra thoát vị bẹn trực tiếp; Hố bẹn ngoài, nằm ngoài nếp rốn ngoài, đây là nơi xảy ra thoát vị bẹn gián tiếp.
 
@@ -8010,7 +8010,7 @@ Kích thước lớn nhất của lỗ thoát vị 1: ≤ 1 ngón tay 2: 1-2 ng�
 
 Phân loại này đơn giản, dễ nhớ, dễ sử dụng và đánh giá được loại thoát vị cũng như mức độ nghiêm trọng của thoát vị; có thể áp dụng khi mổ trên người bệnh, khi thực hiện các nghiên cứu và so sánh các loại phẫu thuật với nhau cũng như so sánh các nghiên cứu giữa các tác giả. Tuy nhiên, nhược điểm của phân loại này là không đánh giá chính xác phân loại thoát vị trước phẫu thuật.
 
-# 10. NGUYÊN TẮC ĐIỀU TRỊ
+# NGUYÊN TẮC ĐIỀU TRỊ
 
 Thoát vị bẹn có triệu chứng thì điều trị bằng phẫu thuật, còn không có triệu chứng thì có thể chờ đợi vì nguy cơ thoát vị nghẹt thấp (0.3%). Phần lớn bệnh nhân thoát vị không có triệu chứng cuối cùng sẽ yêu cầu phẫu thuật, do đó rủi ro phẫu thuật và chiến lược chờ đợi nên thảo luận với bệnh nhân.
 
@@ -8068,11 +8068,11 @@ Thoát vị đùi: nên mổ khi có chẩn đoán vì nguy cơ nghẹt rất ca
 
 Thoát vị tái phát: là bệnh nhân bị thoát vị cùng bên của vùng mổ cũ, cho dù là thoát vị khác loại. Ví dụ: bệnh nhân đã mổ thoát vị đùi bây giờ bị thoát vị trực tiếp hay gián tiếp cùng bên cũng gọi là thoát vị tái phát. Cách điều trị tốt nhất là tiếp cận ngả mổ khác lần mổ trước. Nếu bệnh nhân đã mổ ngả trước thì sẽ mổ lại ngả sau và ngược lại. Và tốt nhất là dùng mảnh ghép khi mổ thoát vị tái phát để làm giảm khả năng bị thoát vị tái phát tiếp theo.
 
-## 10.2. Kết quả
+## Kết quả
 
 Thông thường thì bệnh nhân nằm ở bệnh viện một đêm sau mổ, hôm sau có thể đi lại, ăn uống bình thường và ra viện. Sau 1 tuần sẽ tái khám để phát hiện các biến chứng. Các biến chứng sau mổ thường ít, khoảng 6% và đa phần các biến chứng này là nhẹ và điều trị dễ dàng. Bệnh nhân có thể trở lại làm việc trong vòng 1 – 2 tuần sau mổ.
 
-## 10.3. Các biến chứng sau mổ thoát vị bẹn
+## Các biến chứng sau mổ thoát vị bẹn
 
 Tinh hoàn: có hai biến chứng là viêm tinh hoàn do thiếu máu và teo tinh hoàn.
 - Viêm tinh hoàn sau phẫu thuật thoát vị bẹn thường xảy ra trong mổ mở và ít hơn trong mổ nội soi. Biểu hiện lâm sàng sau 24 – 72 giờ, tinh hoàn sưng to gấp 2 – 3 lần, đau, mật độ cứng chắc, kèm theo sốt nhẹ. Cơ chế là do tắc nghẽn tĩnh mạch bên trong tinh hoàn, thứ phát từ huyết khối tĩnh mạch bên trong thừng tinh do chấn thương trong lúc phẫu tích túi thoát vị khỏi thừng tinh.
@@ -8218,21 +8218,21 @@ Từ khóa: tuyến trong khe hậu môn, áp xe hậu môn, phẫu thuật cắ
 
 **1. ĐẠI CƯƠNG**
 
-Áp xe hậu môn là bệnh thường gặp của hậu môn trực tràng. Áp xe bắt nguồn từ các tuyến trong khe hậu môn bị nhiễm khuẩn và tắc nghẽn, tạo các ổ áp xe trong mô dưới da, trong khoang gian cơ thắt hoặc xa hơn trong các khoang sâu quanh hậu môn trực tràng như khoang ngồi hậu môn, khoang sau hậu môn sâu và khoang trên cơ nâng. Sau khi được chẩn đoán, áp xe hậu môn phải được phẫu thuật thật sớm. Áp xe hậu môn không được rạch dẫn lưu có thể tiếp tục lan rộng sang các khoang liền kề cũng như tiến triển thành nhiễm khuẩn toàn thân [4].
+Áp xe hậu môn là bệnh thường gặp của hậu môn trực tràng. Áp xe bắt nguồn từ các tuyến trong khe hậu môn bị nhiễm khuẩn và tắc nghẽn, tạo các ổ áp xe trong mô dưới da, trong khoang gian cơ thắt hoặc xa hơn trong các khoang sâu quanh hậu môn trực tràng như khoang ngồi hậu môn, khoang sau hậu môn sâu và khoang trên cơ nâng. Sau khi được chẩn đoán, áp xe hậu môn phải được phẫu thuật thật sớm. Áp xe hậu môn không được rạch dẫn lưu có thể tiếp tục lan rộng sang các khoang liền kề cũng như tiến triển thành nhiễm khuẩn toàn thân.
 
-Áp xe hậu môn trực tràng là giai đoạn cấp tính của bệnh nhiễm khuẩn hậu môn trực tràng, nếu không được can thiệp ngoại khoa, nó có thể vỡ tự nhiên và chuyển sang rò mủ mạn tính hoặc tái phát lại áp xe sau đó. Khoảng 40-50% trường hợp rạch áp xe hậu môn trong giai đoạn cấp sẽ chuyển thành rò hậu môn. Áp xe hậu môn móng ngựa chiếm khoảng 15-20% tổng số áp xe hậu môn trực tràng. Lành tự nhiên với rò hậu môn là cực kỳ hiếm, do đó chỉ có cách điều trị duy nhất là can thiệp phẫu thuật mới có thể chữa khỏi bệnh [1].
+Áp xe hậu môn trực tràng là giai đoạn cấp tính của bệnh nhiễm khuẩn hậu môn trực tràng, nếu không được can thiệp ngoại khoa, nó có thể vỡ tự nhiên và chuyển sang rò mủ mạn tính hoặc tái phát lại áp xe sau đó. Khoảng 40-50% trường hợp rạch áp xe hậu môn trong giai đoạn cấp sẽ chuyển thành rò hậu môn. Áp xe hậu môn móng ngựa chiếm khoảng 15-20% tổng số áp xe hậu môn trực tràng. Lành tự nhiên với rò hậu môn là cực kỳ hiếm, do đó chỉ có cách điều trị duy nhất là can thiệp phẫu thuật mới có thể chữa khỏi bệnh.
 
 **2. DỊCH TỄ**
 
-Áp xe hậu môn trực tràng là một bệnh nhiễm khuẩn cấp tính của hậu môn trực tràng thường gặp ở người lớn, đứng hàng thứ hai sau bệnh trĩ. Số trường hợp áp xe hậu môn mỗi năm ở nước Anh là 14.000 đến 20.000 người, một nghiên cứu tại Thụy Điển ước tính tỷ lệ mắc bệnh áp xe hậu môn là 16,1/100.000 dân [4].
+Áp xe hậu môn trực tràng là một bệnh nhiễm khuẩn cấp tính của hậu môn trực tràng thường gặp ở người lớn, đứng hàng thứ hai sau bệnh trĩ. Số trường hợp áp xe hậu môn mỗi năm ở nước Anh là 14.000 đến 20.000 người, một nghiên cứu tại Thụy Điển ước tính tỷ lệ mắc bệnh áp xe hậu môn là 16,1/100.000 dân.
 
-Ước tính có khoảng 100.000 trường hợp nhiễm khuẩn hậu môn trực tràng mỗi năm tại Hoa Kỳ. Tỷ lệ mắc bệnh này có thể được đánh giá thấp vì nhiều bệnh nhân có triệu chứng hậu môn trực tràng thường nghĩ là mình bị bệnh trĩ do đó không đi khám và để được chẩn đoán chính xác [4].
+Ước tính có khoảng 100.000 trường hợp nhiễm khuẩn hậu môn trực tràng mỗi năm tại Hoa Kỳ. Tỷ lệ mắc bệnh này có thể được đánh giá thấp vì nhiều bệnh nhân có triệu chứng hậu môn trực tràng thường nghĩ là mình bị bệnh trĩ do đó không đi khám và để được chẩn đoán chính xác.
 
-Tuổi trung bình của bệnh nhân là 40 tuổi (từ 20 đến 60). Nam giới trưởng thành có khả năng bị áp xe hậu môn trực tràng gấp đôi so với nữ giới [4].
+Tuổi trung bình của bệnh nhân là 40 tuổi (từ 20 đến 60). Nam giới trưởng thành có khả năng bị áp xe hậu môn trực tràng gấp đôi so với nữ giới.
 
 3. GIẢI PHẪU VÀ BỆNH SINH
 
-Áp xe hậu môn trực tràng thường bắt nguồn từ một tuyến trong khe hậu môn bị nhiễm khuẩn. Có 8 đến 10 tuyến trong khe hậu môn được sắp xếp theo chu vi trong ống hậu môn ở mức đường lược. Các tuyến nằm trong cơ thắt trong và kết thúc trong mặt phẳng gian cơ thắt. Áp xe phát triển khi một tuyến trong khe tuyến hậu môn bị tắc nghẽn với các mảnh mô hoại tử, cho phép sự phát triển của vi khuẩn và hình thành áp xe. Một số áp xe di chuyển xuống rãnh gian cơ thắt vào khoang dưới da quanh hậu môn, áp xe biểu hiện như một khối mềm, dao động (áp xe quanh hậu môn). Áp xe hậu môn có thể đi theo con đường khác là hướng lên trên cơ nâng hay xuyên cơ thắt tạo thành áp xe trong khoang gian cơ thắt, áp xe trong khoang ngồi hậu môn và trên cơ nâng để tạo thành áp xe quanh trực tràng [2].
+Áp xe hậu môn trực tràng thường bắt nguồn từ một tuyến trong khe hậu môn bị nhiễm khuẩn. Có 8 đến 10 tuyến trong khe hậu môn được sắp xếp theo chu vi trong ống hậu môn ở mức đường lược. Các tuyến nằm trong cơ thắt trong và kết thúc trong mặt phẳng gian cơ thắt. Áp xe phát triển khi một tuyến trong khe tuyến hậu môn bị tắc nghẽn với các mảnh mô hoại tử, cho phép sự phát triển của vi khuẩn và hình thành áp xe. Một số áp xe di chuyển xuống rãnh gian cơ thắt vào khoang dưới da quanh hậu môn, áp xe biểu hiện như một khối mềm, dao động (áp xe quanh hậu môn). Áp xe hậu môn có thể đi theo con đường khác là hướng lên trên cơ nâng hay xuyên cơ thắt tạo thành áp xe trong khoang gian cơ thắt, áp xe trong khoang ngồi hậu môn và trên cơ nâng để tạo thành áp xe quanh trực tràng.
 
 Khoảng một nửa áp xe hậu môn trực tràng sẽ dẫn đến hình thành rò hậu môn mạn tính kết nối từ tuyến hậu môn đến da hậu môn chỗ dẫn lưu áp xe ra da.
 
@@ -8254,7 +8254,7 @@ Hình 1. Giải phẫu hậu môn – trực tràng và khe tuyến hậu môn.
 
 **4. PHÂN LOẠI ÁP XE HẬU MÔN**
 
-Áp xe quanh hậu môn là áp xe hậu môn trực tràng đơn giản. Áp xe quanh trực tràng phức tạp hơn và có thể liên quan đến các khoang khác nhau trong hậu môn trực tràng, có các bệnh cảnh lâm sàng đặc trưng và đòi hỏi xử trí thích hợp hơn [3]. Việc phân loại áp xe hậu môn dựa trên vị trí giải phẫu của chúng:
+Áp xe quanh hậu môn là áp xe hậu môn trực tràng đơn giản. Áp xe quanh trực tràng phức tạp hơn và có thể liên quan đến các khoang khác nhau trong hậu môn trực tràng, có các bệnh cảnh lâm sàng đặc trưng và đòi hỏi xử trí thích hợp hơn. Việc phân loại áp xe hậu môn dựa trên vị trí giải phẫu của chúng:
 
 [Hình: Giải phẫu các khoang quanh hậu môn trực tràng. Các nhãn: Khoang quanh trực tràng, Cơ nâng, Cơ bịt trong, Khoang ngồi hậu môn]
 
@@ -8275,7 +8275,7 @@ Hình 4. Vị trí các áp xe hậu môn – trực tràng.
 - Áp xe khoang quanh hậu môn: ổ mủ nằm hai bên quanh ống hậu môn, giới hạn phía dưới là da quanh hậu môn, giới hạn trên là vách ngang.
 - Áp xe khoang ngồi hậu môn hay còn gọi là áp xe khoang ngồi trực tràng: áp xe xuyên qua cơ thắt ngoài hậu môn vào khoang ngồi hậu môn và biểu hiện dưới dạng khối lan tỏa, mềm, phập phều và ấn đau cạnh hậu môn.
 - Áp xe gian cơ thắt: áp xe gian cơ thắt nằm trong rãnh giữa cơ thắt trong và ngoài hậu môn. Do đó, áp xe gian cơ thắt thường không gây ra thay đổi da quanh hậu môn nhưng có thể sờ thấy khi thăm khám trực tràng bằng ngón tay như một khối mềm ấn đau nhô ra trong lòng hậu môn trực tràng.
-- Áp xe trên cơ nâng: áp xe nằm hai bên trực tràng, thành trên là cơ mu – cụt, thành dưới là cơ mu – trực tràng. Áp xe trên cơ nâng có thể bắt nguồn từ hai nguồn khác nhau: nhiễm khuẩn khe tuyến có thể lan lên trên cơ nâng trong theo khoang gian cơ thắt hoặc xuyên cơ thắt ngoài vào khoang ngồi hậu môn rồi lan lên trên cơ nâng qua chỗ bám của cơ nâng vào khoang trên cơ nâng hay nhiễm khuẩn trong khe tuyến xuyên cơ thắt ngoài vào khoang sau hậu môn sâu và lan lên trên cơ nâng qua các thớ cơ của cơ mu trực tràng. Áp xe trên cơ nâng được phân thành 4 loại theo Ortega (2017) [3].
+- Áp xe trên cơ nâng: áp xe nằm hai bên trực tràng, thành trên là cơ mu – cụt, thành dưới là cơ mu – trực tràng. Áp xe trên cơ nâng có thể bắt nguồn từ hai nguồn khác nhau: nhiễm khuẩn khe tuyến có thể lan lên trên cơ nâng trong theo khoang gian cơ thắt hoặc xuyên cơ thắt ngoài vào khoang ngồi hậu môn rồi lan lên trên cơ nâng qua chỗ bám của cơ nâng vào khoang trên cơ nâng hay nhiễm khuẩn trong khe tuyến xuyên cơ thắt ngoài vào khoang sau hậu môn sâu và lan lên trên cơ nâng qua các thớ cơ của cơ mu trực tràng. Áp xe trên cơ nâng được phân thành 4 loại theo Ortega (2017).
     + Loại I: áp xe trên cơ nâng gian cơ thắt với ổ nhiễm khuẩn nguyên phát từ ổ nhiễm gian cơ thắt lan xuyên lên trên cơ nâng, có thể kèm hoặc không kèm lan xuống khoang ngồi – hậu môn cùng bên.
 
 - Loại II: áp xe trên cơ nâng có ổ áp xe nguyên phát từ khoang ngồi – hậu môn lan lên trên xuyên cơ nâng cùng bên.
@@ -8308,9 +8308,9 @@ Hình 6. Phân loại áp xe hậu môn trên cơ nâng.
 - Áp xe khoang trên cơ nâng
 - Áp xe khoang sau trực tràng
 
-# 5. BỆNH CẢNH LÂM SÀNG
+# BỆNH CẢNH LÂM SÀNG
 
-Bệnh nhân bị áp xe hậu môn trực tràng thường xuất hiện đau rất nhiều ở vùng hậu môn hoặc trực tràng. Cơn đau không đổi và có thể đau tăng khi đi cầu trong trường hợp áp xe trong khoảng gian cơ thắt. Các triệu chứng cơ bản của nhiễm khuẩn như sốt và ớn lạnh là các triệu chứng thường gặp. Rỉ dịch mủ từ hậu môn có thể do áp xe đã vỡ hay được dẫn lưu tự phát [2].
+Bệnh nhân bị áp xe hậu môn trực tràng thường xuất hiện đau rất nhiều ở vùng hậu môn hoặc trực tràng. Cơn đau không đổi và có thể đau tăng khi đi cầu trong trường hợp áp xe trong khoảng gian cơ thắt. Các triệu chứng cơ bản của nhiễm khuẩn như sốt và ớn lạnh là các triệu chứng thường gặp. Rỉ dịch mủ từ hậu môn có thể do áp xe đã vỡ hay được dẫn lưu tự phát.
 
 Khi thăm khám hậu môn, phát hiện một vùng phập phều hoặc một mảng da sưng đỏ, sạm da quá mức quanh hậu môn có thể được ghi nhận ở những bệnh nhân bị áp xe trong các khoang nông quanh hậu môn.
 
@@ -8318,22 +8318,22 @@ Khi thăm khám hậu môn, phát hiện một vùng phập phều hoặc một 
 
 [Hình: Hình 8. Áp xe hậu môn móng ngựa.]
 
-Bệnh nhân có áp xe trong khoang sâu hơn (ví dụ, áp xe trên cơ nâng), có thể không có bất kỳ phát hiện thực thể nào khi thăm khám bên ngoài hậu môn và áp xe chỉ có thể được cảm nhận thông qua thăm khám hậu môn trực tràng bằng ngón tay hoặc bằng các phương tiện chẩn đoán hình ảnh [4].
+Bệnh nhân có áp xe trong khoang sâu hơn (ví dụ, áp xe trên cơ nâng), có thể không có bất kỳ phát hiện thực thể nào khi thăm khám bên ngoài hậu môn và áp xe chỉ có thể được cảm nhận thông qua thăm khám hậu môn trực tràng bằng ngón tay hoặc bằng các phương tiện chẩn đoán hình ảnh.
 
 Bốn triệu chứng, chứng tỏ bệnh nhân có áp xe trong các khoang sâu quanh hậu môn trực tràng: đau hậu môn nhiều, nhiễm khuẩn rõ (sốt và ớn lạnh), nhìn bên ngoài da quanh hậu môn không phát hiện áp xe và tăng cảm giác da hậu môn khi thăm khám bằng ngón tay.
 
-# 6. CHẨN ĐOÁN
+# CHẨN ĐOÁN
 
-## 6.1. Thăm khám thực thể
+## Thăm khám thực thể
 
-Áp xe hậu môn trực tràng nên được nghi ngờ trong những trường hợp bệnh nhân bị đau dữ dội ở vùng hậu môn hoặc trực tràng. Chẩn đoán áp xe hậu môn trực tràng khi khám thực thể phát hiện một vùng sưng đỏ quanh hậu môn và sờ thấy một khối mềm đau quanh hậu môn. Áp xe trong khoang sâu hơn có thể được chẩn đoán bằng cách thăm khám hậu môn trực tràng bằng ngón tay hay các phương tiện chẩn đoán hình ảnh [4, 6].
+Áp xe hậu môn trực tràng nên được nghi ngờ trong những trường hợp bệnh nhân bị đau dữ dội ở vùng hậu môn hoặc trực tràng. Chẩn đoán áp xe hậu môn trực tràng khi khám thực thể phát hiện một vùng sưng đỏ quanh hậu môn và sờ thấy một khối mềm đau quanh hậu môn. Áp xe trong khoang sâu hơn có thể được chẩn đoán bằng cách thăm khám hậu môn trực tràng bằng ngón tay hay các phương tiện chẩn đoán hình ảnh.
 
 [Hình: Thăm khám hậu môn – trực tràng bằng 2 ngón tay (ngón trỏ và ngón cái) để chẩn đoán áp xe hậu môn.]
 
 6.2. Chẩn đoán hình ảnh
 Các nghiên cứu hình ảnh, chẳng hạn như chụp cắt lớp vi tính (CLVT), chụp cộng hưởng từ (CHT) và siêu âm trong lòng hậu môn, có thể xác nhận chẩn đoán khi nghi ngờ áp xe hậu môn trực tràng trong khoang sâu nhưng không thể sờ thấy bằng thăm khám bên ngoài hoặc thăm khám trực tràng kỹ bằng ngón tay.
 
-Siêu âm qua ngả hậu môn thường được chỉ định vì giá thành rẻ, tuy nhiên điều trở ngại của siêu âm là hạn chế đánh giá cơ thắt và những vị trí nhiễm khuẩn sâu của sàn chậu. Chụp CHT có vai trò quan trọng trong đánh giá các bệnh hậu môn-trực tràng, đánh giá các khoang nằm trong sâu và nhiễm khuẩn phức tạp. Chụp CLVT có vai trò giới hạn trong đánh giá áp xe hậu môn và rò hậu môn vì độ phân giải kém khi đánh giá mô mềm. Trong khi đó, CHT có độ phân giải rất tốt để đánh giá và phân biệt các cấu trúc mô mềm, đồng thời cộng hưởng từ còn giúp phát hiện được các vị trí ổ nhiễm khuẩn nằm sâu, hay những ổ áp xe thứ phát [4, 5, 6].
+Siêu âm qua ngả hậu môn thường được chỉ định vì giá thành rẻ, tuy nhiên điều trở ngại của siêu âm là hạn chế đánh giá cơ thắt và những vị trí nhiễm khuẩn sâu của sàn chậu. Chụp CHT có vai trò quan trọng trong đánh giá các bệnh hậu môn-trực tràng, đánh giá các khoang nằm trong sâu và nhiễm khuẩn phức tạp. Chụp CLVT có vai trò giới hạn trong đánh giá áp xe hậu môn và rò hậu môn vì độ phân giải kém khi đánh giá mô mềm. Trong khi đó, CHT có độ phân giải rất tốt để đánh giá và phân biệt các cấu trúc mô mềm, đồng thời cộng hưởng từ còn giúp phát hiện được các vị trí ổ nhiễm khuẩn nằm sâu, hay những ổ áp xe thứ phát.
 
 Chỉ định chụp CHT trong các trường hợp sau:
 1. Bệnh nhân có chứng nhiễm khuẩn hậu môn trực tràng ẩn
@@ -8358,7 +8358,7 @@ Chỉ định chụp CHT trong các trường hợp sau:
 
 7. CHẨN ĐOÁN PHÂN BIỆT
 
-Áp xe hậu môn trực tràng nên được chẩn đoán phân biệt với các bệnh khác có thể gây đau hoặc rò rỉ dịch trong vùng trước, quanh hậu môn, đáy chậu và phía sau hậu môn gần vùng cùng cụt [2, 4, 5]. Những bệnh này bao gồm:
+Áp xe hậu môn trực tràng nên được chẩn đoán phân biệt với các bệnh khác có thể gây đau hoặc rò rỉ dịch trong vùng trước, quanh hậu môn, đáy chậu và phía sau hậu môn gần vùng cùng cụt. Những bệnh này bao gồm:
 
 **Nứt hậu môn** - Vết nứt hậu môn là vết rách ở vùng da hậu môn phía dưới đường lược. Hầu hết các vết nứt hậu môn xảy ra tại vị trí đường giữa sau. Một vết nứt ở hậu môn có thể đơn độc hay kết hợp với rò hậu môn hay áp xe hậu môn gian cơ thắt phía sau. Bệnh nhân bị một vết nứt hậu môn cấp tính đơn thuần với đau rát đi kèm với đi tiêu, trong khi đau liên quan đến áp xe hậu môn là liên tục và thường không liên quan đến việc đi tiêu. Nếu nứt hậu môn kết hợp với áp xe hậu môn gian cơ thắt phía sau, triệu chứng đau khi đi cầu sẽ không có giá trị để chẩn đoán phân biệt.
 
@@ -8398,7 +8398,7 @@ Bệnh tổ lông - Bệnh nhân mắc bệnh tổ lông vùng cùng cụt có t
 
 8. ĐIỀU TRỊ ÁP XE HẬU MÔN
 
-Điều trị chính của áp xe hậu môn là phẫu thuật dẫn lưu. Sau khi được chẩn đoán, tất cả các áp xe quanh hậu môn và trực tràng phải được dẫn sớm kịp thời; không phập phều không phải là một lý do để trì hoãn điều trị. Bất kỳ áp xe hậu môn nào không được rạch và dẫn lưu có thể tiếp tục lan rộng sang các khoang liền kề cũng như tiến triển thành nhiễm khuẩn toàn thân [3, 4].
+Điều trị chính của áp xe hậu môn là phẫu thuật dẫn lưu. Sau khi được chẩn đoán, tất cả các áp xe quanh hậu môn và trực tràng phải được dẫn sớm kịp thời; không phập phều không phải là một lý do để trì hoãn điều trị. Bất kỳ áp xe hậu môn nào không được rạch và dẫn lưu có thể tiếp tục lan rộng sang các khoang liền kề cũng như tiến triển thành nhiễm khuẩn toàn thân.
 
 Tất cả các phẫu thuật rạch và dẫn lưu cho áp xe hậu môn trực tràng đều tuân theo cùng các nguyên tắc chung nhưng có thể thay đổi theo phương pháp tiếp cận phẫu thuật (rạch dẫn lưu ra da hoặc vào trực tràng) tùy thuộc vào vị trí giải phẫu của áp xe.
 
@@ -8412,7 +8412,7 @@ Tất cả các vết rạch trên da phải được thực hiện càng gần 
 
 Nhét gạc chặt trong vết thương thường được thực hiện sau khi rạch và dẫn lưu áp xe hậu môn trực tràng. Tuy nhiên, kết quả từ các thử nghiệm ngẫu nhiên cho thấy không có lợi mà đôi khi còn kéo dài tình trạng nhiễm khuẩn và gây mất tự chủ hậu môn do gây tổn thương mạch máu và thần kinh của ống hậu môn. Áp xe sau rạch dẫn lưu và nhét gạc chặt có tỷ lệ tái phát và rò hậu môn tương tự như các trường hợp không nhét gạc.
 
-### 8.1.3. Phẫu thuật cắt mở đường rò đồng thời
+### Phẫu thuật cắt mở đường rò đồng thời
 
 30% đến 70% bệnh nhân bị áp xe hậu môn trực tràng có đồng thời lỗ rò hậu môn. Ở những bệnh nhân đó, có hay không thực hiện dẫn lưu áp xe với cắt mở đường rò ngay thì đầu còn gây tranh cãi. Thông thường cắt mở lỗ rò có thể được thực hiện một cách thận trọng đối với các lỗ rò hậu môn đơn giản hoặc khi nguy cơ tái phát cao (ví dụ, áp xe móng ngựa). Đối với những bệnh nhân khác, tốt nhất là giai đoạn cắt bỏ lỗ rò như một phẫu thuật thứ hai sau khi dẫn lưu áp xe làm giảm viêm và phù nề.
 
@@ -8420,9 +8420,9 @@ Một tổng quan của Cochrane năm 2010 về 6 thử nghiệm, bao gồm 479 
 
 Do đó, quyết định thực hiện phẫu thuật cắt bỏ đường rò đồng thời so với trì hoãn nên được đưa ra sau khi cân nhắc lợi ích (lành bệnh) so với nguy cơ (không tự chủ) cho mỗi bệnh nhân. Điều kiện tại chỗ thuận lợi hơn khi tình trạng phù và viêm đã giảm để thực hiện một phẫu thuật cắt bỏ lỗ rò hay cắt mở lỗ rò trì hoãn.
 
-### 8.1.4. Kháng sinh
+### Kháng sinh
 
-Nên điều trị một đợt kháng sinh theo kinh nghiệm cho tất cả bệnh nhân sau khi rạch và dẫn lưu áp xe hậu môn trực tràng. Việc điều trị như vậy có thể làm giảm tỷ lệ hình thành rò hậu môn. Kháng sinh thường được sử dụng là amoxicillin-clavulanate 4-5 ngày hoặc kết hợp ciprofloxacin và metronidazole [4].
+Nên điều trị một đợt kháng sinh theo kinh nghiệm cho tất cả bệnh nhân sau khi rạch và dẫn lưu áp xe hậu môn trực tràng. Việc điều trị như vậy có thể làm giảm tỷ lệ hình thành rò hậu môn. Kháng sinh thường được sử dụng là amoxicillin-clavulanate 4-5 ngày hoặc kết hợp ciprofloxacin và metronidazole.
 
 Hội Phẫu Thuật (Viên) Đại Trực Tràng Hoa kỳ (ASCRS) đề xuất một đợt điều trị bằng kháng sinh theo kinh nghiệm sau khi dẫn lưu áp xe hậu môn trực tràng ở những trường hợp sau:
 
@@ -8432,9 +8432,9 @@ Hội Phẫu Thuật (Viên) Đại Trực Tràng Hoa kỳ (ASCRS) đề xuất 
 - Bệnh hở van tim
 - Suy giảm miễn dịch
 
-### 8.1.5. Cấy vết thương
+### Cấy vết thương
 
-Cấy vết thương thông thường là không cần thiết đối với hầu hết bệnh nhân được rạch dẫn lưu áp xe hậu môn trực tràng [4]. Tuy nhiên, cấy vết thương có thể được thực hiện trong các trường hợp sau:
+Cấy vết thương thông thường là không cần thiết đối với hầu hết bệnh nhân được rạch dẫn lưu áp xe hậu môn trực tràng. Tuy nhiên, cấy vết thương có thể được thực hiện trong các trường hợp sau:
 
 393
 
@@ -8450,7 +8450,7 @@ Cấy vết thương thông thường là không cần thiết đối với hầ
 
 Áp xe quanh hậu môn phải được dẫn lưu qua vết rạch da. Phẫu thuật có thể được thực hiện ngoại trú như phòng khám, khoa cấp cứu hoặc phòng thủ thuật trong trường hợp ổ áp xe nằm nông sát da.
 
-Sau khi tiêm thấm vào da trên ổ áp xe bằng thuốc gây tê tại chỗ (ví dụ, lidocain), một vết mổ hình chữ thập được thực hiện càng gần rìa hậu môn càng tốt để dẫn lưu mủ ra khỏi khoang áp xe. Khoang áp xe được bơm rửa bằng nước muối vô trùng và vết thương được băng bằng gạc vô trùng; không cần nhét gạc chặt vết thương. Sau phẫu thuật, vùng mổ được giữ sạch bằng ngâm hậu môn với nước ấm hoặc rửa bằng vòi hoa sen cầm tay thường xuyên cho đến khi vết mổ lành [5].
+Sau khi tiêm thấm vào da trên ổ áp xe bằng thuốc gây tê tại chỗ (ví dụ, lidocain), một vết mổ hình chữ thập được thực hiện càng gần rìa hậu môn càng tốt để dẫn lưu mủ ra khỏi khoang áp xe. Khoang áp xe được bơm rửa bằng nước muối vô trùng và vết thương được băng bằng gạc vô trùng; không cần nhét gạc chặt vết thương. Sau phẫu thuật, vùng mổ được giữ sạch bằng ngâm hậu môn với nước ấm hoặc rửa bằng vòi hoa sen cầm tay thường xuyên cho đến khi vết mổ lành.
 
 [Hình: A, B, C]
 **Hình 19. Rạch dẫn lưu áp xe khoang quanh hậu môn.**
@@ -8466,7 +8466,7 @@ càng tốt để giảm thiểu chiều dài của đường rò hậu môn do 
 
 - **Áp xe khoang gian cơ thắt** - Áp xe khoang gian cơ thắt phải được dẫn lưu vào trực tràng thông qua một phẫu thuật cắt đôi cơ thắt trong của hậu môn – trực tràng.
 
-Sau khi bệnh nhân được vô cảm đầy đủ, một dụng cụ banh hậu môn được đặt trong ống hậu môn bộc lộ áp xe gian cơ thắt. Đường rạch da - niêm mạc được thực hiện bên dưới đường lược, và cơ thắt trong được cắt mở cho đến đường lược. Chỏm của khoang áp xe được cắt bỏ. Các khoang áp xe sau đó bị mở rộng để dẫn lưu mủ. Tiếp theo đó, bờ cắt của niêm mạc và cơ thắt trong có thể được khâu kiểu mở thông khoang (marsupialized) để cầm máu. Khoang áp xe được để mở để dẫn lưu mủ, không nhét gạc chặt hoặc không cần đặt ống dẫn lưu. Bệnh nhân nên thực hiện ngâm hậu môn nước ấm thường xuyên để giữ vết thương sạch sẽ. Vết mổ lành trong 3-4 tuần mà không cần bất kỳ phẫu thuật bổ sung nào [2].
+Sau khi bệnh nhân được vô cảm đầy đủ, một dụng cụ banh hậu môn được đặt trong ống hậu môn bộc lộ áp xe gian cơ thắt. Đường rạch da - niêm mạc được thực hiện bên dưới đường lược, và cơ thắt trong được cắt mở cho đến đường lược. Chỏm của khoang áp xe được cắt bỏ. Các khoang áp xe sau đó bị mở rộng để dẫn lưu mủ. Tiếp theo đó, bờ cắt của niêm mạc và cơ thắt trong có thể được khâu kiểu mở thông khoang (marsupialized) để cầm máu. Khoang áp xe được để mở để dẫn lưu mủ, không nhét gạc chặt hoặc không cần đặt ống dẫn lưu. Bệnh nhân nên thực hiện ngâm hậu môn nước ấm thường xuyên để giữ vết thương sạch sẽ. Vết mổ lành trong 3-4 tuần mà không cần bất kỳ phẫu thuật bổ sung nào.
 
 [Hình: b c]
 
@@ -8474,7 +8474,7 @@ Sau khi bệnh nhân được vô cảm đầy đủ, một dụng cụ banh h�
 
 8.2.3. **Áp xe trên cơ nâng**
 
-Áp xe trên cơ nâng có thể được dẫn lưu theo một trong hai cách tùy thuộc vào nguồn gốc của áp xe: áp xe hình thành như một phần mở rộng lên phía trên của áp xe khoang ngồi hậu môn nên được dẫn lưu qua một vết rạch da (xem áp xe khoang ngồi hậu môn phía trên). Áp xe bắt nguồn như một phần mở rộng của một áp xe gian cơ thắt nên được dẫn lưu vào trực tràng thông qua một vết mổ ở thành trực tràng hoặc hậu môn để tránh tạo ra một lỗ rò ngoài cơ thắt ngoài hay trên cơ thắt [3].
+Áp xe trên cơ nâng có thể được dẫn lưu theo một trong hai cách tùy thuộc vào nguồn gốc của áp xe: áp xe hình thành như một phần mở rộng lên phía trên của áp xe khoang ngồi hậu môn nên được dẫn lưu qua một vết rạch da (xem áp xe khoang ngồi hậu môn phía trên). Áp xe bắt nguồn như một phần mở rộng của một áp xe gian cơ thắt nên được dẫn lưu vào trực tràng thông qua một vết mổ ở thành trực tràng hoặc hậu môn để tránh tạo ra một lỗ rò ngoài cơ thắt ngoài hay trên cơ thắt.
 
 [Hình: Hai hình minh họa giải phẫu vùng hậu môn trực tràng, hình bên trái có chú thích "Đường rạch dẫn lưu", hình bên phải có chú thích "Đường rạch dẫn lưu"]
 
@@ -8488,7 +8488,7 @@ Hình 22. Áp xe trên cơ nâng loại II, được dẫn lưu ra da, trong tr�
 
 Hầu hết áp xe móng ngựa bắt nguồn từ khoang hậu môn sâu lan qua khoang ngồi hậu môn một hay hai bên. Do đó, điều cơ bản để điều trị áp xe móng ngựa là dẫn lưu đầy đủ khoang sau hậu môn sâu. Đường mổ để điều trị áp xe khoang sau hậu môn sâu là đường rạch sau giữa đi từ xương cụt đến hậu môn, nhưng vết mổ thường khó lành.
 
-Nên sử dụng đường rạch hướng tâm xa đường giữa. Sau đó, phẫu tích mô dưới da, và dây chằng hậu môn cụt được chia đôi theo đường giữa sau để dẫn lưu ổ nhiễm khuẩn sau hậu môn [3].
+Nên sử dụng đường rạch hướng tâm xa đường giữa. Sau đó, phẫu tích mô dưới da, và dây chằng hậu môn cụt được chia đôi theo đường giữa sau để dẫn lưu ổ nhiễm khuẩn sau hậu môn.
 
 Hầu hết bệnh nhân không có áp xe khoang sau hậu môn sâu đơn thuần, thường bệnh cảnh phổ biến là áp xe móng ngựa từ khoang sau hậu môn sâu đến khoang ngồi hậu môn một bên (phổ biến hơn) hay hai bên (ít gặp hơn). Các vết rạch đồng thời sau đó có thể được thực hiện ở một hoặc cả hai bên để dẫn lưu khoang áp xe mở rộng đến các khoang ngồi hậu môn từ khoang sau hậu môn sâu. Có thể đặt seton dẫn lưu, nhưng thường đường rò rất khó xác định vì hầu hết bệnh nhân đều có viêm và nhiễm khuẩn khoang ngồi hậu môn.
 
@@ -8581,15 +8581,15 @@ Tần suất của rò hậu môn rất khó đánh giá, cho đến nay không 
 
 Mặc dù bệnh sinh và nguyên nhân của rò hậu môn được hiểu biết từ rất lâu, nhưng điều trị rò hậu môn vẫn là một thách thức với các phẫu thuật viên chuyên ngành hậu môn - trực tràng. Gần đây, với các phương tiện chẩn đoán hình ảnh đặc hiệu đã giúp chẩn đoán rò hậu môn chính xác hơn và đưa ra nhiều phương pháp phẫu thuật mới.
 
-# 2. NHẮC LẠI GIẢI PHẪU LIÊN QUAN RÒ HẬU MÔN
+# NHẮC LẠI GIẢI PHẪU LIÊN QUAN RÒ HẬU MÔN
 
-## 2.1. Tuyến hậu môn
+## Tuyến hậu môn
 
 Ở phần dưới niêm mạc của ống hậu môn có những tuyến hậu môn (anal glands), những ống của tuyến hậu môn này đổ vào trong ống hậu môn ở khe hậu môn (crypts of Morgagni). Đa số tuyến hậu môn này tập trung ở phần sau của ống hậu môn. Thông thường có khoảng từ 4-12 tuyến hậu môn được tìm thấy tại đường lược. Những tuyến này được lót bởi biểu mô lát tầng không sừng hóa và được mô tả lần đầu tiên bởi Chiari năm 1878. Có thể một hoặc nhiều tuyến cùng đổ vào một khe hậu môn. Ngược lại, có đến phân nửa các khe hậu môn không có liên kết với tuyến hậu môn. Những ống của các tuyến này phát triển xuống bên dưới ở lớp dưới niêm mạc hậu môn và ra ngoài với 2/3 các tuyến hậu môn xuyên qua cơ thắt trong hậu môn. Có khoảng 1/2 các tuyến hậu môn sẽ phát triển ra ngoài đến khoang gian cơ thắt. Hầu hết các tuyến hậu môn nằm ở bản phần sau, điều này được minh chứng trên lâm sàng là các áp xe hậu môn thường ở vị trí này. Bệnh sinh của áp xe và rò hậu môn có liên quan đến nhiễm khuẩn các tuyến hậu môn được Parks mô tả đầu tiên.
 
 Chức năng của các tuyến hậu môn hiện nay vẫn chưa được biết rõ. Với phương pháp nhuộm hóa mô miễn dịch cho thấy có sự hiện diện của các tế bào tiết nhầy trong tuyến hậu môn. Tuy nhiên, các tuyến này tiết ra chất nhầy (mucin) nhưng có thành phần khác với chất tiết nhầy (mucus) của niêm mạc trực tràng có nhiệm vụ bôi trơn cho khối phân khi đi qua vùng trực tràng - hậu môn. Từ nghiên cứu so sánh về giải phẫu của McColl, thì tuyến hậu môn là cấu trúc riêng biệt có liên quan với sự bài tiết chất tạo mùi (scent secretion) và nó không phải là vết tích còn lại của tuyến tạo mùi sinh dục. Shafik cho là đây không phải là tuyến thật mà chỉ là vết tích còn lại từ sự xếp nếp niêm mạc trực tràng đoạn cuối.
 
-## 2.2. Cơ thắt hậu môn
+## Cơ thắt hậu môn
 
 Hiểu rõ về giải phẫu của cơ thắt hậu môn là điều rất quan trọng đối với phẫu thuật viên khi phẫu thuật rò hậu môn. Người ta thường nói, danh tiếng của phẫu thuật viên hậu môn - trực tràng liên quan đến các biến chứng sau mổ rò hậu môn hơn tất cả các loại phẫu thuật khác. Biến chứng của phẫu thuật rò hậu môn có thể bao gồm són phân, rò dịch hậu môn kéo dài, đi tiêu mất kiểm soát ở các mức độ khác nhau (mất kiểm soát hơi, phân lỏng...), áp xe hậu môn tái phát hoặc rò hậu môn tái phát.
 
@@ -8616,15 +8616,15 @@ Thăm khám hậu môn sau khi đã vô cảm là bước rất quan trọng đ�
 
 - Nên cột dây thun cơ thắt trong bất kỳ tình huống nào khi mà có sự nghi ngờ trên lâm sàng rằng nếu cắt đường ngay thì đầu có thể ảnh hưởng sự tự chủ khi đi tiêu.
 
-# 3. NGUYÊN NHÂN
+# NGUYÊN NHÂN
 
 Áp xe quanh hậu môn và rò hậu môn là do cùng nguyên nhân và thể hiện trên lâm sàng hai dạng khác nhau, áp xe ở dạng cấp tính và rò ở dạng mạn tính.
 
-## 3.1. Nguyên nhân không đặc hiệu
+## Nguyên nhân không đặc hiệu
 
 Do viêm nhiễm xuất phát từ tuyến hậu môn do vi khuẩn như trực khuẩn coli, tụ cầu trùng, liên cầu trùng...
 
-## 3.2. Nguyên nhân đặc hiệu
+## Nguyên nhân đặc hiệu
 
 Nhiều bệnh lý có thể đưa đến rò hậu môn:
 
@@ -8641,7 +8641,7 @@ Nhiều bệnh lý có thể đưa đến rò hậu môn:
 
 403
 
-# 4. SINH BỆNH HỌC
+# SINH BỆNH HỌC
 4.1. Nhiễm khuẩn khe tuyến
 
 Theo Chiari, Herrmann và Defosses thì tuyến hậu môn và đường dẫn của tuyến là nguồn gốc của rò hậu môn. Parks và Eisenhammer đã nêu giả thuyết nhiễm khuẩn khe tuyến để giải thích cơ chế bệnh sinh của rò hậu môn:
@@ -8861,7 +8861,7 @@ Tỷ lệ tái phát sau mổ: 3-4% với rò hậu môn gian cơ thắt; 7-10% 
 
 (Nguồn: Ky AJ. and Steinhagen E. (2013). Anal fistula. In: Corman's colon and rectal surgery. Marvin L. Corman. 6th edition. LIPPINCOTT WILLIAMS & WILKINS, a WOLTERS KLUWER business).
 
-### 8.3.2. Cắt đường rò
+### Cắt đường rò
 Là kỹ thuật mổ lấy trọn mô xơ đường rò, khởi đầu cắt từ lỗ rò ngoài và theo mô đường rò đi lần vào đến lỗ rò trong bằng dao thường hay dao điện. Cho đến hiện nay, vẫn còn nhiều bàn cãi trong kết quả của mở đường rò hoặc cắt đường rò. Một vài nghiên cứu cho thấy cắt đường rò có thời gian lành vết thương kéo dài hơn, khuyết trên cơ thắt hậu môn lớn hơn và nguy cơ đại tiện mất tự chủ cao hơn; trong khi tỷ lệ tái phát tương đương với mở đường rò.
 
 Một điều cần lưu ý nữa trong cắt đường rò là đối với rò hậu môn phức tạp hoặc rò hậu môn do bệnh Crohn thì sau mổ sẽ ảnh hưởng nghiêm trọng đến sự tự chủ đại tiện và vết thương có thể không lành trong bệnh Crohn.
@@ -8871,7 +8871,7 @@ Một điều cần lưu ý nữa trong cắt đường rò là đối với rò
 Hình 9. Phẫu thuật mở đường rò so với phẫu thuật cắt trọn đường rò.
 (Nguồn: Ky AJ. and Steinhagen E. (2013). Anal fistula. In: Corman's colon and rectal surgery. Marvin L. Corman. 6th edition. LIPPINCOTT WILLIAMS & WILKINS, a WOLTERS KLUWER business).
 
-### 8.3.3. Cột dây thun
+### Cột dây thun
 Đặt một dây thun vào đường rò sau khi đã cắt được đường rò nhưng không thể cắt được khối cơ vòng ngoài liên quan với đường rò do ảnh hưởng đến sự tự chủ đại tiện, việc cột dây thun này còn có tác dụng dẫn lưu mủ và an toàn cho phẫu thuật đường rò ở lần mổ sau. Chất liệu được sử dụng làm dây thun có thể là chỉ không tan (chỉ silk), dây thun, dây luồn mạch máu, các ống nhỏ bằng silicone (feeding tube 6Fr). Việc cột dây thun này có 3 tác dụng:
 - Bảo vệ sự toàn vẹn cơ vòng ngoài.
 - Dẫn lưu ổ nhiễm khuẩn và làm thay đổi tình trạng nhiễm khuẩn cấp tính.
@@ -9063,7 +9063,7 @@ Ranh giới giữa ống hậu môn và trực tràng được mô tả khác nh
 
 Hình 3. Giải phẫu ống hậu môn và trực tràng.
 
-## 2.3. Niêm mạc ống hậu môn và da hậu môn (anoderm)
+## Niêm mạc ống hậu môn và da hậu môn (anoderm)
 
 Phía trên vòng hậu môn – trực tràng là niêm mạc trực tràng, cấu tạo bởi biểu mô trụ đơn của đường tiêu hóa và tiết chất nhầy. Khi mà niêm mạc bị sa trượt xuống bên dưới như trong trường hợp sa trực tràng, sa trĩ hay sau phẫu thuật Whitehead thì người bệnh sẽ bị biến chứng “ướt đít” nghĩa là niêm mạc bị viêm sẽ tiết nhiều chất nhầy. Lớp dưới niêm ở hậu môn cũng tương tự như lớp dưới niêm ở trực tràng, rất rộng và di động khỏi lớp cơ bên dưới cho nên dễ dàng bị sa trượt và chứa nhiều mạch máu.
 
@@ -9095,7 +9095,7 @@ Hình 4. Giải phẫu cơ Treitz. (Nguồn: H.K. Yang (2014), Hemorrhoids, DOI 
 
 1. Cơ dọc trực tràng, 2. Cơ tròn trực tràng, 3. Lớp dưới niêm mạc, 4. Niêm mạc, 5. Cơ mu trực tràng, 6. Cột trực tràng, 7. Vòng hậu môn trực tràng, 8. Đám rối trĩ nội, 9. Lớp sâu cơ vòng ngoài, 10. Khoảng giữa 2 cơ thắt, 11. Cơ vòng trong, 12. Khe tuyến, 13. Tuyến hậu môn, 14. Lớp nong cơ vòng ngoài, 15. Lớp dưới da cơ vòng ngoài, 16. Đám rối trĩ ngoại, 17. Đường lược.
 
-## 2.6. Lớp đệm mạch máu trĩ
+## Lớp đệm mạch máu trĩ
 
 Năm 1975, Thomson công bố luận án thạc sĩ của mình dựa trên nghiên cứu giải phẫu và X quang và giới thiệu thuật ngữ đệm mạch máu. Theo lý thuyết này, lớp dưới niêm mạc không hình thành một vòng mô dày liên tục trong ống hậu môn, nhưng thay vào đó là một số các đệm không liên tục; ba đệm chính được tìm thấy ở bên trái, bên trước phải và sau phải. Các lớp dưới niêm mạc của những vùng dày hơn này có nhiều mạch máu và các sợi cơ, sau này được gọi là lớp cơ niêm hậu môn. Những sợi cơ này, xuất phát từ cơ thắt trong và từ cơ dọc kết hợp, rất quan trọng trong việc duy trì sự kết dính của các mô niêm mạc và mô dưới niêm mạc vào bên dưới với cơ thắt trong và trong việc nâng đỡ các mạch máu dưới niêm mạc. Người ta cho rằng các đệm mạch máu, bằng cách làm đầy máu trong quá trình đại tiện, giúp bảo vệ ống hậu môn không chấn thương. Trong quá trình tăng áp lực ổ bụng nhưng không phải thời điểm đại tiện, đệm mạch máu phồng to để ngăn chặn sự thoát ra của phân hoặc khí. Điều này giúp sự tự chủ về đại tiện. Các cơ dưới niêm và các sợi mô liên kết của nó trả lại lớp đệm ống hậu môn về vị trí ban đầu sau khi dịch chuyển xuống tạm thời xảy ra trong quá trình đại tiện.
 
@@ -9215,7 +9215,7 @@ Bảng 2. Chỉ định nội soi đại tràng
 | Xét nghiệm máu ẩn trong phân bằng sinh hóa miễn dịch dương tính |
 | Xét nghiệm máu ẩn trong phân bằng sinh hóa miễn dịch DNA dương tính |
 
-## 5.2. Chẩn đoán phân biệt
+## Chẩn đoán phân biệt
 
 Do triệu chứng chính thường dẫn bệnh nhân đến khám là chảy máu, sa trĩ và đau, đây là các triệu chứng có thể gặp trong nhiều bệnh khác nên ta cần chẩn đoán phân biệt với các bệnh như: nứt hậu môn, sa trực tràng, ung thư hậu môn trực tràng, polyp trực tràng.
 
@@ -9243,13 +9243,13 @@ Thuốc tại chỗ: gồm các loại thuốc mỡ (pommade) và đạn dược
 6.3. Điều trị bằng thủ thuật
 Có nhiều phương pháp điều trị bằng thủ thuật:
 
-### 6.3.1. Chích xơ hóa búi trĩ
+### Chích xơ hóa búi trĩ
 
 Chích xơ là tạo phản ứng xơ hóa vùng dưới niêm. Hiện tượng xơ sẽ chèn làm búi trĩ nhỏ lại và trở về vị trí cũ. Thường áp dụng trong trĩ nội độ 1, độ 2. Tiêm xơ vào đỉnh búi trĩ. Khi chích không được chích cạn vì sẽ làm hoại tử niêm mạc, cũng không được chích quá sâu vào lớp cơ sẽ làm hẹp hậu môn, có thể nhiễm khuẩn gây viêm tấy lan rộng tầng sinh môn, nếu chích ở khoảng 12g có thể gây viêm tuyến tiền liệt và rò âm đạo trực tràng.
 
 Các chất dùng để tiêm xơ cũ như dầu Phenol, Polidocanol thường chỉ hiệu quả đối với các búi trĩ độ 2 hoặc độ 3 kích thước nhỏ. Gần đây aluminum potassium sulfate and tannic acid (ALTA) đã được chứng minh hiệu quả tiêm xơ đối với trĩ độ 3 và độ 4. Tiêm xơ bằng ALTA còn được khuyến cáo ưu tiên sử dụng ở các bệnh nhân đang sử dụng thuốc kháng đông mà bị chảy máu do trĩ do cơ chế của thuốc tiêm xơ làm tăng đông máu.
 
-### 6.3.2. Liệu pháp làm đông nhiệt bằng tia hồng ngoại
+### Liệu pháp làm đông nhiệt bằng tia hồng ngoại
 
 Dùng một bóng đèn tungsten-halogen phát ra tia hồng ngoại hội tụ trên búi trĩ, tia hồng ngoại xuyên qua mô đến lớp dưới niêm biến thành nhiệt năng gây hiện tượng viêm, phá hủy và tạo sẹo tại vùng chiếu tia. Có thể làm đông nhiệt bằng đốt điện với máy đốt điện một cực hay hai cực. Phương pháp này áp dụng cho trĩ độ 1 và độ 2.
 
@@ -9279,7 +9279,7 @@ Hình 8. Diode Laser "Leonardo", Biolitec. Áp đầu sợi quang học dẫn ti
 
 Cắt trĩ không phải là phẫu thuật lớn nhưng cũng không phải là phẫu thuật đơn giản vì nếu không có kinh nghiệm sẽ không đạt được yêu cầu điều trị được bệnh trĩ hoặc sẽ dẫn đến các biến chứng nặng nề hơn so với bệnh trĩ. Không được coi phẫu thuật cắt trĩ là “Phẫu thuật góc bàn”. Nó không phải là phẫu thuật của các phẫu thuật viên tập sự mà người mổ phải là các phẫu thuật viên chuyên khoa tiêu hóa có kinh nghiệm.
 
-### 6.4.1. Phẫu thuật cắt trĩ
+### Phẫu thuật cắt trĩ
 Về nguyên tắc có hai loại phẫu thuật:
 Cắt bỏ một khoanh vòng niêm mạc ống hậu môn có búi trĩ nội: Phương pháp Whitehead và những cải biên.
 Cắt riêng từng búi: Phương pháp Milligan Morgan, bệnh viện Saint Mark và những cải biên
@@ -9292,7 +9292,7 @@ Kết quả của phẫu thuật cắt trĩ từng búi vẫn là tiêu chuẩn 
 
 **Hình 9. Cắt trĩ từng búi theo phương pháp bệnh viện Saint Mark.**
 
-### 6.4.2. Phẫu thuật Longo
+### Phẫu thuật Longo
 Nguyên tắc của phẫu thuật là cắt và khâu niêm mạc sa của trĩ độ 2-3-4, kể cả trĩ vòng với máy khâu vòng. Đường cắt và khâu ở niêm mạc trên đường lược bị sa xuống nằm trong lòng ống hậu môn. Không cắt và khâu niêm mạc và da ở ống hậu môn, hệ thống cơ thắt không bị thương tổn.
 
 Ưu điểm của phương pháp này là không đau, bệnh nhân ra viện sớm. Vì sau mổ đau rất ít nên bệnh nhân dễ chấp nhận cuộc mổ.
@@ -9423,7 +9423,7 @@ Bên cạnh đó, thành phần Ethanol trong rượu có thể gây độc tr�
 
 Từ khóa: tắc nghẽn ống tụy, xơ hóa nhu mô tụy, suy tụy ngoại tiết, suy tụy nội tiết, sỏi tụy, tiêu chuẩn chẩn đoán viêm tụy mạn theo Buchler.
 
-## 1. ĐỊNH NGHĨA
+## ĐỊNH NGHĨA
 Viêm tụy mạn là tình trạng viêm tụy diễn tiến dẫn đến tổn thương các cấu trúc của tụy không hồi phục, gây nên sự mất cân bằng chức năng bài tiết enzym tụy nội tiết và ngoại tiết. Triệu chứng lâm sàng nổi bật của viêm tụy mạn là đau bụng liên tục hoặc từng đợt, kèm theo các rối loạn chuyển hóa do thiếu hụt enzym tụy nội và ngoại tiết gây ảnh hưởng rất lớn đến chất lượng sống của người bệnh.
 
 Khoảng 50% trường hợp viêm tụy mạn sẽ hình thành sỏi tụy, bao gồm 1 nhân chính ở giữa được bao quanh bởi nhiều lớp Calci Carbonate. Sỏi tụy được tạo thành nhanh và nhiều hơn ở những trường hợp viêm tụy mạn do rượu. Sỏi tụy có thể ở xuất hiện ở bất kỳ vị trí nào trong ống tụy và nhu mô tụy.
@@ -9435,10 +9435,10 @@ Khoảng 50% trường hợp viêm tụy mạn sẽ hình thành sỏi tụy, ba
 - Tắc OTC
 - Tắc tá tràng
 
-Hình 1. Viêm tụy mạn và sỏi tụy [3].
+Hình 1. Viêm tụy mạn và sỏi tụy.
 (OMC: ống mật chủ, OTC: ống tụy chính).
 
-## 2. NGUYÊN NHÂN VÀ BỆNH SINH
+## NGUYÊN NHÂN VÀ BỆNH SINH
 Nguyên nhân gây viêm tụy mạn thường gặp nhất là sử dụng rượu bia, khoảng 60-70%, tuy nhiên tần suất xuất hiện bệnh phụ thuộc vào thời gian và lượng rượu bia tiêu thụ. Lượng rượu uống tối thiểu 80 gram mỗi ngày trong 6 -12 năm tăng nguy cơ hình thành viêm tụy mạn. Nguy cơ viêm tụy mạn cao nhất ở những người sử dụng quá mức trên 150 gram/ngày. Tuy nhiên, nhiều trường hợp sử dụng lượng rượu ít, khoảng 1 -20 gram/ngày, được ghi nhận viêm tụy mạn.
 
 Các nguyên nhân khác tự miễn, khoảng 20-30%, như Hội chứng Sjögren, xơ gan đường mật nguyên phát, viêm hẹp đường mật nguyên phát...
@@ -9465,11 +9465,11 @@ Bệnh cạnh đó, thành phần Ethanol trong rượu và trong bệnh di truy
 
 Quá trình viêm diễn ra lâu ngày hoặc tái phát nhiều lần sẽ làm nhu mô tụy xơ hóa phì đại, chủ yếu ở vùng đầu tụy (khoảng 40% trường hợp) tạo thành khối viêm đầu tụy, cũng góp phần gây tắc nghẽn ống tụy.
 
-[Hình: Tổn thương đại thể của viêm tụy mạn [3].]
+[Hình: Tổn thương đại thể của viêm tụy mạn.]
 - Giãn ống tụy chính
 - Khối viêm đầu tụy
 
-Hình 2. Tổn thương đại thể của viêm tụy mạn [3].
+Hình 2. Tổn thương đại thể của viêm tụy mạn.
 
 4.2. Tình trạng xơ hóa nhu mô tụy kéo dài ảnh hưởng đến chức năng nội tiết và ngoại tiết của tụy
 
@@ -9491,7 +9491,7 @@ Nhiều nghiên cứu cho thấy nguy cơ chuyển thành ung thư tụy trong 2
 - Cơn đau thường xuất hiện khoảng 15-30 phút sau bữa ăn, đặc biệt nhiều dầu mỡ hoặc uống nhiều rượu.
 - Khởi phát tại vùng thượng vị hoặc 1/4 bụng trên trái, thường lan ra sau lưng (do tụy nằm vùng thượng vị và hạ sườn trái, và sau phúc mạc gần đám rối thần kinh tạng quanh cột sống).
 
-[Hình: Hình 3. Vị trí đau và hướng lan trong viêm tụy mạn [3].]
+[Hình: Hình 3. Vị trí đau và hướng lan trong viêm tụy mạn.]
 
 - Cơn đau tăng nhanh và đạt đỉnh sau 30 đến 60 phút, giảm đau khi bệnh nhân gập người hoặc ngồi cúi về trước.
 - Diễn tiến kéo dài cơn đau viêm tụy mạn chia thành 2 nhóm:
@@ -9535,10 +9535,10 @@ Sỏi tụy được phân loại dựa trên đặc điểm:
 + Ống tụy chính, ống nhánh hay nhu mô tụy.
 + Đầu, thân hay đuôi tụy.
 
-### 5.2.2. Nang giả tụy
+### Nang giả tụy
 Khoảng 25% trường hợp viêm tụy mạn có nang giả tụy kèm theo. Vách nang không có tế bào biểu mô mà được tạo nên do mô hạt viêm, dịch trong nang thường có dịch tụy do nhiều nang thông thương với ống tụy. Các nang này thường xuất hiện ở thân và đuôi tụy, nằm ngoài nhu mô tụy. Nang giả tụy thường xuất hiện ở giai đoạn sớm và liên quan đến đợt cấp của viêm tụy.
 
-### 5.2.3. Khối viêm đầu tụy
+### Khối viêm đầu tụy
 Đây là hình thái đặc biệt, chiếm khoảng 30 - 45% trường hợp viêm tụy mạn và 80% nguyên nhân liên quan đến rượu. Vùng đầu tụy tăng kích thích ≥ 4 cm do phản ứng viêm, có thể chèn ép các tạng xung quanh, như:
 - Viêm đường mật, hội chứng vàng da do chèn ép ống mật chủ (50%).
 - Hội chứng hẹp môn vị do chèn ép gây tắc nghẽn tá tràng (5-10%).
@@ -9546,7 +9546,7 @@ Khoảng 25% trường hợp viêm tụy mạn có nang giả tụy kèm theo. V
 
 Những trường hợp viêm tụy mạn kèm khối viêm đầu tụy thường có triệu chứng đau nhiều hơn, tuy nhiên chức năng tụy ngoại tiết và nội tiết được bảo tồn so với nhóm không có khối viêm đầu tụy.
 
-### 5.2.4. Hội chứng vàng da tắc mật
+### Hội chứng vàng da tắc mật
 Hội chứng vàng da tắc mật ít gặp, khoảng 9% trường hợp viêm tụy mạn. Nguyên nhân có thể do:
 - Sỏi ống tụy chính nằm ngả ba mật tụy gây tắc nghẽn ống mật chủ.
 - Xơ sẹo đầu tụy gây sẹo hẹp ống mật chủ thứ phát.
@@ -9554,7 +9554,7 @@ Hội chứng vàng da tắc mật ít gặp, khoảng 9% trường hợp viêm 
 
 Lựa chọn phương pháp điều trị phụ thuộc nguyên nhân, thường kết hợp giải áp đường mật và điều trị viêm tụy mạn.
 
-### 5.2.5. Giả phình mạch máu trong viêm tụy mạn
+### Giả phình mạch máu trong viêm tụy mạn
 Giả phình mạch máu là biến chứng hiếm gặp, khoảng 4-10% trường hợp, nhưng nguy hiểm đến tính mạng.
 Cơ chế tạo giả phình có thể do:
 - Quá trình viêm diễn tiến ăn mòn thành mạch máu quanh tụy tạo thành khối giả phình.
@@ -9587,7 +9587,7 @@ Chẩn đoán hình ảnh đóng vai trò quan trọng trong chẩn đoán viêm
 (1) X quang bụng đứng không sửa soạn:
 Hình ảnh vôi hóa của sỏi trên phim X quang bụng nằm tại vị trí tương ứng tụy, độ đặc hiệu càng cao khi có nhiều sỏi trong ống tụy. Phương pháp này có độ nhạy rất thấp, chỉ chẩn đoán được viêm tụy mạn giai đoạn trễ khi hình thành sỏi tụy. Hiện nay không còn dùng để chẩn đoán viêm tụy mạn trên lâm sàng.
 
-[Hình: Sỏi vôi hóa trong nhu mô và trong ống tụy (mũi tên) [7].]
+[Hình: Sỏi vôi hóa trong nhu mô và trong ống tụy (mũi tên).]
 
 (2) Siêu âm bụng:
 Siêu âm bụng là phương tiện chẩn đoán hình ảnh đầu tiên được sử dụng đối với các trường hợp đau bụng cấp. Tuy nhiên, việc khảo sát viêm tụy mạn ở giai đoạn sớm bị hạn chế do hơi trong khung tá tràng và đại tràng ngang che phía trước tụy.
@@ -9601,7 +9601,7 @@ Các dấu hiệu viêm tụy mạn trên siêu âm bụng bao gồm:
 - ± Ống mật chủ dãn, có sỏi.
 - ± Nang giả tụy.
 
-[Hình: Dãn ống tụy (mũi tên ngắn) và sỏi tụy (mũi tên dài) [7].]
+[Hình: Dãn ống tụy (mũi tên ngắn) và sỏi tụy (mũi tên dài).]
 
 (3) Chụp cắt lớp vi tính bụng có thuốc cản quang:
 Chụp CLVT bụng có thuốc cản quang thường được sử dụng trên lâm sàng trong chẩn đoán viêm tụy mạn, tuy nhiên cần tránh những trường hợp có chức năng thận kém vì tăng nguy cơ suy thận cấp do thuốc cản quang.
@@ -9662,7 +9662,7 @@ Cận lâm sàng:
     - Ung thư đầu tụy với viêm tụy mạn phì đại khu trú đầu tụy, và/hoặc có chèn ép tạng xung quanh, và/hoặc có huyết khối hoặc xâm nhiễm tĩnh mạch cửa, mạch treo tràng trên hay lách.
     - Nang gan, nang mạc treo và túi phình động mạch chủ bụng với nang giả tụy.
 
-**Bảng 1. Tiêu chuẩn chẩn đoán viêm tụy mạn theo Buchler [9,10]**
+**Bảng 1. Tiêu chuẩn chẩn đoán viêm tụy mạn theo Buchler**
 
 | Tiêu chuẩn lâm sàng | |
 | :--- | :--- |
@@ -9683,9 +9683,9 @@ Cận lâm sàng:
 | 1. Thay đổi ống tụy: ống tụy chính hoặc các nhánh bên giãn, không đều ± khuyết thuốc lòng ống, sỏi, hẹp hoặc tắc lòng ống, ống dãn > 3 mm. | |
 | 2. Thay đổi nhu mô: vôi hóa, tính chất không đồng nhất, đường viền chu vi không đều. | |
 
-# 8. ĐIỀU TRỊ
+# ĐIỀU TRỊ
 
-## 8.1. Nội khoa
+## Nội khoa
 
 **Giảm đau**
 - Quan trọng nhất của điều trị giảm đau là xác định nguyên nhân gây viêm tụy mạn, việc giải quyết nguyên nhân gây viêm tụy sẽ giúp điều trị nội khoa đạt hiệu quả.
@@ -9748,7 +9748,7 @@ Các phương pháp phẫu thuật:
 
 Phẫu thuật điều trị giảm đau tạm thời: bằng nội soi lồng ngực cắt đốt hạch giao cảm, áp dụng cho những trường hợp không thể phẫu thuật dẫn lưu hay cắt tụy.
 
-Bảng 2. Lựa chọn phương pháp phẫu thuật điều trị viêm tụy mạn [9,10]
+Bảng 2. Lựa chọn phương pháp phẫu thuật điều trị viêm tụy mạn
 
 | Hình thái tổn thương | Phương pháp điều trị |
 | :--- | :--- |
@@ -9776,7 +9776,7 @@ TÀI LIỆU THAM KHẢO
 2. Manu Tandan, Rupjyoti Talukdar, Reddy DN. Management of Pancreatic Calculi: An Update. Gut Liver. 2016;10(6):873-80.
 3. Đoàn Tiến Mỹ, Nguyễn Quốc Vinh, Mai Đại Ngà. Đặc điểm hình thái tổn thương những trường hợp viêm tụy mạn được điều trị ngoại khoa. Y Học TP HCM. 2018;22(2).
 4. Huffman JL. Chronic Pancreatitis. Gastroenterology. 2019.
-5. Beger HG, Gansauge F, Schwarz M, Poch B. Chronic Pancreatitis: Inflammatory Mass in the Head of the Pancreas - Pacemaker of Chronic Pancreatitis. 2008. In: Disease of the Pancreas - Current Surgical Therapy [Internet]. Springer; [312-8].
+5. Beger HG, Gansauge F, Schwarz M, Poch B. Chronic Pancreatitis: Inflammatory Mass in the Head of the Pancreas - Pacemaker of Chronic Pancreatitis. 2008. In: Disease of the Pancreas - Current Surgical Therapy [Internet]. Springer;.
 6. Whitcomb. Hereditary pancreatitis: New insights into acute and chronic pancreatitis. Gut. 1999;45(3):317-22.
 
 7. Rohan Kamat PG, Surinder Rana. Imaging in chronic pancreatitis: State of the art review. Indian J Radiol Imaging. 2019;29(2):201-10.
@@ -9849,7 +9849,7 @@ Bệnh lý ngoài ống tiêu hóa: 10 – 20% các bệnh nhân đa polyp dạn
 
 Các thương tổn u sợi này là u tân sinh không di căn, xuất phát từ nguyên bào sợi cơ và xảy ra ở các dạng khác nhau của mô liên kết. Triệu chứng lâm sàng xuất hiện khi u xâm lấn và chèn ép cơ quan lân cận. Vị trí thường gặp nhất là ở mạc treo ruột non và thành bụng. Phần lớn các thương tổn u sợi phát triển chậm hoặc có thể tự thoái triển, 10% tự tiêu và 10% phát triển liên tục. Do vậy, chỉ định điều trị cho các thương tổn phát triển nhanh hay gây ra triệu chứng lâm sàng.
 
-## 2.4. Tầm soát đa polyp u tuyến gia đình
+## Tầm soát đa polyp u tuyến gia đình
 
 Tầm soát phát hiện polyp trong hội chứng đa polyp gia đình thực hiện chủ yếu qua nội soi ống mềm có độ phân giải cao. Các cá nhân được thực hiện nội soi tiêu hóa trên, nội soi đại tràng, nội soi ruột non bằng bóng kép, hay thậm chí dùng nội soi viên nang để phát hiện sớm các polyp.
 
@@ -9861,9 +9861,9 @@ Tầm soát phát hiện polyp trong hội chứng đa polyp gia đình thực h
 - Khám tuyến giáp hằng năm
 - Trẻ em có nguy cơ: xét nghiệm AFP
 
-## 2.5. Theo dõi bệnh nhân đa polyp u tuyến gia đình
+## Theo dõi bệnh nhân đa polyp u tuyến gia đình
 
-### 2.5.1. U tuyến và ung thư đại trực tràng
+### U tuyến và ung thư đại trực tràng
 
 Xét nghiệm di truyền xác định đột biến gen APC là một trong những chiến lược tầm soát bệnh đa polyp tuyến gia đình. Những cá thể có tiền sử gia đình bệnh FAP nên được tham vấn và xét nghiệm di truyền tầm soát đa polyp dạng u tuyến gia đình vào độ tuổi 10 – 12 để tìm ra người mang đột biến gen APC. Chiến lược giám sát và điều trị nên dựa trên nền tảng của tiền sử gia đình của mỗi bệnh nhân:
 
@@ -9877,13 +9877,13 @@ Xét nghiệm di truyền xác định đột biến gen APC là một trong nh�
 
 Hướng dẫn thực hành hiện nay đề nghị phẫu thuật cắt đại tràng cho những trường hợp có trên 100 u tuyến kích thước từ 2 mm trở lên, hoặc xuất hiện các thương tổn u tuyến có độ loạn sản cao.
 
-### 2.5.2. U tân sinh dạ dày
+### U tân sinh dạ dày
 
 Nhiều polyp tuyến đáy vị được phát hiện ở bệnh nhân đa polyp dạng u tuyến gia đình, số lượng có thể lên đến hàng trăm polyp. Tỷ lệ phát hiện 12,5 – 84% trường hợp. Các polyp này có thể che phủ gần toàn bộ bề mặt niêm mạc của dạ dày, tiến triển thành ung thư biểu mô tuyến với xuất độ 0,6%.
 
 Các polyp dạng u tuyến có thể phát triển thành ung thư biểu mô dạ dày. Các thương tổn này thường ở hang vị. Mặc dù nguy cơ ung thư dạ dày ở người bệnh đa polyp dạng u tuyến gia đình ở Phương Tây là thấp; ngược lại với nhóm dân số Nhật Bản và Hàn Quốc thì nguy cơ của các bệnh nhân này cao gấp 10 lần so với dân số bình thường. Do vậy, nội soi tiêu hóa trên được đề nghị cho những bệnh nhân đa polyp dạng u tuyến gia đình tuổi từ 25 trở lên, lặp lại sau mỗi 1 đến 3 năm sau đó.
 
-### 2.5.3. U tân sinh tá tràng
+### U tân sinh tá tràng
 
 Polyp dạng u tuyến của tá tràng được quan sát thấy ở 50 - 90% cá nhân mắc đa polyp dạng u tuyến gia đình và thường xuất hiện ở đoạn thứ hai và thứ ba của tá tràng. U tuyến tá tràng được phân bố khắp tá tràng với phần lớn ở quanh nhú Vater. Polyp này có thể gây tắc nghẽn ống tụy, dẫn đến viêm tụy hoặc tắc nghẽn đường mật. Tỷ lệ ung thư tá tràng chiếm 4% trong số các bệnh nhân đa polyp dạng u tuyến gia đình, là nguyên nhân hàng đầu gây tử vong ở những trường hợp đã được phẫu thuật cắt đại tràng.
 
@@ -9911,27 +9911,27 @@ Bảng 2. Khoảng cách thời gian khảo sát ống tiêu hóa trên
 | III | 1 năm |
 | IV | 6 tháng |
 
-### 2.5.4. U tân sinh ruột non
+### U tân sinh ruột non
 Ung thư ruột non trong bệnh FAP rất ít gặp. nội soi ruột non là phương pháp tầm soát tốt cho các polyp ở ruột non. Tuy nhiên, chưa có hướng dẫn cụ thể cho việc tầm soát polyp ở ruột non.
 
-### 2.6. Điều trị
+### Điều trị
 Với những bệnh nhân đa polyp dạng u tuyến gia đình, phẫu thuật cắt toàn bộ đại tràng hay cắt toàn bộ đại trực tràng được khuyến cáo. Thời điểm phẫu thuật thường sau 18 tuổi. Những bệnh nhân đa polyp nhẹ không có tiền sử gia đình ung thư sớm hoặc đột biến gen trầm trọng, thời điểm phẫu thuật theo từng cá nhân riêng lẻ. Nói chung, phẫu thuật cắt toàn bộ đại tràng với miệng nối hồi tràng-trực tràng thường chỉ định cho các trường hợp đa polyp dạng u tuyến gia đình thể nhẹ và phẫu thuật cắt toàn bộ đại trực tràng với miệng nối hồi tràng-ống hậu môn thường chỉ định cho các trường hợp đa polyp dạng u tuyến gia đình.
 
 Phẫu thuật cắt toàn bộ đại trực tràng với hậu môn nhân tạo hồi tràng; kỹ thuật này chỉ định cho các trường hợp thương tổn ung thư ở vị trí không thích hợp để thực hiện miệng nối hồi tràng-ống hậu môn.
 
-# 3. HỘI CHỨNG PEUTZ-JEGHERS
+# HỘI CHỨNG PEUTZ-JEGHERS
 
-## 3.1. Nguyên nhân
+## Nguyên nhân
 
 Hội chứng Peutz-Jeghers (Peutz-Jeghers syndrome, PJS) là một hội chứng di truyền theo tính trội trên nhiễm sắc thể thường; với đặc trưng là sự xuất hiện các polyp tân sinh chủ yếu ở ruột non, chấm sắc tố da niêm, và tăng nguy cơ ung thư tại và ngoài đường tiêu hóa. Tỷ lệ xuất hiện hội chứng Peutz-Jeghers là 1/200.000 đến 1/8.000 trẻ sinh ra; phân bố đều ở nam và nữ. Nguyên nhân thường gặp là đột biến gen STK11 trên nhánh ngắn nhiễm sắc thể 19 (50- 80% trường hợp). 10-20% trường hợp không có yếu tố gia đình và được cho là do những đột biến mới xuất hiện. Nguy cơ tiến triển ung thư khoảng 57% ở tuổi 70.
 
-## 3.2. Đại thể và mô bệnh học
+## Đại thể và mô bệnh học
 
 Hội chứng Peutz-Jeghers đặc trưng bởi đột biến gen STK 11. Trong đó: 70% trường hợp có tính gia đình, 30 – 67% trường hợp có tính đơn lẻ. Các polyp này thường được gọi là polyp tồn dư; hình ảnh đại thể các polyp này có cuống dài, nhiều thùy, có thể có hình ảnh "giả xâm lấn", nhầm lẫn với ung thư biểu mô xâm lấn. Mô bệnh học của các polyp là hình ảnh tăng sinh tế bào tuyến trưởng thành, có mô cơ trơn trong các phân nhánh.
 
 [Hình: Hình ảnh đại thể có nhiều thùy và mô bệnh học đặc trưng của cơ trơn trong các phân nhánh polyp trong hội chứng Peutz-Jeghers.]
 
-## 3.3. Triệu chứng lâm sàng
+## Triệu chứng lâm sàng
 
 Chấm sắc tố: hình ảnh tăng sắc tố dạng chấm ở da và niêm mạc có ở 95% các trường hợp, xuất hiện vào tuổi nhi đồng. Vị trí thường gặp ở niêm mạc môi, má. Ngoài ra, chấm sắc tố còn xuất hiện ở vùng quanh hậu môn, ngón chân, bàn tay và bàn chân. Các chấm sắc tố có khuynh hướng nhạt màu dần sau tuổi dậy thì nhưng tồn tại lâu dài ở vị trí niêm mạc môi và má.
 
@@ -9989,9 +9989,9 @@ Tầm soát các polyp ruột non bằng nội soi nên bắt đầu từ 8 tu�
 | Tinh hoàn | 18 | 1 | Thăm khám, siêu âm |
 | Phổi | 18 | 5 | Thăm khám, X quang |
 
-## 4. HỘI CHỨNG ĐA POLYP THIẾU NIÊN
+## HỘI CHỨNG ĐA POLYP THIẾU NIÊN
 
-### 4.1. Nguyên nhân
+### Nguyên nhân
 
 Hội chứng đa polyp thiếu niên (*Juvenile Polyposis Syndrome, JPS*) hội chứng phổ biến nhất của các bệnh lý đa polyp dạng tồn dư. Đây là bệnh lý di truyền theo tính trạng trội với khoảng $20-50\%$ cá nhân có yếu tố tiền sử gia đình. Xuất độ của hội chứng đa polyp thiếu niên $1/100.000$. Tên gọi “thiếu niên” liên quan đặc điểm mô bệnh học hơn là tuổi khởi phát bệnh.
 
@@ -10040,7 +10040,7 @@ Hướng dẫn điều trị cho hội chứng đa polyp thiếu niên:
 - Nội soi dạ dày tá tràng
 - Xét nghiệm di truyền
 
-## 4.6. Tầm soát
+## Tầm soát
 
 Những gia đình được xác định có đột biến gen của hội chứng đa polyp thiếu niên nên được tầm soát các bệnh lý nguy cơ từ độ tuổi $12-14$.
 
@@ -10048,7 +10048,7 @@ Nội soi đại tràng bắt đầu vào $13$ tuổi (có thể sớm hơn nế
 
 Nội soi dạ dày tá tràng nên bắt đầu từ độ tuổi $18$.
 
-# 5. HỘI CHỨNG ĐA POLYP TĂNG SẢN
+# HỘI CHỨNG ĐA POLYP TĂNG SẢN
 
 Hội chứng đa polyp tăng sản đặc trưng bởi nhiều polyp tăng sản kích thước lớn, phân bố chủ yếu ở đại tràng chậu hông và trực tràng. Ngoài ra, có thể có một số ít tổn thương u tuyến răng cưa, u tuyến/tăng sản hỗn hợp.
 
@@ -10111,7 +10111,7 @@ Từ khóa: u mô đệm đường tiêu hóa, đột biến gene, khuyến cáo
 
 Các thuật ngữ trong bài: UMĐĐTH (GIST), yếu tố phát triển từ tiểu cầu (KIT/platelet-derived growth factor alpha PDGFRA), phức hợp enzym SDH (succinate dehydrogenase), Đột biến CD117(KIT), đột biến $D842V$ exon 18 của PDGFRA, Hiệp hội Quốc tế Phòng Chống Ung thư (Union for International Cancer Control tumour), 50 HPF, phân loại Viện Bệnh học Quân đội Hoa kỳ AFIP (Armed Forces Institute of Pathology), Siêu âm bụng sử dụng phối hợp 2 loại chất tương phản Double Contrast-enhanced Ultrasound (DCUS), Siêu âm qua ngả nội soi endoscopic ultrasound (EUS), Sinh thiết bằng kim nhỏ qua siêu âm nội soi - endoscopic ultrasonography guided fine needle aspiration biopsy (EUS-FNAB), Chụp cắt lớp vi tính (CT Scan), Chụp cộng hưởng từ (MRI), Sự khác biệt về tỷ trọng khuếch tán trong từ trường (Diffusion weighted MRI - DWI), hệ số khuếch tán ADC (apparent diffusion coefficient), Chụp hình cắt lớp phát xạ Positron/Chụp cắt lớp vi tính (Positron emission tomographic, PET/CT), fluorine-18-fluorodeoxyglucose trong PET/CT ($^{18}\text{F-FDG PET/CT}$), cắt u dưới niêm bằng dây thắt (endoscopic band ligation, EBL), cắt lớp dưới niêm dạ dày (Endoscopic submucosal dissection, ESD), đào sầu lấy u dưới niêm (Endoscopic submucosal excavation, ESE), cắt trọn thành dạ dày (Endoscopic full-thickness resection, EFTR), đường hầm lấy u dưới niêm (Submucosal tunneling endoscopic resection, STER), Phối hợp nội soi dạ dày và phẫu thuật nội soi một đường vào (Hybrid endoscopic full-thickness resection, EFTR)
 
-## 1. ĐẠI CƯƠNG
+## ĐẠI CƯƠNG
 
 U mô đệm đường tiêu hóa (UMĐĐTH-GIST) là một loại u dưới niêm, thường gặp nhất ở dạ dày, tiếp theo sau đó là ở thực quản, ruột non, đại tràng, phúc mạc...
 
@@ -10130,7 +10130,7 @@ Một vài hội chứng có liên quan tới u mô đệm đường tiêu hóa:
 
 Biểu hiện đặc tính di truyền theo gia đình với đột biến gen trội KIT là cực kỳ hiếm gặp, biểu hiện bởi đa khối u mô đệm đường tiêu hóa xuất hiện ở độ tuổi trẻ, có thể kèm theo các biểu hiện lâm sàng kèm theo như: các nốt sắc tố ở da, mảng mề đay tăng sắc tố và tăng sinh các tế bào mô kẽ Cajal trong thành ruột.
 
-# 3. CHẨN ĐOÁN, BỆNH HỌC VÀ SINH HỌC PHÂN TỬ
+# CHẨN ĐOÁN, BỆNH HỌC VÀ SINH HỌC PHÂN TỬ
 
 Chẩn đoán GIST hoàn chỉnh là một quá trình tổng hợp các yếu tố lâm sàng, hình ảnh học, giải phẫu bệnh và phân tích đột biến gene với hóa mô miễn dịch có dương tính với CD117(KIT) hoặc DOG1. Có 1 tỷ lệ GIST âm tính với CD117 (khoảng 5%). Ngoài ra số lượng phân bào trên quang trường 40 là một yếu tố quan trọng để tiên lượng bệnh. Số lượng phân bào nên được đánh giá tối thiểu trên $5\text{ mm}^2/\text{tổng diện tích}$ khối u, tương đương với đếm liên tục 50 quang trường 40 (50 highpower field - HPF). Phân tích đột biến liên quan tới KIT và PDGFRA có thể xác định là GIST, nếu nghi ngờ khi (CD117/DOG1 âm tính). Kết quả hóa mô miễn dịch trên có thể được sử dụng để đánh giá cũng như tiên lượng tất cả các loại u mô đệm đường tiêu hóa (trừ u mô đệm ở trực tràng).
 
@@ -10180,7 +10180,7 @@ Bảng 2. Phân độ TNM GIST ruột non, đại tràng, thực quản và mạ
 
 Một số bảng phân loại dự đoán các yếu tố nguy cơ khác cũng được xác lập, được chấp nhận rộng rãi nhất là bảng phân loại Viện Bệnh học Quân đội Hoa kỳ (Armed Forces Institute of Pathology, AFIP) nó liên quan tới số lượng phân bào, kích thước khối u và vị trí của khối u là 3 yếu tố quan trọng tiên lượng cho khối u mô đệm còn tại chỗ
 
-## 5. TRIỆU CHỨNG LÂM SÀNG
+## TRIỆU CHỨNG LÂM SÀNG
 
 Dạ dày là vị trí u thường xuất hiện nhất, tiếp theo sau đó là ruột non, đại tràng, thực quản, mạc treo... vì vậy triệu chứng lâm sàng rất thay đổi và tùy theo vị trí xuất hiện của khối u.
 
@@ -10188,21 +10188,21 @@ U có thể không có triệu chứng lâm sàng dù kích thước đã lớn.
 
 Trường hợp u xâm lấn hay di căn cơ quan khác sẽ có những triệu chứng như tiểu máu, dò tiêu hóa, dò mật, thậm chí có thể xâm lấn thành bụng hình thành đường dò ra da. Di căn thường thấy nhất là di căn gan và phúc mạc. khi đã có di căn phúc mạc thì thường có triệu chứng báng bụng, vàng da và suy kiệt...
 
-## 6. TRIỆU CHỨNG CẬN LÂM SÀNG
+## TRIỆU CHỨNG CẬN LÂM SÀNG
 
-### 6.1. Siêu âm
+### Siêu âm
 
 Siêu âm bụng không phải là phương tiện đầu tay để chẩn đoán u dưới niêm ở dạ dày, đa số các trường hợp u được quan sát thấy qua nội soi dạ dày, siêu âm bụng được ghi nhận là có giá trị rất thấp trong chẩn đoán. Ngày nay, để gia tăng giá trị của siêu âm bụng trong việc chẩn đoán các loại u ở dạ dày nhiều tác giả đề xuất ra các phương pháp như: siêu âm bụng phối hợp với uống chất tương phản làm căng thành dạ dày với mục đích có thể quan sát rõ các lớp của dạ dày, từ đó phát hiện các tổn thương nằm trong vùng này.
 
 6.2. Nội soi và Siêu âm qua ngả nội soi endoscopic ultrasound (EUS)
 
-## 6.2.1. Nội soi dạ dày
+## Nội soi dạ dày
 
 Nội soi dạ dày là phương tiện đầu tiên để phát hiện các loại u dưới niêm ở vùng này. Mặc dù, nội soi bình thường không giúp xác định được bản chất của khối u, nhưng nó cung cấp các manh mối quan trọng cho việc xác lập các bước tiếp theo để chẩn đoán. Bước đầu tiên, nội soi để xác định là có thương tổn và vị trí của nó. Vị trí của khối u đôi khi phản ánh bản chất của nó. Ví dụ: Đối với một khối u có độ phản âm kém, nằm ở thực quản thường là u cơ trơn lành tính, trong khi khối này nằm ở dạ dày lại thường là u mô đệm, nếu nằm ở vùng khác như: u tuyến Brunner lại hay gặp ở tá tràng, trong khi nếu ở trực tràng thì 40% là u thần kinh nội tiết... Một vài trường hợp ngoại lệ cần chú ý là tất cả các u dạng đặc ở lớp dưới niêm đều cần phải sinh thiết để loại trừ nó có nguồn gốc từ biểu mô, sinh thiết niêm mạc thường là không ra kết quả với các dạng u này trừ khi một số trường hợp u có loét ra bề mặt của niêm mạc. Loét niêm mạc thường thấy trong các thương tổn viêm và trong các trường hợp u lớn quá nhanh và đây là một đặc điểm chính của u mô đệm dạ dày lớn. Tuy vậy, loét có thể gặp trong các thương tổn lành tính như trong khối u do viêm xơ lành tính. Cần phải cẩn thận trong khi sinh thiết vào vùng loét, đặc biệt là các khối u mô đệm lớn có loét trung tâm vì khả năng chảy máu là rất cao do có tăng sinh mạch máu trong các vùng này. Thực tế là các loại u mô đệm lớn có loét đều có hiện tượng chảy máu rỉ rả dù cấp hay mạn tính. Các kềm sinh thiết kín có thể sử dụng để đánh giá bản chất của khối u là cứng hay mềm, nếu khối u có màu vàng, mềm, dễ bị hút vào kềm sinh thiết (dấu hiệu pillow) thì chẩn đoán là u mỡ chính xác hơn 95% mà bệnh nhân không cần làm gì thêm. Trong trường hợp u sâu có thể sử dụng phương pháp “sinh thiết nhồi” (bite on bite) để sinh thiết vào đúng mô u. Trong trường hợp u nang hay u mạch máu, không nên sinh thiết, thương tổn này thường khó thấy do bị ép xẹp khi dạ dày bị bơm căng trong nội soi. Các dạng phình giãn tĩnh mạch dạ dày thường thấy màu xanh, dễ quan sát thấy và dễ bị ép xẹp. Sinh thiết cũng nên tránh nếu dự trù sẽ tiến hành thủ thuật nội soi cắt u dưới niêm qua đường dưới niêm vì sẹo sinh thiết sẽ gây khó khăn trong quá trình đào hay lốc u. U tụy lạc chỗ thường có hình ảnh giống cái rốn, nằm ở vùng hang vị. Việc tiến hành sinh thiết qua nội soi cũng nên cân nhắc kỹ lưỡng, dựa vào kích thước kềm nội soi # 7 – 8 mm khi mở miệng. Những khối u có kích thước dưới 1 cm thường rất hiếm khi gây triệu chứng hay ác tính, có thể theo dõi qua nội soi mỗi năm. Những khối u > 1 cm, trừ khi đã đánh giá kỹ theo các tiêu chuẩn nội soi là lành tính (u mỡ, dãn tĩnh mạch dạ dày...) cần được thực hiện siêu âm qua ngả nội soi để đánh giá thêm về mặt bản chất.
 
 [Hình: Hình 3. U dưới niêm dạ dày: (A) U mô đệm dạ dày với loét trung tâm (B) Polyp sợi viêm có loét (D) U hạch lympho (E) U tụy lạc chỗ.]
 
-## 6.2.2. Siêu âm qua ngả nội soi
+## Siêu âm qua ngả nội soi
 
 Siêu âm qua ngả nội soi đóng vai trò quyết định trong việc chẩn đoán u dưới niêm dạ dày. Qua siêu âm nội soi, khối u dưới niêm được đánh giá về mặt kích thước, sự liên quan của khối u với mô xung quanh, bản chất khối u, nguồn gốc khối u nằm ở lớp nào của dạ dày hay khối u có bản chất từ bên ngoài chèn ép vào thành dạ dày, hạch vùng và xâm nhiễm với các mô chung quanh. Siêu âm nội soi giúp xác định bản chất khối u thông qua sự phản âm của nó khác biệt với thành dạ dày chung quanh và các mô lân cận.
 
@@ -10258,9 +10258,9 @@ Mức phản âm | Không phản âm | Giảm phản âm | Tăng phản âm
 
 Kazuya Akahoshi nghiên cứu đánh giá vai trò của sinh thiết với nội soi cho kết luận để phân biệt khối u mô đệm dạ dày, qua đó cho kết quả cuối cùng khẳng định bằng phẫu thuật thì sinh thiết cho kết quả chính xác 97% 28/29 các trường hợp. Nhìn chung thì độ nhạy là 100%, độ đặc hiệu là 80%, giá trị tiên đoán dương là 96%, giá trị tiên đoán âm là 100%. Và tác giả cũng cho thấy rằng tỷ lệ chẩn đoán chính xác tăng tương ứng với kích thước khối u, đối với các khối u có kích thước > 4 cm thì tỷ lệ chẩn đoán chính xác lên tới 100%. Và tương ứng với khối u $0 - 2$ cm và $2 - 4$ cm là 71 và 86%.
 
-## 6.4. Chụp cắt lớp vi tính và cộng hưởng từ
+## Chụp cắt lớp vi tính và cộng hưởng từ
 
-### 6.4.1. Chụp cắt lớp vi tính
+### Chụp cắt lớp vi tính
 
 Về khuynh hướng phát triển, u có thể phát triển vào trong lòng, phát triển ra bên ngoài thành dạ dày hoặc là phát triển hỗn hợp (hình ảnh quả chùy). Tuy nhiên, đa số các khối u có khuynh hướng phát triển ra ngoài thành dạ dày cho nên, nội soi dạ dày là không đủ mà cần có các phương tiện để đánh giá như phối hợp với siêu âm, cộng hưởng từ hay đặc biệt là chụp cắt lớp vi tính (CLVT).
 
@@ -10270,7 +10270,7 @@ Các tính chất của U mô đệm dạ dày trên chụp cắt lớp vi tính
 
 **Hình 8.** A: khối u mô đệm có nằm ở thành sau dạ dày (khối tăng sinh, mật độ đồng nhất nằm ở dạ dày gợi ý khối u mô đệm khả năng ác tính thấp). Hình 8.B: khối u mô đệm có độ ác tính cao. Hình 8.C: u mô đệm có độ ác tính cao xâm lấn, di căn (khối u phát triển ra bên ngoài thành dạ dày, mật độ tương phản không đồng nhất, loét thủng dính vào thùy T của gan và có một khối di căn to bên gan P).
 
-## 4.4.2. Chụp cộng hưởng từ
+## Chụp cộng hưởng từ
 
 Chụp cộng hưởng từ (CHT) ổ bụng được sử dụng khá rộng rãi trong việc đánh giá các bệnh lý bên trong ổ bụng vì khả năng cho các hình ảnh tương phản mô mềm cao, làm gia tăng khả năng phát hiện nguồn gốc của khối u mô mềm lớn và sự liên quan của khối u với các cơ quan khác trong ổ bụng cũng như liên quan đến các mạch máu lớn. Sự khác biệt về tỉ trọng khuếch tán trong từ trường (Diffusion weighted MRI - DWI) rất hữu ích trong việc đánh giá các đặc tính về tế bào bên trong các khối u đặc ở trong ổ bụng.
 
@@ -10296,7 +10296,7 @@ Trong nghiên cứu của Mi Hye Yu mô tả: Hình ảnh của các khối u m�
 
 Như vậy, đặc điểm trên chụp CHT của các khối u mô đệm ở dạ dày khác biệt nhiều giữa các khối u nhỏ và các khối u lớn. U nhỏ thường cho hình ảnh đồng nhất, độ tương phản cao, các khối u lớn có thoái hóa dạng nang, hệ số khuếch tán thấp liên quan đến mức độ ác tính của loại u này.
 
-## 6.4.3. Chụp hình cắt lớp phát xạ Positron/Chụp cắt lớp vi tính
+## Chụp hình cắt lớp phát xạ Positron/Chụp cắt lớp vi tính
 
 Chụp hình cắt lớp phát xạ Positron/Chụp cắt lớp vi tính (Positron emission tomographic, PET/CT): chụp cắt lớp vi tính có vai trò quan trọng trong việc đánh giá số lượng khối u, vị trí, tính chất và giai đoạn của khối u. Tuy nhiên, chụp cắt lớp vi tính không thể đánh giá các ổ di căn tiềm ẩn bên ngoài ổ bụng và đặc biệt hoạt động tế bào nội tại của khối u cũng như ước lượng độ ác tính dựa vào độ phân bào của khối u (điều này liên quan trực tiếp đến các loại u mô đệm đường tiêu hóa). Thực tế, có một số nghiên cứu đánh giá sử dụng chụp cắt lớp vi tính với bức xạ Positron (PET/CT) để đánh giá sự chuyển hóa glucose bên trong khối u, điều này liên quan đến sức sống của khối u. Vì vậy PET/CT rất quan trọng trong việc đánh giá ban đầu trước khi quyết định điều trị cũng như đánh giá sự đáp ứng của hóa trị đối với khối u.
 
@@ -10306,7 +10306,7 @@ Isis Gayed nghiên cứu vai trò của sử dụng chất fluorine-18-fluorodeo
 
 Như vậy, sử dụng PET/CT với FDG là một biện pháp không xâm hại có giá trị rất cao trong việc đánh giá khả năng ác tính trước mổ của các khối u mô đệm đường tiêu hóa ở dạ dày. Với độ nhạy và độ đặc hiệu cao, dựa vào độ hấp thu của FDG của khối u để đánh giá tiềm năng ác tính của nó cũng như đánh giá khả năng đáp ứng điều trị với imatinib. Độ hấp thu cao FDG có liên quan trực tiếp đến độ ác tính của của khối u mô đệm này.
 
-## 7. ĐIỀU TRỊ
+## ĐIỀU TRỊ
 
 Phương pháp điều trị UMĐĐTH rất đa dạng và phong phú, việc lựa chọn phương pháp điều trị tùy thuộc vào kích thước khối u, vị trí khối u nằm ở vùng nào trên đường tiêu hóa. Ngày nay, với sự phát triển vượt bậc của kỹ thuật cũng như trang thiết bị, có nhiều lựa chọn hơn cho việc xử trí nhóm bệnh lý này.
 
@@ -10320,7 +10320,7 @@ Tiêu chuẩn điều trị các khối u GIST tại chỗ là phẫu thuật c�
 - Việc chỉ định phẫu thuật lại trong trường hợp kết quả giải phẫu bệnh cuối cùng về mặt vi thể bờ cắt còn tế bào u là không có chỉ định
 - Phẫu thuật nội soi không được khuyến khích trong trường hợp các khối u lớn do quan sát bờ cắt không rõ ràng do đó nguy cơ vỡ u sẽ rất cao và điều này liên quan trực tiếp đến sự tái phát của bệnh.
 
-### 7.1.1. Cắt phần dạ dày mang u qua nội soi tiêu hóa
+### Cắt phần dạ dày mang u qua nội soi tiêu hóa
 
 Có rất nhiều kỹ thuật được mô tả khi sử dụng các phương tiện nội soi để cắt u như: cắt u dưới niêm bằng dây thắt (*endoscopic band ligation, EBL*), cắt lớp dưới niêm dạ dày (*endoscopic submucosal dissection, ESD*), đào sâu lấy u dưới niêm (*endoscopic submucosal excavation, ESE*), cắt trọn thành dạ dày (*endoscopic full-thickness resection, EFTR*), đường hầm lấy u dưới niêm (*submucosal tunneling endoscopic resection, STER*), Phối hợp nội soi dạ dày và phẫu thuật nội soi 1 đường vào (*Hybrid endoscopic full-thickness resection, EFTR*)...
 

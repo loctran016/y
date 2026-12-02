@@ -888,7 +888,7 @@ Khoảng năm 1872, Dodrupchen đệ tam, lúc đó tám tuổi, đến Dzagya G
 
 # TIỂU SỬ PATRUL RINPOCHE
 
-ban giáo lý về Bodhicharyavatara cho đại chúng, kể cả cho bản thân Patrul. Sau đó Patrul gửi tin lành đến cho Khyentse Wangpo, nói rằng: “Về việc học Pháp, Dodrupchen đã ban giáo lý về Bodhicharyavatara năm lên tám tuổi. Đối với việc chứng ngộ Pháp, Nyakla Pema Dudul [1816-1872] vừa đạt được thân cầu vồng. Vì thế Giáo Pháp của Đức Phật không bị suy giảm.”
+ban giáo lý về Bodhicharyavatara cho đại chúng, kể cả cho bản thân Patrul. Sau đó Patrul gửi tin lành đến cho Khyentse Wangpo, nói rằng: “Về việc học Pháp, Dodrupchen đã ban giáo lý về Bodhicharyavatara năm lên tám tuổi. Đối với việc chứng ngộ Pháp, Nyakla Pema Dudul vừa đạt được thân cầu vồng. Vì thế Giáo Pháp của Đức Phật không bị suy giảm.”
 
 Vào lúc đó, thỉnh thoảng Dodrupchen nghe giọng nói của Patrul lọt qua tường, nói rằng: “Đức Liên Hoa Sanh vĩ đại, xin đoái tưởng tới con. Con không có người nào khác để tin cậy...” – những lời khẩn cầu Guru Rinpoche trong bản văn ngondro Longchen Nyingthig. Điều này cho thấy chắc hẳn ngondro là một trong những pháp hành trì chính yếu của Ngài.
 
@@ -1039,11 +1039,11 @@ TỰ DO VÀ THUẬN DUYÊN KHÓ TÌM
 
 Trước khi giảng giải về chủ đề chính của chương này là sự khó khăn biết bao để tìm được những điều kiện tự do và thuận duyên để tu tập, ta sẽ giải thích về cách làm thế nào để có thể lắng nghe bất kỳ giáo huấn tâm linh nào một cách đúng đắn.
 
-## I. CÁCH THỨC ĐÚNG ĐẮN ĐỂ LẮNG NGHE GIÁO PHÁP
+## CÁCH THỨC ĐÚNG ĐẮN ĐỂ LẮNG NGHE GIÁO PHÁP
 
 Cách thức đúng đắn để lắng nghe giáo pháp gồm có hai khía cạnh: thái độ [hay động lực] đúng đắn và hành vi đúng đắn.
 
-### 1. Thái Độ
+### Thái Độ
 
 Thái độ [hay động lực] đúng đắn là thái độ kết hợp (1) Bồ Đề Tâm (bodhicitta), tức tâm giác ngộ bao la, cùng với (2) phương tiện thiện xảo vô hạn của Mật Thừa (Secret Mantrayāna).
 
@@ -1119,10 +1119,10 @@ Tất cả chúng sinh đều là Phật,
 Nhưng bị những ô nhiễm giả hợp che lấp.
 Khi ô nhiễm được tịnh hóa, Phật quả sẽ hiển lộ.
 
-## 2. Cung Cách Hành Xử
+## Cung Cách Hành Xử
 Cung cách hành xử trong khi lắng nghe giáo pháp được mô tả trong phạm vi những điều nên tránh và những điều nên làm.
 
-### 2.1. NHỮNG ĐIỀU NÊN TRÁNH
+### NHỮNG ĐIỀU NÊN TRÁNH
 Những hành vi nên tránh bao gồm (1) ba khiếm khuyết của chiếc bình chứa, (2) sáu điều ô nhiễm và (3) năm cách nhớ tưởng sai lạc.
 
 #### 2.1.1 Ba Khiếm Khuyết Của Chiếc Bình Chứa
@@ -1591,7 +1591,7 @@ Cho dù nay bạn đã bắt đầu tu hành, thực hành Giáo Pháp thì đi�
 
 Giáo lý của Đức Phật thì bao la, những lời thuyết giảng đã được trao truyền thì vô số kể, và giáo lý ấy bao trùm một phạm vi rộng lớn với những chủ đề vô tận. Nếu không nương tựa vào những giáo huấn tâm yếu cốt tủy của một vị Thầy, thì chúng ta sẽ chẳng bao giờ biết được làm cách nào để thâu tóm được tất cả các điểm trọng yếu và đưa những điểm trọng yếu ấy vào thực hành.
 
-# I. TỰ DO VÀ THUẬN DUYÊN KHÓ TÌM
+# TỰ DO VÀ THUẬN DUYÊN KHÓ TÌM
 
 Có một lần, khi Ngài Jowo Atisha đang ở Tây Tạng thì Khu, Ngok và Drom\* đến hỏi: “Đối với những người muốn đạt được giải thoát và toàn giác thì giữa những kinh điển, những luận giảng, hay những giáo huấn khẩu truyền của vị Thầy, cái nào quan trọng hơn?”
 
@@ -1688,7 +1688,7 @@ Vì thế, trước khi mù quáng mang vào người những hình tướng b�
 
 Trong mọi lúc, bạn nên chú tâm quán chiếu thật cẩn thận xem bạn có tất cả những yếu tố tự do và thuận lợi hay không. Nếu bạn không quán chiếu, và để cho bất kỳ một trong những yếu tố này bị thiếu sót, thì bạn sẽ đánh mất cơ
 
-# I. TỰ DO VÀ THUẬN DUYÊN KHÓ TÌM
+# TỰ DO VÀ THUẬN DUYÊN KHÓ TÌM
 
 hội để thực sự hành trì Phật Pháp. Cuối cùng, ngay cả việc thực hiện duy nhất một công việc thứ yếu hàng ngày cũng đòi hỏi nhiều chất liệu và nhiều điều kiện phụ thuộc hỗ tương cho nhau; những điều ấy phải cùng hợp lại trong cùng một thời điểm. Có gì đáng phải kinh ngạc đâu, nếu ta muốn chứng ngộ mục đích tối thượng - chứng ngộ Giáo Pháp - thì điều này sẽ không thể xảy ra được nếu không có sự tiếp hợp của nhiều yếu tố được liên kết với nhau.
 
@@ -1706,7 +1706,7 @@ Cái nhìn như trên cũng được áp dụng tương tự cho năm thuận du
 
 Hãy đoan chắc là bạn biết cách nhận ra được mỗi một điều kiện trong tất cả những điều kiện tự do và thuận duyên, và hãy tự quán chiếu xem là bạn có những điều ấy hay không. Đây là vấn đề trọng yếu.
 
-## 3. Quán Chiếu Dựa Trên Những Biểu Tượng Để Thấy Rằng Tự Do và Thuận Duyên Rất Khó Tìm
+## Quán Chiếu Dựa Trên Những Biểu Tượng Để Thấy Rằng Tự Do và Thuận Duyên Rất Khó Tìm
 
 Đức Phật nói rằng việc có được thân người (được sinh ra làm người) còn khó hơn việc một con rùa trồi lên từ đáy biển, ngẫu
 
@@ -1838,7 +1838,7 @@ Chấp nhận mọi gian khó, Ngài theo chân chư Đạo Sư đời quá kh�
 
 Cách thức để lắng nghe Giáo Pháp đã được mô tả trong Chương thứ Nhất. Chủ đề chính yếu trong chương này bao gồm bảy pháp thiền quán về: (1) sự vô thường của vũ trụ bên ngoài (outer universe) nơi có chúng sinh đang sinh sống, (2) sự vô thường của chúng sinh sống trong đó, (3) sự vô thường của những bậc hiền thánh, (4) sự vô thường của những người có địa vị và thế lực, (5) các ví dụ khác về vô thường, (6) sự bất định của những hoàn cảnh đưa đến cái chết, và (7) sự tỉnh giác mãnh liệt về lẽ vô thường.
 
-## I. SỰ VÔ THƯỜNG CỦA VŨ TRỤ BÊN NGOÀI NƠI CÓ CHÚNG SINH ĐANG SINH SỐNG
+## SỰ VÔ THƯỜNG CỦA VŨ TRỤ BÊN NGOÀI NƠI CÓ CHÚNG SINH ĐANG SINH SỐNG
 
 Thế giới của chúng ta, môi trường bên ngoài này được hình thành bởi cộng nghiệp tốt lành của chúng sinh. Thế giới ấy được cấu trúc một cách thật vững chãi, kiên cố, bao gồm bốn đại lục, Núi Tu Di và các cõi trời, và thế giới ấy tồn tại trọn
 
@@ -1860,7 +1860,7 @@ Sau khi sự hủy hoại thứ bảy do nước gây ra như thế qua đi, ch�
 
 Hãy quán chiếu sâu xa và một cách chân thành để thấy rằng, nếu mỗi một trong hàng tỉ thế giới cấu tạo nên các vũ trụ – mỗi thế giới với một Núi Tu Di, bốn trung châu (lục địa) và các cõi Trời riêng – còn phải bị hủy diệt cùng lúc theo cách thức như đã được mô tả như trên, chỉ còn để lại không gian ở phía sau, thì làm thế nào những thân người như chúng ta, giống như những con ruồi lúc cuối mùa, có thể có được chút thường hằng vĩnh cửu hay sự bền vững nào?
 
-## II. SỰ VÔ THƯỜNG CỦA CHÚNG SINH SỐNG TRONG VŨ TRỤ
+## SỰ VÔ THƯỜNG CỦA CHÚNG SINH SỐNG TRONG VŨ TRỤ
 
 Từ tột đỉnh của các cõi Trời cao nhất cho tới tận cùng của địa
 
@@ -1913,7 +1913,7 @@ Cái chết không thể bị đánh bại bởi bất kỳ chiến sĩ nào, kh
 
 Vì thế, hãy quán chiếu và thiền định một cách chân thành rằng ngay từ giây phút này trở về sau, thật là quan trọng xiết bao để ta chẳng bao giờ còn rơi vào trong sự biếng nhác và trì hoãn; phải luôn luôn thực hành Chân Pháp, vì đây là điều duy nhất mà bạn có thể tin chắc là sẽ giúp đỡ được bạn vào giây phút lìa đời.
 
-## III. SỰ VÔ THƯỜNG CỦA NHỮNG BẬC HIỀN THÁNH
+## SỰ VÔ THƯỜNG CỦA NHỮNG BẬC HIỀN THÁNH
 
 Trong Hiền Kiếp hiện tại, các đức Phật Ti Bà Thi (Vipasyin), Thi Khí (Sikhin) và năm vị Phật khác đã xuất hiện, mỗi vị với một thánh chúng riêng gồm vô số các vị Thanh Văn và A La Hán. Mỗi Đức Phật đều phải hoằng hoá để đem lại lợi lạc cho vô lượng chúng sinh nương vào các giáo lý của Ba Thừa. Ngay cả tất cả các giáo lý mà ngày nay chúng ta có được cũng là những gì còn sót lại của giáo lý của Đức Phật Thích Ca Mâu Ni. Tuy nhiên, tất cả những vị Phật đó đã nhập Niết
 
@@ -1946,7 +1946,7 @@ II. LẼ VÔ THƯỜNG CỦA CUỘC ĐỜI
 
 này, sẽ sửa soạn sắp tan rã, nên điều hết sức quan trọng là ngay từ giây phút này trở về sau, bản thân chúng ta làm sao phải tự tạo cảm hứng cho chính mình để tư tưởng, ngôn từ và hành động của ta sẽ luôn luôn tốt lành. Giữ trọn điều này trong tâm, hãy thiền định về lẽ vô thường.
 
-## IV. SỰ VÔ THƯỜNG CỦA NHỮNG NGƯỜI CÓ ĐỊA VỊ VÀ THẾ LỰC
+## SỰ VÔ THƯỜNG CỦA NHỮNG NGƯỜI CÓ ĐỊA VỊ VÀ THẾ LỰC
 
 Có những vị Trời và những vị tu luyện trường sinh *risi*, uy nghi và lừng lẫy tuyệt đỉnh; họ có thể sống lâu cả một đại kiếp. Nhưng ngay cả những vị này cũng không thể thoát khỏi cái chết. Những vị cai trị chúng sinh, như chư Phạm Thiên (Brahma), Đế Thích Thiên (Indra), Vi Nữu Thiên (Visnu), Tự Tại Thiên (Isvara) và chư Thiên vĩ đại khác, có thọ mạng kéo dài cả một đại kiếp, với dáng vóc hay tầm nghe đo được tới hàng nhiều lý (một lý = 4,8km), và chư vị này có thần lực và vẻ lộng lẫy vượt xa mặt trời và mặt trăng. Tuy thế, các vị này cũng không thể vượt khỏi tầm với của cái chết. Như trong *Kho Báu Thiện Đức* có nói:
 
@@ -1973,7 +1973,7 @@ II. LẼ VÔ THƯỜNG CỦA CUỘC ĐỜI
 
 Hãy quán chiếu về những huy hoàng trong thời quá khứ đó. Nếu so sánh với những huy hoàng này thì hết thảy những nhà cửa, quyến thuộc, tôi tớ, địa vị và bất cứ điều gì khác mà ta quý trọng dường như không đáng giá hơn một cái tổ ong. Hãy thiền định sâu xa, và tự hỏi làm sao bạn có thể nghĩ rằng những điều này sẽ tồn tại mãi mãi và không bao giờ biến đổi.
 
-## V. CÁC VÍ DỤ KHÁC VỀ VÔ THƯỜNG
+## CÁC VÍ DỤ KHÁC VỀ VÔ THƯỜNG
 
 Như một ví dụ của sự vô thường, hãy quán sát chu kỳ sinh trưởng và suy tàn xảy ra trong một đại kiếp. Thời xa xưa, trong thời kỳ đầu tiên của đại kiếp này, trên bầu trời không có mặt trời và mặt trăng, và tất cả con người được chiếu sáng bởi sự chói ngời nội tại của họ. Họ có thể di chuyển thật kỳ diệu qua không gian. Họ cao lớn đến vài lý. Họ sống bằng chất cam lồ linh thiêng và thụ hưởng niềm vui và hạnh phúc hoàn hảo, sánh được với đời sống của chư thiên. Tuy nhiên, dần dần dưới ảnh hưởng của những cảm xúc đắm nhiễm và ác hạnh, loài người suy hoại dần tới tình trạng hiện nay. Ngay cả ngày nay, những xúc cảm đó vẫn còn trở nên to lớn hơn nữa, nên thọ mạng và sự thịnh vượng của con người vẫn còn suy giảm. Tiến trình này sẽ tiếp tục cho tới khi con người sống không quá mười năm. Hầu hết chúng sinh sống trong thế giới sẽ biến mất trải qua những thời kỳ của dịch bệnh, chiến tranh, và nạn đói. Sau đó đối với những người sống sót, một hóa thân của Đức Phật Di Lặc sẽ thuyết giảng về pháp từ bỏ sát sinh. Vào lúc này, loài người sẽ chỉ còn cao một *cubit* (= 45,72cm). Từ đó trở đi thọ mạng của họ sẽ tăng lên tới hai mươi năm, và sau đó, từ từ trở nên lâu dài hơn cho tới khi đạt tới tám mươi ngàn năm. Vào thời điểm đó, Đức Di Lặc sẽ xuất hiện trong thân người, sẽ đạt được Phật quả và sẽ chuyển Pháp Luân.
 
@@ -2106,7 +2106,7 @@ Tạm thời lúc này, nhờ vào Đạo Sư và các bằng hữu tâm linh c�
 
 Khi bạn quán chiếu về vô số các ví dụ được đưa ra ở đây, thì bạn sẽ không còn chút nghi ngờ gì, rằng từ các trạng thái hiện hữu cao nhất xuống tới các tầng địa ngục thấp nhất, chẳng có mảy may bất kỳ một sự thường hằng hay bền vững nào. Mọi sự lệ thuộc vào lẽ biến dịch, mọi sự thịnh rồi suy.
 
-## VI. SỰ BẤT ĐỊNH CỦA CÁC TÌNH HUỐNG ^41 ĐƯA ĐẾN CÁI CHẾT
+## SỰ BẤT ĐỊNH CỦA CÁC TÌNH HUỐNG ^41 ĐƯA ĐẾN CÁI CHẾT
 
 Một khi đã sinh ra, chắc chắn mọi người trong thế giới này đều phải chết. Nhưng việc chúng ta sắp chết như thế nào, tại sao, vào lúc nào, và ở đâu thì ta không thể nào tiên đoán được. Không ai trong chúng ta có thể đoan chắc được rằng cái chết của mình sẽ xảy ra vào thời điểm nào hay ở tại nơi chốn đặc biệt nào, trong cách thức nào, hoặc biết chắc được rằng cái chết là kết quả của nguyên nhân này hay nguyên nhân nọ.
 
@@ -2280,7 +2280,7 @@ Bậc Thầy Vô Song, con đảnh lễ dưới chân Ngài.
 
 Hãy lắng nghe chương này với thái độ (động lực) tương tự như ở những chương trước. Chương này bao gồm phần quán chiếu tổng quát về những nỗi khổ nói chung trong sinh tử luân hồi và quán chiếu về những nỗi thống khổ đặc biệt của từng cõi trong sáu nẻo luân hồi.
 
-## I. NHỮNG ĐAU KHỔ NÓI CHUNG CỦA SINH TỬ LUÂN HỒI
+## NHỮNG ĐAU KHỔ NÓI CHUNG CỦA SINH TỬ LUÂN HỒI
 
 Như ta đã chỉ ra từ trước, hiện giờ chúng ta có thể có một đời người được phú bẩm với những điều kiện tự do và những thuận duyên rất khó tìm, nhưng cuộc đời này sẽ không kéo dài. Chẳng bao lâu nữa, chúng ta sẽ phải chịu sức mạnh chi phối của vô thường và cái chết. Nếu sau đó, chúng ta biến mất đi như ngọn lửa tàn lụi hay như nước bốc hơi, thì mọi sự thế là xong hết. Nhưng sau khi chết, chúng ta sẽ không tan biến thành không có gì cả. Chúng ta bị buộc phải tái sinh – và
 
@@ -2492,7 +2492,7 @@ III. NHỮNG KHỔ ĐAU CỦA CÕI LUÂN HỒI
 
 Không phải vì sự thiếu tôn kính đã khiến cho ông ta gộp chung các đạo sư Karmapa với các địa ngục. Đơn giản là chỉ vì ông ta quên tên của các Cô Độc Địa Ngục và Cận Biên Địa Ngục, và bởi vào lúc đó những vị đạo sư Karmapa Mũ Đen và Đỏ rất nổi tiếng, nên ông ta đã hấp tấp kể thêm các Ngài vào. Bây giờ bạn có thực hành những giáo lý đã nhận được hay không là một chuyện, nhưng nếu ngay cả những ngôn từ và thuật ngữ có liên quan đến những giáo lý ấy mà cũng không biết tới thì thật đáng xấu hổ.
 
-## 2. Ngạ Quỷ *(Phạn: Preta)*
+## Ngạ Quỷ *(Phạn: Preta)*
 
 Có hai loài ngạ quỷ: ngạ quỷ sống tụ tập và ngạ quỷ du hành khắp không gian.
 
@@ -2604,7 +2604,7 @@ Giống như tất cả các ngạ quỷ khác, họ cũng có những tri kiế
 
 Hãy hành trì như đã được chỉ dạy ở phần trước, thiền quán với những phương pháp đã được dạy khi bắt đầu thời công phu, trong lúc thực hành phần hành trì chính yếu và vào lúc kết thúc thời công phu. Qua dòng tâm thức, hãy hứng chịu những đau khổ của những chúng sinh này và hãy nuôi dưỡng lòng từ và bi đối với họ.
 
-## 3. Súc Sinh
+## Súc Sinh
 
 Có hai loài súc sinh: những sinh vật sống ở các độ sâu và những súc vật sống rải rác ở những nơi khác nhau.
 
@@ -2644,7 +2644,7 @@ III. NHỮNG KHỔ ĐAU CỦA CÕI LUÂN HÒI
 
 Mặc dù tái sinh vào ba cõi thấp đưa đến đau khổ tất yếu, và vì vậy có thể có người hy vọng rằng ở ba cõi cao sẽ hạnh phúc và sung sướng, nhưng thực sự, ngay cả những cõi cao cũng không có hạnh phúc.
 
-## 4. Cõi Người
+## Cõi Người
 
 Loài người phải chịu ba loại đau khổ chính, và bốn nguyên nhân đau khổ lớn lao là sinh, lão, bệnh và tử. Ngoài ra, còn có những loại đau khổ khác như sợ hãi khi gặp kẻ mình ghét, khi bị mất người thương yêu, và khổ sở khi không đạt được những gì mình muốn, hay khi gặp phải những điều không mong muốn.
 
@@ -2990,7 +2990,7 @@ Trong cõi A Tu L này, cùng những cuộc chiến đấu và gây hấn thư�
 
 III. NHỮNG KHỔ ĐAU CỦA CÕI LUÂN HÒI
 
-## 6. Chư Thiên
+## Chư Thiên
 
 Chư Thiên vui hưởng sức khoẻ, tiện nghi, của cải và hạnh phúc toàn hảo suốt cuộc đời họ. Tuy nhiên, họ tiêu phí thời gian trong việc tiêu khiển. Ý tưởng thực hành Phật Pháp không bao giờ hiện đến với họ. Suốt trong cả cuộc đời có thể kéo dài một đại kiếp, chẳng bao giờ niệm tưởng thực hành Pháp khởi lên trong tâm họ dù chỉ trong giây lát. Rồi thì khi đã lãng phí cả cuộc đời trong sự phóng dật, đột nhiên họ phải đối mặt với cái chết. Tất cả các chư Thiên trong sáu cõi trời Dục Giới, từ cõi Trời của Tứ Thiên Vương cho tới cõi được gọi là Hoá Lạc, đều phải chịu đựng nỗi khổ của cái chết và luân hồi.
 
@@ -3136,7 +3136,7 @@ ____________________
 * Điều muốn nói ở đây (được nói rõ trong những chương khác) không phải là một sự chối bỏ trách nhiệm của ta đối với cha mẹ, con cái v.v... nhưng là sự chuyển hoá tâm tham luyến và chuyển hoá định kiến giới hạn đặt nền tảng trên “cái tôi” thành một lòng từ ái chân thực trải rộng đồng đều cho mọi chúng sinh.
 ** Đứng về mặt tuyệt đối thì mọi tri giác đều có cùng một bản tánh, đó là tánh Không.
 
-# III. NHỮNG KHỔ ĐAU CỦA CÕI LUÂN HỒI
+# NHỮNG KHỔ ĐAU CỦA CÕI LUÂN HỒI
 
 Viên ngọc quý báu nhất ở ngay trong ta; đừng mong mỏi thực phẩm và của cải.
 Nói nhiều chỉ đem lại tranh cãi; hãy hành động như thể bị câm.
@@ -3195,7 +3195,7 @@ Bậc Thầy Vô Song, con đảnh lễ dưới chân Ngài.
 
 Chương này cần phải được giảng giải và học hỏi [với thái độ] tương tự như đối với những chương khác. Chủ đề trong chương này sẽ được giải thích dưới ba đề mục: hành động tiêu cực (ác hạnh) là những gì nên từ bỏ, hành động tích cực (thiện hạnh) là những điều nên tuân theo; và tính chất hoàn toàn quyết định của các hành động tạo nghiệp.
 
-## I. NHỮNG ÁC HẠNH PHẢI TỪ BỎ
+## NHỮNG ÁC HẠNH PHẢI TỪ BỎ
 
 Điều khiển cho chúng ta phải tái sinh trong những cõi cao hay bị đọa trong cõi thấp của vòng luân hồi chính là những hành vi thiện hay ác mà bản thân chúng ta đã tích lũy. Chính vòng
 
@@ -3257,7 +3257,7 @@ ____________________
 
 IV. NGHIỆP: LUẬT NHÂN QUẢ
 
-## 1.2. LẤY NHỮNG GÌ KHÔNG ĐƯỢC CHO
+## LẤY NHỮNG GÌ KHÔNG ĐƯỢC CHO
 
 Việc lấy những gì không được cho gồm có ba loại: lấy bằng bạo lực, lấy bằng cách ăn trộm lén lút và lấy bằng thủ đoạn gian trá.
 
@@ -3415,7 +3415,7 @@ huống nào mà hành vi sát sinh lại không làm ô uế bạn như là m�
 
 Nếu bạn có tà kiến, cho dù chỉ trong một khoảnh khắc, điều ấy sẽ phá vỡ tất cả các giới nguyện của bạn và bạn tự loại mình ra khỏi cộng đồng Phật tử. Tà kiến cũng sẽ không cho bạn có được sự tự do khi đang có được thân người trong đời này để thực hành Giáo Pháp. Từ giây phút tâm thức bạn bị những tà kiến làm nhiễm ô, thì ngay cả những việc tốt lành mà bạn làm cũng không dẫn tới được giải thoát và những việc xấu ác bạn đã phạm cũng chẳng thể sám hối được nữa.79
 
-## 2. Hậu Quả Của Mười Hành Vi Bất Thiện
+## Hậu Quả Của Mười Hành Vi Bất Thiện
 
 Mỗi hành vi tiêu cực sinh ra bốn loại nghiệp quả: quả chín muồi trổ sinh, quả tương ứng với nhân đã gieo, quả trổ sinh nghiệp cảnh, và quả tăng trưởng liên tục.
 
@@ -3524,7 +3524,7 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN I
 
 hành vi bất thiện của chúng ta sinh sôi nẩy nở nhiều hơn nữa và khiến chúng ta phải lang thang vô tận trong luân hồi.
 
-## II. NHỮNG THIỆN HẠNH NÊN LÀM (Thập thiện)
+## NHỮNG THIỆN HẠNH NÊN LÀM (Thập thiện)
 
 Nói một cách tổng quát thì mười hành động tích cực hay thập thiện bao gồm việc sau khi đã hiểu rõ những hậu quả tai hại của ác hạnh, ta hứa nguyện là sẽ dứt khoát không bao giờ phạm phải bất cứ hành động bất thiện nào, chẳng hạn như sát sinh, lấy những gì không được cho và v. v...
 
@@ -3556,7 +3556,7 @@ Quả dẫn đến nghiệp cảnh là, trong mỗi trường hợp bạn làm v
 
 Quả tăng trưởng liên tục là bất kỳ những thiện hạnh nào bạn làm cũng sẽ được nhân lên gấp bội, đem tới cho bạn sự may mắn không bao giờ dứt...
 
-## III. TÍNH CHẤT HOÀN TOÀN QUYẾT ĐỊNH CỦA CÁC HÀNH VI TẠO NGHIỆP
+## TÍNH CHẤT HOÀN TOÀN QUYẾT ĐỊNH CỦA CÁC HÀNH VI TẠO NGHIỆP
 
 Trong sự muôn màu muôn vẻ không thể nghĩ bàn, những niềm vui và nỗi khổ mà mỗi chúng sinh phải kinh qua – từ những cõi giới cao nhất xuống tới địa ngục sâu thẳm nhất – tất cả những quả vui và khổ ấy cũng chỉ phát sinh từ những hành
 
@@ -3931,7 +3931,7 @@ Cách thức lắng nghe giáo lý về sự lợi lạc của giải thoát tro
 
 Giải thoát là gì? Đó là tìm được tự do thoát khỏi đại dương đau khổ được gọi là luân hồi này, và đạt được quả vị của một Thanh Văn (Sravaka), một vị Độc Giác Phật (Pratyekabuddha), hay một vị Phật Toàn Giác.
 
-## I. NHỮNG NHÂN TỐ ĐƯA ĐẾN GIẢI THOÁT
+## NHỮNG NHÂN TỐ ĐƯA ĐẾN GIẢI THOÁT
 
 Những nhân tố đưa bạn đến được với giải thoát gồm có như sau: (1) trước tiên, hãy làm cho tâm bạn nhu nhuyễn nương vào bốn pháp chuyển tâm để bạn có thể xoay lưng lại với luân hồi, bắt đầu bằng những hiểu biết về sự khó khăn để tìm được những điều kiện tự do và những thuận duyên (của đời người hiếm quý); và (2) thứ hai, là thực hành tất cả những pháp tu, bắt đầu bằng pháp quy y, vì đây là nền tảng của mọi con
 
@@ -3941,7 +3941,7 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN I
 
 Lợi lạc của mỗi một pháp tu đã được giải thích trong những chương có liên quan đến những pháp tu này.
 
-## II. KẾT QUẢ: BA QUẢ VỊ GIÁC NGỘ
+## KẾT QUẢ: BA QUẢ VỊ GIÁC NGỘ
 
 Dù bạn sẽ chứng đắc trong quả vị của một Thanh Văn, một vị Phật Độc Giác, hay một vị Phật Toàn Giác, thì kết quả sẽ là một sự an lạc, khinh an, thoát khỏi những nẻo đường tràn đầy nguy hiểm và đau khổ của cõi luân hồi. Thật là sung sướng xiết bao!
 
@@ -4058,7 +4058,7 @@ Những người hướng dẫn mù quáng. Đặc biệt, một vị Thầy mà
 
 *Những người dẫn đường như vậy giống cái cối xay bằng gỗ.*
 
-# VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+# THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 Một số người, dù chẳng khác gì những kẻ bình thường,
 Sống dựa trên niềm tin ngu dại của người khác,
@@ -4111,7 +4111,7 @@ Ngài là suối nguồn vô song của thành tựu.
 
 Vì vậy, một vị Thầy chân chính như thế có thể khéo léo hướng dẫn những người bình thường cần Ngài giúp đỡ, cách hành xử hàng ngày của Ngài thích ứng với hành xử của những người bình thường. Nhưng trong thực tế, tuệ giác của Ngài là trí tuệ của một vị Phật, vì thế Ngài hoàn toàn khác biệt với mọi người. Mỗi hành động của Ngài đơn thuần là công hạnh của một bậc giác ngộ thuận theo những người mà Ngài muốn đem lại lợi lạc cho họ. Do đó, Ngài là đấng tôn quý độc nhất vô nhị.
 
-# VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+# THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 Khéo léo chặt đứt những do dự và nghi ngờ, Ngài kiên nhẫn chịu đựng tất cả sự bội ơn và ngã lòng của đệ tử, giống như một người mẹ xử sự với đứa con duy nhất của mình.
 
@@ -4150,7 +4150,7 @@ dẫn dắt trên con đường hạnh phúc,
 Thì đối với những người chân thành tin tưởng nơi Ngài
 Sẽ có những cõi tịnh độ và giải thoát ban rải như mưa.
 
-## II. THEO CHÂN THẦY
+## THEO CHÂN THẦY
 
 *Hỡi thiện nam tử, con phải nghĩ rằng chính mình đang bị bệnh...*
 
@@ -4377,7 +4377,7 @@ Trong tất cả những suối nguồn cao cả nhất của quy y hay của nh
 
 Trong giai đoạn phát triển của pháp Bổn Tôn du già (deity yoga), có rất nhiều hình tướng khác nhau của những vị
 
-## VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+## THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 Bổn Tôn để ta có thể thiền quán, nhưng bản tánh của tất cả các Ngài không là gì khác hơn ngoài chính vị Bổn Sư hay vị đạo sư gốc của bạn. Nếu biết được điều đó, năng lực gia trì sẽ đến thật nhanh chóng. Trong giai đoạn toàn thiện, tất cả những cách thức phát triển trí tuệ đều tuỳ thuộc duy nhất vào năng lực của lòng quy ngưỡng Bổn Sư của bạn và vào năng lực gia trì của Ngài. Điều này bao gồm cả việc trí tuệ sẽ sinh khởi ngay trong bạn từ chính sự chứng ngộ của Thầy. Như vậy, tinh túy của những gì được chứng ngộ trong tất cả những giai đoạn hành trì, bao gồm những chứng ngộ trong hai giai đoạn phát triển và toàn thiện, tất cả đều được thể hiện trong chính vị Thầy. Đó là điều tại sao tất cả Kinh điển và Mật điển đều mô tả Ngài như một Phật trong thân tướng của con người.
 
@@ -4451,7 +4451,7 @@ Một ngày nọ, trong lúc đi tìm kiếm, Ngài đến một nơi hoang vắ
 _________________
 \* Danh hiệu Sadaprarudita có nghĩa là “Thường Xuyên Than Khóc.” Dharmodgata có nghĩa là “Giáo Pháp Vi Diệu.”
 
-# VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+# THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 nhận thức rằng các vị Bồ Tát luôn luôn thiện xảo khi sử dụng phương tiện, và đừng bao giờ đánh mất lòng tin của con."
 
@@ -4535,7 +4535,7 @@ Tilopa đi xuống và hỏi, “Ngươi có đau không?”
 
 Một ngày nọ, Ngài Tilopa ra lệnh cho ông, “Naropa, hãy nhóm lửa lên!”
 
-# VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+# THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 Khi lửa đã bốc cháy, Ngài Tilopa đã chuẩn bị nhiều mảnh tre dài, tẩm dầu và đưa vào lửa để làm cứng chắc.
 
@@ -4726,7 +4726,7 @@ Ngay lập tức chiếc tàu chìm xuống biển. Ngụp lặn vô vọng tron
 
 “Đó là phần thưởng cho cái kiêu mạn vĩ đại của ngươi,” vị Thầy nói. “Nếu ta nỗ lực tích lũy của cải và thị giả thì ta cũng sẽ có được những thứ đó. Nhưng ta đã quyết không làm như vậy.”
 
-# VI. THEO CHÂN MỘT VỊ THẦY TÂM LINH
+# THEO CHÂN MỘT VỊ THẦY TÂM LINH
 
 Vô lượng chư Phật không thể nghĩ bàn đã thị hiện, nhưng lòng đại bi của các Ngài không đủ để cứu chúng ta: chúng ta vẫn còn ở trong đại dương đau khổ của vòng sinh tử luân hồi. Từ xa xưa, vô lượng không thể nghĩ bàn những bậc Đạo Sư vĩ đại đã xuất hiện, nhưng chúng ta không đủ may mắn để được thọ hưởng sự chăm sóc đầy bi mẫn của các Ngài, hay ngay cả được gặp mặt các Ngài. Ngày nay, giáo lý của Đức Phật sắp kết thúc. Năm tình trạng suy đồi càng ngày càng hiển nhiên, và mặc dù có được một đời người hiếm quý, chúng ta vẫn hoàn toàn nằm trong móng vuốt của những ác hạnh của mình, và lầm lạc không biết điều gì nên làm và điều gì nên tránh. Khi chúng ta lang thang như một kẻ mù loà lẻ loi trong cánh đồng hoang thì những thiện hữu tri thức tâm linh của chúng ta, những vị Đạo Sư siêu việt đã nghĩ tưởng tới chúng ta với lòng bi mẫn vô biên, và tuỳ theo nhu cầu (căn cơ) của mỗi người trong chúng ta mà các Ngài thị hiện trong thân tướng con người. Mặc dù trong chứng ngộ thì các Ngài là những vị Phật, nhưng trong hành động thì các Ngài lại hoà hợp với hoàn cảnh của chúng ta. Bằng những phương tiện thiện xảo, các Ngài nhận chúng ta làm đệ tử, giới thiệu cho ta về Giáo Pháp chân chánh tối thượng, khai thị cho ta về những gì nên làm và không nên làm, và chỉ bày chính xác con đường tu tột cùng thâm diệu dẫn tới giải thoát và giác ngộ. Quả thật, các Ngài không khác gì chính Đức Phật; nhưng khi so sánh với Đức Phật thì thiện tâm của các Ngài khi từ bi quan tới chúng ta thậm chí còn vĩ đại hơn. Vì thế, hãy luôn cố gắng theo chân Thầy trong cách thế đúng đắn, với ba loại niềm tin (tín tâm).*
 
@@ -4784,9 +4784,9 @@ Quán tưởng ruộng công đức để quy y theo giáo lý
 
 Quy y là nền tảng của tất cả mọi con đường (của tất cả mọi pháp tu), và được giải thích dưới ba đề mục như sau: làm sao để đến với quy y, quy y như thế nào, và những giới luật và lợi ích của quy y.
 
-## I. LÀM SAO ĐỂ ĐẾN VỚI QUY Y
+## LÀM SAO ĐỂ ĐẾN VỚI QUY Y
 
-### 1. Tín Tâm
+### Tín Tâm
 
 Quy y mở ra cánh cửa đi vào tất cả những giáo lý và phương pháp hành trì. Cũng như thế, chính tín tâm mở ra cánh cổng đưa ta đến với quy y. Do vậy, bước đầu quan trọng trong việc quy y là phải phát triển một tín tâm kiên cố và lâu dài. Tín tâm hay niềm tin gồm có ba loại: niềm tin sống động (vivid faith), niềm tin tha thiết, và niềm tin kiên định.
 
@@ -4933,7 +4933,7 @@ Có lần một đệ tử thỉnh cầu đạo sư Jowo Atisa: “Ngài Jowo, x
 
 Như thế, thật vô cùng cần thiết để có lòng tin cậy kiên cố và tuyệt đối, phát sinh từ một tín tâm và lòng quy ngưỡng phi thường. Điều đó mở ra cánh cửa để thọ nhận quy y.
 
-## 2. Nguyện Lực
+## Nguyện Lực
 
 Có ba mức độ nguyện lực khác nhau để thọ quy y với tín tâm như trên.
 
@@ -4962,7 +4962,7 @@ tới công đức vô biên. Đó cũng là con đường chúng ta nên đi th
 Bởi chúng sinh thì bao la vô tận
 Nên ước nguyện cứu giúp họ cũng bao la vô tận như vậy.
 
-## II. QUY Y NHƯ THẾ NÀO
+## QUY Y NHƯ THẾ NÀO
 
 Theo Phật Giáo Nguyên Thủy, ta quy y (nương tựa) nơi Đức Phật như vị Thầy, nơi Giáo Pháp như con đường, và nơi Tăng Đoàn như những bạn đồng hành trên suốt con đường.
 
@@ -4986,7 +4986,7 @@ ____________________
 
 $^*$ *rgyal po'I rol stabs*: tư thế du hí vương giả, với chân phải duỗi ra một nửa và chân trái xếp vào.
 
-# I. QUY Y - NỀN TẢNG CỦA MỌI CON ĐƯỜNG
+# QUY Y - NỀN TẢNG CỦA MỌI CON ĐƯỜNG
 
 Yeshe Tsogyal thân trắng, đang cầm một lưỡi dao cong và một bình bát làm bằng sọ người.
 
@@ -5196,7 +5196,7 @@ I. QUY Y - NỀN TẢNG CỦA MỌI CON ĐƯỜNG
 
 Ngoài ra, phần lớn mọi người nghĩ rằng chuông và chày* là những đồ vật bình thường. Họ không hiểu rõ rằng chúng là những bảo vật tượng trưng cho Tam Bảo. Chày tượng trưng cho tâm Phật, cho năm trí huệ. Chuông mang hình ảnh của một khuôn mặt, theo ngoại Mật điển thì đó là Đức Tỳ Lô Giá Na (Vairochana), và theo quan điểm của các Mật điển thượng thừa thì đó là Đức Vajradhatvishvari. Nói khác đi, chuông mang hình ảnh của thân Phật. Những chữ chạm khắc trên chuông là tám chủng tự của tám vị phối ngẫu, và bản thân của chuông tượng trưng cho ngữ của Phật, âm thanh của Giáo Pháp. Như vậy, chuông và chày đồng thời đáp ứng mọi tiêu chuẩn đại diện cho thân, khẩu và ý của Đức Phật. Đặc biệt hơn, đây là hai đối tượng bao gồm tất cả các mạn đà la của Kim Cương Mật Thừa, và vì thế được coi là những đối tượng mật nguyện phi thường. Như vậy, nếu bạn thiếu tôn kính với những pháp bảo này thì đó là một lỗi lầm nghiêm trọng. Hãy luôn luôn tôn kính các pháp bảo.
 
-## 2. Lợi Ích Của Quy Y
+## Lợi Ích Của Quy Y
 
 Quy y là nền tảng của mọi công phu tu tập. Chỉ bằng việc quy y là bạn đã gieo trồng hạt giống của giải thoát trong bản thân bạn. Bạn tự rời xa mọi ác hạnh đã tích lũy, và ngày càng phát triển những thiện hạnh. Quy y là nơi nương tựa cho mọi giới nguyện, là suối nguồn của mọi phẩm tánh tốt đẹp. Cuối cùng, quy y sẽ dẫn bạn đến Phật Quả. Và trong suốt thời gian từ nay cho đến ngày đạt được Phật Quả, quy y sẽ bảo đảm cho bạn là bạn sẽ nhận được sự che chở của những vị Trời từ tâm và thực hiện được mọi điều bạn mong ước; bạn sẽ không xa rời tư tưởng của Tam Bảo; bạn sẽ nhớ đến các Ngài từ đời này
 
@@ -5278,7 +5278,7 @@ Những pháp thực hành thuộc loại này làm nhiễm độc Mật Thừa 
 
 Đối với những người không thành tựu những giai đoạn phát triển (generation stage) và giai đoạn toàn thiện (completion stage) và những người không tuân theo các mật nguyện, việc thực hiện những nghi lễ “cúng dường đỏ” gồm máu và thịt không đem lại kinh nghiệm chứng ngộ nào từ các
 
-# I. QUY Y - NỀN TẢNG CỦA MỌI CON ĐƯỜNG
+# QUY Y - NỀN TẢNG CỦA MỌI CON ĐƯỜNG
 
 Bổn Tôn trí tuệ lẫn những Hộ Pháp. Thay vào đó, những vị Trời và ma quỷ ác độc sẽ tụ hội lại để cùng hưởng thụ những vật thực cúng dường và bánh cúng (torma). Dường như họ có thể mang lại một số lợi ích tức thời, nhưng kết quả sau cùng sẽ là vô số những hậu quả không ai mong muốn.
 
@@ -5344,11 +5344,11 @@ Bậc Thầy Vô Song, con đảnh lễ dưới chân Ngài.
 
 Chương này gồm có ba phần: rèn luyện tâm thức nương nơi Tứ Vô Lượng; khơi dậy Bồ Đề Tâm (bodhicitta) -- tức tâm thức hướng tới Giác Ngộ siêu việt; và tu tập theo giới luật của Bồ Đề Tâm trên hai phương diện phát nguyện và thực hành.
 
-## I. RÈN LUYỆN TÂM NƯƠNG NƠI TỨ VÔ LƯỢNG
+## RÈN LUYỆN TÂM NƯƠNG NƠI TỨ VÔ LƯỢNG
 
 Bốn phẩm hạnh vô lượng là lòng từ, bi, hỷ, và xả vô lượng. Lòng từ thường được đề cập đến trước tiên. Nhưng khi ta tuần tự thực hành bốn hạnh này như một phương cách rèn luyện tâm thức, thì chúng ta nên bắt đầu bằng việc phát triển tâm xả (tâm bình đẳng) trước nhất. Nếu không làm như vậy thì bất kỳ lòng từ, bi và hỉ nào mà chúng ta phát triển được cũng sẽ có khuynh hướng thiên lệch và không hoàn toàn thanh tịnh. Do đó, trong trường hợp này, chúng ta bắt đầu bằng thiền định về phẩm tính của tâm xả.
 
-# 1. Thiền Định Về Tâm Xả
+# Thiền Định Về Tâm Xả
 
 Xả (tiếng Tây Tạng là *tang nyom*) có nghĩa là từ bỏ (*tang*) sự thù ghét kẻ thù và sự bám luyến bằng hữu, và giữ một thái độ bình thản (*nyom*) đối với tất cả chúng sinh, thoát khỏi tâm trạng dính mắc với những người thân cận và lòng ác cảm với những người không thân thiết.
 
@@ -5385,7 +5385,7 @@ Mặt khác, có những người mà chúng ta thường xem là thân thiết 
 
 Hơn nữa, không có gì bảo đảm là những người chúng ta coi là đối thủ hôm nay lại không phải là con cái chúng ta trong những đời sau, hay bạn bè hiện tại sẽ không tái sinh làm kẻ thù của chúng ta trong kiếp tới, v.v... Chỉ vì trong một thoáng,
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 ta chấp nhận rằng nhận thức của chúng ta về “kẻ thù” và “bạn bè” là thật có, nên ta tích tập nhiều hành động bất thiện qua lòng tham luyến và sân hận. Tại sao ta lại ôm chặt gánh nặng này để chúng lôi kéo ta, đọa ta xuống những cõi giới thấp?
 
@@ -5395,7 +5395,7 @@ Trước hết, đối với tất cả những người mà bạn hoàn toàn k
 
 Bây giờ, nếu bạn chỉ đơn thuần nghĩ đến mọi người, thù và bạn đều như nhau, trong lòng không có mảy may một cảm xúc đặc biệt nào, không cảm thấy từ bi, cũng không cảm thấy thù ghét hay cảm thấy bất cứ gì khác -- nếu chỉ đơn thuần nghĩ như vậy thì tâm xả đó vẫn không thể nào thay thế được cho tâm xả vô lượng [mà chúng ta muốn phát khởi]. Loại tâm xả chung chung đó là thứ tâm xả không có chánh niệm, không gây ra điều ác nhưng cũng không đem lại lợi lạc. Hình ảnh được dùng để miêu tả một tâm xả chân chính vô lượng vô tận là hình ảnh một bữa tiệc do một hiền nhân vĩ đại chiêu đãi. Khi những đại hiền giả ngày xưa cúng dường những bữa tiệc, các Ngài sẽ mời tất cả mọi người, dù cao hay thấp, mạnh hay yếu, tốt hay xấu, đặc biệt hay bình thường, mà không có bất kỳ phân biệt nào. Tương tự như thế, thái độ của ta đối với tất cả chúng sinh khắp hư không phải là một cảm thức bao la của lòng từ bi, dung chứa tất cả một cách bình đẳng. Hãy rèn luyện tâm thức bạn cho tới khi bạn đạt tới một trạng thái của tâm xả vô lượng y như thế.
 
-## 2. Thiền Định Về Tâm Từ
+## Thiền Định Về Tâm Từ
 
 Qua công phu thiền định về tâm xả vô lượng đã được mô tả như trên, bạn hãy quan tâm tới tất cả chúng sinh trong tam giới với lòng từ rộng lớn tương tự. Lòng từ ái mà bạn cảm thấy đối với tất cả chúng sinh phải giống như lòng từ của những bậc cha mẹ chăm sóc con cái mình. Cha mẹ không để ý tới sự vô ơn bạc nghĩa của con cái, họ gánh chịu mọi gian khổ, hoàn toàn hiến dâng mọi tư tưởng, lời nói, và hành động chỉ để những đứa con của họ được hạnh phúc, sung túc và thoải mái. Cũng thế, trong đời này và tất cả những đời sau của bạn, hãy hiến dâng mọi việc bạn làm, lời nói, hay suy nghĩ của bạn cho sự an lành và hạnh phúc của tất cả chúng sinh.
 
@@ -5426,7 +5426,7 @@ Bất kỳ những gì bạn có thể làm bằng thân, khẩu hay ý để gi
 
 > Tử tế đối với những người từ phương xa tới, những người bị bệnh lâu năm, hay cha mẹ trong tuổi già, tương đương với việc thiền định về tánh Không mà tinh tuý của tánh Không ấy chính là lòng từ bi.
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Cha mẹ chúng ta đã tỏ cho ta thấy tình yêu thương và tâm từ ái bao la tới nỗi nếu chúng ta làm cho cha mẹ mình phải đau khổ lúc về già thì đây là một ác hạnh. Bản thân Đức Phật, để đền đáp lòng tốt của thân mẫu, Ngài đã đi tới tầng Trời thứ Ba Mươi Ba để giảng Pháp cho bà. Có câu nói rằng cho dù chúng ta hầu hạ cha mẹ bằng cách đưa họ đi khắp thế giới trên đôi vai của mình, thì việc ấy vẫn không đền đáp được lòng tốt của cha mẹ. Tuy nhiên, chúng ta có thể đền đáp lòng tốt này bằng việc hướng dẫn cha mẹ đến với giáo lý của Đức Phật. Vì thế, hãy luôn luôn phụng sự cha mẹ bằng tư tưởng, lời nói, và hành động, và cố gắng tìm cách đưa cha mẹ mình đến với Giáo Pháp.
 
@@ -5518,7 +5518,7 @@ II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Hãy suy nghĩ kỹ càng về nỗi khổ của những con vật này. Hãy hình dung chính bạn đang trải qua nỗi khổ đó và xem xét coi chúng ra sao. Hãy lấy tay bịt miệng bạn lại và ngừng thở. Hãy ở trong tình trạng như thế trong một lát. Bạn hãy kinh nghiệm sự đau đớn và hoảng sợ. Khi bạn đã thực sự quán sát điều đó, hãy nghiền ngẫm kỹ lưỡng rằng thật đáng buồn biết bao khi toàn thể chúng sinh đó bị dằn xé bởi những nỗi khổ khủng khiếp như thế mà không có lúc nào được ngơi nghỉ. Giá như bạn có năng lực để ban tặng chúng nơi ẩn náu thoát khỏi mọi thống khổ này!
 
-Các Lạt Ma và tu sĩ là những người được mọi người tin tưởng là có lòng từ bi rộng lớn nhất. Nhưng họ lại chẳng có chút xíu nào tấm lòng ấy. Nói đến chuyện làm cho chúng sinh đau khổ thì quả là họ còn tệ hại hơn cả các gia chủ. Đây là dấu hiệu cho thấy thời đại giáo lý của Đức Phật đang thực sự tới lúc kết thúc. Chúng ta đã đi tới một thời kỳ khi mà những quỷ ma ăn thịt và các yêu tinh hoàn toàn được tôn kính. Trong quá khứ, Bậc Thầy của chúng ta, Đức Thích Ca Mâu Ni, đã từ bỏ vương quốc của một vị Chuyển Luân Thánh Vương.^[130] Cùng với những đệ tử A La Hán của Ngài, Ngài đi chân trần, khất thực với bình bát và cây gậy trong tay. Không những các Ngài đi khất thực mà không có lừa hay ngựa thồ, mà ngay cả Đức Phật cũng không có ngựa để cưỡi. Đó là bởi Ngài cảm thấy rằng làm cho chúng sinh đau khổ không phải là con đường của giáo lý đạo Phật. Không lẽ Đức Phật không đủ tháo vát để tìm cho bản thân mình một con ngựa già để cưỡi?
+Các Lạt Ma và tu sĩ là những người được mọi người tin tưởng là có lòng từ bi rộng lớn nhất. Nhưng họ lại chẳng có chút xíu nào tấm lòng ấy. Nói đến chuyện làm cho chúng sinh đau khổ thì quả là họ còn tệ hại hơn cả các gia chủ. Đây là dấu hiệu cho thấy thời đại giáo lý của Đức Phật đang thực sự tới lúc kết thúc. Chúng ta đã đi tới một thời kỳ khi mà những quỷ ma ăn thịt và các yêu tinh hoàn toàn được tôn kính. Trong quá khứ, Bậc Thầy của chúng ta, Đức Thích Ca Mâu Ni, đã từ bỏ vương quốc của một vị Chuyển Luân Thánh Vương.^ Cùng với những đệ tử A La Hán của Ngài, Ngài đi chân trần, khất thực với bình bát và cây gậy trong tay. Không những các Ngài đi khất thực mà không có lừa hay ngựa thồ, mà ngay cả Đức Phật cũng không có ngựa để cưỡi. Đó là bởi Ngài cảm thấy rằng làm cho chúng sinh đau khổ không phải là con đường của giáo lý đạo Phật. Không lẽ Đức Phật không đủ tháo vát để tìm cho bản thân mình một con ngựa già để cưỡi?
 
 Tuy nhiên, khi những vị tôn kính của chúng ta tổ chức một buổi lễ trong làng, họ xỏ một mẩu dây bện tròn qua cái lỗ được đục ở mõm con trâu yak. Khi được đỡ lên yên, họ kéo bằng cả hai tay mạnh tới nỗi có thể nắm được sợi dây làm bằng lông yak, nó thọc sâu vào mũi con trâu yak, làm con vật đáng thương này đau đớn khủng khiếp đến độ phải chồm lên và phóng vọt tới. Vì thế người ngồi trên lưng nó, với tất cả sức
 
@@ -5609,7 +5609,7 @@ Khi chúng sinh bị hãm hại.
 
 Nếu bạn chỉ dùng thịt và máu của những con vật bị giết để cử hành những nghi thức như nghi thức cầu nguyện những vị Hộ Thần, thì cố nhiên những vị Bổn Tôn trí tuệ và những vị Hộ Pháp, là những bậc Bồ Tát thuần tịnh, sẽ không bao giờ chấp nhận vật thực cúng dường là thịt của chúng sinh bị giết, được bày ra giống như được bày bán trên quầy thịt. Thậm chí các Ngài sẽ không bao giờ lại gần những nơi như thế. Thay vào đó, những tinh linh xấu ác đầy năng lực là những kẻ thích thịt và máu tươi, luôn luôn hăm hở trong việc hãm hại kẻ khác, chúng sẽ tụ hội quanh nơi cúng dường và dự tiệc.
 
-## II. KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Chỉ một thời gian ngắn sau khi một hành giả của những “cúng dường đỏ” như thế thực hiện công việc của mình, người ta có thể thấy được một vài lợi ích nho nhỏ. Nhưng bởi những tinh linh này đang thường xuyên làm hại người khác, nên chúng có thể gây ra những khó khăn và bệnh tật bất ngờ. Một lần nữa, hành giả của những nghi thức “đỏ” sẽ lại xuất đầu lộ diện và cúng dường thịt và máu, và một lần nữa việc đó sẽ giúp ích trong một thời gian ngắn. Đây là cách thức những tinh linh xấu ác và các hành giả của những nghi thức “đỏ” trở thành bạn đồng hành không thể chia cách, luôn luôn hỗ trợ lẫn nhau. Giống như những thú săn mồi rình mò, chúng đi loanh quanh vơ vẩn, hoàn toàn bị ám ảnh bởi nỗi khát khao nhai thịt, gặm xương và luôn luôn tìm kiếm thêm nạn nhân. Bị những tinh linh mê hoặc, các hành giả của những nghi thức như thế sẽ đánh mất ý niệm về sự huyễn ảo của vòng sinh tử luân hồi, đánh mất niềm khao khát giải thoát nào mà có thể họ đã có từ trước. Bất kể niềm tin, tri kiến thanh tịnh hay mối quan tâm nơi Giáo Pháp nào mà một thời họ đã có, tất cả những phẩm tính này sẽ mờ nhạt dần, tới độ ngay cả nếu chính Đức Phật hiện ra bay bổng giữa bầu không trung trước mặt thì điều này cũng chẳng đánh thức được niềm tin trong họ; thậm chí khi thấy một con vật với bộ ruột lòng thòng ra ngoài, việc ấy cũng không thể khơi được chút lòng từ bi nào trong tâm của họ. Họ luôn dáo dác tìm mồi, giống như những kẻ sát nhân la-sát (*raksasa*) lên đường đi chinh phạt, mặt họ hừng hực, rung lên trong cơn thịnh nộ và tỏ vẻ khiêu chiến hung hăng. Họ kiêu căng về năng lực và ân phước của ngôn ngữ của họ, nó xuất phát từ việc họ thân thiết với những tinh linh xấu ác. Ngay khi chết, họ bị hút thẳng vào địa ngục – trừ phi những ác nghiệp của họ chưa đến lúc hoàn toàn trổ quả để họ phải chịu quả báo như vậy. Trong trường hợp này, họ bị tái sinh vào hàng ngũ của một số tinh linh xấu ác chuyên đi
 
@@ -5677,7 +5677,7 @@ Cùng với chồng là một người trong giai cấp chiến sĩ (ksatriya), 
 
 Người mẹ bảo với từng đứa con: “Ta sinh ra con không phải để đi theo dấu chân của cha con. Con được sinh ra để phổ biến giáo lý của Đức Phật. Con phải học Giáo Pháp, và trở thành vị thầy của giáo lý A Tỳ Đàm.”
 
-## II. KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Ngài Vasubandhu (Thế Thân) rời nhà tới Kashmir để học giáo lý A Tỳ Đàm. Ngài Asanga (Vô Trước) tới Núi Kukkutapada, ở đó Ngài bắt đầu thực hành pháp tu của Đức Phạt Di Lặc với hy vọng có linh kiến về Ngài và có thể thỉnh cầu giáo huấn từ Ngài. Sáu năm trôi qua, mà̆c dù thiền định gian khổ, Ngài chẳng có được một giấc mộng lành nào.
 
@@ -5713,7 +5713,7 @@ Ngài mở mắt ra và thấy con chó đã biến mất. Đức Phật Di Lặ
 
 “Không phải là ta không hiện ra cho con thấy. Ta và con chưa bao giờ xa cách nhau. Nhưng vì những ác nghiệp và chướng ngại của con quá mạnh nên con không thể thấy được ta. Nhờ con đã thực hành suốt mười hai năm ròng nên ác nghiệp và chướng ngại đã suy giảm được một ít nên con mới có thể nhìn thấy con chó cái. Ngay bây giờ, nhờ lòng đại bi của con, các chướng ngại của con đã hoàn toàn được tịnh hóa
 
-## II. KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 và con có thể thấy ta bằng đôi mắt của con. Nếu không tin, hãy mang ta trên vai và cho mọi người quanh đây nhìn thấy!”
 
@@ -5771,7 +5771,7 @@ Việc liên tục chú tâm vào những cảm xúc như ghen tị và tranh đ
 
 Hình ảnh được đưa ra cho tâm hoan hỷ vô lượng là hình ảnh một con lạc đà mẹ đi tìm đứa con thất lạc của nó. Trong tất cả các thú vật, lạc đà được coi là những bà mẹ âu yếm con nhất. Do đó nếu một lạc đà mẹ bị mất con thì nỗi đau buồn
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 của nó sẽ rất dữ dội. Khi tìm lại được con thì nó vui mừng vô hạn. Đó là loại hoan hỷ mà bạn nên cố gắng phát triển.
 
@@ -5820,7 +5820,7 @@ Ngay lập tức một cầu vồng xuất hiện và một trận mưa hoa rơi
 
 Con đường và công hạnh sẽ xấu nếu những tư tưởng xấu là như thế nào?
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Có một lần, một người hành khất nằm ngay cổng hoàng cung và nghĩ: “Ta ước mong nhà vua bị cắt đầu, và ta có thể chiêm trọn nơi này!”
 
@@ -5848,9 +5848,9 @@ Nếu bạn học tập để luôn luôn chỉ có những tư tưởng tốt l
 
 Đừng chỉ biết vội vã mà không thẩm xét những tư tưởng và cảm xúc của bạn, và cũng đừng thực hiện một cuộc phô bày vĩ đại các hoạt động đức hạnh như: lễ lạy, đi nhiễu, cầu nguyện, tụng niệm thần chú v.v... Thay vào đó, điều quan trọng là luôn kiểm soát thái độ [động lực] của bạn và trau dồi lòng nhân ái.
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM
+## KHƠI DẬY BỒ ĐỀ TÂM
 
-### 1. Phân Loại Bồ Đề Tâm Dựa Trên Ba Mức Độ Dũng Cảm
+### Phân Loại Bồ Đề Tâm Dựa Trên Ba Mức Độ Dũng Cảm
 
 #### 1.1 SỰ DŨNG CẢM CỦA MỘT VỊ VUA
 
@@ -5870,13 +5870,13 @@ Những người chăn cừu lùa bầy cừu của họ đi phía trước đ�
 
 Cách thức của vị vua, được gọi là “khơi dậy Bồ Đề Tâm với ước nguyện lớn lao,” là cách ít can đảm nhất trong ba phương cách. Cách của người chèo thuyền, gọi là “khơi dậy Bồ Đề Tâm với trí tuệ thiêng liêng” thì dũng cảm hơn. Người ta nói Đức Di Lặc (Maitreya) khơi dậy Bồ Đề Tâm theo cách này. Cách của người chăn cừu, được gọi là “khơi dậy Bồ Đề Tâm không gì so sánh được” là cách dũng đảm nhất. Người ta nói đó là cách Đức Văn Thù (Manjusri) đã khơi dậy Bồ Đề Tâm.
 
-## 2. Phân Loại Theo Các Địa Bồ Tát
+## Phân Loại Theo Các Địa Bồ Tát
 
 Trên con đường vun bồi tích lũy công đức và hợp nhất phước huệ, khơi dậy Bồ Đề Tâm được gọi là “phát khởi Bồ Đề Tâm bằng cách phát nguyện.” Từ sơ địa cho tới địa Bồ Tát thứ bảy, cách thức khơi dậy Bồ Đề Tâm được gọi là “phát khởi Bồ Đề Tâm nương vào tác ý hoàn toàn thanh tịnh.” Trên ba địa thanh tịnh, khơi dậy Bồ Đề Tâm được gọi là “phát khởi Bồ Đề Tâm hoàn toàn thuần thục,” và ở địa Phật Quả, là “phát khởi Bồ Đề Tâm vô chướng ngại”
 
 II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
-## 3. Phân Loại Theo Tính Chất Của Bồ Đề Tâm
+## Phân Loại Theo Tính Chất Của Bồ Đề Tâm
 
 Có hai loại Bồ Đề Tâm: Bồ Đề Tâm tương đối và Bồ Đề Tâm tối thượng.
 
@@ -5896,7 +5896,7 @@ Trong *Nhập Bồ Tát Hạnh*, Ngài Tịch Thiên (Santideva) có nói về h
 
 Hãy lấy một ví dụ về một cuộc du hành tới Lhasa. Bước đầu tiên là có ý định: "Tôi sắp đi tới Lhasa." Niệm tưởng ban đầu tương ứng với ý định: "Tôi sắp làm bất cứ điều gì để bảo đảm rằng tất cả chúng sinh sẽ đạt được trạng thái Phật Quả viên mãn," là phương diện ý định của việc khơi dậy Bồ Đề Tâm.136
 
-#### 3.1.2. Áp dụng thực hành (Bồ Đề Tâm Hạnh):
+#### Áp dụng thực hành (Bồ Đề Tâm Hạnh):
 
 Sau đó bạn chuẩn bị ngựa và lương thực cần thiết, bắt đầu lên đường và thực sự du hành tới Lhasa. Tương tự như thế, bạn quyết định thực hành bố thí, trì giới, nhẫn nhục, tinh tấn, thiền
 
@@ -5908,7 +5908,7 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN II
 
 Cả hai phương diện ý định và áp dụng thực hành đều là Bồ Đề Tâm tương đối.<sup>138</sup> Nhờ tu tập một thời gian dài nương nơi Bồ Đề Tâm tương đối trên con đường tích lũy và hợp nhất, cuối cùng bạn đi tới con đường của cái thấy (kiến), ở đó bạn có một trực nghiệm chân thực về chân như, trạng thái như nhiên của vạn pháp. Đây là trí tuệ siêu vượt mọi tạo tác, là chân lý của tánh Không. Vào lúc đó, bạn khơi dậy Bồ Đề Tâm tối thượng hay Bồ Đề Tâm viên mãn.<sup>139</sup>
 
-## 4. Thọ Giới Nguyện Bồ Đề Tâm<sup>140</sup>
+## Thọ Giới Nguyện Bồ Đề Tâm<sup>140</sup>
 
 Nhờ năng lực của thiền định mà ta đạt được Bồ Đề Tâm tối thượng đích thực, và điều này không tuỳ thuộc vào các nghi thức. Tuy nhiên, để phát triển Bồ Đề Tâm tương đối, là người sơ cơ, chúng ta cần phải tuân theo một số thủ tục, một số nghi thức mà qua đó chúng ta có thể thọ giới nguyện trong sự hiện diện của một vị Thầy tâm linh. Sau đó, chúng ta cần liên tục làm tươi mới giới nguyện đó qua các công phu và nghi thức thọ giới tương tự, và lập đi lập lại nhiều lần khiến cho Bồ Đề Tâm mà chúng ta đã khơi dậy không bị tàn lụi, trở nên càng lúc càng mãnh liệt hơn.
 
@@ -5962,11 +5962,11 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN II
 
 ý nghĩa vào trong tâm thì hoàn toàn vô ích. Thọ nhận giới nguyện Bồ Đề Tâm trước sự hiện diện của Chư Phật và Bồ Tát, và sau đó không trì giữ lời nguyện ấy thì đúng là lừa gạt các Ngài. Không có lỗi lầm nào tệ hại hơn thế. Vì thế cũng đừng lừa gạt chúng sinh – hãy luôn cố gắng nuôi dưỡng Bồ Đề Tâm.
 
-## III. RÈN LUYỆN THEO GIỚI LUẬT CỦA BỒ ĐỀ TÂM
+## RÈN LUYỆN THEO GIỚI LUẬT CỦA BỒ ĐỀ TÂM
 
 Đối với Bồ Đề Tâm nguyện [là tác ý muốn phát triển Bồ Đề Tâm], việc tu tập gồm có ba giai đoạn: coi người khác ngang bằng với mình, hoán đổi mình và người khác, và coi người khác quan trọng hơn chính mình. Đối với Bồ Đề Tâm hạnh, việc tu tập bao gồm việc thực hành sáu pháp toàn thiện siêu việt (lục độ ba la mật).
 
-### 1. Bồ Đề Tâm Nguyện và Giới Luật
+### Bồ Đề Tâm Nguyện và Giới Luật
 
 #### 1.1 COI NGƯỜI KHÁC NGANG BẰNG VỚI MÌNH
 
@@ -6090,7 +6090,7 @@ Shangshungpa nói với Dodepa: “Ông là người lớn tuổi hơn, ông nê
 Nhưng Dodepa trả lời: “Ông uyên bác hơn. Ông nên làm người kế vị!”
 Mặc dù cả hai nhìn nhau bằng tri giác thanh tịnh, Chekawa giải thích việc họ không tán thành việc kế thừa là một sự thiếu sót và cho rằng cả hai đều không phải là người trì giữ giáo lý của Ngài Langri Thangpa. Ông cố gắng tìm cho ra người trì giữ xuất sắc nhất, và mọi người nói với ông rằng người đó là Sharawa.
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Sharawa đang ban một giáo lý gồm nhiều quyển sách cho hàng ngàn người trong Tăng đoàn. Chekawa lắng nghe Ngài trong vài ngày, nhưng không nghe Ngài nói một lời nào về giáo lý mà ông đang tìm kiếm.
 
@@ -6186,7 +6186,7 @@ Atisa (982 - 1054)
 
 Học giả Ấn Độ vĩ đại của đại học viện Vikramasila, đã trải qua mười năm cuối đời mình tại Tây-Tạng, ở đó Ngài giảng dạy giáo lý chú trọng vào hai pháp môn căn bản là (1) quy y và (2) rèn luyện tâm thức nương vào lòng từ và bi.
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 Một ngày nọ, nhà vua quyết định tổ chức một lễ cúng dường lớn và mời nhiều vị khách, trong số họ có risi Brighu và một vị vua tên Dusyanta, Khó-Kham Nhẫn. Khi ấy Vua Trời Indra (Đế Thích) muốn thử ý định của Vua Chỏm Ngọc nên mang thân tướng của một Dạ Xoa (raksasa). Ông nhảy ra khỏi đồ cúng lửa và đi tới nhà vua, yêu cầu thực phẩm và nước uống. Nhà vua tăng Ông đủ loại món ăn và thức uống, nhưng Ông từ chối tất cả.
 
@@ -6272,7 +6272,7 @@ Và đó là điều đã xảy ra. Quần thần của Ngài van nài Ngài tr�
 
 Nhà Vua trở về cung điện, và đem lại lợi ích và hạnh phúc cho thần dân của Ngài.
 
-## 2. Bồ Đề Tâm Hạnh: Nương Theo Giới Hạnh Của Sáu Pháp Toàn Thiện Siêu Việt (Lục độ ba-la-mật)
+## Bồ Đề Tâm Hạnh: Nương Theo Giới Hạnh Của Sáu Pháp Toàn Thiện Siêu Việt (Lục độ ba-la-mật)
 
 Năm pháp đầu tiên trong sáu pháp toàn thiện siêu Việt (lục độ ba-la-mật hay sáu ba-la-mật) – bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định – bao gồm tất cả các phương tiện thiện xảo khác nhau. Pháp thứ sáu, trí tuệ, thuộc về pháp vun bồi trí huệ nguyên sơ.147
 
@@ -6311,7 +6311,7 @@ Mặt khác, nếu bạn để cho mình trở thành kẻ nô lệ cho tính th
 ---
 # xem Phần Một, Chương Bốn, Mục I, tiết 2.2.2 Những kinh nghiệm tương tự với nguyên nhân.
 
-## II. KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
+## KHƠI DẬY BỒ ĐỀ TÂM, GỐC RỄ CỦA ĐẠI THỪA
 
 lại để bù đắp vào, hoặc tiền của ấy phải đến từ một nơi nào khác.
 
@@ -6485,7 +6485,7 @@ Hãy luôn luôn khiêm tốn, ăn mặc giản dị, và đối xử tôn kính
 
 2.3.2 Nhẫn nhục chịu đựng những gian khổ vì Đạo Pháp (Pháp Nhẫn)
 
-## II. KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỂ CỦA ĐẠI THỪA
+## KHƠI DẠY BỒ ĐỀ TÂM, GỐC RỂ CỦA ĐẠI THỪA
 
 Vì lợi ích của việc thực hành Đạo Pháp, bạn nên quên đi cái nóng, lạnh và mọi khó khăn khác. Trong các Mật điển có nói:
 
@@ -7475,7 +7475,7 @@ Vì thế, để cứu chữa tất cả mọi vi phạm, lỗi lầm, và các 
 
 *Trước hết, tốt nhất là giữ cho không bị nhơ bẩn bởi các ác hạnh, nhưng một khi ác hạnh đã xảy ra, thì điều quan trọng là phải sám hối.*
 
-# III. THIỀN QUÁN KIM CANG TÁT ĐỎA (VAJRASATTVA)
+# THIỀN QUÁN KIM CANG TÁT ĐỎA (VAJRASATTVA)
 
 Việc vi phạm các mật nguyện Kim Cương Thừa thì dễ sửa chữa, bởi lẽ chúng có thể được tịnh hóa bằng pháp sám hối. Trong truyền thống Thanh Văn, mắc phạm một tội của giới Ba La Đề Mộc Xoa$^{198}$ thì giống như đập vỡ một cái bình bằng đất nung: đơn giản là không có cách để vá sửa được nữa. Còn làm vỡ bể các giới nguyện Bồ Tát thì giống như làm bể một đồ vật bằng kim loại quí. Một đồ vật như thế có thể được vá lành nếu giao được cho một thợ vàng khéo léo. Tương tự như vậy, việc các vi phạm giới nguyện có thể được tịnh hóa với sự trợ giúp của một bậc thiện tri thức. Đối với các giới nguyện Kim Cương Thừa, việc mắc phạm vào các sa ngã thì giống như việc làm mẻ một vật bằng kim khí quí báu. Ta có thể hoàn toàn tự tịnh hóa việc sai phạm đó, chỉ đơn giản bằng cách sám hối, dựa vào sự hỗ trợ của Bổn Tôn, câu minh chú, và định. Nếu lỗi lầm được sám hối ngay lập tức thì việc tịnh hóa thật dễ dàng. Nếu trì hoãn càng lâu dài thì lỗi lầm càng lớn, và sự sám hối càng thêm khó khăn. Nếu trì hoãn hơn ba năm, thì không sám hối được sa ngã đó. Ngay cả nếu có sám hối thì cũng không tịnh hoá được.
 
@@ -7517,7 +7517,7 @@ Ngài thấu suốt rằng trong viên mãn chẳng có gì để thiền địn
 Ngài thấy tương đối và viên mãn thảy hợp nhất,* nhưng Ngài vẫn tinh tấn thực hành.
 Đạo Sư Vô Song, con đảnh lễ dưới chân Ngài.
 
-## I. SỰ CẦN THIẾT CỦA VIỆC VUN BỒI HAI BỒ CÔNG ĐỨC
+## SỰ CẦN THIẾT CỦA VIỆC VUN BỒI HAI BỒ CÔNG ĐỨC
 
 Ta không thể đạt được sự thuần tịnh hỗ tương$^{200}$ của Phật Quả hoặc hoàn toàn thấu suốt chân lý của tánh Không mà không hoàn tất việc vun bồi hai bồ công đức (phước đức và trí tuệ). Như trong Kinh điển có nói:
 
@@ -7834,7 +7834,7 @@ Bây giờ hãy nói đến một pháp tu ngắn gọn là pháp cúng dường
 _________________
 (*) Tên của pháp thực hành được bàn đến ở đây là *gcod*, phiên âm là “Chö” (âm Việt: sẽ rất gần với âm ‘chút’). Ý nghĩa căn bản của “Chö” là “chặt đứt.” Trong chương này, “Chö” luôn luôn được dùng với ý nghĩa riêng biệt là tiêu diệt, chặt đứt, tiệt trừ, cắt đứt các ý niệm. Chúng tôi đã dịch từ này trong nhiều cách khác nhau tùy theo văn cảnh. Khi “Chö” xuất hiện như tên của pháp thực hành, chúng tôi để mặc mà không dịch, người đọc cần thấu hiểu phạm vi ý nghĩa hàm ý trong đó.
 
-# I. THÂN THỂ NHƯ MỘT PHẨM VẬT CÚNG DƯỜNG
+# THÂN THỂ NHƯ MỘT PHẨM VẬT CÚNG DƯỜNG
 
 Từ “kusali” có nghĩa là người hành khất. Để vun bồi phước đức và trí huệ, các hành giả du già (yogi) – chẳng hạn như là những ẩn sĩ sống trong núi non – là những vị đã từ bỏ cuộc đời bình thường, họ dùng hình thức quán tưởng để cúng dường thân thể của chính họ khi không có được các vật sở hữu nào khác để có thể dâng lên cúng dường.
 
@@ -7856,7 +7856,7 @@ V. KUSALI - PHÁP TÍCH TỤ CÔNG ĐỨC CỦA KẺ HÀNH KHẤT
 Nên con đã bám luyến vào thân xác yêu quý này.218
 Con sám hối điều này với Hóa Thân của Mẹ.219
 
-## II. PHÁP TU CÚNG DƯỜNG THÂN XÁC
+## PHÁP TU CÚNG DƯỜNG THÂN XÁC
 
 Trước tiên, nếu bạn quen thuộc với pháp quán tưởng, bạn có thể chọn cách phóng tâm thức của bạn thẳng vào không gian và quán tưởng tâm thức của bạn lập tức hiện ra như là Bà Mẹ Chân Chính Sắc Đen Phẫn Nộ.220 Nếu bạn không quen quán tưởng thì hãy tưởng tượng trong trái tim bạn giọt tinh túy của tâm thức bạn trong thân tướng của Bà Mẹ Phẫn Nộ. Bà đang nhảy múa lắc lư, bàn tay phải vung cao một lưỡi dao cong lên không trung, và bàn tay trái cầm một bình bát làm bằng sọ người đầy máu, giơ cao ở phía trước ngực ngay khoảng trái tim. Cái đầu kêu eng éc của một con lợn cái màu đen nhô ra từ phía sau tai phải của Bà. Bà mặc y phục của một thiên nữ phẫn nộ.
 
@@ -7889,7 +7889,7 @@ Hãy quán tưởng trên bầu trời trước mặt bạn một chiếc ngai c
 
 Phía dưới bình bát sọ người, hãy quán tưởng tất cả mọi chúng sinh trong sáu cõi và tam giới– trong số ấy có các vị khách chính của bạn là tám mươi ngàn loại chúng sinh gây ra chướng ngại, mười lăm đại ma quỷ săn bắt trẻ con, và tóm lại, tất cả những kẻ gây ra chướng ngại và những người mà bạn mắc nợ nghiệp, ngập đầy như vô lượng vô số những hạt bụi trong một tia nắng.
 
-## 1. Bữa Tiệc Trắng Dành Cho Thượng Khách
+## Bữa Tiệc Trắng Dành Cho Thượng Khách
 
 Bây giờ hãy quán tưởng rằng vị Thầy gốc của bạn, các Đạo Sư dòng truyền thừa và tất cả thánh hội chư Phật và Bồ Tát ở trên đầu vị Thầy, tất cả đều hút lấy chất cam lồ bằng lưỡi của các Ngài – lưỡi ấy có hình dạng như những cái ống chày kim cương rỗng. 225 Kết quả của việc quán tưởng này là bạn thành tựu pháp tu tích lũy công đức, giải thoát khỏi các chướng ngại và những giới nguyện mà bạn đã vi phạm hay những thệ nguyện mà bạn
 
@@ -7901,7 +7901,7 @@ Các Bổn Tôn (yidam) và các vị Hộ Phật (deity) của bốn và sáu c
 
 Bây giờ các vị Không Hành nam (daka), Không Hành nữ (dakini), Bảy Mươi Lăm Vị Hộ Pháp Vinh Quang và tất cả các vị Hộ Pháp khác cũng hút phần cam lồ dành riêng cho họ qua những chiếc lưỡi rỗng bằng ánh sáng của họ. Bạn thành tựu pháp tu tích lũy công đức và thoát khỏi mọi chướng ngại; tất cả các chướng ngại và hoàn cảnh bất lợi đối với Pháp và đối với những thành tựu giác ngộ thảy đều được tẩy trừ. Tất cả những hoàn cảnh thuận lợi và những điều tốt đẹp mà bạn tìm kiếm được nhân bội phần lên.
 
-## 2. Bữa Tiệc Trắng Dành Cho Các Vị Khách Ở Dưới Thấp
+## Bữa Tiệc Trắng Dành Cho Các Vị Khách Ở Dưới Thấp
 
 Kế đó, nếu bạn đã thuần thục trong việc quán tưởng như trên thì hãy tiếp tục quán tưởng chính bạn là Bà Mẹ Chân Chính Sắc Đen Phẫn Nộ, và từ trái tim bạn phóng tỏa ra vô số những vị Không Hành nữ (dakini) đang biểu dương các hoạt động - các dakini này có sắc trắng, vàng, đỏ, xanh lá cây và xanh dương, giống như vô số những hạt bụi nhảy múa trong những tia nắng mặt trời. Hãy tưởng tượng các vị ấy giúp cho tất cả chúng sinh khắp sáu cõi và trong tam giới được an dịu
 
@@ -7911,11 +7911,11 @@ và hài lòng, vì các vị ấy đã ban tặng cho mỗi chúng sinh một b
 
 Nếu bạn thiếu kinh nghiệm trong việc quán tưởng, hãy tưởng tượng rằng chính bạn là Bà Mẹ Sắc Đen Phẫn Nộ – bạn sử dụng bình bát sọ người trong bàn tay trái của bạn để múc nước cam lồ ra khỏi chiếc sọ lớn rồi tung rải nước cam lồ ấy như mưa, cho những giọt cam lồ rơi xuống khắp nơi trong sáu cõi và trong tam giới của sinh tử luân hồi. Tất cả mọi chúng sinh đều uống nước cam lồ ấy và cảm thấy hoàn toàn thỏa mãn.
 
-## 3. Bữa Tiệc Đa Dạng Cho Thượng Khách
+## Bữa Tiệc Đa Dạng Cho Thượng Khách
 
 Một lần nữa, hơi bốc lên từ chất cam lồ được nấu sôi, tạo ra những đám mây cúng dường không thể nghĩ bàn. Hãy cúng dường những đám mây ấy cho các thượng khách: nước tinh khiết để uống và rửa chân, hoa, hương nhang, đèn, nước hoa, thực phẩm và âm nhạc, tám biểu tượng kỳ diệu và bảy báu vật tượng trưng của vương quyền, các dù lọng, cờ chiến thắng, màn trướng, bánh xe vàng với một ngàn cây căm, các ốc xà cừ trắng xoắn về bên phải, và thêm nhiều thứ nữa. Kết quả là bạn và tất cả chúng sinh thành tựu các pháp tích lũy công đức và tất cả mọi chướng ngại đều được tẩy sạch.
 
-## 4. Bữa Tiệc Đa Dạng Dành Cho Các Vị Khách Ở Dưới Thấp
+## Bữa Tiệc Đa Dạng Dành Cho Các Vị Khách Ở Dưới Thấp
 
 Bây giờ đến các vị khách ở dưới thấp, là tất cả chúng sinh ở sáu cõi luân hồi sinh tử. Bất kỳ thứ gì mà mỗi chúng sinh trong số đó ham muốn, bất kỳ điều gì mỗi chúng sinh ao ước, tất cả
 
@@ -7967,7 +7967,7 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN II
 
 tới khi họ chẳng còn chút gì tốt lành trong họ. Những phẩm vật cúng dường cao như núi có thể được chất chồng trên người họ, hoàn toàn chỉ là những món nợ nghiệp trong tương lai, và thậm chí cũng không đem lại cho họ điều gì tốt lành trong đời này. Cuối cùng họ nhận ra rằng ngay cả việc tích cóp để đủ ăn đủ mặc cũng là việc rất khó. Rồi những gì họ có thì họ không thể nào đem ra sử dụng. Khi chết, chắc chắn họ sẽ tái sinh trong một địa ngục phù du hay một vài cảnh giới như thế, như chúng ta đã đề cập đến (trong các chương trước).228
 
-## III. Ý NGHĨA CỦA PHÁP *Chö*
+## Ý NGHĨA CỦA PHÁP *Chö*
 
 Những chúng sinh gọi là tinh linh bị tiêu diệt trong pháp *Chö* không ở đâu xa. Họ ở trong chúng ta. Tất cả mọi ảo tưởng mà chúng ta nhận thấy xuất hiện ra, trong hình thức của các tinh linh bên ngoài chúng ta (ngoại ma), là bởi chúng ta không diệt trừ được tánh tự phụ (hay ngã mạn) 229 trong việc tin tưởng ở một cái “tôi” và chấp vào cái “ngã.” Như Machik đã nói:
 
@@ -8104,7 +8104,7 @@ Ngài đã tu tập trải qua bao gian khổ lớn lao;
 Cuối cùng, tâm Ngài và tâm của Đạo Sư đã hợp nhất, và Ngài thừa kế dòng truyền thừa.
 *Bậc Thầy Vô Song, con đảnh lễ dưới chân Ngài.*
 
-## I. LÝ DO CÓ PHÁP BỔN SƯ DU GIÀ (Guru Yoga)
+## LÝ DO CÓ PHÁP BỔN SƯ DU GIÀ (Guru Yoga)
 
 Để có thể thực hành Chân Pháp, điều tối quan trọng trước tiên là phải đi tìm một vị thiện tri thức chân chính, một vị Chân Sư với tất cả các phẩm hạnh cần thiết. Sau đó bạn cần tuân theo từng giáo huấn của Ngài, khẩn cầu Ngài từ tận đáy lòng bạn và coi Ngài như một vị Phật đích thực. Như một trong các Kinh điển có nói:
 
@@ -8163,7 +8163,7 @@ Là một lời cầu nguyện độc nhất gửi tới Thầy ta.
 
 Và trong *Mật Điển Trình Tự Pháp Tu A-Ti Du Già* có nói:
 
-# VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+# PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Bất kỳ ai thiền định về bậc Thầy từ ái của mình
 Trên đỉnh đầu họ,
@@ -8232,17 +8232,17 @@ LỜI VÀNG CỦA THẦY TÔI, PHẦN II
 
 kỳ quan trọng là bạn hãy hiến mình cho pháp tu này từ tận đáy lòng sâu thẳm.
 
-## II. LÀM THẾ NÀO ĐỂ THỰC HÀNH PHÁP BỔN SƯ DU GIÀ
+## LÀM THẾ NÀO ĐỂ THỰC HÀNH PHÁP BỔN SƯ DU GIÀ
 
 Phần thực hành chính yếu của pháp tu Bổn Sư Du Già thâm diệu gồm có ba giai đoạn: quán tưởng ruộng công đức, cúng dường thất chi phổ hiền (seven-branch offering) và cầu nguyện với lòng tin chí thành.
 
-### 1. Quán Tưởng Ruộng Công Đức
+### Quán Tưởng Ruộng Công Đức
 
 Để có thể chuyển hóa nhận thức của bạn về thế giới này, việc ấy đòi hỏi một tâm thức mạnh mẽ và khai phóng. Vì thế hãy bắt đầu bằng việc quán tưởng tất cả mọi thứ mà bạn có thể nhìn thấy trong tầm nhìn xa rộng của bạn chính là Cung Điện Liên Hoa Quang, với đầy đủ những đường nét đặc thù của một cung điện.
 
 Hãy quán tưởng chính bạn ở ngay trung tâm của cung điện, và thấy rằng bạn đang hiển lộ những đặc tánh tự nhiên của Thiên Nữ Trí Tuệ (dakini) Yeshe Tsogyal. Việc quán tưởng như trên đảm bảo rằng bạn sẽ là một bình chứa thích hợp cho các lễ quán đảnh, sẽ giúp khơi dậy trí huệ nguyên sơ của đại lạc và tánh Không, và sẽ liên kết được với những hướng dẫn mà vị Thiên Nữ ấy đã được thọ nhận từ bậc Sư Phụ.^242 Theo hình tướng thì thật ra, bạn phải quán chính bản thân bạn là vị Hộ Phật Kim Cang Thủ (Vajrayogini). Đấng Vajrayogini có sắc tướng màu đỏ, với một khuôn mặt, hai tay và ba mắt. Vajrayogini đang tha thiết hướng mắt nhìn vào trái tim của vị Thầy –"tha thiết" ở đây diễn tả một cảm giác nóng lòng, không thể kiên nhẫn chờ đợi trong việc hoà nhập với Thầy. Ngài là suối nguồn duy nhất của mọi hỉ lạc. Sử dụng bàn tay phải,
 
-# VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+# PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Vajrayogini đang đánh vào một cái trống nhỏ làm sọ người được giơ cao lên trong không trung, đánh thức chúng sinh ra khỏi giấc ngủ vô minh và lầm lạc. Bàn tay trái đặt lên hông, và cầm một lưỡi dao cong chặt đứt gốc rễ của tam độc. Vajrayogini không mặc y phục ngoại trừ những vật dụng bằng xương và các vòng hoa. Vajrayogini thị hiện ra trước mặt ta nhưng đó chỉ là giả hợp, không có thực chất, giống như một chiếc cầu vồng ở giữa bầu trời.
 
@@ -8311,7 +8311,7 @@ xuống tới:
 
 Khi bạn tụng đọc những dòng này, hãy tưởng tượng rằng tất cả các Bổn Tôn và Cung Điện Liên Hoa Quang ở Núi Đồng Đỏ Huy Hoàng như thực sự xuất hiện và tan hoà vào các Bổn Tôn thệ nguyện và vào cung điện <sup>248</sup> mà bạn đã quán tưởng, tất cả trở thành một như nước đổ vào với nước.
 
-## 2. Cúng Dường Thất Chi Phổ Hiền
+## Cúng Dường Thất Chi Phổ Hiền
 
 Con đường Kim Cương Thừa bao gồm nhiều phương pháp tu tập đa dạng, và không phải trải qua các gian khổ lớn lao. Con đường này được dành cho những người có căn cơ sâu sắc. Nếu chúng ta bền bỉ tu luyện bản thân để tích lũy công đức và trí tuệ với một quyết tâm mạnh mẽ, mọi sự lẽ ra phải mất cả một đại kiếp để tích lũy qua con đường hành trì sáu ba la mật, nhưng nay theo con đường của Kim Cương Thừa thì ta có thể thành tựu chỉ trong khoảnh khắc, và có thể đạt được giải thoát chỉ trong một đời.
 
@@ -8319,7 +8319,7 @@ Không còn gì phải nghi ngại vì thửa ruộng công đức tối hảo d
 
 2.1 LỄ LẠY,<sup>250</sup> PHƯƠNG PHÁP ĐỐI TRỊ TÁNH KIÊU NGẠO
 
-## VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+## PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Đối với pháp môn lễ lạy này, hãy quán tưởng là bạn đang phân thân thành một trăm, một ngàn, rồi thành ra vô số thân thể như thân thể bạn hiện nay, nhiều như vô lượng những hạt bụi trong thế giới. Đồng thời hãy quán tưởng rằng tất cả chúng sinh vô lượng như không gian vô lượng đang lễ lạy cùng bạn. Những câu tụng đọc được sử dụng trong phần này là:
 
@@ -8348,7 +8348,7 @@ Và *Kho Báu Thiện Đức* có nói:
 > Đôi bàn tay chụm lại như một búp hoa
 > Và gắn liền với nhau như chiếc hộp đựng xá lợi.
 
-Hãy chắp hai bàn tay lại và đặt trên đỉnh đầu bạn, rồi đặt ở yết hầu (cổ họng) và đặt nơi tim bạn để tịnh hóa các chướng ngại của thân, khẩu và ý của bạn. Rồi bạn hạ người xuống trên nền nhà, chạm vào nền nhà ở năm điểm trên thân thể là trán, hai lòng bàn tay và hai đầu gối,^[252] để tịnh hóa các chướng ngại của ngũ độc và nhận được năng lực gia trì cho thân, khẩu, ý, phẩm hạnh và hoạt động. Sau đó hãy đứng
+Hãy chắp hai bàn tay lại và đặt trên đỉnh đầu bạn, rồi đặt ở yết hầu (cổ họng) và đặt nơi tim bạn để tịnh hóa các chướng ngại của thân, khẩu và ý của bạn. Rồi bạn hạ người xuống trên nền nhà, chạm vào nền nhà ở năm điểm trên thân thể là trán, hai lòng bàn tay và hai đầu gối,^ để tịnh hóa các chướng ngại của ngũ độc và nhận được năng lực gia trì cho thân, khẩu, ý, phẩm hạnh và hoạt động. Sau đó hãy đứng
 
 VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
@@ -8427,7 +8427,7 @@ Dù khả năng cúng dường của ta ra sao thì chư Phật và Bồ Tát v�
 
 Trước tiên, hãy sám hối bằng việc suy tưởng như sau: "Với lòng hổ thẹn và ân hận mãnh liệt, con phát lồ sám hối việc
 
-# VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+# PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 con đã phá giới và sám hối những ác hạnh của con, những gì con còn nhớ và những gì con đã quên, tất cả những hành vi tiêu cực không thể tưởng tượng nổi mà con đã từng làm trong tất cả các kiếp sống trong vòng sinh tử từ vô thủy: mười ác hạnh của thân, khẩu và ý, năm tội bị quả báo tức thời (ngũ nghịch trọng tội) và năm tội nặng gần bằng ngũ nghịch trọng tội, bốn lỗi lầm nghiêm trọng, tám hành vi độc ác, tội lạm dụng tiền của được hiến cúng cho Tam Bảo và v.v... Từ giờ trở đi, con sẽ không bao giờ lặp lại những hành vi xấu ác này."
 
@@ -8483,7 +8483,7 @@ Nhưng không thể đo lường được với công đức của việc tùy h
 
 Hãy luôn luôn hoan hỉ trước điều tốt mà những người khác đã làm, vì hạnh hoan hỉ rất dễ thực hiện và thật lợi lạc.
 
-## 2.5. KHẨN CẦU CHƯ PHẬT CHUYỂN PHÁP LUÂN$^{260}$
+## KHẨN CẦU CHƯ PHẬT CHUYỂN PHÁP LUÂN$^{260}$
 
 Hãy tưởng tượng trước mặt bạn hiện ra tất cả chư Phật và Bồ Tát, chư Đạo Sư và tất cả những bậc thầy có thể đảm đương gánh nặng to lớn để làm lại lợi lạc cho chúng sinh. Hãy tưởng tượng rằng các Ngài đã chán ngán vì thái độ vô ơn và ngã lòng của những chúng sinh đó, và các Ngài không có ý định giảng dạy gì nữa hết mà sẽ an trụ vĩnh viễn trong trạng thái an bình. Bạn hóa hiện thành hàng trăm và hàng ngàn triệu thân, hãy cúng dường bánh xe, châu báu và các báu vật khác cho toàn thể chư vị, và khẩn thiết kêu nài các Ngài hãy chuyển Pháp Luân với những lời nguyện sau đây:
 
@@ -8641,7 +8641,7 @@ Khi đã đến lúc để khẩn cầu những thành tựu, bạn hãy tự th
 
 Năng lực gia trì của thân kim cương tan hoà trong con...
 
-## VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+## PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 và hãy nghĩ tưởng rằng tiềm năng để thành đạt quả vị tu chứng của Hóa Thân (nirmānakāya) đã được thiết lập trong bạn.
 
@@ -8715,11 +8715,11 @@ Các pháp quán đảnh (điểm đạo hay gia lực) này có ba đặc đi�
 
 Bất kỳ một ai có lòng quy ngưỡng và có mật nguyện hoàn hoàn thanh tịnh và đã hoàn tất con đường tu đến giai đoạn Bổn Sư Du Già (Guru Yoga) thì ngay cả khi không thực hành các pháp môn chính yếu, họ cũng sẽ được tái sinh nơi núi Huy Hoàng ở đại châu Tây Nam.275 Trong cõi Phật thanh tịnh đó, họ sẽ bước trên con đường của bốn đạo quả của bậc Minh Trì (Vidyādhara), còn nhanh chóng hơn cả những chuyển động của mặt trời và mặt trăng, và họ sẽ đạt tới quả vị của đức Phật Phổ Hiền.
 
-## III. LỊCH SỬ CHÀO ĐỜI CỦA CỰU PHÁI DỊCH THUẬT
+## LỊCH SỬ CHÀO ĐỜI CỦA CỰU PHÁI DỊCH THUẬT
 
 Ngay bây giờ, để giúp người nghe có thêm chút vui vẻ thư giãn cũng như vì một số lý do khác, những giải thích về lịch sử chào đời của giáo pháp nói chung, và của ba pháp tu “nội du già” (inner yogas) nói riêng, thường thường được đem ra trình bày ở đây một cách không quá vắn tắt mà cũng không quá tỉ mỉ. Do đó, bây giờ tôi sẽ giải thích một cách vắn tắt về lịch sử ra đời và truyền thừa của ba pháp tu “nội du già (inner yogas) của Cựu Phái Dịch Thuật (Old Translations), gồm có Mahāyoga, Anuyoga và Atiyoga, và làm thế nào mà ba pháp tu này – tương ứng với các giai đoạn phát triển, thành tựu và Đại Viên Mãn, đã được truyền xuống đến tận chúng ta ngày hôm nay. Có tất cả ba dòng truyền dạy khác nhau: (1) dòng tâm truyền (mind lineage) [hay biệt truyền] của các Đấng Chiến Thắng, (2) dòng truyền dạy qua biểu tượng (symbol lineage) của các bậc Minh Trì (Vidyādhara) và (3) dòng nhĩ truyền (hearing lineage) (hay khẩu truyền) của các chúng sinh bình thường.
 
-### 1. Dòng Tâm Truyền (Biệt Truyền) Của Các Đấng Chiến Thắng
+### Dòng Tâm Truyền (Biệt Truyền) Của Các Đấng Chiến Thắng
 
 VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
@@ -8800,7 +8800,7 @@ Ngay lúc đó, ngay trên đỉnh núi Mālaya, Ngài đã giảng dạy *Yếu
 
 2.3 CÁC GIÁO HUẤN TÂM YẾU CỦA ĐẠI VIÊN MÃN
 
-# VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+# PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Atiyoga (A Đề Du Già, A Tì Du Già) tức Đại Cứu Kính hay Đại Viên Mãn, trước tiên được dạy cho những vị Trời. Trong cõi Trời thứ Ba Mươi Ba, có một vị trời tên là Devabhadrapala, ông có năm trăm người con trai, tất cả được đản sanh ra từ trong tâm của ông.* Người lớn nhất có tên là Ānandagarbha, thông minh và có sức mạnh phi thường hơn hẳn các em. Ngài thích hành trì tụng đọc các bài kệ kim cương, một mình đơn độc trong tịnh thất. Ngài được gọi là Devaputra Adhicitta, “thiên tử với tâm siêu việt.”
 
@@ -8999,7 +8999,7 @@ VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Cuối cùng Ngài đến Trakmar để gia trì mảnh đất, và tu viện Samye Tự Hiển Lộ đã được xây dựng. Tu viện có một dinh thự ở giữa cao ba tầng, được bao quanh bởi những tòa nhà tượng trưng cho bốn đại châu và các trung châu. Hai điện Yaksa, một cao và một thấp tượng trưng cho mặt trời và mặt trăng. Toàn bộ tu viện được một bức tường bao quanh. Tu Viện Trưởng Santaraksita, Đạo Sư Padma (Liên Hoa) và Vimalamitra tung hoa lên để cúng dường và làm an định cả thảy ba lần và người ta đã nhìn thấy nhiều dấu hiệu phi thường và kỳ diệu nhiệm mầu hiện ra.301
 
-## 1. Dòng Nhĩ Truyền Của Những Chúng Sinh Bình Thường\*
+## Dòng Nhĩ Truyền Của Những Chúng Sinh Bình Thường\*
 
 Sau đó Tu Viện Trưởng Śantaraksita đã giảng dạy về các truyền thống của Luật tạng và Kinh tạng, trong khi Đạo Sư Liên Hoa Sanh và Ngài Vimalamitra thiết lập các giáo lý Mật Thừa. Chính vào lúc này Đức Phật Thứ Hai xứ Oddiyāna tức Đạo Sư Padma và đại học giả Vimalamitra đã truyền dạy cho ba đệ tử tâm yếu – gồm có Đức Vua, Thần Dân và Hiền Hữu\*\* – cũng như dạy cho Nyangwen Tingdzin Zangpo và các đệ tử may mắn khác là những chiếc bình chứa thích hợp để đón nhận Giáo Pháp. Đối với những đệ tử này các Ngài đã chuyển Pháp Luân gồm ba nội du già (inner yogas), kể cả Atiyoga của Đại Viên Mãn, và chỉ rõ ba điểm trọng yếu: phân biệt, xác quyết và tự giải thoát (distinguishing, clear decision and self-liberation).302 Bắt đầu từ đó trở đi, dòng truyền thừa này được gọi là “dòng truyền thừa qua lắng nghe hay dòng nhĩ truyền của những chúng sinh bình thường.”
 
@@ -9051,7 +9051,7 @@ Thực hành các pháp tu dự bị mà không đi cho tới kỳ cùng thì s�
 
 Một phần của một tư tưởng sai lạc tương tự khác là việc buông bỏ các pháp tu dự bị một khi bạn bắt đầu thực hành các pháp tu chính yếu, cho rằng bạn đã thực hành các pháp tu dự bị đầy đủ đúng đắn rồi – thầm nhủ rằng các pháp tu dự bị chỉ là dự bị, và bây giờ đến lúc các pháp tu dự bị ấy không còn cần thiết nữa. Nếu bạn bỏ rơi các pháp tu dự bị, là nền tảng của đường tu, là bạn đã chặt đứt gốc rễ rốt ráo nhất của
 
-## VI. PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
+## PHÁP BỔN SƯ DU GIÀ (GURU YOGA)
 
 Chân Pháp. Việc bỏ rơi các pháp tu dự bị cũng giống như việc cố gắng vẽ một tấm tranh bích họa ở nơi không có ngay cả một bức tường. Hãy luôn luôn dụng công tu tập cho tới khi bạn khơi dậy được lòng tin chân thành nơi các pháp tu dự bị. Hãy đặc biệt tập trung tu tập pháp Bổn Sư Du Già, là cánh cổng mở vào năng lực gia trì, và hãy để cho pháp ấy trở thành nền tảng đích thực của công phu tu tập của bạn. Đây chính là vấn đề cốt tủy.
 
@@ -9091,7 +9091,7 @@ Cao cả thay cách thức Ngài gia hộ những kẻ đại ác như chúng đ
 Cao cả thay phương pháp thiện xảo Ngài ban cho những kẻ khó điều phục.
 Đạo Sư Vô Song, con đảnh lễ dưới chân Ngài.
 
-### I. PHÂN LOẠI NĂM PHÁP CHUYỂN DI
+### PHÂN LOẠI NĂM PHÁP CHUYỂN DI
 
 Có năm loại chuyển di tâm thức khác nhau:
 1. Chuyển di siêu việt tới Pháp Thân nhờ dấu ấn của cái thấy (kiến)
@@ -9123,11 +9123,11 @@ Hãy gián đoạn việc nhập thai, hãy nhớ quay ngược lại:*
 
 Những người đang thực hành pháp chuyển di này phải chặn đứng bất kỳ lòng tham cầu muốn nhập vào một thai tạng bất tịnh nào. Được lòng đại bi dẫn dắt cũng như mong muốn thực hiện được ước nguyện tái sinh như một Hoá Thân, họ chuyển di tâm thức và tái sinh vào một trong những cõi tịnh độ.310
 
-## 4. Chuyển Di Thông Thường Nương Vào Ba Ân Dụ
+## Chuyển Di Thông Thường Nương Vào Ba Ân Dụ
 
 Người ta cũng có thể thực hành pháp chuyển di này bằng cách tưởng tượng đường khí mạch trung ương (trong thân thể) như con đường, giọt tinh chất (bindu) của tâm thức như người lữ khách, và cõi tịnh độ Cực Lạc như là đích đến.311
 
-## 5. Chuyển Di Thực Hiện Cho Người Chết Với Cái Móc Của Lòng Bi Mẫn
+## Chuyển Di Thực Hiện Cho Người Chết Với Cái Móc Của Lòng Bi Mẫn
 
 Pháp chuyển di này cũng được thực hiện cho người đang hấp hối, hay cho người đã ở trong trạng thái trung ấm. Pháp này có thể được thực hiện bởi một hành giả du già (yogi) với mức độ tu chứng sâu dầy, có khả năng làm chủ được tâm và tri giác, và có khả năng nhận ra được tâm thức của người chết trong trạng thái trung ấm. Nói chung, để thực hiện pháp chuyển di cho người chết, ta cần phải chứng đắc được Kiến Đạo, Con đường của Cái Thấy (Path of Seeing). Như ngài Jetsun Mila có nói:
 
@@ -9175,14 +9175,14 @@ Ngài giải thích: “Cách đây đã lâu, Dzogchen Rinpoche quên không c�
 
 Thật là sai lầm khi những người ở địa vị đại Lạt Ma hay Hoá Thân lại đón nhận cúng dường nhân danh người quá cố, suy nghĩ một cách đơn thuần rằng: “Ta là một bậc vĩ đại nào đó,” mà không áp dụng Bồ Đề Tâm hay không thực hiện việc cầu nguyện, thực hiện các nghi lễ cùng hồi hướng một cách đúng đắn và có hiệu quả. Các vị tulku quan trọng được tuyên nhận là những Hoá Thân chính thức của các bậc Thầy vĩ đại trong quá khứ, họ vẫn cần phải học đọc lại từ đầu, và phải bắt đầu trở lại học các mẫu chữ cái như những người bình thường. Bởi các Ngài đã quên mất cách đọc mà các Ngài đã biết từ những đời trước nên chắc chắn là các Ngài cũng đã quên mất mọi thứ mà các Ngài đã từng biết về các pháp tu du già của hai giai đoạn phát triển và toàn thiện. Tôi tự hỏi không biết các Ngài có thể khá được ra hơn không nếu như các Ngài chịu khó bỏ chút thời giờ ra để rèn luyện tâm Bồ Đề và học hỏi về các pháp môn tu tập và đi nhập thất, hơn là đi tới đi lui tìm kiếm cúng dường vừa ngay khi các Ngài [đủ lớn] để leo lên cưỡi trên một con ngựa.
 
-## II. CHUYỂN DI THÔNG THƯỜNG NƯƠNG VÀO BA ẨN DỤ
+## CHUYỂN DI THÔNG THƯỜNG NƯƠNG VÀO BA ẨN DỤ
 
-# I. CHUYỂN DI TÂM THỨC (PHOWA)
+# CHUYỂN DI TÂM THỨC (PHOWA)
 
 Bây giờ tôi sẽ mô tả về loại chuyển di được gọi là “chuyển di thông thường nương vào ba ẩn dụ” hay “chuyển di tâm thức vào tâm thức của Đạo Sư.” Pháp chuyển di này cũng phù hợp với điều mà *Diệt Tội Trang Nghiêm Sám Hối Mật Điển* gọi là “pháp chuyển di trái cầu ánh sáng (ball of light) nương vào âm thanh vào lúc lìa đời.” Đối với những vị hành giả đã có một mức độ chứng đắc sâu dầy thì pháp chuyển di này không cần thiết. Đối với những vị này, như trong Mật điển đã có nói:
 
 > Điều gọi là cái chết chỉ là một ý niệm,
-> Đưa dẫn tới các cõi tịnh.^[314]
+> Đưa dẫn tới các cõi tịnh.^
 
 Và, trong đó cũng còn nói,
 
@@ -9261,7 +9261,7 @@ Jetsun Shepa Dorje cũng nói:
 
 Các giáo huấn này có hai phần: phần đầu là thực tập [khi còn sống], và sau đó là phần thực hành thực sự [vào lúc lìa đời].
 
-## 1. Thực Tập Pháp Chuyển Di
+## Thực Tập Pháp Chuyển Di
 
 Khi nương vào những hướng dẫn về pháp chuyển di mà bạn đã được thọ nhận, bản thân bạn hãy miên mật tu tập và hãy tinh tấn thực hành pháp chuyển di cho tới khi có những dấu hiệu thành tựu xuất hiện.
 
@@ -9271,9 +9271,9 @@ Hiện nay, trong khi toàn thể các đường khí mạch, năng lực và ti
 
 * Chúng ta nối kết với các cõi tịnh độ nương vào pháp chuyển di tâm thức bằng cách hợp nhất với vị thầy.
 
-# I. CHUYỂN DI TÂM THỨC (PHOWA)
+# CHUYỂN DI TÂM THỨC (PHOWA)
 
-## 2. Chuyển Di Thực sự
+## Chuyển Di Thực sự
 
 Thời điểm để thực sự thực hành pháp chuyển di là sau khi những dấu hiệu hấp hối của cái chết bắt đầu xuất hiện, khi mà bạn có thể biết chắc rằng không còn có thể quay ngược lại nữa và tiến trình tan rã đã bắt đầu. Không được làm như vậy vào bất kỳ thời điểm nào khác. Như trong các Mật điển có nói:
 
@@ -9321,7 +9321,7 @@ Vào lúc đó, bạn sẽ khó có thể nhớ lại một cách rõ ràng tấ
 
 Và sau đây là những bước thực hành chính yếu của pháp chuyển di; cho dù là bạn tu tập cho bản thân bạn [khi đang còn sống] hay là đem pháp tu này vào thực hành [khi lìa đời] thì những bước thực hành cũng đều giống như nhau.
 
-## 3. Trình tự của pháp thiền định chuyển di
+## Trình tự của pháp thiền định chuyển di
 
 Hãy ngồi thoải mái trên một tấm nệm, chân bắt chéo trong tư thế kim cương, giữ cho lưng hoàn toàn thẳng.
 
@@ -9348,7 +9348,7 @@ Bây giờ hãy quán tưởng bên trong đường kinh mạch trung ương ở
 _________________
 <sup>*</sup> Đây là một dấu hiệu của Phạn ngữ được phát âm như một âm “h” nặng. Theo cách phát âm của tiếng Tây Tạng thì chỉ cần kéo dài âm tiết, và được viết bằng hai vòng tròn nhỏ, cái này trên cái kia, tượng trưng cho trí tuệ và phương tiện.
 
-# I. CHUYỂN DI TÂM THỨC (PHOWA)
+# CHUYỂN DI TÂM THỨC (PHOWA)
 
 Trong không gian trên đầu bạn một cubit (khoảng 46 cm), hãy quán tưởng một chiếc ngai báu, được tám con công vĩ đại nâng lên. Trên đó là một hoa sen nhiều màu, cùng với hai đĩa mặt trời và mặt trăng, cái này nằm trên cái kia, tạo thành một tấm nệm ba lớp [xếp chồng lên nhau]. An toạ trên toạ cụ ấy là Bổn Sư vinh quang của bạn, là kho tàng bi mẫn không gì sánh bằng, hiển lộ trong thân tướng của tất cả chư Phật trong quá khứ, hiện tại và vị lai, và trong thân tướng của đức Phật Thế Tôn và đức Hộ Phật A Di Đà (Amitabha). Ngài mang sắc màu đỏ, giống như một trái núi bằng hồng ngọc được một ngàn mặt trời bao bọc. Ngài có một khuôn mặt, hai bàn tay nghỉ ngơi trong tư thế thiền định, cầm một bình bát chứa đầy chất cam lồ bất tử của trí tuệ. Ngài đắp tam y, là y phục của một Hoá Thân siêu phàm$^{320}$ tuân giữ phạm hạnh thanh tịnh. Thân Ngài mang ba mươi hai tướng chính và tám mươi tướng phụ, chẳng hạn như nhục kế nhô cao (*usnisa*) trên đỉnh đầu và các luân xa in dấu trên lòng bàn chân-- toàn thân Ngài được bao phủ trong ánh hào quang rực rỡ đến từ muôn ngàn tia ánh sáng đang phóng toả.
 
@@ -9417,7 +9417,7 @@ Sau đó tụng những lời cầu nguyện và thực hành kỹ thuật phón
 
 *Đức Thế Tôn... Đấng Hộ Phật A Di Đà...*
 
-# I. CHUYỂN DI TÂM THỨC (PHOWA)
+# CHUYỂN DI TÂM THỨC (PHOWA)
 
 xuống tới câu:
 
@@ -9451,7 +9451,7 @@ Hãy tụng đọc lời cầu nguyện này ba lần, lập lại hai dòng sau
 
 Hai lời cầu nguyện sau cùng này không có trong những văn bản ghi chép giáo huấn **Tâm-Yếu** của **Đại-Quảng-Trí** và không được Ngài Rigdzin Jigme Lingpa truyền dạy, nhưng được truyền xuống từ Ngài Dzogchen Rinpoche qua Tu viện Gochen, và qua các vị Đạo Sư kế thừa khác. Những lời cầu nguyện trên trở thành một phần trong những khẩu truyền được Ngài Kyabe Dodrup Chen Rinpoche thọ nhận, và Ngài đã hợp nhất tất cả những lời cầu nguyện thành một dòng pháp duy nhất. Bản thân Ngài đã sử dụng những lời cầu nguyện này, cũng giống như Bổn Sư tôn kính của tôi đã làm. Dodrup Chen Rinpoche cũng được kế thừa những giáo huấn về pháp chuyển di được truyền xuống từ Ngài Gampopa thuộc dòng Kagyu. Bởi thế, một số lời cầu nguyện của Ngài Gampopa được tìm thấy trong bản văn cầu nguyện chuyển di do Dodrup Chen Rinpoche biên soạn, mặc dù những lời cầu nguyện đặc biệt này không phải là những gì Bổn Sư của tôi thường trì
 
-# I. CHUYỂN DI TÂM THỨC (PHOWA)
+# CHUYỂN DI TÂM THỨC (PHOWA)
 
 tụng. Dù sao đi nữa, tiến trình quán tưởng của tất cả những truyền thống khác nhau vẫn hoàn toàn giống nhau, nên không còn phải nghi ngờ gì nữa mà phải hiểu là những suối nguồn giáo huấn này đã được hợp nhất để trở thành một con sông lớn. Vị Thầy tôn kính của tôi đã nhiều lần thọ nhận những giáo huấn này từ Kyabje Dodrup Chen Rinpoche. Tôi cho rằng tất cả những ai đã từng thọ nhận những giáo huấn chuyển di này từ Ngài cũng đã đồng lúc nhận được những giáo huấn về pháp chuyển di của truyền thống Kagyu, và vì thế, được cho phép trì tụng những lời cầu nguyện của dòng truyền thừa tương ứng cùng với những lời cầu nguyện khác. Cho dù hai lời cầu nguyện cô đọng được tôi ghi ra ở đây có đồng nhất với những lời cầu nguyện được ghi trong tuyển tập cầu nguyện của Ngài Dodrup Chen Rinpoche hay không chăng nữa, thì chúng cũng chỉ khác biệt rất tối thiểu nếu đem so với những văn bản khác, và vì thế tôi đã ghi lại theo đúng hệt như những gì mà vị Thầy tôn kính của tôi đã giảng dạy.
 
