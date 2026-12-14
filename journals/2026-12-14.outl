@@ -1,0 +1,25 @@
+{
+  "version": 2,
+  "page_id": "7CPMSEJQMQYY97CPKKEKM7AKYT",
+  "last_synced_hash": "sha256:468d982fdd1db39f9b3a7deb818a849d36d8c31857d9a4823f25001823f1b512",
+  "last_synced_at": "2026-12-14T14:15:44.488932600+07:00",
+  "blocks": [
+    {
+      "id": "01M9SPGJQ8MH091CFZBZWQ9C5X",
+      "line": 1,
+      "indent": 0,
+      "content_hash": "sha256:3e776a571ce82fb756885f20e3cb26bdb88f6898b67cbfc76d4635a8738ad4eb",
+      "ref_handle": "blk-wq9c5x",
+      "text": "v v afvàng da"
+    },
+    {
+      "id": "01M9SNYMR105ERW661CZY4F6JZ",
+      "line": 2,
+      "indent": 0,
+      "content_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ref_handle": "blk-y4f6jz",
+      "text": ""
+    }
+  ],
+  "pipeline_version": 5
+}
