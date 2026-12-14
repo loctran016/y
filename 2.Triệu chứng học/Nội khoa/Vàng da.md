@@ -17,16 +17,6 @@ Phân biệt với các trường hợp KHÔNG do tăng Bilirubin (Giả vàng d
 
 ---
 
-### Tầm soát biến chứng cấp cứu
-
-Trước khi tìm nguyên nhân mạn tính, bắt buộc phải thăm khám và loại trừ 3 cấp cứu y khoa đe dọa tử vong:
-
-1. **Sốc nhiễm trùng đường mật:** Có nhiễm trùng đường mật (**Tam chứng Charcot:** Đau hạ sườn phải `→` Sốt `→` Vàng da) kèm suy tuần hoàn, tụt huyết áp, rối loạn tri giác (**Ngũ chứng Reynolds**).
-2. **Cơn tán huyết cấp:** Vàng da khởi phát/tăng nhanh đột ngột, hội chứng thiếu máu cấp (hoa mắt, da xanh xao), sốt, đau hông lưng, nước tiểu màu đỏ sẫm/màu xá xị.
-3. **Suy gan cấp:** Rối loạn chức năng gan nặng xuất hiện nhanh (**Quy tắc 3C:** *Coma* - Bệnh não gan, *Coagulation* - Rối loạn đông máu INR kéo dài, *Color* - Vàng da tiến triển nhanh).
-
----
-
 ### Vàng da trước gan, tại gan hay sau gan
 
 Nguyên nhân vàng da được chia thành 3 nhóm vị trí giải phẫu:
