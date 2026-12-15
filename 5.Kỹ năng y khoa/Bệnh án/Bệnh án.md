@@ -61,7 +61,7 @@ Bạn muốn đi sâu phân tích cơ chế bệnh sinh và cách tiếp cận c
 ## Khám
 Ghi chú: (Bài n) là bài trong giáo trình. Mục có dấu † là ngoài giáo trình, tôi trích từ kiến thức chung của Bates' Guide to Physical Examination and History Taking (Bickley) và Macleod's Clinical Examination, không tra lại số trang.
 
-### **1. Tổng quát**
+### **Tổng quát**
 
 - **Chuẩn bị (Bài 2):** rửa tay, chào hỏi, giải thích và xin đồng ý, chỉ bộc lộ vùng cần khám. Phòng đủ sáng trắng, đứng bên phải bệnh nhân.
 - **Tỉnh, tiếp xúc tốt:** bệnh nhân tự khai và trả lời rõ ràng, chính xác. Có thể tính Glasgow (E4V5M6 = 15) (Bài 3).
@@ -88,7 +88,7 @@ Ghi chú: (Bài n) là bài trong giáo trình. Mục có dấu † là ngoài g
   - **SpO₂:** kẹp đầu ngón tay†.
 - **BMI:** cân, đo chiều cao rồi tính. Bảng 2.6 ghi người châu Á bình thường 18,5–22,9.
 
-## 2. Đầu mặt cổ
+## Đầu mặt cổ
 
 - **Nhìn (Bài 4, 11):** mặt cân đối, nếp nhăn trán, rãnh mũi má, nhân trung, u hay biến dạng.
 - **Khí quản (Bài 7):** dùng hai ngón sờ nhẹ nhàng vì bệnh nhân khó chịu. Xem có nằm giữa hay lệch.
@@ -103,7 +103,7 @@ Ghi chú: (Bài n) là bài trong giáo trình. Mục có dấu † là ngoài g
   - Hạch chỉ sờ thấy khi > 1 cm. Nếu có, mô tả vị trí, số lượng, kích thước, mật độ, đau, di động.
 - **Tĩnh mạch cổ (Bài 6):** đầu cao 45°, quay đầu sang trái vừa phải, quan sát bên phải.
 
-## 3. Tim (Bài 6)
+## Tim (Bài 6)
 
 Bệnh nhân nằm đầu cao 45°, bộc lộ ngực.
 
@@ -122,7 +122,7 @@ Bệnh nhân nằm đầu cao 45°, bộc lộ ngực.
   - Nếu có âm thổi, mô tả thêm hình dạng và hướng lan.
   - Bệnh nhân nằm nghiêng trái thì nghe van 2 lá rõ hơn, ngồi cúi trước thì nghe van ĐMC rõ hơn.
 
-## 4. Phổi (Bài 7)
+## Phổi (Bài 7)
 
 Bệnh nhân ngồi, bộc lộ vùng khám.
 
@@ -140,7 +140,7 @@ Bệnh nhân ngồi, bộc lộ vùng khám.
   - Tìm ran rít, ngáy, nổ, ẩm, cọ màng phổi.
   - Áp sát ống nghe, tránh vùng da có lông vì dễ nghe thành tiếng giả như ran nổ.
 
-## 5. Bụng (Bài 9)
+## Bụng (Bài 9)
 
 Bệnh nhân nằm ngửa, kê gối đầu, hai chân co, bộc lộ từ ức đến hai nếp bẹn, hai tay xuôi (không kê tay dưới đầu). Tay người khám phải ấm. Thứ tự là nhìn, nghe, gõ, sờ.
 
@@ -159,7 +159,7 @@ Bệnh nhân nằm ngửa, kê gối đầu, hai chân co, bộc lộ từ ức 
   - **Sờ lách:** nằm ngửa, tay phải ngay dưới bờ sườn trái, tay trái đỡ phía sau mạng sườn đẩy lách lên, bảo hít sâu. Cách khác là nằm nghiêng phải.
   - Khi khám, nên ấn thêm điểm đau thượng vị, điểm túi mật và điểm McBurney.
 
-## 6. Thần kinh – cơ xương khớp
+## Thần kinh – cơ xương khớp
 
 - **Cột sống và dáng đi (Bảng kiểm Bài 3, Bài 7):**
   - Hỏi đau cơ, cứng cơ, yếu cơ, khả năng leo cầu thang và mặc quần áo.
