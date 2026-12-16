@@ -11,7 +11,7 @@ Tài liệu này dành cho **cả AI lẫn người tự gõ tay**. AI đọc ph
 
 ---
 
-## 1. Cách trả lời (dành cho AI)
+## Cách trả lời (dành cho AI)
 
 - Trả về **MỘT khối mã markdown có ngôn ngữ `matrix`**, nội dung là YAML. Không tạo HTML, artifact hay JavaScript.
 - Không viết giải thích bên trong khối. Nếu cần ghi chú cho người đọc, đặt **ngoài** khối.
@@ -20,7 +20,7 @@ Tài liệu này dành cho **cả AI lẫn người tự gõ tay**. AI đọc ph
 - Mỗi mục trong ô là **một ý ngắn**, một dòng. Ý dài thì tách thành nhiều mục.
 - Một ghi chú có thể chứa **nhiều khối `matrix`** xen với văn bản. Mỗi khối độc lập, có bộ lọc và chú giải riêng.
 
-## 2. Quy tắc YAML (bắt buộc, lỗi ở đây làm cả khối không hiện)
+## Quy tắc YAML (bắt buộc, lỗi ở đây làm cả khối không hiện)
 
 1. **Mọi chuỗi văn bản đặt trong dấu nháy kép** `"..."`. Văn bản có dấu `:` hoặc `#` mà không có nháy sẽ làm YAML hỏng.
 2. Trong chuỗi, **đừng dùng dấu nháy kép thẳng** `"`. Dùng “ ” hoặc escape `\"`.
@@ -30,7 +30,7 @@ Tài liệu này dành cho **cả AI lẫn người tự gõ tay**. AI đọc ph
 6. Mỗi mục viết trên **một dòng** dạng flow: `- { k: LS, t: "..." }`.
 7. Dấu `—` (gạch dài) cũng phải đặt trong nháy: `"—"`.
 
-## 3. Cấu trúc tổng quát
+## Cấu trúc tổng quát
 
 ```
 khối matrix
@@ -54,7 +54,7 @@ Ba cách chia nội dung, chọn **một** cho mỗi khối:
 
 ---
 
-## 4. Hướng dẫn chọn tùy chọn (dành cho AI, người cũng nên đọc)
+## Hướng dẫn chọn tùy chọn (dành cho AI, người cũng nên đọc)
 
 Đi từ trên xuống, mỗi câu hỏi "có" thì bật tùy chọn tương ứng.
 
@@ -76,7 +76,7 @@ Nguyên tắc: **ít nhất có thể**. Nếu không chắc có cần bộ lọ
 
 ---
 
-## 5. Khung mẫu để copy (người tự gõ)
+## Khung mẫu để copy (người tự gõ)
 
 Xóa dòng nào không dùng. Dòng có dấu `#` là chú thích, không cần chép.
 
@@ -108,9 +108,9 @@ rows:
 
 ---
 
-## 6. Bảng tra đầy đủ
+## Bảng tra đầy đủ
 
-### 6.1. Tùy chọn ở đầu khối (đều không bắt buộc)
+### Tùy chọn ở đầu khối (đều không bắt buộc)
 
 | Khóa | Giá trị | Mặc định | Tác dụng |
 |---|---|---|---|
@@ -129,7 +129,7 @@ rows:
 | `tabs` | danh sách tab | không | Xem 6.3 |
 | `columns`, `rows` | | | Bảng đơn, xem 6.4 và 6.5 |
 
-### 6.2. `intro`
+### `intro`
 
 ```yaml
 intro:
@@ -137,7 +137,7 @@ intro:
 ```
 `sub` và `highlight` tùy chọn. Khi có `tabs`, các ô tab được xếp tiếp sau các ô `intro` trong cùng một hàng lưới.
 
-### 6.3. `tabs` và `sections`
+### `tabs` và `sections`
 
 ```yaml
 tabs:
@@ -158,7 +158,7 @@ tabs:
 - Bộ lọc người đọc đã chọn **được giữ nguyên** khi chuyển tab.
 - Mỗi section có bộ cột riêng, nhưng dùng chung `head`, `min` và thanh cuộn ngang.
 
-### 6.4. Cột (`columns`)
+### Cột (`columns`)
 
 ```yaml
 - { id: bam-sinh, label: "Bẩm sinh", sub: "dòng phụ", dot: green, highlight: true }
@@ -171,7 +171,7 @@ tabs:
 | `dot` | không | Chấm màu trước tên cột |
 | `highlight` | không | Nhấn cột (chỉ thấy khi `columnStyle: box`) |
 
-### 6.5. Hàng (`rows`) và ô (`cells`)
+### Hàng (`rows`) và ô (`cells`)
 
 ```yaml
 - name: "Tên hàng"
@@ -205,7 +205,7 @@ Một ô có ba dạng:
 
 (Có thể viết `cells` dạng mảng theo thứ tự cột thay cho khóa id, nhưng nên dùng khóa id để tránh nhầm thứ tự.)
 
-### 6.6. Một mục trong ô
+### Một mục trong ô
 
 | Viết | Ý nghĩa |
 |---|---|
@@ -230,7 +230,7 @@ Một ô có ba dạng:
 
 Màu `dot` của cột và hàng: `green`, `red`, `gray`, `amber`, `blue`, hoặc mã màu `#rrggbb`.
 
-### 6.7. Bộ lọc làm gì và khi nào hiện
+### Bộ lọc làm gì và khi nào hiện
 
 | Bộ lọc | Nút | Điều kiện hiện | Tác dụng |
 |---|---|---|---|
@@ -240,7 +240,7 @@ Màu `dot` của cột và hàng: `green`, `red`, `gray`, `amber`, `blue`, hoặ
 
 Ghi `filters` mà dữ liệu không đủ điều kiện thì bộ lọc đó đơn giản không hiện, không gây lỗi.
 
-### 6.8. Hành vi tự động cần biết
+### Hành vi tự động cần biết
 
 - **Chú giải chấm màu** tự có khi có `course` hoặc `c`. Ghim cố định bằng `legend`.
 - **Dòng chú thích dấu `*`** tự có khi có mục kết thúc bằng `*`. Muốn dùng câu của mình thì ghi `note: "..."`; muốn tắt thì `note: false` (thường khi `caption` đã giải thích).
@@ -249,7 +249,7 @@ Ghi `filters` mà dữ liệu không đủ điều kiện thì bộ lọc đó �
 
 ---
 
-## 7. Ví dụ (nội dung chỉ để minh họa định dạng, không phải khuyến cáo)
+## Ví dụ (nội dung chỉ để minh họa định dạng, không phải khuyến cáo)
 
 ### A. Bảng đơn giản nhất, không tùy chọn nào
 
@@ -391,7 +391,7 @@ sections:
 
 ---
 
-## 8. Kiểm tra trước khi gửi (AI và người)
+## Kiểm tra trước khi gửi (AI và người)
 
 - [ ] Khối mở bằng ` ```matrix ` và đóng bằng ` ``` `.
 - [ ] Mọi chuỗi trong nháy kép; không có dấu `"` thẳng bên trong chuỗi.
@@ -403,7 +403,7 @@ sections:
 - [ ] Số liệu, thuật ngữ đúng nguồn; ý suy luận có dấu `*`.
 - [ ] Không có HTML, không có JavaScript.
 
-## 9. Lỗi thường gặp
+## Lỗi thường gặp
 
 | Triệu chứng | Nguyên nhân thường gặp |
 |---|---|
