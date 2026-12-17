@@ -1,1 +1,0 @@
-2026-12-14T07:15:30.583111Z  WARN outl_actions::backup::repo: \\?\D:\y-notes has a .git of its own — outl does not use it; backups live in C:\Users\locph\AppData\Roaming\outl\backups\y-notes-abc2ac523e82.git
