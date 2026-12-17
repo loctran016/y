@@ -253,6 +253,277 @@ tabs:
 
 ## Bệnh sử đau ngực
 
+```matrix
+title: "Đau ngực: bản đồ cơ quan × cơ chế"
+note: "Mục không gắn thẻ: Tiếp cận vấn đề, Bài 1. [CĐn]: Chẩn đoán, bài n. [CC]: cấp cứu, cần xử trí ngay. [Cấp]: cấp tính. Dấu *: phân loại cấp cứu/cấp/mạn chưa nêu trực tiếp trong tài liệu."
+cellStyle: fill
+legend: [a, c, n]
+courseLabels: { a: "Cấp cứu / Cấp", c: "Mạn", n: "Diễn tiến thay đổi / chưa rõ" }
+tabs:
+  - label: "Tim"
+    sub: "mạch vành, màng tim, cơ, van"
+    default: true
+    caption: "Tách riêng từng thể bệnh trong HCMVC (NMCT ST chênh lên, NMCT không ST chênh lên, ĐTN không ổn định) và HC mạch vành mạn để không trộn lẫn hội chứng với bệnh."
+    sections:
+      - title: "1. Động mạch vành"
+        columns:
+          - { id: tac, label: "Tắc / hẹp" }
+          - { id: khong-tac, label: "Không tắc nghẽn" }
+          - { id: boc-tach, label: "Bóc tách / phình" }
+          - { id: viem, label: "Viêm" }
+          - { id: u, label: "U" }
+        rows:
+          - name: "Động mạch vành"
+            cells:
+              tac:
+                - { c: a, t: "[CC] NMCT ST chênh lên (HCMVC)" }
+                - { c: a, t: "[CC] NMCT không ST chênh lên (HCMVC)" }
+                - { c: a, t: "[CC] ĐTN không ổn định (HCMVC)" }
+                - { c: c, t: "ĐTN ổn định (HC mạch vành mạn)" }
+              khong-tac:
+                - { c: a, t: "[CC] MINOCA, 5–10% NMCT cấp [CĐ4]" }
+                - { c: c, t: "ĐTN do co thắt mạch vành (Prinzmetal) [CĐ5]" }
+                - { c: c, t: "ĐTN do vi mạch [CĐ5]" }
+              boc-tach: "chưa nêu"
+              viem: "chưa nêu"
+              u: "chưa nêu"
+      - title: "2. Màng ngoài tim"
+        columns:
+          - { id: viem, label: "Viêm" }
+          - { id: tran, label: "Tràn dịch / khí" }
+          - { id: u, label: "U" }
+        rows:
+          - name: "Màng ngoài tim"
+            cells:
+              viem:
+                - { c: a, t: "[Cấp] Viêm màng ngoài tim cấp*" }
+                - { c: c, t: "Viêm màng ngoài tim mạn (vôi hóa)*" }
+              tran:
+                - { c: a, t: "[CC] Tràn dịch gây chèn ép tim cấp" }
+              u: "chưa nêu"
+      - title: "3. Cơ tim và van tim"
+        columns:
+          - { id: viem, label: "Viêm" }
+          - { id: u, label: "U" }
+          - { id: hep, label: "Hẹp / phì đại" }
+          - { id: ho, label: "Hở" }
+        rows:
+          - name: "Cơ tim"
+            cells:
+              viem:
+                - { c: a, t: "[Cấp] Viêm cơ tim*" }
+              u: "chưa nêu"
+              hep:
+                - { c: c, t: "Bệnh cơ tim phì đại (làm nặng thiếu máu cơ tim)*" }
+              ho: "—"
+          - name: "Van tim"
+            cells:
+              viem: "chưa nêu"
+              u: "chưa nêu"
+              hep:
+                - { c: c, t: "Hẹp van ĐM chủ (nặng: đau ngực khi gắng sức) [CĐ1]*" }
+              ho:
+                - { c: c, t: "Hở van 2 lá: hiếm đau ngực, trừ khi kèm bệnh ĐM vành [CĐ1]*" }
+  - label: "Mạch máu"
+    sub: "ĐM chủ, mạch phổi"
+    caption: "Tăng huyết áp cấp cứu có thể gây bóc tách ĐM chủ, HCMVC [CĐ2]."
+    columns:
+      - { id: tac, label: "Tắc" }
+      - { id: boc-tach, label: "Bóc tách / phình" }
+      - { id: viem, label: "Viêm" }
+      - { id: u, label: "U" }
+      - { id: ap, label: "Tăng áp" }
+    rows:
+      - name: "Động mạch chủ"
+        cells:
+          tac: "—"
+          boc-tach:
+            - { c: a, t: "[CC] Phình bóc tách ĐM chủ" }
+          viem: "chưa nêu"
+          u: "chưa nêu"
+          ap: "—"
+      - name: "Mạch máu phổi"
+        cells:
+          tac:
+            - { c: a, t: "[CC] Thuyên tắc phổi" }
+          boc-tach: "chưa nêu"
+          viem: "chưa nêu"
+          u: "chưa nêu"
+          ap:
+            - { c: c, t: "Tăng áp động mạch phổi*" }
+  - label: "Phổi – màng phổi"
+    sub: "đường thở, nhu mô, màng"
+    sections:
+      - title: "1. Khí – phế quản (tạng rỗng)"
+        columns:
+          - { id: long, label: "Trong lòng" }
+          - { id: viem, label: "Viêm" }
+          - { id: u, label: "U" }
+          - { id: gian, label: "Giãn / túi thừa" }
+          - { id: co-that, label: "Co thắt" }
+        rows:
+          - name: "Khí – phế quản"
+            cells:
+              long: "chưa nêu"
+              viem:
+                - { c: a, t: "[Cấp] Viêm khí phế quản*" }
+              u: "chưa nêu"
+              gian:
+                - { c: c, t: "Giãn phế quản: 50% đau kiểu màng phổi [CĐ9]*" }
+              co-that:
+                - { c: c, t: "Hen: nặng ngực [CĐ8]*" }
+      - title: "2. Nhu mô phổi (tạng đặc)"
+        columns:
+          - { id: viem, label: "Viêm / áp xe" }
+          - { id: u, label: "U" }
+          - { id: tui, label: "Túi thừa" }
+        rows:
+          - name: "Phổi"
+            cells:
+              viem:
+                - { c: a, t: "[Cấp] Viêm phổi*" }
+                - { c: a, t: "[Cấp] Áp xe phổi*" }
+              u:
+                - { c: c, t: "Ung thư phổi*" }
+              tui: "tạng đặc: không có"
+      - title: "3. Màng phổi"
+        columns:
+          - { id: viem, label: "Viêm" }
+          - { id: tran, label: "Tràn dịch / khí" }
+          - { id: u, label: "U" }
+        rows:
+          - name: "Màng phổi"
+            cells:
+              viem:
+                - { c: a, t: "[Cấp] Viêm màng phổi*" }
+              tran:
+                - { c: a, t: "[CC] Tràn khí màng phổi" }
+                - { c: n, t: "Tràn dịch màng phổi (hội chứng, tùy nguyên nhân) [CĐ7]" }
+              u:
+                - { c: c, t: "Bệnh màng phổi ác tính: đau mơ hồ, đau nhức [CĐ7]*" }
+                - { c: c, t: "U trung biểu mô: đau mơ hồ, đau nhức [CĐ7]*" }
+  - label: "Tiêu hóa"
+    sub: "thực quản, dạ dày, mật, tụy"
+    caption: "Ở thực quản, trừ GERD và thủng / vỡ, các mục [CĐ13] được sách liệt kê là chẩn đoán phân biệt của GERD, không ghi riêng là gây đau ngực."
+    sections:
+      - title: "1. Tạng rỗng"
+        columns:
+          - { id: long, label: "Trong lòng" }
+          - { id: viem, label: "Viêm / loét" }
+          - { id: u, label: "U" }
+          - { id: tui, label: "Túi thừa" }
+          - { id: thung, label: "Thủng / vỡ" }
+          - { id: van-dong, label: "Vận động, chức năng" }
+        rows:
+          - name: "Thực quản"
+            cells:
+              long:
+                - { c: c, t: "Vòng Schatzki [CĐ13]*" }
+              viem:
+                - { c: c, t: "GERD, viêm thực quản trào ngược*" }
+                - { c: a, t: "[Cấp] Viêm thực quản do thuốc [CĐ13]*" }
+                - { c: c, t: "Viêm thực quản BC ái toan [CĐ13]*" }
+                - { c: a, t: "[Cấp] Viêm thực quản Candida [CĐ13]*" }
+                - { c: a, t: "[Cấp] Viêm thực quản Herpes [CĐ13]*" }
+              u:
+                - { c: c, t: "Ung thư thực quản [CĐ13]*" }
+              tui:
+                - { c: c, t: "Túi thừa thực quản [CĐ13]*" }
+              thung:
+                - { c: a, t: "[CC] Thủng / vỡ thực quản [CĐ4, CĐ7]" }
+              van-dong:
+                - { c: n, t: "Co thắt thực quản" }
+                - { c: c, t: "Co thắt tâm vị [CĐ13]*" }
+                - { c: c, t: "Xơ cứng bì [CĐ13]*" }
+                - { c: c, t: "Ợ nóng chức năng [CĐ13]*" }
+          - name: "Dạ dày – tá tràng"
+            cells:
+              long: "chưa nêu"
+              viem:
+                - { c: c, t: "Loét dạ dày – tá tràng*" }
+              u: "chưa nêu"
+              tui: "chưa nêu"
+              thung:
+                - { c: a, t: "[CC] Loét thủng bít: đau lan vùng ngực thấp [CĐ13]*" }
+              van-dong: "chưa nêu"
+          - name: "Túi mật"
+            cells:
+              long: "chưa nêu"
+              viem:
+                - { c: a, t: "[Cấp] Viêm túi mật cấp*" }
+                - { c: n, t: "Bệnh túi mật" }
+              u: "chưa nêu"
+              tui: "—"
+              thung: "chưa nêu"
+              van-dong: "chưa nêu"
+      - title: "2. Tạng đặc"
+        columns:
+          - { id: viem, label: "Viêm" }
+          - { id: u, label: "U" }
+          - { id: tui, label: "Túi thừa" }
+        rows:
+          - name: "Tụy"
+            cells:
+              viem:
+                - { c: a, t: "[Cấp] Viêm tụy cấp*" }
+                - { c: c, t: "Viêm tụy mạn" }
+              u: "chưa nêu"
+              tui: "tạng đặc: không có"
+  - label: "Thành ngực"
+    sub: "khớp, cơ xương, thần kinh, da"
+    columns:
+      - { id: viem, label: "Viêm" }
+      - { id: u, label: "U" }
+      - { id: chan-thuong, label: "Chấn thương" }
+      - { id: thoai-hoa, label: "Thoái hóa, đĩa đệm" }
+      - { id: nhiem, label: "Nhiễm trùng" }
+    rows:
+      - name: "Khớp sụn sườn, sụn ức"
+        cells:
+          viem:
+            - { c: n, t: "Viêm sụn sườn" }
+          u: "chưa nêu"
+          chan-thuong: "chưa nêu"
+          thoai-hoa: "chưa nêu"
+          nhiem: "chưa nêu"
+      - name: "Cơ – xương"
+        cells:
+          viem: "chưa nêu"
+          u: "chưa nêu"
+          chan-thuong:
+            - { c: a, t: "[Cấp] Chấn thương*" }
+            - { c: a, t: "[Cấp] Căng cơ*" }
+          thoai-hoa: "chưa nêu"
+          nhiem: "chưa nêu"
+      - name: "Cột sống cổ"
+        cells:
+          viem: "chưa nêu"
+          u: "chưa nêu"
+          chan-thuong: "chưa nêu"
+          thoai-hoa:
+            - { c: c, t: "Bệnh đĩa đệm cột sống cổ*" }
+          nhiem: "chưa nêu"
+      - name: "Thần kinh liên sườn, da"
+        cells:
+          viem:
+            - { c: n, t: "Viêm da" }
+          u: "chưa nêu"
+          chan-thuong: "chưa nêu"
+          thoai-hoa: "—"
+          nhiem:
+            - { c: a, t: "[Cấp] Herpes zoster*" }
+  - label: "Tâm lý"
+    sub: "rối loạn chức năng"
+    columns:
+      - { id: cn, label: "Rối loạn chức năng" }
+    rows:
+      - name: "Tâm lý"
+        cells:
+          cn:
+            - { c: c, t: "Rối loạn hoảng sợ*" }
+            - { c: c, t: "Đau ngực do lo âu, căng thẳng*" }
+```
+
 7 tính chất đau ngực:
 
 1. **Hoàn cảnh và yếu tố khởi phát:** Đột ngột hay từ từ? Khởi phát khi gắng sức, kích động tâm lý, sau ăn no, hay khi nằm/xoay trở?
