@@ -250,6 +250,112 @@ tabs:
             - { c: n, t: "Rối loạn hoảng sợ" }
             - { c: n, t: "Đau ngực do lo âu, căng thẳng" }
 ```
+```matrix
+title: "Đau ngực: khẳng định theo nhóm lớn"
+cellStyle: fill
+columns:
+  - { id: tim, label: "Tim" }
+  - { id: mach, label: "Mạch máu" }
+  - { id: phoi, label: "Phổi – màng phổi" }
+  - { id: tieu-hoa, label: "Tiêu hóa" }
+  - { id: thanh-nguc, label: "Thành ngực" }
+  - { id: tam-ly, label: "Tâm lý" }
+rows:
+  - name: "Bệnh sử"
+    group: "Lâm sàng"
+    cells:
+      tim: "không có yếu tố chắc chắn. Ngay cả ĐTN điển hình (đủ 3 đặc điểm) ở nam ≥ 70 tuổi cũng chỉ có xác suất tiền nghiệm bệnh ĐMV tắc nghẽn 52% [CĐ5]"
+      mach: "không có yếu tố chắc chắn"
+      phoi: "không có yếu tố chắc chắn"
+      tieu-hoa: "không có yếu tố chắc chắn"
+      thanh-nguc: "không có yếu tố chắc chắn"
+      tam-ly: "không có yếu tố chắc chắn"
+  - name: "Tiền căn"
+    group: "Lâm sàng"
+    cells:
+      tim: "không có yếu tố chắc chắn"
+      mach: "không có yếu tố chắc chắn"
+      phoi: "không có yếu tố chắc chắn"
+      tieu-hoa: "không có yếu tố chắc chắn"
+      thanh-nguc: "không có yếu tố chắc chắn"
+      tam-ly: "không có yếu tố chắc chắn"
+  - name: "Khám"
+    group: "Lâm sàng"
+    cells:
+      tim: "không có yếu tố chắc chắn. Khám thực thể có thể bình thường ở người bị HCMVC"
+      mach: "không có yếu tố chắc chắn"
+      phoi: "không có yếu tố chắc chắn"
+      tieu-hoa: "không có yếu tố chắc chắn"
+      thanh-nguc:
+        - { t: "Bóng nước theo khoanh da, tăng cảm đau theo rễ thần kinh (Herpes zoster)*" }
+      tam-ly: "không có yếu tố chắc chắn"
+  - name: "Điện tâm đồ"
+    group: "Cận lâm sàng"
+    cells:
+      tim:
+        - { t: "ST chênh lên mới ở 2 chuyển đạo liên tiếp đạt ngưỡng (≥ 0,1 mV; V2–V3: ≥ 0,2 mV nam ≥ 40 tuổi, ≥ 0,25 mV nam < 40 tuổi, ≥ 0,15 mV nữ) + diễn tiến theo thời gian → NMCT ST chênh lên [CĐ4]" }
+        - { t: "Có block nhánh trái, tổng điểm ≥ 3 (ST chênh lên ≥ 1 mm cùng chiều QRS: 5; ST chênh xuống ≥ 1 mm ở V1–V3: 3; ST chênh lên ≥ 5 mm trái chiều QRS: 1): đặc hiệu 98% với NMCT cấp [CĐ4]" }
+        - { t: "ST thay đổi thoáng qua trong cơn đau lúc nghỉ (ECG, Holter), sau khi loại trừ hẹp cố định: ĐTN do co thắt [CĐ5]" }
+      mach: "không có yếu tố chắc chắn"
+      phoi: "không có yếu tố chắc chắn"
+      tieu-hoa: "không có yếu tố chắc chắn"
+      thanh-nguc: "không có yếu tố chắc chắn"
+      tam-ly: "không có yếu tố chắc chắn"
+  - name: "Xét nghiệm"
+    group: "Cận lâm sàng"
+    cells:
+      tim:
+        - { t: "Troponin tăng và/hoặc giảm, ≥ 1 giá trị trên bách phân vị 99, kèm ≥ 1 bằng chứng thiếu máu cục bộ cấp (triệu chứng, ECG mới, sóng Q bệnh lý mới, RLVĐ vùng mới, huyết khối trong ĐMV) → NMCT [CĐ4, Định nghĩa toàn cầu IV]" }
+        - { t: "Lưu đồ 0h/1h, 0h/2h: hs-cTn ở ngưỡng 'cao' hoặc có 1hΔ / 2hΔ (ngưỡng tùy hãng, ví dụ hs-cTnT Elecsys: 0h ≥ 52, 1hΔ ≥ 5) → nhận vào CCU [CĐ4]" }
+      mach: "không có yếu tố chắc chắn (D-dimer chỉ dùng để loại trừ TTP)"
+      phoi:
+        - { t: "Tiêu chuẩn Light (≥ 1 trong 3) → dịch màng phổi là dịch tiết, độ nhạy 99,5% [CĐ7]" }
+        - { t: "Hô hấp ký: FEV1/FVC < 0,7 chứng tỏ tắc nghẽn; hen: FEV1 tăng > 12% và 200 mL sau thuốc giãn phế quản [CĐ8]" }
+        - { t: "Mesothelin: xác định mesothelioma, nhất là khi tế bào học dịch màng phổi nghi ngờ [CĐ7]" }
+      tieu-hoa:
+        - { t: "Viêm tụy cấp: chưa có tiêu chuẩn trong nguồn, cần bổ sung*" }
+      thanh-nguc: "không có yếu tố chắc chắn"
+      tam-ly: "không có xét nghiệm khẳng định; chẩn đoán đặt sau khi loại trừ tổn thương thực thể*"
+  - name: "Hình ảnh học"
+    group: "Cận lâm sàng"
+    cells:
+      tim:
+        - { t: "Siêu âm tim: chẩn đoán xác định bệnh van tim (ví dụ hẹp van ĐMC), nguyên nhân, độ nặng [CĐ1]" }
+        - { t: "Siêu âm tim: tràn dịch màng ngoài tim kèm đè sụp thành thất phải thì tâm trương → chèn ép tim [TC Bài 3]" }
+        - { t: "Viêm màng ngoài tim, viêm cơ tim: chưa có tiêu chuẩn khẳng định trong nguồn, cần bổ sung*" }
+      mach:
+        - { t: "MRI: đánh giá chính xác bóc tách ĐM chủ" }
+        - { t: "CT mạch máu ngực thấy vạt nội mạc (bóc tách)*" }
+        - { t: "CT mạch máu phổi có cản quang (chọn khi nguy cơ TTP trung bình – cao) thấy khuyết thuốc ĐM phổi* [TC Bài 3]" }
+        - { t: "Tăng áp ĐM phổi: chưa có trong nguồn, cần bổ sung*" }
+      phoi:
+        - { t: "X-quang ngực: tràn khí màng phổi khi tràn đủ nhiều [TC Bài 3]" }
+        - { t: "Thâm nhiễm mới trên bệnh cảnh lâm sàng phù hợp xác nhận viêm phổi [CĐ9]" }
+        - { t: "Siêu âm màng phổi: xác định tràn dịch và định lượng thể tích tốt hơn X-quang ngực [CĐ7]" }
+      tieu-hoa:
+        - { t: "Liềm hơi dưới hoành trên X-quang ngực thẳng (ưu thế hơn X-quang bụng) → thủng tạng rỗng [CĐ10]" }
+        - { t: "HIDA scan: không thấy túi mật sau vài giờ, gan – đường mật – ruột bình thường → viêm túi mật cấp, độ chính xác 95% [CĐ10]" }
+      thanh-nguc:
+        - { t: "Chấn thương ngực: gãy xương sườn trên X-quang, CT*" }
+        - { t: "Viêm sụn sườn, căng cơ, đĩa đệm cột sống cổ: chưa có xét nghiệm khẳng định trong nguồn, cần bổ sung*" }
+      tam-ly: "không có yếu tố chắc chắn"
+  - name: "Nội soi, thủ thuật"
+    group: "Cận lâm sàng"
+    cells:
+      tim:
+        - { t: "Chụp ĐM vành có cản quang: chẩn đoán xác định chắc chắn NMCT cấp [CĐ4]" }
+        - { t: "ĐTN co thắt: nghiệm pháp kích thích bằng acetylcholine / ergonovine tiêm vào ĐMV khi chụp [CĐ5]" }
+        - { t: "ĐTN vi mạch: đo dự trữ lưu lượng mạch vành, kháng lực vi tuần hoàn [CĐ5]" }
+      mach: []
+      phoi:
+        - { t: "Sinh thiết màng phổi (mù hoặc dưới hướng dẫn siêu âm, CT), nội soi màng phổi: lấy mô học khi nghi ác tính hoặc chưa rõ nguyên nhân [CĐ7]" }
+      tieu-hoa:
+        - { t: "Nội soi tiêu hóa trên: chẩn đoán xác định loét dạ dày – tá tràng, độ nhạy 90% [CĐ13]" }
+        - { t: "Mô bệnh học: thực quản Barrett, ung thư thực quản [CĐ13]" }
+        - { t: "GERD: viêm thực quản LA B–D, Barrett có sinh thiết, hẹp do peptic hoặc AET > 6% trên đo pH là bằng chứng chắc (Lyon 2.0)*" }
+      thanh-nguc: []
+      tam-ly: []
+```
 
 ## Bệnh sử đau ngực
 
