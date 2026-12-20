@@ -250,6 +250,565 @@ tabs:
             - { c: n, t: "Rối loạn hoảng sợ" }
             - { c: n, t: "Đau ngực do lo âu, căng thẳng" }
 ```
+
+```matrix
+title: "Đau ngực: đặc điểm phân biệt theo kiểu đau"
+note: "Chấm ở tiêu đề cột: đỏ = nguy hiểm, cần loại trừ ngay; vàng = cần theo dõi hoặc loại trừ biến chứng; xanh/xám = ít tối cấp hơn. Dấu * = ý chưa có trực tiếp trong trích đoạn sổ tay, cần đối chiếu toàn văn."
+cellStyle: fill
+layout: { head: 112, min: 760 }
+tabs:
+  - label: "Siết chặt, đè ép"
+    sub: "thiếu máu cơ tim; giao thoa"
+    default: true
+    caption: "Một số bệnh nhân thiếu máu cục bộ cơ tim không đau điển hình mà chỉ than khó thở hoặc lo lắng mơ hồ. Viêm màng ngoài tim và thuyên tắc phổi lớn đôi khi cũng đau kiểu đè ép."
+    layout: { min: 820 }
+    columns:
+      - { id: hcmvc, label: "HCMVC", sub: "NMCT, ĐTN không ổn định", dot: red, highlight: true }
+      - { id: dtn-od, label: "ĐTN ổn định", sub: "HC mạch vành mạn", dot: amber }
+      - { id: prinzmetal, label: "Co thắt Prinzmetal", sub: "không tắc nghẽn", dot: amber }
+      - { id: ttp-lon, label: "Thuyên tắc phổi lớn", sub: "giao thoa kiểu đè ép", dot: red }
+      - { id: vmnt, label: "Viêm màng ngoài tim", sub: "giao thoa kiểu đè ép", dot: amber }
+    rows:
+      - name: "Bệnh sử: khởi phát, thời gian"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Khởi phát khi nghỉ" }
+            - { k: LS, t: "NMCT: bán cấp (vài phút), đau nhiều, liên tục" }
+          dtn-od:
+            - { k: LS, t: "Khởi phát khi gắng sức" }
+            - { k: LS, t: "Đau từng cơn, cường độ vừa phải" }
+          prinzmetal:
+            - { k: LS, t: "Cơn đau xảy ra lúc nghỉ" }
+          ttp-lon:
+            - { k: LS, t: "Khởi phát đột ngột*" }
+          vmnt: "chưa nêu"
+      - name: "Bệnh sử: vị trí, hướng lan"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Sau xương ức hoặc giữa ngực" }
+            - { k: LS, t: "Lan cổ, hàm, vai hoặc cánh tay" }
+          dtn-od:
+            - { k: LS, t: "Sau xương ức" }
+            - { k: LS, t: "Đau lan (cổ, hàm, vai, cánh tay)" }
+          prinzmetal: "chưa nêu"
+          ttp-lon: "chưa nêu"
+          vmnt:
+            - { k: LS, t: "Vùng trước tim hoặc sau xương ức*" }
+      - name: "Bệnh sử: tăng / giảm đau"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Không giảm với nitrate" }
+          dtn-od:
+            - { k: LS, t: "Giảm đau với nitrate" }
+            - { k: LS, t: "Giảm khi nghỉ ngơi" }
+          prinzmetal:
+            - { k: LS, t: "Giảm nhanh với nitrate*" }
+          ttp-lon: "chưa nêu"
+          vmnt:
+            - { k: LS, t: "Giảm khi ngồi cúi ra trước*" }
+            - { k: LS, t: "Tăng khi nằm ngửa, hít sâu, ho*" }
+      - name: "Bệnh sử: triệu chứng kèm"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Vã mồ hôi, lo lắng nhiều" }
+            - { k: LS, t: "Buồn nôn, nôn" }
+            - { k: LS, t: "Có thể kèm khó thở" }
+          dtn-od:
+            - { k: LS, t: "Không vã mồ hôi, ít hoặc không lo lắng" }
+            - { k: LS, t: "Không triệu chứng kèm; có thể khó thở gắng sức" }
+          prinzmetal: "chưa nêu"
+          ttp-lon:
+            - { k: LS, t: "Khó thở khi nghỉ ngơi" }
+            - { k: LS, t: "Ho ra máu, ngất nếu nặng*" }
+          vmnt:
+            - { k: LS, t: "Có thể sốt, mệt*" }
+            - { k: LS, t: "Khó thở nếu tràn dịch nhiều*" }
+      - name: "Tiền căn, yếu tố nguy cơ"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Tăng huyết áp, đái tháo đường" }
+            - { k: LS, t: "Hút thuốc lá, rối loạn lipid máu*" }
+          dtn-od:
+            - { k: LS, t: "Tăng huyết áp, đái tháo đường, rối loạn lipid máu*" }
+          prinzmetal: "chưa nêu"
+          ttp-lon:
+            - { k: LS, t: "Gãy xương dài (mỡ), chuyển dạ (ối)" }
+            - { k: LS, t: "Có thể không ghi nhận yếu tố nguy cơ" }
+            - { k: LS, t: "Bất động, phẫu thuật, ung thư, huyết khối tĩnh mạch sâu*" }
+          vmnt:
+            - { k: LS, t: "Chấn thương, ác tính, urê huyết cao, nhiễm trùng" }
+      - name: "Khám thực thể"
+        group: "Lâm sàng"
+        cells:
+          hcmvc:
+            - { k: LS, t: "Không điểm đau thành ngực" }
+            - { k: LS, t: "Có thể tụt huyết áp, loạn nhịp, ran ẩm nếu biến chứng*" }
+          dtn-od:
+            - { k: LS, t: "Không điểm đau thành ngực" }
+            - { k: LS, t: "Thường không dấu hiệu đặc hiệu lúc nghỉ*" }
+          prinzmetal: "không có yếu tố chắc chắn"
+          ttp-lon:
+            - { k: LS, t: "Nhịp tim nhanh" }
+            - { k: LS, t: "SpO2 giảm, thở nhanh, sưng một bên chân*" }
+          vmnt:
+            - { k: LS, t: "Chèn ép tim cấp: tụt huyết áp, tĩnh mạch cảnh nổi, tiếng tim mờ" }
+            - { k: LS, t: "Tiếng cọ màng ngoài tim*" }
+      - name: "ECG"
+        group: "Cận lâm sàng"
+        cells:
+          hcmvc:
+            - { k: CLS, t: "Đo trong 10 phút đầu; lặp lại mỗi 30–60 phút" }
+            - { k: CLS, t: "ST chênh xuống hoặc T âm sâu, đối xứng (độ nhạy lúc nghỉ ~20%)" }
+            - { k: CLS, t: "ST chênh lên vòm, T cao nhọn (tối cấp); sóng Q > 40 mili giây (muộn)" }
+            - { k: CLS, t: "NMCT vùng dưới: đo thêm V3R, V4R (chênh lên > 1 mm ở V4R gợi ý thất phải)" }
+          dtn-od:
+            - { k: CLS, t: "Độ nhạy lúc nghỉ ~20%; thay đổi ST động học trong cơn đau" }
+            - { k: CLS, t: "Holter ECG không thay thế gắng sức, không làm thường quy" }
+          prinzmetal:
+            - { k: CLS, t: "ST chênh lên hoặc chênh xuống thoáng qua khi đau lúc nghỉ" }
+            - { k: CLS, t: "Xem xét Holter ECG tìm co thắt mạch vành" }
+          ttp-lon:
+            - { k: CLS, t: "Nhịp nhanh xoang; trục lệch phải, S ở DI, Q và T ở DIII" }
+            - { k: CLS, t: "Có thể có bất thường ST, T" }
+          vmnt:
+            - { k: CLS, t: "ST chênh lên lan tỏa không theo mạch vành, PR chênh lõm xuống" }
+            - { k: CLS, t: "Chèn ép tim cấp: nhịp nhanh xoang, điện thế thấp, so le điện thế" }
+      - name: "Xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          hcmvc:
+            - { k: CLS, t: "Troponin I/T tăng động học*" }
+          dtn-od:
+            - { k: CLS, t: "Troponin không tăng động học; bilan lipid, glucose*" }
+          prinzmetal:
+            - { k: CLS, t: "Troponin để loại trừ NMCT cấp*" }
+          ttp-lon:
+            - { k: CLS, t: "D-dimer (loại trừ khi nguy cơ thấp–trung bình)*" }
+          vmnt:
+            - { k: CLS, t: "CRP, bạch cầu, Troponin (tầm soát viêm cơ tim)*" }
+      - name: "Hình ảnh học"
+        group: "Cận lâm sàng"
+        cells:
+          hcmvc:
+            - { k: CLS, t: "Siêu âm tim: rối loạn vận động vùng*" }
+            - { k: CLS, t: "Chụp động mạch vành qua da*" }
+          dtn-od:
+            - { k: CLS, t: "Nguy cơ thấp: chụp CT động mạch vành" }
+            - { k: CLS, t: "Nguy cơ cao: đánh giá chức năng hoặc chụp ĐMV qua da" }
+            - { k: CLS, t: "Siêu âm tim đánh giá EF, vận động vùng, van tim" }
+          prinzmetal:
+            - { k: CLS, t: "Chụp ĐMV hoặc CT ĐMV loại trừ hẹp tắc cố định*" }
+          ttp-lon:
+            - { k: CLS, t: "CT động mạch phổi (CTPA)*" }
+            - { k: CLS, t: "Siêu âm tim đánh giá giãn thất phải*" }
+          vmnt:
+            - { k: CLS, t: "X-quang ngực: bóng tim to nếu tràn dịch nhiều" }
+            - { k: CLS, t: "Siêu âm tim: dịch màng ngoài tim, đè sụp thất phải thì tâm trương" }
+  - label: "Kiểu màng phổi"
+    sub: "nhói, tăng khi ho, hít sâu"
+    caption: "Đau kiểu màng phổi thường một bên, như 'dao đâm' hoặc 'bị bắn', tăng khi thở sâu, ho, hắt hơi; đè cố định thành ngực giảm đau nhưng không phân biệt được với gãy xương sườn."
+    layout: { min: 700 }
+    columns:
+      - { id: ttp, label: "Thuyên tắc phổi", sub: "cần loại trừ ngay", dot: red, highlight: true }
+      - { id: tkmp, label: "Tràn khí màng phổi", sub: "cần loại trừ ngay", dot: red, highlight: true }
+      - { id: vp-tdmp, label: "Viêm phổi / màng phổi", sub: "có thể kèm TDMP", dot: amber }
+      - { id: vmnt-mp, label: "Viêm màng ngoài tim", sub: "lưu ý chèn ép tim cấp", dot: amber }
+    rows:
+      - name: "Bệnh sử: khởi phát, thời gian"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Khởi phát đột ngột*" }
+          tkmp:
+            - { k: LS, t: "Khởi phát đột ngột*" }
+          vp-tdmp:
+            - { k: LS, t: "Tiến triển vài ngày, kèm sốt và ho" }
+          vmnt-mp: "chưa nêu"
+      - name: "Bệnh sử: vị trí, hướng lan"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Một bên ngực (vùng nhồi máu phổi)*" }
+          tkmp:
+            - { k: LS, t: "Một bên ngực*" }
+          vp-tdmp:
+            - { k: LS, t: "Một bên ngực (vùng viêm hoặc tràn dịch)" }
+          vmnt-mp:
+            - { k: LS, t: "Vùng trước tim hoặc sau xương ức*" }
+      - name: "Bệnh sử: tăng / giảm đau"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Tăng khi ho, khi hít thở sâu" }
+          tkmp:
+            - { k: LS, t: "Tăng khi hít sâu, ho*" }
+          vp-tdmp:
+            - { k: LS, t: "Tăng khi hít sâu, ho, hắt hơi" }
+            - { k: LS, t: "Giảm khi cố định thành ngực; sờ không tăng đau" }
+          vmnt-mp:
+            - { k: LS, t: "Tăng khi ho, khi hít thở sâu" }
+            - { k: LS, t: "Giảm khi ngồi cúi ra trước*" }
+      - name: "Bệnh sử: triệu chứng kèm"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Khó thở khi nghỉ ngơi" }
+            - { k: LS, t: "Ho ra máu*" }
+          tkmp:
+            - { k: LS, t: "Khó thở đột ngột*" }
+          vp-tdmp:
+            - { k: LS, t: "Sốt (38,5–39,5°C), ho đàm vàng đục, mệt, khó thở" }
+            - { k: LS, t: "Sốt nhẹ về chiều, ho ra máu (lưu ý lao phổi)" }
+          vmnt-mp:
+            - { k: LS, t: "Có thể sốt, mệt, khó thở*" }
+      - name: "Tiền căn, yếu tố nguy cơ"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Có thể không ghi nhận yếu tố nguy cơ" }
+            - { k: LS, t: "Gãy xương dài, chuyển dạ; bất động, ung thư*" }
+          tkmp:
+            - { k: LS, t: "Chấn thương ngực, COPD, kén khí phổi, nam trẻ cao gầy*" }
+          vp-tdmp:
+            - { k: LS, t: "Lao phổi cũ, hút thuốc lá, bệnh phổi mạn" }
+          vmnt-mp:
+            - { k: LS, t: "Chấn thương, ác tính, urê huyết cao, nhiễm trùng" }
+      - name: "Khám thực thể"
+        group: "Lâm sàng"
+        cells:
+          ttp:
+            - { k: LS, t: "Nhịp tim nhanh" }
+            - { k: LS, t: "SpO2 giảm, sưng đau một bên chân*" }
+          tkmp:
+            - { k: LS, t: "Gõ vang, rung thanh giảm, rì rào phế nang giảm*" }
+            - { k: LS, t: "Tụt huyết áp, lệch khí quản nếu áp lực*" }
+          vp-tdmp:
+            - { k: LS, t: "Môi khô, lưỡi dơ, ran nổ" }
+            - { k: LS, t: "Nếu TDMP: gõ đục, rung thanh giảm, giảm âm phế bào" }
+            - { k: LS, t: "Đẩy lệch trung thất nếu dịch nhiều" }
+          vmnt-mp:
+            - { k: LS, t: "Chèn ép tim: tụt huyết áp, tĩnh mạch cảnh nổi, tiếng tim mờ" }
+            - { k: LS, t: "Tiếng cọ màng ngoài tim*" }
+      - name: "ECG"
+        group: "Cận lâm sàng"
+        cells:
+          ttp:
+            - { k: CLS, t: "Nhịp nhanh xoang; trục lệch phải, S ở DI, Q và T ở DIII" }
+          tkmp:
+            - { k: CLS, t: "Thường chỉ nhịp nhanh xoang, ít đặc hiệu*" }
+          vp-tdmp:
+            - { k: CLS, t: "Loại trừ nguyên nhân tim mạch (thường nhịp nhanh xoang)*" }
+          vmnt-mp:
+            - { k: CLS, t: "ST chênh lên lan tỏa, PR chênh lõm xuống" }
+            - { k: CLS, t: "Điện thế thấp, so le điện thế nếu chèn ép tim cấp" }
+      - name: "Xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          ttp:
+            - { k: CLS, t: "D-dimer (khi nguy cơ thấp–trung bình)*" }
+          tkmp:
+            - { k: CLS, t: "Khí máu động mạch nếu suy hô hấp*" }
+          vp-tdmp:
+            - { k: CLS, t: "Phân tích dịch màng phổi nếu có TDMP" }
+            - { k: CLS, t: "Công thức máu, CRP/PCT*; đàm tìm lao nếu nghi ngờ" }
+          vmnt-mp:
+            - { k: CLS, t: "CRP, bạch cầu, Troponin*" }
+      - name: "Hình ảnh học"
+        group: "Cận lâm sàng"
+        cells:
+          ttp:
+            - { k: CLS, t: "CT động mạch phổi (CTPA)*" }
+            - { k: CLS, t: "X-quang ngực: loại trừ nguyên nhân khác*" }
+          tkmp:
+            - { k: CLS, t: "X-quang ngực thẳng: khoảng sáng vô mạch, mất vân phổi*" }
+            - { k: CLS, t: "CT ngực hoặc siêu âm phổi nếu lượng ít*" }
+          vp-tdmp:
+            - { k: CLS, t: "X-quang ngực thẳng: đông đặc hoặc TDMP" }
+            - { k: CLS, t: "CT ngực khi cần tìm tổn thương ẩn" }
+          vmnt-mp:
+            - { k: CLS, t: "X-quang ngực: bóng tim to nếu tràn dịch nhiều" }
+            - { k: CLS, t: "Siêu âm tim: dịch màng ngoài tim, đè sụp thất phải thì tâm trương" }
+  - label: "Như xé, dao đâm"
+    sub: "khởi phát đột ngột, dữ dội"
+    caption: "Cần phân biệt tối cấp giữa bóc tách động mạch chủ cấp và NMCT cấp; ngoài ra viêm màng phổi cũng có thể được mô tả đau như 'dao đâm' nhưng tăng khi hít sâu."
+    layout: { min: 580 }
+    columns:
+      - { id: boc-tach, label: "Bóc tách ĐM chủ cấp", sub: "cần loại trừ ngay", dot: red, highlight: true }
+      - { id: nmct-pb, label: "NMCT cấp", sub: "cần phân biệt ngay", dot: red }
+      - { id: vmp-pb, label: "Viêm màng phổi", sub: "nhói 'dao đâm' một bên", dot: amber }
+    rows:
+      - name: "Bệnh sử: khởi phát, thời gian"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { k: LS, t: "Khởi phát cấp tính, dữ dội ngay từ đầu" }
+          nmct-pb:
+            - { k: LS, t: "Khởi phát bán cấp (vài phút), đau nhiều" }
+          vmp-pb:
+            - { k: LS, t: "Thường kèm bệnh cảnh sốt, ho trước đó" }
+      - name: "Bệnh sử: vị trí, hướng lan"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { k: LS, t: "Ngực, đau lan sau lưng" }
+          nmct-pb:
+            - { k: LS, t: "Giữa ngực / sau xương ức, lan cổ, hàm, vai, cánh tay" }
+          vmp-pb:
+            - { k: LS, t: "Một bên ngực" }
+      - name: "Bệnh sử: tăng / giảm đau"
+        group: "Lâm sàng"
+        cells:
+          boc-tach: "chưa nêu"
+          nmct-pb:
+            - { k: LS, t: "Không giảm với nitrate" }
+          vmp-pb:
+            - { k: LS, t: "Tăng khi hít sâu, ho, hắt hơi; giảm khi cố định thành ngực" }
+      - name: "Bệnh sử: triệu chứng kèm"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { k: LS, t: "Tụt huyết áp, ngất, dấu thiếu máu tạng*" }
+          nmct-pb:
+            - { k: LS, t: "Vã mồ hôi, lo lắng nhiều, buồn nôn, nôn" }
+          vmp-pb:
+            - { k: LS, t: "Sốt, ho, khó thở" }
+      - name: "Tiền căn, yếu tố nguy cơ"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { k: LS, t: "Tăng huyết áp*" }
+            - { k: LS, t: "Hội chứng Marfan, van ĐM chủ hai mảnh*" }
+          nmct-pb:
+            - { k: LS, t: "Tăng huyết áp, đái tháo đường" }
+          vmp-pb:
+            - { k: LS, t: "Lao phổi cũ, bệnh phổi mạn" }
+      - name: "Khám thực thể"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { k: LS, t: "Chênh lệch huyết áp hai tay, mất hoặc lệch mạch*" }
+            - { k: LS, t: "Âm thổi tâm trương hở van ĐM chủ*" }
+          nmct-pb:
+            - { k: LS, t: "Không điểm đau thành ngực; mạch/HA hai bên thường đều*" }
+          vmp-pb:
+            - { k: LS, t: "Ran nổ hoặc hội chứng 3 giảm nếu kèm TDMP" }
+      - name: "ECG"
+        group: "Cận lâm sàng"
+        cells:
+          boc-tach:
+            - { k: CLS, t: "Loại trừ NMCT kèm theo (có thể ST chênh nếu lan lỗ vành)*" }
+          nmct-pb:
+            - { k: CLS, t: "ST chênh lên vòm / chênh xuống hoặc T âm sâu đối xứng" }
+          vmp-pb:
+            - { k: CLS, t: "Loại trừ thiếu máu cơ tim*" }
+      - name: "Xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          boc-tach:
+            - { k: CLS, t: "D-dimer, Troponin, creatinin (trước cản quang)*" }
+          nmct-pb:
+            - { k: CLS, t: "Troponin động học tăng*" }
+          vmp-pb:
+            - { k: CLS, t: "Phân tích dịch màng phổi nếu kèm TDMP" }
+            - { k: CLS, t: "Công thức máu, CRP/PCT*" }
+      - name: "Hình ảnh học"
+        group: "Cận lâm sàng"
+        cells:
+          boc-tach:
+            - { k: CLS, t: "CTA ngực*" }
+            - { k: CLS, t: "Siêu âm tim qua thực quản khi huyết động không ổn*" }
+          nmct-pb:
+            - { k: CLS, t: "Siêu âm tim (rối loạn vận động vùng); chụp ĐMV qua da*" }
+          vmp-pb:
+            - { k: CLS, t: "X-quang ngực thẳng: phát hiện viêm phổi / TDMP" }
+  - label: "Nóng rát"
+    sub: "sau xương ức"
+    caption: "Không loại trừ thiếu máu cục bộ cơ tim chỉ vì đau kiểu nóng rát; luôn đo ECG trong 10 phút đầu trước khi quy kết cho trào ngược dạ dày – thực quản (GERD)."
+    layout: { min: 580 }
+    columns:
+      - { id: tmct-nr, label: "Thiếu máu cơ tim", sub: "bắt buộc loại trừ", dot: red, highlight: true }
+      - { id: gerd, label: "GERD", sub: "trào ngược dạ dày – thực quản", dot: blue }
+      - { id: th-khac, label: "Loét dạ dày / TQ khác", sub: "cân nhắc sau loại trừ tim", dot: gray }
+    rows:
+      - name: "Bệnh sử: khởi phát, thời gian"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "Khi gắng sức (ĐTN) hoặc lúc nghỉ (HCMVC)" }
+          gerd:
+            - { k: LS, t: "Liên quan bữa ăn, nằm ngay sau ăn*" }
+          th-khac:
+            - { k: LS, t: "Liên quan bữa ăn hoặc thuốc kích ứng niêm mạc*" }
+      - name: "Bệnh sử: vị trí, hướng lan"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "Sau xương ức hoặc giữa ngực; lan cổ, hàm, vai, cánh tay" }
+          gerd:
+            - { k: LS, t: "Sau xương ức, có thể lan lên cổ*" }
+          th-khac:
+            - { k: LS, t: "Thượng vị hoặc sau xương ức*" }
+      - name: "Bệnh sử: tăng / giảm đau"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "ĐTN ổn định giảm với nitrate; HCMVC không giảm" }
+          gerd:
+            - { k: LS, t: "Giảm với antacid*" }
+          th-khac:
+            - { k: LS, t: "Có thể giảm với antacid / ức chế tiết acid*" }
+      - name: "Bệnh sử: triệu chứng kèm"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "Vã mồ hôi, buồn nôn, lo lắng nhiều, khó thở (HCMVC)" }
+          gerd:
+            - { k: LS, t: "Ợ chua, ợ trớ thức ăn*" }
+          th-khac:
+            - { k: LS, t: "Ợ nóng, khó nuốt hoặc nuốt đau, buồn nôn*" }
+      - name: "Tiền căn, yếu tố nguy cơ"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "Tăng huyết áp, đái tháo đường" }
+          gerd: "chưa nêu"
+          th-khac:
+            - { k: LS, t: "Tiền căn loét dạ dày – tá tràng, dùng NSAID*" }
+      - name: "Khám thực thể"
+        group: "Lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: LS, t: "Không điểm đau thành ngực" }
+          gerd: "không có yếu tố chắc chắn"
+          th-khac:
+            - { k: LS, t: "Có thể ấn đau vùng thượng vị*" }
+      - name: "ECG"
+        group: "Cận lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: CLS, t: "Đo trong 10 phút đầu; ST chênh xuống/lên hoặc T âm sâu đối xứng" }
+          gerd:
+            - { k: CLS, t: "Bắt buộc đo ECG để loại trừ thiếu máu cơ tim*" }
+          th-khac:
+            - { k: CLS, t: "Bắt buộc đo ECG để loại trừ thiếu máu cơ tim*" }
+      - name: "Xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: CLS, t: "Troponin động học*" }
+          gerd:
+            - { k: CLS, t: "Troponin nếu còn nghi ngờ HCMVC*" }
+          th-khac:
+            - { k: CLS, t: "Công thức máu nếu nghi xuất huyết; Troponin loại trừ tim*" }
+      - name: "Hình ảnh học"
+        group: "Cận lâm sàng"
+        cells:
+          tmct-nr:
+            - { k: CLS, t: "Siêu âm tim, CT ĐMV hoặc chụp ĐMV tùy nguy cơ" }
+          gerd:
+            - { k: CLS, t: "Nội soi thực quản – dạ dày – tá tràng khi có dấu báo động*" }
+          th-khac:
+            - { k: CLS, t: "Nội soi tiêu hóa trên*" }
+  - label: "Khu trú, theo tư thế"
+    sub: "thành ngực, cơ xương khớp"
+    caption: "Có điểm đau thành ngực gợi ý nguyên nhân cơ xương khớp nhưng không loại trừ hoàn toàn thiếu máu cơ tim nếu người bệnh có yếu tố nguy cơ."
+    layout: { min: 580 }
+    columns:
+      - { id: thanh-nguc, label: "Đau thành ngực", sub: "cơ, xương, sụn sườn", dot: green }
+      - { id: vmp-tn, label: "Viêm màng phổi / gãy sườn", sub: "đều giảm khi cố định ngực", dot: amber }
+      - { id: tmct-tn, label: "Thiếu máu cơ tim", sub: "đối chiếu để không bỏ sót", dot: red }
+    rows:
+      - name: "Bệnh sử: khởi phát, thời gian"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Thường đau nhiều hơn khi nghỉ; kéo dài liên tục" }
+          vmp-tn:
+            - { k: LS, t: "Viêm màng phổi: kèm sốt, ho" }
+            - { k: LS, t: "Gãy xương sườn: sau chấn thương*" }
+          tmct-tn:
+            - { k: LS, t: "Xảy ra khi gắng sức (ĐTN) hoặc lúc nghỉ (HCMVC); từng cơn" }
+      - name: "Bệnh sử: vị trí, hướng lan"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Đau khu trú" }
+          vmp-tn:
+            - { k: LS, t: "Một bên ngực" }
+          tmct-tn:
+            - { k: LS, t: "Đau lan (cổ, hàm, vai, cánh tay)" }
+      - name: "Bệnh sử: tăng / giảm đau"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Liên quan đến tư thế, khi xoay trở" }
+          vmp-tn:
+            - { k: LS, t: "Tăng khi hít sâu, ho; giảm khi đè cố định thành ngực" }
+          tmct-tn:
+            - { k: LS, t: "Liên quan đến gắng sức" }
+      - name: "Bệnh sử: triệu chứng kèm"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Không triệu chứng toàn thân; bóng nước nếu Herpes zoster*" }
+          vmp-tn:
+            - { k: LS, t: "Sốt, ho đàm hoặc khó thở (nếu viêm màng phổi/TDMP)" }
+          tmct-tn:
+            - { k: LS, t: "Vã mồ hôi, buồn nôn, khó thở (nếu HCMVC)" }
+      - name: "Tiền căn, yếu tố nguy cơ"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Chấn thương, vận động hoặc ho gắng sức*" }
+          vmp-tn:
+            - { k: LS, t: "Bệnh phổi trước đó hoặc chấn thương ngực*" }
+          tmct-tn:
+            - { k: LS, t: "Tăng huyết áp, đái tháo đường" }
+      - name: "Khám thực thể"
+        group: "Lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: LS, t: "Có điểm đau thành ngực" }
+          vmp-tn:
+            - { k: LS, t: "Cố định thành ngực không phân biệt được hai nguyên nhân" }
+            - { k: LS, t: "Gõ đục, rung thanh giảm, giảm âm phế bào nếu TDMP" }
+          tmct-tn:
+            - { k: LS, t: "Không điểm đau thành ngực" }
+      - name: "ECG"
+        group: "Cận lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: CLS, t: "Thường bình thường; đo loại trừ tim nếu có nguy cơ*" }
+          vmp-tn:
+            - { k: CLS, t: "Loại trừ tim mạch nếu đau không điển hình*" }
+          tmct-tn:
+            - { k: CLS, t: "Đo trong 10 phút đầu (độ nhạy lúc nghỉ ~20%)" }
+      - name: "Xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: CLS, t: "Không cần xét nghiệm đặc hiệu khi rõ cơ xương khớp*" }
+          vmp-tn:
+            - { k: CLS, t: "Phân tích dịch màng phổi nếu có TDMP" }
+            - { k: CLS, t: "Công thức máu, CRP*" }
+          tmct-tn:
+            - { k: CLS, t: "Troponin động học nếu nghi ngờ HCMVC*" }
+      - name: "Hình ảnh học"
+        group: "Cận lâm sàng"
+        cells:
+          thanh-nguc:
+            - { k: CLS, t: "X-quang ngực hoặc sườn nếu nghi chấn thương, gãy xương*" }
+          vmp-tn:
+            - { k: CLS, t: "X-quang ngực thẳng: tìm viêm phổi, TDMP hoặc gãy sườn*" }
+          tmct-tn:
+            - { k: CLS, t: "Siêu âm tim, CT ĐMV hoặc chụp ĐMV tùy phân tầng nguy cơ" }
+```    
+
 ```matrix
 title: "Đau ngực: khẳng định theo nhóm lớn"
 cellStyle: fill
