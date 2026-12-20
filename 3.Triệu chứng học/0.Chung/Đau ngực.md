@@ -252,7 +252,7 @@ tabs:
 ```
 
 ```matrix
-title: "Đau ngực: đặc điểm phân biệt theo kiểu đau"
+title: "Đau ngực: gemini đặc điểm phân biệt theo kiểu đau"
 note: "Chấm ở tiêu đề cột: đỏ = nguy hiểm, cần loại trừ ngay; vàng = cần theo dõi hoặc loại trừ biến chứng; xanh/xám = ít tối cấp hơn. Dấu * = ý chưa có trực tiếp trong trích đoạn sổ tay, cần đối chiếu toàn văn."
 cellStyle: fill
 layout: { head: 112, min: 760 }
@@ -919,7 +919,7 @@ rows:
 ## Bệnh sử đau ngực
 
 ```matrix
-title: "Đau ngực: bản đồ cơ quan × cơ chế"
+title: "Đau ngực: geminibản đồ cơ quan × cơ chế"
 note: "Mục không gắn thẻ: Tiếp cận vấn đề, Bài 1. [CĐn]: Chẩn đoán, bài n. [CC]: cấp cứu, cần xử trí ngay. [Cấp]: cấp tính. Dấu *: phân loại cấp cứu/cấp/mạn chưa nêu trực tiếp trong tài liệu."
 cellStyle: fill
 legend: [a, c, n]
