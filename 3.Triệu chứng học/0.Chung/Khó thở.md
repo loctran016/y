@@ -1218,28 +1218,28 @@ Thang điểm khó thở mMRC (modified Medical Research Council)
   [ CÓ DẤU HIỆU NGUY HIỂM / SUY HÔ HẤP ]       [ KHÔNG DẤU HIỆU NGUY HIỂM ]
   • Nhịp thở > 30 l/p, SpO2 < 90%               |
   • Co kéo cơ hô hấp phụ, bứt rứt/lơ mơ          v
-  • Khó nói trọn câu, vã mồ hôi, tím tái   [ KHAI THÁC BỆNH SỬ & TIỀN CĂN ] [cite: 98]
-            |                                  • Thời gian, tư thế, tính chất [cite: 98]
-            v                                  • Triệu chứng kèm theo (Đau ngực, ho, sốt) [cite: 99]
+  • Khó nói trọn câu, vã mồ hôi, tím tái   [ KHAI THÁC BỆNH SỬ & TIỀN CĂN ]
+            |                                  • Thời gian, tư thế, tính chất
+            v                                  • Triệu chứng kèm theo (Đau ngực, ho, sốt)
   [ XỬ TRÍ CẤP CỨU KHẨN ]                      • Tiền căn: Hen, COPD, Mạch vành, ĐTĐ
-  • Thở O2 / Thông khí nhân tạo [cite: 2, 100]               |
+  • Thở O2 / Thông khí nhân tạo               |
   • Bốc tách & Thiết lập đường truyền                       v
-            |                                  [ KHÁM THỰC THỂ CƠ QUAN ] [cite: 98]
+            |                                  [ KHÁM THỰC THỂ CƠ QUAN ]
             +-----------------------+----------• Phổi: Ran nổ, ran ẩm, khò khè, rì rào PB
                                     |          • Tim: T3 Gallop, âm thổi, TMC nổi
                                     v          • Chi: Phù 2 chân / Sưng đau 1 bên
                   [ CẬN LÂM SÀNG DIỆN RỘNG HÀNG ĐẦU ]            |
                   • X-quang ngực thẳng                  v
                   • ECG 12 chuyển đạo       [ NGUYÊN NHÂN ĐỊNH HƯỚNG ]
-                  • Khí máu động mạch / SpO2 [cite: 102]          |
+                  • Khí máu động mạch / SpO2          |
                                     |                             |
           +-------------------------+-----------------------------+
           |                         |                             |
           v                         v                             v
 [ HƯỚNG TIM MẠCH ]        [ HƯỚNG HÔ HẤP ]            [ NGUYÊN NHÂN KHÁC ]
-• BNP / NT-proBNP [cite: 102]    • Hô hấp ký (khi ổn) [cite: 32]   • CTM, Ion đồ, Chức năng thận
-• hs-Troponin [cite: 102]        • CT-scan ngực / CTA [cite: 28]   • Chức năng tuyến giáp [cite: 98]
-• Siêu âm tim Doppler   • D-Dimer (Thuyên tắc) [cite: 102] • Khí máu động mạch [cite: 102]
+• BNP / NT-proBNP    • Hô hấp ký (khi ổn)   • CTM, Ion đồ, Chức năng thận
+• hs-Troponin        • CT-scan ngực / CTA   • Chức năng tuyến giáp
+• Siêu âm tim Doppler   • D-Dimer (Thuyên tắc) • Khí máu động mạch
 ```
 
 ## Khó thở do Tim
