@@ -1,220 +1,468 @@
 ## Tiếp cận Lâm sàng
 
 ```matrix
-type: map
-title: "Khó thở: cơ quan × cơ chế"
-courseLabels: {a: "cấp", c: "mạn", n: "chưa rõ"}
-sections:
-  - name: "I. Đường dẫn khí (tạng rỗng)"
-    columns: ["Trong lòng", "Viêm, dị ứng", "U, khối", "Chèn ép ngoài", "Chức năng, cấu trúc"]
+ title: "Khó thở: cơ quan × cơ chế"
+courseLabels: { a: "Hay biểu hiện cấp", c: "Hay biểu hiện mạn", n: "Nguồn chưa nói rõ" }
+legend: [a, c, n]
+cellStyle: fill
+tabs:
+  - label: "Đường dẫn khí"
+    sub: "tắc nghẽn"
+    default: true
+    columns:
+      - { id: long, label: "Trong lòng" }
+      - { id: viem, label: "Viêm, dị ứng, nhiễm trùng" }
+      - { id: u, label: "U, khối" }
+      - { id: ep, label: "Chèn ép từ ngoài" }
+      - { id: cn, label: "Cấu trúc, chức năng" }
     rows:
-      - organ: "Hầu, thanh quản (ngoài lồng ngực)"
+      - name: "Hầu, thanh quản"
+        sub: "ngoài lồng ngực"
         cells:
-          "Trong lòng": ["Dị vật [a]", "HC nhỏ mũi sau [n]"]
-          "Viêm, dị ứng": ["Phản vệ [a]", "Phù mạch [n]",
-              "Phù thanh quản [n]", "Viêm thanh thiệt [n]",
-              "Viêm thanh quản [n]", "Bạch hầu [n]", "Ho gà [n]",
-              "Áp xe sau hầu [n]", "Klebsiella rhoscleroma [n]",
-              "Viêm khớp cricoarytenoid [n]",
-              "Viêm đa khớp tái phát [n]", "U hạt Wegener [n]"]
-          "U, khối": ["U thanh quản [c]", "U lành, u ác [n]",
-              "Polyp, u mạch máu [n]", "U hạt sau nội soi [n]",
-              "Amiđan phì đại [n]", "Phình thanh quản [n]",
-              "Tụ máu dây thanh [n]"]
-          "Chèn ép ngoài": ["Bướu giáp [c]", "U vùng cổ [c]"]
-          "Chức năng, cấu trúc": ["Liệt dây thanh [c]",
-              "RL chức năng dây thanh [c]",
-              "Dây thanh vận động nghịch thường [n]",
-              "Sụn phễu chuyển động bất thường [n]",
-              "Vận động mô mềm trên thanh môn [n]",
-              "Màng thanh quản [n]", "Béo phì [n]"]
-      - organ: "Khí quản, phế quản lớn (> 2 mm)"
+          long:
+            - { c: a, t: "Dị vật đường thở" }
+            - { c: n, t: "Hội chứng nhỏ mũi sau" }
+          viem:
+            - { c: a, t: "Phản ứng phản vệ" }
+            - { c: n, t: "Phù mạch" }
+            - { c: n, t: "Phù thanh quản" }
+            - { c: n, t: "Viêm thanh thiệt, viêm trên nắp thanh môn" }
+            - { c: n, t: "Viêm thanh quản" }
+            - { c: n, t: "Bạch hầu thanh quản" }
+            - { c: n, t: "Ho gà" }
+            - { c: n, t: "Áp xe sau hầu" }
+            - { c: n, t: "Klebsiella rhoscleroma" }
+            - { c: n, t: "Viêm khớp cricoarytenoid" }
+            - { c: n, t: "Viêm đa khớp tái phát (nguồn ghi; có lẽ là viêm đa sụn tái phát)*" }
+            - { c: n, t: "U hạt Wegener" }
+          u:
+            - { c: c, t: "U thanh quản" }
+            - { c: n, t: "Khối u đường thở lành tính, bệnh ác tính" }
+            - { c: n, t: "Polyp, u mạch máu" }
+            - { c: n, t: "U hạt sau nội soi" }
+            - { c: n, t: "Amiđan phì đại" }
+            - { c: n, t: "Phình thanh quản" }
+            - { c: n, t: "Tụ máu dây thanh" }
+          ep:
+            - { c: c, t: "Bướu giáp" }
+            - { c: c, t: "U vùng cổ chèn ép đường thở" }
+          cn:
+            - { c: c, t: "Liệt dây thanh" }
+            - { c: c, t: "Rối loạn chức năng dây thanh" }
+            - { c: n, t: "Vận động dây thanh nghịch thường" }
+            - { c: n, t: "Sụn phễu chuyển động bất thường" }
+            - { c: n, t: "Vận động mô mềm trên thanh môn" }
+            - { c: n, t: "Màng thanh quản" }
+            - { c: n, t: "Béo phì" }
+      - name: "Khí quản, phế quản lớn"
+        sub: "> 2 mm, trong lồng ngực"
         cells:
-          "Trong lòng": ["Dị vật [a]"]
-          "Viêm, dị ứng": ["Viêm phế quản [a]", "Viêm khí quản vi trùng [n]",
-              "Viêm khí quản Herpes [n]", "Lao phế quản [n]"]
-          "U, khối": ["U lành, u ác [n]", "U phổi gây tắc [c]"]
-          "Chèn ép ngoài": ["U phổi [c]", "Bướu cổ xâm lấn [n]",
-              "Vòng ĐM chủ bên phải [n]", "Mạch máu lớn, dị dạng [n]",
-              "Hạch, nang, u [n]", "Thực quản giãn [n]"]
-          "Chức năng, cấu trúc": ["Hẹp khí quản [n]", "Nhuyễn khí quản [n]",
-              "Vòng niêm mạc gây hẹp [n]"]
-      - organ: "Đường dẫn khí nhỏ (< 2 mm)"
+          long:
+            - { c: a, t: "Dị vật đường thở" }
+          viem:
+            - { c: a, t: "Viêm phế quản" }
+            - { c: n, t: "Viêm khí quản vi trùng" }
+            - { c: n, t: "Viêm khí quản Herpes" }
+            - { c: n, t: "Lao phế quản" }
+          u:
+            - { c: c, t: "U phổi gây chèn ép hoặc tắc nghẽn đường dẫn khí" }
+            - { c: n, t: "U đường thở lành tính" }
+            - { c: n, t: "Bệnh ác tính" }
+          ep:
+            - { c: n, t: "Bướu cổ xâm lấn" }
+            - { c: n, t: "Vòng ĐM chủ bên phải" }
+            - { c: n, t: "Mạch máu lớn, dị dạng mạch máu" }
+            - { c: n, t: "Bệnh hạch bạch huyết, nang, khối u" }
+            - { c: n, t: "Thực quản giãn" }
+          cn:
+            - { c: n, t: "Hẹp khí quản" }
+            - { c: n, t: "Nhuyễn khí quản mắc phải" }
+            - { c: n, t: "Hẹp khí đạo do vòng niêm mạc mỏng" }
+      - name: "Đường dẫn khí nhỏ"
+        sub: "< 2 mm"
         cells:
-          "Trong lòng": ["Hít sặc [n]"]
-          "Viêm, dị ứng": ["Hen [a,c]", "COPD, đợt cấp [a,c]",
-              "Giãn phế quản, đợt cấp [a,c]", "Viêm tiểu phế quản [n]"]
-          "U, khối": ["Ung thư [n]", "Ung thư biểu mô bạch mạch [n]"]
-          "Chèn ép ngoài": "chưa nêu"
-          "Chức năng, cấu trúc": ["Bẫy khí, khí phế thủng [c]", "Xơ nang [n]"]
+          long:
+            - { c: n, t: "Hít sặc" }
+          viem:
+            - { c: a, t: "Hen, đợt cấp" }
+            - { c: c, t: "Hen" }
+            - { c: a, t: "COPD, đợt cấp" }
+            - { c: c, t: "COPD, khí phế thủng" }
+            - { c: a, t: "Giãn phế quản, đợt cấp" }
+            - { c: c, t: "Giãn phế quản" }
+            - { c: n, t: "Viêm tiểu phế quản" }
+          u:
+            - { c: n, t: "Ung thư" }
+            - { c: n, t: "Ung thư biểu mô bạch mạch" }
+          ep: "chưa nêu"
+          cn:
+            - { c: c, t: "Bẫy khí ở phổi" }
+            - { c: n, t: "Xơ nang" }
 
-  - name: "II-a. Nhu mô, phế nang (tạng đặc)"
-    columns: ["Nhiễm trùng", "Viêm không nhiễm, mô kẽ", "Dịch, máu", "U, khối"]
-    rows:
-      - organ: "Phổi"
-        cells:
-          "Nhiễm trùng": ["Viêm phổi [a]", "Cúm, COVID-19, SARS [a]",
-              "Viêm phổi hít [n]", "Viêm phổi Pneumocystis [n]",
-              "Lao phổi [n]", "Áp xe phổi [n]"]
-          "Viêm không nhiễm, mô kẽ": ["Bệnh phổi mô kẽ, xơ phổi [c]",
-              "ARDS [a]", "Tổn thương phổi cấp do thuốc phiện [a]",
-              "Viêm phổi quá mẫn [n]", "Lymphangioleiomyomatosis [n]"]
-          "Dịch, máu": ["Phù phổi cấp [a]", "Ho ra máu nặng [a]", "Dập phổi [n]"]
-          "U, khối": ["U phổi [c]"]
-  - name: "II-b. Mạch máu phổi"
-    columns: ["Tắc", "Tăng áp, shunt", "Viêm"]
-    rows:
-      - organ: "Tuần hoàn phổi"
-        cells:
-          "Tắc": ["Thuyên tắc phổi [a,c]", "Thuyên tắc mỡ [a]", "Thuyên tắc ối [a]"]
-          "Tăng áp, shunt": ["Tăng áp phổi [c]", "Shunt phải-trái [c]"]
-          "Viêm": "chưa nêu"
+  - label: "Phổi"
+    sub: "nhu mô, mạch máu"
+    caption: "Khám tim phổi không thấy bất thường không loại trừ viêm phổi hay suy tim mất bù (N1)."
+    sections:
+      - title: "1. Nhu mô, phế nang"
+        columns:
+          - { id: nt, label: "Nhiễm trùng" }
+          - { id: kdn, label: "Viêm không nhiễm, mô kẽ" }
+          - { id: dich, label: "Phù, dịch, máu" }
+          - { id: u, label: "U, khối" }
+        rows:
+          - name: "Nhu mô phổi"
+            cells:
+              nt:
+                - { c: a, t: "Viêm phổi" }
+                - { c: a, t: "Cúm, COVID-19, SARS" }
+                - { c: n, t: "Viêm phổi hít" }
+                - { c: n, t: "Viêm phổi Pneumocystis jiroveci" }
+                - { c: n, t: "Lao phổi" }
+              kdn:
+                - { c: c, t: "Bệnh phổi mô kẽ, xơ phổi" }
+                - { c: a, t: "ARDS do chất gây nghiện đường hít" }
+                - { c: a, t: "Tổn thương phổi cấp do thuốc phiện" }
+                - { c: n, t: "Viêm phổi quá mẫn" }
+                - { c: n, t: "Lymphangioleiomyomatosis" }
+              dich:
+                - { c: a, t: "Phù phổi cấp" }
+                - { c: a, t: "Ho ra máu nặng (suy hô hấp do ngập máu đường thở)" }
+                - { c: n, t: "Dập phổi sau chấn thương" }
+              u: "chưa nêu u nhu mô riêng (U phổi: xem nhóm đường dẫn khí)"
+      - title: "2. Mạch máu phổi"
+        columns:
+          - { id: tac, label: "Tắc" }
+          - { id: ap, label: "Tăng áp, shunt" }
+          - { id: viem, label: "Viêm" }
+        rows:
+          - name: "Tuần hoàn phổi"
+            cells:
+              tac:
+                - { c: a, t: "Thuyên tắc phổi cấp" }
+                - { c: c, t: "Thuyên tắc phổi mạn" }
+                - { c: a, t: "Thuyên tắc mỡ (gãy xương dài)" }
+                - { c: a, t: "Thuyên tắc ối (chuyển dạ)" }
+              ap:
+                - { c: c, t: "Tăng áp phổi" }
+                - { c: c, t: "Shunt phải-trái trong phổi" }
+              viem: "chưa nêu"
 
-  - name: "III-a. Bơm hô hấp: màng phổi"
-    columns: ["Tràn khí", "Tràn dịch", "Viêm", "U"]
-    rows:
-      - organ: "Màng phổi"
-        cells:
-          "Tràn khí": ["TKMP: tự phát, chấn thương, thủ thuật, áp lực [a,c]"]
-          "Tràn dịch": ["TDMP [c]", "Mủ màng phổi [n]", "Tràn máu [n]"]
-          "Viêm": ["Viêm màng phổi (lupus, viêm phổi) [n]"]
-          "U": ["Mesothelioma [n]", "K di căn [n]"]
-  - name: "III-b. Nguyên nhân gây TDMP (tất cả [n])"
-    columns: ["Dịch thấm", "Dịch tiết"]
-    rows:
-      - organ: "TDMP"
-        cells:
-          "Dịch thấm": ["Suy tim", "Xơ gan", "HC thận hư", "Thẩm phân phúc mạc",
-              "Tràn nước tiểu màng phổi", "Phù niêm", "Xẹp phổi cấp",
-              "VMNT co thắt", "Tắc TM chủ trên", "Thuyên tắc phổi",
-              "Phổi nhốt (nguồn ghi 'nhớt')"]
-          "Dịch tiết": ["Cận viêm phổi", "Mủ màng phổi", "Lao", "Ung thư",
-              "Thuyên tắc phổi", "Virus, nấm, rickettsia, KST",
-              "Bệnh mô liên kết", "Asbestos", "HC Meigs", "Bệnh lý tụy",
-              "Vỡ thực quản", "Tăng urê máu", "Xẹp phổi mạn", "Phổi nhốt",
-              "Dưỡng trấp", "Sarcoidosis", "Thuốc", "HC sau NMCT"]
-  - name: "III-c. Bơm hô hấp: thành ngực, bụng"
-    columns: ["Khung xương", "Đè đẩy, hạn chế", "Chấn thương"]
-    rows:
-      - organ: "Thành ngực, bụng"
-        cells:
-          "Khung xương": ["Gù vẹo cột sống [c]"]
-          "Đè đẩy, hạn chế": ["Béo phì nhiều [c]", "Thai lớn [c]", "Báng bụng [c]",
-              "Thoát vị thành bụng [c]", "Tăng áp lực ổ bụng [c]"]
-          "Chấn thương": ["Chấn thương cổ, ngực, bụng [n]"]
-  - name: "III-d. Bơm hô hấp: thần kinh, cơ"
-    columns: ["Thần kinh", "Thần kinh-cơ", "Cơ"]
-    rows:
-      - organ: "Thần kinh, cơ"
-        cells:
-          "Thần kinh": ["Xơ cột bên teo cơ [c]", "RL, liệt TK hoành [c]",
-              "Guillain-Barré [n]"]
-          "Thần kinh-cơ": ["Nhược cơ [n]"]
-          "Cơ": ["Liệt cơ hoành [c]", "Viêm đa cơ [c]", "Viêm da cơ [c]",
-              "McArdle [c]", "Bệnh ti thể [c]"]
+  - label: "Bơm hô hấp"
+    sub: "màng phổi, thành ngực, thần kinh-cơ"
+    sections:
+      - title: "1. Màng phổi"
+        columns:
+          - { id: khi, label: "Tràn khí" }
+          - { id: dich, label: "Tràn dịch" }
+          - { id: viem, label: "Viêm" }
+          - { id: u, label: "U" }
+        rows:
+          - name: "Màng phổi"
+            cells:
+              khi:
+                - { c: a, t: "TKMP tự phát, chấn thương, thủ thuật; TKMP áp lực" }
+                - { c: c, t: "Tràn khí màng phổi" }
+              dich:
+                - { c: c, t: "Tràn dịch màng phổi" }
+                - { c: n, t: "Mủ màng phổi" }
+                - { c: n, t: "Tràn máu màng phổi" }
+              viem:
+                - { c: n, t: "Viêm màng phổi (lupus, viêm phổi)" }
+              u:
+                - { c: n, t: "Mesothelioma" }
+                - { c: n, t: "Ung thư di căn màng phổi" }
+      - title: "2. Nguyên nhân tràn dịch màng phổi (N2 Bảng 7.3)"
+        columns:
+          - { id: tham, label: "Dịch thấm" }
+          - { id: tiet, label: "Dịch tiết" }
+        rows:
+          - name: "Tràn dịch màng phổi"
+            cells:
+              tham:
+                - { c: n, t: "Suy tim" }
+                - { c: n, t: "Xơ gan báng bụng" }
+                - { c: n, t: "Hội chứng thận hư" }
+                - { c: n, t: "Thẩm phân phúc mạc" }
+                - { c: n, t: "Tràn nước tiểu màng phổi" }
+                - { c: n, t: "Phù niêm" }
+                - { c: n, t: "Xẹp phổi (cấp)" }
+                - { c: n, t: "Viêm màng ngoài tim co thắt" }
+                - { c: n, t: "Tắc tĩnh mạch chủ trên" }
+                - { c: n, t: "Thuyên tắc phổi" }
+                - { c: n, t: "Phổi nhớt (nguồn ghi; có lẽ là phổi nhốt)*" }
+              tiet:
+                - { c: n, t: "Viêm phổi (cận viêm)" }
+                - { c: n, t: "Ung thư" }
+                - { c: n, t: "Thuyên tắc phổi" }
+                - { c: n, t: "Nhiễm khuẩn (mủ màng phổi)" }
+                - { c: n, t: "Lao" }
+                - { c: n, t: "Bệnh mô liên kết" }
+                - { c: n, t: "Virus, nấm, rickettsia, ký sinh trùng" }
+                - { c: n, t: "Asbestos" }
+                - { c: n, t: "Hội chứng Meigs" }
+                - { c: n, t: "Bệnh lý tụy" }
+                - { c: n, t: "Vỡ thực quản" }
+                - { c: n, t: "Tăng urê máu" }
+                - { c: n, t: "Xẹp phổi mạn tính" }
+                - { c: n, t: "Phổi nhớt (nguồn ghi; có lẽ là phổi nhốt)*" }
+                - { c: n, t: "Tràn dịch dưỡng trấp" }
+                - { c: n, t: "Sarcoidosis" }
+                - { c: n, t: "Phản ứng thuốc" }
+                - { c: n, t: "Hội chứng tổn thương sau nhồi máu cơ tim" }
+      - title: "3. Thành ngực, thành bụng"
+        columns:
+          - { id: xuong, label: "Khung xương" }
+          - { id: han, label: "Chèn ép, hạn chế" }
+          - { id: ct, label: "Chấn thương" }
+        rows:
+          - name: "Thành ngực, thành bụng"
+            cells:
+              xuong:
+                - { c: c, t: "Gù vẹo cột sống" }
+              han:
+                - { c: c, t: "Liệt cơ hoành" }
+                - { c: c, t: "Béo phì nhiều" }
+                - { c: c, t: "Có thai lớn" }
+                - { c: c, t: "Báng bụng" }
+                - { c: c, t: "Thoát vị thành bụng" }
+                - { c: c, t: "Tăng áp lực ổ bụng" }
+              ct:
+                - { c: n, t: "Chấn thương cổ, ngực, bụng (khó thở có thể xuất hiện sau ngày chấn thương)" }
+      - title: "4. Thần kinh, cơ"
+        columns:
+          - { id: tk, label: "Thần kinh" }
+          - { id: tkc, label: "Thần kinh-cơ" }
+          - { id: co, label: "Cơ" }
+        rows:
+          - name: "Thần kinh, cơ hô hấp"
+            cells:
+              tk:
+                - { c: c, t: "Xơ hóa cột bên teo cơ" }
+                - { c: c, t: "Rối loạn hoặc liệt dây thần kinh hoành" }
+                - { c: n, t: "Guillain-Barré" }
+              tkc:
+                - { c: n, t: "Nhược cơ" }
+              co:
+                - { c: c, t: "Khiếm khuyết men glycolytic (McArdle)" }
+                - { c: c, t: "Bệnh lý ti thể" }
+                - { c: c, t: "Viêm đa cơ" }
+                - { c: c, t: "Viêm da cơ" }
 
-  - name: "IV-a. Tim"
-    columns: ["Thiếu máu cục bộ", "Cơ tim", "Van, vách", "Nhịp", "Thể lực"]
-    rows:
-      - organ: "Tim"
-        cells:
-          "Thiếu máu cục bộ": ["HC vành cấp [a]", "Bệnh mạch vành [c]"]
-          "Cơ tim": ["Suy tim, gồm hen tim [a,c]", "Bệnh cơ tim hạn chế [c]"]
-          "Van, vách": ["Bệnh van tim [c]", "Shunt trong tim [c]"]
-          "Nhịp": ["Rối loạn nhịp [c]"]
-          "Thể lực": ["Suy mòn thể lực [c]"]
-  - name: "IV-b. Màng ngoài tim"
-    columns: ["Viêm, co thắt", "Tràn dịch"]
-    rows:
-      - organ: "Màng ngoài tim"
-        cells:
-          "Viêm, co thắt": ["VMNT co thắt [c]"]
-          "Tràn dịch": ["TDMNT [c]",
-              "Chèn ép tim cấp: chấn thương, ác tính, urê huyết cao, nhiễm trùng [a]"]
+  - label: "Tim"
+    sub: "gồm màng ngoài tim"
+    caption: "Người lớn tuổi: hội chứng vành cấp có thể chỉ biểu hiện bằng khó thở. ECG và men tim bình thường không loại trừ bệnh tim (N1)."
+    sections:
+      - title: "1. Tim"
+        columns:
+          - { id: tmcb, label: "Thiếu máu cục bộ" }
+          - { id: co, label: "Cơ tim, suy tim" }
+          - { id: van, label: "Van, vách tim" }
+          - { id: nhip, label: "Nhịp" }
+          - { id: khac, label: "Khác" }
+        rows:
+          - name: "Tim"
+            cells:
+              tmcb:
+                - { c: a, t: "Hội chứng vành cấp" }
+                - { c: c, t: "Bệnh mạch vành" }
+              co:
+                - { c: a, t: "Suy tim cấp mất bù, gồm hen tim" }
+                - { c: c, t: "Suy tim" }
+                - { c: c, t: "Bệnh cơ tim hạn chế" }
+              van:
+                - { c: c, t: "Bệnh lý van tim" }
+                - { c: c, t: "Shunt trong tim" }
+              nhip:
+                - { c: c, t: "Rối loạn nhịp" }
+              khac:
+                - { c: c, t: "Suy mòn thể lực" }
+      - title: "2. Màng ngoài tim"
+        columns:
+          - { id: viem, label: "Viêm, co thắt" }
+          - { id: dich, label: "Tràn dịch" }
+        rows:
+          - name: "Màng ngoài tim"
+            cells:
+              viem:
+                - { c: c, t: "Viêm màng ngoài tim co thắt" }
+              dich:
+                - { c: c, t: "Tràn dịch màng ngoài tim" }
+                - { c: a, t: "Chèn ép tim cấp (chấn thương, ác tính, urê huyết cao, nhiễm trùng)" }
 
-  - name: "V. Ngoài tim phổi"
-    columns: ["Máu", "Độc chất", "Trung tâm hô hấp", "Tâm lý"]
+  - label: "Ngoài tim phổi"
+    sub: "máu, độc chất, tâm lý"
+    caption: "Bệnh nhân ứ CO2 có thể yên lặng nên dễ bị bỏ sót (N1)."
+    columns:
+      - { id: mau, label: "Máu" }
+      - { id: doc, label: "Độc chất" }
+      - { id: ch, label: "Chuyển hóa, toàn thân" }
+      - { id: tw, label: "Trung tâm hô hấp" }
+      - { id: tl, label: "Tâm lý" }
     rows:
-      - organ: "Toàn thân"
+      - name: "Toàn thân"
         cells:
-          "Máu": ["Thiếu máu cấp nặng [a]", "Thiếu máu mạn [c]"]
-          "Độc chất": ["CO [n]", "Salicylate [n]", "Phospho hữu cơ [n]"]
-          "Trung tâm hô hấp": "chưa nêu bệnh cụ thể"
-          "Tâm lý": ["Khó thở do tâm lý [n]", "Giả hen, thở rít tâm lý [n]"]
-caption:
-  - "Người lớn tuổi: HC vành cấp có thể chỉ biểu hiện khó thở (N1)"
-  - "ECG, men tim bình thường không loại trừ bệnh tim (N1)"
-  - "Không có ran không loại trừ suy tim mất bù, viêm phổi (N1)"
-  - "BN ứ CO2 có thể yên lặng, dễ bỏ sót (N1)"
+          mau:
+            - { c: a, t: "Thiếu máu cấp nặng (xuất huyết, tán huyết)" }
+            - { c: c, t: "Thiếu máu mạn" }
+          doc:
+            - { c: c, t: "Bệnh do độc chất (N1 Bảng 4, không nêu tên)" }
+            - { c: n, t: "Ngộ độc CO" }
+            - { c: n, t: "Quá liều salicylate" }
+            - { c: n, t: "Ngộ độc phospho hữu cơ" }
+          ch:
+            - { c: c, t: "Bệnh lý chuyển hóa" }
+            - { c: c, t: "Bệnh lý toàn thân" }
+          tw: "chưa nêu bệnh cụ thể (N1 chỉ nêu cơ chế)"
+          tl:
+            - { c: n, t: "Khó thở do tâm lý (chẩn đoán sau cùng, hay gặp ở người dưới 40 tuổi không bệnh nền)" }
+            - { c: n, t: "Giả hen, thở rít tâm lý, khò khè thanh quản cảm xúc" }
 ```
 
 ```matrix
-title: "Khẳng định: nhóm lớn"
-cellStyle: fill
-layout: { head: 110, min: 900 }
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 900 }
 columns:
-  - { id: dk, label: "Đường dẫn khí" }
+  - { id: dk, label: "Đường dẫn khí", sub: "tắc nghẽn" }
   - { id: pho, label: "Phổi", sub: "nhu mô, mạch máu" }
   - { id: bom, label: "Bơm hô hấp", sub: "màng phổi, thành ngực, thần kinh-cơ" }
   - { id: tim, label: "Tim", sub: "gồm màng ngoài tim" }
   - { id: ngoai, label: "Ngoài tim phổi", sub: "máu, độc chất, tâm lý" }
 rows:
-  - name: "Bệnh sử, tiền căn"
-    sub: "thúc đẩy, thời gian, mức độ, đi kèm, thuốc"
-    group: "Lâm sàng"
-    cells:
-      dk: "không có yếu tố chắc chắn"
-      pho: "không có yếu tố chắc chắn"
-      bom: "không có yếu tố chắc chắn"
-      tim: "không có yếu tố chắc chắn"
-      ngoai: "không có yếu tố chắc chắn"
-  - name: "Khám"
-    group: "Lâm sàng"
+  - name: "Khẳng định"
+    dot: green
     cells:
       dk:
-        - { t: "Khò khè, rít thanh quản, ran rít, ran ngáy, ứ khí: đủ kết luận CÓ tắc nghẽn và chỗ hẹp nhiều nhất trong ca nặng cần cấp cứu; chưa nói được nguyên nhân (N2 Bài 8 mục 5)" }
-      pho: "không có yếu tố chắc chắn: không triệu chứng đơn độc nào xác định hay loại trừ viêm phổi (N2 Bảng 9.2)"
-      bom: "không có yếu tố chắc chắn: hội chứng 3 giảm không đặc hiệu cho TDMP (N2 Bài 7 mục 3)"
-      tim: "không có yếu tố chắc chắn: độ nhạy, độ đặc hiệu của khám tim phổi rất giới hạn trong suy tim mất bù cấp (N1 mục 6.3.2)"
-      ngoai: "không có yếu tố chắc chắn"
-  - name: "Xét nghiệm, thăm dò chức năng"
-    group: "Cận lâm sàng"
-    cells:
-      dk:
-        - { t: "Hô hấp ký: FEV1/FVC < 0,7 hoặc < LLN xác định tắc nghẽn thở ra (N2 Bài 8 mục 4.1)" }
-        - { t: "COPD: FEV1/FVC < 0,7 sau test giãn phế quản + triệu chứng phù hợp + phơi nhiễm có ý nghĩa (N2 Bài 8 mục 6.1.1)" }
-        - { t: "Hen: triệu chứng hô hấp phù hợp + giới hạn luồng khí dao động: test giãn phế quản (+) (FEV1 tăng > 12% và 200 mL), PEF dao động > 10%, test thách thức (+) (FEV1 giảm > 20%) (N2 Bảng 8.3)" }
+        - { k: LS, t: "Khò khè, rít thanh quản, ran rít, ran ngáy, ứ khí: đủ kết luận CÓ tắc nghẽn (chưa nói nguyên nhân)" }
+        - { k: LS, t: "Phối hợp 3–4 triệu chứng tắc nghẽn: tăng odd 60–200 lần" }
+        - { k: CLS, t: "Hô hấp ký: FEV1/FVC < 0,7 hoặc < LLN" }
+        - { k: CLS, t: "COPD: FEV1/FVC < 0,7 sau giãn PQ + triệu chứng + phơi nhiễm" }
+        - { k: CLS, t: "Hen: triệu chứng phù hợp + luồng khí dao động (giãn PQ: FEV1 tăng > 12% và 200 mL; PEF dao động > 10%; thách thức PQ: FEV1 giảm > 20%)" }
+        - { k: CLS, t: "CT lát mỏng tái tạo khí đạo: vị trí, mức độ, độ dài đoạn hẹp" }
+        - { k: CLS, t: "Nội soi phế quản: thấy dị vật, lao hoặc ung thư phế quản; sinh thiết" }
       pho:
-        - { t: "Chưa có xét nghiệm máu xác định nhóm trong nguồn. Xét nghiệm tác nhân (cấy, AFB, PCR) chỉ xác định căn nguyên, không xác định có viêm phổi hay không (N2 Bài 9 mục 8.1)" }
+        - { k: LS, t: "Không có yếu tố chắc chắn: không triệu chứng đơn độc nào xác định hay loại trừ viêm phổi" }
+        - { k: CLS, t: "Viêm phổi: lâm sàng phù hợp + thâm nhiễm mới trên X quang ngực thì xác nhận (độ nhạy X quang 75%)" }
+        - { k: CLS, t: "Thuyên tắc phổi: CTPA dương tính khi xác suất lâm sàng trung bình hoặc cao thì chấp nhận chẩn đoán; đặc hiệu 96%*" }
+        - { k: CLS, t: "Cấy, AFB, PCR, huyết thanh: xác định tác nhân, không xác định có viêm phổi" }
       bom:
-        - { t: "Chọc dịch màng phổi: tiêu chuẩn Light phân dịch tiết / thấm (nhạy 99,5% với dịch tiết, đúng 93–96% số ca); triglycerid > 110 mg/dL = dưỡng trấp; cholesterol > 200 mg/dL (TG thấp) = giả dưỡng trấp; Hct dịch / Hct máu > 0,5 = tràn máu màng phổi (N2 Bài 7 mục 4.3)" }
-        - { t: "Thần kinh-cơ: chưa có trong nguồn, cần bổ sung*" }
+        - { k: LS, t: "Không có yếu tố chắc chắn: hội chứng 3 giảm không đặc hiệu (cơ hoành nâng cao, xẹp thùy, u lớn, dày màng phổi cũng gây ra)" }
+        - { k: CLS, t: "Siêu âm: khoảng echo trống giữa hai lá màng phổi, tốt hơn X quang" }
+        - { k: CLS, t: "X quang: mờ góc sườn hoành (cần 200–300 mL ở phim thẳng); TKMP thấy khí khi đủ nhiều" }
+        - { k: CLS, t: "Báng bụng: siêu âm là tiêu chuẩn vàng (thấy được khoảng 100 mL)" }
+        - { k: CLS, t: "Chọc dịch: tiêu chuẩn Light phân dịch tiết / thấm (đúng 93–96%)" }
+        - { k: CLS, t: "Triglycerid dịch > 110 mg/dL: dưỡng trấp; cholesterol dịch > 200 mg/dL (TG thấp): giả dưỡng trấp; Hct dịch / Hct máu > 0,5: tràn máu" }
+        - { k: CLS, t: "Nghi ác tính: sinh thiết màng phổi (hướng dẫn siêu âm, CT) hoặc nội soi màng phổi" }
+        - { k: CLS, t: "Thần kinh-cơ, thành ngực: chưa có trong nguồn, cần bổ sung*" }
       tim:
-        - { t: "Men tim tăng-giảm có động học + ECG đổi động học, đo lặp lại đến khi xác định hoặc loại trừ: xác định hội chứng vành cấp (N1 mục 3.1.1). Men tim tăng đơn độc chưa đủ vì cũng tăng ở thuyên tắc phổi, nhiễm trùng huyết, viêm cơ tim, suy thận (N1 mục 6.4.4)" }
-        - { t: "Suy tim EF ≥ 40%: BNP > 35 hoặc NT-proBNP > 125 pg/mL là một thành phần của tiêu chuẩn, phải kèm tổn thương cấu trúc hoặc rối loạn chức năng tâm trương (N1 Bảng 6)" }
+        - { k: LS, t: "Framingham: ≥ 2 tiêu chuẩn chính, hoặc 1 chính + 2 phụ (không quy cho bệnh khác); dùng trong nghiên cứu" }
+        - { k: LS, t: "Đủ: hội chứng suy tim + bệnh gây suy tim + CLS ủng hộ (siêu âm, BNP) + đáp ứng điều trị (Task Force 1995)" }
+        - { k: CLS, t: "Siêu âm tim: triệu chứng + tổn thương cấu trúc hoặc rối loạn chức năng tim lúc nghỉ thì xác định suy tim; phân loại LVEF < 40%, 40–49%, ≥ 50%" }
+        - { k: CLS, t: "EF ≥ 40%: BNP > 35 hoặc NT-proBNP > 125 pg/mL + lớn thất hoặc nhĩ trái hoặc RL chức năng tâm trương" }
+        - { k: CLS, t: "Hội chứng vành cấp: men tim có động học + ECG đo lặp lại đến khi xác định hoặc loại trừ" }
+        - { k: CLS, t: "Chèn ép tim: siêu âm thấy dịch màng ngoài tim, đè sụp thất phải thì tâm trương" }
+        - { k: CLS, t: "Bệnh van tim, rối loạn vận động vùng: siêu âm tim 2D + Doppler" }
       ngoai:
-        - { t: "Hb, Hct: đánh giá mức độ và diễn tiến thiếu máu cấp; chưa chứng minh thiếu máu là nguyên nhân khó thở (N1 mục 3.1.11)" }
-        - { t: "CO, salicylate: chưa có trong nguồn, cần bổ sung*" }
-        - { t: "Tâm lý: không có xét nghiệm khẳng định; là chẩn đoán sau cùng sau khi loại trừ tổn thương thực thể (N1 mục 6.2)" }
-  - name: "Hình ảnh học, nội soi"
-    group: "Cận lâm sàng"
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "Hb, Hct: đánh giá mức độ và diễn tiến thiếu máu (chưa chứng minh là nguyên nhân khó thở)" }
+        - { k: CLS, t: "CO, salicylate, phospho hữu cơ: chưa có trong nguồn, cần bổ sung*" }
+        - { k: CLS, t: "Tâm lý: không có xét nghiệm khẳng định; chẩn đoán sau cùng khi đã loại trừ tổn thương thực thể" }
+  - name: "Đặc điểm"
+    dot: gray
     cells:
       dk:
-        - { t: "CT ngực lát mỏng, tái tạo khí đạo: xác định tắc nghẽn, vị trí, mức độ, độ dài đoạn hẹp (N2 Bài 8 mục 4.2.2)" }
-        - { t: "Nội soi phế quản: thấy trực tiếp dị vật, lao phế quản, ung thư phế quản, hẹp do vòng niêm mạc; sinh thiết; lấy dị vật (N1 mục 3.1.9; N2 Bài 8 mục 4.2.3)" }
+        - { k: LS, t: "Ngoài lồng ngực: khó thở hít vào, rít thanh quản đơn âm thì hít vào, nghe rõ ở cổ; ngồi ngửa đầu ra sau" }
+        - { k: LS, t: "Trong lồng ngực (> 2 mm): khò khè liên tục hai thì, nghe rõ ở cổ, trước ngực, khoảng liên bả" }
+        - { k: LS, t: "Đường dẫn khí nhỏ (< 2 mm): ran ngáy, ran rít thì thở ra lan tỏa hai phế trường; tư thế ba chân, thở chúm môi" }
+        - { k: LS, t: "Khò khè đa âm: hẹp nhiều chỗ lớn hoặc không cố định; đơn âm nhiều nơi: hen; một vùng cố định: dị vật, u nội phế quản" }
+        - { k: LS, t: "Thở ra > 6 giây (nhạy) hoặc > 9 giây (đặc hiệu); thở ra dài gấp 2–3 lần hít vào: khó thở ra" }
+        - { k: LS, t: "COPD: dấu Hoover (nhạy 58%, đặc hiệu 86%), thở chúm môi, mất diện đục tim, gõ vang; thường chỉ rõ khi FEV1 < 50%" }
+        - { k: LS, t: "Hen: nhiều triệu chứng, nặng về đêm và sáng sớm; khởi phát do virus, gắng sức, dị nguyên, thời tiết, khói, mùi nặng" }
+        - { k: LS, t: "Hen nặng: co kéo cơ phụ, nói ngắt quãng, vã mồ hôi; mệt, xanh tím, lơ mơ: báo động ngưng thở" }
+        - { k: LS, t: "Phản vệ: phát ban, phù mặt, sưng họng, thở rít, tụt HA, xuất hiện vài phút đến vài giờ sau thức ăn, côn trùng, thuốc" }
+        - { k: LS, t: "Dị vật: hay ở trẻ em và người trên 75 tuổi; hội chứng xâm nhập, ngạt thở, sốt-ho-đàm như nhiễm trùng, hoặc không triệu chứng" }
+        - { k: CLS, t: "Hô hấp ký: COPD tắc nghẽn trường diễn, không đáp ứng giãn PQ; hen ít nhất một lần tắc nghẽn, đáp ứng giãn PQ" }
+        - { k: CLS, t: "Đường cong lưu lượng–thể tích: tắc nghẽn trong hay ngoài lồng ngực; thay đổi hay cố định" }
+        - { k: CLS, t: "DLCO: hen bình thường hoặc tăng; viêm PQ mạn bình thường; khí phế thũng giảm" }
+        - { k: CLS, t: "P(A-a)O2 bình thường: nghĩ đường hô hấp trên; P(A-a)O2 tăng hoặc DLCO giảm: đường dẫn khí nhỏ hoặc nhu mô" }
+        - { k: CLS, t: "X quang: thường không xác định tắc nghẽn; có thể thấy khối ép khí phế quản, phế trường tăng sáng, dị vật cản quang, giãn PQ (đường ray, chùm nho)" }
+        - { k: CLS, t: "CT: hình mosaic gợi viêm tiểu phế quản tắc nghẽn, viêm phổi quá mẫn" }
       pho:
-        - { t: "Viêm phổi: lâm sàng phù hợp + thâm nhiễm mới trên X quang ngực thì xác nhận; độ nhạy X quang 75%, có thể bình thường ở giai đoạn sớm (N2 Bài 9 mục 4.2.1, 5.1; N1 mục 6.4.1)" }
-        - { t: "Thuyên tắc phổi: CTPA dương tính ở người có xác suất lâm sàng trung bình hoặc cao thì chấp nhận chẩn đoán; độ đặc hiệu CTPA 96% (ESC/ERS 2019*)" }
+        - { k: LS, t: "Viêm phổi: ho 90%, khạc đàm 66%, khó thở 66%, đau ngực kiểu màng phổi 50%, ho ra máu 15%; sốt 39–40°C, lạnh run" }
+        - { k: LS, t: "Khám: thở nhanh, giảm âm phế bào, gõ đục, ran nổ, tiếng thổi ống, dê kêu, cọ màng phổi; LR+ cao nhất: âm phế quản 3,5, rối loạn tri giác 3,4" }
+        - { k: LS, t: "Người già: triệu chứng không rõ, chỉ rối loạn tri giác, mệt, ăn kém" }
+        - { k: LS, t: "Thuyên tắc phổi: khó thở lúc nghỉ, nhịp nhanh; có thể không có yếu tố nguy cơ; Well cổ điển > 6 cao, 2–6 trung bình, < 2 thấp" }
+        - { k: LS, t: "SpO2 giảm nhiều khi vận động: viêm phổi Pneumocystis jiroveci (HIV)" }
+        - { k: LS, t: "ARDS, tổn thương phổi cấp: sau hít chất gây nghiện, thuốc phiện" }
+        - { k: CLS, t: "Viêm phổi: BC tăng, neutrophil ưu thế (có thể bình thường: virus, người già, suy giảm miễn dịch); CRP, PCT tăng; ATS 2019 không dùng PCT để quyết định kháng sinh" }
+        - { k: CLS, t: "Giảm lympho: cúm, SARS-CoV-2; LDH, ferritin, CRP, D-dimer tăng: COVID-19 nặng; hạ natri: Legionella" }
+        - { k: CLS, t: "X quang: đông đặc, khí phế quản, kính mờ; hang, nhiều thùy, tràn dịch màng phổi là dấu nặng; lao hay thùy trên và giữa, lan tỏa hoặc thùy dưới ở đái tháo đường, suy giảm miễn dịch" }
+        - { k: CLS, t: "CT ngực nhạy hơn X quang; COVID-19: CT thấy trước X quang" }
+        - { k: CLS, t: "Siêu âm phổi: độ nhạy 60–90%, độ chuyên 90%" }
       bom:
-        - { t: "Tràn khí màng phổi: khí trong khoang màng phổi thấy được trên X quang khi đủ nhiều (N1 mục 3.1.7, 6.4.1)" }
-        - { t: "Tràn dịch màng phổi: mờ góc sườn hoành (cần 200–300 mL ở phim thẳng, 50 mL ở phim nghiêng); siêu âm thấy khoảng echo trống giữa hai lá màng phổi, tốt hơn X quang (N2 Bài 7 mục 4.1, 4.2)" }
-        - { t: "Báng bụng: siêu âm bụng là tiêu chuẩn vàng, thấy được khoảng 100 mL (N1 Bài 9)" }
-        - { t: "Thần kinh-cơ, thành ngực: chưa có trong nguồn, cần bổ sung*" }
+        - { k: LS, t: "TDMP: khó thở, đau ngực kiểu màng phổi (tăng khi thở sâu, ho, hắt hơi), ho khan; lượng ít có thể không triệu chứng" }
+        - { k: LS, t: "Dịch ≥ 500 mL: gõ đục, giảm rung thanh, giảm rì rào; > 1.000 mL: khoang liên sườn phồng, dê kêu; cọ màng phổi: nhạy 5%, đặc hiệu 99%" }
+        - { k: LS, t: "Gợi nguyên nhân: phù, khó thở tư thế (suy tim); bó bột (thuyên tắc); đóng tàu (asbestos); đàm mủ (cận viêm); mồ hôi đêm (lymphoma, lao, mesothelioma); nong thực quản (vỡ thực quản)" }
+        - { k: LS, t: "TKMP: đột ngột khó thở + đau ngực kiểu màng phổi; người trẻ khoảng 20 tuổi; hút thuốc, Marfan; chấn thương, đặt catheter TM trung tâm; có thể thành áp lực" }
+        - { k: LS, t: "Thành ngực, bụng: khó thở tăng dần (gù vẹo, béo phì, thai lớn, báng bụng); báng bụng: vùng đục di chuyển, sóng vỗ khi > 1.500 mL" }
+        - { k: LS, t: "Thần kinh-cơ: phải gắng sức gần tối đa để hít vào (nhược cơ, Guillain-Barré)" }
+        - { k: CLS, t: "X quang: dạng lớp, kén, dưới phổi; phim nằm: nửa phổi mờ hơn (≥ 200 mL); lượng rất nhiều: trung thất bị đẩy sang đối bên" }
+        - { k: CLS, t: "Siêu âm: dịch thấm tự do, không vách; dịch tiết có hồi âm, vách hóa; dày màng phổi, nốt cơ hoành gợi ung thư" }
+        - { k: CLS, t: "Dịch: tế bào > 1.000/mL: tiết; neutrophil ưu thế: cấp; lympho ưu thế: ung thư, lao; eosinophil ≥ 10%: máu, khí, ác tính" }
+        - { k: CLS, t: "Glucose dịch < 60 mg/dL hoặc dịch/huyết thanh < 0,5: cận viêm, mủ, vỡ thực quản, thấp, lao, ung thư; pH dịch giảm: nhiễm trùng màng phổi" }
+        - { k: CLS, t: "ADA > 40 U/L + dịch tiết + lympho: khả năng cao lao; NT-proBNP dịch > 1.500 pg/mL: dịch thấm do suy tim" }
+        - { k: CLS, t: "15–20% suy tim, xơ gan (nhất là sau lợi tiểu) thỏa Light dịch tiết; chênh protein huyết thanh–dịch > 3,1 g/dL hoặc albumin > 1,2 g/dL thì xếp dịch thấm" }
       tim:
-        - { t: "Siêu âm tim: bằng chứng khách quan tổn thương cấu trúc hoặc rối loạn chức năng tim lúc nghỉ + triệu chứng thì xác định suy tim; phân loại theo LVEF (< 40%, 40–49%, ≥ 50%) (N1 Bảng 5, 6)" }
-        - { t: "Chèn ép tim: siêu âm thấy lớp dịch màng ngoài tim và đè sụp thành thất phải thì tâm trương (N1 mục 3.1.3)" }
-        - { t: "Bệnh van tim, rối loạn vận động vùng: siêu âm tim 2D + Doppler (N1 mục 4.2)" }
-      ngoai: "không áp dụng: nhóm này không xác định bằng hình ảnh học*"
+        - { k: LS, t: "Khó thở suy tim: gắng sức → nằm (giảm khi ngồi hoặc kê gối; ho đêm hay bị bỏ sót) → kịch phát về đêm (1–3 giờ sau ngủ, ho khò khè kéo dài dù ngồi dậy) → Cheyne-Stokes → phù phổi cấp (bọt hồng)" }
+        - { k: LS, t: "Mô tả: «đói không khí» (suy tim sung huyết, thuyên tắc phổi, hen); căng ngực, co thắt (hen, suy tim sung huyết)" }
+        - { k: LS, t: "LR+: T3 11; phản hồi bụng–cảnh 6,4; mỏm lệch 5,8; tiền sử suy tim 5,8; nhịp > 100 5,5; TM cảnh nổi 5,1" }
+        - { k: LS, t: "Suy tim thường gặp trên 65 tuổi; thiếu máu cục bộ, rối loạn nhịp là yếu tố thúc đẩy mất bù" }
+        - { k: LS, t: "Người lớn tuổi: hội chứng vành cấp đôi khi chỉ có khó thở" }
+        - { k: LS, t: "Chèn ép tim cấp: tụt HA, TM cảnh nổi, tim mờ (có khi không đủ), mạch nghịch; sau chấn thương, ác tính, urê huyết cao, nhiễm trùng" }
+        - { k: CLS, t: "X quang suy tim: bóng tim to, sung huyết, Kerley B, tràn dịch màng phổi; 20% suy tim mất bù cấp không thấy, siêu âm phổi nhạy hơn" }
+        - { k: CLS, t: "BNP > 500 pg/mL: rất gợi ý suy tim (giá trị tiên đoán dương > 90%); 100–500: không phân biệt được" }
+        - { k: CLS, t: "BNP cũng tăng ở thuyên tắc phổi, quá tải dịch, bệnh nặng, dãn thất phải; tăng theo tuổi, suy thận; thấp giả tạo ở béo phì" }
+        - { k: CLS, t: "ECG đổi ST: bằng chứng mạnh bệnh tim thiếu máu cục bộ; chèn ép tim: nhịp nhanh xoang, điện thế thấp, so le điện thế; X quang bóng tim to" }
+        - { k: CLS, t: "Men tim cũng tăng ở thuyên tắc phổi, nhiễm trùng huyết, viêm màng ngoài tim, viêm cơ tim, suy thận" }
+      ngoai:
+        - { k: LS, t: "Thiếu máu cấp nặng: bối cảnh mất máu (chấn thương, xuất huyết) hoặc truyền máu; hội chứng thiếu máu nổi bật; theo dõi tri giác, mạch, HA, nước tiểu" }
+        - { k: LS, t: "Rối loạn tri giác kèm khó thở: quá liều salicylate (có thể kèm sốt), ngộ độc CO" }
+        - { k: LS, t: "Xanh tái khi giảm oxy nặng hoặc có methemoglobin" }
+        - { k: LS, t: "Trung tâm hô hấp: «đói không khí», thôi thúc phải thở" }
+        - { k: LS, t: "Tâm lý: chẩn đoán sau cùng; hay gặp ở người dưới 40 tuổi không bệnh nền; giả hen, thở rít tâm lý, khò khè thanh quản cảm xúc" }
+        - { k: CLS, t: "Hb, Hct: theo dõi thường xuyên mức độ và diễn tiến thiếu máu" }
+        - { k: CLS, t: "SpO2 có thể sai khi hạ thân nhiệt, choáng, ngộ độc CO, methemoglobin" }
+        - { k: CLS, t: "Khí máu: tìm giảm oxy nặng hoặc tăng CO2 (gây rối loạn tri giác)" }
+        - { k: CLS, t: "Hình ảnh học: không áp dụng*" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      dk:
+        - { k: LS, t: "Không có yếu tố chắc chắn: khám bình thường không loại trừ COPD nhẹ (dấu thực thể thường chỉ rõ khi FEV1 < 50%)" }
+        - { k: CLS, t: "FEV1/FVC sau giãn PQ ≥ 0,7: không đủ tiêu chuẩn COPD*" }
+        - { k: CLS, t: "Bẫy: hô hấp ký không tắc nghẽn không loại trừ hen (có thể cần test thách thức PQ)" }
+        - { k: CLS, t: "Bẫy: X quang ngực bình thường không loại trừ hen, COPD nhẹ–vừa" }
+      pho:
+        - { k: LS, t: "Không có yếu tố chắc chắn: không ran, khám phổi bình thường không loại trừ viêm phổi" }
+        - { k: CLS, t: "Thuyên tắc phổi: nguy cơ lâm sàng thấp (Well, PERC) + D-dimer âm tính thì loại trừ; không dùng khi nguy cơ trung bình hoặc cao" }
+        - { k: CLS, t: "CTPA bình thường khi xác suất lâm sàng thấp hoặc trung bình: loại trừ thuyên tắc phổi*" }
+        - { k: CLS, t: "X quang ngực gần bình thường: N2 Bài 8 nói giúp loại trừ viêm phổi, lao, u phổi; N2 Bài 9 nói độ nhạy chỉ 75%, có thể bình thường lúc sớm: không chắc" }
+      bom:
+        - { k: LS, t: "Không có yếu tố chắc chắn: dịch 250–300 mL khó phát hiện bằng khám; lượng ít hai bên càng khó" }
+        - { k: CLS, t: "Không thỏa tiêu chuẩn Light nào: loại trừ dịch tiết (nhạy 99,5%); bẫy: 1–10% tràn dịch ác tính vẫn ra dịch thấm" }
+        - { k: CLS, t: "Bẫy: X quang thẳng cần ≥ 200–300 mL mới mờ góc sườn hoành; bình thường chưa loại trừ lượng ít" }
+        - { k: CLS, t: "Thần kinh-cơ, thành ngực: chưa có trong nguồn, cần bổ sung*" }
+      tim:
+        - { k: LS, t: "Không có yếu tố chắc chắn: khám tim phổi bình thường không loại trừ suy tim mất bù; chèn ép tim đôi khi không có đủ tụt HA, TM cảnh nổi, tim mờ" }
+        - { k: CLS, t: "BNP/NT-proBNP bình thường ở người chưa điều trị: loại trừ suy tim (BNP < 100 pg/mL: giá trị tiên đoán âm > 90%; Bảng 6 dùng ngưỡng 35 và 125 pg/mL)" }
+        - { k: CLS, t: "Men tim bình thường qua nhiều lần đo: giúp loại trừ nhồi máu cơ tim cấp" }
+        - { k: CLS, t: "Bẫy: ECG ban đầu bình thường (20% NMCT), men tim lần đầu bình thường, X quang bình thường (20% suy tim mất bù) đều không loại trừ" }
+        - { k: CLS, t: "Bẫy: BNP thấp giả tạo ở béo phì và sau điều trị" }
+      ngoai:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "Hb, Hct bình thường: ít nghĩ thiếu máu là nguyên nhân*" }
+        - { k: CLS, t: "Bẫy: SpO2 bình thường không loại trừ ngộ độc CO hay methemoglobin" }
+note: "Dấu * là chưa có trong hai sách (suy từ cơ chế hoặc lấy nguồn ngoài), cần kiểm chứng."
 ```
 
 :::details{summary="Đại cương & Cơ chế Sinh lý bệnh"}
