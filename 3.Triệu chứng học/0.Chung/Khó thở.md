@@ -1077,8 +1077,7 @@ tabs:
           ta-phoi:
             - { t: "ECG: lớn thất phải / nhĩ phải" }
             - { t: "Gắng sức tim phổi nếu chưa chắc chắn" }
- 
-
+```
 :::details{summary="Đại cương & Cơ chế Sinh lý bệnh"}
 
 Khó thở là cảm giác chủ quan của bệnh nhân, có thể diễn tiến cấp tính (từ vài giờ đến vài ngày), bán cấp (vài ngày đến vài tuần) hoặc mạn tính (kéo dài trên (4 - 8) tuần).
