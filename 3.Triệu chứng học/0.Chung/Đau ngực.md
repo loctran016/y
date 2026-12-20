@@ -921,6 +921,7 @@ tabs:
 ```
 
 ```matrix
+title: Sơ đồ tiếp cận đau ngực theo kiểu đau
 filters: [display]
 columnStyle: box
 layout: { head: 78, min: 600 }
