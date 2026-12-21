@@ -918,7 +918,424 @@ tabs:
             - { k: CLS, t: "X-quang ngực thẳng: tìm viêm phổi, TDMP hoặc gãy sườn*" }
           tmct-tn:
             - { k: CLS, t: "Siêu âm tim, CT ĐMV hoặc chụp ĐMV tùy phân tầng nguy cơ" }
-```    
+```
+
+```matrix
+title: Sơ đồ tiếp cận đau ngực theo kiểu đau
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 600 }
+note: "TC: sách Tiếp cận vấn đề (Bài 1 nếu không ghi bài); CĐ: sách Chẩn đoán (kèm số bài). Dấu * là chưa có trong hai sách (tiêu chuẩn Lyon 2.0 đã tra, hoặc suy từ cơ chế), cần kiểm chứng."
+tabs:
+  - label: "Siết chặt, đè ép"
+    sub: "vành, màng tim, phổi, van"
+    default: true
+    layout: { min: 1000 }
+    caption: "Giao thoa: nóng rát cũng gặp ở thiếu máu cục bộ cơ tim, và nitroglycerin cũng giảm đau ở co thắt thực quản (xem tab Nóng rát). Thiếu máu cơ tim có thể chỉ biểu hiện khó thở hoặc lo lắng mơ hồ."
+    columns:
+      - { id: vanh, label: "Vành mạn", sub: "ĐTN ổn định, co thắt, vi mạch" }
+      - { id: hcmvc, label: "HCMVC", sub: "NMCT, ĐTN không ổn định" }
+      - { id: vmnt, label: "Viêm màng ngoài tim cấp" }
+      - { id: ttp, label: "Thuyên tắc phổi lớn" }
+      - { id: tang-ap, label: "Tăng áp ĐM phổi" }
+      - { id: hep, label: "Hẹp van ĐMC nặng" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          vanh:
+            - { t: "Sau xương ức, siết chặt, nghiền nát; lan cổ, hàm, vai, tay trái; khi gắng sức, lạnh, stress; giảm khi nghỉ hoặc ngậm nitroglycerin" }
+            - { t: "Thời gian: TC 20 giây – 20 phút; CĐ5 dưới 20 phút, dưới 1 phút nên tìm nguyên nhân khác" }
+            - { t: "Co thắt (CĐ5): đau lúc nghỉ, nhiều về đêm và sáng sớm, người trẻ; vi mạch (CĐ5): đau khi gắng sức, ĐMV không hẹp hoặc hẹp nhẹ – vừa" }
+          hcmvc:
+            - { t: "Đau lúc nghỉ, > 20 phút, dữ dội và lan rộng hơn, không giảm với nitroglycerin; hoặc ĐTN mới (CCS III), hoặc ĐTN ổn định nặng dần (tăng ≥ 1 độ)" }
+            - { t: "Vã mồ hôi, mệt, khó thở, buồn nôn, nôn (hay gặp NMCT thành dưới); có thể chỉ khó thở hoặc lo lắng mơ hồ" }
+          vmnt:
+            - { t: "Sau nhiễm siêu vi; sau xương ức hoặc ngực trái, lan vai trái; đè ép, nhói hoặc kiểu màng phổi; tăng khi nằm ngửa, giảm khi ngồi cúi ra trước" }
+          ttp:
+            - { t: "Đột ngột, một bên, có thể sau xương ức; khó thở, ho ra máu, vã mồ hôi; ngất hoặc tiền ngất" }
+          tang-ap:
+            - { t: "Dưới xương ức, đè ép, khởi phát khi gắng sức, kèm khó thở" }
+          hep:
+            - { t: "Đau ngực, khó thở, ngất khi gắng sức (CĐ1)" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          vanh:
+            - { t: "Yếu tố nguy cơ mạch vành: hút thuốc, THA, ĐTĐ, rối loạn lipid; người trẻ: hỏi cocaine" }
+          hcmvc:
+            - { t: "Như cột Vành mạn; thường trên nền ĐTN ổn định đã biết (CĐ4)" }
+          vmnt:
+            - { t: "Nhiễm siêu vi gần đây" }
+          ttp:
+            - { t: "Ung thư, bất động, nằm lâu, hậu phẫu" }
+          tang-ap: "chưa nêu"
+          hep:
+            - { t: "Nguyên nhân chính: bẩm sinh, thấp tim, thoái hóa (CĐ1)" }
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          vanh:
+            - { t: "Có thể bình thường giữa các cơn; tìm thiếu máu, THA, bệnh van, BCT phì đại, u vàng quanh mắt" }
+          hcmvc:
+            - { t: "Lo lắng, xanh tím, vã mồ hôi; có thể hoàn toàn bình thường" }
+            - { t: "Nặng: T3, T4, âm thổi hở van 2 lá, ran phổi, tụt HA" }
+          vmnt:
+            - { t: "Tiếng cọ màng ngoài tim khi chưa tràn dịch; tràn dịch: tim mờ; chèn ép: mạch nghịch" }
+          ttp:
+            - { t: "Thở nhanh nông, tim nhanh, tím, tụt HA; sưng một chân" }
+          tang-ap:
+            - { t: "Dấu hiệu suy tim phải" }
+          hep:
+            - { t: "Âm thổi tống máu giữa tâm thu, rõ nhất liên sườn 2 phải, lan lên cổ (CĐ1)" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          vanh:
+            - { t: "ECG nghỉ độ nhạy chỉ ~ 20%; ST chênh xuống hoặc T âm sâu đối xứng; co thắt: ST đổi thoáng qua trong cơn (ECG, Holter)" }
+            - { t: "Troponin để loại trừ HCMVC khi nghi ngờ (CĐ5)" }
+          hcmvc:
+            - { t: "ST chênh lên đạt ngưỡng: NMCT ST chênh lên; không ST chênh lên + troponin có động học: NMCT không ST chênh lên; troponin không tăng: ĐTN không ổn định" }
+            - { t: "ECG đầu bình thường ở 20% NMCT: lặp ECG mỗi 30–60 phút, men tim lúc nhập viện và mỗi 3–6 giờ, hoặc lưu đồ hs-cTn 0h/1h" }
+          vmnt:
+            - { t: "ST chênh lên lan tỏa không theo giải phẫu mạch vành, PR chênh lõm xuống; men tim có thể tăng" }
+          ttp:
+            - { t: "Nhịp nhanh xoang, S ở DI, Q và T ở DIII, trục lệch phải; D-dimer, troponin, BNP có thể tăng" }
+          tang-ap:
+            - { t: "BNP tăng (nguyên nhân dãn thất phải: tâm phế mạn, tăng áp phổi) (TC Bài 3)" }
+          hep:
+            - { t: "ECG dày thất trái; block nhĩ thất hay gặp trong bệnh van ĐMC (CĐ1)" }
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          vanh:
+            - { t: "ECG gắng sức: nhạy 45–50%, đặc hiệu 85–90%; CT ĐMV: nhạy 95–99%, đặc hiệu 64–83% (CĐ5)" }
+            - { t: "Chụp ĐMV; nghiệm pháp kích thích co thắt bằng acetylcholine hoặc ergonovine" }
+          hcmvc:
+            - { t: "Siêu âm tim: rối loạn vận động vùng; chụp ĐMV cản quang: xác định chắc chắn NMCT cấp" }
+            - { t: "X-quang ngực thường bình thường, có thể thấy phù phổi cấp" }
+          vmnt:
+            - { t: "Siêu âm tim: tràn dịch; chèn ép: đè sụp thành thất phải thì tâm trương; X-quang: bóng tim to; vôi hóa màng tim (mạn)" }
+          ttp:
+            - { t: "CT mạch máu phổi cản quang khi nguy cơ trung bình – cao (Wells cải tiến > 4); siêu âm mạch chi dưới tìm huyết khối TM sâu" }
+            - { t: "X-quang: dấu Hampton, Westermark" }
+          tang-ap:
+            - { t: "ECG, siêu âm tim: chức năng thất trái và áp lực ĐM phổi (TC Bài 3)" }
+          hep:
+            - { t: "Siêu âm tim: xác định, nguyên nhân, độ nặng, biến chứng (CĐ1)" }
+  - label: "Xé, như dao đâm"
+    sub: "đỉnh ngay từ đầu"
+    layout: { min: 600 }
+    caption: "Đạt đỉnh ngay từ đầu gợi ý bóc tách ĐMC, TTP, TKMP tự phát; đau thiếu máu cơ tim thì nặng dần trong vài phút. Giao thoa: bệnh nhân cũng tả đau kiểu màng phổi là «dao đâm» (CĐ7), xem tab Kiểu màng phổi."
+    columns:
+      - { id: boc-tach, label: "Bóc tách ĐM chủ" }
+      - { id: ttp, label: "Thuyên tắc phổi" }
+      - { id: tkmp, label: "Tràn khí màng phổi tự phát" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { t: "Đột ngột, dữ dội ngay từ đầu, kéo dài không giảm; xé, dao đâm, lan sau lưng" }
+            - { t: "Đoạn lên: trước ngực; đoạn xuống: giữa hai xương bả vai" }
+          ttp:
+            - { t: "Đạt đỉnh ngay từ đầu; kiểu màng phổi đột ngột, một bên; suy hô hấp đột ngột; ho ra máu; ngất" }
+          tkmp:
+            - { t: "Đột ngột, một bên, kiểu màng phổi, khó thở; người trẻ khoảng 20 tuổi" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { t: "THA, bệnh mô liên kết như hội chứng Marfan" }
+          ttp:
+            - { t: "Ung thư, bất động, hậu phẫu; gãy xương dài (thuyên tắc mỡ); chuyển dạ (thuyên tắc ối) (TC Bài 3)" }
+          tkmp:
+            - { t: "Hút thuốc, tiền căn gia đình, Marfan; COPD, xơ nang, lao, AIDS; chấn thương, đặt catheter TM trung tâm (TC Bài 3)" }
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          boc-tach:
+            - { t: "Thường THA nặng; có thể tụt HA nếu tổn thương ĐMV hoặc bóc tách vào màng ngoài tim" }
+            - { t: "Âm thổi hở van ĐMC; mất mạch, tím chi (nhất là chi trên)" }
+          ttp:
+            - { t: "Thở nhanh nông, tim nhanh, tím, tụt HA; sưng một chân" }
+          tkmp:
+            - { t: "Rì rào phế nang giảm bên tràn khí; người cao gầy (Marfan); tràn khí áp lực: tim nhanh, tụt HA" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          boc-tach: "chưa nêu"
+          ttp:
+            - { t: "Nhịp nhanh xoang, S ở DI, Q và T ở DIII; D-dimer tăng gợi ý, chỉ loại trừ khi nguy cơ thấp" }
+          tkmp:
+            - { t: "SpO2 giảm, nhịp tim nhanh gợi ý nguyên nhân phổi (TC Bài 3)" }
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          boc-tach:
+            - { t: "X-quang: trung thất rộng; MRI đánh giá chính xác; CT ngực giúp loại trừ; siêu âm tim qua thành ngực độ nhạy thấp" }
+            - { t: "CT mạch máu ngực thấy vạt nội mạc*" }
+          ttp:
+            - { t: "CT mạch máu phổi cản quang; xạ hình thông khí – tưới máu nếu CT bình thường mà vẫn nghi" }
+          tkmp:
+            - { t: "X-quang ngực: thấy khi tràn đủ nhiều; siêu âm tại giường hữu ích (TC Bài 3)" }
+  - label: "Kiểu màng phổi"
+    sub: "tăng khi ho, hít sâu"
+    layout: { min: 900 }
+    caption: "Giao thoa: VMNT và TTP lớn có thể đè ép (tab Siết chặt); TTP, TKMP đạt đỉnh ngay (tab Xé, dao đâm); đau thành ngực cũng tăng khi ho, hít thở, cử động (tab Nhói khu trú)."
+    columns:
+      - { id: viem-phoi, label: "Viêm phổi" }
+      - { id: mang-phoi, label: "Viêm màng phổi, tràn dịch màng phổi" }
+      - { id: ttp, label: "Thuyên tắc phổi" }
+      - { id: tkmp, label: "Tràn khí màng phổi" }
+      - { id: vmnt, label: "Viêm màng ngoài tim" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          viem-phoi:
+            - { t: "Đau một bên kèm sốt, ho (90%), khạc đàm (66%), khó thở (66%); đau kiểu màng phổi gặp 50%, ho ra máu 15% (CĐ9)" }
+            - { t: "Người cao tuổi có thể chỉ rối loạn tri giác" }
+          mang-phoi:
+            - { t: "Nhói như dao đâm, một bên; tăng khi hít sâu, ho, hắt hơi; ấn thành ngực giảm đau; tràn dịch: khó thở, ho khan" }
+          ttp:
+            - { t: "Đột ngột, một bên, khó thở, ho ra máu (chi tiết ở tab Xé, dao đâm)" }
+          tkmp:
+            - { t: "Đột ngột, một bên, khó thở (chi tiết ở tab Xé, dao đâm)" }
+          vmnt:
+            - { t: "Sau nhiễm siêu vi; nhói hoặc kiểu màng phổi; tăng khi nằm ngửa, giảm khi ngồi cúi ra trước" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          viem-phoi:
+            - { t: "Suy giảm miễn dịch (LR+ 2,2) (CĐ9)" }
+          mang-phoi:
+            - { t: "Ung thư, suy tim, xơ gan, lao, bệnh mô liên kết; công nhân đóng tàu > 20 năm; một số thuốc (methotrexat, nitrofurantoin...) (CĐ7)" }
+          ttp: "xem tab Xé, dao đâm"
+          tkmp: "xem tab Xé, dao đâm"
+          vmnt:
+            - { t: "Nhiễm siêu vi gần đây" }
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          viem-phoi:
+            - { t: "Thở nhanh, gõ đục, âm phế quản, ran nổ cuối thì hít vào, tiếng cọ màng phổi" }
+          mang-phoi:
+            - { t: "≥ 500 mL: gõ đục, giảm rung thanh, giảm rì rào phế nang" }
+            - { t: "Tiếng cọ màng phổi: đặc hiệu 99% nhưng độ nhạy chỉ 5% (CĐ7)" }
+          ttp: "xem tab Xé, dao đâm"
+          tkmp: "xem tab Xé, dao đâm"
+          vmnt:
+            - { t: "Tiếng cọ màng ngoài tim khi chưa tràn dịch" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          viem-phoi:
+            - { t: "Bạch cầu, neutrophil tăng; CRP, procalcitonin tăng (CĐ9)" }
+          mang-phoi:
+            - { t: "Light: protein > 0,5, LDH > 0,6, LDH dịch > 2/3 giới hạn trên của huyết thanh → dịch tiết" }
+            - { t: "Neutrophil ưu thế: quá trình cấp; lympho ưu thế: lao, ung thư; ADA > 40 U/L + dịch tiết + lympho: khả năng cao lao" }
+          ttp: "xem tab Xé, dao đâm"
+          tkmp: "xem tab Xé, dao đâm"
+          vmnt:
+            - { t: "ST chênh lên lan tỏa không theo giải phẫu mạch vành, PR chênh lõm xuống" }
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          viem-phoi:
+            - { t: "X-quang: thâm nhiễm mới xác nhận (độ nhạy 75%, có thể bình thường giai đoạn sớm); CT khi X-quang không rõ (CĐ9)" }
+          mang-phoi:
+            - { t: "X-quang: mờ góc sườn hoành cần 200–300 mL (phim nghiêng 50 mL)" }
+            - { t: "Siêu âm: xác định và định lượng tốt hơn X-quang, hướng dẫn chọc; sinh thiết màng phổi khi chưa rõ nguyên nhân" }
+          ttp: "xem tab Xé, dao đâm"
+          tkmp: "xem tab Xé, dao đâm"
+          vmnt:
+            - { t: "Siêu âm tim: tràn dịch màng ngoài tim" }
+  - label: "Nóng rát, quặn thượng vị"
+    sub: "tiêu hóa và giao thoa tim"
+    layout: { min: 1000 }
+    caption: "Giao thoa: nóng rát gợi ý GERD nhưng cũng gặp ở thiếu máu cục bộ cơ tim; nitroglycerin giảm đau cả ở co thắt thực quản; ở người ĐMV nặng, ĐTN có thể khởi phát sau ăn. Thủng, vỡ thực quản: sách không nêu kiểu đau, xếp theo vị trí thượng vị – ngực thấp (CĐ7)."
+    columns:
+      - { id: gerd, label: "GERD, viêm thực quản" }
+      - { id: loet, label: "Loét dạ dày – tá tràng" }
+      - { id: co-that, label: "Co thắt thực quản" }
+      - { id: mat-tuy, label: "Túi mật, tụy" }
+      - { id: thung, label: "Thủng, vỡ thực quản" }
+      - { id: tmcb, label: "Thiếu máu cục bộ cơ tim", sub: "giao thoa" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          gerd:
+            - { t: "Nóng rát sau xương ức hoặc thượng vị, sau ăn và khi nằm ngửa; ợ hơi, ợ chua; thường sáng sớm; giảm với antacid; không liên quan gắng sức; khởi phát do rượu, một số thức ăn" }
+          loet:
+            - { t: "Nóng rát thượng vị hoặc sau xương ức, liên quan bữa ăn, giảm khi ăn hoặc antacid" }
+            - { t: "Loét tá tràng: đau 2–5 giờ sau ăn và về đêm (23–2 giờ) (CĐ13)" }
+          co-that:
+            - { t: "Đau sau xương ức; giảm trong vài phút với nitroglycerin" }
+          mat-tuy:
+            - { t: "Đau quặn thượng vị hoặc hạ sườn phải sau ăn" }
+          thung:
+            - { t: "Nôn nặng, nong thực quản hoặc chấn thương ngực nặng; đau thượng vị hoặc ngực thấp (CĐ7)" }
+          tmcb:
+            - { t: "Nóng rát cũng có thể gặp; đau sau ăn ở người ĐMV nặng; giảm với nitroglycerin" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          gerd:
+            - { t: "Thừa cân, béo bụng, nam, hút thuốc, rượu; thuốc: ức chế kênh canxi, kháng cholinergic, NSAID; thai kỳ (CĐ13)" }
+          loet:
+            - { t: "NSAID, H. pylori, hút thuốc, stress (CĐ13)" }
+          co-that:
+            - { t: "Xơ cứng bì (rối loạn vận động thực quản) (CĐ13)" }
+          mat-tuy: "chưa nêu"
+          thung:
+            - { t: "Nong thực quản gần đây, nôn ói nặng, chấn thương ngực nặng (CĐ7)" }
+          tmcb:
+            - { t: "Yếu tố nguy cơ mạch vành" }
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          gerd:
+            - { t: "Thường không có dấu thực thể; tìm triệu chứng báo động: nuốt khó, nuốt đau, xuất huyết tiêu hóa, sụt cân, thiếu máu, hạch to, u thượng vị (CĐ13)" }
+          loet:
+            - { t: "Thường bình thường hoặc ấn đau thượng vị; biến chứng: hẹp môn vị (óc ách), thủng (phúc mạc viêm) (CĐ13)" }
+          co-that: "chưa nêu"
+          mat-tuy:
+            - { t: "Khám bụng xác định điểm đau để hướng đến nguyên nhân tiêu hóa" }
+          thung: "chưa nêu"
+          tmcb:
+            - { t: "Có thể hoàn toàn bình thường" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          gerd: "chưa nêu"
+          loet:
+            - { t: "H. pylori: urease nhanh, hơi thở C13, kháng nguyên phân (CĐ13)" }
+          co-that: "chưa nêu"
+          mat-tuy:
+            - { t: "Viêm tụy cấp: chưa có tiêu chuẩn trong sách, cần bổ sung*" }
+          thung:
+            - { t: "Dịch màng phổi: amylase tăng, glucose thấp (< 60 mg/dL), pH thấp (CĐ7)" }
+          tmcb:
+            - { t: "ECG, troponin (xem tab Siết chặt)" }
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          gerd:
+            - { t: "Nội soi: viêm thực quản LA A–D, chỉ khoảng 1/3 GERD có tổn thương" }
+            - { t: "GERD chắc chắn: LA B–D, Barrett, hẹp peptic hoặc AET > 6% trên đo pH (Lyon 2.0)*" }
+          loet:
+            - { t: "Nội soi: xác định ổ loét (độ nhạy 90%); bờ đều, đáy phẳng: lành tính; bờ dày nhô cao, nếp niêm mạc cắt cụt: ác tính, cần sinh thiết" }
+          co-that:
+            - { t: "X-quang thực quản cản quang: phân biệt rối loạn vận động; đo kháng trở thực quản (CĐ13)" }
+          mat-tuy:
+            - { t: "HIDA scan: không thấy túi mật sau vài giờ → viêm túi mật cấp, chính xác 95% (CĐ10)" }
+          thung:
+            - { t: "X-quang ngực thẳng: liềm hơi dưới hoành (thủng tạng rỗng); nghi thủng: cản quang iod tan trong nước, không dùng baryt (CĐ10)" }
+          tmcb:
+            - { t: "xem tab Siết chặt" }
+  - label: "Nhói khu trú, tăng khi ấn"
+    sub: "thành ngực"
+    layout: { min: 760 }
+    caption: "Giao thoa: ấn đau thành ngực không loại trừ thiếu máu cục bộ cơ tim. Bảng 3 (TC): đau thành ngực liên quan tư thế, thường nhiều hơn khi nghỉ, liên tục, khu trú, có điểm đau."
+    columns:
+      - { id: sun-suon, label: "Viêm sụn sườn" }
+      - { id: cang-co, label: "Căng cơ, chấn thương" }
+      - { id: dia-dem, label: "Đĩa đệm cột sống cổ" }
+      - { id: herpes, label: "Herpes zoster" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          sun-suon:
+            - { t: "Nhói, khu trú vùng nhỏ, tăng khi ấn, ho, hít thở, cử động" }
+          cang-co:
+            - { t: "Đau đổi theo tư thế, cử động chi trên và cổ" }
+          dia-dem:
+            - { t: "Đau đổi theo tư thế, cử động cổ" }
+          herpes:
+            - { t: "Tăng cảm, đau theo khoanh da, lan theo rễ thần kinh" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          sun-suon: "chưa nêu"
+          cang-co:
+            - { t: "Chấn thương ngực, gắng sức" }
+          dia-dem: "chưa nêu"
+          herpes: "chưa nêu"
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          sun-suon:
+            - { t: "Sưng, đỏ, đau khu trú tại khớp sụn sườn, sụn ức" }
+          cang-co:
+            - { t: "Ấn đau thành ngực" }
+          dia-dem:
+            - { t: "Giảm cảm giác chi trên" }
+          herpes:
+            - { t: "Bóng nước tại chỗ viêm; khám da toàn thân, nhất là vùng ngực" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          sun-suon:
+            - { t: "Không có cận lâm sàng đặc hiệu trong sách; ECG, men tim để loại trừ nguyên nhân tim trước*" }
+          cang-co: "chưa nêu"
+          dia-dem: "chưa nêu"
+          herpes: "chưa nêu"
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          sun-suon: "chưa nêu"
+          cang-co:
+            - { t: "Gãy xương sườn trên X-quang, CT*" }
+          dia-dem: "chưa nêu"
+          herpes: "chưa nêu"
+  - label: "Ê ẩm, âm ỉ, mơ hồ"
+    sub: "tâm lý, màng phổi ác tính"
+    layout: { min: 520 }
+    caption: "Giao thoa: đau chỉ vài giây hoặc hằng định nhiều giờ – nhiều ngày hiếm khi do thiếu máu cục bộ. Thỏa tiêu chuẩn DSM rối loạn hoảng loạn vẫn có thể có bệnh tim thực thể: 67% nhịp nhanh kịch phát trên thất thỏa DSM, 55% bị bỏ sót trung bình 3,3 năm (TC Bài 2)."
+    columns:
+      - { id: tam-ly, label: "Đau ngực do tâm lý" }
+      - { id: ac-tinh, label: "Bệnh màng phổi ác tính" }
+    rows:
+      - name: "Bệnh sử"
+        group: "Lâm sàng"
+        cells:
+          tam-ly:
+            - { t: "Ê ẩm vùng mỏm tim hoặc sau xương ức hàng giờ, có lúc nhói 1–2 giây" }
+            - { t: "Kèm mệt, hồi hộp, khó thở, thở nhanh, chóng mặt, tê đầu chi" }
+          ac-tinh:
+            - { t: "Đau mơ hồ, đau nhức hơn là kiểu màng phổi (CĐ7); có thể đổ mồ hôi đêm" }
+      - name: "Tiền căn"
+        group: "Lâm sàng"
+        cells:
+          tam-ly:
+            - { t: "Nữ dưới 40 tuổi, lo âu căng thẳng, tiền căn trầm cảm hoặc cơn hoảng loạn" }
+          ac-tinh:
+            - { t: "Công nhân đóng tàu > 20 năm (asbestos) (CĐ7)" }
+      - name: "Thăm khám"
+        group: "Lâm sàng"
+        cells:
+          tam-ly:
+            - { t: "Có thể ấn đau vùng trước tim" }
+          ac-tinh:
+            - { t: "Hội chứng 3 giảm; ngón tay dùi trống, hạch to gợi ý ung thư phổi (CĐ7)" }
+      - name: "Điện tâm đồ, xét nghiệm"
+        group: "Cận lâm sàng"
+        cells:
+          tam-ly:
+            - { t: "Tăng thông khí có thể gây bất thường ST–T không đặc hiệu" }
+          ac-tinh:
+            - { t: "Dịch màng phổi: lympho ưu thế, tế bào học, mesothelin; 1–10% ác tính vẫn là dịch thấm theo Light (CĐ7)" }
+      - name: "Hình ảnh, thủ thuật"
+        group: "Cận lâm sàng"
+        cells:
+          tam-ly:
+            - { t: "Không có cận lâm sàng khẳng định; chẩn đoán sau khi loại trừ nguyên nhân thực thể*" }
+          ac-tinh:
+            - { t: "Sinh thiết màng phổi, nội soi màng phổi khi nghi ác tính (CĐ7)" }
+```
 
 ## Bệnh sử đau ngực
 
