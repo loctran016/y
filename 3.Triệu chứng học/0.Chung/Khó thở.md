@@ -1326,6 +1326,145 @@ rows:
 note: "Dấu * là suy từ tiêu chuẩn chẩn đoán, chưa có câu nguyên văn trong hai sách, cần kiểm chứng."
 ```
 
+### Màng phổi, thành ngực và thần kinh cơ
+
+```matric
+title: "Bệnh bơm hô hấp: màng phổi, thành ngực, thần kinh-cơ"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1400 }
+courseLabels: { a: "Cấp tính", c: "Mạn tính", n: "Chưa rõ cấp hay mạn" }
+legend: [a, c, n]
+columns:
+  - { id: tdmp, label: "Tràn dịch màng phổi", sub: "có tràn dịch, dịch thấm hay tiết; N1 Bảng 4 xếp vào khó thở mạn" }
+  - { id: nn, label: "Nguyên nhân tràn dịch màng phổi", sub: "cận viêm, thuyên tắc, lao, ác tính, suy tim..." }
+  - { id: tkmp, label: "Tràn khí màng phổi", sub: "N1 Bảng 2 (cấp) và Bảng 4 (mạn)" }
+  - { id: thanh, label: "Thành ngực, thành bụng", sub: "báng bụng, gù vẹo, béo phì, thai lớn, liệt cơ hoành" }
+  - { id: tkc, label: "Thần kinh-cơ", sub: "nguồn chỉ nêu tên bệnh" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      tdmp:
+        - { k: CLS, t: "X quang ngực đứng: mờ góc sườn hoành, cần ≥ 200–300 mL (phim thẳng), ≥ 50 mL (phim nghiêng); lượng rất nhiều: mờ cả nửa lồng ngực, trung thất bị đẩy sang đối bên" }
+        - { k: CLS, t: "Siêu âm: khoảng echo trống, đồng nhất giữa màng phổi thành và tạng, đổi hình dạng khi thở; tốt hơn X quang trong xác định TDMP và định lượng thể tích" }
+        - { k: CLS, t: "Chọc dịch (hầu hết TDMP mới phát hiện): tiêu chuẩn Light, dịch tiết khi có ≥ 1 trong 3 (protein DMP/HT > 0,5; LDH DMP/HT > 0,6; LDH DMP > 2/3 giới hạn trên LDH HT), dịch thấm khi không có tiêu chuẩn nào; nhạy 99,5% với dịch tiết, phân biệt đúng 93–96% số ca" }
+        - { k: CLS, t: "Dưỡng trấp: triglycerid dịch > 110 mg/dL (dịch trắng sữa); giả dưỡng trấp: triglycerid thấp + cholesterol dịch > 200 mg/dL" }
+        - { k: CLS, t: "Tràn máu màng phổi: Hct dịch / Hct máu > 0,5" }
+      nn:
+        - { k: CLS, t: "Một số bệnh có thể xác định chỉ bằng phân tích dịch màng phổi (nguồn không nói bệnh nào)" }
+        - { k: CLS, t: "Sinh thiết màng phổi (xuyên thành ngực, mù hoặc dưới hướng dẫn siêu âm, CT) hoặc nội soi màng phổi, nội soi lồng ngực: lấy mô khi chưa rõ nguyên nhân hoặc nghi ác tính" }
+        - { k: CLS, t: "Vi sinh dịch (Gram, cấy, AFB, cấy lao): xác định nhiễm trùng khoang màng phổi, tác nhân, kháng sinh đồ" }
+        - { k: CLS, t: "Mesothelin: xác định mesothelioma khi tế bào học nghi ngờ (nguồn không nêu ngưỡng)" }
+        - { k: CLS, t: "Amylase dịch: xác định nguyên nhân bệnh tụy, vỡ thực quản (nguồn không nêu ngưỡng)" }
+      tkmp:
+        - { k: CLS, c: a, t: "X quang ngực: phát hiện TKMP; thấy được khi lượng khí đủ nhiều" }
+      thanh:
+        - { k: CLS, c: c, t: "Báng bụng: siêu âm bụng là tiêu chuẩn vàng, thấy được khoảng 100 mL, không xâm lấn, ít tốn kém" }
+        - { k: CLS, c: c, t: "Báng bụng: chọc dò dịch khẳng định chắc chắn có báng; SAAG ≥ 1,1 g/dL = liên quan tăng áp cửa (chính xác 97%), < 1,1 g/dL = không liên quan" }
+        - { k: CLS, c: c, t: "Báng bụng: CT bụng nhạy và chuyên cao nhưng tốn kém, không là hàng đầu" }
+        - { k: CLS, c: c, t: "Gù vẹo cột sống, béo phì nhiều, thai lớn, thoát vị thành bụng, tăng áp lực ổ bụng, liệt cơ hoành: nguồn chưa nêu xét nghiệm khẳng định" }
+      tkc: "chưa nêu trong nguồn"
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      tdmp:
+        - { k: LS, c: c, t: "N1 Bảng 4 liệt kê TDMP trong nguyên nhân khó thở mạn; N2 Bài 7 không phân cấp hay mạn riêng cho TDMP" }
+        - { k: LS, t: "Có thể không triệu chứng (lượng ít, không bệnh phổi nền; TDMP lành tính do asbestos, viêm đa khớp dạng thấp); triệu chứng chính là khó thở, đau ngực, ho nhưng không đặc hiệu" }
+        - { k: LS, t: "Khó thở do chèn ép phổi, giảm giãn nở lồng ngực, cơ hoành bị đè thấp; tương xứng lượng dịch nhưng chịu ảnh hưởng bệnh tim phổi đồng mắc" }
+        - { k: LS, t: "Thường khó thở khi: dịch rất nhiều (cả nửa lồng ngực); nhiều (quá nửa, phổi bình thường); trung bình (1/3–1/2) + phổi bệnh; ít (< 1/3) + bệnh phổi nền nặng" }
+        - { k: LS, t: "Lượng nhiều: đẩy trung thất sang đối bên, đè cơ hoành, phồng khoang liên sườn cùng bên, chèn ép phổi (trừ khi có tắc PQ gây xẹp phổi hoặc cố định trung thất)" }
+        - { k: LS, t: "Đau ngực kiểu màng phổi: như dao đâm, một bên, tăng khi thở sâu, ho, hắt hơi; ép thành ngực giảm đau nhưng không phân biệt được với gãy xương sườn" }
+        - { k: LS, t: "Vị trí đau: màng phổi sườn: khu trú, ấn đau, tăng nhạy cảm da; màng phổi cơ hoành (bên, trước, sau): lan ngực thấp, lưng, bụng; trung tâm cơ hoành: đau quy chiếu vai (C4)" }
+        - { k: LS, t: "Đau âm ỉ, mơ hồ hơn kiểu màng phổi: gợi bệnh lý màng phổi ác tính; đau ngực (kiểu màng phổi hay không) gợi màng phổi bị ảnh hưởng, có thể dịch tiết" }
+        - { k: LS, t: "Ho khan (màng phổi viêm; phổi bị ép làm thành PQ chạm nhau); tính chất ho đổi theo nguyên nhân" }
+        - { k: LS, t: "Khám: 250–300 mL khó phát hiện; ~500 mL gõ đục, giảm rung thanh, giảm rì rào so với đối bên; > 1.000 mL: khoang liên sườn hết co lõm thì hít vào, hơi phồng, giảm giãn nở cùng bên, mất âm phế bào, dê kêu" }
+        - { k: LS, t: "Cọ màng phổi: cuối thì hít vào–đầu thì thở ra, đau khu trú khi thở, giảm khi nín thở; hay gặp khi lượng dịch giảm (tự nhiên hoặc sau điều trị)" }
+        - { k: LS, t: "Nhạy / đặc hiệu / LR+ / LR−: giảm giãn nở một bên 74/91/8,14/0,29; giảm rung thanh 82/86/5,67/0,21; gõ đục 89/81/4,82/0,13; giảm hoặc mất phế âm 88/83/5,24/0,15; cọ màng phổi 5/99/3,88/0,96" }
+        - { k: LS, t: "Hội chứng 3 giảm không đặc hiệu: cơ hoành nâng cao một bên, xẹp cả thùy, u phổi lớn ngoại biên, dày màng phổi, u thành ngực cũng gây ra" }
+        - { k: LS, t: "Dấu hiệu bệnh nguyên khi khám: tim to, TM cảnh nổi, phù chân (suy tim); dấu bệnh khớp, nốt dưới da (viêm đa khớp dạng thấp); đau bụng (bệnh dưới hoành); báng bụng nhiều (xơ gan, báng ngực); ngón tay dùi trống + HC Horner (ung thư phổi); hạch to (lymphoma, ung thư di căn, lao)" }
+        - { k: CLS, t: "X quang: dạng lớp (song song mặt bên phổi); kén (khu trú, kể cả rãnh liên thùy); dưới phổi (đỉnh vòm hoành lệch 1/3 ngoài; bên trái: bóng hơi dạ dày cách bờ cơ hoành > 7 mm)" }
+        - { k: CLS, t: "X quang nằm: nửa lồng ngực trắng hơn, vẫn thấy mạch máu phổi, cần ≥ 200 mL" }
+        - { k: CLS, t: "Siêu âm: hướng dẫn chọc dò, dẫn lưu, nội soi màng phổi; tăng thành công, giảm TKMP và chọc phải tạng; dịch thấm thường tự do, không vách, không hồi âm; dịch tiết có hồi âm, vách hóa; nhạy hơn CT phát hiện vách hóa cận viêm" }
+        - { k: CLS, t: "Siêu âm gợi ung thư: dày màng phổi thành và tạng, dày cơ hoành, nốt trên cơ hoành; phân biệt TDMP dưới phổi với tụ dịch dưới hoành hoặc liệt cơ hoành" }
+        - { k: CLS, t: "Số tế bào: dịch tiết thường > 1.000/mL; dịch thấm thường < 1.000/mL" }
+        - { k: CLS, c: a, t: "Neutrophil ưu thế: quá trình cấp tính ảnh hưởng bề mặt màng phổi (viêm phổi, thuyên tắc phổi)" }
+        - { k: CLS, c: c, t: "Lympho ưu thế: quá trình mạn tính (thường gặp ung thư, lao)" }
+        - { k: CLS, t: "Eosinophil ≥ 10%: gợi máu, khí trong khoang màng phổi hoặc bệnh ác tính" }
+        - { k: CLS, t: "pH dịch giảm: nhiễm trùng màng phổi và các bệnh làm giảm pH (đo bằng máy khí máu); glucose dịch < 60 mg/dL hoặc DMP/HT < 0,5: cận viêm, mủ, vỡ thực quản, thấp, lao, ung thư" }
+        - { k: CLS, t: "Xét nghiệm khuyến cáo cho hầu hết TDMP: pH, glucose, protein, LDH, tế bào, vi sinh; thêm cellblock nếu nghi ác tính" }
+        - { k: CLS, t: "Không cần chọc nếu chẩn đoán chắc (suy tim sung huyết, lượng rất ít do viêm màng phổi virus); lâm sàng xấu đi hoặc không điển hình thì không trì hoãn" }
+      nn:
+        - { k: LS, c: a, t: "Cận viêm phổi, mủ màng phổi: ho đàm mủ gợi viêm phổi, nên nghi TDMP cận viêm hoặc tràn mủ; là biến chứng thường gặp của viêm phổi và là nguyên nhân viêm phổi không đáp ứng điều trị nội khoa; chọc dịch trong 24 giờ để can thiệp ngoại khoa kịp thời" }
+        - { k: CLS, c: a, t: "Cận viêm, mủ: neutrophil ưu thế; pH dịch giảm; glucose dịch thấp; cấy, Gram dịch; ADA cũng có thể tăng" }
+        - { k: LS, c: a, t: "Thuyên tắc phổi: khó thở mới khởi phát ở người gãy chân bó bột gợi ý; ho ra máu gợi ung thư phổi, thuyên tắc phổi hoặc lao; dịch có thể thấm hoặc tiết (N2 Bảng 7.3)" }
+        - { k: LS, c: c, t: "Lao: ho ra máu, đổ mồ hôi đêm, hạch to gợi ý (cùng lymphoma, ung thư)" }
+        - { k: CLS, c: c, t: "Lao: dịch tiết, lympho ưu thế, glucose có thể thấp; ADA > 40 U/L + dịch tiết + lympho ưu thế: khả năng cao lao; IFN-γ dịch tăng, giúp phân biệt lao với không lao; AFB và cấy lao" }
+        - { k: CLS, t: "ADA cũng tăng trong mủ màng phổi, cận viêm, một số ung thư: ADA cao chưa đủ phân biệt lao" }
+        - { k: LS, c: c, t: "Ác tính: đau ngực âm ỉ mơ hồ; công nhân đóng tàu > 20 năm, TDMP một bên: asbestos lành tính và/hoặc ung thư màng phổi nguyên phát; đổ mồ hôi đêm: lymphoma, lao, mesothelioma; ngón tay dùi trống + HC Horner: ung thư phổi" }
+        - { k: CLS, c: c, t: "Ác tính: lympho hoặc eosinophil ≥ 10%; glucose dịch thấp; 1–10% ra dịch thấm theo Light; cellblock, mesothelin, sinh thiết màng phổi" }
+        - { k: LS, c: n, t: "Suy tim: khó thở tư thế, kịch phát về đêm, phù ngoại vi, giảm gắng sức; xơ gan: báng bụng nhiều, báng ngực" }
+        - { k: CLS, c: n, t: "Suy tim: NT-proBNP (huyết thanh hay dịch); dịch > 1.500 pg/mL gợi ý dịch thấm do suy tim" }
+        - { k: LS, c: n, t: "Vỡ thực quản: sau nong thực quản, nôn ói nặng, đau thượng vị hoặc ngực thấp, hoặc chấn thương ngực nặng; glucose dịch thấp, amylase dịch (xem hàng Khẳng định)" }
+        - { k: LS, c: n, t: "Khác (nguồn chỉ nêu tên): lupus, viêm đa khớp dạng thấp, suy thận mạn; thuốc: bromocriptin, dantrolen, nitrofurantoin, mitomycin, practolol, procarbazin, methotrexat, mesalamin, isotretinoin" }
+      tkmp:
+        - { k: LS, c: a, t: "Khó thở đột ngột + đau ngực kiểu màng phổi một bên khởi phát đột ngột; cường độ đau đạt đỉnh ngay từ đầu; suy hô hấp khởi phát đột ngột gợi thuyên tắc phổi hoặc TKMP tự phát" }
+        - { k: LS, c: a, t: "Tự phát: thường người trẻ khoảng 20 tuổi; nguy cơ: hút thuốc, tiền căn gia đình, hội chứng Marfan (nam, trẻ, cao, gầy)" }
+        - { k: LS, c: a, t: "Thứ phát bệnh phổi: COPD, xơ nang, lao phổi, AIDS kèm viêm phổi Pneumocystis jiroveci" }
+        - { k: LS, c: a, t: "Chấn thương và đặt catheter TM trung tâm: nguyên nhân thường gặp; khó thở có thể xuất hiện sau ngày chấn thương" }
+        - { k: LS, c: a, t: "TKMP đơn giản có thể thành TKMP áp lực, nguy hiểm tính mạng: nhịp nhanh, tụt HA" }
+        - { k: LS, c: a, t: "Khám: âm phế bào giảm bên TKMP (rì rào giảm cũng gặp ở COPD, hen nặng, TKMP áp lực, tràn máu màng phổi)" }
+        - { k: LS, c: c, t: "TKMP cũng có tên trong nguyên nhân khó thở mạn (N1 Bảng 4), nguồn chưa mô tả thêm" }
+        - { k: CLS, c: a, t: "Siêu âm: đánh giá nhanh nguyên nhân nguy hiểm gồm chèn ép tim, TKMP, TDMP lượng nhiều (nguồn ghi 'siêu âm bụng'); siêu âm phổi phát hiện sớm TKMP là biến chứng viêm phổi" }
+        - { k: CLS, c: a, t: "TKMP là biến chứng của chọc dò màng phổi; siêu âm hướng dẫn giảm nguy cơ này" }
+      thanh:
+        - { k: LS, c: c, t: "Gù vẹo cột sống, béo phì nhiều, thai lớn, thoát vị thành bụng, tăng áp lực ổ bụng, liệt cơ hoành: nguồn chỉ nêu tên trong nguyên nhân khó thở mạn (N1 Bảng 4)" }
+        - { k: LS, c: c, t: "Cơ chế bơm hô hấp: cảm giác «tăng gắng sức để thở»; lồng ngực kém đàn hồi (gù vẹo) phải gắng sức hơn bình thường để đưa khí vào phổi; bệnh lý lồng ngực: không hít sâu được, không hài lòng khi hít thở, giới hạn thể tích khí lưu thông" }
+        - { k: LS, t: "Tự chấm mức khó thở (thang 1–10): phụ nữ có thai thường 5, trong khi hen, COPD, suy tim mất bù thường 7" }
+        - { k: LS, t: "Khó thở nằm cũng gặp ở người béo bụng, báng bụng, bệnh phổi" }
+        - { k: LS, c: c, t: "Báng bụng ít: thường không triệu chứng; trung bình: bụng to, dây lưng hoặc quần áo chật, tăng cân; nhiều và nhanh: căng tức bụng, khó thở, thoát vị bẹn hoặc rốn, khó tiêu, ợ nóng (tăng áp lực ổ bụng)" }
+        - { k: LS, c: c, t: "Khám báng: lượng ít gõ không phát hiện; ~2 L gõ đục vùng thấp; > 1.500 mL vùng đục di chuyển (+), sóng vỗ (+) (mỡ mạc treo có thể giả sóng vỗ: chặn bằng bờ trụ bàn tay giữa bụng); nhiều: rốn lồi, mất nếp nhăn quanh rốn, bụng bè hai bên khi nằm; < 120 mL: dấu vũng nước" }
+        - { k: LS, c: c, t: "Phân độ báng (IAC): độ 1 chỉ thấy trên siêu âm; độ 2 bụng to cân đối vừa; độ 3 căng to" }
+        - { k: LS, c: c, t: "Phân biệt nang buồng trứng: nghiệm pháp cây thước, thước nằm yên = báng bụng, thước chuyển động theo nhịp động mạch chủ = nang buồng trứng" }
+        - { k: LS, c: c, t: "Nguyên nhân báng: tăng áp cửa (xơ gan, viêm gan rượu, suy gan cấp, tắc TM trên gan, suy tim, VMNT co thắt, chạy thận nhân tạo); giảm albumin (hội chứng thận hư, ruột mất protein, suy dinh dưỡng); bệnh màng bụng (nhiễm trùng, ác tính, thẩm phân phúc mạc, tăng bạch cầu ái toan); khác (dưỡng trấp, tụy, chấn thương niệu quản); ~5% có > 1 nguyên nhân" }
+        - { k: LS, t: "Liệt cơ hoành: nguồn nhắc cơ hoành nâng cao một bên có thể gây đủ dấu hiệu giống TDMP (3 giảm)" }
+        - { k: LS, t: "Chấn thương cổ, ngực, bụng: khó thở có thể không xuất hiện đúng ngày chấn thương" }
+        - { k: CLS, c: c, t: "Chọc dịch báng: chẩn đoán (báng mới chưa rõ nguyên nhân, nghi viêm phúc mạc nguyên phát) và điều trị (căng tức, suy hô hấp, báng trơ); chống chỉ định tuyệt đối: DIC" }
+        - { k: CLS, c: c, t: "SAAG + protein dịch: cao + cao: suy tim, VMNT co thắt, Budd-Chiari sớm; cao + thấp: xơ gan, viêm gan rượu, suy gan tối cấp, Budd-Chiari muộn; thấp + cao: lao, ung thư màng bụng, báng do tụy, viêm thanh mạc; thấp + thấp: hội chứng thận hư" }
+        - { k: CLS, c: c, t: "Bạch cầu dịch: đa nhân ≥ 250/mm³ (thường > 70%): viêm phúc mạc nhiễm khuẩn nguyên phát; lympho ưu thế: lao, ung thư màng bụng" }
+        - { k: CLS, c: c, t: "Dịch trắng sữa: dưỡng trấp (triglycerid > 200 mg/dL, thường > 1.000); amylase dịch > 2.000 UI/L (gấp ~6 huyết thanh): viêm tụy; dịch nâu sậm + bilirubin dịch > huyết thanh: thủng túi mật hoặc ống tiêu hóa" }
+      tkc:
+        - { k: LS, c: c, t: "Xơ hóa cột bên teo cơ, rối loạn hoặc liệt dây thần kinh hoành, khiếm khuyết men glycolytic (McArdle), bệnh lý ti thể, viêm đa cơ, viêm da cơ: nguồn chỉ nêu tên trong nguyên nhân khó thở mạn (N1 Bảng 4)" }
+        - { k: LS, c: n, t: "Nhược cơ, Guillain-Barré: nguồn nêu làm ví dụ ở phần cơ chế, không xếp cấp hay mạn" }
+        - { k: LS, t: "Cơ chế: phải gắng sức gần như tối đa để hít vào nhằm tạo đủ áp suất âm trong lồng ngực; mô tả: «tăng gắng sức để thở»" }
+        - { k: LS, t: "Tự chấm mức khó thở (thang 1–10) thường khoảng 5" }
+        - { k: CLS, t: "Chưa nêu xét nghiệm đặc trưng trong nguồn" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      tdmp:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn có hay không có TDMP" }
+        - { k: CLS, t: "Không thỏa tiêu chuẩn Light nào: xếp dịch thấm, ít nghĩ dịch tiết (nhạy 99,5%)" }
+        - { k: CLS, t: "Bẫy: 1–10% TDMP ác tính vẫn ra dịch thấm theo Light" }
+        - { k: CLS, t: "Bẫy: 15–20% suy tim, xơ gan (nhất là sau lợi tiểu) thỏa Light dịch tiết; chênh protein HT–dịch > 3,1 g/dL hoặc albumin HT–dịch > 1,2 g/dL thì xếp lại dịch thấm" }
+        - { k: CLS, t: "Bẫy: X quang thẳng cần ≥ 200–300 mL mới mờ góc sườn hoành (siêu âm xác định tốt hơn X quang)" }
+      nn:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn" }
+        - { k: CLS, t: "Bẫy: nghi ác tính trên lâm sàng hoặc tế bào học thì vẫn cần mô học; nguồn không nêu độ nhạy tế bào học dịch màng phổi nên tế bào học âm tính chưa đủ loại trừ*" }
+      tkmp:
+        - { k: CLS, c: a, t: "Không có xét nghiệm loại trừ chắc chắn" }
+        - { k: CLS, c: a, t: "Bẫy: nguồn chỉ nói X quang thấy TKMP khi khí đủ nhiều; X quang bình thường chưa chắc loại trừ lượng ít*" }
+      thanh:
+        - { k: CLS, c: c, t: "Không có xét nghiệm loại trừ chắc chắn" }
+        - { k: CLS, c: c, t: "Bẫy: tế bào học dịch báng có độ nhạy 58–75% với ác tính, âm tính không loại trừ" }
+        - { k: CLS, c: c, t: "Bẫy: protein dịch báng phân thấm/tiết ít giá trị lâm sàng (dùng SAAG); protein dịch < 1 g/dL: nguy cơ cao viêm phúc mạc nhiễm khuẩn nguyên phát" }
+      tkc: "chưa nêu trong nguồn"
+note: "Dấu * là suy từ nguồn, chưa có câu nguyên văn, cần kiểm chứng. Không tìm thêm nguồn ngoài cho bảng này theo yêu cầu."
+```
+
+### Tim (màng ngoài tim)
+
+
 ### Tính chất của khó thở
 
 Hoàn cảnh & Thời gian khởi phát:
