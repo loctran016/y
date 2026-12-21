@@ -1090,7 +1090,124 @@ Khó thở xảy ra khi có sự mất cân bằng giữa nhu cầu thông khí 
 
 :::
 
-## Tắc nghẽn đường hô hấp
+## Tiếp cận riêng biệt các nguyên nhân
+
+### Nhu mô và mạch máu phổi
+
+```matrix
+title: "Bệnh nhu mô và mạch máu phổi"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1150 }
+courseLabels: { a: "Cấp tính", c: "Mạn tính", n: "Chưa rõ cấp hay mạn" }
+legend: [a, c, n]
+columns:
+  - { id: vp, label: "Viêm phổi cộng đồng", sub: "Cấp tính" }
+  - { id: ntdb, label: "Nhiễm trùng đặc biệt", sub: "cúm, COVID-19, Pneumocystis, lao, hít" }
+  - { id: tep, label: "Thuyên tắc phổi", sub: "cấp (nhiều thông tin), mạn (chỉ nêu tên)" }
+  - { id: phu, label: "Phù phổi cấp, ARDS", sub: "Cấp tính" }
+  - { id: man, label: "Phổi mô kẽ, tăng áp phổi, shunt", sub: "Mạn tính" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      vp:
+        - { k: CLS, c: a, t: "Lâm sàng phù hợp + thâm nhiễm mới trên X quang ngực: xác nhận viêm phổi (tiêu chuẩn vàng ở tuyến chăm sóc ban đầu; độ nhạy 75%)" }
+        - { k: CLS, c: a, t: "CT ngực xác nhận tổn thương nhu mô phổi cấp khi lâm sàng gợi ý mà X quang không rõ" }
+        - { k: CLS, c: a, t: "Siêu âm phổi: độ nhạy 60–90%, độ chuyên 90%" }
+        - { k: CLS, t: "Cấy, nhuộm, huyết thanh: xác định tác nhân, không xác định có viêm phổi hay không" }
+      ntdb:
+        - { k: CLS, t: "Chưa nêu tiêu chuẩn xác định riêng cho cúm, COVID-19, Pneumocystis, lao, viêm phổi hít" }
+      tep:
+        - { k: CLS, c: a, t: "CTPA dương tính khi xác suất lâm sàng trung bình hoặc cao: chấp nhận chẩn đoán; đặc hiệu 96%*" }
+        - { k: CLS, c: c, t: "Thuyên tắc phổi mạn: chưa nêu tiêu chuẩn" }
+      phu:
+        - { k: CLS, c: a, t: "Chưa có tiêu chuẩn riêng cho phù phổi cấp và ARDS; phù phổi cấp do tim thì dùng tiêu chuẩn suy tim (xem nhóm Tim)*" }
+      man:
+        - { k: CLS, c: c, t: "Chưa nêu tiêu chuẩn xác định trong nguồn" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      vp:
+        - { k: LS, c: a, t: "Bệnh cấp tính (nhiễm khuẩn hô hấp dưới cấp: xuất hiện ≤ 21 ngày): ho + ≥ 1 dấu khu trú lồng ngực mới, sốt hoặc khó thở / thở nhanh" }
+        - { k: LS, t: "Sốt (có thể 39–40°C), lạnh run, đổ mồ hôi; ho có đàm hoặc không (nhầy, đục, lẫn máu); khó thở; đau ngực kiểu màng phổi khi lan đến màng phổi" }
+        - { k: LS, t: "Tần suất: ho 90%, khạc đàm 66%, khó thở 66%, đau ngực kiểu màng phổi 50%, ho ra máu 15%" }
+        - { k: LS, t: "Ngoài phổi: 20% buồn nôn, nôn, tiêu chảy; mệt, đau đầu, đau cơ, đau khớp; nổi ban" }
+        - { k: LS, t: "Khám: thở nhanh, co kéo cơ phụ, giảm âm phế bào, gõ đục, ran nổ cuối thì hít vào, tiếng thổi ống, dê kêu, cọ màng phổi; nặng: sốc nhiễm khuẩn, suy đa cơ quan" }
+        - { k: LS, t: "LR+: âm phế quản 3,5; rối loạn tri giác 3,4; giảm âm phế bào 2,3; gõ đục 2,2; suy giảm miễn dịch 2,2; sốt 1,7. Không triệu chứng đơn độc nào xác định hay loại trừ" }
+        - { k: LS, t: "Người già: triệu chứng không rõ, có thể chỉ rối loạn tri giác nặng thêm, mệt, kém ăn" }
+        - { k: LS, t: "Khác viêm phế quản cấp: viêm phế quản thường không sốt cao, không lạnh run, không đàm xanh, không đau ngực kiểu màng phổi, không thở nhanh, không ran nổ; X quang không tổn thương nhu mô" }
+        - { k: LS, t: "Sốt cao + đau ngực kiểu màng phổi + đàm mủ xanh vàng gợi vi khuẩn điển hình; dịch tễ gợi virus, nấm" }
+        - { k: LS, t: "Tác nhân: S. pneumoniae hàng đầu; nghiện rượu (S. pneumoniae, kỵ khí miệng, K. pneumoniae, Acinetobacter); COPD hoặc hút thuốc (H. influenzae, P. aeruginosa, Legionella, M. catarrhalis); giãn PQ (P. aeruginosa, B. cepacia, S. aureus)" }
+        - { k: LS, t: "Độ nặng: CURB-65 (0–1 ngoại trú, 2 nội phổi, ≥ 3 săn sóc tích cực; tử vong 30 ngày 0,7 / 2,1 / 9,2 / 14,5 / 40 / 57% theo 0–5 điểm); PSI (nhóm I–III ngoại trú, IV–V nội trú)" }
+        - { k: LS, t: "Cần hồi sức: ATS/IDSA (1 tiêu chuẩn chính: thở máy xâm lấn hoặc sốc cần vận mạch; hoặc ≥ 3 tiêu chuẩn phụ); SMART-COP 0–2 thấp, 3–4 trung bình, 5–6 cao, ≥ 7 rất cao" }
+        - { k: LS, t: "Biến chứng: suy hô hấp; tràn dịch cận viêm hoặc mủ màng phổi (chọc trong 24 giờ); nhiễm khuẩn huyết, sốc; áp xe phổi (> 2 tuần + đàm tăng đột ngột); viêm não–màng não" }
+        - { k: LS, t: "Nếu chỉ có tổn thương mới trên X quang mà lâm sàng nghèo, phân biệt: phù phổi cấp, nhồi máu phổi, xuất huyết phổi, ung thư phổi, xẹp phổi, viêm phổi do tia xạ, viêm mạch máu phổi, viêm phổi tăng eosinophil, viêm phổi tổ chức hóa" }
+        - { k: CLS, t: "BC tăng, neutrophil ưu thế; người già, suy giảm miễn dịch có thể không tăng; viêm phổi virus có thể bình thường" }
+        - { k: CLS, t: "Lympho tăng: Chlamydia, Coxiella, Mycoplasma; hạ natri (ADH không thích hợp): Legionella; có thể tăng urea, men gan, ALP, bilirubin, giảm phosphat" }
+        - { k: CLS, t: "CRP, PCT tăng nhất là vi khuẩn, dùng theo dõi; ATS 2019 không dùng PCT quyết định kháng sinh (chưa có điểm cắt)" }
+        - { k: CLS, t: "Khí máu: giảm oxy rõ, nặng hơn viêm phế quản; cần FiO2 35% để SpO2 > 90% hoặc PaO2 60 mmHg, hay PCO2 > 50 mmHg: giảm oxy nặng" }
+        - { k: CLS, t: "X quang: đông đặc có khí phế quản, kính mờ; dấu nặng: hang, nhiều thùy, tràn dịch màng phổi; đáp ứng trên X quang chậm hơn lâm sàng" }
+        - { k: CLS, t: "Độ nhạy X quang giảm: khí phế thũng, bóng khí, béo phì, giai đoạn sớm, mất nước nặng, giảm BC hạt; không xác định nguyên nhân (hang có thể do S. aureus, Klebsiella, hít, S. pneumoniae typ 3)" }
+        - { k: CLS, t: "CT ngực: nhạy hơn, liều xạ cao; chỉ định khi X quang không rõ, theo dõi đáp ứng, tìm biến chứng, chẩn đoán phân biệt" }
+      ntdb:
+        - { k: LS, c: a, t: "Cúm: bệnh cấp tính, thường sốt + đau đầu, đau cơ, ho, đau họng trong mùa dịch; giống nhiễm virus hô hấp trên nhưng nặng hơn, có thể ho đàm mủ" }
+        - { k: LS, c: a, t: "COVID-19: ho, sốt, khó thở, ít triệu chứng hô hấp trên; có thể nôn, tiêu chảy, mất mùi, mất vị; yếu tố dịch tễ rất quan trọng" }
+        - { k: LS, c: n, t: "Pneumocystis jiroveci: SpO2 giảm nhiều khi vận động; ghi SpO2 trước và sau vận động ở người nghi hoặc đã nhiễm HIV" }
+        - { k: LS, c: n, t: "Lao phổi: bệnh sử mạn ở nơi tần suất lao cao gợi ý; ho ra máu; sốt về chiều + chán ăn + sụt cân + đổ mồ hôi trộm + suy sụp tổng trạng (N1 Bài 12)" }
+        - { k: LS, c: n, t: "Viêm phổi hít: tác nhân thường là vi khuẩn Gram âm đường ruột và kỵ khí miệng" }
+        - { k: CLS, c: a, t: "Cúm, SARS-CoV-2, SARS: giảm lympho; COVID-19: LDH, ferritin, CRP, D-dimer tăng (không đặc hiệu, tiên lượng nặng); viêm phổi virus có thể BC bình thường" }
+        - { k: CLS, c: a, t: "COVID-19: CT ngực thấy tổn thương sớm hơn X quang" }
+        - { k: CLS, c: n, t: "Lao: X quang hay tổn thương thùy trên và thùy giữa; lan tỏa hoặc thùy dưới ở đái tháo đường, suy giảm miễn dịch; AFB đờm, PCR lao, cấy tìm vi trùng lao chỉ định khi nghi ngờ (N2 Bài 6)" }
+      tep:
+        - { k: LS, c: a, t: "Nghĩ đến ở mọi người khó thở; biểu hiện đa dạng; thường gặp khó thở lúc nghỉ và nhịp tim nhanh; có thể chưa thấy yếu tố nguy cơ lúc chẩn đoán" }
+        - { k: LS, c: a, t: "Yếu tố nguy cơ: ung thư, bất động, nằm lâu, hậu phẫu, bó bột; tiền căn huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi" }
+        - { k: LS, c: a, t: "Đau ngực kiểu màng phổi khởi phát đột ngột, thường một bên (có thể đè ép nếu diện rộng); ho ra máu, vã mồ hôi (N1 Bài 1)" }
+        - { k: LS, c: a, t: "Khám: thở nhanh nông, nhịp nhanh, tím, tụt HA; phù một chân gợi huyết khối tĩnh mạch; ngất, tiền ngất; cọ màng phổi; mạch nghịch ở thể nặng" }
+        - { k: LS, c: a, t: "Well cổ điển: dấu DVT 3; PE là chẩn đoán khả dĩ nhất 3; nhịp > 100, bất động > 3 ngày hoặc phẫu thuật trong 4 tuần, tiền căn DVT hoặc PE: mỗi mục 1,5; ho ra máu, ác tính: mỗi mục 1. > 6 cao; 2–6 trung bình; < 2 thấp" }
+        - { k: LS, c: a, t: "Well cải tiến: > 4 có khả năng, ≤ 4 ít khả năng" }
+        - { k: LS, c: a, t: "Thể khác: thuyên tắc mỡ (gãy xương dài), thuyên tắc ối (chuyển dạ); PE chiếm 25% đợt cấp COPD, nghĩ khi không đáp ứng điều trị chuẩn" }
+        - { k: LS, c: c, t: "Thuyên tắc phổi mạn tính: nguồn chỉ liệt kê trong nguyên nhân khó thở mạn (N1 Bảng 4), chưa nêu đặc điểm" }
+        - { k: CLS, c: a, t: "D-dimer tăng gợi ý; dùng theo Well hoặc PERC; không dùng khi nguy cơ trung bình hoặc cao; cũng tăng ở bệnh ác tính, lớn tuổi, mới phẫu thuật" }
+        - { k: CLS, c: a, t: "ECG: nhịp nhanh xoang; có thể trục lệch phải, S ở DI, Q và T ở DIII. X quang: dấu Hampton, Westermark (N1 Bài 1)" }
+        - { k: CLS, c: a, t: "Men tim, BNP có thể tăng; siêu âm tim: rối loạn vận động thành tim gợi ý; siêu âm mạch máu chi dưới tìm huyết khối tĩnh mạch sâu" }
+        - { k: CLS, c: a, t: "Nguy cơ trung bình hoặc cao: CT mạch máu phổi cản quang độ phân giải cao (lưu ý bệnh thận do cản quang, dị ứng, tia xạ); xạ hình thông khí–tưới máu là xét nghiệm thay thế khi CT bình thường (theo nguồn)" }
+      phu:
+        - { k: LS, c: a, t: "Phù phổi cấp: dịch thấm vào phế nang do tăng áp lực thủy tĩnh mao quản cấp (suy chức năng tim hoặc tăng thể tích lòng mạch); ho hoặc khó thở tăng dần; nặng nhất: khó thở rất nặng kèm khạc bọt hồng; không xử trí nhanh sẽ tử vong" }
+        - { k: LS, c: a, t: "Ran nổ hoặc ran ẩm lan tỏa khắp phế trường: dấu hiệu cần xử trí khẩn cấp; ran gợi dịch trong phế nang (suy tim mất bù, viêm phổi)" }
+        - { k: LS, c: a, t: "Có thể là biến chứng của suy tim mất bù hoặc nhồi máu cơ tim (suy thất trái, biến chứng cơ học)" }
+        - { k: LS, c: a, t: "ARDS, tổn thương phổi cấp: nguồn chỉ nêu yếu tố nguy cơ là chất gây nghiện đường hít (ARDS) và thuốc phiện (tổn thương phổi cấp)" }
+        - { k: CLS, c: a, t: "X quang: bóng tim to, sung huyết mạch máu phổi, tái phân bố tuần hoàn phổi, Kerley B, tràn dịch màng phổi; 20% suy tim mất bù cấp không thấy; siêu âm phổi nhạy hơn" }
+        - { k: CLS, c: a, t: "BNP > 500 pg/mL rất gợi ý suy tim (giá trị tiên đoán dương > 90%); 100–500 pg/mL không phân biệt được; cũng tăng ở thuyên tắc phổi, quá tải dịch, bệnh nặng" }
+      man:
+        - { k: LS, c: c, t: "Bệnh phổi mô kẽ, tăng áp phổi, shunt phải-trái trong phổi: nguồn chỉ liệt kê trong nguyên nhân khó thở mạn (N1 Bảng 4)" }
+        - { k: LS, c: c, t: "Xơ phổi: «đói không khí»; không hít sâu được; phổi giảm độ đàn hồi nên phải gắng sức hơn để đưa khí vào phế nang; có thể có ran, không có ran không loại trừ" }
+        - { k: LS, c: c, t: "Tăng áp phổi: nguồn không mô tả riêng; có thể thấy dấu suy tim phải; đau ngực kiểu đè ép khi gắng sức kèm khó thở (N1 Bài 1)" }
+        - { k: LS, c: c, t: "Ngón tay dùi trống gặp ở bệnh gây giảm oxy mạn" }
+        - { k: CLS, c: c, t: "Gợi ý suy bơm hoặc bất thường trao đổi khí: đo chức năng hô hấp; DLCO giảm thì xem xét CT (mạch máu) để đánh giá bệnh phổi mô kẽ và thuyên tắc phổi; chưa chắc chắn thì làm nghiệm pháp gắng sức tim phổi" }
+        - { k: CLS, c: c, t: "DLCO giảm hoặc P(A-a)O2 tăng: hướng bệnh đường dẫn khí nhỏ hoặc nhu mô; CT hình mosaic gợi viêm tiểu PQ tắc nghẽn, thường gặp là viêm phổi quá mẫn" }
+        - { k: CLS, c: c, t: "Tăng áp phổi: siêu âm tim đánh giá áp lực động mạch phổi; BNP tăng ở dãn thất phải (tâm phế mạn, tăng áp phổi)" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      vp:
+        - { k: CLS, c: a, t: "Không có xét nghiệm loại trừ chắc chắn" }
+        - { k: CLS, c: a, t: "Bẫy: X quang bình thường lúc sớm hoặc ở cơ địa khó đọc (khí phế thũng, bóng khí, béo phì, mất nước, giảm BC hạt) và BC bình thường không loại trừ; N2 Bài 8 viết X quang gần bình thường giúp loại trừ viêm phổi nhưng Bài 9 ghi độ nhạy chỉ 75%: không chắc" }
+      ntdb:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn" }
+      tep:
+        - { k: CLS, c: a, t: "Nguy cơ lâm sàng thấp (Well, PERC) + D-dimer âm tính: loại trừ thuyên tắc phổi" }
+        - { k: CLS, c: a, t: "CTPA bình thường khi xác suất lâm sàng thấp hoặc trung bình: bác bỏ chẩn đoán*" }
+        - { k: CLS, t: "Bẫy: D-dimer không dùng khi nguy cơ trung bình hoặc cao; X quang ngực bình thường không loại trừ" }
+      phu:
+        - { k: CLS, c: a, t: "BNP < 100 pg/mL (giá trị tiên đoán âm > 90%), hoặc BNP, NT-proBNP bình thường ở người chưa điều trị: loại trừ suy tim, nên ít nghĩ phù phổi cấp do tim*" }
+        - { k: CLS, t: "Bẫy: X quang bình thường ở 20% suy tim mất bù cấp; BNP thấp giả tạo ở béo phì và sau điều trị" }
+      man:
+        - { k: CLS, c: c, t: "Không có xét nghiệm loại trừ chắc chắn" }
+note: "Dấu * là chưa có trong hai sách (nguồn ngoài hoặc suy từ tiêu chuẩn), cần kiểm chứng."
+```
+
+### Tắc nghẽn đường hô hấp
 
 ```matrix
 title: "Tắc nghẽn đường hô hấp"
