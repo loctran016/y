@@ -1090,6 +1090,125 @@ Khó thở xảy ra khi có sự mất cân bằng giữa nhu cầu thông khí 
 
 :::
 
+## Tắc nghẽn đường hô hấp
+
+```matrix
+title: "Tắc nghẽn đường hô hấp"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1100 }
+columns:
+  - { id: copd, label: "COPD", sub: "FEV1/FVC < 0,7 sau giãn PQ" }
+  - { id: hen, label: "Hen", sub: "Giới hạn luồng khí dao động" }
+  - { id: gpq, label: "Giãn phế quản", sub: "Ho, khạc đàm nhầy mủ mạn" }
+  - { id: khac, label: "Nguyên nhân khác", sub: "chỉ phần đã có trong nguồn" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      copd:
+        - { k: CLS, t: "Hô hấp ký: FEV1/FVC < 0,7 sau test giãn PQ = giới hạn luồng khí dai dẳng; chẩn đoán khi kèm triệu chứng phù hợp và phơi nhiễm có ý nghĩa (người > 40 tuổi)" }
+        - { k: CLS, t: "CT ngực: chỉ định khi nghi COPD để chẩn đoán xác định bệnh nền; CT định lượng chẩn đoán chính xác khí phế thũng, viêm phế quản" }
+      hen:
+        - { k: CLS, t: "Chẩn đoán dựa cả triệu chứng hô hấp phù hợp và giới hạn luồng khí thở ra dao động; cần ít nhất một biến số sau, càng nhiều càng có giá trị" }
+        - { k: CLS, t: "Hô hấp ký: FEV1/FVC giảm (mức bình thường > 0,75–0,8 ở người lớn)" }
+        - { k: CLS, t: "Test giãn PQ (+): FEV1 tăng > 12% và > 200 mL, 10–15 phút sau 200–400 µg albuterol hoặc tương đương" }
+        - { k: CLS, t: "PEF dao động quá mức 2 lần/ngày trong 2 tuần: PEF trung bình hằng ngày thay đổi > 10%" }
+        - { k: CLS, t: "Sau 4 tuần điều trị kháng viêm: FEV1 tăng > 12% và > 200 mL (hoặc PEF > 20%) so với ban đầu, ngoài đợt nhiễm khuẩn hô hấp" }
+        - { k: CLS, t: "Test gắng sức (+): FEV1 giảm > 10% và 200 mL so với ban đầu" }
+        - { k: CLS, t: "Test thách thức cây PQ (+): FEV1 giảm > 20% (methacholin, histamin chuẩn) hoặc > 15% (tăng thông khí, dung dịch ưu trương, mannitol chuẩn)" }
+        - { k: CLS, t: "FEV1 thay đổi > 12% và > 200 mL giữa các lần khám, ngoài đợt nhiễm khuẩn hô hấp" }
+      gpq:
+        - { k: CLS, t: "CT ngực (lát mỏng, tái tạo khí đạo): chỉ định khi nghi giãn PQ để chẩn đoán xác định" }
+        - { k: CLS, t: "CT ngực chẩn đoán nguyên nhân ho ra máu (giãn PQ, ung thư phổi, nhiễm khuẩn phổi) ưu việt hơn nội soi PQ" }
+      khac:
+        - { k: CLS, t: "Dị vật: nội soi PQ (ống cứng hoặc mềm) khi nghi ngờ, vừa chẩn đoán vừa lấy dị vật" }
+        - { k: CLS, t: "Lao PQ, ung thư PQ, hẹp khí đạo do vòng niêm mạc mỏng: nội soi PQ thấy tổn thương niêm mạc, sinh thiết xác định nguyên nhân hẹp" }
+        - { k: CLS, t: "CT ngực lát mỏng, tái tạo khí đạo: xác định tắc nghẽn, vị trí, mức độ nặng, độ dài đoạn hẹp" }
+        - { k: CLS, t: "Phản vệ, viêm tiểu PQ: chưa có xét nghiệm khẳng định trong nguồn" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      copd:
+        - { k: LS, t: "Xem xét COPD khi > 40 tuổi: khó thở dai dẳng, tiến triển, nặng lên khi gắng sức; ho mạn (điển hình > 3 tháng/năm, ≥ 2 năm liên tiếp; có thể ngắt quãng hoặc ho khan); khạc đàm mạn chủ yếu nhầy; khò khè và nhiễm khuẩn hô hấp dưới tái đi tái lại" }
+        - { k: LS, t: "Yếu tố nguy cơ: hút thuốc lá (> 40 gói.năm tăng odds), khói nấu ăn, chất đốt, bụi nghề nghiệp, hơi, khói, khí, hóa chất; tiền sử gia đình COPD; nhẹ cân lúc sinh, nhiễm khuẩn hô hấp lúc nhỏ" }
+        - { k: LS, t: "Dấu thực thể (odds tắc nghẽn): dấu Hoover ×5 (nhạy 58%, đặc hiệu 86%), thở chúm môi ×5, lồng ngực hình thùng ×2,5, mất diện đục tim ×16, gõ vang hai bên ×9,5, ran nổ đầu thì hít vào ×14–20" }
+        - { k: LS, t: "Thở ra > 6 giây (nhạy) hoặc > 9 giây (đặc hiệu); dùng cơ bụng thì thở ra; xương đòn nâng lên > 5 mm: tắc nghẽn nặng (FEV1 < 600 mL); chiều cao thanh quản < 4 cm: odds ×5,2" }
+        - { k: LS, t: "Khò khè đối xứng hai bên, ngoại vi, đa âm: odds ×4; phối hợp 3–4 triệu chứng tắc nghẽn: odds ×60–200" }
+        - { k: LS, t: "Dấu thực thể kém nhạy, thường chỉ rõ khi FEV1 < 50% (khoảng 37% người COPD có ít nhất một dấu bất thường)" }
+        - { k: LS, t: "Đợt cấp: triệu chứng nền (khó thở, ho, đàm) xấu đi cấp tính vượt thay đổi hàng ngày, phải đổi điều trị; thường sau nhiễm virus hoặc vi khuẩn hô hấp" }
+        - { k: LS, t: "Đợt cấp theo Anthonisen: tăng khó thở + tăng lượng đàm + đàm mủ = nặng; 2/3 triệu chứng = trung bình; 1/3 + triệu chứng phụ = nhẹ. Phụ: đau họng hoặc chảy mũi 5 ngày gần đây, sốt không nguyên nhân khác, tăng khò khè, tăng ho, nhịp thở hoặc nhịp tim tăng > 20%" }
+        - { k: LS, t: "Đợt cấp theo điều trị: nhẹ = chỉ SABA; trung bình = SABA + kháng sinh và/hoặc corticoid uống; nặng = nhập viện hoặc cấp cứu" }
+        - { k: LS, t: "Đợt cấp nhập viện: không suy hô hấp (thở 20–30 lần/phút, không dùng cơ phụ, tri giác bình thường, PaCO2 không tăng); suy hô hấp không đe dọa tính mạng (> 30 lần/phút, dùng cơ phụ, PaCO2 tăng 50–60 mmHg); đe dọa tính mạng (đổi tri giác cấp, thiếu oxy không cải thiện hoặc cần FiO2 > 40%, PaCO2 > 60 mmHg hoặc pH ≤ 7,25)" }
+        - { k: LS, t: "Đợt cấp phức tạp (nguy cơ nhiễm tác nhân kháng thuốc như Pseudomonas): > 65 tuổi, FEV1 < 50%, ≥ 4 đợt cấp/năm, bệnh tim mạch đồng mắc, thở oxy tại nhà, dùng kháng sinh trong 90 ngày trước" }
+        - { k: LS, t: "Thuyên tắc phổi chiếm 25% đợt cấp COPD: nghĩ đến khi không đáp ứng điều trị chuẩn" }
+        - { k: LS, t: "COPD và hút thuốc: viêm phổi thường do H. influenzae, P. aeruginosa, Legionella, S. pneumoniae, M. catarrhalis, C. pneumoniae" }
+        - { k: CLS, t: "Hô hấp ký: tắc nghẽn trường diễn, không đáp ứng test giãn PQ" }
+        - { k: CLS, t: "Mức nặng GOLD 1–4: FEV1 sau giãn PQ ≥ 80%, 50–79%, 30–49%, < 30% dự đoán" }
+        - { k: CLS, t: "Nhóm A–D: mMRC 0–1 hoặc CAT < 10 (ít triệu chứng) so với mMRC ≥ 2 hoặc CAT ≥ 10 (nhiều); 0–1 đợt cấp không nhập viện (nguy cơ thấp) so với ≥ 2 đợt cấp hoặc ≥ 1 đợt nhập viện (nguy cơ cao)" }
+        - { k: CLS, t: "DLCO giảm trong khí phế thũng, bình thường trong viêm phế quản mạn; P(A-a)O2 tăng hoặc DLCO giảm hướng bệnh đường dẫn khí nhỏ hoặc nhu mô" }
+        - { k: CLS, t: "X quang: có thể thấy phế trường tăng sáng; thường không xác định được tắc nghẽn; nhiều ca nhẹ–vừa không thấy gì" }
+        - { k: CLS, t: "Khí máu: giảm oxy rõ và nặng hơn viêm phế quản trong đợt cấp; có thể suy hô hấp tăng CO2" }
+        - { k: CLS, t: "Đợt cấp: CRP, PCT tăng khi nhiễm khuẩn; ATS 2019 không khuyến cáo dùng PCT quyết định kháng sinh (chưa có điểm cắt)" }
+        - { k: CLS, t: "Đợt cấp: so X quang cũ để ghi nhận tổn thương mới; có hình mờ phù hợp nhiễm khuẩn thì xếp là viêm phổi cộng đồng" }
+      hen:
+        - { k: LS, t: "Nhiều hơn một triệu chứng hô hấp (khò khè, khó thở, nặng ngực, ho); nặng về đêm hoặc sáng sớm; thay đổi theo thời gian và độ nặng" }
+        - { k: LS, t: "Khởi phát do nhiễm virus, vận động, dị nguyên, thay đổi thời tiết hoặc không khí lạnh, cười, chất kích thích (khói xe, khói thuốc, mùi nặng)" }
+        - { k: LS, t: "Ho nổi bật về đêm; hen dạng ho (ho, khò khè, khó thở); ho giảm khi dùng thuốc giãn PQ" }
+        - { k: LS, t: "Khò khè lan tỏa hai bên: N2 mục 5.1.3 nói khò khè đơn âm nhiều tiếng gợi hen, mục 3.3.4 lại nói đa âm ở đường thở nhỏ, nguồn không thống nhất" }
+        - { k: LS, t: "Cơn hen có thể phát triển trong vài phút hoặc vài giờ" }
+        - { k: LS, t: "Hen nặng: co kéo cơ hô hấp phụ, nói ngắt quãng, vã mồ hôi nhiều, tri giác kích thích, kém đáp ứng điều trị tích cực; mệt nhiều, xanh tím, lơ mơ: báo động ngưng thở" }
+        - { k: LS, t: "Kiểm soát (4 tuần qua): triệu chứng ban ngày > 2 lần/tuần; thức giấc đêm vì hen; thuốc cắt cơn 2 lần/tuần (theo chữ nguồn); giới hạn hoạt động. 0 = tốt, 1–2 = một phần, 3–4 = không kiểm soát" }
+        - { k: LS, t: "Nguy cơ đợt cấp: triệu chứng không kiểm soát, SABA > 200 nhát/tháng, ICS không thích hợp (không kê toa, tuân trị kém, kỹ thuật hít sai), béo phì, viêm mũi xoang mạn, GERD, dị ứng thức ăn, thai kỳ, thuốc lá, dị nguyên, ô nhiễm, từng đặt NKQ hoặc nhập ICU, ≥ 1 đợt cấp nặng/12 tháng" }
+        - { k: LS, t: "Nguy cơ tắc nghẽn cố định: sinh non, nhẹ cân, quá cân lúc sinh, tăng tiết đàm mạn; không dùng ICS; khói thuốc, hóa chất, bụi nghề nghiệp" }
+        - { k: LS, t: "Đợt cấp: triệu chứng nặng lên so với thường ngày kèm giảm chức năng phổi (PEF, FEV1), phải đổi điều trị" }
+        - { k: CLS, t: "Hô hấp ký: thường ít nhất một lần ghi nhận tắc nghẽn và đáp ứng có ý nghĩa với thuốc giãn PQ" }
+        - { k: CLS, t: "Test thách thức cây PQ: chỉ định khi lâm sàng phù hợp nhưng hô hấp ký không tắc nghẽn" }
+        - { k: CLS, t: "DLCO bình thường hoặc tăng" }
+        - { k: CLS, t: "Nguy cơ đợt cấp qua xét nghiệm: FEV1 < 60% dự đoán, phục hồi nhiều với giãn PQ; tăng eosinophil máu, FENO tăng (hen dị ứng đang dùng ICS)" }
+        - { k: CLS, t: "X quang: nhiều ca nhẹ–vừa không thấy bất thường" }
+        - { k: CLS, t: "Trong cơn nặng: PEF cho biết mức co thắt PQ; tăng CO2 ít khi xuất hiện đến khi PEFR < 25% giá trị bình thường hoặc < 200 L/phút (khi không dùng thuốc ức chế hô hấp)" }
+      gpq:
+        - { k: LS, t: "Ho và khạc đàm ở hầu hết người bệnh; đàm nhầy, nhầy mủ, đặc, dai, thường nhiều (> 100 mL/24 giờ); để lại phân 3 lớp: bọt, nhiều nước, mủ đục" }
+        - { k: LS, t: "Giãn PQ thùy trên (giãn PQ khô): ít đàm mủ nhưng hay ho ra máu; ho ra máu thường kèm đợt nhiễm khuẩn cấp (sốt, đổi tính chất ho, đàm)" }
+        - { k: LS, t: "Khó thở, khò khè > 75%; đau ngực kiểu màng phổi 50%, thường trong đợt nhiễm khuẩn cấp" }
+        - { k: LS, t: "Khám: ran nổ 70% (hai thì, giữa thì hít vào và thở ra, khá đặc trưng); ran rít, ran ngáy 44%; khò khè 34%; ngón tay dùi trống 3%" }
+        - { k: LS, t: "Nghi ngờ khi: ho mạn; đàm nhầy mủ mỗi ngày; nhiễm khuẩn hô hấp tái đi tái lại; triệu chứng hô hấp kèm viêm khớp dạng thấp, viêm đại tràng, hoặc COPD nhiều đợt cấp và cấy có Pseudomonas ngoài đợt cấp; hen nặng kém kiểm soát; rối loạn miễn dịch; thâm nhiễm khu trú lâu dài, cải thiện chậm hoặc một phần trên X quang" }
+        - { k: LS, t: "Đợt cấp: tăng đàm, tăng ho, tăng khó thở, sốt > 38°C, tăng khò khè hoặc ran, mệt lả, giảm gắng sức, giảm chức năng hô hấp, X quang đổi nghĩ nhiễm khuẩn" }
+        - { k: LS, t: "Tác nhân đợt cấp: chưa nhiễm Pseudomonas: H. influenzae, S. aureus; từng nhiễm Pseudomonas: kháng thuốc cao, điển hình P. aeruginosa; bệnh cấu trúc phổi (giãn PQ): P. aeruginosa, Burkholderia cepacia, S. aureus" }
+        - { k: CLS, t: "X quang ngực: đôi khi thấy hình đường ray xe lửa, chùm nho, nhẫn; có thể chỉ có thâm nhiễm khu trú lâu dài, cải thiện chậm hoặc một phần" }
+        - { k: CLS, t: "Khí máu: giảm oxy rõ và nặng hơn viêm phế quản trong đợt cấp; có thể suy hô hấp tăng CO2" }
+        - { k: CLS, t: "P(A-a)O2 tăng hoặc DLCO giảm: hướng bệnh đường dẫn khí nhỏ (gồm giãn PQ)" }
+      khac:
+        - { k: LS, t: "Vị trí tắc nghẽn: thở rít thì hít vào nghe rõ ở cổ = ngoài lồng ngực (thanh–khí quản); khò khè liên tục hai thì nghe ở cổ, trước ngực, khoảng liên bả = đường dẫn khí lớn trong lồng ngực; ran ngáy, ran rít thì thở ra lan tỏa hai phế trường = đường dẫn khí nhỏ (< 2 mm)" }
+        - { k: LS, t: "Khò khè khu trú một vùng cố định: dị vật ở một nhánh PQ, u nội PQ, bất thường bẩm sinh" }
+        - { k: LS, t: "Dị vật: ít gặp ở người lớn, hay ở trẻ em và người > 75 tuổi; hội chứng xâm nhập rõ, hoặc ngạt thở khi tắc hoàn toàn, hoặc sốt-ho-đàm như nhiễm trùng rồi ho mạn kéo dài, hoặc không triệu chứng" }
+        - { k: LS, t: "Phản vệ: khởi phát vài phút đến vài giờ sau thức ăn, côn trùng đốt, thuốc; phát ban, phù mặt, sưng họng, phù lưỡi; thở rít, khò khè, giảm oxy; tụt HA, nhịp nhanh, ngất; đau bụng, nôn, tiêu chảy" }
+        - { k: LS, t: "Viêm tiểu PQ: chủ yếu ở trẻ em (nguồn không bàn thêm)" }
+        - { k: CLS, t: "X quang: thấy dị vật cản quang, khối ép khí phế quản, phế trường tăng sáng (dấu gián tiếp)" }
+        - { k: CLS, t: "Đường cong lưu lượng–thể tích: phân biệt tắc nghẽn trong hay ngoài lồng ngực, thay đổi hay cố định" }
+        - { k: CLS, t: "P(A-a)O2 bình thường: bằng chứng tốt cho nguyên nhân ở đường hô hấp trên ở người khò khè và suy hô hấp" }
+        - { k: CLS, t: "CT: hình mosaic gợi viêm tiểu PQ tắc nghẽn (thường gặp là viêm phổi quá mẫn)" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      copd:
+        - { k: CLS, t: "FEV1/FVC sau giãn PQ ≥ 0,7: không còn giới hạn luồng khí dai dẳng, không đủ tiêu chuẩn COPD*" }
+        - { k: CLS, t: "Bẫy: X quang ngực bình thường không loại trừ (nhiều ca nhẹ–vừa không thấy gì)" }
+      hen:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn trong nguồn" }
+        - { k: CLS, t: "Bẫy: hô hấp ký không tắc nghẽn vẫn có thể là hen (chỉ định test thách thức PQ nếu lâm sàng phù hợp)" }
+        - { k: CLS, t: "Bẫy: test giãn PQ dễ dương tính hơn khi đã ngưng thuốc giãn PQ trước test (SABA ≥ 4 giờ, LABA ≥ 15 giờ)" }
+        - { k: CLS, t: "Bẫy: X quang bình thường không loại trừ" }
+      gpq:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn trong nguồn" }
+        - { k: CLS, t: "Bẫy: X quang ngực bình thường không loại trừ; giãn PQ là nguyên nhân dễ bị bỏ lỡ trên X quang, ho ra máu tái phát mà X quang bình thường nên chụp CT ngực" }
+      khac:
+        - { k: CLS, t: "Dị vật, u, lao PQ, phản vệ: chưa có xét nghiệm loại trừ trong nguồn" }
+        - { k: CLS, t: "X quang ngực gần bình thường: giúp loại trừ bệnh nhu mô gây khó thở (viêm phổi, lao, u phổi), hướng về tắc nghẽn hoặc thuyên tắc phổi; không loại trừ tắc nghẽn" }
+note: "Dấu * là suy từ tiêu chuẩn chẩn đoán, chưa có câu nguyên văn trong hai sách, cần kiểm chứng."
+```
+
 ### Tính chất của khó thở
 
 Hoàn cảnh & Thời gian khởi phát:
