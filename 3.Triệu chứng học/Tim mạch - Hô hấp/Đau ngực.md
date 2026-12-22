@@ -779,7 +779,7 @@ tabs:
             - { t: "Sinh thiết màng phổi, nội soi màng phổi khi nghi ác tính (CĐ7)" }
 ```
 
-### Phân biệt đau ngực kiểu đè ép, siết chặt
+### Đau ngực kiểu đè ép, siết chặt
 
 ```matrix
 title: "Đau ngực kiểu đè ép, siết chặt"
@@ -1025,6 +1025,162 @@ tabs:
           khac:
             - { k: LS, t: "chưa nêu" }
             - { k: CLS, t: "chưa nêu" }
+```
+
+### Đau ngực xé, như dao đâm
+
+```matrix
+title: Đau xé, như dao đâm
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 700 }
+note: "Đạt đỉnh ngay từ đầu gợi ý bóc tách ĐMC, TTP, TKMP tự phát; đau thiếu máu cơ tim thì nặng dần trong vài phút. Giao thoa: bóc tách có tổn thương ĐMV hoặc vào màng ngoài tim thì có thể tụt HA (TC mục 4.2); đau kiểu màng phổi cũng được tả là dao đâm (CĐ7). Chấm đầu cột: đỏ = cấp (gồm cấp cứu). TC: sách Tiếp cận vấn đề (Bài 1 nếu không ghi bài); CĐ: sách Chẩn đoán (kèm số bài). Dấu * là chưa có trong hai sách (suy từ cơ chế), cần kiểm chứng."
+columns:
+  - { id: boc-tach, label: "Bóc tách ĐM chủ", sub: "đoạn lên, đoạn xuống", dot: red }
+  - { id: ttp, label: "Thuyên tắc phổi", sub: "chi tiết ở bảng Siết chặt", dot: red }
+  - { id: tkmp, label: "Tràn khí màng phổi", sub: "tự phát, áp lực", dot: red }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      boc-tach:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ: đau xé lan sau lưng, âm thổi hở van ĐMC, mất mạch chỉ gợi ý" }
+        - { k: CLS, t: "MRI: đánh giá chính xác bóc tách ĐM chủ" }
+        - { k: CLS, t: "CT mạch máu ngực thấy vạt nội mạc*" }
+      ttp:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "CT mạch máu phổi cản quang khi nguy cơ trung bình – cao: thấy khuyết thuốc ĐM phổi*" }
+      tkmp:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ: rì rào phế nang giảm một bên chỉ gợi ý" }
+        - { k: CLS, t: "X-quang ngực: thấy được khi tràn khí đủ nhiều" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      boc-tach:
+        - { k: LS, t: "Đau đột ngột, dữ dội ngay từ đầu, kéo dài không giảm; như xé, dao đâm, lan sau lưng" }
+        - { k: LS, t: "Đoạn lên: đau trước ngực; đoạn xuống: đau giữa hai xương bả vai" }
+        - { k: LS, t: "So với NMCT (Bảng 3): NMCT đau giữa ngực, khởi phát bán cấp vài phút, nhiều; bóc tách lan sau lưng, cấp tính, dữ dội như xé" }
+        - { k: LS, t: "Tiền căn THA, bệnh mô liên kết như hội chứng Marfan; THA cấp cứu có thể gây bóc tách (CĐ2)" }
+        - { k: LS, t: "Khám: thường THA nặng; có thể tụt HA nếu tổn thương ĐMV hoặc bóc tách vào màng ngoài tim; âm thổi hở van ĐMC (đoạn lên); mất mạch, tím chi nhất là chi trên" }
+        - { k: LS, t: "Ngất hoặc tiền ngất cần nghĩ đến bóc tách, TTP, rối loạn nhịp do thiếu máu cơ tim" }
+        - { k: CLS, t: "X-quang ngực: trung thất dãn rộng" }
+        - { k: CLS, t: "Siêu âm tim qua thành ngực có thể thấy dấu hiệu bóc tách nhưng độ nhạy thấp" }
+        - { k: CLS, t: "ECG, xét nghiệm máu: chưa nêu cho bóc tách" }
+      ttp:
+        - { k: LS, t: "Đạt đỉnh ngay từ đầu; kiểu màng phổi đột ngột, một bên, có thể sau xương ức; suy hô hấp khởi phát đột ngột; ho ra máu; ngất hoặc tiền ngất" }
+        - { k: LS, t: "Yếu tố nguy cơ: ung thư, bất động, hậu phẫu; sưng một chân; gãy xương dài (thuyên tắc mỡ); chuyển dạ (thuyên tắc ối)" }
+        - { k: CLS, t: "ECG nhịp nhanh xoang, S ở DI, Q và T ở DIII; D-dimer, troponin, BNP; điểm Wells: xem bảng Siết chặt" }
+      tkmp:
+        - { k: LS, t: "Đột ngột, một bên, kiểu màng phổi, khó thở; tự phát thường ở người trẻ khoảng 20 tuổi; Marfan: nam, trẻ, cao gầy" }
+        - { k: LS, t: "Yếu tố nguy cơ: hút thuốc, tiền căn gia đình, Marfan; COPD, xơ nang, lao, AIDS (viêm phổi Pneumocystis); chấn thương, đặt catheter TM trung tâm" }
+        - { k: LS, t: "Khám: rì rào phế nang giảm bên tràn khí; tràn khí áp lực: tim nhanh, tụt HA" }
+        - { k: LS, t: "Bất kỳ TKMP đơn giản nào cũng có thể tiến triển thành tràn khí áp lực, nguy hiểm tính mạng" }
+        - { k: CLS, t: "X-quang ngực thẳng cần làm khi nhập cấp cứu; siêu âm hữu ích để đánh giá nhanh nguyên nhân nguy hiểm gây khó thở, gồm TKMP (TC Bài 3)" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      boc-tach:
+        - { k: LS, t: "Không có yếu tố chắc chắn: bóc tách thường kèm THA nặng nhưng vẫn có thể tụt HA" }
+        - { k: LS, t: "Ít nghĩ hơn: đau nặng dần trong vài phút (nghiêng về thiếu máu cơ tim)" }
+        - { k: CLS, t: "CT ngực giúp loại trừ bóc tách ĐMC, TTP, tràn dịch màng ngoài tim" }
+        - { k: CLS, t: "Siêu âm tim qua thành ngực bình thường không loại trừ (độ nhạy thấp)" }
+        - { k: CLS, t: "X-quang ngực bình thường: sách chưa nêu độ nhạy, cần bổ sung*" }
+      ttp:
+        - { k: LS, t: "Không có yếu tố chắc chắn: cần nghĩ ở mọi người bệnh khó thở, có thể không có yếu tố nguy cơ" }
+        - { k: CLS, t: "D-dimer: TC Bài 1 ghi bình thường loại trừ; TC Bài 3 chỉ khi nguy cơ thấp (Wells, PERC), không dùng khi trung bình – cao; CĐ6 xem xét khi trung bình – thấp" }
+      tkmp:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "X-quang ngực bình thường chưa loại trừ tràn khí lượng ít (sách: chỉ thấy khi tràn đủ nhiều; chưa nêu độ nhạy)" }
+```
+
+### Đau ngực kiểu màng phổi
+
+```matrix
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1000 }
+note: "Đau kiểu màng phổi: tăng khi hít sâu, ho, hắt hơi. Giao thoa: TTP, TKMP cũng đau kiểu này (bảng Xé, dao đâm); VMNT và TTP lớn có thể đè ép (bảng Siết chặt, đè ép); đau thành ngực cũng tăng khi ho, hít thở, cử động. Chấm đầu cột: đỏ = cấp; vàng cam = có cả cấp và mạn tùy thể; xám = sách chưa nói rõ. TC: sách Tiếp cận vấn đề; CĐ: sách Chẩn đoán (kèm số bài). Dấu * là chưa có trong hai sách (suy từ cơ chế), cần kiểm chứng."
+columns:
+  - { id: viem-phoi, label: "Viêm phổi", dot: red }
+  - { id: viem-mp, label: "Viêm màng phổi", dot: gray }
+  - { id: tdmp, label: "Tràn dịch màng phổi", dot: amber }
+  - { id: gpq, label: "Giãn phế quản", sub: "đợt cấp", dot: amber }
+  - { id: vmnt, label: "Viêm màng ngoài tim", sub: "phần phân biệt", dot: red }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      viem-phoi:
+        - { k: LS, t: "Không có triệu chứng đơn độc nào xác định được (CĐ9)" }
+        - { k: CLS, t: "Thâm nhiễm mới trên X-quang hoặc CT, trong bệnh cảnh lâm sàng phù hợp" }
+      viem-mp:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ: đau kiểu màng phổi và tiếng cọ chỉ gợi ý" }
+        - { k: CLS, t: "Chưa có tiêu chuẩn chẩn đoán trong sách, cần bổ sung*" }
+      tdmp:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ: hội chứng 3 giảm không đặc hiệu" }
+        - { k: CLS, t: "Siêu âm: khoảng echo trống giữa lá thành và lá tạng, đổi hình dạng khi hô hấp" }
+        - { k: CLS, t: "Chọc phân tích dịch: ở một số bệnh đủ để xác định nguyên nhân (CĐ7)" }
+      gpq:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ: ran nổ hai thì khá đặc trưng nhưng chưa đủ" }
+        - { k: CLS, t: "CT ngực: chẩn đoán xác định (CĐ9)" }
+      vmnt:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "Chưa có tiêu chuẩn chẩn đoán trong sách, cần bổ sung*" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      viem-phoi:
+        - { k: LS, t: "Bệnh cấp tính: ho 90%, khạc đàm 66%, khó thở 66%, đau kiểu màng phổi 50% (khi viêm lan đến màng phổi), ho ra máu 15%" }
+        - { k: LS, t: "Sốt cao, đàm mủ xanh vàng, đau kiểu màng phổi gợi ý vi khuẩn điển hình; 20% có buồn nôn, nôn, tiêu chảy" }
+        - { k: LS, t: "Khám: thở nhanh, gõ đục, ran nổ cuối thì hít vào, tiếng thổi ống, tiếng dê kêu; LR+: âm phế quản 3,5, giảm phế âm 2,3, gõ đục 2,2" }
+        - { k: LS, t: "Người già: triệu chứng không rõ, rối loạn tri giác (LR+ 3,4)" }
+        - { k: CLS, t: "Bạch cầu, neutrophil tăng; CRP, procalcitonin tăng" }
+        - { k: CLS, t: "X-quang: đông đặc có khí ảnh phế quản hoặc kính mờ; siêu âm phổi: nhạy 60–90%, đặc hiệu 90%" }
+      viem-mp:
+        - { k: LS, t: "Nhói như dao đâm, một bên; đè cố định thành ngực thì giảm đau (không phân biệt được với đau thành ngực như gãy sườn)" }
+        - { k: LS, t: "Màng phổi sườn: đau khu trú, ấn đau, tăng cảm da, không đau bụng" }
+        - { k: LS, t: "Màng phổi hoành phần bên: đau lan ngực thấp, lưng, bụng; phần trung tâm: đau quy chiếu lên vai (thần kinh hoành, C4)" }
+        - { k: LS, t: "Tiếng cọ màng phổi cuối thì hít vào, đầu thì thở ra; giảm khi nín thở" }
+        - { k: LS, t: "Nguyên nhân sách nhắc: virus, lupus, viêm phổi" }
+        - { k: CLS, t: "chưa nêu riêng, xem cột tràn dịch" }
+      tdmp:
+        - { k: LS, t: "Khó thở, đau kiểu màng phổi, ho khan; lượng ít có thể không triệu chứng; đau nhức mơ hồ gợi ý ác tính" }
+        - { k: LS, t: "≥ 500 mL: gõ đục, giảm rung thanh, giảm rì rào phế nang; > 1.000 mL: khoang liên sườn phồng, lồng ngực kém giãn" }
+        - { k: LS, t: "Tiên đoán tràn dịch (LR+ / LR−): giảm giãn nở một bên 8,14 / 0,29; giảm rung thanh 5,67 / 0,21; gõ đục 4,82 / 0,13; giảm phế âm 5,24 / 0,15; tiếng cọ: nhạy 5%, đặc hiệu 99%" }
+        - { k: LS, t: "Gợi ý nguyên nhân: phù, khó thở tư thế (suy tim); gãy chân bó bột (TTP); đàm mủ (viêm phổi, mủ màng phổi); mồ hôi đêm (lymphoma, lao, mesothelioma)" }
+        - { k: CLS, t: "X-quang: mờ góc sườn hoành cần 200–300 mL (phim nghiêng 50 mL); phim nằm cần ≥ 200 mL mới thấy một bên trắng hơn" }
+        - { k: CLS, t: "Light (≥ 1): protein dịch/huyết thanh > 0,5; LDH dịch/huyết thanh > 0,6; LDH dịch > 2/3 giới hạn trên → dịch tiết, nhạy 99,5%" }
+        - { k: CLS, t: "Neutrophil ưu thế: cấp; lympho ưu thế: mạn (ung thư, lao); ADA > 40 U/L + dịch tiết + lympho: khả năng cao lao" }
+        - { k: CLS, t: "Glucose dịch thấp (< 60 mg/dL): cận viêm, mủ, lao, thấp khớp, ung thư, vỡ thực quản" }
+      gpq:
+        - { k: LS, t: "Ho mạn, đàm nhầy mủ nhiều (> 100 mL/24 giờ) phân 3 lớp; ho ra máu; khó thở, khò khè > 75%" }
+        - { k: LS, t: "Đau kiểu màng phổi ở 50%, thường trong đợt nhiễm khuẩn cấp" }
+        - { k: LS, t: "Khám: ran nổ 70%, ran rít hoặc ngáy 44%, khò khè 34%, ngón tay dùi trống 3%" }
+        - { k: CLS, t: "X-quang: hình đường ray, chùm nho, hình nhẫn (CĐ8)" }
+      vmnt:
+        - { k: LS, t: "Tăng khi nằm ngửa và hít thở, giảm khi ngồi cúi ra trước; tiếng cọ màng ngoài tim" }
+        - { k: LS, t: "Cọ màng ngoài tim vẫn còn khi nín thở, khác cọ màng phổi*" }
+        - { k: CLS, t: "ECG: ST chênh lên lan tỏa, PR chênh lõm xuống; siêu âm tim: tràn dịch" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      viem-phoi:
+        - { k: LS, t: "Không có yếu tố chắc chắn: LR− của sốt 0,71, ran nổ 0,87, gõ đục 0,93, thiếu các dấu này không loại trừ" }
+        - { k: CLS, t: "X-quang bình thường không loại trừ (nhạy 75%), nhất là giai đoạn sớm, mất nước nặng, giảm bạch cầu hạt, khí phế thũng, béo phì: làm CT khi lâm sàng gợi ý" }
+        - { k: CLS, t: "Bạch cầu không tăng không loại trừ (virus, người già, suy giảm miễn dịch)" }
+      viem-mp:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "chưa nêu" }
+      tdmp:
+        - { k: LS, t: "Không có yếu tố chắc chắn: 250–300 mL khám khó phát hiện; không có tiếng cọ không loại trừ" }
+        - { k: CLS, t: "Góc sườn hoành rõ trên phim thẳng chưa loại trừ dịch lượng ít*" }
+        - { k: CLS, t: "Dịch thấm theo Light không loại trừ ác tính (1–10%); 15–20% suy tim, xơ gan có thể bị xếp nhầm là dịch tiết" }
+      gpq:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "X-quang ngực bình thường không loại trừ: giãn phế quản có thể bị bỏ lỡ (CĐ6)" }
+      vmnt:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "chưa nêu" }
 ```
 
 ## Bệnh sử đau ngực

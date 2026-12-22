@@ -841,6 +841,202 @@ note: "Dấu * là suy từ nguồn, chưa có câu nguyên văn, cần kiểm c
 
 ### Tim (màng ngoài tim)
 
+```matrix
+title: "Bệnh tim và màng ngoài tim"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1600 }
+courseLabels: { a: "Cấp tính", c: "Mạn tính", n: "Chưa rõ cấp hay mạn" }
+legend: [a, c, n]
+columns:
+  - { id: st, label: "Suy tim", sub: "cấp mất bù và mạn" }
+  - { id: vc, label: "Hội chứng vành cấp", sub: "Cấp tính" }
+  - { id: vm, label: "Hội chứng vành mạn", sub: "Mạn tính" }
+  - { id: mnt, label: "Màng ngoài tim", sub: "chèn ép cấp; tràn dịch, co thắt mạn" }
+  - { id: van, label: "Van, vách, cơ tim hạn chế", sub: "Mạn tính" }
+  - { id: nhip, label: "Rối loạn nhịp", sub: "N1 Bảng 4 xếp mạn" }
+  - { id: mon, label: "Suy mòn thể lực", sub: "Mạn tính" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      st:
+        - { k: CLS, t: "Định nghĩa toàn cầu 2021: triệu chứng, dấu hiệu do bất thường cấu trúc, chức năng tim + tăng peptid lợi niệu natri hoặc bằng chứng khách quan sung huyết phổi, hệ thống (N2 Bài 3)" }
+        - { k: CLS, t: "Task Force 1995: hội chứng suy tim + bệnh gây suy tim + siêu âm, BNP ủng hộ + đáp ứng điều trị (trừ suy tim trơ) (N2 Bài 3)" }
+        - { k: CLS, t: "ESC 2021, VN 2022: NT-proBNP ≥ 125 hoặc BNP ≥ 35 pg/mL, rồi siêu âm tim bất thường = khẳng định; EF ≤ 40% giảm, 41–49% giảm nhẹ, ≥ 50% bảo tồn (N2 Sơ đồ 3.2)" }
+        - { k: CLS, t: "EF bảo tồn cần bằng chứng khách quan: khối cơ thất trái ≥ 95 (nữ), ≥ 115 g/m2 (nam); bề dày tương đối > 0,42; nhĩ trái > 34 (xoang), > 40 mL/m2 (rung nhĩ); E/e' > 9; NT-proBNP > 125 (xoang), > 365 (rung nhĩ); áp lực ĐMP tâm thu > 35 mmHg; vận tốc hở ba lá > 2,8 m/s (N2 Bảng 3.5)" }
+        - { k: CLS, c: a, t: "Khó thở cấp: NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1.800 pg/mL (> 75); nhạy 90%, đặc hiệu 84%, PPV 88% (N2 Bảng 3.8)" }
+        - { k: CLS, t: "ESC 2005 (suy tim tâm thu): triệu chứng + tổn thương cấu trúc hoặc rối loạn chức năng tim lúc nghỉ; đáp ứng điều trị khi còn nghi ngờ (N1 Bảng 5)" }
+      vc:
+        - { k: CLS, c: a, t: "Nhồi máu cơ tim (định nghĩa toàn cầu IV): troponin tăng và/hoặc giảm, ≥ 1 trị số > bách phân vị 99 + ≥ 1: triệu chứng thiếu máu cục bộ, ECG đổi mới, sóng Q, hình ảnh mất cơ tim sống hoặc rối loạn vận động vùng mới, huyết khối mạch vành (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "ECG ST chênh lên ở 2 chuyển đạo liên tiếp: ≥ 0,1 mV (trừ V2, V3); V2–V3 ≥ 0,2 (nam ≥ 40 tuổi), ≥ 0,25 (nam < 40), ≥ 0,15 mV (nữ) (N2 Bảng 4.3)" }
+        - { k: CLS, c: a, t: "Chụp mạch vành và buồng thất trái: xác định chắc chắn nhồi máu cơ tim cấp và ảnh hưởng lên thất trái (N2 Bài 4)" }
+      vm:
+        - { k: CLS, c: c, t: "Lâm sàng không loại trừ được: thăm dò chức năng không xâm lấn hoặc CT động mạch vành để xác định (N2 Bài 5)" }
+        - { k: CLS, c: c, t: "Chụp mạch vành xâm lấn + FFR: khi nguy cơ cao, triệu chứng nặng không đáp ứng thuốc; FFR ≤ 0,8 là nguy cơ cao (N2 Bài 5)" }
+        - { k: CLS, c: c, t: "Co thắt mạch vành: ST chênh thoáng qua trong cơn (ECG, Holter); chụp mạch loại trừ hẹp cố định (N2 Bài 5)" }
+        - { k: CLS, c: c, t: "Bệnh vi mạch: thiếu máu cơ tim trên thăm dò + không hẹp hoặc hẹp nhẹ–vừa + rối loạn chức năng vi mạch (N2 Bài 5)" }
+      mnt:
+        - { k: CLS, c: a, t: "Chèn ép tim: siêu âm thấy dịch màng ngoài tim và đè sụp thất phải thì tâm trương" }
+        - { k: CLS, c: c, t: "Tràn dịch màng ngoài tim: siêu âm tim thấy lớp dịch" }
+        - { k: CLS, c: c, t: "Co thắt: CT ngực, cộng hưởng từ tim, thông tim phải và trái (xét nghiệm đặc hiệu, nguồn không nêu tiêu chuẩn) (N2 Bảng 3.11)" }
+      van:
+        - { k: CLS, c: c, t: "Siêu âm tim: chẩn đoán xác định bệnh van, nguyên nhân, độ nặng, biến chứng (N2 Bài 1)" }
+        - { k: CLS, c: c, t: "Shunt, tim bẩm sinh: cộng hưởng từ tim; cơ tim hạn chế: cộng hưởng từ tim, xét nghiệm gen (N2 Bảng 3.11, không nêu tiêu chuẩn)" }
+      nhip:
+        - { k: CLS, t: "ECG 12 chuyển đạo hoặc Holter ghi được rối loạn nhịp (chưa chứng minh là nguyên nhân khó thở)*" }
+        - { k: CLS, t: "Thăm dò điện sinh lý: chẩn đoán cơ chế và vị trí, kèm điều trị (N1 Bài 2)" }
+      mon:
+        - { k: CLS, c: c, t: "Không có xét nghiệm khẳng định trong nguồn" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      st:
+        - { k: LS, c: c, t: "Thường gặp ở người khó thở > 65 tuổi; nguyên nhân hàng đầu: bệnh mạch vành, tăng huyết áp; châu Á còn có tim hậu thấp" }
+        - { k: LS, c: c, t: "Khó thở gắng sức → khó thở khi nằm (giảm khi ngồi, kê cao gối; ho đêm) → Cheyne-Stokes khi tiến triển" }
+        - { k: LS, c: a, t: "Kịch phát về đêm: 1–3 giờ sau ngủ, ho, khò khè kéo dài dù đã ngồi (hen tim); nặng nhất: phù phổi cấp, bọt hồng" }
+        - { k: LS, c: a, t: "Yếu tố thúc đẩy CHAMPIT: hội chứng vành cấp, tăng huyết áp, rối loạn nhịp, biến chứng cơ học, thuyên tắc phổi, nhiễm trùng, chèn ép tim; thêm không tuân trị, thuốc, stress (N2 Bài 3)" }
+        - { k: LS, t: "Framingham (dùng trong nghiên cứu): ≥ 2 chính, hoặc 1 chính + 2 phụ. Chính: kịch phát về đêm hoặc khó thở nằm, TM cảnh nổi, ran phổi, tim to, phù phổi cấp, T3, áp lực TM > 16 cmH2O, phản hồi gan–cảnh. Phụ: phù mắt cá, ho đêm, khó thở gắng sức, gan to, tràn dịch màng phổi, dung tích sống giảm 1/3, nhịp > 120 (N2 Bài 3)" }
+        - { k: LS, t: "LR+ / LR−: T3 11/0,88; phản hồi bụng–cảnh 6,4/0,79; mỏm lệch 5,8; tiền sử suy tim 5,8/0,45; nhịp > 100 5,5; TM cảnh nổi 5,1/0,66; khó thở gắng sức 1,3/0,48 (N2 Bảng 3.4)" }
+        - { k: LS, t: "Độ nặng NYHA I–IV (I không giới hạn, IV khó thở khi nghỉ); giai đoạn ACC/AHA A–D (N2 Bài 3)" }
+        - { k: CLS, t: "BNP > 500 pg/mL rất gợi ý (giá trị tiên đoán dương > 90%); 100–500 không phân biệt được" }
+        - { k: CLS, t: "Peptid tăng theo tuổi, suy thận, rung nhĩ, thuyên tắc phổi, COPD, nhiễm khuẩn nặng, thiếu máu; thấp giả ở béo phì, sau điều trị (N1 Bài 3; N2 Bảng 3.9)" }
+        - { k: CLS, t: "ECG bất thường (rung nhĩ, sóng Q, tăng gánh thất trái, QRS rộng): tăng khả năng suy tim (N2 Bảng 3.10)" }
+        - { k: CLS, c: a, t: "X quang: bóng tim to, sung huyết, tái phân bố tuần hoàn phổi, Kerley B, tràn dịch; siêu âm phổi nhạy hơn" }
+      vc:
+        - { k: LS, c: a, t: "Người lớn tuổi có thể chỉ khó thở, hay bị bỏ sót" }
+        - { k: LS, c: a, t: "Đau ngực khi nghỉ > 20 phút, hoặc mới xuất hiện dữ dội (≥ CCS III), hoặc tăng dần; đáp ứng kém nitroglycerin; vã mồ hôi, buồn nôn (N2 Bài 4)" }
+        - { k: LS, c: a, t: "Khám thường ít giúp; T4 hay gặp; T3 = nhồi máu rộng; âm thổi tâm thu mới (N2 Bài 4)" }
+        - { k: LS, c: a, t: "Killip (tử vong 30 ngày): I bình thường 5,1%; II ran < 1/2 phổi, TM cảnh nổi, có thể T3 13,6%; III phù phổi cấp 32,2%; IV choáng tim 57,8% (N2 Bảng 4.5)" }
+        - { k: LS, c: a, t: "Biến chứng gây khó thở: suy bơm, rối loạn nhịp, hở hai lá, thủng vách liên thất, vỡ thành tự do gây chèn ép (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "3 thể: ST chênh lên (troponin động học); không ST chênh lên (động học); đau thắt ngực không ổn định (không động học) (N2 Bảng 4.4)" }
+        - { k: CLS, c: a, t: "Troponin phát hiện sau 2–4 giờ; thay đổi có ý nghĩa: > 20% nếu trị số đầu > bách phân vị 99, > 50% nếu ≤ bách phân vị 99, trong 3–6 giờ (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "Lưu đồ 0h/1h, hs-cTnT Roche: ≥ 52 ng/L* hoặc thay đổi 1 giờ ≥ 5 thì nhập CCU (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "Siêu âm: rối loạn vận động vùng xuất hiện rất sớm; CK-MB về bình thường sớm, giúp phát hiện tái nhồi máu (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "Troponin cũng tăng ở viêm cơ tim, suy thận mạn giai đoạn cuối, thuyên tắc phổi, nhiễm trùng huyết" }
+      vm:
+        - { k: LS, c: c, t: "Mảng xơ vữa hẹp ≥ 50% có thể gây triệu chứng, thường khi ≥ 70%: đau ngực hoặc khó thở khi gắng sức, giảm khi nghỉ (N2 Bài 5)" }
+        - { k: LS, c: c, t: "Đau thắt sau xương ức, < 20 phút, giảm khi nghỉ hoặc dùng nitrat; phân độ CCS I–IV. Có người chỉ khó thở (tương đương đau ngực) hoặc thiếu máu im lặng (N2 Bài 5)" }
+        - { k: LS, c: c, t: "Xác suất tiền nghiệm khi triệu chứng là khó thở (nam / nữ): 30–39 tuổi 0/3%; 40–49 12/3%; 50–59 20/9%; 60–69 27/14%; ≥ 70 32/12% (N2 Bảng 5.4)" }
+        - { k: CLS, c: c, t: "ECG nghỉ: ST chênh xuống, T dẹt hoặc âm sâu, sóng Q, block nhánh trái (N2 Bài 5)" }
+        - { k: CLS, c: c, t: "Nhạy / đặc hiệu: ECG gắng sức 45–50/85–90; siêu âm gắng sức thể lực 80–85/80–88; SPECT thể lực 73–92/63–87; PET thuốc giãn mạch 81–97/74–91; CT mạch vành 95–99/64–83% (N2 Bảng 5.5)" }
+      mnt:
+        - { k: LS, c: a, t: "Chèn ép tim: sau chấn thương, ác tính, urê huyết cao, nhiễm trùng; tụt HA, TM cảnh nổi, tim mờ (đôi khi không đủ), mạch nghịch" }
+        - { k: LS, c: c, t: "Tràn dịch, co thắt: nguyên nhân khó thở mạn; co thắt có thể gây báng bụng, tràn dịch màng phổi dịch thấm" }
+        - { k: CLS, c: a, t: "ECG: nhịp nhanh xoang, điện thế thấp, hiếm hơn là so le điện thế; X quang: bóng tim to" }
+      van:
+        - { k: LS, c: c, t: "Khó thở gắng sức, nặng dần đến kịch phát về đêm, phải ngồi; tăng khi sốt, viêm phổi, stress, giao hợp, có thai, rung nhĩ nhanh (N2 Bài 1)" }
+        - { k: LS, c: c, t: "Hẹp hai lá (chủ yếu hậu thấp): T1 đanh, clac mở van, rù tâm trương ở mỏm, ho ra máu. Hở hai lá: thổi tâm thu ở mỏm lan nách (N2 Bài 1)" }
+        - { k: LS, c: c, t: "Hẹp chủ: thổi tâm thu liên sườn 2 phải lan cổ, đau ngực, ngất khi gắng sức. Hở chủ: thổi tâm trương liên sườn 3 trái, hiệu áp rộng (N2 Bài 1)" }
+        - { k: LS, c: a, t: "Âm thổi mới trong nhồi máu cơ tim: hở hai lá cấp, thông liên thất (biến chứng cơ học)" }
+        - { k: CLS, c: c, t: "ECG: lớn nhĩ trái, rung nhĩ, phì đại thất; X quang: bóng tim to, lớn buồng tim, tăng tuần hoàn phổi (N2 Bài 1)" }
+      nhip:
+        - { k: LS, t: "Nhịp nhanh, chậm, không đều: phản ứng với bệnh nền, hoặc chính là bệnh gây khó thở (suy tim kèm rung nhĩ)" }
+        - { k: LS, c: a, t: "Yếu tố thúc đẩy suy tim mất bù thường gặp" }
+        - { k: LS, t: "Hồi hộp; ngất, tiền ngất là dấu báo động (N1 Bài 2)" }
+        - { k: CLS, t: "Holter 24 giờ, có thể cần 48 giờ đến 1–2 tuần (N1 Bài 2)" }
+      mon:
+        - { k: LS, c: c, t: "Tĩnh tại hàng tháng, hay gặp ở bệnh tim phổi mạn; khó thở khi làm việc thường; «thở nặng nề», «cần hít thở thêm»" }
+        - { k: CLS, t: "Chưa rõ chẩn đoán: nghiệm pháp gắng sức tim phổi" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      st:
+        - { k: CLS, t: "BNP < 35 hoặc NT-proBNP < 125 pg/mL (N2 Bảng 3.10)" }
+        - { k: CLS, c: a, t: "Cấp cứu: BNP < 100 pg/mL, giá trị tiên đoán âm > 90% (N1 Bài 3)" }
+        - { k: CLS, t: "ECG bình thường: ít khả năng suy tim, không phải loại trừ chắc (N2 Bảng 3.10)" }
+        - { k: CLS, t: "Bẫy: dưới điểm cắt NT-proBNP theo tuổi chỉ có NPV 66%; 20% suy tim mất bù không thấy trên X quang; peptid thấp giả ở béo phì" }
+      vc:
+        - { k: CLS, c: a, t: "Men tim lặp lại nhiều lần bình thường: giúp loại trừ nhồi máu cơ tim cấp, không loại trừ đau thắt ngực không ổn định*" }
+        - { k: CLS, c: a, t: "Lưu đồ 0h/1h, hs-cTnT Roche: 0h < 5, hoặc < 12 ng/L* và thay đổi 1 giờ < 3: nhóm loại trừ (lưu đồ cho đau ngực) (N2 Bài 4)" }
+        - { k: CLS, c: a, t: "Bẫy: 20% NMCT có ECG ban đầu bình thường; men tim lần đầu thường bình thường" }
+      vm:
+        - { k: CLS, c: c, t: "CT mạch vành âm tính: nhạy 95–99%, đáng tin nhất để loại trừ hẹp tắc nghẽn*" }
+        - { k: CLS, c: c, t: "Bẫy: ECG gắng sức nhạy 45–50%, ECG nghỉ khoảng 20% (N1 Bài 1): bình thường không loại trừ" }
+        - { k: CLS, c: c, t: "Bẫy: không hẹp đáng kể không loại trừ bệnh vi mạch, co thắt mạch vành (N2 Bài 5)" }
+      mnt:
+        - { k: CLS, t: "Siêu âm tim không thấy dịch: ít nghĩ chèn ép, tràn dịch*" }
+        - { k: CLS, c: c, t: "Co thắt: không có xét nghiệm loại trừ chắc chắn trong nguồn" }
+      van:
+        - { k: CLS, c: c, t: "Không có xét nghiệm loại trừ chắc chắn trong nguồn" }
+      nhip:
+        - { k: CLS, t: "Bẫy: ECG hoặc Holter 24 giờ bình thường không loại trừ rối loạn nhịp từng cơn" }
+      mon:
+        - { k: CLS, c: c, t: "Không có xét nghiệm loại trừ chắc chắn" }
+note: "Dấu * là suy từ nguồn hoặc kiến thức ngoài hai sách (gồm đơn vị nguồn không ghi), cần kiểm chứng."
+```
+
+### Ngoài Tim - Phổi
+
+```matrix
+title: "Khó thở ngoài tim phổi"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 1000 }
+courseLabels: { a: "Cấp tính", c: "Mạn tính", n: "Chưa rõ cấp hay mạn" }
+legend: [a, c, n]
+columns:
+  - { id: mau, label: "Thiếu máu", sub: "cấp và mạn" }
+  - { id: doc, label: "Độc chất", sub: "CO, salicylate, phospho hữu cơ, methemoglobin" }
+  - { id: tl, label: "Tâm lý", sub: "chẩn đoán sau cùng" }
+  - { id: ch, label: "Chuyển hóa, toàn thân, trung tâm hô hấp", sub: "nguồn ít thông tin" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      mau:
+        - { k: CLS, t: "Công thức máu: Hb, Hct giảm xác định có thiếu máu và mức độ; chưa chứng minh là nguyên nhân khó thở" }
+      doc:
+        - { k: CLS, t: "Chưa có xét nghiệm khẳng định trong nguồn" }
+      tl:
+        - { k: CLS, t: "Không có xét nghiệm khẳng định; chẩn đoán sau khi đã loại trừ tổn thương thực thể" }
+      ch:
+        - { k: CLS, t: "Chưa có xét nghiệm khẳng định trong nguồn" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      mau:
+        - { k: LS, c: a, t: "Do xuất huyết hoặc tán huyết; bối cảnh mất máu, truyền máu; hội chứng thiếu máu nổi bật; theo dõi tri giác, mạch, HA, nước tiểu, tưới máu mô" }
+        - { k: LS, c: a, t: "Mất máu cấp, nhịp thở theo độ: I (< 15%) bình thường; II (15–30%) tăng nhẹ; III (30–40%) 30–40; IV (> 40%) > 35 lần/phút (N1 Bài 7)" }
+        - { k: LS, c: a, t: "Tán huyết cấp: vàng da nhanh trong vài giờ + niêm nhợt, chóng mặt, ngất + nước tiểu xá xị (N1 Bài 8)" }
+        - { k: LS, c: c, t: "Thiếu máu mạn: N1 Bảng 4 chỉ liệt kê trong khó thở mạn" }
+        - { k: LS, t: "Thiếu máu làm tăng cung lượng tim; cơ chế gây khó thở chưa rõ; thiếu máu nặng có thể gây suy tim cung lượng cao" }
+        - { k: CLS, c: a, t: "Theo dõi Hct, Hb thường xuyên để đánh giá mức độ và diễn tiến" }
+        - { k: CLS, t: "Gợi ý cung lượng tim cao: xét nghiệm Hct, chức năng tuyến giáp" }
+      doc:
+        - { k: LS, c: n, t: "Salicylate: rối loạn tri giác; quá liều aspirin đôi khi sốt kèm khó thở" }
+        - { k: LS, c: n, t: "CO: rối loạn tri giác" }
+        - { k: LS, c: n, t: "Methemoglobin: có thể gây xanh tái" }
+        - { k: LS, c: n, t: "Phospho hữu cơ: chỉ được liệt kê trong nhóm gây khò khè (N2 Bảng 8.2)" }
+        - { k: LS, c: c, t: "Bệnh do độc chất: N1 Bảng 4 chỉ liệt kê trong khó thở mạn" }
+        - { k: CLS, t: "SpO2 có thể không đúng khi ngộ độc CO, có methemoglobin" }
+      tl:
+        - { k: LS, t: "Người < 40 tuổi, không tiền căn bệnh lý: khó thở do tâm lý chiếm tỷ lệ không nhỏ" }
+        - { k: LS, t: "Rối loạn hoảng sợ: hay gặp nữ < 40 tuổi, lo lắng, tiền căn trầm cảm; ê ẩm vùng mỏm tim hàng giờ, nhói 1–2 giây; khó thở, thở nhanh, hồi hộp, chóng mặt, tê đầu chi (N1 Bài 1)" }
+        - { k: LS, t: "Thở rít tâm lý, giả hen, khò khè thanh quản cảm xúc (N2 Bảng 8.2)" }
+        - { k: LS, t: "Bẫy: 67% người đã biết nhịp nhanh kịch phát trên thất thỏa tiêu chuẩn rối loạn hoảng loạn; có chẩn đoán tâm lý vẫn có thể có bệnh khác (N1 Bài 2)" }
+        - { k: CLS, t: "Tăng thông khí có thể gây ST-T bất thường không đặc hiệu (N1 Bài 1)" }
+      ch:
+        - { k: LS, c: c, t: "Bệnh lý chuyển hóa, toàn thân: N1 Bảng 4 chỉ liệt kê trong khó thở mạn" }
+        - { k: LS, t: "Kích thích trung tâm hô hấp ở thân não làm tăng thông khí: «đói không khí», «thôi thúc phải thở»" }
+        - { k: LS, c: a, t: "Kiểu thở Kussmaul: urê huyết cao trong hoại tử ống thận cấp, toan lactic khi nhiễm trùng nặng (N1 Bài 10)" }
+        - { k: CLS, t: "Rối loạn toan kiềm: khí máu tĩnh mạch hoặc bicarbonate huyết thanh; PaCO2 có thể thấp do tăng thông khí" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      mau:
+        - { k: CLS, c: a, t: "Bẫy: những giờ đầu mất máu cấp, sinh hiệu phản ánh mức mất máu đúng hơn Hct; Hct bình thường chưa loại trừ (N1 Bài 7)" }
+        - { k: CLS, c: c, t: "Hb, Hct bình thường (ngoài giai đoạn đầu mất máu): ít nghĩ thiếu máu là nguyên nhân*" }
+      doc:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ trong nguồn" }
+        - { k: CLS, t: "Bẫy: SpO2 bình thường không loại trừ ngộ độc CO, methemoglobin*" }
+      tl:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn" }
+      ch:
+        - { k: CLS, t: "Không có xét nghiệm loại trừ chắc chắn" }
+note: "Dấu * là suy từ nguồn, chưa có câu nguyên văn, cần kiểm chứng."
+```
+
 ## Bệnh sử
 
 ### Tính chất của khó thở
