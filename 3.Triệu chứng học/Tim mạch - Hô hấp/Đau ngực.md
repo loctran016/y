@@ -1183,6 +1183,69 @@ rows:
         - { k: CLS, t: "chưa nêu" }
 ```
 
+### Khác
+
+```matrix
+title: Các kiểu đau ngực khác
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 800 }
+note: "Chấm đầu cột: đỏ = cấp; xanh dương = mạn; vàng cam = có cả cấp và mạn; xám = sách chưa nói rõ. TC: sách Tiếp cận vấn đề; CĐ: sách Chẩn đoán (kèm số bài)."
+columns:
+  - { id: vpq, label: "Viêm khí phế quản cấp", dot: red }
+  - { id: ap-xe, label: "Áp xe phổi", dot: gray }
+  - { id: ung-thu, label: "Ung thư phổi", dot: blue }
+  - { id: hen, label: "Hen", sub: "nặng ngực", dot: amber }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      vpq:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "Chưa có xét nghiệm khẳng định trong sách, cần bổ sung*" }
+      ap-xe:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "Chưa có tiêu chuẩn trong sách, cần bổ sung*" }
+      ung-thu:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "Nội soi phế quản sinh thiết tổn thương (CĐ8)" }
+      hen:
+        - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+        - { k: CLS, t: "Triệu chứng phù hợp + giới hạn luồng khí dao động: FEV1 tăng > 12% và 200 mL sau giãn phế quản, hoặc test thách thức làm FEV1 giảm > 20% với methacholin (CĐ8)" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      vpq:
+        - { k: LS, t: "Triệu chứng viêm hô hấp trên, ho nhiều, kéo dài 1–3 tuần; sốt nhẹ hoặc không sốt (CĐ9)" }
+        - { k: CLS, t: "X-quang không tổn thương nhu mô (CĐ9)" }
+      ap-xe:
+        - { k: LS, t: "Đàm mùi hôi (TC Bài 5); triệu chứng kéo dài trên 2 tuần sau viêm phổi, đàm tăng đột ngột gợi ý ộc mủ (CĐ9)" }
+        - { k: CLS, t: "X-quang ngực phát hiện áp xe (TC Bài 1)" }
+      ung-thu:
+        - { k: LS, t: "Hút thuốc, tiếp xúc amiăng, ho ra máu, sụt cân (TC Bài 5); ngón tay dùi trống, hội chứng Horner (CĐ7)" }
+        - { k: CLS, t: "X-quang, CT ngực phát hiện u" }
+      hen:
+        - { k: LS, t: "Khò khè, khó thở, ho, nặng ngực; nặng về đêm hoặc sáng sớm, thay đổi theo thời gian" }
+        - { k: LS, t: "Khởi phát do virus, vận động, dị nguyên, thời tiết, khói, mùi nặng" }
+        - { k: CLS, t: "Hô hấp ký: tắc nghẽn có đáp ứng thuốc giãn phế quản" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      vpq:
+        - { k: LS, t: "Ít nghĩ khi sốt cao, lạnh run, đàm xanh, đau kiểu màng phổi, thở nhanh, ran nổ: nghĩ viêm phổi (CĐ9)" }
+        - { k: CLS, t: "Có thâm nhiễm mới: không phải viêm phế quản đơn thuần" }
+      ap-xe:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "chưa nêu" }
+      ung-thu:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "X-quang bình thường không loại trừ: khoảng 1/4 ho ra máu do bệnh ác tính có X-quang bình thường (CĐ6)" }
+      hen:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "Hô hấp ký không tắc nghẽn không loại trừ: làm test thách thức phế quản (CĐ8)" }
+```
+
+
 ## Bệnh sử đau ngực
 
 7 tính chất đau ngực:
