@@ -369,7 +369,7 @@ columnStyle: box
 layout: { head: 78, min: 600 }
 note: "Chấm đầu cột: đỏ = cấp (gồm cấp cứu); xanh dương = mạn; vàng cam = có cả cấp và mạn tùy thể; xám = sách chưa nói rõ. TC: sách Tiếp cận vấn đề (Bài 1 nếu không ghi bài); CĐ: sách Chẩn đoán (kèm số bài). Dấu * là chưa có trong hai sách (tiêu chuẩn Lyon 2.0 đã tra, hoặc suy từ cơ chế), cần kiểm chứng."
 tabs:
-  - label: "Siết chặt, đè ép"
+  - label: "Siết chặt, đè ép; nặng ngực"
     sub: "vành, màng tim, phổi, van"
     default: true
     layout: { min: 1000 }
@@ -779,10 +779,10 @@ tabs:
             - { t: "Sinh thiết màng phổi, nội soi màng phổi khi nghi ác tính (CĐ7)" }
 ```
 
-### Đau ngực kiểu đè ép, siết chặt
+### Đau ngực kiểu đè ép, siết chặt; nặng ngực
 
 ```matrix
-title: "Đau ngực kiểu đè ép, siết chặt"
+title: "Đau ngực kiểu đè ép, siết chặt; nặng ngực"
 filters: [display]
 columnStyle: box
 layout: { head: 78, min: 600 }
@@ -1258,13 +1258,9 @@ rows:
 6. **Thời gian kéo dài:** Kéo dài vài giây, vài phút (5–15 phút), > 20 phút hay ê ẩm dai dẳng nhiều ngày?
 7. **Yếu tố tăng / giảm:** Giảm khi nghỉ ngơi, khi ngồi cúi người ra trước, ngậm Nitroglycerin; hay tăng khi hít thở sâu, ho, ấn vào thành ngực?
 
-Triệu chứng đi kèm:
+Triệu chứng đi kèm: Vã mồ hôi hột, khó thở, hồi hộp, sốt, ho, ho ra máu, nôn/buồn nôn, ợ chua.
 
-Vã mồ hôi hột, khó thở, hồi hộp, sốt, ho, ho ra máu, nôn/buồn nôn, ợ chua.
-
-Tiền căn & Yếu tố nguy cơ
-
-Tăng huyết áp, Đái tháo đường, Hút thuốc lá, Rối loạn lipid máu, tiền căn nằm bất động/phẫu thuật, bệnh lý tim/phổi sẵn có.
+Tiền căn & Yếu tố nguy cơ: Tăng huyết áp, Đái tháo đường, Hút thuốc lá, Rối loạn lipid máu, tiền căn nằm bất động/phẫu thuật, bệnh lý tim/phổi sẵn có.
 
 ### Đau ngực kiểu màng phổi
 
