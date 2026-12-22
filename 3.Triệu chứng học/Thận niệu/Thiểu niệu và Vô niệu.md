@@ -1,3 +1,339 @@
+## Nguyên nhân gây thiểu niệu
+
+```matrix
+title: "Thiểu niệu: bản đồ cơ quan × cơ chế"
+cellStyle: fill
+legend: [a, c, n]
+courseLabels: { a: "Cấp / đột ngột (nguồn nêu)", c: "Mạn / từ từ (nguồn nêu)", n: "Nguồn chưa nói rõ" }
+tabs:
+  - label: "Trước thận"
+    sub: "giảm tưới máu thận"
+    default: true
+    caption: "Kéo dài có thể thành hoại tử ống thận cấp. Bẫy: bệnh nhân phù (xơ gan, hội chứng thận hư) vẫn có thể thiếu dịch trong lòng mạch."
+    layout: { head: 104, min: 720 }
+    columns:
+      - { id: the-tich, label: "Giảm thể tích nội mạch" }
+      - { id: cung-luong, label: "Giảm cung lượng tim" }
+      - { id: gian-mach, label: "Giãn mạch hệ thống" }
+      - { id: co-mach, label: "Co mạch thận" }
+    rows:
+      - name: "Lượng nhập"
+        cells:
+          the-tich:
+            - { c: n, t: "Ăn uống kém" }
+            - { c: n, t: "Người già giảm cảm giác khát" }
+          cung-luong: []
+          gian-mach: []
+          co-mach: []
+      - name: "Tiêu hóa"
+        sub: "tạng rỗng"
+        cells:
+          the-tich:
+            - { c: n, t: "Nôn ói, tiêu chảy" }
+            - { c: n, t: "Hút dịch dạ dày, dẫn lưu" }
+            - { c: n, t: "Xuất huyết tiêu hóa" }
+          cung-luong: []
+          gian-mach: []
+          co-mach: []
+      - name: "Thận"
+        sub: "mất qua thận"
+        cells:
+          the-tich:
+            - { c: n, t: "Lợi tiểu quá mức" }
+            - { c: n, t: "Đái tháo nhạt" }
+            - { c: n, t: "Hội chứng thận hư: thoát dịch khoang thứ ba" }
+          cung-luong: []
+          gian-mach: []
+          co-mach: []
+      - name: "Da"
+        cells:
+          the-tich:
+            - { c: n, t: "Bỏng" }
+          cung-luong: []
+          gian-mach: []
+          co-mach: []
+      - name: "Chấn thương, phẫu thuật"
+        cells:
+          the-tich:
+            - { c: n, t: "Mất máu, xuất huyết nội" }
+          cung-luong: []
+          gian-mach: []
+          co-mach: []
+      - name: "Tụy"
+        sub: "tạng đặc"
+        cells:
+          the-tich:
+            - { c: a, t: "Viêm tụy cấp: khoang thứ ba" }
+          cung-luong: []
+          gian-mach: "chưa nêu"
+          co-mach: []
+      - name: "Gan"
+        sub: "tạng đặc"
+        cells:
+          the-tich:
+            - { c: n, t: "Xơ gan: giảm albumin, khoang thứ ba" }
+          cung-luong: []
+          gian-mach:
+            - { c: n, t: "Xơ gan" }
+          co-mach:
+            - { c: n, t: "Hội chứng gan thận" }
+      - name: "Tim"
+        cells:
+          the-tich: []
+          cung-luong:
+            - { c: n, t: "Suy tim (suy tim trái)" }
+            - { c: n, t: "Sốc tim" }
+            - { c: n, t: "Bệnh cơ tim hạn chế" }
+          gian-mach: []
+          co-mach: []
+      - name: "Màng ngoài tim"
+        cells:
+          the-tich: []
+          cung-luong:
+            - { c: n, t: "Chèn ép tim" }
+            - { c: n, t: "Viêm màng ngoài tim co thắt" }
+          gian-mach: []
+          co-mach: []
+      - name: "Toàn thân"
+        sub: "nhiễm trùng, phản vệ"
+        cells:
+          the-tich:
+            - { c: n, t: "Nhiễm trùng: khoang thứ ba" }
+          cung-luong:
+            - { c: n, t: "Nhiễm khuẩn huyết" }
+          gian-mach:
+            - { c: n, t: "Nhiễm khuẩn huyết" }
+            - { c: n, t: "Choáng nhiễm khuẩn, choáng phản vệ" }
+          co-mach:
+            - { c: n, t: "Nhiễm khuẩn huyết giai đoạn sớm" }
+      - name: "Chuyển hóa"
+        cells:
+          the-tich: []
+          cung-luong: []
+          gian-mach: []
+          co-mach:
+            - { c: n, t: "Tăng calci máu" }
+      - name: "Thuốc, can thiệp"
+        cells:
+          the-tich: []
+          cung-luong:
+            - { c: n, t: "Thông khí cơ học" }
+          gian-mach: "chưa nêu"
+          co-mach:
+            - { c: n, t: "NSAIDs, ức chế hệ RAAS" }
+            - { c: n, t: "Norepinephrin, vasopressin" }
+            - { c: n, t: "Thuốc cản quang" }
+  - label: "Tại thận"
+    sub: "nhu mô và mạch máu"
+    caption: "Khởi phát thiểu niệu trong hoại tử ống thận cấp: hai bài ghi khác nhau nên để chấm chưa rõ."
+    sections:
+      - title: "1. Nhu mô thận (tạng đặc: không có túi thừa)"
+        columns:
+          - { id: thieu-mau, label: "Thiếu máu cục bộ" }
+          - { id: doc-chat, label: "Thuốc / độc chất" }
+          - { id: mien-dich, label: "Viêm miễn dịch" }
+          - { id: nhiem-trung, label: "Liên quan nhiễm trùng" }
+          - { id: u, label: "U / thâm nhiễm" }
+        rows:
+          - name: "Cầu thận"
+            sub: "viêm cầu thận cấp"
+            cells:
+              thieu-mau: []
+              doc-chat: "chưa nêu"
+              mien-dich:
+                - { c: n, t: "Viêm cầu thận tiến triển nhanh, liềm" }
+                - { c: n, t: "Kháng màng đáy, Goodpasture" }
+                - { c: n, t: "Viêm mạch ANCA" }
+                - { c: n, t: "Lupus, Henoch-Schönlein, bệnh thận IgA" }
+                - { c: n, t: "Cryoglobulin máu, VCT tăng sinh màng" }
+              nhiem-trung:
+                - { c: a, t: "VCT hậu nhiễm liên cầu" }
+                - { c: n, t: "VCT do viêm nội tâm mạc nhiễm khuẩn" }
+              u: "chưa nêu"
+          - name: "Ống thận"
+            sub: "hoại tử ống thận cấp"
+            cells:
+              thieu-mau:
+                - { c: n, t: "Tụt huyết áp, giảm tưới máu nặng" }
+                - { c: n, t: "Nguyên nhân trước thận kéo dài" }
+              doc-chat:
+                - { c: n, t: "Myoglobin, hemoglobin, paraprotein, acid uric" }
+                - { c: n, t: "Aminoglycosid, vancomycin, amphotericin B" }
+                - { c: n, t: "Acyclovir, cidofovir, tenofovir, foscarnet" }
+                - { c: n, t: "Cisplatin, ifosfamid, 5-FU, methotrexat" }
+                - { c: n, t: "Cản quang, thuốc gây mê" }
+                - { c: n, t: "Kim loại nặng, dung môi hữu cơ" }
+                - { c: n, t: "Rắn cắn, ong đốt, mật cá, mật gấu" }
+              mien-dich: "chưa nêu"
+              nhiem-trung:
+                - { c: n, t: "Nhiễm khuẩn huyết" }
+              u: "chưa nêu"
+          - name: "Mô kẽ"
+            cells:
+              thieu-mau: []
+              doc-chat:
+                - { c: a, t: "Viêm thận kẽ cấp dị ứng: β-lactam, sulfonamid, vancomycin, rifampin, ciprofloxacin" }
+                - { c: a, t: "NSAIDs, PPI, lợi tiểu, chống động kinh, allopurinol" }
+              mien-dich:
+                - { c: n, t: "Lupus, thải ghép" }
+                - { c: n, t: "Viêm thận kẽ kèm viêm màng bồ đào (TINU)" }
+              nhiem-trung:
+                - { c: a, t: "Viêm đài bể thận cấp" }
+                - { c: n, t: "Staphylococcus, Streptococcus, E. coli, Leptospira" }
+                - { c: n, t: "EBV, CMV, HIV, nấm, lao" }
+              u:
+                - { c: n, t: "Lymphoma, leukemia, sarcoid" }
+          - name: "Vỏ thận, nhú thận"
+            cells:
+              thieu-mau:
+                - { c: n, t: "Hoại tử vỏ thận 2 bên*" }
+              doc-chat:
+                - { c: n, t: "Hoại tử nhú do lạm dụng thuốc giảm đau" }
+              mien-dich: []
+              nhiem-trung:
+                - { c: a, t: "Hoại tử nhú sau viêm đài bể thận trên thận thiếu máu" }
+              u: []
+      - title: "2. Mạch máu thận"
+        columns:
+          - { id: tac, label: "Tắc / huyết khối" }
+          - { id: boc-tach, label: "Bóc tách, chấn thương, chèn ép" }
+          - { id: viem, label: "Viêm mạch" }
+          - { id: noi-mo, label: "Co mạch, tổn thương nội mô" }
+        rows:
+          - name: "Vi mạch"
+            cells:
+              tac:
+                - { c: n, t: "HUS, TTP" }
+              boc-tach: []
+              viem: "xem Cầu thận"
+              noi-mo:
+                - { c: n, t: "Tăng huyết áp ác tính" }
+                - { c: n, t: "Tiền sản giật, xơ cứng bì" }
+                - { c: n, t: "Tăng calci máu, thuốc cản quang" }
+          - name: "Động mạch thận"
+            cells:
+              tac:
+                - { c: n, t: "Huyết khối; tắc 2 bên hay gây vô niệu hơn" }
+              boc-tach:
+                - { c: n, t: "Phình bóc tách, chấn thương" }
+              viem:
+                - { c: n, t: "Viêm mạch máu, viêm nút quanh động mạch" }
+              noi-mo: []
+          - name: "Tĩnh mạch thận"
+            cells:
+              tac:
+                - { c: a, t: "Huyết khối 2 bên, đau cấp hông lưng" }
+              boc-tach:
+                - { c: n, t: "Chèn ép, chấn thương" }
+              viem: []
+              noi-mo: []
+  - label: "Sau thận"
+    sub: "tắc nghẽn đường niệu"
+    caption: "Tắc niệu quản gây thiểu niệu khi tắc 2 bên, hoặc 1 bên trên thận độc nhất."
+    sections:
+      - title: "1. Đường tiểu dưới"
+        columns:
+          - { id: long, label: "Trong lòng" }
+          - { id: viem, label: "Viêm / nhiễm" }
+          - { id: u, label: "U / khối" }
+          - { id: bam-sinh, label: "Túi thừa / bẩm sinh" }
+          - { id: chuc-nang, label: "Thần kinh, thuốc, co thắt" }
+          - { id: seo, label: "Hẹp, chấn thương" }
+        rows:
+          - name: "Niệu đạo"
+            sub: "tạng rỗng"
+            cells:
+              long:
+                - { c: n, t: "Sỏi, cục máu đông" }
+              viem:
+                - { c: n, t: "Nhiễm khuẩn, lao" }
+              u:
+                - { c: n, t: "U niệu đạo" }
+              bam-sinh:
+                - { c: n, t: "Van niệu đạo sau" }
+              chuc-nang:
+                - { c: n, t: "Co thắt niệu đạo" }
+              seo:
+                - { c: c, t: "Hẹp niệu đạo (kèm xuất tiết mạn)" }
+                - { c: n, t: "Chấn thương niệu đạo" }
+          - name: "Tuyến tiền liệt"
+            sub: "tạng đặc, ép từ ngoài"
+            cells:
+              long: []
+              viem: "chưa nêu"
+              u:
+                - { c: n, t: "Phì đại lành tính" }
+                - { c: n, t: "Ung thư" }
+              bam-sinh: []
+              chuc-nang: []
+              seo: []
+          - name: "Bàng quang, cổ bàng quang"
+            sub: "tạng rỗng"
+            cells:
+              long:
+                - { c: n, t: "Sỏi, cục máu đông" }
+              viem:
+                - { c: n, t: "Nhiễm khuẩn" }
+              u:
+                - { c: n, t: "Ung thư, bướu bàng quang" }
+              bam-sinh: "chưa nêu"
+              chuc-nang:
+                - { c: n, t: "Bàng quang thần kinh (chấn thương tủy, đái tháo đường)" }
+                - { c: n, t: "Kháng cholinergic, đồng vận giao cảm" }
+              seo: "chưa nêu"
+      - title: "2. Niệu quản"
+        columns:
+          - { id: long, label: "Trong lòng" }
+          - { id: thanh, label: "Viêm / hẹp tại thành" }
+          - { id: u, label: "U" }
+          - { id: bam-sinh, label: "Túi thừa / bẩm sinh" }
+          - { id: thu-thuat, label: "Phẫu thuật, chấn thương" }
+        rows:
+          - name: "Niệu quản"
+            sub: "tạng rỗng"
+            cells:
+              long:
+                - { c: n, t: "Sỏi, cục máu đông" }
+                - { c: n, t: "Nhú thận bong" }
+                - { c: n, t: "Tinh thể sulfonamid, acyclovir" }
+              thanh:
+                - { c: n, t: "Hẹp niệu quản" }
+              u:
+                - { c: n, t: "Ung thư" }
+              bam-sinh: "chưa nêu"
+              thu-thuat:
+                - { c: n, t: "Cột nhầm khi mổ vùng chậu" }
+                - { c: n, t: "Chấn thương" }
+      - title: "3. Chèn ép niệu quản từ ngoài"
+        columns:
+          - { id: viem, label: "Viêm / xơ" }
+          - { id: u, label: "U / khối" }
+          - { id: khac, label: "Khác" }
+        rows:
+          - name: "Sau phúc mạc, hạch"
+            cells:
+              viem:
+                - { c: n, t: "Xơ hóa sau phúc mạc" }
+              u:
+                - { c: n, t: "U sau phúc mạc, hạch lympho" }
+              khac:
+                - { c: n, t: "Khối máu tụ" }
+          - name: "Tử cung, cổ tử cung"
+            cells:
+              viem: "chưa nêu"
+              u:
+                - { c: n, t: "Ung thư cổ tử cung, u tử cung" }
+              khac:
+                - { c: n, t: "Thai" }
+          - name: "Buồng trứng"
+            sub: "tạng đặc"
+            cells:
+              viem: "chưa nêu"
+              u:
+                - { c: n, t: "U buồng trứng" }
+              khac: []
+```
+
 **Thiểu niệu** và **Vô niệu** phản ánh tình trạng suy giảm cấp tính chức năng lọc của thận, hướng trực tiếp đến **Tổn thương thận cấp (AKI - Acute Kidney Injury)**.
 
 - **Thiểu niệu (Oliguria):** Thể tích nước tiểu **(< 400 mL/24 giờ)** (hoặc (< 0,5 mL/kg/giờ]) kéo dài (> 6 giờ])).
