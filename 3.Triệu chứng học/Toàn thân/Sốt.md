@@ -192,6 +192,102 @@ tabs:
             - { t: "Sốt Pel-Ebstein: lymphoma (không NT), sốt 1 tuần, giảm tuần kế, sốt lại" }
 ```
 
+### Phân biệt sốt do nhiễm trùng và không do nhiễm trùng
+
+```matrix
+title: Phân biệt sốt nhiễm trùng và không nhiễm trùng
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 460 }
+columns:
+  - { id: nt, label: "Nhiễm trùng", sub: "Nguyên nhân thường gặp nhất" }
+  - { id: knt, label: "Không nhiễm trùng", sub: "Ác tính, viêm, thuốc, khác" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      nt:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: CLS, t: "Cấy máu dương tính đã loại trừ ngoại nhiễm; 2 bộ cùng một tác nhân thì rất khó là ngoại nhiễm*" }
+        - { k: CLS, t: "Cấy dịch vô khuẩn dương tính (dịch não tủy*, dịch màng phổi, dịch báng)" }
+        - { k: CLS, t: "Sốt rét: phết máu thấy ký sinh trùng" }
+        - { k: CLS, t: "Lao: AFB, PCR lao hoặc cấy lao dương tính (đọc theo vị trí lấy bệnh phẩm)" }
+        - { k: CLS, t: "Nhiễm khuẩn đường tiểu: cấy nước tiểu đạt ngưỡng và có lâm sàng phù hợp (nam có triệu chứng ≥ 1.000; nữ viêm đài bể thận ≥ 10.000 khúm/mL)" }
+        - { k: CLS, t: "Viêm gan siêu vi: anti-HAV IgM; HBsAg kèm anti-HBc IgM; HCV RNA" }
+        - { k: CLS, t: "Viêm phổi: thâm nhiễm mới trên X-quang/CT, đi cùng lâm sàng phù hợp; hình ảnh đơn độc không xác định được tác nhân" }
+      knt:
+        - { k: LS, t: "Sốt do thuốc: hết sốt sau khi ngưng thuốc nghi ngờ, khi không có can thiệp nào khác*" }
+        - { k: CLS, t: "Cường giáp: TSH giảm, FT4 và/hoặc FT3 tăng" }
+        - { k: CLS, t: "NMCT: troponin tăng và/hoặc giảm, kèm bằng chứng thiếu máu cơ tim cấp" }
+        - { k: CLS, t: "Ung thư, lymphoma, viêm mạch: mô bệnh học*" }
+        - { k: CLS, t: "Gout: tinh thể urat trong dịch khớp*" }
+        - { k: CLS, t: "Lupus: không có xét nghiệm đơn lẻ, phải phối hợp đủ tiêu chuẩn" }
+        - { k: CLS, t: "Thuyên tắc phổi: huyết khối trên CT mạch máu phổi" }
+        - { k: CLS, t: "Xuất huyết não, u não, nhồi máu não: CT/MRI sọ não" }
+        - { k: CLS, t: "Gãy xương: X-quang*" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      nt:
+        - { k: LS, t: "Sốt, thường sốt cao, kèm lạnh run" }
+        - { k: LS, t: "Triệu chứng ổ nhiễm: ho đàm, đau ngực; tiểu gắt buốt; đau hạ sườn phải; đau đầu, nôn" }
+        - { k: LS, t: "Dưới 1 tuần: nhiễm trùng cấp, sốt rét ác tính" }
+        - { k: LS, t: "Trên 1 tuần: lao, viêm nội tâm mạc bán cấp, sốt rét" }
+        - { k: LS, t: "Dịch tễ: vùng sốt rét, đi rừng rẫy, mùa mưa (sốt xuất huyết), vùng thương hàn, vùng dịch cúm" }
+        - { k: LS, t: "Thủ thuật, đặt thông tiểu, nằm viện gần đây; mới dùng kháng sinh (C. difficile)" }
+        - { k: LS, t: "Tiếp xúc người bệnh, du lịch, vừa hóa trị" }
+        - { k: LS, t: "Môi khô, lưỡi dơ, vẻ mặt nhiễm khuẩn" }
+        - { k: LS, t: "Dấu ổ nhiễm: ran nổ, cổ gượng, tam chứng Charcot, tam chứng Fontan" }
+        - { k: LS, t: "Âm thổi tim và dấu ngoại biên (viêm nội tâm mạc)" }
+        - { k: LS, t: "Hạch to, loét da (sốt mò); mạch-nhiệt phân ly (thương hàn)" }
+        - { k: CLS, t: "Vi khuẩn: bạch cầu thường tăng, neutrophil ưu thế" }
+        - { k: CLS, t: "Siêu vi: bạch cầu có thể bình thường; cúm, SARS-CoV-2 giảm lympho" }
+        - { k: CLS, t: "CRP, procalcitonin tăng, nhất là do vi khuẩn; PCT thường được coi là đặc hiệu hơn" }
+        - { k: CLS, t: "Người già, suy giảm miễn dịch có thể không tăng bạch cầu" }
+        - { k: CLS, t: "Tìm ổ nhiễm: X-quang ngực, siêu âm, CT; sùi trên siêu âm tim (viêm nội tâm mạc)*" }
+      knt:
+        - { k: LS, t: "Sụt cân, đau nhức xương (ác tính)" }
+        - { k: LS, t: "Phát ban, viêm khớp (bệnh viêm)" }
+        - { k: LS, t: "Sốt 1 tuần, giảm 1 tuần rồi sốt lại (Pel-Ebstein, lymphoma)" }
+        - { k: LS, t: "Trên 1 tuần: ung thư, bệnh tự miễn. Dưới 1 tuần: thuốc, gout" }
+        - { k: LS, t: "Mới dùng thuốc (carbamazepine, kháng sinh)" }
+        - { k: LS, t: "Tiền căn gia đình có bệnh lý viêm" }
+        - { k: LS, t: "Hạch to (lymphoma)*" }
+        - { k: LS, t: "Hồng ban cánh bướm, viêm khớp (lupus)" }
+        - { k: LS, t: "Mắt lồi, run tay, nhịp nhanh (cường giáp)" }
+        - { k: LS, t: "Sốt tự tạo: không có triệu chứng ngoài da, không tăng nhịp tim" }
+        - { k: CLS, t: "VS, CRP có thể tăng nên không đặc hiệu cho nhiễm trùng*" }
+        - { k: CLS, t: "Lupus: ANA, anti-dsDNA dương tính, C3 và C4 giảm" }
+        - { k: CLS, t: "Khối u, hạch trên siêu âm hoặc CT*" }
+        - { k: CLS, t: "Huyết khối, tổn thương não, gãy xương trên hình ảnh" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      nt:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: LS, t: "Bẫy: không lạnh run, không sốt cao vẫn có thể nhiễm trùng*" }
+        - { k: LS, t: "Bẫy: không triệu chứng đơn độc nào loại trừ được viêm phổi" }
+        - { k: CLS, t: "Không xét nghiệm hay hình ảnh đơn lẻ nào loại trừ cả nhóm" }
+        - { k: CLS, t: "Đang nhiễm viêm gan C: HCV RNA dưới ngưỡng phát hiện thì ít khả năng" }
+        - { k: CLS, t: "Viêm phúc mạc nguyên phát: dịch báng neutrophil ≤ 250/mm³ thì không đạt tiêu chuẩn" }
+        - { k: CLS, t: "Viêm màng não mủ: dịch não tủy bình thường thì rất ít khả năng*" }
+        - { k: CLS, t: "Bẫy: bạch cầu bình thường (siêu vi, người già, suy giảm miễn dịch)" }
+        - { k: CLS, t: "Bẫy: cấy máu âm tính, nhất là khi ít mẫu* hoặc đã dùng kháng sinh*" }
+        - { k: CLS, t: "Bẫy: nitrite và leukocyte âm tính ở thai phụ không loại trừ nhiễm khuẩn tiểu" }
+        - { k: CLS, t: "Bẫy: một lần phết máu âm chưa loại trừ sốt rét*" }
+        - { k: CLS, t: "Bẫy: X-quang ngực bình thường không loại trừ viêm phổi (giai đoạn sớm, mất nước, giảm bạch cầu hạt)" }
+      knt:
+        - { k: LS, t: "Không có yếu tố chắc chắn" }
+        - { k: LS, t: "Bẫy: tìm được ổ nhiễm không loại trừ bệnh không nhiễm trùng đi kèm*" }
+        - { k: CLS, t: "Thuyên tắc phổi: D-dimer âm tính khi nguy cơ lâm sàng thấp" }
+        - { k: CLS, t: "NMCT: hs-troponin đạt tiêu chuẩn loại trừ theo lưu đồ 0h/1h hoặc 0h/2h" }
+        - { k: CLS, t: "Cường giáp nguyên phát: TSH bình thường*" }
+        - { k: CLS, t: "Lupus: ANA âm tính thì rất ít khả năng*" }
+        - { k: CLS, t: "Bẫy: acid uric bình thường không loại trừ gout*" }
+        - { k: CLS, t: "Bẫy: CT sọ não bình thường không loại trừ nhồi máu não sớm*" }
+note: "Dấu * là ngoài hai sách, cần kiểm chứng."
+```
+
 ### ĐỊNH NGHĨA & CÁC THUẬT NGỮ CỐT LÕI
 
 - **Thân nhiệt bình thường:**
