@@ -373,6 +373,255 @@ tabs:
                 - { k: CLS, t: "Sinh thiết không đủ sâu dễ lầm sang thương tối thiểu" }
 ```
 
+### Phân biệt các nguyên nhân tiểu máu
+
+
+```matrix
+title: "Các nguyên nhân tiểu máu: khẳng định, đặc điểm, loại trừ"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 580 }
+note: "Dấu * là ý chưa có trong hai sách, cần kiểm chứng; mục ghi «nguồn ngoài» là đã tra, còn lại là suy luận."
+tabs:
+  - label: "3 nhóm lớn"
+    default: true
+    layout: { min: 720 }
+    columns:
+      - { id: truoc, label: "Trước thận", sub: "Giảm tưới máu thận" }
+      - { id: tai, label: "Tại thận", sub: "Tổn thương chủ mô" }
+      - { id: sau, label: "Sau thận", sub: "Tắc nghẽn đường niệu", highlight: true }
+    rows:
+      - name: "Khẳng định"
+        dot: green
+        cells:
+          truoc:
+            - { k: LS, t: "Không xét" }
+            - { k: CLS, t: "Không có xét nghiệm đơn lẻ nào khẳng định" }
+            - { k: CLS, t: "Thận hồi phục nhanh khi phục hồi tưới máu (khẳng định hồi cứu)" }
+            - { k: CLS, t: "Đôi khi cần theo dõi huyết động khi bù dịch" }
+          tai:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Trụ hồng cầu: khẳng định tiểu máu từ cầu thận" }
+            - { k: CLS, t: "Sinh thiết thận: xác định tổn thương mô học" }
+          sau:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Không có xét nghiệm khẳng định" }
+            - { k: CLS, t: "Đặt thông tiểu ra nước tiểu: xác định bí tiểu" }
+            - { k: CLS, t: "Hình ảnh thấy vật tắc kèm ứ nước phía trên" }
+      - name: "Đặc điểm"
+        dot: gray
+        cells:
+          truoc:
+            - { k: LS, t: "Biến chứng cần theo dõi của bệnh cảnh mất dịch, suy tim, xơ gan, nhiễm trùng" }
+            - { k: LS, t: "Dấu thiếu dịch lòng mạch, hoặc dấu suy tim, phù" }
+            - { k: CLS, t: "FENa < 1%; UNa < 20 (bảng khác ghi < 10)" }
+            - { k: CLS, t: "Tỉ trọng > 1,018; thẩm thấu > 500" }
+            - { k: CLS, t: "Creatinin niệu/máu > 40; urea niệu/máu > 8" }
+            - { k: CLS, t: "Cặn sạch, có thể có trụ hyalin" }
+            - { k: CLS, t: "Đang lợi tiểu: FEUrea < 35% (nguồn ngoài)*" }
+            - { k: CLS, t: "BUN/creatinin > 20" }
+            - { k: CLS, t: "Tỉ số này phân biệt kém (nguồn ngoài)*" }
+            - { k: CLS, t: "Không có tắc nghẽn; siêu âm tim, X-quang ngực khi nghi suy tim" }
+          tai:
+            - { k: LS, t: "Thuốc, độc chất, cản quang; nhiễm trùng gần đây; bệnh hệ thống" }
+            - { k: LS, t: "Giảm tưới máu nặng, kéo dài" }
+            - { k: LS, t: "Phù, THA (cầu thận); sốt, phát ban (mô kẽ)" }
+            - { k: CLS, t: "Hoại tử ống: FENa > 2% (bảng khác > 1%); UNa > 40 (hoặc > 20)" }
+            - { k: CLS, t: "Tỉ trọng < 1,010; thẩm thấu khoảng 300" }
+            - { k: CLS, t: "Creatinin niệu/máu < 20; urea niệu/máu < 3" }
+            - { k: CLS, t: "Cặn lắng bất thường: trụ, hồng cầu, bạch cầu" }
+            - { k: CLS, t: "BUN/creatinin 10–15" }
+            - { k: CLS, t: "Siêu âm: kích thước thận, ranh giới vỏ tủy (phân biệt mạn)" }
+          sau:
+            - { k: LS, t: "Tiểu khó, đau quặn thận, tiểu máu, tức hạ vị" }
+            - { k: LS, t: "Sỏi niệu, phì đại tiền liệt tuyến, u vùng chậu" }
+            - { k: LS, t: "Cầu bàng quang, đau hông lưng, chạm thận" }
+            - { k: CLS, t: "Hồng cầu niệu nếu sỏi, phì đại tiền liệt tuyến" }
+            - { k: CLS, t: "FENa có thể > 1% (nguồn ngoài)*" }
+            - { k: CLS, t: "Urea, creatinin tăng" }
+            - { k: CLS, t: "Thận ứ nước, giãn đường niệu" }
+            - { k: CLS, t: "Tồn lưu 100–150 mL: tắc đường ra bàng quang" }
+      - name: "Loại trừ"
+        dot: red
+        cells:
+          truoc:
+            - { k: LS, t: "Không xét" }
+            - { k: CLS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Bẫy: đang lợi tiểu, FENa > 1% vẫn có thể trước thận" }
+            - { k: CLS, t: "Bẫy: bệnh thận mạn làm FENa kém giá trị (nguồn ngoài)*" }
+            - { k: CLS, t: "Không có hình ảnh loại trừ được" }
+          tai:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Bẫy: FENa < 1% vẫn gặp do cản quang, ly giải cơ" }
+            - { k: CLS, t: "Không có hình ảnh loại trừ được cả nhóm" }
+          sau:
+            - { k: LS, t: "Bẫy: tắc nghẽn có thể không triệu chứng" }
+            - { k: CLS, t: "Không có xét nghiệm loại trừ" }
+            - { k: CLS, t: "Siêu âm giúp loại nguyên nhân sau thận" }
+            - { k: CLS, t: "Bẫy: không giãn chưa loại hẳn (giai đoạn sớm, thiếu dịch, xơ sau phúc mạc)*" }
+  - label: "Tại thận"
+    layout: { min: 960 }
+    columns:
+      - { id: ong, label: "Hoại tử ống thận" }
+      - { id: cau, label: "Cầu thận" }
+      - { id: ke, label: "Ống thận mô kẽ" }
+      - { id: vi, label: "Vi mạch" }
+      - { id: mach, label: "Mạch máu lớn" }
+    rows:
+      - name: "Khẳng định"
+        dot: green
+        cells:
+          ong:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Không có xét nghiệm đơn lẻ, phải kết hợp lâm sàng" }
+            - { k: CLS, t: "Hình ảnh không có; sinh thiết khi nghi chẩn đoán khác" }
+          cau:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Goodpasture: ho ra máu, VCT tiến triển nhanh, anti-GBM cao" }
+            - { k: CLS, t: "Viêm mạch: biểu hiện hệ thống, ANCA cao, cấy máu âm, sinh thiết cơ quan khác" }
+            - { k: CLS, t: "Sinh thiết thận" }
+          ke:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Viêm đài bể thận: cấy nước tiểu, cấy máu" }
+            - { k: CLS, t: "Sinh thiết thận" }
+          vi:
+            - { k: LS, t: "THA nặng kèm xuất huyết võng mạc, phù gai: THA ác tính" }
+            - { k: CLS, t: "HUS/TTP: thiếu máu, giảm tiểu cầu, mảnh vỡ hồng cầu, LDH tăng" }
+            - { k: CLS, t: "Sinh thiết thận" }
+          mach:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Không có xét nghiệm khẳng định" }
+            - { k: CLS, t: "MRI mạch máu: hẹp động mạch thận" }
+            - { k: CLS, t: "Doppler, CT mạch: thấy huyết khối, chỗ tắc*" }
+      - name: "Đặc điểm"
+        dot: gray
+        cells:
+          ong:
+            - { k: LS, t: "Tụt huyết áp, thuốc độc thận, ly giải cơ, tán huyết, ly giải u" }
+            - { k: LS, t: "Khám theo nguyên nhân, không đặc hiệu" }
+            - { k: CLS, t: "Trụ hạt nâu bùn" }
+            - { k: CLS, t: "Que thử máu dương, không thấy hồng cầu: myoglobin, hemoglobin" }
+            - { k: CLS, t: "CPK tăng; acid uric, K, phospho tăng" }
+            - { k: CLS, t: "Siêu âm chủ yếu để loại sau thận" }
+          cau:
+            - { k: LS, t: "Viêm họng, da trước 1–2 tuần; tiểu máu, ho ra máu" }
+            - { k: LS, t: "Phù, THA; hồng ban, khớp" }
+            - { k: CLS, t: "Nước tiểu: protein, hồng cầu biến dạng, trụ hồng cầu" }
+            - { k: CLS, t: "FENa có thể < 1% (nguồn ngoài)*" }
+            - { k: CLS, t: "C3, C4; ANA, anti-dsDNA; ANCA; ASO; anti-GBM" }
+            - { k: CLS, t: "Hình ảnh: thận bình thường hoặc to; teo gợi ý mạn" }
+          ke:
+            - { k: LS, t: "Dùng thuốc; sốt, phát ban, đau khớp" }
+            - { k: LS, t: "Viêm đài bể thận: rung thận, vẻ nhiễm trùng" }
+            - { k: CLS, t: "Nước tiểu: bạch cầu vô khuẩn, trụ bạch cầu, bạch cầu ái toan" }
+            - { k: CLS, t: "Protein niệu thường 1–2 g/24 giờ" }
+            - { k: CLS, t: "Máu: bạch cầu ái toan tăng" }
+            - { k: CLS, t: "Hình ảnh: chưa có trong nguồn, cần bổ sung*" }
+          vi:
+            - { k: LS, t: "Đau bụng, nhiễm trùng tiêu hóa, dấu thần kinh (HUS/TTP)" }
+            - { k: LS, t: "Nhức đầu, mờ mắt (THA ác tính)" }
+            - { k: LS, t: "Xanh xao, bầm máu; THA nặng, bệnh võng mạc" }
+            - { k: CLS, t: "Nước tiểu: có thể bình thường, hoặc hồng cầu, protein" }
+            - { k: CLS, t: "Thiếu máu, giảm tiểu cầu, mảnh vỡ hồng cầu, LDH tăng" }
+            - { k: CLS, t: "THA ác tính: phì đại thất trái (ECG, X-quang)" }
+          mach:
+            - { k: LS, t: "Đau hông lưng, bụng trên; buồn nôn" }
+            - { k: LS, t: "Hội chứng thận hư (tắc tĩnh mạch)" }
+            - { k: LS, t: "Tắc tĩnh mạch: thận to, đề kháng góc sườn lưng" }
+            - { k: LS, t: "Tắc động mạch: sốt sau 1–2 ngày, THA tâm trương" }
+            - { k: CLS, t: "Tắc tĩnh mạch: tiểu máu" }
+            - { k: CLS, t: "Máu: chưa có trong nguồn, cần bổ sung*" }
+            - { k: CLS, t: "Hẹp, huyết khối trên chụp mạch" }
+      - name: "Loại trừ"
+        dot: red
+        cells:
+          ong:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Bẫy: FENa < 1% không loại trừ" }
+            - { k: CLS, t: "Không có hình ảnh loại trừ" }
+          cau:
+            - { k: LS, t: "Bẫy: VCT tiến triển nhanh thường huyết áp bình thường" }
+            - { k: CLS, t: "Bẫy: C3, C4 bình thường không loại (bệnh thận IgA)" }
+            - { k: CLS, t: "Bẫy: siêu âm thận bình thường không loại trừ" }
+          ke:
+            - { k: LS, t: "Bẫy: chỉ khoảng 30% đủ sốt, phát ban, tăng ái toan" }
+            - { k: CLS, t: "Bẫy: ái toan không tăng không loại trừ*" }
+            - { k: CLS, t: "Hình ảnh: chưa có trong nguồn, cần bổ sung*" }
+          vi:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Bẫy: nước tiểu bình thường không loại trừ" }
+            - { k: CLS, t: "Hình ảnh: chưa có trong nguồn, cần bổ sung*" }
+          mach:
+            - { k: LS, t: "Không có" }
+            - { k: CLS, t: "Chưa có trong nguồn, cần bổ sung*" }
+  - label: "Sau thận"
+    layout: { min: 720 }
+    columns:
+      - { id: duoi, label: "Đường tiểu dưới" }
+      - { id: nq, label: "Niệu quản" }
+      - { id: ep, label: "Chèn ép từ ngoài" }
+    rows:
+      - name: "Khẳng định"
+        dot: green
+        cells:
+          duoi:
+            - { k: LS, t: "Tiểu ra sỏi: có sỏi niệu (chưa chắc đang gây tắc)" }
+            - { k: CLS, t: "Không có xét nghiệm khẳng định" }
+            - { k: CLS, t: "Đặt thông tiểu ra nước tiểu: xác định bí tiểu" }
+            - { k: CLS, t: "Soi bàng quang, niệu đạo thấy sỏi, u, hẹp" }
+          nq:
+            - { k: LS, t: "Tiểu ra sỏi: có sỏi niệu (chưa chắc đang gây tắc)" }
+            - { k: CLS, t: "Không có xét nghiệm khẳng định" }
+            - { k: CLS, t: "Siêu âm, KUB, CT thấy sỏi kèm ứ nước" }
+            - { k: CLS, t: "Chụp niệu quản bể thận ngược dòng: thấy chỗ hẹp, tắc" }
+          ep:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Không có xét nghiệm khẳng định" }
+            - { k: CLS, t: "CT bụng chậu dựng hình hệ niệu thấy khối chèn ép" }
+      - name: "Đặc điểm"
+        dot: gray
+        cells:
+          duoi:
+            - { k: LS, t: "Tiểu lắt nhắt, ngập ngừng, tia yếu, tiểu đêm" }
+            - { k: LS, t: "Bàng quang thần kinh, kháng cholinergic, hẹp niệu đạo" }
+            - { k: LS, t: "Cầu bàng quang: căng, gõ đục" }
+            - { k: CLS, t: "Tiểu máu, tiểu mủ (sỏi, nhiễm trùng)" }
+            - { k: CLS, t: "Urea, creatinin tăng" }
+            - { k: CLS, t: "Tồn lưu 100–150 mL, tiền liệt tuyến to" }
+          nq:
+            - { k: LS, t: "Đau quặn thận lan bẹn, tiểu máu, buồn nôn" }
+            - { k: LS, t: "Tiền căn sỏi" }
+            - { k: LS, t: "Đau góc sườn lưng, chạm thận" }
+            - { k: CLS, t: "Tiểu máu" }
+            - { k: CLS, t: "Urea, creatinin tăng" }
+            - { k: CLS, t: "KUB: sỏi cản quang; siêu âm: ứ nước, giãn niệu quản" }
+          ep:
+            - { k: LS, t: "U vùng chậu, mổ vùng chậu" }
+            - { k: LS, t: "Đau hạ vị, phù một chân, ra huyết âm đạo (câu hỏi lượng giá)" }
+            - { k: LS, t: "Khối vùng bụng chậu" }
+            - { k: CLS, t: "Nước tiểu: chưa có trong nguồn, cần bổ sung*" }
+            - { k: CLS, t: "Urea, creatinin tăng" }
+            - { k: CLS, t: "CT, MRI: u, hạch, xơ sau phúc mạc" }
+      - name: "Loại trừ"
+        dot: red
+        cells:
+          duoi:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Không có xét nghiệm loại trừ" }
+            - { k: CLS, t: "Đặt thông tiểu để loại tắc đường tiểu dưới" }
+            - { k: CLS, t: "Thông ra < 75 mL: nghĩ rối loạn thận hoặc tắc cao hơn" }
+          nq:
+            - { k: LS, t: "Bẫy: không đau quặn chưa loại tắc" }
+            - { k: CLS, t: "Không có xét nghiệm loại trừ" }
+            - { k: CLS, t: "Bẫy: KUB chỉ thấy sỏi cản quang" }
+            - { k: CLS, t: "Bẫy: siêu âm không giãn chưa loại hẳn*" }
+          ep:
+            - { k: LS, t: "Bẫy: có thể diễn tiến âm thầm" }
+            - { k: CLS, t: "Không có xét nghiệm loại trừ" }
+            - { k: CLS, t: "Bẫy: siêu âm không giãn chưa loại chèn ép*" }
+```
+
 ## Bệnh lý thường gặp gây tiểu máu
 
 Khi **tiểu máu (đặc biệt là tiểu máu đại thể rầm rộ hoặc tiểu máu kéo dài)** trở thành **triệu chứng chính/hằng định (nghĩa là hễ mắc bệnh đó thì gần như chắc chắn sẽ tiểu máu và là lý do chính khiến bệnh nhân đi khám)** , trong y khoa sẽ chia thành 2 nhóm nguyên nhân cốt lõi: **Nguồn gốc từ Cầu thận** và **Nguồn gốc từ Đường tiết niệu (ngoài cầu thận)** .
