@@ -1,4 +1,0 @@
-{"ts":{"physical_ms":1797231600142,"logical":0,"actor":"01M9SND8BGVVRX739ZXNE4ZZVG"},"actor":"01M9SND8BGVVRX739ZXNE4ZZVG","op":{"Create":{"node":"7CPMSEJQMQYY97CPKKEKM7AKYT","parent":"00000000000000000000000000","position":"a"}}}
-{"ts":{"physical_ms":1797231600143,"logical":0,"actor":"01M9SND8BGVVRX739ZXNE4ZZVG"},"actor":"01M9SND8BGVVRX739ZXNE4ZZVG","op":{"SetProp":{"node":"7CPMSEJQMQYY97CPKKEKM7AKYT","key":"page-slug","value":{"Text":"2026-12-14"},"old_value":null}}}
-{"ts":{"physical_ms":1797231600143,"logical":1,"actor":"01M9SND8BGVVRX739ZXNE4ZZVG"},"actor":"01M9SND8BGVVRX739ZXNE4ZZVG","op":{"SetProp":{"node":"7CPMSEJQMQYY97CPKKEKM7AKYT","key":"page-kind","value":{"Text":"journal"},"old_value":null}}}
-{"ts":{"physical_ms":1797231956737,"logical":0,"actor":"01M9SND8BGVVRX739ZXNE4ZZVG"},"actor":"01M9SND8BGVVRX739ZXNE4ZZVG","op":{"Create":{"node":"01M9SNYMR105ERW661CZY4F6JZ","parent":"7CPMSEJQMQYY97CPKKEKM7AKYT","position":"a"}}}
