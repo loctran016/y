@@ -1,4 +1,4 @@
-## Hướng dẫn tiếp cận các triệu chứng trên BN có nền THA
+## Tăng huyết áp
 
 Theo tôi, nên **bắt đầu từ triệu chứng, chưa bắt đầu từ huyết áp**. Cứ lập chẩn đoán phân biệt cho đau ngực hay khó thở như bình thường, rồi với mỗi nguyên nhân mới hỏi nó liên quan thế nào với tăng huyết áp. Làm ngược lại rất dễ quy mọi thứ cho "tại huyết áp".
 
@@ -343,7 +343,7 @@ Trong giáo trình của bạn, bài tăng huyết áp đã có bảng biến ch
 
 Khi chuyển sang lập ma trận, bạn muốn đi **từng triệu chứng một** (bắt đầu với đau ngực), hay làm **một bảng khung chung** cho mọi triệu chứng trên nền tăng huyết áp trước?
 
-## Đau ngực
+### Đau ngực
 
 Chạy thử với bệnh nhân **có tăng huyết áp, vào vì đau ngực**. Dấu * là ý tôi bổ sung ngoài hai giáo trình.
 
