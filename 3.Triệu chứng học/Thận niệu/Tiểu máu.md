@@ -1,3 +1,378 @@
+## Nguyên nhân tiểu máu
+
+```matrix
+title: "Nguyên nhân tiểu máu"
+note: "Chấm đầu cột: đỏ = cấp, xanh dương = mạn, xám = sách chưa nêu rõ. Dấu * = tự suy luận, không có trong sách, chưa tra nguồn ngoài."
+layout: { head: 92, min: 720 }
+tabs:
+  - label: "Trước / ngoài cầu thận"
+    sub: "mạch máu, thận, đường tiết niệu"
+    default: true
+    sections:
+      - title: "1. Cả nhóm"
+        columns:
+          - { id: ngoai, label: "Ngoài cầu thận" }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              ngoai:
+                - { k: LS, t: "Máu cục hoặc sợi máu: gần như chắc chắn từ đường tiết niệu" }
+                - { k: CLS, t: "Hình ảnh học hoặc soi bàng quang thấy tổn thương giải thích được" }
+          - name: "Đặc điểm"
+            cells:
+              ngoai:
+                - { k: LS, t: "Đầu hoặc cuối dòng, có thể toàn dòng nếu nặng hoặc tại thận; hồng, đỏ tươi" }
+                - { k: LS, t: "Kích thích đường tiểu dưới, cơn đau quặn thận, bí tiểu" }
+                - { k: LS, t: "Tiền căn nhiễm trùng tiểu, sỏi, lạm dụng giảm đau, chấn thương, nguy cơ ung thư" }
+                - { k: CLS, t: "Hồng cầu đồng dạng (tròn đều hoặc gai đều), không trụ hồng cầu" }
+                - { k: CLS, t: "Đạm niệu ít gặp, < 1 g/L khi tiểu máu nhiều" }
+          - name: "Loại trừ"
+            cells:
+              ngoai:
+                - { k: LS, t: "Không có yếu tố chắc chắn; toàn dòng vẫn có thể ngoài cầu thận" }
+                - { k: CLS, t: "Hình ảnh học âm tính chưa loại được: cần soi bàng quang" }
+      - title: "2. Trước cầu thận: đông máu, mạch máu"
+        columns:
+          - { id: dong-mau, label: "Rối loạn đông máu", sub: "Chưa rõ", dot: gray }
+          - { id: tac-mach, label: "Tắc mạch thận", sub: "Cấp", dot: red }
+          - { id: di-dang, label: "Dị dạng, rò, phình mạch", sub: "Chưa rõ", dot: gray }
+          - { id: tha, label: "THA ác tính", sub: "Cấp", dot: red }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              dong-mau: "chưa nêu"
+              tac-mach:
+                - { k: CLS, t: "CTA / MRA: tắc hẹp động mạch thận" }
+                - { k: CLS, t: "Siêu âm mạch máu: huyết khối tĩnh mạch thận" }
+              di-dang:
+                - { k: CLS, t: "CTA / MRA thấy rò động tĩnh mạch, túi phình, u mạch" }
+              tha:
+                - { k: LS, t: "THA độ 3" }
+                - { k: CLS, t: "Đáy mắt xuất huyết võng mạc và/hoặc phù gai" }
+          - name: "Đặc điểm"
+            cells:
+              dong-mau:
+                - { k: LS, t: "Hemophilia, quá liều aspirin, heparin, warfarin" }
+                - { k: LS, t: "Thường kèm xuất huyết nơi khác" }
+              tac-mach:
+                - { k: LS, t: "Đau hông lưng cấp kèm tiểu máu" }
+                - { k: LS, t: "Huyết khối tĩnh mạch: biến chứng của hội chứng thận hư" }
+              di-dang:
+                - { k: CLS, t: "Nghĩ đến khi tiểu máu không rõ nguyên nhân" }
+              tha:
+                - { k: LS, t: "Đau đầu, suy tim, dấu thần kinh" }
+                - { k: CLS, t: "Hồng cầu, protein niệu có khi (+), hiếm trụ hồng cầu" }
+          - name: "Loại trừ"
+            cells:
+              dong-mau:
+                - { k: LS, t: "Đang dùng kháng đông KHÔNG loại nguyên nhân khác, vẫn phải tầm soát" }
+              tac-mach: "chưa nêu"
+              di-dang: "chưa nêu"
+              tha:
+                - { k: LS, t: "Huyết áp không tăng nặng thì không nghĩ đến*" }
+      - title: "3. Thận"
+        columns:
+          - { id: vdbt, label: "Viêm đài bể thận cấp", sub: "Cấp", dot: red }
+          - { id: lao, label: "Lao niệu", sub: "Chưa rõ", dot: gray }
+          - { id: u-than, label: "U thận", sub: "Chưa rõ", dot: gray }
+          - { id: da-nang, label: "Thận đa nang", sub: "Mạn", dot: blue }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              vdbt:
+                - { k: LS, t: "Triệu chứng kèm bạch cầu niệu, vi trùng niệu (≥ 2/3 tiêu chuẩn)" }
+                - { k: CLS, t: "Cấy ≥ 10^4 khúm/mL (nữ, không phức tạp)" }
+              lao:
+                - { k: CLS, t: "Soi Ziehl-Neelsen, cấy Loewenstein hoặc PCR lao nước tiểu" }
+              u-than:
+                - { k: CLS, t: "CT / MRI thấy khối u" }
+              da-nang:
+                - { k: CLS, t: "Siêu âm: thận lớn, nhiều nang, mất ranh vỏ tủy" }
+          - name: "Đặc điểm"
+            cells:
+              vdbt:
+                - { k: LS, t: "Sốt cao lạnh run, đau góc sườn lưng, rung thận (+)" }
+                - { k: CLS, t: "Bạch cầu niệu, trụ bạch cầu" }
+              lao:
+                - { k: LS, t: "Gầy suy kiệt, gia đình có người lao, tổn thương mào tinh" }
+                - { k: CLS, t: "Tiểu bạch cầu vô khuẩn" }
+              u-than:
+                - { k: LS, t: "> 35 tuổi, nam, hút thuốc, aristolochic acid; thiếu máu" }
+              da-nang:
+                - { k: LS, t: "Di truyền trội; đau hông lưng; tiểu máu sau gắng sức; THA sớm" }
+                - { k: CLS, t: "Có thể kèm nang gan, nang tụy" }
+          - name: "Loại trừ"
+            cells:
+              vdbt:
+                - { k: LS, t: "Không sốt ở người già, đái tháo đường KHÔNG loại trừ" }
+              lao:
+                - { k: CLS, t: "Cấy nước tiểu thường âm tính không loại được lao*" }
+              u-than:
+                - { k: CLS, t: "Siêu âm không phân biệt lành, ác (trừ angiomyolipoma)" }
+                - { k: CLS, t: "CT có thể bỏ sót u nhỏ" }
+              da-nang:
+                - { k: LS, t: "Khoảng 5% không có tiền căn gia đình" }
+      - title: "4. Thận: mô kẽ, chấn thương, gắng sức"
+        columns:
+          - { id: mo-ke, label: "Viêm mô kẽ thận cấp", sub: "Cấp", dot: red }
+          - { id: nhu, label: "Hoại tử nhú thận", sub: "Chưa rõ", dot: gray }
+          - { id: chan-thuong, label: "Chấn thương, thủ thuật", sub: "Cấp", dot: red }
+          - { id: gang-suc, label: "Gắng sức", sub: "Cấp", dot: red }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              mo-ke:
+                - { k: CLS, t: "Sinh thiết thận" }
+              nhu:
+                - { k: CLS, t: "Siêu âm, chụp đài bể thận ngược dòng cản quang" }
+              chan-thuong:
+                - { k: CLS, t: "CT / MRI thấy tổn thương" }
+              gang-suc:
+                - { k: CLS, t: "Thử lại sau nghỉ 4-6 tuần thấy hết tiểu máu" }
+          - name: "Đặc điểm"
+            cells:
+              mo-ke:
+                - { k: LS, t: "Dùng thuốc (kháng sinh, NSAIDs); sốt, phát ban, đau khớp" }
+                - { k: CLS, t: "Bạch cầu ái toan máu và niệu, trụ bạch cầu" }
+              nhu:
+                - { k: LS, t: "Lạm dụng giảm đau, đái tháo đường, hồng cầu hình liềm, ghép thận" }
+              chan-thuong:
+                - { k: LS, t: "Té ngã, va đập, đặt thông tiểu, soi bàng quang" }
+              gang-suc:
+                - { k: LS, t: "Sau vận động nặng, lành tính, thoáng qua" }
+          - name: "Loại trừ"
+            cells:
+              mo-ke:
+                - { k: LS, t: "Chỉ khoảng 30% đủ tam chứng: thiếu không loại trừ" }
+              nhu: "chưa nêu"
+              chan-thuong: "chưa nêu"
+              gang-suc:
+                - { k: CLS, t: "Còn tiểu máu sau nghỉ: phải tìm nguyên nhân khác*" }
+      - title: "5. Niệu quản, bàng quang"
+        columns:
+          - { id: soi, label: "Sỏi niệu", sub: "Chưa rõ", dot: gray }
+          - { id: vbq, label: "Viêm bàng quang cấp", sub: "Cấp", dot: red }
+          - { id: vbq-xh, label: "VBQ xuất huyết", sub: "Chưa rõ", dot: gray }
+          - { id: u-bq, label: "U bàng quang", sub: "Chưa rõ", dot: gray }
+          - { id: san, label: "Sán máng", sub: "Chưa rõ", dot: gray }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              soi:
+                - { k: LS, t: "Tiểu ra sỏi" }
+                - { k: CLS, t: "Thấy sỏi trên KUB, siêu âm, CT" }
+              vbq:
+                - { k: CLS, t: "Triệu chứng kèm cấy ≥ 10^3 khúm/mL (nữ)" }
+              vbq-xh:
+                - { k: CLS, t: "Soi bàng quang" }
+              u-bq:
+                - { k: CLS, t: "Soi bàng quang thấy u" }
+              san: "chưa nêu"
+          - name: "Đặc điểm"
+            cells:
+              soi:
+                - { k: LS, t: "Đau quặn thận lan bẹn đùi, tiền căn sỏi" }
+                - { k: CLS, t: "Có thể tăng canxi, acid uric niệu" }
+              vbq:
+                - { k: LS, t: "Gắt buốt, lắt nhắt, đau hạ vị, máu cuối dòng, không sốt" }
+                - { k: CLS, t: "Bạch cầu niệu, nitrite (+)" }
+              vbq-xh:
+                - { k: LS, t: "Cyclophosphamide, xạ trị vùng chậu" }
+              u-bq:
+                - { k: LS, t: "Lớn tuổi, thuốc lá, hóa chất nhuộm; máu cục" }
+                - { k: CLS, t: "Tế bào học nước tiểu tìm tế bào ác" }
+              san:
+                - { k: LS, t: "Schistosoma haematobium; viêm bàng quang, niệu đạo; có thể gây ung thư" }
+          - name: "Loại trừ"
+            cells:
+              soi:
+                - { k: CLS, t: "KUB âm tính không loại được sỏi không cản quang*" }
+              vbq:
+                - { k: CLS, t: "Nitrite và leukocyte esterase đều âm: tìm nguyên nhân khác, cấy (thai phụ: không loại trừ)" }
+              vbq-xh: "chưa nêu"
+              u-bq:
+                - { k: CLS, t: "Hình ảnh học âm tính không loại: soi bàng quang" }
+              san: "chưa nêu"
+      - title: "6. Niệu đạo, tiền liệt tuyến"
+        columns:
+          - { id: nieu-dao, label: "Viêm niệu đạo cấp", sub: "Cấp", dot: red }
+          - { id: vtlt, label: "Viêm tiền liệt tuyến cấp", sub: "Cấp", dot: red }
+          - { id: u-tlt, label: "Phì đại, u tiền liệt tuyến", sub: "Chưa rõ", dot: gray }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              nieu-dao: "chưa nêu"
+              vtlt: "chưa nêu"
+              u-tlt:
+                - { k: CLS, t: "Siêu âm, soi bàng quang phát hiện" }
+          - name: "Đặc điểm"
+            cells:
+              nieu-dao:
+                - { k: LS, t: "Hội chứng niệu đạo cấp, tiểu đục đầu dòng" }
+                - { k: LS, t: "Chlamydia, lậu, Herpes simplex" }
+              vtlt:
+                - { k: LS, t: "Sốt cao lạnh run, đau gần hậu môn, tuyến sưng nóng đau" }
+                - { k: LS, t: "Thể mạn: nhiễm trùng tiểu tái phát" }
+              u-tlt:
+                - { k: LS, t: "Nam > 50 tuổi, tiểu ngập ngừng, tia yếu" }
+          - name: "Loại trừ"
+            cells:
+              nieu-dao: "chưa nêu"
+              vtlt: "chưa nêu"
+              u-tlt: "chưa nêu"
+  - label: "Tại cầu thận"
+    sub: "bệnh cầu thận nguyên phát, thứ phát"
+    caption: "Ít gây tiểu máu, không nghĩ đầu tiên: đái tháo đường (tiểu đạm đơn thuần), sang thương tối thiểu (cặn lắng thường bình thường), bệnh cầu thận màng."
+    sections:
+      - title: "1. Cả nhóm"
+        columns:
+          - { id: cau-than, label: "Tại cầu thận" }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              cau-than:
+                - { k: CLS, t: "Trụ hồng cầu" }
+                - { k: CLS, t: "Hồng cầu biến dạng > 80%, acanthocyte ≥ 5%" }
+          - name: "Đặc điểm"
+            cells:
+              cau-than:
+                - { k: LS, t: "Toàn dòng; đỏ sậm, nâu, màu coca" }
+                - { k: LS, t: "Phù, THA, tiểu ít, đau hông lưng nhẹ" }
+                - { k: LS, t: "Tiền căn nhiễm trùng hầu họng, da; gia đình có bệnh thận" }
+                - { k: CLS, t: "Đạm niệu > 1-2 g/L; giảm chức năng thận khi viêm hoạt tính cao" }
+          - name: "Loại trừ"
+            cells:
+              cau-than:
+                - { k: LS, t: "Máu cục hầu như không gặp, nhưng không loại được (bệnh thận IgA)" }
+                - { k: CLS, t: "Không đạm niệu không loại được (tiểu máu đơn độc)" }
+      - title: "2. Tiểu máu đơn độc hoặc tái phát"
+        columns:
+          - { id: iga, label: "Bệnh thận IgA", sub: "Mạn, có đợt cấp", dot: blue }
+          - { id: mdm, label: "Màng đáy mỏng", sub: "Chưa rõ", dot: gray }
+          - { id: alport, label: "Alport", sub: "Mạn, tiến triển", dot: blue }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              iga:
+                - { k: CLS, t: "Sinh thiết: lắng đọng ưu thế IgA ở gian mạch" }
+              mdm:
+                - { k: CLS, t: "Mô bệnh học: màng đáy cầu thận mỏng" }
+              alport: "chưa nêu"
+          - name: "Đặc điểm"
+            cells:
+              iga:
+                - { k: LS, t: "Tiểu máu đại thể ngay sau nhiễm trùng hô hấp trên hoặc tiêu hóa" }
+                - { k: LS, t: "Hay gặp 20-30 tuổi, nam > nữ" }
+                - { k: CLS, t: "IgA máu tăng (khoảng 30%); C3, C4 bình thường" }
+              mdm:
+                - { k: LS, t: "Có tính gia đình, tiên lượng tốt, hiếm suy thận" }
+                - { k: CLS, t: "Tiểu máu đơn độc kéo dài" }
+              alport:
+                - { k: LS, t: "Di truyền; điếc, giảm thị lực" }
+                - { k: CLS, t: "Tiểu đạm, giảm chức năng thận; có thể phân tích gen" }
+          - name: "Loại trừ"
+            cells:
+              iga:
+                - { k: CLS, t: "IgA máu bình thường không loại trừ" }
+              mdm: "không có yếu tố chắc chắn"
+              alport: "không có yếu tố chắc chắn"
+      - title: "3. Viêm thận cấp, tiến triển nhanh"
+        columns:
+          - { id: hau-nhiem, label: "Hậu nhiễm liên cầu", sub: "Cấp", dot: red }
+          - { id: gbm, label: "Goodpasture", sub: "Cấp", dot: red }
+          - { id: anca, label: "Viêm mạch ANCA", sub: "Cấp", dot: red }
+          - { id: vntm, label: "Do viêm nội tâm mạc", sub: "Cấp", dot: red }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              hau-nhiem:
+                - { k: LS, t: "Bệnh cảnh điển hình là đủ, không cần sinh thiết" }
+              gbm:
+                - { k: LS, t: "Ho ra máu kèm viêm cầu thận tiến triển nhanh" }
+                - { k: CLS, t: "Anti-GBM nồng độ cao" }
+              anca:
+                - { k: LS, t: "Triệu chứng toàn thân của viêm mạch" }
+                - { k: CLS, t: "ANCA cao, cấy máu âm, sinh thiết cơ quan khác có viêm mạch" }
+              vntm: "chưa nêu"
+          - name: "Đặc điểm"
+            cells:
+              hau-nhiem:
+                - { k: LS, t: "1-2 tuần sau viêm họng, viêm da; hay gặp trẻ 2-6 tuổi" }
+                - { k: LS, t: "Phù, THA, tiểu ít" }
+                - { k: CLS, t: "ASO, C3 giảm, C4 bình thường" }
+              gbm:
+                - { k: LS, t: "Xuất huyết phổi" }
+                - { k: CLS, t: "Viêm cầu thận liềm; đôi khi ANCA (+)" }
+              anca:
+                - { k: LS, t: "Wegener: tổn thương hô hấp trên và dưới" }
+                - { k: CLS, t: "c-ANCA (Wegener); p-ANCA (viêm đa động mạch vi thể)" }
+              vntm:
+                - { k: LS, t: "Âm thổi ở tim, dấu nhiễm khuẩn huyết" }
+                - { k: CLS, t: "Cấy máu; C3 giảm, C4 bình thường" }
+          - name: "Loại trừ"
+            cells:
+              hau-nhiem:
+                - { k: CLS, t: "Không điển hình hoặc không cải thiện: sinh thiết để phân biệt IgA, tăng sinh màng, liềm" }
+              gbm: "chưa nêu"
+              anca: "chưa nêu"
+              vntm: "chưa nêu"
+      - title: "4. Bệnh hệ thống"
+        columns:
+          - { id: lupus, label: "Viêm thận lupus", sub: "Mạn, từng đợt", dot: blue }
+          - { id: hsp, label: "Henoch-Schönlein", sub: "Chưa rõ", dot: gray }
+          - { id: hus, label: "HUS / TTP", sub: "Cấp", dot: red }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              lupus:
+                - { k: LS, t: "Đã đủ tiêu chuẩn chẩn đoán lupus" }
+                - { k: CLS, t: "Đạm > 0,5 g/24 giờ, trụ hồng cầu, hoặc sinh thiết phù hợp kèm ANA / anti-dsDNA (+)" }
+              hsp: "chưa nêu"
+              hus:
+                - { k: CLS, t: "Thiếu máu, giảm tiểu cầu, mảnh vỡ hồng cầu, LDH tăng; sinh thiết thận" }
+          - name: "Đặc điểm"
+            cells:
+              lupus:
+                - { k: LS, t: "Nữ tuổi sinh đẻ; hồng ban, đau khớp, loét miệng" }
+                - { k: CLS, t: "C3, C4 giảm" }
+              hsp:
+                - { k: LS, t: "Ban xuất huyết, đau bụng, viêm khớp" }
+                - { k: CLS, t: "IgA máu tăng (khoảng 30%); C3, C4 bình thường" }
+              hus:
+                - { k: LS, t: "Đau bụng, nhiễm khuẩn tiêu hóa, bầm máu, dấu thần kinh" }
+          - name: "Loại trừ"
+            cells:
+              lupus: "chưa nêu"
+              hsp: "chưa nêu"
+              hus:
+                - { k: CLS, t: "Nước tiểu bình thường không loại trừ" }
+      - title: "5. Tổn thương mô học khác"
+        columns:
+          - { id: mpgn, label: "VCT tăng sinh màng", sub: "Chưa rõ", dot: gray }
+          - { id: fsgs, label: "Xơ chai khu trú từng vùng", sub: "Mạn", dot: blue }
+        rows:
+          - name: "Khẳng định"
+            cells:
+              mpgn:
+                - { k: CLS, t: "Sinh thiết: dày màng đáy, tăng sinh gian mạch và nội mô" }
+              fsgs:
+                - { k: CLS, t: "Sinh thiết: xơ hóa từng vùng ở một số cầu thận" }
+          - name: "Đặc điểm"
+            cells:
+              mpgn:
+                - { k: LS, t: "Trẻ 8-16 tuổi; thường sau nhiễm khuẩn hô hấp trên" }
+                - { k: LS, t: "Thứ phát: HBV, HCV, lupus" }
+                - { k: CLS, t: "C3 giảm" }
+              fsgs:
+                - { k: LS, t: "Khởi phát từ từ; THA, suy thận; HIV, béo phì" }
+                - { k: CLS, t: "Bổ thể bình thường" }
+          - name: "Loại trừ"
+            cells:
+              mpgn: "chưa nêu"
+              fsgs:
+                - { k: CLS, t: "Sinh thiết không đủ sâu dễ lầm sang thương tối thiểu" }
+```
+
 ## Bệnh lý thường gặp gây tiểu máu
 
 Khi **tiểu máu (đặc biệt là tiểu máu đại thể rầm rộ hoặc tiểu máu kéo dài)** trở thành **triệu chứng chính/hằng định (nghĩa là hễ mắc bệnh đó thì gần như chắc chắn sẽ tiểu máu và là lý do chính khiến bệnh nhân đi khám)** , trong y khoa sẽ chia thành 2 nhóm nguyên nhân cốt lõi: **Nguồn gốc từ Cầu thận** và **Nguồn gốc từ Đường tiết niệu (ngoài cầu thận)** .
