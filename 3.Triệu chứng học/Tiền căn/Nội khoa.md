@@ -894,7 +894,7 @@ tabs:
             - "Mô bệnh, miễn dịch huỳnh quang → loại lupus, ung thư da*"
 ```
 
-### 1. Nguồn đã sử dụng
+### Nguồn đã sử dụng
 
 - **Hai giáo trình ĐHYD TP.HCM đính kèm** (các ý không có `*`): báng bụng và SAAG, tràn dịch màng phổi và ADA, ho và ho ra máu, tắc nghẽn hô hấp, tiểu máu và tiểu mủ, vàng da, hạch to. Sách không có chương riêng về lao.
 - **QĐ 162/QĐ-BYT ngày 19/01/2024**: văn bản này thay thế QĐ 1314/QĐ-BYT năm 2020. Lần tra cứu vừa rồi mình không thấy bản nào thay thế nó.
@@ -902,7 +902,7 @@ tabs:
 
 Mình **chưa đối chiếu từng ý** với toàn văn QĐ 162, WHO hay Harrison. Vì vậy `*` nghĩa là "ngoài sách, cần kiểm lại", không phải "đã kiểm chứng ở nguồn ngoài".
 
-### 2. Ý `*` cần kiểm lại và phần đã điều chỉnh
+### Ý `*` cần kiểm lại và phần đã điều chỉnh
 
 | Nhóm ý `*` | Nguồn nên đối chiếu |
 |---|---|
@@ -915,7 +915,7 @@ Mình **chưa đối chiếu từng ý** với toàn văn QĐ 162, WHO hay Harri
 - **Đổi tên:** "tràn dịch cấp" màng ngoài tim thành "tràn dịch", vì lao thường diễn tiến bán cấp.
 - **Chưa đưa vào:** lao tủy và màng nhện tủy, lao mắt, lao tai – xương chũm, lao vú, lao trẻ em, hội chứng viêm phục hồi miễn dịch (IRIS).
 
-### 3. Bẫy cận lâm sàng cần nhớ
+### Bẫy cận lâm sàng cần nhớ
 
 **Âm tính không loại trừ lao**
 - AFB, Xpert, cấy ở dịch màng phổi, màng bụng, DNT và mô ít vi khuẩn.
