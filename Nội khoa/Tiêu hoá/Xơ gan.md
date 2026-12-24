@@ -2,7 +2,7 @@
 
 Dấu * là ý ngoài hai giáo trình của bạn, nên đối chiếu thêm.
 
-## 1. Khi nào nghĩ đến xơ gan
+## Khi nào nghĩ đến xơ gan
 
 | | Lâm sàng | Cận lâm sàng |
 |---|---|---|
@@ -13,7 +13,7 @@ Gợi ý thêm: AST > ALT, globulin tăng, A/G đảo ngược.
 
 **Bẫy:** xơ gan còn bù có thể không có triệu chứng, men gan cũng có thể bình thường.
 
-## 2. Chẩn đoán xác định
+## Chẩn đoán xác định
 
 - **Tiêu chuẩn vàng** là sinh thiết (xơ hóa lan tỏa và nốt tái tạo), nhưng xâm lấn.
 - **Thực tế** phối hợp hội chứng suy tế bào gan, tăng áp cửa và hình ảnh (gan bờ không đều, teo, lách to, dịch ổ bụng).
@@ -31,7 +31,7 @@ Gợi ý thêm: AST > ALT, globulin tăng, A/G đảo ngược.
 
 A: 5–6, B: 7–9, C: 10–15.
 
-## 3. Chẩn đoán nguyên nhân
+## Chẩn đoán nguyên nhân
 
 **Tìm trước (thường gặp)**
 
@@ -50,7 +50,7 @@ A: 5–6, B: 7–9, C: 10–15.
 
 Một người có thể có nhiều nguyên nhân cùng lúc, nên tìm được một vẫn cần rà các nguyên nhân thường gặp còn lại.
 
-## 4. Biến chứng cần theo dõi
+## Biến chứng cần theo dõi
 
 | Biến chứng | Phát hiện | Theo dõi / chẩn đoán |
 |---|---|---|
