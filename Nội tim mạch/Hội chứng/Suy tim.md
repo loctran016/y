@@ -1,339 +1,573 @@
-## Lâm sàng suy tim
-
-Các TCCN của suy tim thường gặp là khó thở và đau ngực, ngoài ra còn có thể có **Phù ngoại biên:** Phù mềm, ấn lõm, đối xứng `2` bên cẳng chân/cổ chân, tăng về chiều tối và Cảm giác đầy bụng, chán ăn, đau hạ sườn phải (do gan sung huyết).
-
-### Khó thở
-
-TCCN đặc hiệu và giá trị nhất của suy tim là Khó thở khi gắng sức diễn tiền thành Khó thở khi nằm (Orthopnea) và Khó thở kịch phát về đêm (PND).
-
-:::details{summary="Sinh lý bệnh Khó thở khi nằm và kịch phát về đêm (PND)"}
-
-- **Tái phân bố dịch khi nằm:** Khi bệnh nhân nằm ngủ, lượng dịch tích tụ ở hai chi dưới và các nội tạng tái phân bố dồn về tuần hoàn trung tâm, làm gia tăng đột ngột thể tích máu trở về tim trái.
-- **Thoát dịch vào mô kẽ (Phù mô kẽ cấp):** Thất trái bị suy không tống hết lượng máu này khiến áp lực trong các tĩnh mạch và mao mạch phổi tăng vọt, đẩy dịch thấm thoát ra ngoài lòng mạch vào **khoảng mô kẽ** quanh phế quản và phế nang.
-- **Kích hoạt cơn PND:** Tình trạng phù nề mô kẽ làm tăng sức cản đường thở và gây co thắt phế quản thứ phát (hiện tượng _"hen tim"_). Điều này kích thích trung tâm hô hấp khiến bệnh nhân **đột ngột tỉnh giấc sau khi ngủ 1 – 3 giờ** trong tình trạng ho, khò khè, ngộp thở và bắt buộc phải ngồi dậy buông thõng hai chân xuống giường để giảm lượng máu dồn về tim.
-
-:::
-
-### Đau ngực thứ phát trong suy tim
-
-Sự khác biệt giữa **Đau ngực thứ phát trong suy tim** với **Cơn đau thắt ngực ổn định** và **Cơn đau thắt ngực không ổn định** nằm ở **bản chất tổn thương nguyên phát**, **cơ chế sinh lý bệnh** và **triệu chứng lâm sàng kèm theo**.
-
-SO SÁNH BẢN CHẤT & CƠ CHẾ SINH LÝ BỆNH
-
-| Tiêu chí | Cơn đau thắt ngực ỔN ĐỊNH | Cơn đau thắt ngực KHÔNG ỔN ĐỊNH | Đau ngực THỨ PHÁT trong SUY TIM |
-| :--- | :--- | :--- | :--- |
-| **Bản chất nguyên phát** | **Mảng xơ vữa cố định** làm hẹp lòng động mạch vành (thường `≥ 70%`). | **Nứt vỡ/loét mảng xơ vữa** `→` hình thành huyết khối gây tắc nghẽn cấp tính (không hoàn toàn). | **Không nhất thiết do hẹp/tắc mạch vành nguyên phát**, mà do hậu quả huyết động và biến chứng của suy tim. |
-| **Cơ chế thiếu máu / gây đau** | **Mất cân bằng Cung - Cầu O<sub>2</sub> khi gắng sức**: Nhu cầu `O₂` cơ tim tăng nhưng mạch vành bị hẹp không dãn ra đủ. | **Giảm đột ngột dòng máu mạch vành**: Do huyết khối tụ lại trên mảng xơ vữa bị tổn thương. | **Tăng áp lực thất & Biến chứng ngoại biên**: <br>• LVEDP tăng chèn ép mạch máu dưới nội tâm mạc.<br>• Nhịp nhanh rút ngắn thời gian tâm trương.<br>• Căng bao Glisson gan, tràn dịch màng phổi/tim, thuyên tắc phổi. |
-
- BẢNG PHÂN BIỆT ĐẶC ĐIỂM LÂM SÀNG
-
-| Đặc điểm lâm sàng | Cơn đau thắt ngực ỔN ĐỊNH | Cơn đau thắt ngực KHÔNG ỔN ĐỊNH | Đau ngực THỨ PHÁT trong SUY TIM |
-| :--- | :--- | :--- | :--- |
-| **Hoàn cảnh khởi phát** | **Dự đoán được**: Khi gắng sức, căng thẳng tâm lý, thời tiết lạnh, sau ăn no. | **Bất ngờ / Đột ngột**: Xảy ra cả khi nghỉ ngơi, khi đang ngủ, hoặc khi gắng sức rất nhẹ. | **Thay đổi theo tư thế & tình trạng sung huyết**: Đau/nặng ngực khi nằm phẳng (orthopnea), khi vận động hoặc sau ho dai dẳng. |
-| **Thời gian kéo dài** | **Ngắn** (thường `< 5 - 10` phút, dưới 15 phút). | **Kéo dài hơn** (thường `> 15 - 20` phút hoặc diễn tiến tăng dần). | **Dai dẳng hoặc kéo dài** tùy nguyên nhân (đau tức hạ sườn phải dai dẳng do gan to; đau kiểu màng phổi kéo dài). |
-| **Đáp ứng với nghỉ ngơi / Nitroglycerin** | **Đáp ứng tốt**: Đau dịu nhanh sau 3–5 phút nghỉ ngơi hoặc ngậm Nitroglycerin. | **Đáp ứng kém hoặc không đáp ứng** với nghỉ ngơi / Nitroglycerin. | **Đáp ứng tốt với điều trị Suy tim / Lợi tiểu**: Đau ngực/nặng ngực giảm rõ khi dùng lợi tiểu xả bớt thể tích, giảm LVEDP hoặc hạ nhịp tim. |
-| **Triệu chứng kèm theo** | Thường **không có hoặc nhẹ** (khó thở nhẹ). | **Rầm rộ phản ứng giao cảm**: Vã mồ hôi hột, lo âu, bứt rứt, da tái nhợt, hoảng sợ. | **Rõ rệt dấu hiệu Sung huyết & Tải thể tích**: Khó thở kịch phát về đêm (PND), tĩnh mạch cổ nổi, gan to, ấn lõm phù 2 chân, ran ẩm đáy phổi. |
-
-1. **Một bệnh nhân suy tim có thể bị CẢ HAI:** Suy tim mạn tính do bệnh mạch vành (HCVM) hoàn toàn có thể xuất hiện thêm **đợt đau thắt ngực không ổn định / Nhồi máu cơ tim cấp** đóng vai trò là **yếu tố thúc đẩy** làm suy tim mất bù cấp.
-2. **Khác biệt về hướng xử trí:**
-   - **Cơn đau thắt ngực không ổn định:** Cần quản lý theo phác đồ **Hội chứng vành cấp (ACS)** (thử hs-Troponin động học, ECG lặp lại, kháng đông, kháng tiểu cầu kép, can thiệp mạch vành khẩn).
-   - **Đau ngực thứ phát do suy tim:** Xử trí trọng tâm là **tối ưu hóa điều trị suy tim và giải quyết yếu tố hậu quả** (dùng lợi tiểu giảm áp lực LVEDP, chẹn beta kiểm soát tần số thất, chọc dò dịch màng phổi/màng tim nếu chèn ép, hoặc chống đông nếu có thuyên tắc phổi).
-
-:::details{summary="Sinh lý bệnh Đau ngực thứ phát trong suy tim"}
-
-Thiếu máu cơ tim dưới nội mạc do Tăng sức căng thành thất (Wall Stress):
-
-- Trong suy tim (đặc biệt là suy tim dãn buồng tim), áp lực cuối tâm trương thất trái (LVEDP) tăng cao kết hợp với thể tích buồng tim dãn rộng làm **tăng sức căng thành thất** (theo định luật Laplace).
-- Áp lực cao trong buồng tim chèn ép trực tiếp lên các mạch máu nhỏ nuôi vùng dưới nội mạc (subendocardium). Tình trạng này làm giảm tưới máu mạch vành thì tâm trương, gây ra cơn đau ngực do **thiếu máu cơ tim dưới nội mạc** mặc dù thân chính động mạch vành hoàn toàn không bị hẹp tắc.
-
-**Rối loạn chức năng Vi mạch cơ tim (Microvascular Dysfunction):**
-
-- Sự suy giảm khả năng co dãn của các động mạch vành kích thước nhỏ (cấp độ vi tuần hoàn) do rối loạn nội mạc và xơ hóa mô kẽ trong suy tim.
-
-**Tăng áp động mạch phổi thứ phát:**
-
-- Suy tim trái gây tăng áp lực ứ trệ về tĩnh mạch phổi `→` Tăng áp động mạch phổi thứ phát. Áp lực mạch phổi tăng cao làm tăng gánh nặng thất phải, gây thiếu máu cơ tim thất phải và bộc lộ cơn **đau ngực dưới xương ức kiểu đè ép** khi gắng sức.
-
-**Tràn dịch màng ngoài tim / Tràn dịch màng phổi thứ phát:**
-
-- Tình trạng quá tải thể tích và tăng áp lực tĩnh mạch hệ thống trong suy tim nặng có thể gây tràn dịch màng ngoài tim hoặc tràn dịch màng phổi. Bệnh nhân sẽ có cảm giác **đau nặng ngực âm ỉ** hoặc **đau ngực kiểu màng phổi** (đau nhói tăng lên khi hít sâu hoặc ho).
-
-**Gan to sung huyết (Căng bao Glisson):**
-
-- Suy tim phải gây ứ máu ngoại biên làm gan to nhanh và căng bao Glisson. Bệnh nhân thường cảm thấy đau tức vùng hạ sườn phải hoặc thượng vị, đôi khi mô tả nhầm thành đau ngực dưới.
-
-:::
-
-### Khám thực thể
-
-- **Khám tim:**
-  - **Tim to:** Mỏm tim đập lệch xuống dưới và ra ngoài đường trung đòn trái.
-  - **Tiếng Gallop T3:** Dấu hiệu thực thể có giá trị chẩn đoán suy tim rất cao (`LR+ = 11`), chỉ điểm tình trạng quá tải thể tích và tăng áp lực đổ đầy thất trái.
-  - Âm thổi tâm thu của hở van hai lá hoặc hở van ba lá cơ năng do dãn buồng tim.
-- **Khám phổi:** Ran ẩm, ran nổ hạt nhỏ rải rác `2` đáy phổi (do thoát dịch vào mô kẽ và phế nang).
-- **Khám hệ thống & Tĩnh mạch:**
-  - **Tĩnh mạch cổ nổi (`45°`):** Bộc lộ áp lực nhĩ phải tăng (`LR+ = 5,1`).
-  - **Phản hồi gan - tĩnh mạch cảnh (+):** Rất đặc hiệu cho suy tim (`LR+ = 6,4`).
-  - Gan to, đau nhẹ, báng bụng (cổ chướng) trong suy tim phải hoặc suy tim toàn bộ.
-
-- **Tĩnh mạch cảnh trong nổi:** Tĩnh mạch cảnh nổi ở tư thế nằm đầu cao 45°, **phản hồi bụng – tĩnh mạch cảnh dương tính**.
-- **Khám tim:**
-  - **Mỏm tim lệch:** Đập lệch xuống dưới và ra ngoài đường trung đòn trái (dấu hiệu tim to/dãn thất trái).
-  - **Tiếng T3 Gallop (Ngựa phi T3):** Nghe rõ ở mỏm tim, là dấu hiệu rất đặc hiệu gợi ý suy chức năng tâm thu thất trái nặng.
-  - **Âm thổi tâm thu:** Do hở van 2 lá hoặc van 3 lá cơ năng.
-- **Thăm khám phổi:**
-  - **Ran ẩm, ran nổ:** Xuất hiện rải rác ở 2 đáy phổi; trong phù phổi cấp ran ẩm dâng nhanh như sóng từ đáy lên đỉnh phổi.
-  - **Tràn dịch màng phổi:** Thường gặp ở cả 2 bên hoặc bên phải.
-- **Ứ dịch ngoại biên & Ổ bụng:**
-  - **Phù ngoại biên:** Phù mềm, ấn lõm, đối xứng 2 bên (thường ở mắt cá chân, cẳng chân; bệnh nhân nằm lâu thì phù vùng xương cùng).
-  - **Gan to:** Gan căng đau, bề mặt nhẵn, bờ tù; có thể đập theo nhịp tim nếu có hở van 3 lá đi kèm.
-  - **Báng bụng (Cổ trướng):** Xuất hiện ở giai đoạn muộn do tăng áp lực tĩnh mạch hệ thống.
-
-## Tiếp cận chẩn đoán suy tim
-
-### Tiêu chuẩn FRAMINGHAM
-
-| Tiêu chuẩn chính                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Tiêu chuẩn phụ                                                                                                                                                                                                               |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|    1. Khó thở kịch phát về đêm hoặc khó thở khi nằm.<br>2. Tĩnh mạch cảnh trong nổi.<br>3. Ran ở phổi.<br>4. Tim to (mỏm tim lệch ngoài).<br> _Khám: Sờ mỏm tim đập lệch xuống dưới và ra ngoài đường trung đòn trái.<br>_ CLS: Xác định bóng tim to trên X-quang ngực thẳng (chỉ số tim/lồng ngực > 0.5) hoặc dãn các buồng tim trên Siêu âm tim.<br>5. Phù phổi cấp.<br>_Khám: Bệnh nhân khó thở dữ dội, ho khạc đàm bọt hồng, nghe ran ẩm dâng nhanh khắp 2 phế trường.<br>_ CLS: Hình ảnh ứ huyết phế nang, đường Kerley B trên X-quang ngực thẳng; giảm severe trên Khí máu động mạch.<br>6. Tiếng T3 Gallop.<br>7. Tăng áp lực tĩnh mạch trung tâm (> 16 cmH_2O)) <br> _Khám: Ước lượng chiều cao cột máu tĩnh mạch cảnh trên góc xương ức + 5 cm.<br>_ CLS: Đo trực tiếp áp lực tĩnh mạch trung tâm (CVP) qua Catheter hoặc đo đường kính + độ xẹp tĩnh mạch chủ dưới (IVC) trên Siêu âm tim tại giường.<br>8. Phản hồi gan – tĩnh mạch cảnh dương tính. <br>* Khám: Ấn vùng hạ sườn phải (gan) trong 30–60 giây và nhìn tĩnh mạch cảnh nổi cao thêm > 3–4 cm. | 1. Phù mắt cá chân 2 bên.<br>  2. Ho về đêm.<br>  3. Khó thở khi gắng sức thông thường.<br>  4. Gan to.<br>  5. Tràn dịch màng phổi.<br>  6. Dung tích sống giảm 1/3 so với tối đa.<br>  7. Nhịp tim nhanh (> 120 lần/phút). |
-
-- **Tiêu chuẩn chính/phụ:** Giảm (> 4,5 kg) trong vòng 5 ngày điều trị đáp ứng với thuốc lợi tiểu.
-
-Chẩn đoán xác định Suy tim theo Framingham: Khi bệnh nhân thỏa mãn **2 tiêu chuẩn chính** HOẶC **1 tiêu chuẩn chính + 2 tiêu chuẩn phụ**.
-
----
-
-### Xác định suy tim Phải / Trái / Toàn bộ
-
-| Đặc điểm                 | Suy tim trái                                                                                    | Suy tim phải                                                                     |
-| :----------------------- | :---------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
-| **Triệu chứng nổi trội** | **Sung huyết phổi:** Khó thở khi gắng sức / nằm / kịch phát về đêm, ho về đêm, ho đàm bọt hồng. | **Sung huyết hệ thống:** Phù chi, gan to, tĩnh mạch cảnh nổi, báng bụng, mau no. |
-| **Khám tim & Phổi**      | Ran nổ/ẩm 2 đáy phổi, mỏm tim lệch ngoài, T3/T4 mỏm tim.                                        | Dấu nảy trước ngực, Harzer (+), T3/T4 bờ trái xương ức, âm thổi hở van 3 lá.     |
-
-- BN khó thở khi gắng sức, khi nằm đầu thấp, kèm khạc đàm bọt hồng, tiền căn ghi nhận có khó thở kịch phát về đêm. Ngược lại, BN không phù, gan lách không sờ chạm, không ghi nhận JVP, Harzer (-)
-  => Nghĩ nhiều suy tim trái
-
----
-
-### Phân độ chức năng NYHA (New York Heart Association)
-
-| Phân độ NYHA | Mức độ giới hạn hoạt động thể lực |
-| :--- | :--- |
-| **NYHA I** | **Không giới hạn** hoạt động thể lực. Vận động thể lực thông thường không gây mệt, hồi hộp hay khó thở. |
-| **NYHA II** | **Giới hạn nhẹ** hoạt động thể lực. Bệnh nhân thoải mái khi nghỉ ngơi. Vận động thể lực thông thường (leo cầu thang, đi bộ nhanh) gây mệt, khó thở. |
-| **NYHA III** | **Giới hạn đáng kể/rõ rệt** hoạt động thể lực. Bệnh nhân thoải mái khi nghỉ ngơi, nhưng **các hoạt động dưới mức thông thường (sinh hoạt nhẹ hằng ngày) đã gây mệt, khó thở**. |
-| **NYHA IV** | **Không thực hiện được bất kỳ hoạt động thể lực nào** mà không khó chịu. Triệu chứng suy tim xuất hiện ngay cả khi nghỉ ngơi. |
-
-_Lưu ý:_ Mặc dù trong lời khai bệnh nhân có thể dùng từ "nhẹ", nhưng khi các triệu chứng mệt/khó thở đã xuất hiện với **các hoạt động dưới mức thông thường (sinh hoạt cá nhân)** thì quy chuẩn lâm sàng xếp vào **NYHA III**.
-
-### Phân giai đoạn ACC/AHA (American College of Cardiology / American Heart Association)
-
-| Giai đoạn ACC/AHA | Tiêu chuẩn phân giai đoạn |
-| :--- | :--- |
-| **Giai đoạn A** | Có **nguy cơ cao suy tim** (THA, ĐTĐ, béo phì...), **chưa có** bệnh tim cấu trúc và **chưa từng có** triệu chứng suy tim. |
-| **Giai đoạn B** | **Có bệnh tim cấu trúc** (dày thất trái, dãn thất, NMCT cũ...), nhưng **chưa từng có** triệu chứng suy tim. |
-| **Giai đoạn C** | **Có bệnh tim cấu trúc** VÀ **đã hoặc đang có triệu chứng suy tim** lâm sàng. |
-| **Giai đoạn D** | **Suy tim giai đoạn cuối (kháng trị)**, triệu chứng rầm rộ khi nghỉ ngơi dù đã điều trị nội khoa tối ưu, cần can thiệp đặc biệt. |
-
-Phối hợp phần phân độ NYHA và ACC/AHA với chỉ số **LVEF trên siêu âm tim** để hoàn thiện đầy đủ chẩn đoán suy tim (HFrEF, HFmrEF hay HFpEF)
-
-## Nguyên nhân gây suy tim
-
-Các Nhóm Nguyên nhân Nguyên phát Thường gặp ở Bệnh cảnh Điển hình
-
-- Bệnh động mạch vành (Bệnh tim thiếu máu cục bộ): Là nguyên nhân hàng đầu (không đau ngực. Tiền căn bệnh mạch vành, rối loạn lipid máu, xơ vữa động mạch; Đề nghị CLS: ECG, NT-proBNP).
-- Tăng huyết áp: Tăng áp lực hậu tải mạn tính gây phì đại và dãn thất trái (tim to, mỏm tim lệch khi khám).
-- Bệnh van tim: Hẹp/hở van hai lá, hẹp/hở van động mạch chủ (âm thổi và tiếng tim).
-- Bệnh cơ tim: Bệnh cơ tim dãn nở, bệnh cơ tim phì đại.
-- Rối loạn nhịp mạn tính: Rung nhĩ đáp ứng thất nhanh kéo dài.
-- Bệnh màng ngoài tim: BN không đau ngực, không ghi nhận nhiễm siêu vi trước đợt bệnh này. Khám không ghi nhận sốt, không tiếng tim bất thường, không tiếng cọ màng ngoài tim. Tiền căn không ghi nhận bệnh tự miễn, ung thư.
-
-- Bệnh cơ tim: BN khó thở nhưng không đau thắt ngực. Khám ghi nhận mỏm tim lệch ngoài đường trung đòn trái #2cm. Siêu âm tuyến trước ghi nhận dày dãn thành thất trái nhưng cũng có thể được giải thích là biến chứng của tăng huyết áp
-  => Ít nghĩ nhưng không loại trừ
-
-- Bệnh van tim: Khám không ghi nhận âm thổi. Siêu âm tuyến trước không ghi nhận bất thường về van tim
-  => Không nghĩ
-
-### Thông liên thất - Bệnh lý bẩm sinh thúc đẩy suy tim
-
-Trong bệnh lý **Thông liên thất (Ventricular Septal Defect - VSD)**, **SUY TIM TRÁI sẽ xuất hiện TRƯỚC**.
-
-Diễn tiến theo sinh lý bệnh
-
-1. **Luồng thông Trái `→` Phải (Left-to-Right Shunt):**
-   Trong thì tâm thu, do áp lực ở thất trái (khoảng `120 mmHg`) cao hơn rất nhiều so với thất phải (khoảng `25 mmHg`), máu từ thất trái sẽ phọt sang thất phải qua lỗ thông.
-
-2. **Quá tải thể tích Thất trái (Volume Overload):**
-   Lượng máu phụ thuộc luồng thông này được thất phải tống ngay lên động mạch phổi `→` qua hệ mao mạch phổi `→` rồi **đổ toàn bộ về Nhĩ trái và Thất trái**.
-   - Như vậy, **thất trái bắt buộc phải tiếp nhận một thể tích máu lớn hơn bình thường** (gồm lưu lượng tuần hoàn hệ thống + lượng máu luồng thông quay trở lại).
-
-3. **Diễn tiến thành Suy tim trái trước:**
-   Do phải làm việc liên tục để bơm lượng máu tăng vọt này, **nhĩ trái và thất trái sẽ bị dãn, phì đại và dẫn đến suy tim trái trước** (với các biểu hiện sung huyết phổi, ho, khó thở).
-
-4. **Giai đoạn muộn `→` Suy tim phải (Hội chứng Eisenmenger):**
-   Nếu lỗ thông lớn và không được can thiệp:
-   - Tình trạng tăng lưu lượng máu lên phổi kéo dài sẽ gây phản xạ co thắt và xơ hóa mạch máu phổi `→` **Tăng áp lực động mạch phổi cố định**.
-   - Lúc này thất phải phải co bóp chống lại áp lực rất cao ở động mạch phổi `→` Thất phải dãn, phì đại `→` **Dẫn đến suy tim phải**.
-   - Khi áp lực thất phải vượt quá thất trái, luồng thông sẽ bị đảo ngược (Phải `→` Trái) gây ra **Hội chứng Eisenmenger** (bệnh nhân bị tím tái).
-
-| Bệnh lý bẩm sinh | Buồng tim bị quá tải thể tích ban đầu | Dạng suy tim xuất hiện trước |
-| :— | :— | :— |
-| **Thông liên thất (VSD)** | **Nhĩ trái & Thất trái** | **Suy tim TRÁI trước** |
-| **Thông liên nhĩ (ASD)** | **Nhĩ phải & Thất phải** | **Suy tim PHẢI trước** |
-| **Còn ống động mạch (PDA)** | **Nhĩ trái & Thất trái** | **Suy tim TRÁI trước** |
-
-## Yếu tố thúc đẩy suy tim mất bù
-
-Nhóm nguyên nhân cấp tính nguy hiểm nhất cần được tầm soát ngay lập tức khi tiếp cận bệnh nhân suy tim cấp:
-
-1. **C** (_Coronary syndrome_) – **Hội chứng vành cấp:** Nhồi máu cơ tim cấp hoặc thiếu máu cục bộ cơ tim tiến triển.
-2. **H** (_Hypertension_) – **Cơn tăng huyết áp:** Tăng huyết áp cấp bách/nguy kịch làm tăng đột ngột gánh nặng hậu tải.
-3. **A** (_Arrhythmia_) – **Rối loạn nhịp:** Như rung nhĩ đáp ứng thất nhanh, nhịp nhanh thất.
-4. **M** (_Mechanical causes_) – **Biến chứng cơ học:** Đứt dây chằng/cơ nhú gây hở van 2 lá cấp, vỡ vách liên thất...
-5. **P** (_Pulmonary embolism_) – **Thuyên tắc phổi:** Tắc nghẽn mạch máu phổi cấp tính.
-6. **I** (_Infection_) – **Nhiễm trùng:** Đặc biệt là nhiễm trùng đường hô hấp (viêm phổi, viêm phế quản cấp) hoặc nhiễm trùng huyết.
-7. **T** (_Tamponade_) – **Chèn ép tim cấp:** Tích tụ dịch màng ngoài tim gây cản trở đổ đầy thất.
-
-Khác:
-
-- **Không tuân thủ điều trị:** Tự ý ngưng hoặc giảm liều thuốc điều trị suy tim (đặc biệt là thuốc lợi tiểu, hạ áp), hoặc chế độ ăn không tuân thủ (ăn mặn, uống quá nhiều nước).
-- **Do thuốc hoặc độc chất:** Sử dụng các thuốc gây giữ muối/nước hoặc độc cho cơ tim (như NSAIDs, Corticoid, chống ung thư, hoặc lạm dụng rượu/bia).
-
-Các rối loạn chuyển hóa & Bệnh lý hệ thống
-
-- **Thiếu máu cấp hoặc mạn tính nặng:** Làm giảm khả năng vận chuyển oxy, buộc tim phải tăng co bóp.
-- **Rối loạn chuyển hóa / Hormone:** Cường giáp (bão giáp), suy thận tiến triển gây quá tải thể tích, hoặc rối loạn điện giải.
-- **Biến cố thần kinh - tâm thần:** Biến cố mạch máu não (đột quỵ), căng thẳng/stress tâm lý nặng làm tăng hoạt hệ giao cảm.
-- **Sinh lý / Ngoại khoa:** Thai kỳ, hoặc các biến chứng trong và sau phẫu thuật.
-- **Bệnh lý viêm nhiễm tiến triển:** Thấp tim tiến triển hoặc tái phát.
-
-- Yếu tố thúc đẩy vào đợt cấp mất bù:
-
-- Hội chứng mạch vành cấp: BN không đau ngực, nặng ngực, đau thượng vị. Khám không ghi nhận gallop T3, không ran phổi, JVP (-), chi ấm. Tiền căn không ghi nhận rối loạn lipid máu
-  => Ít nghĩ nhưng chưa loại trừ. Đề nghị CLS: ECG, NT-proBNP, bilan lipid máu, CTM, siêu âm tim, X-quang ngực thẳng
-
-- Tăng huyết áp: Ghi nhận huyết áp 200/130mmHg (đã biện luận)
-  => Nghĩ nhiều
-
-- Rối loạn nhịp: BN không than phiền hồi hộp, khó thở. Khám không ghi nhận tiếng tim bất thường, ngoại tâm thu.
-  => Không nghĩ.
-
-- Biến chứng cơ học: Siêu âm tuyến dưới không ghi nhận bất thường van tim, cơ nhú tim
-  => Ít nghĩ. Đề nghị CLS: Siêu âm tim
-
-- Thuyên tắc phổi: BN không đau ngực, không khó thở đột ngột, không ho ra máu. Ghi nhận nhịp tim 120 lần/phút >100 lần/phút. Tiền căn không ghi nhận bất động, phẫu thuật, chấn thương trong 4 tuần gần đây, không có huyết khối tĩnh mạch sâu trước đây
-  => Wells’ score = 1,5 điểm
-  => Ít nghĩ nhưng không loại trừ. Đề nghị CLS: D-dimer
-
-- Chèn ép tim cấp: Không ghi nhận tam chứng Beck (BN không tụt huyết áp, JVP (-), khám không ghi nhận tiếng tim mờ)
-  => Ít nghĩ nhưng không loại trừ. Đề nghị CLS: Siêu âm tim
-
-## Bệnh cảnh đặc biệt
-
-Ở những nhóm bệnh nhân đặc biệt, các triệu chứng kinh điển trên bị **mờ nhạt, biến đổi hoặc che lấp**, đòi hỏi bác sĩ phải chủ động tầm soát các **triệu chứng thay thế (angina/heart failure equivalents)**:
-
-```
-                                [ BỆNH CẢNH ĐẶC BIỆT ]
-                                           |
-  +--------------------+-------------------+--------------------+--------------------+
-  |                    |                   |                    |                    |
-[ ĐÁI THÁO ĐƯỜNG ]    [ LÃO KHOA ]        [ BỆNH PHỔI MẠN ]   [ BỆNH THẬN MẠN ]   [ THAI KỲ ]
-• Thiếu máu thầm     • Sa sút trí tuệ,   • "Hen tim"          • Tăng HA kháng     • Phù mặt/tay
-  lặng (Silent CAD)    té ngã, ho đêm    • Khó thở chồng lấp    trị, tràn dịch      • Ho đờm bọt
-• Không đau ngực [cite: 50] • Suy kiệt tim [cite: 27]  với COPD [cite: 26]      đa màng [cite: 22]       hồng [cite: 21]
+## Khối 1: Cổng vào và bản đồ hội chứng
+
+```matrix
+title: "Hội chứng suy tim: Khối 1 — Cổng vào & bản đồ"
+note: "Dấu * = ngoài trích đoạn sách, cần kiểm chứng. (Y3) = giáo trình Tiếp cận các vấn đề Nội khoa thường gặp."
+cellStyle: fill
+sections:
+  - title: "1. Xác thực: có đúng là hội chứng suy tim?"
+    columns:
+      - { id: dinh-nghia, label: "Định nghĩa toàn cầu 2021", sub: "khung bắt buộc" }
+      - { id: framingham, label: "Framingham", sub: "chốt trên lâm sàng" }
+      - { id: suc-nang, label: "Dấu nặng ký", sub: "LR+ / LR-" }
+      - { id: gia-dang, label: "Giả dạng", sub: "loại trừ ban đầu", dot: amber }
+    rows:
+      - name: "Cần thấy"
+        cells:
+          dinh-nghia:
+            - { k: LS, t: "Triệu chứng và dấu do bất thường cấu trúc/chức năng tim" }
+            - { k: CLS, t: "Kèm ≥ 1: peptid lợi niệu natri tăng, hoặc bằng chứng khách quan sung huyết phổi/hệ thống" }
+          framingham:
+            - { k: LS, t: "Chính: khó thở kịch phát về đêm/khi nằm, TM cảnh nổi, ran, tim to, phù phổi cấp, T3, áp lực TM > 16 cmH₂O, phản hồi gan-cảnh" }
+            - { k: LS, t: "Phụ: phù mắt cá, ho đêm, khó thở gắng sức, gan to, tràn dịch màng phổi, dung tích sống giảm 1/3, tim > 120/phút" }
+            - { k: LS, t: "Chính hoặc phụ: giảm > 4,5 kg/5 ngày khi điều trị" }
+          suc-nang:
+            - { k: LS, t: "T3 (LR+ 11); phản hồi bụng-cảnh (6,4)" }
+            - { k: LS, t: "Mỏm tim lệch, tiền sử suy tim (5,8); nhịp nhanh > 100 (5,5); TM cảnh nổi (5,1)" }
+          gia-dang:
+            - { k: LS, t: "Phổi: COPD, hen, viêm phổi, thuyên tắc phổi" }
+            - { k: LS, t: "Phù/báng ngoài tim: thận, xơ gan, suy tĩnh mạch, thuốc (Y3)" }
+            - { k: LS, t: "Thiếu máu, béo phì, suy giảm thể lực (Y3)" }
+      - name: "Chốt / bác bỏ"
+        cells:
+          dinh-nghia:
+            - { k: CLS, t: "Ngoài cấp: NT-proBNP < 125 hoặc BNP < 35 pg/mL thì ít khả năng" }
+          framingham:
+            - { k: LS, t: "≥ 2 chính, hoặc 1 chính + 2 phụ" }
+            - { k: LS, t: "Phụ chỉ tính khi không quy được cho bệnh khác" }
+          suc-nang:
+            - { k: LS, t: "Không dấu đơn lẻ nào đủ loại trừ: LR- tốt nhất chỉ 0,45 (tiền sử suy tim)" }
+          gia-dang:
+            - { k: LS, t: "Tìm thấy bệnh giả dạng không loại được suy tim đồng mắc*" }
+  - title: "2. Nguy kịch: có phải xử trí ngay?"
+    columns:
+      - { id: phu-phoi, label: "Phù phổi cấp", dot: red, highlight: true }
+      - { id: tuoi-mau, label: "Sốc / giảm tưới máu", dot: red }
+      - { id: tac-nhan, label: "Tác nhân tối cấp", sub: "CHAMPIT", dot: red }
+    rows:
+      - name: "Nhận diện"
+        cells:
+          phu-phoi:
+            - { k: LS, t: "Khó thở rất nặng, phải ngồi, ran hai phế trường, khạc bọt hồng" }
+          tuoi-mau:
+            - { k: LS, t: "Tụt HA, áp lực mạch hẹp, chi mát, tím" }
+            - { k: LS, t: "Rối loạn tri giác, thiểu niệu*" }
+          tac-nhan:
+            - { k: LS, t: "HC vành cấp, tăng huyết áp, rối loạn nhịp, biến chứng cơ học" }
+            - { k: LS, t: "Thuyên tắc phổi, nhiễm trùng, chèn ép tim" }
+      - name: "Rẽ nhánh ngay"
+        cells:
+          phu-phoi:
+            - { k: LS, t: "Cấp cứu trước, hỏi bệnh chi tiết sau" }
+            - { k: CLS, t: "SpO₂/khí máu, ECG, X-quang, siêu âm tại giường*" }
+          tuoi-mau:
+            - { k: CLS, t: "Siêu âm tim khẩn: hai thất, chèn ép tim, biến chứng cơ học" }
+          tac-nhan:
+            - { k: CLS, t: "ECG + troponin, siêu âm tim" }
+            - { k: CLS, t: "Theo nghi ngờ: xét nghiệm nhiễm trùng, CTA phổi*" }
+  - title: "3. Phân nhánh"
+    columns:
+      - { id: thoi-gian, label: "Theo thời gian" }
+      - { id: ef, label: "Theo EF" }
+      - { id: ben, label: "Theo bên tim" }
+      - { id: do-nang, label: "Theo độ / giai đoạn" }
+    rows:
+      - name: "Phân thể"
+        cells:
+          thoi-gian:
+            - "Cấp mới khởi phát (de novo)"
+            - "Đợt mất bù cấp trên nền mạn"
+            - "Mạn ổn định"
+          ef:
+            - "Giảm: ≤ 40%"
+            - "Giảm nhẹ: 41–49%"
+            - "Bảo tồn: ≥ 50%"
+          ben:
+            - "Trái"
+            - "Phải"
+            - "Toàn bộ"
+          do-nang:
+            - "NYHA I–IV"
+            - "ACC/AHA A–D (A, B chưa có triệu chứng suy tim)"
+      - name: "Chốt bằng"
+        cells:
+          thoi-gian:
+            - { k: LS, t: "Tiền sử và tốc độ khởi phát" }
+          ef:
+            - { k: CLS, t: "Siêu âm tim" }
+          ben:
+            - { k: LS, t: "Kiểu sung huyết phổi hay hệ thống" }
+            - { k: CLS, t: "Siêu âm tim" }
+          do-nang:
+            - { k: LS, t: "Mức hạn chế gắng sức" }
+            - { k: CLS, t: "Có hay không bệnh tim cấu trúc" }
 ```
 
-| Tiêu chí                 | Bệnh cảnh Điển hình (Kinh điển)                                                           | Bệnh cảnh Đặc biệt / Thầm lặng                                                 |
-| :----------------------- | :---------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
-| **Triệu chứng chính**    | Khó thở gắng sức `→` khó thở khi nằm `→` PND; Đau ngực đè ép. | **Không đau ngực / Khó thở mờ nhạt**; thay bằng mệt lả, lơ mơ, té ngã, ho đêm. |
-| **Thực thể phát hiện**   | Gallop T3, Phản hồi gan-TMC (+), Ran nổ 2 đáy phổi, Phù chân.                             | Triệu chứng dễ bị quy kết nhầm cho bệnh nền (phổi, thận, xơ gan).              |
-| **Bệnh nhân thường gặp** | Trưởng thành, có YTNC tim mạch rõ (THA, mạch vành).                                       | Đái tháo đường, Người cao tuổi, COPD/Hen, Suy thận mạn, Thai kỳ.               |
-| **Nguyên nhân hàng đầu** | Bệnh động mạch vành, Tăng huyết áp, Bệnh van tim.                                         | Bệnh vành thầm lặng, Bệnh cơ tim ĐTĐ, HFpEF, Cor Pulmonale.                    |
+## Khối 2: Định danh, phân thể và ngưỡng CLS
 
-### Bệnh nhân Đái tháo đường ("Suy tim & Thiếu máu cơ tim Thầm lặng")
-
-- **Cơ chế:** Tổn thương thần kinh tự chủ (Autonomic Neuropathy) làm mất cảm giác đau ngực, kết hợp với biến chứng vi mạch cơ tim.
-- **Triệu chứng thay thế:** **Hoàn toàn không đau ngực**; khó thở mờ nhạt; vã mồ hôi lạnh đột ngột; mệt lả; chán ăn; hoặc tình trạng đường huyết đột ngột mất kiểm soát.
-- **Nguyên nhân ưu tiên tầm soát:**
-  1. _Bệnh động mạch vành thầm lặng (Silent CAD):_ Xơ vữa lan tỏa nhiều nhánh.
-  2. _Bệnh cơ tim đái tháo đường (Diabetic Cardiomyopathy):_ Xơ hóa mô kẽ do tăng đường huyết mạn.
-
-### Bệnh nhân Người cao tuổi (Lão khoa)
-
-- **Cơ chế:** Lối sống tĩnh tại (ít vận động) nên không bộc lộ khó thở gắng sức; giảm nhận thức; thất trái bị tăng cứng liên quan đến tuổi tác.
-- **Triệu chứng thay thế:**
-  - Sa sút trí tuệ tiến triển nhanh, lơ mơ, lẫn lộn cấp (delirium).
-  - Té ngã tái diễn (do giảm cung lượng tim gây thiếu máu não thoáng qua).
-  - Ho khan dai dẳng về đêm khi nằm; chán ăn, teo cơ (_Suy kiệt do tim - Cardiac Cachexia_).
-- **Nguyên nhân ưu tiên tầm soát:** Suy tim phân suất tống máu bảo tồn (HFpEF), Bệnh van tim thoái hóa/vôi hóa.
-
-### Bệnh nhân Bệnh phổi mạn tính đi kèm (COPD / Hen phế quản)
-
-- **Cơ chế:** Sự trùng lấp triệu chứng hô hấp và tim mạch làm dễ chẩn đoán nhầm.
-- **Dấu hiệu phân biệt Suy tim:**
-  - Khó thở tăng lên rõ rệt khi nằm phẳng.
-  - _"Hen tim" (Cardiac Asthma):_ Cơn khò khè kịch phát về đêm do phù mô kẽ chèn ép đường thở.
-  - Tăng cân nhanh trong vài ngày kèm phù đối xứng 2 chân.
-- **Nguyên nhân ưu tiên tầm soát:** Bệnh tim phổi mạn (Cor Pulmonale - Suy tim phải), Suy tim trái phối hợp do bệnh mạch vành/THA ở người có tiền sử hút thuốc lá.
-
-### Bệnh nhân Bệnh thận mạn / Đang lọc máu chu kỳ (CKD / ESRD)
-
-- **Cơ chế:** Tình trạng quá tải thể tích và hội chứng ure huyết cao che lấp các biểu hiện tim mạch.
-- **Dấu hiệu gợi ý:** Tăng huyết áp kháng trị, tràn dịch đa màng (màng phổi, báng bụng, màng ngoài tim), khó thở dâng cao nhanh giữa các kỳ lọc máu.
-- **Nguyên nhân ưu tiên tầm soát:** Suy tim do Quá tải thể tích & Thiếu máu mạn, Bệnh cơ tim do Ure huyết cao.
-
-### Phụ nữ trong Thai kỳ & Thời kỳ Hậu sản
-
-- **Cơ chế:** Tăng thể tích tuần hoàn sinh lý làm bùng phát bệnh lý tiềm ẩn.
-- **Triệu chứng báo động:** Phù mặt và tay xuất hiện đột ngột, khó thở khi nằm ngửa, ho khạc đờm bọt hồng.
-- **Nguyên nhân ưu tiên tầm soát:** Bệnh cơ tim thai kỳ/hậu sản (Peripartum Cardiomyopathy), Bệnh van tim do Thấp tiến triển (Hẹp van 2 lá).
-
----
-
-## Đề nghị CLS
-
-### Chỉ định Cận lâm sàng Trọng tâm
-
-- **Chỉ dấu sinh học Natriuretic Peptides (NT-proBNP / BNP):** Tiêu chuẩn vàng để loại trừ hoặc xác định suy tim. Ngưỡng loại trừ suy tim: `NT-proBNP < 125 pg/mL` hoặc `BNP < 35 pg/mL`. _(Lưu ý: Ngưỡng chẩn đoán cần hiệu chỉnh tăng lên ở người cao tuổi và bệnh nhân suy thận)_.
-- **Điện tâm đồ (ECG 12 chuyển đạo):** Tầm soát nhồi máu cơ tim thầm lặng (sóng Q hoại tử, ST-T biến đổi), phì đại thất trái, rối loạn nhịp (Rung nhĩ).
-- **Siêu âm tim Doppler:** Tiêu chuẩn vàng đánh giá cấu trúc tim, phân suất tống máu (`EF`), áp lực động mạch phổi (`PAPs`) và rối loạn vận động vùng.
-- **hs-Troponin (T hoặc I):** Đánh giá tổn thương cơ tim cấp hoặc hoại tử vi thể.
-
-### Sơ đồ Thuật toán Tiếp cận Chẩn đoán (Chuẩn VNHA / ESC) dựa trên CLS
-
+```matrix
+title: "Hội chứng suy tim: Khối 2 — Định danh & phân thể"
+note: "Đỏ = cấp cứu/nguy cơ tử vong cao; vàng = cần phân tầng/loại trừ; xanh = ít tối cấp hơn. Dấu * = ngoài trích đoạn sách cần kiểm chứng; [chờ bệnh học] = khe cắm sẽ đắp sau."
+cellStyle: fill
+layout: { head: 112, min: 760 }
+tabs:
+  - label: "Cấp – mạn"
+    sub: "nhánh quyết định khẩn"
+    default: true
+    caption: "Tách theo tiền sử và tốc độ khởi phát. Đã là đợt cấp thì luôn phải tìm yếu tố thúc đẩy."
+    layout: { min: 760 }
+    columns:
+      - { id: cap-moi, label: "Cấp mới khởi phát", sub: "de novo", dot: red, highlight: true }
+      - { id: mat-bu, label: "Đợt mất bù cấp", sub: "trên nền mạn", dot: red }
+      - { id: man, label: "Mạn ổn định", sub: "ngoại trú", dot: blue }
+    rows:
+      - name: "Triệu chứng cửa ngõ (móc Y3)"
+        group: "Cổng vào & Định hướng"
+        cells:
+          cap-moi:
+            - { k: LS, t: "Khó thở đột ngột hoặc tăng nhanh, cả khi nghỉ" }
+          mat-bu:
+            - { k: LS, t: "Triệu chứng cũ nặng lên đến mức phải đi viện: khó thở, phù, tăng cân" }
+          man:
+            - { k: LS, t: "Khó thở gắng sức, giảm khả năng gắng sức, mệt" }
+      - name: "Dấu nguy kịch / báo động đỏ"
+        group: "Cổng vào & Định hướng"
+        cells:
+          cap-moi:
+            - { k: LS, t: "Phù phổi cấp; tụt HA, chi mát, tím" }
+            - { k: LS, t: "Nhịp thở > 30, SpO₂ < 90%, tim > 120/phút (Y3)" }
+            - { k: LS, t: "Đau ngực, loạn nhịp, âm thổi mới" }
+          mat-bu:
+            - { k: LS, t: "Các dấu như cấp mới" }
+            - { k: LS, t: "Rối loạn tri giác, thiểu niệu*" }
+          man:
+            - { k: LS, t: "Báo hiệu mất bù: tăng > 2 kg/tuần, phải tăng liều lợi tiểu" }
+            - { k: LS, t: "Khó thở khi nghỉ, ngất*" }
+      - name: "Đặc điểm lâm sàng phân thể"
+        group: "Cổng vào & Định hướng"
+        cells:
+          cap-moi:
+            - { k: LS, t: "Chưa từng được chẩn đoán suy tim" }
+            - { k: LS, t: "Thường có biến cố khởi phát rõ, sung huyết phổi trội*" }
+          mat-bu:
+            - { k: LS, t: "Đã có chẩn đoán suy tim (LR+ 5,8)" }
+            - { k: LS, t: "Có yếu tố làm nặng: không tuân thủ thuốc/ăn uống, thuốc, stress" }
+          man:
+            - { k: LS, t: "Ran phổi thường vắng dù áp lực đổ đầy cao" }
+            - { k: LS, t: "Diễn tiến lâu: suy kiệt, da vùng phù sậm cứng" }
+      - name: "CLS bước đầu (cửa ngõ)"
+        group: "CLS định danh"
+        cells:
+          cap-moi:
+            - { k: CLS, t: "ECG + troponin, NT-proBNP/BNP" }
+            - { k: CLS, t: "X-quang ngực, siêu âm tim sớm" }
+          mat-bu:
+            - { k: CLS, t: "ECG, troponin, NT-proBNP, X-quang ngực" }
+            - { k: CLS, t: "Công thức máu, creatinin, điện giải, TSH: tìm yếu tố thúc đẩy" }
+          man:
+            - { k: CLS, t: "ECG → NT-proBNP/BNP → siêu âm tim" }
+            - { k: CLS, t: "Xét nghiệm nền: công thức máu, thận, điện giải, gan, tuyến giáp" }
+      - name: "Ngưỡng CLS định danh / Tiêu chuẩn"
+        group: "CLS định danh"
+        cells:
+          cap-moi:
+            - { k: CLS, t: "Ủng hộ: NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1.800 (> 75) pg/mL" }
+            - { k: CLS, t: "Bộ điểm cắt trên: nhạy 90%, đặc hiệu 84%, NPV chỉ 66%" }
+            - { k: CLS, t: "Hướng loại trừ: NT-proBNP < 300* hoặc BNP < 100 pg/mL (Y3)" }
+          mat-bu:
+            - { k: CLS, t: "BNP > 500 rất gợi ý; 100–500 là vùng xám (Y3)" }
+            - { k: CLS, t: "So NT-proBNP với trị số nền lúc ổn định*" }
+          man:
+            - { k: CLS, t: "NT-proBNP ≥ 125 hoặc BNP ≥ 35 pg/mL → siêu âm tim" }
+            - { k: CLS, t: "Khẳng định: lâm sàng phù hợp + bất thường cấu trúc/chức năng tim" }
+      - name: "Thang điểm / Phân tầng nặng"
+        group: "CLS định danh"
+        cells:
+          cap-moi:
+            - { k: LS, t: "Killip I–IV nếu do nhồi máu cơ tim cấp (Bài 4)" }
+            - { k: LS, t: "Hình thái ấm/lạnh × ướt/khô*" }
+          mat-bu:
+            - { k: LS, t: "NYHA so với mức nền" }
+            - { k: LS, t: "Hình thái ấm/lạnh × ướt/khô*" }
+          man:
+            - { k: LS, t: "NYHA I–IV (chức năng)" }
+            - { k: CLS, t: "ACC/AHA A–D (giai đoạn)" }
+      - name: "Bệnh nguyên gợi ý (→ Bệnh học)"
+        group: "Nối tầng & Bẫy"
+        cells:
+          cap-moi: "HC vành cấp, biến chứng cơ học, viêm cơ tim, loạn nhịp, hở van cấp*, thuyên tắc phổi, chèn ép tim [chờ bệnh học]"
+          mat-bu: "Yếu tố thúc đẩy: CHAMPIT; không tuân thủ, thuốc/độc chất, đột quỵ, rối loạn chuyển hóa/hormon, phẫu thuật, thấp tim tái phát [chờ bệnh học]"
+          man: "Bệnh mạch vành, tăng huyết áp, van tim, bệnh cơ tim, màng ngoài tim, bẩm sinh, loạn nhịp [chờ bệnh học]"
+      - name: "Bẫy chồng lấp & Loại trừ bắt buộc"
+        group: "Nối tầng & Bẫy"
+        cells:
+          cap-moi:
+            - { k: CLS, t: "X-quang bình thường không loại: khoảng 20% mất bù cấp không thấy trên phim (Y3)" }
+            - { k: LS, t: "Hen tim khò khè dễ gọi nhầm là hen phế quản" }
+          mat-bu:
+            - { k: LS, t: "Quy hết cho suy tim sẵn có mà bỏ sót viêm phổi, thuyên tắc phổi" }
+            - { k: CLS, t: "NT-proBNP nền có thể vốn đã cao*" }
+          man:
+            - { k: LS, t: "Đang dùng lợi tiểu: hết phù, hết ran không loại suy tim" }
+            - { k: CLS, t: "NPs thấp giả do béo phì, có thể về bình thường sau điều trị (Y3)" }
+  - label: "Theo EF"
+    sub: "siêu âm tim"
+    caption: "Triệu chứng không tách được nhóm EF; phải đo trên siêu âm. Sơ đồ 3.2 dùng mốc 41–49% cho nhóm giảm nhẹ."
+    layout: { min: 760 }
+    columns:
+      - { id: hfref, label: "EF giảm", sub: "LVEF ≤ 40%", dot: amber }
+      - { id: hfmref, label: "EF giảm nhẹ", sub: "41–49%", dot: blue }
+      - { id: hfpef, label: "EF bảo tồn", sub: "≥ 50% + bằng chứng", dot: amber }
+    rows:
+      - name: "Triệu chứng cửa ngõ (móc Y3)"
+        group: "Cổng vào & Định hướng"
+        cells:
+          hfref:
+            - { k: LS, t: "Hội chứng suy tim: khó thở, mệt, giảm gắng sức, phù" }
+          hfmref:
+            - { k: LS, t: "Như trên, không có triệu chứng riêng*" }
+          hfpef:
+            - { k: LS, t: "Thường nổi bật khó thở khi gắng sức*" }
+      - name: "Dấu nguy kịch / báo động đỏ"
+        group: "Cổng vào & Định hướng"
+        cells:
+          hfref:
+            - { k: LS, t: "Giảm tưới máu: HA tụt, áp lực mạch hẹp" }
+            - { k: LS, t: "Ngất, loạn nhịp thất*" }
+          hfmref: "chưa nêu"
+          hfpef:
+            - { k: LS, t: "Phù phổi cấp khi cơn tăng huyết áp hoặc rung nhĩ nhanh*" }
+      - name: "Đặc điểm lâm sàng phân thể"
+        group: "Cổng vào & Định hướng"
+        cells:
+          hfref:
+            - { k: LS, t: "Mỏm tim lệch xuống ngoài, T3" }
+            - { k: LS, t: "Tiền sử nhồi máu cơ tim*" }
+          hfmref: "chưa nêu"
+          hfpef:
+            - { k: LS, t: "T4 (suy chức năng tâm trương)" }
+            - { k: LS, t: "Hay gặp: lớn tuổi, nữ, tăng huyết áp, rung nhĩ, béo phì*" }
+      - name: "CLS bước đầu (cửa ngõ)"
+        group: "CLS định danh"
+        cells:
+          hfref:
+            - { k: CLS, t: "ECG: sóng Q, QRS rộng" }
+            - { k: CLS, t: "Siêu âm: LVEF, buồng thất, vận động vùng" }
+          hfmref:
+            - { k: CLS, t: "Siêu âm đo LVEF" }
+            - { k: CLS, t: "Đối chiếu EF cũ để biết chiều thay đổi*" }
+          hfpef:
+            - { k: CLS, t: "Siêu âm: phì đại thất trái, lớn nhĩ trái, chức năng tâm trương" }
+            - { k: CLS, t: "NT-proBNP/BNP" }
+      - name: "Ngưỡng CLS định danh / Tiêu chuẩn"
+        group: "CLS định danh"
+        cells:
+          hfref:
+            - { k: CLS, t: "Lâm sàng phù hợp + LVEF ≤ 40%" }
+          hfmref:
+            - { k: CLS, t: "Lâm sàng phù hợp + LVEF 41–49%" }
+            - { k: CLS, t: "Có bệnh tim cấu trúc hoặc NPs tăng làm chắc hơn*" }
+          hfpef:
+            - { k: CLS, t: "LVEF ≥ 50% + bằng chứng cấu trúc: LVMI ≥ 95 (nữ) / ≥ 115 (nam) g/m², RWT > 0,42, LAVI > 34 (xoang) / > 40 (rung nhĩ) mL/m²" }
+            - { k: CLS, t: "Huyết động: E/e' > 9, PAPs > 35 mmHg, vận tốc hở ba lá > 2,8 m/s" }
+            - { k: CLS, t: "NT-proBNP > 125 (xoang) / > 365 (rung nhĩ) pg/mL" }
+      - name: "Thang điểm / Phân tầng nặng"
+        group: "CLS định danh"
+        cells:
+          hfref:
+            - { k: LS, t: "NYHA, ACC/AHA" }
+          hfmref:
+            - { k: LS, t: "NYHA, ACC/AHA" }
+          hfpef:
+            - { k: LS, t: "NYHA, ACC/AHA" }
+            - { k: CLS, t: "Khi còn nghi ngờ: H2FPEF, HFA-PEFF*" }
+      - name: "Bệnh nguyên gợi ý (→ Bệnh học)"
+        group: "Nối tầng & Bẫy"
+        cells:
+          hfref: "Bệnh mạch vành, bệnh cơ tim giãn, viêm cơ tim, độc chất/hóa trị; 20–30% không rõ nguyên nhân [chờ bệnh học]"
+          hfmref: "Chồng lấp hai nhóm còn lại, gồm EF đang hồi phục hoặc đang giảm* [chờ bệnh học]"
+          hfpef: "Tăng huyết áp, bệnh cơ tim phì đại/hạn chế, bệnh thâm nhiễm [chờ bệnh học]"
+      - name: "Bẫy chồng lấp & Loại trừ bắt buộc"
+        group: "Nối tầng & Bẫy"
+        cells:
+          hfref:
+            - { k: CLS, t: "EF thấp mà chưa từng có triệu chứng là giai đoạn B, chưa gọi hội chứng suy tim" }
+            - { k: CLS, t: "EF đã cải thiện không có nghĩa hết suy tim*" }
+          hfmref:
+            - { k: CLS, t: "Sai số đo EF quanh mốc 40% và 50% có thể đổi nhóm*" }
+          hfpef:
+            - { k: CLS, t: "EF bình thường không loại suy tim" }
+            - { k: LS, t: "Loại: COPD, thiếu máu, béo phì, suy giảm thể lực, co thắt màng ngoài tim*" }
+            - { k: CLS, t: "Tuổi, rung nhĩ, suy thận làm NPs tăng; béo phì làm NPs thấp" }
+  - label: "Trái – phải"
+    sub: "kiểu sung huyết"
+    caption: "Trái cho sung huyết phổi và giảm cung lượng; phải cho sung huyết hệ thống; toàn bộ là phối hợp."
+    layout: { min: 760 }
+    columns:
+      - { id: trai, label: "Suy tim trái", sub: "sung huyết phổi", dot: red, highlight: true }
+      - { id: phai, label: "Suy tim phải", sub: "sung huyết hệ thống", dot: amber }
+      - { id: toan-bo, label: "Suy tim toàn bộ", sub: "phối hợp", dot: amber }
+    rows:
+      - name: "Triệu chứng cửa ngõ (móc Y3)"
+        group: "Cổng vào & Định hướng"
+        cells:
+          trai:
+            - { k: LS, t: "Khó thở gắng sức, khi nằm, kịch phát về đêm, ho đêm" }
+          phai:
+            - { k: LS, t: "Phù, gan to, TM cảnh nổi, mau no, đầy bụng" }
+          toan-bo:
+            - { k: LS, t: "Cả khó thở và ứ dịch hệ thống" }
+      - name: "Dấu nguy kịch / báo động đỏ"
+        group: "Cổng vào & Định hướng"
+        cells:
+          trai:
+            - { k: LS, t: "Phù phổi cấp, mạch xen kẽ, HA giảm" }
+          phai:
+            - { k: LS, t: "Tụt HA + TM cảnh nổi: nghĩ thuyên tắc phổi, chèn ép tim, nhồi máu thất phải*" }
+          toan-bo:
+            - { k: LS, t: "Cung lượng thấp: chi mát, tím, áp lực mạch hẹp" }
+      - name: "Đặc điểm lâm sàng phân thể"
+        group: "Cổng vào & Định hướng"
+        cells:
+          trai:
+            - { k: LS, t: "Mỏm tim lệch xuống ngoài, T3, hở hai lá cơ năng" }
+          phai:
+            - { k: LS, t: "Nảy trước ngực, Harzer (+), hở ba lá cơ năng" }
+          toan-bo:
+            - { k: LS, t: "Tràn dịch màng phổi hai bên hoặc bên phải" }
+            - { k: LS, t: "Báng bụng, vàng da là dấu muộn" }
+            - { k: LS, t: "Khó thở có thể bớt khi thất phải suy thêm" }
+      - name: "CLS bước đầu (cửa ngõ)"
+        group: "CLS định danh"
+        cells:
+          trai:
+            - { k: CLS, t: "X-quang: sung huyết phổi, tái phân bố, Kerley B" }
+            - { k: CLS, t: "ECG, siêu âm tim: thất trái, van" }
+          phai:
+            - { k: CLS, t: "Siêu âm tim: thất phải, áp lực động mạch phổi" }
+            - { k: CLS, t: "Tìm bệnh phổi, thuyên tắc phổi" }
+          toan-bo:
+            - { k: CLS, t: "Siêu âm tim hai thất" }
+            - { k: CLS, t: "Chức năng gan, thận, điện giải" }
+      - name: "Ngưỡng CLS định danh / Tiêu chuẩn"
+        group: "CLS định danh"
+        cells:
+          trai:
+            - { k: CLS, t: "Phân nhóm theo LVEF (tab Theo EF)" }
+          phai:
+            - { k: CLS, t: "TAPSE < 17 mm, FAC < 35%*" }
+          toan-bo:
+            - { k: CLS, t: "Không có ngưỡng riêng: có bằng chứng suy cả hai bên*" }
+      - name: "Thang điểm / Phân tầng nặng"
+        group: "CLS định danh"
+        cells:
+          trai:
+            - { k: LS, t: "NYHA; Killip nếu do nhồi máu cơ tim cấp" }
+          phai: "chưa nêu"
+          toan-bo:
+            - { k: LS, t: "NYHA; ACC/AHA D nếu suy tim trơ" }
+      - name: "Bệnh nguyên gợi ý (→ Bệnh học)"
+        group: "Nối tầng & Bẫy"
+        cells:
+          trai: "Bệnh mạch vành, tăng huyết áp, bệnh van hai lá/động mạch chủ, bệnh cơ tim [chờ bệnh học]"
+          phai: "Thuyên tắc phổi, tâm phế mạn, tăng áp phổi*, hẹp van hai lá, thông liên nhĩ* [chờ bệnh học]"
+          toan-bo: "Suy trái kéo dài đưa đến suy phải*, bệnh cơ tim giãn, bệnh van tim hậu thấp nhiều van [chờ bệnh học]"
+      - name: "Bẫy chồng lấp & Loại trừ bắt buộc"
+        group: "Nối tầng & Bẫy"
+        cells:
+          trai:
+            - { k: CLS, t: "Hẹp hai lá gây sung huyết phổi dù chức năng thất trái không bị ảnh hưởng" }
+          phai:
+            - { k: LS, t: "Phù, báng, gan to còn do xơ gan, thận hư, suy tĩnh mạch" }
+            - { k: CLS, t: "Chèn ép tim, co thắt màng ngoài tim giả suy tim phải" }
+          toan-bo:
+            - { k: CLS, t: "Báng bụng do tim dễ nhầm xơ gan; SAAG cao ở cả hai (Y3)" }
 ```
-                     [ BỆNH NHÂN NGHI NGỜ SUY TIM ]
-      (Lâm sàng Điển hình HOẶC Triệu chứng Thay thế ở Cơ địa Đặc biệt)
-                                   |
-    +------------------------------+------------------------------+
-    |                                                             |
-[ Bệnh cảnh Điển hình ]                        [ Bệnh cảnh Đặc biệt ]
-• Khó thở khi nằm / PND [cite: 21]             • ĐTĐ: Mệt lả, vã mồ hôi, không đau ngực [cite: 50]
-• Gallop T3, Phản hồi gan-TMC (+) [cite: 24]    • Cao tuổi: Sa sút trí tuệ, té ngã, ho đêm [cite: 27]
-• Ran ẩm/nổ 2 đáy phổi [cite: 22]               • Bệnh phổi/thận: Khó thở chồng lấp [cite: 26]
-    |                                                             |
-    +------------------------------+------------------------------+
-                                   |
-                                   v
-                      [ ĐIỆN TÂM ĐỒ (ECG) 12 CHUYỂN ĐẠO ] [cite: 26, 29]
-                                   |
-                                   v
-                       [ XÉT NGHIỆM NT-proBNP / BNP ] [cite: 26, 29]
-                                   |
-          +------------------------+------------------------+
-          |                                                 |
-  [ < 125 pg/mL (NT-proBNP) ]                     [ ≥ 125 pg/mL (NT-proBNP) ]
-  [ < 35 pg/mL (BNP) ]                            [ ≥ 35 pg/mL (BNP) ] [cite: 26, 29]
-          |                                                 |
-          v                                                 v
-  [ Ít khả năng Suy tim ]                         [ SIÊU ÂM TIM DOPPLER ] [cite: 26, 30]
-  (Tìm nguyên nhân khác)                                    |
-                                                            v
-                                           [ ĐÁNH GIÁ PHÂN SUẤT TỐNG MÁU (EF) ] [cite: 26]
-                                          • HFrEF (EF ≤ 40%) [cite: 26]
-                                          • HFmrEF (EF 41 - 49%) [cite: 26]
-                                          • HFpEF (EF ≥ 50%) [cite: 26]
-                                                            |
-                                                            v
-                                            [ XÁC ĐỊNH NGUYÊN NHÂN & ĐIỀU TRỊ ] [cite: 26, 30]
+
+## Khối 3: Các cặp dễ nhầm
+
+```matrix
+title: "Suy tim cấp và đợt cấp COPD"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 580 }
+columns:
+  - { id: suy-tim, label: "Suy tim cấp", sub: "sung huyết phổi do tim", highlight: true }
+  - { id: copd, label: "Đợt cấp COPD", sub: "tắc nghẽn nặng lên" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      suy-tim:
+        - { k: CLS, t: "NT-proBNP vượt điểm cắt theo tuổi (450/900/1.800)" }
+        - { k: CLS, t: "Siêu âm tim có bất thường cấu trúc/chức năng" }
+      copd:
+        - { k: LS, t: "Triệu chứng nặng lên cấp tính, phải điều trị thêm" }
+        - { k: CLS, t: "Nền COPD: FEV1/FVC < 0,7 sau giãn phế quản, đo lúc ổn định*" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      suy-tim:
+        - { k: LS, t: "Khó thở khi nằm, kịch phát về đêm, T3, TM cảnh nổi" }
+        - { k: CLS, t: "X-quang: bóng tim to, tái phân bố, Kerley B" }
+      copd:
+        - { k: LS, t: "Hút thuốc, đàm tăng hoặc hóa mủ, thở ra kéo dài" }
+        - { k: CLS, t: "X-quang: ứ khí; khí máu có thể tăng CO₂" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      suy-tim:
+        - { k: CLS, t: "NT-proBNP < 300* hoặc BNP < 100 (Y3) làm ít khả năng" }
+        - { k: CLS, t: "X-quang bình thường không loại trừ" }
+      copd:
+        - { k: LS, t: "Không có dấu đơn lẻ loại chắc chắn" }
+        - { k: LS, t: "Khò khè có ở cả hai (hen tim); có COPD vẫn có thể kèm suy tim" }
+note: "Nguồn: Bài 3, Bài 8 sách chẩn đoán; (Y3) Bài 3. Dấu * cần kiểm chứng."
 ```
+
+```matrix
+title: "Suy tim cấp và thuyên tắc phổi"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 580 }
+columns:
+  - { id: suy-tim, label: "Suy tim cấp", sub: "sung huyết phổi" }
+  - { id: ttp, label: "Thuyên tắc phổi", sub: "khó thở, phổi thường trong", highlight: true }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      suy-tim:
+        - { k: CLS, t: "Siêu âm tim: rối loạn thất trái hoặc bệnh van, kèm NPs tăng" }
+      ttp:
+        - { k: CLS, t: "CT mạch máu phổi thấy huyết khối" }
+        - { k: CLS, t: "Xạ hình thông khí/tưới máu khi không dùng được CT*" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      suy-tim:
+        - { k: LS, t: "Khó thở khi nằm, ran hai đáy, T3" }
+      ttp:
+        - { k: LS, t: "Đột ngột, đau ngực kiểu màng phổi, ho ra máu, nhịp nhanh" }
+        - { k: LS, t: "Yếu tố nguy cơ: bất động, phẫu thuật, ung thư, sưng một chân" }
+        - { k: CLS, t: "Thất phải giãn trên siêu âm*" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      suy-tim:
+        - { k: CLS, t: "NPs tăng cũng gặp trong thuyên tắc phổi, không đủ phân biệt" }
+      ttp:
+        - { k: CLS, t: "Xác suất thấp + D-dimer âm tính thì loại được (Y3)" }
+        - { k: CLS, t: "Xác suất cao: không dựa vào D-dimer" }
+note: "Nguồn: Bảng 3.2 và 3.9; Tiêu chuẩn Wells ở Y3 Bài 3. Dấu * cần kiểm chứng."
+```
+
+```matrix
+title: "Suy tim phải / toàn bộ và chèn ép tim cấp"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 580 }
+columns:
+  - { id: suy-tim, label: "Suy tim phải / toàn bộ", sub: "bệnh cơ tim, van" }
+  - { id: chen-ep, label: "Chèn ép tim cấp", sub: "dịch đè buồng tim", highlight: true }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      suy-tim:
+        - { k: CLS, t: "Siêu âm: bất thường cơ tim, van hoặc thất phải" }
+      chen-ep:
+        - { k: CLS, t: "Siêu âm: dịch màng ngoài tim kèm đè sụp thất phải thì tâm trương" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      suy-tim:
+        - { k: LS, t: "T3, mỏm tim lệch, âm thổi hở van, phù" }
+      chen-ep:
+        - { k: LS, t: "Tụt HA, TM cảnh nổi, tim mờ, mạch nghịch" }
+        - { k: CLS, t: "ECG điện thế thấp, so le điện thế; bóng tim to" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      suy-tim:
+        - { k: LS, t: "Không có dấu đơn lẻ nào loại trừ chắc chắn" }
+      chen-ep:
+        - { k: CLS, t: "Siêu âm không có dịch màng ngoài tim: rất ít khả năng*" }
+        - { k: LS, t: "Thiếu tam chứng Beck không loại trừ" }
+note: "Nguồn: Bảng 3.2 sách chẩn đoán; Y3 Bài 3 (chèn ép tim). Dấu * cần kiểm chứng."
+```
+
+```matrix
+title: "Báng bụng / phù: do suy tim hay do xơ gan"
+filters: [display]
+columnStyle: box
+layout: { head: 78, min: 580 }
+columns:
+  - { id: suy-tim, label: "Do suy tim", sub: "TM cảnh tăng", highlight: true }
+  - { id: xo-gan, label: "Do xơ gan", sub: "suy gan + tăng áp cửa" }
+rows:
+  - name: "Khẳng định"
+    dot: green
+    cells:
+      suy-tim:
+        - { k: LS, t: "TM cảnh nổi, phản hồi bụng-cảnh dương" }
+        - { k: CLS, t: "Siêu âm tim bất thường, NPs tăng" }
+      xo-gan:
+        - { k: LS, t: "Hội chứng suy tế bào gan + tăng áp cửa" }
+        - { k: CLS, t: "Siêu âm/đo đàn hồi gan phù hợp xơ gan, nội soi có giãn tĩnh mạch" }
+  - name: "Đặc điểm"
+    dot: gray
+    cells:
+      suy-tim:
+        - { k: CLS, t: "Dịch báng: SAAG ≥ 1,1 g/dL, protein cao (Y3)" }
+      xo-gan:
+        - { k: CLS, t: "Dịch báng: SAAG ≥ 1,1 g/dL, protein thấp < 2,5 g/dL (Y3)" }
+        - { k: LS, t: "TM cảnh bình thường hoặc thấp (Y3)" }
+  - name: "Loại trừ"
+    dot: red
+    cells:
+      suy-tim:
+        - { k: CLS, t: "NT-proBNP cũng tăng trong xơ gan báng bụng: tăng đơn độc chưa đủ khẳng định" }
+      xo-gan:
+        - { k: CLS, t: "Thấy xơ gan không loại suy tim: có thể là xơ gan tim hoặc đồng mắc" }
+note: "Nguồn: Bảng 3.9 sách chẩn đoán; Y3 Bài 9 và 13."
+```
+
+### Ghi chú ngoài bảng
+
+**Nguồn đối chiếu chính**
+
+- Sách chẩn đoán: Bài 3 (Bảng 3.1–3.11, Sơ đồ 3.2, câu hỏi lượng giá), bổ trợ Bài 1, 4, 8.
+- Guideline bài trích dẫn: Định nghĩa suy tim toàn cầu 2021, ESC 2021, Hội Tim mạch Việt Nam 2022, ACC/AHA/HFSA 2022, QĐ 1857/QĐ-BYT.
+- Giáo trình Y3: bài khó thở, bụng to, phù.
+
+**Chỗ sách tự vênh, nên kiểm lại**
+
+- Bảng 3.5 ghi nhóm giảm nhẹ là 40–49% (chồng mốc ≤ 40%), Sơ đồ 3.2 ghi 41–49%. Tôi dùng 41–49%.
+- Vận tốc hở ba lá in là "> 2,8 /s", đơn vị đúng là m/s.
+- Đáp án câu 8 coi bệnh van tim không ảnh hưởng NT-proBNP, trái với Bảng 3.9.
+- Bảng 3.3 ghi ran ở cột suy tim phải. Suy phải đơn thuần thường không gây ran sung huyết.
+
+**Sổ nợ `*`**
+
+- Ngưỡng và phân tầng: NT-proBNP < 300, so trị số nền, ấm/lạnh × ướt/khô, TAPSE và FAC, H2FPEF và HFA-PEFF, tiêu chí làm chắc nhóm giảm nhẹ.
+- Lâm sàng: đặc điểm và dấu nguy kịch theo nhóm EF, một số dấu nguy kịch theo cấp/mạn và trái/phải.
+- Bẫy, loại trừ và CLS: bệnh đồng mắc, sai số EF, EF cải thiện, siêu âm trong chèn ép tim, xạ hình V/Q, thất phải giãn trong thuyên tắc phổi.
+- Bệnh nguyên: hở van cấp, tăng áp phổi, thông liên nhĩ, suy trái đưa đến suy phải, co thắt màng ngoài tim.
+
+**Sổ nợ "chưa nêu"**
+
+- Dấu nguy kịch và đặc điểm riêng của nhóm EF giảm nhẹ.
+- Thang phân tầng riêng cho suy tim phải.
+
+**Sổ nợ `[chờ bệnh học]`**
+
+- Toàn bộ hàng bệnh nguyên ở ba tab: cấp/mạn, EF, trái/phải.
+
+**Thể không xếp thành cột**
+
+- Suy tim EF cải thiện: từ ≤ 40% lên > 40% (thường yêu cầu tăng ≥ 10 điểm*).
+- Suy tim cung lượng cao: thiếu máu, nhiễm độc giáp, rò động tĩnh mạch, Beri Beri, Paget.
+- Suy tim giai đoạn D (suy tim trơ).
+
+**Bước kế tiếp:** nếu muốn mở rộng Khối 3, hai cặp đáng làm thêm là suy tim EF bảo tồn với suy giảm thể lực/béo phì, và co thắt màng ngoài tim với bệnh cơ tim hạn chế.
