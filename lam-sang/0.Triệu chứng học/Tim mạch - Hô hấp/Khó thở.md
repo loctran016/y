@@ -705,7 +705,7 @@ note: "Dấu * là suy từ tiêu chuẩn chẩn đoán, chưa có câu nguyên 
 
 ### Màng phổi, thành ngực và thần kinh cơ
 
-```matric
+```matrix
 title: "Bệnh bơm hô hấp: màng phổi, thành ngực, thần kinh-cơ"
 filters: [display]
 columnStyle: box
