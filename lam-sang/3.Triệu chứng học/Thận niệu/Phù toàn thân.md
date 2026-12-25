@@ -350,6 +350,148 @@ tabs:
                 - { c: a, t: "Chèn ép khoang sau chấn thương" }
 ```
 
+## Phân biệt
+
+**Giai đoạn 2** so sánh các nhóm lớn theo khẳng định, đặc điểm và loại trừ, đã bật bộ lọc LS / CLS.
+
+```matrix
+title: "Phù: khẳng định, đặc điểm, loại trừ"
+cellStyle: fill
+filters: [display]
+tabs:
+  - label: "Toàn thân / khu trú"
+    sub: "câu hỏi đầu tiên"
+    default: true
+    layout: { head: 80, min: 560 }
+    columns:
+      - { id: tt, label: "Toàn thân", sub: "cấp hoặc mạn", dot: gray }
+      - { id: kt, label: "Khu trú", sub: "cấp hoặc mạn", dot: gray }
+    rows:
+      - name: "Khẳng định"
+        cells:
+          tt:
+            - { k: LS, t: "Phù ở 2 nơi, đối xứng qua cơ hoành và trục dọc cột sống" }
+            - { k: CLS, t: "Sách chưa nêu xét nghiệm khẳng định" }
+          kt:
+            - { k: LS, t: "Không có yếu tố chắc chắn cho nguyên nhân" }
+            - { k: CLS, t: "Siêu âm tĩnh mạch: huyết khối (Se 95%, Sp 96%)" }
+            - { k: CLS, t: "Siêu âm Duplex: suy tĩnh mạch mạn" }
+      - name: "Đặc điểm"
+        cells:
+          tt:
+            - { k: LS, t: "Mặt, tay chân, có thể tràn dịch đa màng" }
+            - { k: LS, t: "Tăng cân; tích 3-4 kg dịch mới thấy phù" }
+            - { k: CLS, t: "Albumin máu: xét nghiệm đầu tiên để phân nhóm" }
+            - { k: CLS, t: "Tổng phân tích nước tiểu" }
+          kt:
+            - { k: LS, t: "1 chân, 1 hoặc 2 tay: tắc tĩnh mạch, bạch huyết" }
+            - { k: LS, t: "Đỏ, nóng, đau, thường ấn không lõm: viêm" }
+            - { k: LS, t: "Tăng sắc tố, loét, teo da; giảm khi kê cao chi: suy tĩnh mạch" }
+            - { k: LS, t: "Ấn lõm lúc sớm, cứng về sau: tắc bạch huyết" }
+            - { k: LS, t: "Tĩnh mạch bàng hệ vùng phù: tắc tĩnh mạch" }
+            - { k: CLS, t: "Chụp mạch bạch huyết, MRI" }
+      - name: "Loại trừ"
+        cells:
+          tt:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: LS, t: "Bẫy: béo phì, phù nhẹ mới, dịch ít trong khoang rất khó thấy" }
+            - { k: CLS, t: "Sách chưa nêu xét nghiệm loại trừ" }
+          kt:
+            - { k: LS, t: "Không thấy giãn tĩnh mạch nông vẫn chưa loại trừ tắc tĩnh mạch" }
+            - { k: LS, t: "Phù 2 chân vẫn có thể khu trú (tắc vùng chậu)" }
+            - { k: CLS, t: "Sách chưa nêu siêu âm âm tính loại trừ được chắc" }
+  - label: "4 nhóm toàn thân"
+    sub: "tim, thận, gan, SDD"
+    caption: "Hàng khẳng định chỉ xác định có bệnh nền, chưa chắc phù do bệnh đó vì có thể phối hợp nhiều cơ chế."
+    layout: { head: 80, min: 820 }
+    columns:
+      - { id: tim, label: "Tim", sub: "cấp hoặc mạn", dot: gray }
+      - { id: than, label: "Thận", sub: "cấp hoặc mạn", dot: gray }
+      - { id: gan, label: "Gan (xơ gan)", sub: "mạn", dot: amber }
+      - { id: sdd, label: "Suy dinh dưỡng", sub: "mạn", dot: amber }
+    rows:
+      - name: "Khẳng định"
+        cells:
+          tim:
+            - { k: LS, t: "Framingham: 2 tiêu chuẩn chính, hoặc 1 chính + 2 phụ" }
+            - { k: LS, t: "Gallop T3 (LR+ 11)" }
+            - { k: CLS, t: "Siêu âm tim: bất thường cấu trúc, chức năng kèm hội chứng suy tim" }
+            - { k: CLS, t: "Khó thở cấp: BNP > 500 pg/mL (PPV > 90%)" }
+          than:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Hội chứng thận hư: đạm niệu ≥ 3,5 g/24 giờ, albumin < 30 g/L" }
+            - { k: CLS, t: "Viêm cầu thận: trụ hồng cầu (tiểu máu từ cầu thận)" }
+            - { k: CLS, t: "Suy thận cấp: creatinin tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần trong 7 ngày" }
+            - { k: CLS, t: "Bệnh thận mạn: bất thường cấu trúc, chức năng > 3 tháng" }
+          gan:
+            - { k: LS, t: "Suy tế bào gan + tăng áp cửa (phối hợp cận lâm sàng, hình ảnh)" }
+            - { k: CLS, t: "Sinh thiết gan: tiêu chuẩn vàng" }
+            - { k: CLS, t: "Fibroscan xơ gan F4 (Se 87%, Sp 91%)" }
+          sdd:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Sách chưa nêu xét nghiệm khẳng định" }
+      - name: "Đặc điểm"
+        cells:
+          tim:
+            - { k: LS, t: "Phù chân, tăng buổi chiều, giảm qua đêm; nằm lâu thì ở vùng cùng cụt" }
+            - { k: LS, t: "Mềm, đối xứng, tiến triển từ từ" }
+            - { k: LS, t: "Khó thở gắng sức, khi nằm, kịch phát về đêm; tiểu đêm" }
+            - { k: LS, t: "Tĩnh mạch cổ nổi, gan to, tim to, ran đáy phổi" }
+            - { k: CLS, t: "NT-proBNP tăng" }
+            - { k: CLS, t: "X quang: bóng tim to, sung huyết phổi, Kerley B" }
+            - { k: CLS, t: "Tăng ure/creatinin, acid uric; hạ natri; men gan tăng" }
+          than:
+            - { k: LS, t: "Mi mắt, mặt, mô mềm; nặng buổi sáng" }
+            - { k: LS, t: "Thận hư: phù nhiều, nhanh, đột ngột, tiểu bọt" }
+            - { k: LS, t: "Viêm cầu thận cấp: tiểu máu, tăng huyết áp, tiểu ít" }
+            - { k: LS, t: "Suy thận: phù tái diễn, mùi ure, triệu chứng ure huyết cao" }
+            - { k: CLS, t: "Albumin niệu, giảm albumin máu" }
+            - { k: CLS, t: "Tăng ure, creatinin, kali, phosphat; giảm calci; toan; thiếu máu" }
+            - { k: CLS, t: "Suy thận cấp: X quang sung huyết phổi, thường tim không to" }
+          gan:
+            - { k: LS, t: "Báng bụng trước, phù toàn thân ở giai đoạn trễ" }
+            - { k: LS, t: "Phù từ từ, mô lỏng lẻo, nơi thấp" }
+            - { k: LS, t: "Vàng da, sao mạch, lòng bàn tay son, vú to" }
+            - { k: LS, t: "Tĩnh mạch cổ bình thường hoặc thấp; huyết áp thấp hơn tim, thận" }
+            - { k: LS, t: "Tiền căn rượu, bệnh gan" }
+            - { k: CLS, t: "Giảm albumin, cholesterol; TQ kéo dài; tăng men gan" }
+            - { k: CLS, t: "SAAG ≥ 1,1 g/dL (tăng áp cửa)" }
+            - { k: CLS, t: "Hạ kali, kiềm hô hấp, hồng cầu to" }
+          sdd:
+            - { k: LS, t: "Từ từ, mu bàn tay, bàn chân, mi mắt" }
+            - { k: LS, t: "Teo cơ, thiếu máu" }
+            - { k: LS, t: "Ăn kém, cắt ruột, ung thư, tiêu chảy kéo dài, kém hấp thu" }
+            - { k: CLS, t: "Giảm protein, albumin máu" }
+            - { k: CLS, t: "Nước tiểu không có protein" }
+            - { k: CLS, t: "Giảm kali và ion khác, thiếu máu" }
+      - name: "Loại trừ"
+        cells:
+          tim:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: LS, t: "Bẫy: suy tim mạn thường không ran; không T3 vẫn chưa loại trừ (LR- 0,88)" }
+            - { k: CLS, t: "Không cấp: BNP < 35, NT-proBNP < 125 pg/mL: ít khả năng suy tim" }
+            - { k: CLS, t: "Khó thở cấp: BNP < 100 pg/mL (NPV > 90%)" }
+            - { k: CLS, t: "Bẫy: BNP thấp giả ở béo phì, có thể bình thường sau điều trị" }
+          than:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: LS, t: "Bẫy: không thiểu niệu vẫn có thể suy thận cấp" }
+            - { k: CLS, t: "Đạm niệu dưới ngưỡng: không đủ tiêu chuẩn thận hư, chưa loại trừ bệnh thận khác" }
+          gan:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: LS, t: "Bẫy: xơ gan giai đoạn đầu có thể không triệu chứng" }
+            - { k: CLS, t: "Bẫy: AST, ALT không tăng vẫn chưa loại trừ xơ gan" }
+          sdd:
+            - { k: LS, t: "Bẫy: ăn nhiều vẫn có thể suy dinh dưỡng sau cắt ruột" }
+            - { k: CLS, t: "Albumin ≥ 25 g/L: lưu đồ không xếp vào nhánh suy dinh dưỡng nặng" }
+```
+
+**Chỗ sách còn thiếu hoặc lệch nhau**
+
+- Chưa có xét nghiệm khẳng định cho phù do suy dinh dưỡng, và chưa có tiêu chuẩn loại trừ chắc cho thận, gan.
+- Ngưỡng albumin mỗi nơi một khác (25, 30, 35 g/L), nên đừng dùng riêng con số 25 g/L ở ô loại trừ suy dinh dưỡng để quyết định.
+
+**Bước tiếp theo** là giai đoạn 3, tách từng nhóm thành nhóm nhỏ hoặc từng bệnh, mỗi lượt một nhóm. Mình đề nghị bắt đầu từ **tim**.
+
 ## Nguyên nhân phù toàn thân
 
 Phù toàn thân xuất phát từ sự mất cân bằng các lực Starling (áp lực thủy tĩnh, áp lực keo, tính thấm mao mạch, lưu thông bạch huyết) . Lâm sàng phân chia thành **4 nhóm nguyên nhân cốt lõi** :
