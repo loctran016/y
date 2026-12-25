@@ -110,7 +110,7 @@ tabs:
           q4: [ "CT, MRI não; siêu âm động mạch cảnh; đa ký giấc ngủ" ]
           q5: [ "Đo HA nằm và đứng; điện giải" ]
           q6: [ "Dịch não tủy, công thức máu theo nghi ngờ" ]
-  - label: "Yếu liệt, rối loạn tri giác"
+  - label: "Yếu liệt, RL tri giác"
     columns:
       - { id: q1, label: "1. Làm HA tăng" }
       - { id: q2, label: "2. Biến chứng THA" }
