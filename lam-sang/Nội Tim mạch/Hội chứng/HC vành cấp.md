@@ -1,9 +1,7 @@
 ## Tiếp cận
 
-Đây là Khối 2 (mặc định theo instruction), đã đối chiếu giáo trình với **Định nghĩa toàn cầu NMCT lần V (2026)**, bản thay cho lần IV trong sách.
-
 ```matrix
-title: "Hội chứng vành cấp: Khối 2 — Định danh & phân thể"
+title: "Hội chứng vành cấp: Định danh & phân thể"
 note: "Đỏ = cấp cứu tối khẩn; vàng = cần phân tầng và loại trừ; xanh = ít tối cấp hơn. Dấu * = ngoài giáo trình, cần kiểm chứng; [chờ bệnh học] = khe cắm sẽ đắp sau."
 cellStyle: fill
 layout: { head: 112, min: 760 }
@@ -201,7 +199,7 @@ tabs:
             - { k: CLS, t: "Suy thận làm cTn cao nền: nhìn động học, không nhìn một trị số" }
 ```
 
-### Ghi chú ngoài bảng
+:::details{summary="Ghi chú ngoài bảng"}
 
 **Nguồn đối chiếu chính**
 
@@ -226,7 +224,7 @@ tabs:
 
 **Thể đặc biệt không xếp cột:** NMCT thất phải, NMCT thành sau, NMCT trên nền block nhánh hoặc máy tạo nhịp, đột tử.
 
-**Bước kế tiếp:** nên tách Khối 3 cho STEMI và viêm màng ngoài tim cấp, HCVC và bóc tách động mạch chủ, NSTEMI và thuyên tắc phổi, NMCT thứ phát và tổn thương cơ tim cấp.
+:::
 
 ## Đại cương & Sinh lý bệnh
 
