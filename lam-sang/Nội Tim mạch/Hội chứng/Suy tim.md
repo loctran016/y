@@ -1,4 +1,4 @@
-## Khối 1: Cổng vào và bản đồ hội chứng
+## Tiếp cận HC Suy tim
 
 ```matrix
 title: "Hội chứng suy tim: Khối 1 — Cổng vào & bản đồ"
