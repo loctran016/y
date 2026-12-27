@@ -7,7 +7,7 @@ description: "Biên soạn ghi chú ma trận (Markdown, khối matrix YAML cho 
 
 Trước khi viết bảng, đọc `references/dinh-dang-matrix.md`.
 
-## 1. Phạm vi
+## Phạm vi
 
 Mạch suy luận của ghi chú: triệu chứng chỉ điểm → xác định hội chứng → phân thể → tiêu chuẩn chẩn đoán → chẩn đoán phân biệt → bệnh nguyên, yếu tố thúc đẩy, bệnh đồng mắc.
 
@@ -16,7 +16,7 @@ Ngoài phạm vi, vì đã có ghi chú riêng:
 - Giải phẫu bệnh, sinh lý bệnh chuyên sâu, miễn dịch, phân tử (Bệnh học). Chỉ ghi tên nhóm bệnh nguyên.
 - Liều thuốc, phác đồ, kỹ thuật thủ thuật (Điều trị).
 
-## 2. Nguồn và độ tin cậy
+## Nguồn và độ tin cậy
 
 Thứ tự ưu tiên:
 1. Bài tương ứng trong giáo trình Tiếp cận chẩn đoán bệnh Nội khoa.
@@ -36,7 +36,7 @@ Với mỗi giá trị ngưỡng, ghi đủ: đơn vị, chiều bất đẳng t
 
 Đối chiếu nội tại trước khi viết: so văn bản, bảng, sơ đồ và đáp án câu hỏi lượng giá. Chỗ không thống nhất thì chọn một phương án, nêu lý do ở mục «Điểm cần đối chiếu trong tài liệu». Tài liệu có thể in sai đơn vị hoặc khoảng giá trị.
 
-## 3. Bộ bảng
+## Bộ bảng
 
 Không nói rõ thì chỉ làm Bảng 2. «Làm đầy đủ» hoặc «tạo hết» thì làm cả bốn. Mỗi bảng là một khối `matrix` riêng.
 
@@ -81,7 +81,7 @@ Bảng dùng khi làm bệnh án. Hai mục (`sections`):
 - B. Cận lâm sàng theo hướng bệnh nguyên.
 - `caption` của mục A hoặc `note`: mẫu câu chẩn đoán đầy đủ.
 
-## 4. Thuật ngữ
+## Thuật ngữ
 
 Dùng thuật ngữ y khoa trang trọng, viết đầy đủ ở lần đầu.
 
@@ -102,14 +102,14 @@ Dùng thuật ngữ y khoa trang trọng, viết đầy đủ ở lần đầu.
 
 Khóa `k: LS` và `k: CLS` là mã của trình hiển thị, giữ nguyên. Đặt `kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }` để hiển thị đầy đủ.
 
-## 5. Lỗi hiển thị cần tránh
+## Lỗi hiển thị cần tránh
 
 - Chuỗi thay cho danh sách hiển thị thành ô nét đứt, nên chỉ dùng cho `"chưa nêu"`. Bệnh nguyên và mọi nội dung thật đều viết dạng danh sách.
 - Không áp dụng thì viết `[]`, không viết `"—"`.
 - `*` chỉ được nhận khi đứng cuối `t`. Ý cần kiểm chứng tách thành mục riêng.
 - `id` trong `cells` khớp `id` cột; các hàng cùng `group` đứng liền nhau.
 
-## 6. Phần viết ngoài bảng (`### Ghi chú`)
+## Phần viết ngoài bảng (`### Ghi chú`)
 
 1. Nguồn đối chiếu: bài, bảng, sơ đồ, khuyến cáo được bài trích dẫn.
 2. Điểm cần đối chiếu trong tài liệu.
@@ -117,7 +117,7 @@ Khóa `k: LS` và `k: CLS` là mã của trình hiển thị, giữ nguyên. Đ�
 4. Thể không lập cột.
 5. Đề xuất bước tiếp theo, một dòng.
 
-## 7. Tự kiểm tra trước khi trả
+## Tự kiểm tra trước khi trả
 
 - Có hàng nào các cột giống nhau không?
 - Ngưỡng nào thiếu đơn vị, bối cảnh, hoặc bị gán sai phạm vi?
