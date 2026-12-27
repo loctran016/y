@@ -1,71 +1,738 @@
-Được nha. Mình tạo một ma trận thử nghiệm về khai thác đau ngực, dùng đúng schema bạn đưa. Bản này kiểm tra các thành phần cơ bản: tiêu đề, cột, hàng, nhiều mục trong một ô và nội dung ô chưa có dữ liệu.
-
 ```matrix
-title: "Ma trận thử nghiệm: Khai thác đau ngực"
-columns:
-  - { id: cau-hoi, label: "Câu hỏi khai thác" }
-  - { id: dinh-huong, label: "Giá trị định hướng" }
-rows:
-  - name: "Hoàn cảnh khởi phát"
-    cells:
-      cau-hoi:
-        - { t: "Đau xuất hiện khi gắng sức hay lúc nghỉ?" }
-        - { t: "Khởi phát đột ngột hay từ từ?" }
-      dinh-huong:
-        - { t: "Đau khi gắng sức: gợi ý thiếu máu cơ tim." }
-        - { t: "Đau đột ngột: cần lưu ý nguyên nhân nguy hiểm." }
-  - name: "Vị trí"
-    cells:
-      cau-hoi:
-        - { t: "Đau ở đâu? Một điểm hay vùng rộng?" }
-        - { t: "Có thể dùng một ngón tay chỉ đúng vị trí đau không?" }
-      dinh-huong:
-        - { t: "Đau sau xương ức: có thể gặp trong bệnh lý tim mạch." }
-        - { t: "Đau khu trú: cần khai thác thêm nguyên nhân thành ngực." }
-  - name: "Hướng lan"
-    cells:
-      cau-hoi:
-        - { t: "Đau có lan lên cổ, hàm, vai hoặc xuống tay không?" }
-        - { t: "Đau có lan ra sau lưng không?" }
-      dinh-huong:
-        - { t: "Lan lên hàm hoặc tay: gợi ý thiếu máu cơ tim." }
-        - { t: "Lan ra sau lưng: cần lưu ý bệnh lý động mạch chủ." }
-  - name: "Tính chất"
-    cells:
-      cau-hoi:
-        - { t: "Đau kiểu đè nặng, bóp nghẹt, thắt chặt hay nhói?" }
-        - { t: "Cảm giác đau nông hay sâu?" }
-      dinh-huong:
-        - { t: "Đè nặng hoặc bóp nghẹt: gợi ý đau thắt ngực." }
-        - { t: "Đau nhói: cần phối hợp các đặc điểm khác để định hướng." }
-  - name: "Thời gian"
-    cells:
-      cau-hoi:
-        - { t: "Mỗi cơn kéo dài bao lâu?" }
-        - { t: "Tần suất xuất hiện và diễn tiến như thế nào?" }
-      dinh-huong:
-        - { t: "Cơn đau kéo dài hoặc tăng dần: cần đánh giá hội chứng vành cấp." }
-        - { t: "Thời gian và tần suất giúp phân biệt kiểu đau cấp và tái diễn." }
-  - name: "Yếu tố tăng"
-    cells:
-      cau-hoi:
-        - { t: "Đau tăng khi gắng sức, hít sâu, ho hay thay đổi tư thế?" }
-        - { t: "Ấn vào thành ngực có làm đau tăng không?" }
-      dinh-huong:
-        - { t: "Tăng khi gắng sức: gợi ý thiếu máu cơ tim." }
-        - { t: "Tăng khi hít sâu: nghĩ đến nguyên nhân màng phổi hoặc màng tim." }
-        - { t: "Đau tăng khi ấn: gợi ý nguyên nhân thành ngực." }
-  - name: "Yếu tố giảm"
-    cells:
-      cau-hoi:
-        - { t: "Nghỉ ngơi có giảm đau không?" }
-        - { t: "Thay đổi tư thế hoặc dùng thuốc có giảm đau không?" }
-      dinh-huong:
-        - { t: "Giảm khi nghỉ: có thể gặp trong đau thắt ngực ổn định." }
-        - { t: "Giảm khi cúi người ra trước: có thể gặp trong viêm màng ngoài tim." }
+title: "Tiếp cận bệnh nhân khoa Tim - Phổi"
+note: "Tổng hợp từ 5 tài liệu đính kèm: Khó thở, Đau ngực, Hội chứng vành cấp, Hội chứng vành mạn và Suy tim. mMRC: thang điểm khó thở; PND: khó thở kịch phát về đêm; DVT: huyết khối tĩnh mạch sâu; PE: thuyên tắc phổi."
+layout: { head: 112, min: 760 }
+tabs:
+  - label: "Khó thở"
+    sub: "Tính chất và triệu chứng kèm theo"
+    default: true
+    sections:
+      - title: "1. Tính chất khó thở"
+        columns:
+          - { id: dac-diem, label: "Đặc điểm" }
+          - { id: cau-hoi, label: "Câu hỏi khai thác" }
+          - { id: dinh-huong, label: "Giá trị định hướng" }
+        rows:
+          - name: "Cảm giác khó thở"
+            cells:
+              dac-diem:
+                - "Căng ngực, co thắt"
+                - "Tăng công thở, gắng sức hít thở"
+                - "Đói không khí, phải hít thở sâu"
+                - "Thở nặng nề, mệt lả"
+              cau-hoi:
+                - "Cảm giác khó thở của người bệnh giống như thế nào?"
+                - "Cảm giác ngộp, thiếu khí hay phải gắng sức để thở?"
+              dinh-huong:
+                - "Căng ngực, co thắt: hen, COPD, phù mô kẽ"
+                - "Tăng công thở: COPD, bệnh thần kinh - cơ, giới hạn lồng ngực"
+                - "Đói không khí: suy tim sung huyết, PE, hen"
+          - name: "Khởi phát và diễn tiến"
+            cells:
+              dac-diem:
+                - "Khởi phát đột ngột hay từ từ"
+                - "Diễn tiến trong vài phút, vài giờ, vài ngày hay nhiều tháng"
+                - "Đột ngột nặng lên trên nền khó thở mạn"
+              cau-hoi:
+                - "Khó thở bắt đầu từ khi nào?"
+                - "Xuất hiện đột ngột hay tăng dần?"
+                - "Trước đây có từng bị tương tự không?"
+                - "Hiện tại có nặng hơn so với thường ngày không?"
+              dinh-huong:
+                - "Đột ngột: PE, tràn khí màng phổi, phù phổi cấp, HCVC"
+                - "Vài giờ đến vài ngày: viêm phổi, đợt cấp hen hoặc COPD"
+                - "Mạn tính tiến triển: suy tim, COPD, bệnh phổi kẽ"
+          - name: "Liên quan gắng sức"
+            cells:
+              dac-diem:
+                - "Khó thở khi gắng sức"
+                - "Khó thở khi nghỉ"
+                - "Mức hoạt động gây xuất hiện khó thở"
+              cau-hoi:
+                - "Đi bộ, leo cầu thang hoặc làm việc nhẹ có gây khó thở không?"
+                - "Có khó thở ngay cả khi ngồi nghỉ không?"
+                - "So với trước đây, khả năng đi lại có giảm không?"
+              dinh-huong:
+                - "Khó thở khi gắng sức có thể gặp trong suy tim hoặc bệnh phổi mạn"
+                - "Khó thở khi nghỉ, khởi phát đột ngột: cần lưu ý nguyên nhân cấp tính"
+          - name: "Tư thế và ban đêm"
+            cells:
+              dac-diem:
+                - "Khó thở khi nằm (Orthopnea)"
+                - "Khó thở kịch phát về đêm (PND)"
+                - "Số gối cần kê khi ngủ"
+              cau-hoi:
+                - "Nằm phẳng có khó thở tăng không?"
+                - "Ngồi dậy hoặc kê cao đầu có dễ thở hơn không?"
+                - "Khi ngủ có phải đột ngột thức giấc vì ngạt thở không?"
+                - "Thường phải kê mấy gối mới ngủ được?"
+              dinh-huong:
+                - "Orthopnea: gợi ý suy tim sung huyết"
+                - "PND: đang ngủ khoảng 1–3 giờ phải bật dậy để thở, gợi ý suy tim"
+                - "Cần phối hợp dấu hiệu khác vì Orthopnea cũng gặp trong béo phì, báng bụng nhiều và bệnh phổi nặng"
+          - name: "Thì hô hấp"
+            cells:
+              dac-diem:
+                - "Khó thở thì hít vào"
+                - "Khó thở thì thở ra"
+                - "Khò khè hoặc kéo dài thì thở ra"
+              cau-hoi:
+                - "Người bệnh khó hít vào hay khó thở ra?"
+                - "Có nghe tiếng khò khè khi thở không?"
+                - "Thì thở ra có kéo dài không?"
+              dinh-huong:
+                - "Khó thở chủ yếu thì thở ra, khò khè: gợi ý hen"
+                - "Thì thở ra kéo dài: thường gặp trong COPD"
+          - name: "Mức độ khó thở"
+            cells:
+              dac-diem:
+                - "Đánh giá theo mMRC 0–4"
+              cau-hoi:
+                - "Chỉ khó thở khi hoạt động thể lực mạnh?"
+                - "Khó thở khi đi nhanh hoặc lên dốc nhẹ?"
+                - "Phải đi chậm hoặc dừng lại khi đi bộ?"
+                - "Phải dừng sau khoảng 100 mét?"
+                - "Khó thở ngay cả khi mặc quần áo hoặc không thể rời khỏi nhà?"
+              dinh-huong:
+                - "mMRC 0: chỉ khó thở khi hoạt động thể lực mạnh"
+                - "mMRC 1: đi vội trên đường bằng hoặc lên dốc nhẹ"
+                - "mMRC 2: đi chậm hơn người cùng tuổi hoặc phải dừng lại"
+                - "mMRC 3: dừng sau khoảng 100 mét hoặc vài phút đi bộ"
+                - "mMRC 4: không thể rời khỏi nhà hoặc khó thở khi mặc/thay quần áo"
+          - name: "Yếu tố tăng hoặc giảm"
+            cells:
+              dac-diem:
+                - "Gắng sức, xúc động"
+                - "Dị nguyên, không khí lạnh"
+                - "Về đêm hoặc sáng sớm"
+                - "Đáp ứng với thuốc giãn phế quản"
+              cau-hoi:
+                - "Khó thở có xuất hiện hoặc nặng lên khi gắng sức, xúc động không?"
+                - "Có liên quan đến thời tiết lạnh hoặc tiếp xúc dị nguyên không?"
+                - "Có nặng hơn về đêm hoặc sáng sớm không?"
+                - "Dùng thuốc giãn phế quản có giảm không?"
+              dinh-huong:
+                - "Dị nguyên, lạnh, gắng sức, về đêm hoặc sáng sớm: gợi ý hen"
+                - "Khó thở tăng khi nằm, giảm khi ngồi: gợi ý suy tim"
+      - title: "2. Triệu chứng kèm theo"
+        columns:
+          - { id: nhom, label: "Nhóm triệu chứng" }
+          - { id: cau-hoi, label: "Câu hỏi cần hỏi" }
+          - { id: dinh-huong, label: "Nguyên nhân gợi ý" }
+        rows:
+          - name: "Đau ngực"
+            cells:
+              nhom:
+                - "Đau ngực đè ép, siết chặt, nặng trĩu"
+                - "Đau nhói, tăng khi hít sâu hoặc ho"
+                - "Đau ngực đột ngột một bên"
+              cau-hoi:
+                - "Có đau ngực đi kèm khó thở không?"
+                - "Đau xuất hiện trước, cùng lúc hay sau khó thở?"
+                - "Đau kiểu đè ép hay kiểu màng phổi?"
+              dinh-huong:
+                - "Đè ép, siết chặt: hội chứng vành cấp"
+                - "Kiểu màng phổi: PE, viêm phổi, bệnh màng phổi"
+                - "Đột ngột một bên: tràn khí màng phổi"
+          - name: "Vã mồ hôi, hồi hộp"
+            cells:
+              nhom:
+                - "Vã mồ hôi hột, da tái lạnh"
+                - "Hồi hộp, đánh trống ngực"
+                - "Mệt lả, bứt rứt"
+              cau-hoi:
+                - "Có vã mồ hôi hoặc lạnh người không?"
+                - "Có cảm giác tim đập nhanh, đập mạnh hoặc không đều không?"
+                - "Có mệt lả hoặc lo âu đột ngột không?"
+              dinh-huong:
+                - "Hội chứng vành cấp"
+                - "Phù phổi cấp"
+                - "Rối loạn nhịp tim"
+          - name: "Ho và khạc đờm"
+            cells:
+              nhom:
+                - "Ho khan hoặc ho có đờm"
+                - "Đờm mủ vàng, xanh hoặc đờm gỉ sắt"
+                - "Đờm bọt hồng"
+                - "Ho khạc đờm mạn tính"
+              cau-hoi:
+                - "Có ho không? Ho khan hay ho có đờm?"
+                - "Đờm màu gì, lượng bao nhiêu?"
+                - "Ho có tăng về đêm hoặc buổi sáng không?"
+                - "Có khạc đờm bọt hồng không?"
+              dinh-huong:
+                - "Đờm mủ: viêm phổi, đợt cấp COPD hoặc hen"
+                - "Đờm bọt hồng: phù phổi cấp"
+                - "Ho khạc đờm mạn: COPD, giãn phế quản"
+          - name: "Khò khè, nặng ngực"
+            cells:
+              nhom:
+                - "Khò khè"
+                - "Cảm giác co thắt hoặc nặng ngực"
+                - "Khò khè tái diễn"
+              cau-hoi:
+                - "Có khò khè khi thở không?"
+                - "Có từng xuất hiện những cơn tương tự không?"
+                - "Có liên quan dị nguyên, lạnh hoặc gắng sức không?"
+              dinh-huong:
+                - "Hen phế quản"
+                - "COPD"
+                - "Khò khè không đủ để phân biệt hen/COPD với suy tim"
+          - name: "Sốt, lạnh run"
+            cells:
+              nhom:
+                - "Sốt cao hoặc sốt nhẹ"
+                - "Lạnh run, vã mồ hôi"
+                - "Chảy mũi, nghẹt mũi"
+              cau-hoi:
+                - "Có sốt không? Sốt từ khi nào?"
+                - "Có lạnh run hoặc vã mồ hôi không?"
+                - "Có triệu chứng nhiễm siêu vi đường hô hấp trên không?"
+              dinh-huong:
+                - "Viêm phổi, viêm phế quản"
+                - "Nhiễm siêu vi có thể thúc đẩy đợt cấp hen hoặc COPD"
+          - name: "Ho ra máu"
+            cells:
+              nhom:
+                - "Ho ra máu tươi hoặc lẫn đờm"
+                - "Ho ra máu tái diễn"
+              cau-hoi:
+                - "Có ho ra máu không?"
+                - "Máu tươi hay lẫn trong đờm?"
+                - "Lượng máu và số lần xuất hiện?"
+              dinh-huong:
+                - "Thuyên tắc phổi"
+                - "Lao phổi"
+                - "Ung thư phổi"
+                - "Hẹp van hai lá"
+          - name: "Dấu hiệu gợi ý thuyên tắc phổi"
+            cells:
+              nhom:
+                - "Đau ngực kiểu màng phổi đột ngột"
+                - "Ngất hoặc tiền ngất"
+                - "Sưng đau một bên cẳng chân"
+              cau-hoi:
+                - "Có ngất hoặc choáng váng không?"
+                - "Một bên chân có sưng hoặc đau không?"
+                - "Khó thở có xuất hiện đột ngột khi đang nghỉ không?"
+              dinh-huong:
+                - "Thuyên tắc phổi cấp"
+                - "Cần phối hợp với yếu tố nguy cơ huyết khối ở tab Tiền căn"
+          - name: "Triệu chứng gợi ý lao hoặc ung thư"
+            cells:
+              nhom:
+                - "Ho kéo dài, ho ra máu"
+                - "Sốt về chiều"
+                - "Đổ mồ hôi trộm"
+                - "Chán ăn, sụt cân, suy sụp tổng trạng"
+              cau-hoi:
+                - "Có ho kéo dài hoặc ho ra máu không?"
+                - "Có sốt về chiều hoặc đổ mồ hôi trộm không?"
+                - "Có chán ăn, sụt cân không rõ nguyên nhân không?"
+              dinh-huong:
+                - "Lao phổi hoặc lao màng phổi"
+                - "Ung thư phổi hoặc di căn màng phổi"
+          - name: "Triệu chứng gợi ý bệnh phổi kẽ"
+            cells:
+              nhom:
+                - "Ho khan dai dẳng"
+                - "Khó thở mạn tính tăng dần"
+              cau-hoi:
+                - "Có ho khan kéo dài không?"
+                - "Khó thở có tăng dần theo thời gian không?"
+              dinh-huong:
+                - "Bệnh phổi kẽ, xơ phổi"
+  - label: "Đau ngực"
+    sub: "Bảy tính chất và triệu chứng kèm theo"
+    sections:
+      - title: "1. Tính chất đau ngực"
+        columns:
+          - { id: dac-diem, label: "Tính chất" }
+          - { id: cau-hoi, label: "Câu hỏi khai thác" }
+          - { id: dinh-huong, label: "Giá trị định hướng" }
+        rows:
+          - name: "Hoàn cảnh khởi phát"
+            cells:
+              dac-diem:
+                - "Đột ngột hay từ từ"
+                - "Khi gắng sức hoặc xúc động"
+                - "Khi nghỉ ngơi"
+                - "Sau ăn no, khi nằm hoặc xoay trở"
+              cau-hoi:
+                - "Đau bắt đầu đột ngột hay từ từ?"
+                - "Đau xuất hiện khi gắng sức, xúc động hay lúc nghỉ?"
+                - "Có liên quan đến bữa ăn, tư thế nằm hoặc xoay trở không?"
+              dinh-huong:
+                - "Gắng sức hoặc xúc động: gợi ý thiếu máu cơ tim"
+                - "Đau lúc nghỉ kéo dài: cần nghĩ đến hội chứng vành cấp"
+                - "Đột ngột dữ dội: cần lưu ý nguyên nhân nguy hiểm như bóc tách ĐM chủ, PE, tràn khí màng phổi"
+          - name: "Vị trí đau"
+            cells:
+              dac-diem:
+                - "Sau xương ức"
+                - "Vùng trước tim hoặc ngực trái"
+                - "Khu trú một bên lồng ngực"
+                - "Một điểm hay một vùng rộng"
+              cau-hoi:
+                - "Đau ở vị trí nào?"
+                - "Đau sau xương ức, ngực trái hay một bên lồng ngực?"
+                - "Đau khu trú một điểm hay lan trên một vùng rộng?"
+              dinh-huong:
+                - "Sau xương ức hoặc trước tim: có thể gặp trong thiếu máu cơ tim"
+                - "Đau khu trú một bên: có thể gặp trong bệnh lý màng phổi"
+          - name: "Tính chất đau"
+            cells:
+              dac-diem:
+                - "Đè ép, siết chặt, nặng trĩu, bóp nghẹt"
+                - "Xé, như dao đâm"
+                - "Nhói, tăng khi hít sâu hoặc ho"
+                - "Nóng rát"
+              cau-hoi:
+                - "Đau như bị đè nặng, bóp nghẹt hay siết chặt?"
+                - "Đau như xé hoặc dao đâm?"
+                - "Đau nhói tăng khi hít sâu, ho hay hắt hơi?"
+                - "Có cảm giác nóng rát không?"
+              dinh-huong:
+                - "Đè ép, siết chặt: thiếu máu cơ tim"
+                - "Xé, dao đâm: lưu ý bóc tách ĐM chủ"
+                - "Nhói, tăng khi hít sâu hoặc ho: đau ngực kiểu màng phổi"
+                - "Nóng rát: cần khai thác thêm nguyên nhân tiêu hóa"
+          - name: "Hướng lan"
+            cells:
+              dac-diem:
+                - "Cổ, hàm dưới"
+                - "Vai, mặt trong cánh tay trái"
+                - "Sau lưng, giữa hai xương bả vai"
+                - "Vai cùng bên hoặc xuống hạ sườn"
+              cau-hoi:
+                - "Đau có lan lên cổ hoặc hàm dưới không?"
+                - "Có lan lên vai hoặc xuống mặt trong cánh tay trái không?"
+                - "Có lan ra sau lưng giữa hai xương bả vai không?"
+              dinh-huong:
+                - "Cổ, hàm, vai, tay trái: gợi ý thiếu máu cơ tim"
+                - "Ra sau lưng: lưu ý bóc tách ĐM chủ"
+                - "Lên vai cùng bên: có thể gặp trong kích thích màng phổi hoành"
+          - name: "Cường độ đau"
+            cells:
+              dac-diem:
+                - "Nhẹ, trung bình, dữ dội"
+                - "Đánh giá bằng thang điểm VAS"
+                - "Mức độ ảnh hưởng hoạt động"
+              cau-hoi:
+                - "Đau ở mức độ nào từ 0 đến 10?"
+                - "Đau có làm người bệnh phải ngừng hoạt động không?"
+                - "Cơn đau hiện tại có dữ dội hơn những lần trước không?"
+              dinh-huong:
+                - "Đau dữ dội đột ngột: cần đánh giá nguyên nhân cấp cứu"
+                - "Đau mới xuất hiện hoặc tăng dần: lưu ý hội chứng vành cấp"
+          - name: "Thời gian kéo dài"
+            cells:
+              dac-diem:
+                - "Vài giây"
+                - "Vài phút"
+                - "Trên 20 phút"
+                - "Ê ẩm dai dẳng nhiều ngày"
+                - "Cơn đau mới xuất hiện hoặc tăng dần"
+              cau-hoi:
+                - "Mỗi cơn đau kéo dài bao lâu?"
+                - "Đau liên tục hay từng cơn?"
+                - "Tần suất cơn đau có tăng lên không?"
+                - "Cơn đau gần đây có kéo dài hơn hoặc xuất hiện khi gắng sức nhẹ hơn không?"
+              dinh-huong:
+                - "Đau lúc nghỉ kéo dài từ 20 phút: nghi ngờ hội chứng vành cấp"
+                - "Đau thắt ngực mới xuất hiện hoặc tăng dần: cần đánh giá HCVC"
+                - "Đau dai dẳng nhiều tuần đến nhiều tháng: lưu ý lao hoặc ung thư màng phổi"
+          - name: "Yếu tố tăng và giảm"
+            cells:
+              dac-diem:
+                - "Gắng sức, xúc động"
+                - "Hít sâu, ho, hắt hơi"
+                - "Nằm ngửa hoặc thay đổi tư thế"
+                - "Ấn vào thành ngực"
+                - "Nghỉ ngơi hoặc ngồi cúi người ra trước"
+              cau-hoi:
+                - "Đau có tăng khi gắng sức không?"
+                - "Hít sâu, ho hoặc hắt hơi có làm đau tăng không?"
+                - "Nằm ngửa có làm đau tăng không?"
+                - "Ấn vào vị trí đau có tái hiện cơn đau không?"
+                - "Nghỉ ngơi hoặc ngồi cúi ra trước có làm đau giảm không?"
+              dinh-huong:
+                - "Tăng khi gắng sức, giảm khi nghỉ: gợi ý đau thắt ngực"
+                - "Tăng khi hít sâu, ho: đau kiểu màng phổi"
+                - "Tăng khi nằm ngửa, giảm khi ngồi cúi trước: gợi ý viêm màng ngoài tim"
+                - "Ấn đau khu trú: gợi ý nguyên nhân thành ngực"
+      - title: "2. Triệu chứng kèm theo"
+        columns:
+          - { id: nhom, label: "Nhóm triệu chứng" }
+          - { id: cau-hoi, label: "Câu hỏi cần hỏi" }
+          - { id: dinh-huong, label: "Nguyên nhân gợi ý" }
+        rows:
+          - name: "Triệu chứng giao cảm"
+            cells:
+              nhom:
+                - "Vã mồ hôi hột"
+                - "Da tái lạnh, lo âu, bứt rứt"
+                - "Hồi hộp, đánh trống ngực"
+              cau-hoi:
+                - "Khi đau ngực có vã mồ hôi không?"
+                - "Có hồi hộp, tim đập nhanh hoặc lo âu đột ngột không?"
+              dinh-huong:
+                - "Hội chứng vành cấp"
+                - "Phản ứng giao cảm trong cơn đau hoặc phù phổi cấp"
+          - name: "Triệu chứng hô hấp"
+            cells:
+              nhom:
+                - "Khó thở"
+                - "Ho, khạc đờm"
+                - "Ho ra máu"
+              cau-hoi:
+                - "Có khó thở xuất hiện cùng cơn đau ngực không?"
+                - "Có ho hoặc khạc đờm không?"
+                - "Có ho ra máu không?"
+              dinh-huong:
+                - "Hội chứng vành cấp"
+                - "Thuyên tắc phổi"
+                - "Viêm phổi, tràn khí hoặc bệnh màng phổi"
+                - "Lao phổi, ung thư phổi"
+          - name: "Triệu chứng tiêu hóa"
+            cells:
+              nhom:
+                - "Buồn nôn, nôn"
+                - "Đau thượng vị"
+                - "Ợ chua"
+              cau-hoi:
+                - "Có buồn nôn hoặc nôn khi đau ngực không?"
+                - "Có đau vùng thượng vị hoặc ợ chua không?"
+                - "Có liên quan đến ăn uống không?"
+              dinh-huong:
+                - "Buồn nôn, nôn, đau thượng vị: có thể gặp trong HCVC, nhất là người lớn tuổi, ĐTĐ hoặc NMCT thành dưới"
+                - "Ợ chua, liên quan bữa ăn: xem xét nguyên nhân tiêu hóa"
+          - name: "Dấu hiệu gợi ý viêm phổi"
+            cells:
+              nhom:
+                - "Sốt cao, lạnh run"
+                - "Ho khạc đờm mủ"
+                - "Đau ngực kiểu màng phổi"
+              cau-hoi:
+                - "Có sốt cao hoặc lạnh run không?"
+                - "Có ho khạc đờm vàng, xanh hoặc đờm gỉ sắt không?"
+                - "Đau có tăng khi hít sâu hoặc ho không?"
+              dinh-huong:
+                - "Viêm phổi"
+                - "Tràn dịch màng phổi cận viêm"
+          - name: "Dấu hiệu gợi ý thuyên tắc phổi"
+            cells:
+              nhom:
+                - "Khó thở đột ngột"
+                - "Đau ngực kiểu màng phổi"
+                - "Ho ra máu"
+                - "Ngất hoặc tiền ngất"
+                - "Sưng đau một bên chân"
+              cau-hoi:
+                - "Đau ngực và khó thở có khởi phát đột ngột không?"
+                - "Có ngất, choáng hoặc ho ra máu không?"
+                - "Có sưng đau một bên cẳng chân không?"
+              dinh-huong:
+                - "Thuyên tắc phổi cấp"
+                - "Kết hợp với tiền căn DVT, bất động, hậu phẫu hoặc ung thư"
+          - name: "Dấu hiệu gợi ý bóc tách ĐM chủ"
+            cells:
+              nhom:
+                - "Đau xé dữ dội, lan ra sau lưng"
+                - "Ngất hoặc dấu hiệu thần kinh khu trú"
+                - "Mất mạch hoặc chênh lệch huyết áp hai tay"
+              cau-hoi:
+                - "Đau có dữ dội ngay từ đầu và lan ra sau lưng không?"
+                - "Có ngất hoặc yếu liệt chi không?"
+                - "Trước đây có tăng huyết áp nặng hoặc bệnh mô liên kết không?"
+              dinh-huong:
+                - "Bóc tách động mạch chủ"
+                - "Cần lưu ý tiền căn tăng huyết áp nặng, Marfan hoặc van ĐMC hai lá van"
+          - name: "Dấu hiệu gợi ý viêm màng ngoài tim"
+            cells:
+              nhom:
+                - "Đau tăng khi nằm ngửa hoặc hít sâu"
+                - "Giảm khi ngồi cúi người ra trước"
+                - "Nhiễm siêu vi gần đây"
+                - "Sốt hoặc bệnh tự miễn"
+              cau-hoi:
+                - "Đau có tăng khi nằm ngửa không?"
+                - "Ngồi dậy cúi người ra trước có giảm đau không?"
+                - "Gần đây có nhiễm siêu vi hoặc bệnh tự miễn không?"
+              dinh-huong:
+                - "Viêm màng ngoài tim cấp"
+                - "Có thể gặp sau nhồi máu cơ tim hoặc trong bệnh tự miễn"
+          - name: "Dấu hiệu gợi ý tràn khí màng phổi"
+            cells:
+              nhom:
+                - "Đau nhói đột ngột một bên ngực"
+                - "Đau tăng khi hít sâu hoặc ho"
+                - "Khó thở xuất hiện đột ngột"
+              cau-hoi:
+                - "Đau có đột ngột ở một bên ngực không?"
+                - "Có khó thở xuất hiện cùng lúc không?"
+                - "Có tiền căn chấn thương ngực hoặc đặt catheter tĩnh mạch trung tâm không?"
+              dinh-huong:
+                - "Tràn khí màng phổi tự phát hoặc thứ phát"
+          - name: "Dấu hiệu gợi ý lao hoặc ung thư"
+            cells:
+              nhom:
+                - "Đau ngực âm ỉ, dai dẳng nhiều tuần đến nhiều tháng"
+                - "Ho kéo dài hoặc ho ra máu"
+                - "Sốt về chiều, đổ mồ hôi trộm"
+                - "Chán ăn, sụt cân"
+              cau-hoi:
+                - "Đau có kéo dài và tăng dần theo thời gian không?"
+                - "Có ho kéo dài hoặc ho ra máu không?"
+                - "Có sốt về chiều, đổ mồ hôi trộm, chán ăn hoặc sụt cân không?"
+              dinh-huong:
+                - "Lao phổi hoặc lao màng phổi"
+                - "Ung thư phổi hoặc di căn màng phổi"
+          - name: "Dấu hiệu gợi ý thành ngực"
+            cells:
+              nhom:
+                - "Đau khu trú một điểm"
+                - "Đau tăng khi ấn hoặc cử động lồng ngực"
+                - "Chấn thương hoặc tổn thương da vùng ngực"
+              cau-hoi:
+                - "Ấn vào vị trí đau có làm tái hiện đau không?"
+                - "Xoay người hoặc cử động tay có làm đau tăng không?"
+                - "Gần đây có chấn thương ngực hoặc nổi ban đau rát không?"
+              dinh-huong:
+                - "Viêm sụn sườn, chấn thương thành ngực"
+                - "Herpes Zoster"
+  - label: "Tiền căn"
+    sub: "Khai thác chung cho cả khó thở và đau ngực"
+    sections:
+      - title: "1. Tiền căn tim mạch và chuyển hóa"
+        columns:
+          - { id: tien-can, label: "Bệnh lý cần khai thác" }
+          - { id: cau-hoi, label: "Nội dung cần hỏi" }
+        rows:
+          - name: "Bệnh mạch vành"
+            cells:
+              tien-can:
+                - "Đau thắt ngực ổn định"
+                - "Hội chứng vành cấp, nhồi máu cơ tim"
+                - "Đã đặt stent hoặc tái thông mạch vành"
+              cau-hoi:
+                - "Trước đây đã từng được chẩn đoán bệnh mạch vành hoặc nhồi máu cơ tim chưa?"
+                - "Có từng đau thắt ngực tương tự không?"
+                - "Có tiền căn đặt stent hoặc can thiệp mạch vành không?"
+          - name: "Suy tim và bệnh tim cấu trúc"
+            cells:
+              tien-can:
+                - "Suy tim"
+                - "Bệnh van tim"
+                - "Bệnh cơ tim"
+                - "Rối loạn nhịp tim"
+              cau-hoi:
+                - "Có từng được chẩn đoán suy tim, bệnh van tim hoặc bệnh cơ tim không?"
+                - "Có tiền căn rối loạn nhịp tim không?"
+                - "Đã từng nhập viện vì khó thở hoặc phù phổi cấp chưa?"
+          - name: "Tăng huyết áp"
+            cells:
+              tien-can:
+                - "Tăng huyết áp"
+                - "Tăng huyết áp nặng hoặc không kiểm soát"
+              cau-hoi:
+                - "Có tiền căn tăng huyết áp không?"
+                - "Được chẩn đoán từ khi nào?"
+                - "Huyết áp có thường xuyên không kiểm soát không?"
+                - "Có đang điều trị và tuân thủ thuốc không?"
+          - name: "Đái tháo đường và rối loạn lipid"
+            cells:
+              tien-can:
+                - "Đái tháo đường"
+                - "Rối loạn lipid máu"
+                - "Tăng LDL-C, HDL-C thấp"
+                - "Béo phì, ít vận động"
+              cau-hoi:
+                - "Có tiền căn đái tháo đường hoặc rối loạn lipid máu không?"
+                - "Có đang điều trị và theo dõi đường huyết, lipid máu không?"
+                - "Có béo phì hoặc ít vận động thể lực không?"
+          - name: "Bệnh thận"
+            cells:
+              tien-can:
+                - "Suy thận"
+                - "Bệnh thận mạn"
+              cau-hoi:
+                - "Có tiền căn suy thận hoặc bệnh thận mạn không?"
+                - "Có đang điều trị hoặc lọc máu không?"
+      - title: "2. Tiền căn hô hấp và màng phổi"
+        columns:
+          - { id: tien-can, label: "Bệnh lý cần khai thác" }
+          - { id: cau-hoi, label: "Nội dung cần hỏi" }
+        rows:
+          - name: "Hen và COPD"
+            cells:
+              tien-can:
+                - "Hen phế quản"
+                - "COPD"
+                - "Đợt cấp trước đây"
+              cau-hoi:
+                - "Có tiền căn hen hoặc COPD không?"
+                - "Có từng nhập viện, đặt nội khí quản hoặc điều trị ICU vì đợt cấp không?"
+                - "Có thường xuyên khò khè hoặc ho khạc đờm mạn tính không?"
+          - name: "Bệnh phổi mạn khác"
+            cells:
+              tien-can:
+                - "Giãn phế quản"
+                - "Bệnh phổi kẽ, xơ phổi"
+                - "Lao phổi"
+              cau-hoi:
+                - "Có từng được chẩn đoán giãn phế quản, xơ phổi hoặc bệnh phổi kẽ không?"
+                - "Có tiền căn lao phổi hoặc điều trị lao không?"
+          - name: "Bệnh màng phổi và tràn khí"
+            cells:
+              tien-can:
+                - "Tràn dịch màng phổi"
+                - "Tràn khí màng phổi"
+                - "Lao màng phổi"
+                - "Ung thư phổi hoặc màng phổi"
+              cau-hoi:
+                - "Có từng tràn dịch hoặc tràn khí màng phổi không?"
+                - "Có từng được chẩn đoán lao màng phổi hoặc ung thư phổi không?"
+                - "Có từng phải dẫn lưu màng phổi không?"
+      - title: "3. Tiền căn huyết khối, ung thư và can thiệp gần đây"
+        columns:
+          - { id: nguy-co, label: "Yếu tố cần khai thác" }
+          - { id: cau-hoi, label: "Nội dung cần hỏi" }
+        rows:
+          - name: "Huyết khối tĩnh mạch"
+            cells:
+              nguy-co:
+                - "DVT"
+                - "Thuyên tắc phổi trước đây"
+                - "Rối loạn đông máu"
+              cau-hoi:
+                - "Có từng bị huyết khối tĩnh mạch sâu hoặc thuyên tắc phổi chưa?"
+                - "Có bệnh lý rối loạn đông máu không?"
+          - name: "Bất động và phẫu thuật"
+            cells:
+              nguy-co:
+                - "Nằm bất động trên 3 ngày"
+                - "Phẫu thuật hoặc chấn thương trong 4 tuần"
+                - "Gãy xương dài, bó bột"
+              cau-hoi:
+                - "Gần đây có nằm lâu hoặc bất động không?"
+                - "Có phẫu thuật, chấn thương hoặc gãy xương trong 4 tuần qua không?"
+                - "Có đang bó bột hoặc hạn chế vận động chi dưới không?"
+          - name: "Ung thư và nội tiết"
+            cells:
+              nguy-co:
+                - "Ung thư tiến triển"
+                - "Dùng thuốc tránh thai hoặc hormone"
+              cau-hoi:
+                - "Có tiền căn ung thư hoặc đang điều trị ung thư không?"
+                - "Có đang dùng thuốc tránh thai hoặc hormone không?"
+      - title: "4. Thuốc và điều trị"
+        columns:
+          - { id: nhom, label: "Nhóm cần rà soát" }
+          - { id: cau-hoi, label: "Nội dung cần hỏi" }
+          - { id: luu-y, label: "Điểm cần lưu ý" }
+        rows:
+          - name: "Thuốc tim mạch"
+            cells:
+              nhom:
+                - "Thuốc điều trị suy tim"
+                - "Thuốc điều trị tăng huyết áp"
+                - "Thuốc chống đông, kháng kết tập tiểu cầu"
+              cau-hoi:
+                - "Hiện đang dùng những thuốc tim mạch nào?"
+                - "Có bỏ thuốc hoặc dùng không đều không?"
+                - "Có tự ý ngưng thuốc gần đây không?"
+              luu-y:
+                - "Đánh giá tuân thủ điều trị suy tim"
+                - "Ghi nhận thuốc chống đông hoặc kháng kết tập tiểu cầu đang sử dụng"
+          - name: "Thuốc hô hấp"
+            cells:
+              nhom:
+                - "Thuốc giãn phế quản"
+                - "Corticosteroid dạng hít"
+                - "Các thuốc điều trị hen/COPD"
+              cau-hoi:
+                - "Có đang dùng thuốc xịt hoặc thuốc uống điều trị hen/COPD không?"
+                - "Có sử dụng đều và đúng cách không?"
+                - "Gần đây có tăng nhu cầu dùng thuốc giãn phế quản không?"
+              luu-y:
+                - "Lưu ý tuân thủ điều trị và kỹ thuật sử dụng thuốc hít"
+          - name: "Thuốc có thể ảnh hưởng hô hấp"
+            cells:
+              nhom:
+                - "Aspirin"
+                - "NSAIDs"
+                - "Chẹn Beta"
+              cau-hoi:
+                - "Có dùng aspirin, thuốc giảm đau kháng viêm hoặc chẹn beta không?"
+                - "Triệu chứng có xuất hiện hoặc nặng lên sau khi dùng thuốc không?"
+              luu-y:
+                - "Các thuốc này có thể kích phát cơn hen ở một số người bệnh"
+          - name: "Chất kích thích"
+            cells:
+              nhom:
+                - "Cocaine"
+                - "Các chất kích thích khác"
+              cau-hoi:
+                - "Có sử dụng cocaine hoặc chất kích thích không?"
+              luu-y:
+                - "Đặc biệt lưu ý khi đau ngực ở người trẻ"
+      - title: "5. Gia đình, thói quen và phơi nhiễm"
+        columns:
+          - { id: nhom, label: "Yếu tố cần khai thác" }
+          - { id: cau-hoi, label: "Nội dung cần hỏi" }
+        rows:
+          - name: "Tiền căn gia đình"
+            cells:
+              nhom:
+                - "Bệnh mạch vành sớm"
+                - "COPD"
+                - "Tràn khí màng phổi"
+                - "Hội chứng Marfan hoặc bệnh mô liên kết"
+              cau-hoi:
+                - "Gia đình có ai mắc bệnh mạch vành sớm không?"
+                - "Nam mắc trước 55 tuổi hoặc nữ trước 65 tuổi?"
+                - "Có người thân mắc COPD hoặc từng tràn khí màng phổi không?"
+                - "Gia đình có người mắc Marfan hoặc bệnh mô liên kết không?"
+          - name: "Hút thuốc lá"
+            cells:
+              nhom:
+                - "Hút thuốc lá hiện tại hoặc trước đây"
+                - "Số điếu mỗi ngày và số năm hút"
+                - "Tính số gói-năm"
+              cau-hoi:
+                - "Có hút thuốc lá không?"
+                - "Hút bao nhiêu điếu mỗi ngày và trong bao nhiêu năm?"
+                - "Đã ngừng hút chưa? Ngừng từ khi nào?"
+          - name: "Nghề nghiệp và môi trường"
+            cells:
+              nhom:
+                - "Bụi nghề nghiệp, hóa chất, khói và hơi độc"
+                - "Tiếp xúc amiăng"
+                - "Khói nấu ăn, chất đốt"
+              cau-hoi:
+                - "Công việc có thường xuyên tiếp xúc bụi, khói hoặc hóa chất không?"
+                - "Có tiếp xúc amiăng hoặc chất độc hại không?"
+                - "Môi trường sống có nhiều khói bếp hoặc chất đốt không?"
+          - name: "Bệnh mô liên kết và tự miễn"
+            cells:
+              nhom:
+                - "Marfan"
+                - "Lupus ban đỏ hệ thống"
+                - "Viêm khớp dạng thấp"
+              cau-hoi:
+                - "Có từng được chẩn đoán bệnh mô liên kết hoặc bệnh tự miễn không?"
+                - "Có tiền căn lupus hoặc viêm khớp dạng thấp không?"
+          - name: "Nhiễm trùng gần đây"
+            cells:
+              nhom:
+                - "Nhiễm siêu vi hô hấp hoặc tiêu hóa"
+                - "Nhiễm trùng gần đây"
+              cau-hoi:
+                - "Vài tuần gần đây có nhiễm siêu vi hoặc nhiễm trùng không?"
+                - "Có xuất hiện đau ngực sau đợt nhiễm trùng không?"
 ```
 
-Bạn có thể dùng chính bản này để kiểm tra renderer trước. Sau đó mình có thể tạo bản phức tạp hơn để thử tabs, sections, group, legend và các dấu phân loại c.
 ## Tăng huyết áp
 
 Các nguyên nhân gây tăng huyết áp *tim mạch - RL lipid, thừa cân; thận niệu; nội tiết; đái tháo đường*
