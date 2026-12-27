@@ -1,3 +1,71 @@
+Được nha. Mình tạo một ma trận thử nghiệm về khai thác đau ngực, dùng đúng schema bạn đưa. Bản này kiểm tra các thành phần cơ bản: tiêu đề, cột, hàng, nhiều mục trong một ô và nội dung ô chưa có dữ liệu.
+
+```matrix
+title: "Ma trận thử nghiệm: Khai thác đau ngực"
+columns:
+  - { id: cau-hoi, label: "Câu hỏi khai thác" }
+  - { id: dinh-huong, label: "Giá trị định hướng" }
+rows:
+  - name: "Hoàn cảnh khởi phát"
+    cells:
+      cau-hoi:
+        - { t: "Đau xuất hiện khi gắng sức hay lúc nghỉ?" }
+        - { t: "Khởi phát đột ngột hay từ từ?" }
+      dinh-huong:
+        - { t: "Đau khi gắng sức: gợi ý thiếu máu cơ tim." }
+        - { t: "Đau đột ngột: cần lưu ý nguyên nhân nguy hiểm." }
+  - name: "Vị trí"
+    cells:
+      cau-hoi:
+        - { t: "Đau ở đâu? Một điểm hay vùng rộng?" }
+        - { t: "Có thể dùng một ngón tay chỉ đúng vị trí đau không?" }
+      dinh-huong:
+        - { t: "Đau sau xương ức: có thể gặp trong bệnh lý tim mạch." }
+        - { t: "Đau khu trú: cần khai thác thêm nguyên nhân thành ngực." }
+  - name: "Hướng lan"
+    cells:
+      cau-hoi:
+        - { t: "Đau có lan lên cổ, hàm, vai hoặc xuống tay không?" }
+        - { t: "Đau có lan ra sau lưng không?" }
+      dinh-huong:
+        - { t: "Lan lên hàm hoặc tay: gợi ý thiếu máu cơ tim." }
+        - { t: "Lan ra sau lưng: cần lưu ý bệnh lý động mạch chủ." }
+  - name: "Tính chất"
+    cells:
+      cau-hoi:
+        - { t: "Đau kiểu đè nặng, bóp nghẹt, thắt chặt hay nhói?" }
+        - { t: "Cảm giác đau nông hay sâu?" }
+      dinh-huong:
+        - { t: "Đè nặng hoặc bóp nghẹt: gợi ý đau thắt ngực." }
+        - { t: "Đau nhói: cần phối hợp các đặc điểm khác để định hướng." }
+  - name: "Thời gian"
+    cells:
+      cau-hoi:
+        - { t: "Mỗi cơn kéo dài bao lâu?" }
+        - { t: "Tần suất xuất hiện và diễn tiến như thế nào?" }
+      dinh-huong:
+        - { t: "Cơn đau kéo dài hoặc tăng dần: cần đánh giá hội chứng vành cấp." }
+        - { t: "Thời gian và tần suất giúp phân biệt kiểu đau cấp và tái diễn." }
+  - name: "Yếu tố tăng"
+    cells:
+      cau-hoi:
+        - { t: "Đau tăng khi gắng sức, hít sâu, ho hay thay đổi tư thế?" }
+        - { t: "Ấn vào thành ngực có làm đau tăng không?" }
+      dinh-huong:
+        - { t: "Tăng khi gắng sức: gợi ý thiếu máu cơ tim." }
+        - { t: "Tăng khi hít sâu: nghĩ đến nguyên nhân màng phổi hoặc màng tim." }
+        - { t: "Đau tăng khi ấn: gợi ý nguyên nhân thành ngực." }
+  - name: "Yếu tố giảm"
+    cells:
+      cau-hoi:
+        - { t: "Nghỉ ngơi có giảm đau không?" }
+        - { t: "Thay đổi tư thế hoặc dùng thuốc có giảm đau không?" }
+      dinh-huong:
+        - { t: "Giảm khi nghỉ: có thể gặp trong đau thắt ngực ổn định." }
+        - { t: "Giảm khi cúi người ra trước: có thể gặp trong viêm màng ngoài tim." }
+```
+
+Bạn có thể dùng chính bản này để kiểm tra renderer trước. Sau đó mình có thể tạo bản phức tạp hơn để thử tabs, sections, group, legend và các dấu phân loại c.
 ## Tăng huyết áp
 
 Các nguyên nhân gây tăng huyết áp *tim mạch - RL lipid, thừa cân; thận niệu; nội tiết; đái tháo đường*
