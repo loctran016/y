@@ -332,3 +332,190 @@ tabs:
 - Chấm cấp chỉ gắn khi tên bệnh hoặc bài có ý cấp tính.
 
 **Bước kế tiếp:** giai đoạn 2, bảng **khẳng định** cho các nhóm lớn.
+
+
+### Phân biệt
+
+```matrix
+title: "Buồn nôn, nôn: khẳng định, đặc điểm, loại trừ"
+filters: [display]
+columnStyle: box
+tabs:
+  - label: "Nhóm lớn"
+    default: true
+    layout: { head: 78, min: 960 }
+    columns:
+      - { id: th, label: "Tiêu hóa", sub: "Hay kèm đau bụng", highlight: true }
+      - { id: tk, label: "Thần kinh", sub: "Não, tiền đình, mắt, tâm lý" }
+      - { id: nt, label: "Nội tiết, chuyển hóa", sub: "Triệu chứng toàn thân" }
+      - { id: nk, label: "Nhiễm trùng", sub: "Dịch tễ, ăn uống" }
+      - { id: nd, label: "Niệu dục, thai", sub: "Thận, sinh dục, thai" }
+      - { id: khac, label: "Thuốc, độc, khác", sub: "Tiền căn" }
+    rows:
+      - name: "Khẳng định"
+        dot: green
+        cells:
+          th:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Khẳng định theo từng bệnh (thẻ Tiêu hóa)" }
+          tk:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Chưa có trong nguồn, chờ phần nội khoa*" }
+          nt:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Chưa nêu tiêu chuẩn khẳng định*" }
+            - { k: CLS, t: "Bẫy: hạ Na+, K+ có thể là hậu quả của nôn" }
+          nk:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Chưa có trong nguồn, chờ phần nội khoa*" }
+          nd:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Chưa nêu tiêu chuẩn khẳng định*" }
+          khac:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Chưa có trong nguồn, chờ phần nội khoa*" }
+      - name: "Đặc điểm"
+        dot: amber
+        cells:
+          th:
+            - { k: LS, t: "Đau bụng trước hoặc cùng lúc nôn" }
+            - { k: LS, t: "Sau nôn đỡ đau, hay nôn sau ăn: nghĩ tắc nghẽn" }
+            - { k: LS, t: "Sau nôn không đỡ: phản ứng đau bụng, nhiễm trùng" }
+            - { k: CLS, t: "Siêu âm, MSCT tìm nguyên nhân" }
+          tk:
+            - { k: LS, t: "Nôn vọt, rối loạn tri giác, dấu định vị, co giật" }
+            - { k: LS, t: "Triệu chứng tiền đình, tai, mắt" }
+            - { k: LS, t: "Tiền căn Migraine, rối loạn tâm lý" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          nt:
+            - { k: LS, t: "Cường giáp: mệt, hồi hộp" }
+            - { k: LS, t: "Urê huyết cao: phù, tiểu ít" }
+            - { k: CLS, t: "Đường huyết, ion đồ, khí máu, hormon giáp" }
+            - { k: CLS, t: "Hạ Na+ dưới 120 mEq/L hoặc giảm nhanh: gây nôn" }
+          nk:
+            - { k: LS, t: "Hội chứng nhiễm trùng" }
+            - { k: LS, t: "Dịch tễ, thói quen ăn uống" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          nd:
+            - { k: LS, t: "Triệu chứng hệ niệu, sinh dục" }
+            - { k: LS, t: "Nghén, trễ kinh, tiền căn sản khoa" }
+            - { k: CLS, t: "Beta HCG" }
+          khac:
+            - { k: LS, t: "Thuốc, hóa trị, rượu, độc chất, xạ trị" }
+            - { k: LS, t: "Triệu chứng nhồi máu cơ tim, suy tim" }
+            - { k: CLS, t: "NH3 khi nôn do rượu" }
+      - name: "Loại trừ"
+        dot: red
+        cells:
+          th:
+            - { k: LS, t: "Bẫy: không đau bụng chưa loại trừ (ứ đọng dạ dày)" }
+            - { k: CLS, t: "MSCT giúp loại trừ nhờ độ nhạy cao" }
+            - { k: CLS, t: "Bẫy: MSCT không loại trừ ứ đọng dạ dày" }
+          tk:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: LS, t: "Bẫy: nôn vọt không có buồn nôn báo trước" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          nt:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          nk:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          nd:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+          khac:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Chưa có trong nguồn*" }
+  - label: "Tiêu hóa"
+    sub: "chi tiết"
+    layout: { head: 78, min: 900 }
+    caption: "Nghi tắc ruột: chống chỉ định nội soi dạ dày. Tắc thực quản gây trớ, không phải nôn."
+    columns:
+      - { id: tr, label: "Tắc ruột cơ học", sub: "Đau, nôn, bí, trướng" }
+      - { id: dd, label: "Tắc thoát dạ dày", sub: "Hẹp môn vị, tắc tá tràng" }
+      - { id: ud, label: "Ứ đọng dạ dày", sub: "Không tắc cơ học" }
+      - { id: cap, label: "Đau bụng cấp", sub: "Ruột thừa, mật, tụy, phúc mạc" }
+      - { id: vu, label: "Viêm, u, liệt khác", sub: "Loét, GERD, Crohn, u, liệt ruột" }
+    rows:
+      - name: "Khẳng định"
+        dot: green
+        cells:
+          tr:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "CLVT: nhạy và đặc hiệu trên 90%" }
+          dd:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Nội soi: ống soi không qua chỗ hẹp" }
+          ud:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Đã loại tắc cơ học + xạ hình tống xuất dạ dày" }
+          cap:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "Theo tiêu chuẩn từng bệnh, chưa trích ở đây" }
+          vu:
+            - { k: LS, t: "Không có dấu hiệu đơn lẻ" }
+            - { k: CLS, t: "U: nội soi sinh thiết định bản chất" }
+            - { k: CLS, t: "Thiếu máu mạc treo: CLVT cản quang, DSA khi cần" }
+      - name: "Đặc điểm"
+        dot: amber
+        cells:
+          tr:
+            - { k: LS, t: "Tắc cao: nôn sớm, nhiều, ít trướng" }
+            - { k: LS, t: "Tắc thấp: nôn muộn hay chỉ buồn nôn, trướng nhiều" }
+            - { k: LS, t: "Rắn bò, âm ruột tăng, sẹo mổ, thoát vị" }
+            - { k: LS, t: "Thắt nghẹt: đau liên tục, nôn xong không đỡ" }
+            - { k: CLS, t: "X-quang đứng: ruột dãn, mức nước hơi" }
+            - { k: CLS, t: "Siêu âm: nhạy 85% nếu tắc hoàn toàn" }
+          dd:
+            - { k: LS, t: "Buồn nôn sau ăn, nôn muộn ra thức ăn cũ" }
+            - { k: LS, t: "Tắc trên bóng Vater: chất nôn không có mật" }
+            - { k: LS, t: "Óc ách lúc đói, dấu Bouveret, lõm lòng thuyền" }
+            - { k: LS, t: "Đột ngột: polyp có cuống, xoắn dạ dày, sỏi mật" }
+            - { k: CLS, t: "X-quang cản quang: barium đọng sau 4-6 giờ" }
+            - { k: CLS, t: "CLVT: tìm nguyên nhân, nhất là ác tính" }
+          ud:
+            - { k: LS, t: "Buồn nôn 98%, nôn 68%, no sớm 60-86%" }
+            - { k: LS, t: "Vô căn, ĐTĐ, sau mổ; thần kinh, mô liên kết, nội tiết" }
+            - { k: LS, t: "Khám thường không bất thường" }
+            - { k: CLS, t: "Nội soi: còn thức ăn dù nhịn qua đêm" }
+          cap:
+            - { k: LS, t: "Luôn kèm đau bụng, nôn xong không đỡ đau" }
+            - { k: LS, t: "Ruột thừa: đau, rồi nôn, sau đó sốt" }
+            - { k: LS, t: "Tụy cấp: thường nôn khan do phản xạ" }
+            - { k: CLS, t: "Amylase, lipase, siêu âm, MSCT" }
+          vu:
+            - { k: LS, t: "Tiền căn viêm dạ dày lâu ngày" }
+            - { k: LS, t: "U: sụt cân, có thể tắc thoát dạ dày" }
+            - { k: LS, t: "Thiếu máu ruột: đau bụng, tiêu máu bầm" }
+            - { k: LS, t: "Liệt ruột: triệu chứng bệnh nền" }
+            - { k: CLS, t: "Thiếu máu ruột: X-quang có thể thấy dấu ấn ngón tay" }
+      - name: "Loại trừ"
+        dot: red
+        cells:
+          tr:
+            - { k: LS, t: "Bẫy: còn trung đại tiện vẫn có thể tắc" }
+            - { k: CLS, t: "CLVT âm tính giúp loại trừ (nhạy trên 90%)" }
+            - { k: CLS, t: "Bẫy: X-quang bình thường không loại trừ (nhạy 60-80%)" }
+          dd:
+            - { k: LS, t: "Bẫy: giai đoạn sớm có thể chỉ đầy bụng, khó tiêu" }
+            - { k: CLS, t: "Bẫy: giai đoạn sớm xét nghiệm máu chưa rối loạn" }
+            - { k: CLS, t: "Bẫy: sinh thiết kém nhạy với u dưới niêm, chèn ngoài" }
+          ud:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Xạ hình 4 giờ bình thường (nhạy 100%)" }
+            - { k: CLS, t: "Bẫy: đặc hiệu chỉ 70%, ngưng thuốc ảnh hưởng trước đo" }
+          cap:
+            - { k: LS, t: "Không đau bụng: ít nghĩ nhóm này*" }
+            - { k: LS, t: "Bẫy: người già, bệnh nặng có thể không điển hình" }
+            - { k: CLS, t: "MSCT giúp loại trừ, phát hiện phần lớn nguyên nhân" }
+          vu:
+            - { k: LS, t: "Không có yếu tố chắc chắn" }
+            - { k: CLS, t: "Chưa nêu xét nghiệm loại trừ chung*" }
+```
+
+**Lưu ý:**
+- Dấu `*` là chỗ nguồn chưa có hoặc mình suy ra. Mình không lấy thêm nguồn ngoài.
+- Cột «Đau bụng cấp» chưa có tiêu chuẩn khẳng định từng bệnh. Phần đó nên lấy từ bài riêng của ruột thừa, tụy và mật.
+
+**Bước kế tiếp:** rà soát chéo với bản đồ giai đoạn 1 để tìm bệnh còn sót.
