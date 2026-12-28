@@ -259,6 +259,721 @@ tabs:
 
 **4. Thể không lập cột:** hẹp và hở van động mạch phổi, thông liên nhĩ, thông liên thất, còn ống động mạch, bệnh cơ tim phì đại, âm thổi Carey Coombs. Sa van hai lá được gộp vào hở hai lá.
 
+## Van tim - thêm Cheatsheet
+
+Dưới đây là đủ bộ bốn bảng theo trình tự khám. Bảng 2 đã được cập nhật theo tài liệu bạn gửi, ghi tắt là **(CS)**. Tài liệu này có vài chỗ cần sửa trước khi học thuộc (xem mục 2 ở phần Ghi chú).
+
+#### Bảng 1. Xác định và mức độ khẩn
+
+```matrix
+title: "Âm thổi ở tim: xác định và mức độ khẩn"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+sections:
+  - title: "A. Xác định âm thổi và phân biệt ban đầu"
+    columns:
+      - { id: nhan-dien, label: "Cách nhận diện" }
+      - { id: huong, label: "Định hướng tiếp theo" }
+    rows:
+      - name: "Âm thổi tim"
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Định thì theo T1 (trước mạch cảnh nảy) và T2 (CS)" }
+            - { k: LS, t: "Mô tả: vị trí, thì, cường độ, hình dạng, âm sắc, hướng lan, tư thế và hô hấp (CS)" }
+          huong:
+            - { t: "Phân biệt cơ năng với thực thể" }
+      - name: "Dấu hiệu giá trị cao"
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Rung miêu: cường độ từ 4/6 (CS)" }
+            - { k: LS, t: "Âm thổi tâm trương hoặc liên tục" }
+          huong:
+            - { k: CLS, t: "Siêu âm tim" }
+      - name: "Tiếng cọ màng ngoài tim"
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Gặp trong viêm màng ngoài tim khi chưa có tràn dịch (TCVĐ)" }
+          huong:
+            - { k: CLS, t: "Điện tâm đồ: ST chênh lên lan tỏa, PR chênh xuống (TCVĐ)" }
+      - name: "Tiếng tim thêm"
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Tiếng ngắn: T3, T4, clac mở van, click" }
+            - { k: LS, t: "T2 tách đôi" }
+          huong:
+            - { t: "Tìm suy tim, tăng áp động mạch phổi, bệnh van kèm theo" }
+      - name: "Tiếng thổi ngoài tim"
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Âm thổi động mạch cảnh, động mạch thận" }
+            - { k: LS, t: "Tiếng thổi tĩnh mạch cổ, mất khi đè tĩnh mạch hoặc nằm*" }
+          huong:
+            - { t: "Âm lan lên cổ: phân biệt với hẹp van động mạch chủ" }
+
+  - title: "B. Tình huống đe dọa tính mạng"
+    columns:
+      - { id: nhan-dien, label: "Nhận diện" }
+      - { id: lam-ngay, label: "Làm ngay" }
+      - { id: luu-y, label: "Lưu ý" }
+    rows:
+      - name: "Hở van hai lá cấp"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Phù phổi cấp đột ngột, tụt huyết áp" }
+            - { k: LS, t: "Âm thổi tâm thu mới, có thể ngắn" }
+          lam-ngay:
+            - { k: CLS, t: "Điện tâm đồ, troponin" }
+            - { k: CLS, t: "Siêu âm tim khẩn" }
+          luu-y:
+            - { t: "Âm nhỏ không có nghĩa là hở nhẹ" }
+      - name: "Thủng vách liên thất"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Âm thổi tâm thu thô mới sau nhồi máu cơ tim (TCVĐ)" }
+          lam-ngay:
+            - { k: CLS, t: "Siêu âm Doppler tim khẩn (Bài 4)" }
+          luu-y:
+            - { t: "Cần siêu âm để phân biệt với hở hai lá cấp" }
+      - name: "Bóc tách động mạch chủ lên"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Đau ngực dữ dội như xé, lan sau lưng (TCVĐ)" }
+            - { k: LS, t: "Âm thổi tâm trương mới, mất mạch (TCVĐ)" }
+          lam-ngay:
+            - { k: CLS, t: "X quang: trung thất giãn rộng (TCVĐ)" }
+            - { k: CLS, t: "Chụp cắt lớp vi tính (TCVĐ)" }
+          luu-y:
+            - { t: "Loại trừ trước khi dùng kháng đông, tiêu sợi huyết*" }
+      - name: "Viêm nội tâm mạc nhiễm khuẩn"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Sốt kèm âm thổi mới hoặc đổi tính chất" }
+            - { k: LS, t: "Nốt Osler, xuất huyết dưới móng, thuyên tắc" }
+          lam-ngay:
+            - { k: CLS, t: "Cấy máu trước khi dùng kháng sinh*" }
+            - { k: CLS, t: "Siêu âm tim; tiêu chuẩn Duke cải biên" }
+          luu-y:
+            - { t: "Ít gặp ở hẹp hai lá đơn thuần" }
+      - name: "Hẹp chủ nặng có triệu chứng"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Ngất, đau ngực, suy tim" }
+            - { k: LS, t: "Âm thổi phụt lan cổ, mạch tăng chậm (CS)" }
+          lam-ngay:
+            - { k: CLS, t: "Điện tâm đồ" }
+            - { k: CLS, t: "Siêu âm tim" }
+          luu-y:
+            - { t: "Chống chỉ định tuyệt đối điện tâm đồ gắng sức (Bài 5)" }
+      - name: "Hẹp hai lá mất bù"
+        dot: red
+        cells:
+          nhan-dien:
+            - { k: LS, t: "Phù phổi cấp, ho ra máu" }
+            - { k: LS, t: "Loạn nhịp hoàn toàn, tần số nhanh" }
+          lam-ngay:
+            - { k: CLS, t: "Điện tâm đồ, X quang ngực" }
+            - { k: CLS, t: "Siêu âm tim: tìm huyết khối nhĩ trái" }
+          luu-y:
+            - { t: "Tìm yếu tố thúc đẩy: thai, sốt, viêm phổi, gắng sức" }
+
+  - title: "C. Các trục phân loại"
+    columns:
+      - { id: nhom, label: "Các nhóm" }
+      - { id: can-cu, label: "Căn cứ" }
+    rows:
+      - name: "Thì"
+        cells:
+          nhom:
+            - { t: "Tâm thu, tâm trương, liên tục" }
+          can-cu:
+            - { k: LS, t: "T1, T2 đối chiếu mạch cảnh" }
+      - name: "Ý nghĩa"
+        cells:
+          nhom:
+            - { t: "Cơ năng, thực thể" }
+          can-cu:
+            - { t: "Đặc điểm âm thổi và biểu hiện đi kèm" }
+      - name: "Bên tim"
+        cells:
+          nhom:
+            - { t: "Tim trái, tim phải" }
+          can-cu:
+            - { k: LS, t: "Nghiệm pháp Carvallo" }
+      - name: "Cơ chế"
+        cells:
+          nhom:
+            - { t: "Hẹp, hở, luồng thông" }
+          can-cu:
+            - { k: CLS, t: "Siêu âm Doppler tim" }
+      - name: "Diễn tiến"
+        cells:
+          nhom:
+            - { t: "Cấp, mạn" }
+          can-cu:
+            - { t: "Thời điểm xuất hiện âm thổi và triệu chứng" }
+      - name: "Độ nặng"
+        cells:
+          nhom:
+            - { t: "Nhẹ, vừa, nặng" }
+          can-cu:
+            - { k: CLS, t: "Thông số siêu âm tim" }
+```
+
+#### Bảng 2. Phân thể và tiêu chuẩn chẩn đoán
+
+```matrix
+title: "Âm thổi ở tim: phân thể và tiêu chuẩn chẩn đoán"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+tabs:
+  - label: "Cơ năng hay thực thể"
+    sub: "chỉ định siêu âm tim"
+    default: true
+    caption: "Siêu âm tim xác định tổn thương, nguyên nhân, độ nặng và biến chứng. (CS) là cheat sheet tham khảo thêm."
+    columns:
+      - { id: co-nang, label: "Nghĩ cơ năng", dot: blue }
+      - { id: thuc-the, label: "Cần siêu âm tim", sub: "nghĩ thực thể", dot: amber, highlight: true }
+    rows:
+      - name: "Triệu chứng chỉ điểm"
+        group: "Định hướng lâm sàng"
+        cells:
+          co-nang:
+            - { k: LS, t: "Không có triệu chứng cơ năng và thực thể khác của bệnh tim" }
+          thuc-the:
+            - { k: LS, t: "Khó thở, đau ngực, ngất, ho ra máu, mệt, phù" }
+            - { k: LS, t: "Có thể không triệu chứng trong thời gian dài" }
+      - name: "Dấu hiệu cảnh báo"
+        group: "Định hướng lâm sàng"
+        cells:
+          co-nang: []
+          thuc-the:
+            - { k: LS, t: "Âm thổi mới kèm đau ngực, sốt hoặc suy tim cấp" }
+            - { k: LS, t: "Đã có triệu chứng cơ năng: có thể diễn tiến nhanh đến tử vong" }
+      - name: "Đặc điểm lâm sàng phân biệt"
+        group: "Định hướng lâm sàng"
+        cells:
+          co-nang:
+            - { k: LS, t: "Giữa tâm thu, cường độ ≤ 2/6 (Freeman Levine)" }
+            - { k: LS, t: "Không lan xa" }
+          thuc-the:
+            - { k: LS, t: "Tâm trương hoặc liên tục" }
+            - { k: LS, t: "Toàn tâm thu, cuối tâm thu hoặc cường độ ≥ 3/6" }
+      - name: "Cận lâm sàng ban đầu"
+        group: "Chẩn đoán xác định"
+        cells:
+          co-nang:
+            - { k: CLS, t: "Điện tâm đồ và X quang ngực bình thường" }
+          thuc-the:
+            - { k: CLS, t: "Siêu âm tim" }
+            - { k: CLS, t: "Điện tâm đồ, X quang ngực: tìm lớn buồng tim, rối loạn nhịp" }
+      - name: "Tiêu chuẩn chẩn đoán"
+        group: "Chẩn đoán xác định"
+        cells:
+          co-nang:
+            - { t: "Cần đủ tất cả: ≤ 2/6, giữa tâm thu, không lan xa, không biểu hiện lâm sàng" }
+            - { t: "Điện tâm đồ, X quang ngực bình thường: không cần làm thêm" }
+          thuc-the:
+            - { t: "Chỉ cần một: tâm trương, liên tục, toàn hoặc cuối tâm thu, ≥ 3/6" }
+            - { t: "Hoặc giữa tâm thu ≤ 2/6 nhưng có triệu chứng, điện tâm đồ hay X quang bất thường" }
+      - name: "Bệnh nguyên thường gặp"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          co-nang:
+            - { t: "Tăng cung lượng tim: thiếu máu, sốt, thai kỳ, cường giáp*" }
+            - { t: "[bổ sung từ Bệnh học]" }
+          thuc-the:
+            - { t: "Bệnh van tim: hậu thấp, thoái hóa, bẩm sinh" }
+            - { t: "Tổn thương vách tim, bẩm sinh hoặc mắc phải [bổ sung từ Bệnh học]" }
+      - name: "Yếu tố gây nhiễu"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          co-nang:
+            - { t: "Âm nhỏ không loại trừ bệnh van nặng khi cung lượng tim thấp*" }
+            - { t: "Âm liên tục lành tính: tiếng thổi tĩnh mạch, tuyến vú khi mang thai*" }
+          thuc-the:
+            - { t: "Tổn thương đa van hoặc một van đa tổn thương: khó xác định" }
+            - { t: "Nhịp tim nhanh làm khó định thì âm thổi*" }
+
+  - label: "Âm thổi tâm thu"
+    sub: "3 tổn thương van"
+    caption: "Siêu âm tim là tiêu chuẩn xác định chung. Block nhĩ thất hay gặp ở bệnh van động mạch chủ."
+    columns:
+      - { id: ho-hai-la, label: "Hở van hai lá", dot: amber }
+      - { id: hep-chu, label: "Hẹp van động mạch chủ", dot: red }
+      - { id: ho-ba-la, label: "Hở van ba lá", sub: "cơ năng", dot: blue }
+    rows:
+      - name: "Triệu chứng chỉ điểm"
+        group: "Định hướng lâm sàng"
+        cells:
+          ho-hai-la:
+            - { k: LS, t: "Mệt, khó thở gắng sức, khi nằm, kịch phát về đêm (CS)" }
+            - { k: LS, t: "Đau ngực hiếm, trừ khi kèm bệnh mạch vành" }
+          hep-chu:
+            - { k: LS, t: "Đau ngực, ngất, khó thở khi gắng sức" }
+            - { k: LS, t: "Thường không triệu chứng trong thời gian dài (CS)" }
+          ho-ba-la:
+            - { k: LS, t: "Suy tim phải: phù hai chân, tăng về chiều" }
+      - name: "Dấu hiệu cảnh báo"
+        group: "Định hướng lâm sàng"
+        cells:
+          ho-hai-la:
+            - { k: LS, t: "Âm thổi mới sau nhồi máu cơ tim: hở van cấp (Bài 4)" }
+            - { k: LS, t: "Âm thổi đầu tâm thu: hở cấp do viêm nội tâm mạc" }
+          hep-chu:
+            - { k: LS, t: "Ngất, đau ngực, khó thở gắng sức: nghĩ hẹp nặng" }
+          ho-ba-la:
+            - { k: LS, t: "Tĩnh mạch cảnh nổi, gan to, báng bụng" }
+      - name: "Đặc điểm lâm sàng phân biệt"
+        group: "Định hướng lâm sàng"
+        cells:
+          ho-hai-la:
+            - { k: LS, t: "Mỏm; toàn tâm thu, dạng tràn, âm cao; lan nách" }
+            - { k: LS, t: "Rung miêu tâm thu ở mỏm" }
+          hep-chu:
+            - { k: LS, t: "Liên sườn 2 phải; phụt giữa tâm thu hình trám, âm thô; lan hai động mạch cảnh" }
+            - { k: LS, t: "Mạch tăng chậm, nhỏ, kéo dài (CS)" }
+          ho-ba-la:
+            - { k: LS, t: "Trong mỏm, liên sườn 4–5 trái; dạng tràn; lan thượng vị" }
+            - { k: LS, t: "Sóng v lớn ở tĩnh mạch cảnh, gan đập theo mạch (Bài 3)" }
+      - name: "Tiêu chuẩn chẩn đoán"
+        group: "Chẩn đoán xác định"
+        cells:
+          ho-hai-la:
+            - { k: LS, t: "Không to hơn khi hít vào" }
+            - { k: LS, t: "Cường độ thường ≥ 3/6" }
+          hep-chu:
+            - { k: LS, t: "Không to hơn khi hít vào" }
+          ho-ba-la:
+            - { k: LS, t: "To hơn khi hít vào, giảm khi thở ra (Carvallo)" }
+      - name: "Phân độ"
+        group: "Chẩn đoán xác định"
+        cells:
+          ho-hai-la:
+            - { k: LS, t: "Nặng: toàn tâm thu ≥ 4/6, T1 mờ hoặc mất, T3, rung tâm trương ngắn" }
+            - { k: CLS, t: "Nặng (nguyên phát): EROA ≥ 0,40 cm², thể tích hở ≥ 60 mL/nhát*" }
+          hep-chu:
+            - { k: LS, t: "Nặng: âm thổi dài, mạnh, đạt đỉnh muộn; triệu chứng gắng sức" }
+            - { k: CLS, t: "Nặng (chênh áp cao): Vmax ≥ 4,0 m/s, chênh áp trung bình ≥ 40 mmHg, diện tích van ≤ 1,0 cm²" }
+          ho-ba-la: "chưa nêu"
+      - name: "Bệnh nguyên thường gặp"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          ho-hai-la:
+            - { t: "Sa van, đứt thừng gân, tổn thương cơ nhú do thiếu máu, viêm nội tâm mạc" }
+            - { t: "Hậu thấp, vôi hóa, giãn thất trái, lupus, Marfan [bổ sung từ Bệnh học]" }
+          hep-chu:
+            - { t: "Vôi hóa thoái hóa, van một lá hoặc hai lá bẩm sinh, thấp tim" }
+            - { t: "Không kèm bệnh van hai lá: thường bẩm sinh hoặc thoái hóa [bổ sung từ Bệnh học]" }
+          ho-ba-la:
+            - { t: "Thứ phát do thất phải lớn" }
+            - { t: "[bổ sung từ Bệnh học]" }
+      - name: "Yếu tố gây nhiễu"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          ho-hai-la:
+            - { t: "Hở cấp nặng hoặc suy thất trái: âm thổi giảm cuối tâm thu" }
+            - { t: "Sa van: âm thổi cuối tâm thu, thường kèm click giữa tâm thu" }
+          hep-chu:
+            - { t: "Âm thổi truyền xuống mỏm, nhầm với hở hai lá (Gallavardin)*" }
+            - { t: "Bệnh cơ tim phì đại: âm thổi tâm thu bờ trái xương ức, tăng khi Valsalva (TCVĐ)" }
+          ho-ba-la:
+            - { t: "Trùng vùng liên sườn 3–4 trái với hở hai lá, hẹp chủ" }
+            - { t: "Thông liên thất sau nhồi máu: âm thổi tâm thu thô (TCVĐ)" }
+
+  - label: "Âm thổi tâm trương"
+    sub: "2 tổn thương van"
+    caption: "Mọi âm thổi tâm trương đều cần siêu âm tim. Khó thở, mệt không giúp phân biệt."
+    columns:
+      - { id: hep-hai-la, label: "Hẹp van hai lá", dot: amber }
+      - { id: ho-chu, label: "Hở van động mạch chủ", dot: amber }
+    rows:
+      - name: "Triệu chứng chỉ điểm"
+        group: "Định hướng lâm sàng"
+        cells:
+          hep-hai-la:
+            - { k: LS, t: "Khó thở khi gắng sức, khi nằm; ho ra máu (CS)" }
+            - { k: LS, t: "Hồi hộp, biểu hiện tắc mạch (CS)" }
+          ho-chu: "chưa nêu"
+      - name: "Dấu hiệu cảnh báo"
+        group: "Định hướng lâm sàng"
+        cells:
+          hep-hai-la:
+            - { k: LS, t: "Phù phổi cấp, khạc đàm bọt hồng" }
+            - { k: LS, t: "Thuyên tắc hệ thống: yếu nửa người, thiểu niệu, đau bụng" }
+          ho-chu:
+            - { k: LS, t: "Đau ngực cấp dữ dội: bóc tách động mạch chủ lên (TCVĐ)" }
+            - { k: LS, t: "Âm thổi mới kèm sốt: viêm nội tâm mạc" }
+      - name: "Đặc điểm lâm sàng phân biệt"
+        group: "Định hướng lâm sàng"
+        cells:
+          hep-hai-la:
+            - { k: LS, t: "Mỏm; rù trầm (nghe bằng chuông), nhấn tiền tâm thu" }
+            - { k: LS, t: "T1 đanh, clac mở van, rung miêu tâm trương" }
+          ho-chu:
+            - { k: LS, t: "Liên sườn 3 trái; giảm dần, âm cao, ngay sau A2 (nghe bằng màng, cúi ra trước)" }
+            - { k: LS, t: "Khi nặng: mỏm lệch, mạch Corrigan và dấu ngoại biên" }
+      - name: "Cận lâm sàng ban đầu"
+        group: "Chẩn đoán xác định"
+        cells:
+          hep-hai-la:
+            - { k: CLS, t: "Điện tâm đồ: lớn nhĩ trái, không phì đại thất trái" }
+            - { k: CLS, t: "Rung nhĩ thường gặp" }
+          ho-chu:
+            - { k: CLS, t: "Điện tâm đồ: có thể block nhĩ thất" }
+            - { k: CLS, t: "Điện tâm đồ, X quang ngực: dày, giãn thất trái*" }
+      - name: "Tiêu chuẩn chẩn đoán"
+        group: "Chẩn đoán xác định"
+        cells:
+          hep-hai-la:
+            - { t: "Đơn thuần: không dày, giãn thất trái, không T3, T4 thất trái" }
+          ho-chu:
+            - { t: "Khi nặng: huyết áp tâm thu tăng, tâm trương giảm nhiều" }
+            - { t: "Dấu Hill: huyết áp tâm thu chân cao hơn tay > 60 mmHg" }
+      - name: "Phân độ"
+        group: "Chẩn đoán xác định"
+        cells:
+          hep-hai-la:
+            - { k: LS, t: "Khít: rù tâm trương kéo dài, T1 mờ, T1 tách đôi đảo ngược" }
+            - { k: CLS, t: "Nặng: diện tích mở van ≤ 1,5 cm²; rất nặng ≤ 1,0 cm²*" }
+          ho-chu:
+            - { k: LS, t: "Nặng: âm thổi toàn tâm trương, hiệu áp rộng" }
+            - { k: CLS, t: "Nặng: EROA ≥ 0,30 cm², thể tích hở ≥ 60 mL/nhát, phân suất hở ≥ 50% (CS)" }
+      - name: "Bệnh nguyên thường gặp"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          hep-hai-la:
+            - { t: "Đa số do thấp tim" }
+            - { t: "Bẩm sinh, vôi hóa [bổ sung từ Bệnh học]" }
+          ho-chu:
+            - { t: "Lá van: bẩm sinh, thấp tim, vôi hóa, viêm nội tâm mạc, chấn thương" }
+            - { t: "Gốc động mạch chủ: tăng huyết áp, bóc tách, Marfan, giang mai [bổ sung từ Bệnh học]" }
+      - name: "Yếu tố gây nhiễu"
+        group: "Bệnh nguyên và phân biệt"
+        cells:
+          hep-hai-la:
+            - { t: "Có thể không nghe rù: thành ngực dày, nhịp quá nhanh, hẹp quá nặng (CS)" }
+            - { t: "Van vôi hóa cứng: mất T1 đanh và clac mở van (CS)" }
+          ho-chu:
+            - { t: "Rù tâm trương ở mỏm (Austin Flint), nhầm với hẹp hai lá*" }
+            - { t: "Hở van động mạch phổi cũng thổi tâm trương liên sườn 3 trái" }
+```
+
+#### Bảng 3. Chẩn đoán phân biệt
+
+```matrix
+title: "Hẹp van động mạch chủ và hở van hai lá"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+filters: [display]
+columnStyle: box
+columns:
+  - { id: hep-chu, label: "Hẹp van động mạch chủ", dot: red }
+  - { id: ho-hai-la, label: "Hở van hai lá", dot: amber }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      hep-chu:
+        - { k: CLS, t: "Siêu âm: van hạn chế mở, tăng vận tốc qua van" }
+      ho-hai-la:
+        - { k: CLS, t: "Siêu âm Doppler: dòng phụt ngược vào nhĩ trái" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      hep-chu:
+        - { k: LS, t: "Liên sườn 2 phải, phụt hình trám, lan động mạch cảnh" }
+        - { k: LS, t: "Mạch tăng chậm, nhỏ (CS)" }
+      ho-hai-la:
+        - { k: LS, t: "Mỏm, toàn tâm thu dạng tràn, lan nách" }
+        - { k: LS, t: "Nắm chặt tay làm âm thổi to hơn*" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      hep-chu:
+        - { k: CLS, t: "Van mở tốt và Vmax < 2,0 m/s*" }
+      ho-hai-la:
+        - { k: CLS, t: "Doppler màu không có dòng hở" }
+note: "Khó thở, mệt và việc không to hơn khi hít vào gặp ở cả hai, không giúp phân biệt."
+```
+
+```matrix
+title: "Hở van hai lá và hở van ba lá"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+filters: [display]
+columnStyle: box
+columns:
+  - { id: ho-hai-la, label: "Hở van hai lá", dot: amber }
+  - { id: ho-ba-la, label: "Hở van ba lá", dot: blue }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      ho-hai-la:
+        - { k: CLS, t: "Siêu âm Doppler: dòng phụt ngược vào nhĩ trái" }
+      ho-ba-la:
+        - { k: CLS, t: "Siêu âm Doppler: dòng phụt ngược vào nhĩ phải" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      ho-hai-la:
+        - { k: LS, t: "Mỏm, lan nách; không to hơn khi hít vào" }
+        - { k: LS, t: "Khó thở khi nằm, ran phổi" }
+      ho-ba-la:
+        - { k: LS, t: "Bờ trái liên sườn 4–5; to hơn khi hít vào" }
+        - { k: LS, t: "Sóng v lớn ở tĩnh mạch cảnh, gan đập theo mạch (Bài 3)" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      ho-hai-la:
+        - { k: CLS, t: "Doppler màu không có dòng hở hai lá" }
+      ho-ba-la:
+        - { k: CLS, t: "Doppler màu không có dòng hở ba lá" }
+note: "Hai tổn thương có thể cùng tồn tại: Carvallo dương tính không loại trừ hở hai lá kèm theo."
+```
+
+```matrix
+title: "Hẹp van hai lá và rù tâm trương do hở chủ"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+filters: [display]
+columnStyle: box
+columns:
+  - { id: hep-hai-la, label: "Hẹp van hai lá", dot: amber }
+  - { id: flint, label: "Hở chủ có âm Austin Flint", dot: amber }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      hep-hai-la:
+        - { k: CLS, t: "Diện tích mở van ≤ 1,5 cm² là hẹp nặng*" }
+        - { k: CLS, t: "Hậu thấp: lá van dày, dính mép, hạn chế vận động (CS)" }
+      flint:
+        - { k: CLS, t: "Dòng hở chủ, thường mức độ nặng*" }
+        - { k: CLS, t: "Van hai lá không hẹp*" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      hep-hai-la:
+        - { k: LS, t: "T1 đanh, clac mở van" }
+        - { k: CLS, t: "Lớn nhĩ trái, rung nhĩ, không phì đại thất trái" }
+      flint:
+        - { k: LS, t: "Thổi tâm trương giảm dần dọc bờ trái xương ức" }
+        - { k: LS, t: "Hiệu áp rộng, mỏm tim lệch" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      hep-hai-la:
+        - { k: CLS, t: "Siêu âm: van hai lá mở bình thường" }
+      flint:
+        - { k: CLS, t: "Doppler không có dòng hở chủ" }
+note: "Thiếu T1 đanh và clac không loại trừ hẹp hai lá khi van đã vôi hóa. Hai bệnh có thể phối hợp do hậu thấp."
+```
+
+#### Bảng 4. Trình tự chẩn đoán và kết luận
+
+```matrix
+title: "Âm thổi ở tim: trình tự làm bệnh án"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+sections:
+  - title: "A. Trình tự từng bước"
+    columns:
+      - { id: phuong-tien, label: "Phương tiện" }
+      - { id: can-cu, label: "Căn cứ quyết định" }
+      - { id: ghi, label: "Ghi vào chẩn đoán" }
+    rows:
+      - name: "1. Xác định âm thổi"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Nghe tim, sờ rung miêu" }
+          can-cu:
+            - { t: "Thì, vị trí, hướng lan" }
+          ghi:
+            - { t: "Âm thổi: thì, ổ van, cường độ trên 6" }
+      - name: "2. Cơ năng hay thực thể"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Bệnh sử, khám toàn diện" }
+            - { k: CLS, t: "Điện tâm đồ, X quang ngực" }
+          can-cu:
+            - { t: "Bảng 2, tab đầu" }
+          ghi:
+            - { t: "Thực thể thì làm tiếp các bước sau" }
+      - name: "3. Diễn tiến"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Bệnh sử, hồ sơ cũ" }
+          can-cu:
+            - { t: "Âm thổi mới, triệu chứng đột ngột" }
+          ghi:
+            - { t: "Cấp, mạn hoặc đợt mất bù" }
+      - name: "4. Phân thể"
+        cells:
+          phuong-tien:
+            - { k: CLS, t: "Siêu âm Doppler tim" }
+          can-cu:
+            - { t: "Van tổn thương; hẹp hay hở" }
+          ghi:
+            - { t: "Tên tổn thương, đơn thuần hay phối hợp" }
+      - name: "5. Mức độ"
+        cells:
+          phuong-tien:
+            - { k: CLS, t: "Thông số siêu âm tim" }
+            - { k: LS, t: "Dấu hiệu nặng khi khám" }
+          can-cu:
+            - { t: "Ngưỡng ở hàng Phân độ, Bảng 2" }
+          ghi:
+            - { t: "Nhẹ, vừa, nặng (khít)" }
+      - name: "6. Bệnh nguyên"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Tuổi, tiền căn" }
+            - { k: CLS, t: "Hình thái van trên siêu âm" }
+          can-cu:
+            - { t: "Mục B bên dưới" }
+          ghi:
+            - { t: "Hậu thấp, thoái hóa, bẩm sinh hoặc khác" }
+      - name: "7. Biến chứng"
+        cells:
+          phuong-tien:
+            - { k: CLS, t: "Điện tâm đồ, siêu âm tim, NT-proBNP, cấy máu khi sốt" }
+          can-cu:
+            - { t: "Mục C bên dưới" }
+          ghi:
+            - { t: "Suy tim kèm NYHA, rung nhĩ, tăng áp phổi, thuyên tắc, viêm nội tâm mạc" }
+      - name: "8. Yếu tố thúc đẩy"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Tuân trị, thuốc, thai, nhiễm trùng" }
+            - { k: CLS, t: "Công thức máu, TSH, điện tâm đồ" }
+          can-cu:
+            - { t: "Nhóm CHAMPIT và các yếu tố thường gặp (Bài 3)" }
+          ghi:
+            - { t: "Yếu tố làm nặng đợt này" }
+      - name: "9. Bệnh đồng mắc"
+        cells:
+          phuong-tien:
+            - { k: LS, t: "Tiền căn, thuốc đang dùng" }
+            - { k: CLS, t: "Đường huyết, chức năng thận, lipid máu" }
+          can-cu:
+            - { t: "Ảnh hưởng đến tiên lượng và điều trị" }
+          ghi:
+            - { t: "Tăng huyết áp, đái tháo đường, bệnh mạch vành, bệnh thận" }
+
+  - title: "B. Cận lâm sàng theo hướng bệnh nguyên"
+    columns:
+      - { id: goi-y, label: "Gợi ý lâm sàng" }
+      - { id: cls, label: "Cận lâm sàng" }
+    rows:
+      - name: "Hậu thấp"
+        cells:
+          goi-y:
+            - { k: LS, t: "Tiền căn thấp khớp, tổn thương nhiều van" }
+          cls:
+            - { k: CLS, t: "Siêu âm: dính mép van, dày co rút, tổn thương bộ máy dưới van (CS)" }
+      - name: "Thoái hóa, vôi hóa"
+        cells:
+          goi-y:
+            - { k: LS, t: "Lớn tuổi, tăng huyết áp, xơ vữa" }
+          cls:
+            - { k: CLS, t: "Siêu âm: vôi hóa vòng van, lá van (CS)" }
+      - name: "Bẩm sinh"
+        cells:
+          goi-y:
+            - { k: LS, t: "Người trẻ, âm thổi từ nhỏ" }
+          cls:
+            - { k: CLS, t: "Siêu âm qua thành ngực hoặc qua thực quản" }
+      - name: "Viêm nội tâm mạc"
+        cells:
+          goi-y:
+            - { k: LS, t: "Sốt, dấu hiệu ngoại biên, thuyên tắc" }
+          cls:
+            - { k: CLS, t: "Cấy máu" }
+            - { k: CLS, t: "Siêu âm tim tìm sùi" }
+      - name: "Thiếu máu cục bộ"
+        cells:
+          goi-y:
+            - { k: LS, t: "Đau ngực, yếu tố nguy cơ mạch vành" }
+          cls:
+            - { k: CLS, t: "Điện tâm đồ, troponin" }
+            - { k: CLS, t: "Siêu âm: rối loạn vận động vùng, cơ nhú" }
+      - name: "Bệnh gốc động mạch chủ"
+        cells:
+          goi-y:
+            - { k: LS, t: "Tăng huyết áp, hội chứng Marfan, đau như xé" }
+          cls:
+            - { k: CLS, t: "Siêu âm đo gốc động mạch chủ" }
+            - { k: CLS, t: "Chụp cắt lớp vi tính hoặc cộng hưởng từ" }
+      - name: "Tự miễn"
+        cells:
+          goi-y:
+            - { k: LS, t: "Lupus, viêm cột sống dính khớp" }
+          cls:
+            - { k: CLS, t: "ANA và xét nghiệm thấp khớp (Bài 3)" }
+      - name: "Cơ năng"
+        cells:
+          goi-y:
+            - { k: LS, t: "Xanh xao, sốt, mang thai, sụt cân, run tay" }
+          cls:
+            - { k: CLS, t: "Công thức máu, TSH, FT4" }
+            - { k: CLS, t: "Thử thai ở phụ nữ tuổi sinh đẻ*" }
+
+  - title: "C. Biến chứng cần tìm theo van (CS)"
+    columns:
+      - { id: hep-hai-la, label: "Hẹp hai lá" }
+      - { id: ho-hai-la, label: "Hở hai lá" }
+      - { id: hep-chu, label: "Hẹp chủ" }
+      - { id: ho-chu, label: "Hở chủ" }
+    rows:
+      - name: "Biến chứng chính"
+        cells:
+          hep-hai-la:
+            - { t: "Rung nhĩ, huyết khối và thuyên tắc" }
+            - { t: "Phù phổi, suy tim phải" }
+          ho-hai-la:
+            - { t: "Rối loạn nhịp nhĩ, nhồi máu não" }
+            - { t: "Suy tim trái hoặc toàn bộ" }
+          hep-chu:
+            - { t: "Suy tim trái, thiếu máu cơ tim" }
+            - { t: "Viêm nội tâm mạc, tử vong" }
+          ho-chu:
+            - { t: "Suy tim trái, thiếu máu cơ tim" }
+            - { t: "Viêm nội tâm mạc" }
+      - name: "Phương tiện theo dõi"
+        cells:
+          hep-hai-la:
+            - { k: CLS, t: "Điện tâm đồ" }
+            - { k: CLS, t: "Siêu âm: huyết khối nhĩ trái, áp lực động mạch phổi" }
+          ho-hai-la:
+            - { k: CLS, t: "Siêu âm: kích thước và phân suất tống máu thất trái" }
+          hep-chu:
+            - { k: CLS, t: "Điện tâm đồ, troponin khi đau ngực" }
+            - { k: CLS, t: "Siêu âm: phân suất tống máu thất trái" }
+          ho-chu:
+            - { k: CLS, t: "Siêu âm: đường kính và phân suất tống máu thất trái" }
+```
+
+**Mẫu câu chẩn đoán:** *Hẹp van hai lá khít, hậu thấp, biến chứng rung nhĩ đáp ứng thất nhanh và tăng áp động mạch phổi, suy tim NYHA III, đợt mất bù do viêm phổi; tăng huyết áp.*
+
+### Ghi chú
+
+**1. Nguồn đối chiếu**
+
+- Tiếp cận chẩn đoán bệnh Nội khoa: Bài 1, 3, 4, 5.
+- Tiếp cận các vấn đề Nội khoa thường gặp (TCVĐ) và cheat sheet (CS).
+- Ngưỡng siêu âm được đối chiếu theo ACC/AHA 2020.
+
+**2. Điểm cần đối chiếu trong cheat sheet**
+
+- **Carvallo:** tim phải gồm van ba lá và van động mạch phổi. Bản CS ghi «van ĐMC» là nhầm.
+- **Hẹp hai lá:** CS xếp 1,0–1,5 cm² là hẹp vừa. Phân loại mới coi từ 1,5 cm² trở xuống là nặng, từ 1,0 cm² là rất nặng, và bảng dùng mốc này.
+- **Hẹp chủ:** CS dùng dấu > và <. Mốc đúng gồm cả giá trị biên: ≥4,0 m/s, ≥40 mmHg, ≤1,0 cm².
+- **Dày lệch tâm:** CS định nghĩa là chỉ dày một thành, đó là phì đại không đối xứng. Dày lệch tâm là giãn buồng thất kèm tăng khối cơ do quá tải thể tích*.
+- **Tăng áp phổi:** CS ghi áp lực động mạch phổi trung bình > 25 mmHg. ESC/ERS 2022 dùng > 20 mmHg*.
+- **Hở chủ:** các dấu ngoại biên đang nằm ở hàng triệu chứng cơ năng, thực ra là dấu hiệu thực thể.
+
+**3. Danh mục cần kiểm chứng**
+
+- Bảng 1: tiếng thổi tĩnh mạch, lưu ý kháng đông khi bóc tách, cấy máu.
+- Bảng 2: nguyên nhân và yếu tố gây nhiễu của âm thổi cơ năng, ngưỡng hở hai lá và hẹp hai lá, Gallavardin, Austin Flint, dày giãn thất trái.
+- Bảng 3: nghiệm pháp nắm tay, Vmax < 2,0 m/s, các tiêu chuẩn của Austin Flint.
+- Bảng 4: thử thai.
+
+**4. Thể không lập cột:** hẹp và hở van động mạch phổi, hẹp van ba lá, thông liên nhĩ, còn ống động mạch, âm thổi Carey Coombs.
+
+**5. Ngoài khuôn chuẩn:** tôi thêm mục C vào Bảng 4 để tìm biến chứng theo từng van. Bước tiếp theo có thể là một cặp phân biệt giữa hẹp chủ và bệnh cơ tim phì đại.
+
 ## Đại cương
 
 Âm thổi ở tim là một triệu chứng thực thể quan trọng có thể được phát hiện tình cờ khi khám sức khỏe tổng quát hoặc khi bệnh nhân đến khám vì một triệu chứng cơ năng của bệnh tim mạch.
