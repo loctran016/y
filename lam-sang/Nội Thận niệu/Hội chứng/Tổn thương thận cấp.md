@@ -272,3 +272,158 @@ tabs:
 Ba giai đoạn hoặc hơn của diễn tiến hoại tử ống thận cấp (khởi phát, duy trì, hồi phục), nơi mắc phải (cộng đồng, bệnh viện, ICU), bệnh thận cấp (AKD).
 
 **5. Bước tiếp theo:** tôi có thể làm Bảng 3, phân biệt trước thận với hoại tử ống thận cấp và tổn thương thận cấp với bệnh thận mạn.
+
+## Phân biệt
+
+Bảng 3 gồm 4 cặp phân biệt, xếp theo khả năng nhầm và hậu quả khi nhầm.
+
+```matrix
+title: "Cặp 1: Trước thận và hoại tử ống thận cấp"
+note: "Tiền sử giảm tưới máu gặp ở cả hai, nên không dùng riêng để phân biệt. Hội chứng gan thận có chỉ số niệu giống trước thận nhưng không đáp ứng với bù albumin."
+cellStyle: fill
+columnStyle: box
+filters: [display]
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+columns:
+  - { id: truoc, label: "Trước thận", dot: amber }
+  - { id: atn, label: "Hoại tử ống thận cấp", dot: red }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      truoc:
+        - { t: "Chức năng thận hồi phục nhanh sau khi khôi phục tưới máu thận" }
+      atn:
+        - { t: "Kết hợp bối cảnh thiếu máu hoặc độc chất với cận lâm sàng, sau khi loại trừ nguyên nhân khác" }
+        - { t: "Chức năng thận không hồi phục ngay dù đã khôi phục tưới máu*" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      truoc:
+        - { k: CLS, t: "Cặn lắng sạch hoặc trụ trong" }
+        - { k: CLS, t: "FENa < 1%; Na niệu < 20 mmol/L; tỉ trọng > 1,018; áp lực thẩm thấu niệu > 500 mosm/kg H2O" }
+        - { k: CLS, t: "BUN/creatinin máu > 20" }
+      atn:
+        - { k: CLS, t: "Trụ hạt nâu bùn" }
+        - { k: CLS, t: "FENa > 2%; Na niệu > 40 mmol/L; tỉ trọng < 1,010; áp lực thẩm thấu niệu khoảng 300 mosm/kg H2O" }
+        - { k: CLS, t: "BUN/creatinin máu 10–15" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      truoc:
+        - { t: "Không cải thiện sau khi huyết động đã được phục hồi đầy đủ: ít khả năng trước thận đơn thuần*" }
+        - { t: "FENa > 1% khi đang dùng lợi tiểu không đủ để loại trừ" }
+      atn:
+        - { t: "Creatinin về mức cơ bản nhanh sau bù dịch: ít khả năng*" }
+        - { t: "FENa < 1% không đủ để loại trừ (thuốc cản quang, ly giải cơ vân)" }
+```
+
+```matrix
+title: "Cặp 2: Tổn thương thận cấp và bệnh thận mạn"
+note: "Đợt cấp trên nền mạn thỏa cả hai. Diễn tiến trên 7 ngày và dưới 3 tháng được xếp vào bệnh thận cấp (AKD). Thiếu máu, tăng phospho, hạ calci máu gặp ở cả hai, không đủ để phân biệt."
+cellStyle: fill
+columnStyle: box
+filters: [display]
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+columns:
+  - { id: aki, label: "Tổn thương thận cấp", dot: red }
+  - { id: ckd, label: "Bệnh thận mạn", dot: blue }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      aki:
+        - { k: CLS, t: "Creatinin tăng ≥ 0,3 mg/dL trong 48 giờ, hoặc ≥ 1,5 lần mức cơ bản trong 7 ngày" }
+        - { k: LS, t: "Hoặc nước tiểu < 0,5 mL/kg/giờ trên 6 giờ" }
+      ckd:
+        - { t: "Bất thường cấu trúc hoặc chức năng thận trên 3 tháng" }
+        - { k: CLS, t: "Ít nhất một: GFR < 60 mL/phút/1,73 m², hoặc dấu chứng tổn thương thận" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      aki:
+        - { k: CLS, t: "Creatinin trước đó bình thường, nay thay đổi theo giờ đến ngày" }
+        - { k: CLS, t: "Kích thước thận thường bình thường*" }
+      ckd:
+        - { k: CLS, t: "Creatinin đã cao từ trên 3 tháng trước" }
+        - { k: CLS, t: "Hai thận teo, giới hạn vỏ tủy không rõ" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      aki:
+        - { k: CLS, t: "Creatinin cao nhưng ổn định qua nhiều tháng: ít khả năng tổn thương cấp*" }
+      ckd:
+        - { k: CLS, t: "Chức năng thận và dấu tổn thương trở về bình thường trước 3 tháng*" }
+        - { t: "Thận không teo không loại trừ (đái tháo đường, thoái biến dạng bột, HIV)" }
+```
+
+```matrix
+title: "Cặp 3: Hoại tử ống thận cấp và viêm cầu thận, viêm mạch"
+note: "Nhiễm khuẩn có thể dẫn đến cả hai, nên không dùng riêng để phân biệt. Bỏ sót viêm cầu thận tiến triển nhanh làm chậm điều trị đặc hiệu."
+cellStyle: fill
+columnStyle: box
+filters: [display]
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+columns:
+  - { id: atn, label: "Hoại tử ống thận cấp", dot: amber }
+  - { id: gn, label: "Cầu thận, viêm mạch", dot: red }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      atn:
+        - { t: "Bối cảnh và cận lâm sàng phù hợp; sinh thiết khi nghi nguyên nhân khác" }
+      gn:
+        - { k: CLS, t: "Sinh thiết thận" }
+        - { k: CLS, t: "Có thể không cần sinh thiết thận khi bệnh cảnh và huyết thanh điển hình (anti-GBM, ANCA)" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      atn:
+        - { k: LS, t: "Giảm tưới máu kéo dài hoặc tiếp xúc độc chất" }
+        - { k: CLS, t: "Trụ hạt nâu bùn" }
+      gn:
+        - { k: LS, t: "Ho ra máu, phát ban, đau khớp; phù, tăng huyết áp" }
+        - { k: CLS, t: "Hồng cầu biến dạng, trụ hồng cầu, protein niệu" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      atn:
+        - { k: CLS, t: "Trụ hồng cầu không giải thích được bằng hoại tử ống thận đơn thuần*" }
+      gn:
+        - { k: CLS, t: "Cặn lắng sạch qua nhiều lần soi: ít khả năng*" }
+        - { k: CLS, t: "C3, C4 bình thường không loại trừ (bệnh thận IgA, viêm mạch ANCA)*" }
+```
+
+```matrix
+title: "Cặp 4: Viêm thận mô kẽ cấp và hoại tử ống thận cấp"
+note: "Cả hai đều có thể do thuốc: cần xác định loại thuốc và thời điểm dùng."
+cellStyle: fill
+columnStyle: box
+filters: [display]
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+columns:
+  - { id: ain, label: "Viêm thận mô kẽ cấp", dot: amber }
+  - { id: atn, label: "Hoại tử ống thận cấp", dot: red }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      ain:
+        - { k: CLS, t: "Sinh thiết thận" }
+      atn:
+        - { t: "Bối cảnh và cận lâm sàng phù hợp, sau khi loại trừ nguyên nhân khác" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      ain:
+        - { k: LS, t: "Kháng sinh beta-lactam, NSAIDs, ức chế bơm proton; kèm sốt, phát ban, đau khớp" }
+        - { k: CLS, t: "Bạch cầu niệu vô khuẩn, trụ bạch cầu; protein niệu thường 1–2 g/24 giờ" }
+      atn:
+        - { k: LS, t: "Tụt huyết áp, aminoglycosid, cisplatin, thuốc cản quang" }
+        - { k: CLS, t: "Trụ hạt nâu bùn" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      ain:
+        - { t: "Thiếu tam chứng sốt, phát ban, tăng bạch cầu ái toan không loại trừ (chỉ khoảng 30% có đủ)" }
+      atn: "chưa nêu"
+```
+
+### Ghi chú
+
+**Nguồn:** Bài 17 (Bảng 17.3, 17.4), Bài 14, 16, 18, khuyến cáo KDIGO 2012.
+
+**Điểm cần đối chiếu:** đáp án câu 2 Bài 17 cho rằng soi cặn lắng «còn có giá trị» phân biệt trước thận và tại thận, nhưng bài không nêu ngưỡng FEUrea. Khi đang dùng lợi tiểu, FEUrea < 35% gợi ý trước thận*.
+
+**Cần kiểm chứng:** tài liệu không lập tiêu chuẩn loại trừ riêng, nên nhiều ý ở hàng này là suy luận (có dấu `*`). Ngoài ra còn các ý có dấu `*` ở cặp 1 (khẳng định) và cặp 2 (gợi ý).
+
+**Bước tiếp theo:** Bảng 4, trình tự chẩn đoán và mẫu câu kết luận cho bệnh án.
