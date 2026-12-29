@@ -1,3 +1,376 @@
+## Tiếp cận ban đầu
+
+## Bảng 1. Xác định hội chứng và mức độ khẩn
+
+```matrix
+title: "Xác định hội chứng nhiễm khuẩn hô hấp dưới và mức độ khẩn"
+sections:
+  - title: "A. Xác định hội chứng"
+    columns:
+      - { id: tc, label: "Tiêu chuẩn xác định" }
+      - { id: gt, label: "Dấu hiệu có giá trị chẩn đoán cao" }
+      - { id: pb, label: "Chẩn đoán phân biệt ban đầu" }
+    rows:
+      - name: "Nhiễm khuẩn hô hấp dưới cấp"
+        cells:
+          tc:
+            - { t: "Bệnh ≤ 21 ngày, thường ho là chính, kèm ≥ 1: khạc đàm, khó thở, khò khè, đau ngực" }
+            - { t: "Không có chẩn đoán khác phù hợp" }
+          gt:
+            - { t: "Hội chứng nhiễm khuẩn kết hợp triệu chứng hô hấp dưới cấp" }
+            - { t: "Đàm mủ, đau ngực kiểu màng phổi, khó thở" }
+          pb:
+            - { t: "Nhiễm virus hô hấp trên, viêm xoang" }
+            - { t: "Viêm họng do liên cầu (thường không ho), hen" }
+      - name: "Có tổn thương nhu mô (viêm phổi)"
+        cells:
+          tc:
+            - { t: "Ho và ≥ 1: dấu khu trú lồng ngực mới, sốt, khó thở hoặc thở nhanh" }
+            - { t: "Kèm hình mờ phổi mới trên X-quang hoặc CT ngực" }
+          gt:
+            - { t: "Âm phế quản LR+ 3,5; rối loạn tri giác LR+ 3,4; âm phế bào giảm LR+ 2,3" }
+            - { t: "Không ho làm giảm khả năng (LR− 0,31); không triệu chứng đơn độc nào đủ xác định hay loại trừ" }
+          pb:
+            - { t: "Phù phổi cấp, nhồi máu phổi, xuất huyết phổi, xẹp phổi" }
+            - { t: "Ung thư, viêm phổi do tia xạ, viêm mạch, viêm phổi tăng eosinophil hoặc tổ chức hóa" }
+  - title: "B. Tình trạng đe dọa tính mạng"
+    columns:
+      - { id: nd, label: "Nhận diện", dot: red }
+      - { id: dh, label: "Định hướng tiếp theo" }
+    rows:
+      - name: "Suy hô hấp"
+        cells:
+          nd:
+            - { t: "SpO₂ < 90%, nhịp thở > 30 lần/phút, co kéo cơ hô hấp phụ, không nói được thành câu (TCVĐ)" }
+            - { t: "Rối loạn tri giác, xanh tím: nguy cơ ngưng thở (TCVĐ)" }
+          dh:
+            - { t: "Hỗ trợ hô hấp ngay, khí máu động mạch" }
+            - { t: "Đánh giá tiêu chuẩn nhập hồi sức" }
+      - name: "Nhiễm khuẩn huyết, sốc nhiễm khuẩn"
+        cells:
+          nd:
+            - { t: "qSOFA ≥ 2 (ngoài hồi sức); SOFA (tại hồi sức)" }
+            - { t: "Tụt huyết áp không đáp ứng bù dịch, cần vận mạch; lactate máu tăng" }
+          dh:
+            - { t: "Cấy máu, lactate, đánh giá chức năng các cơ quan" }
+            - { t: "Chuyển hồi sức tích cực" }
+      - name: "Tràn dịch màng phổi cận viêm, mủ màng phổi"
+        cells:
+          nd:
+            - { t: "Hội chứng ba giảm, viêm phổi không đáp ứng điều trị" }
+          dh:
+            - { t: "X-quang, siêu âm; chọc dịch trong 24 giờ" }
+            - { t: "pH giảm, glucose < 60 mg/dL gợi ý nhiễm khuẩn màng phổi (Bài 7)" }
+      - name: "Áp-xe phổi, viêm não - màng não"
+        cells:
+          nd:
+            - { t: "Áp-xe: triệu chứng kéo dài trên 2 tuần, đàm tăng đột ngột (ộc mủ)" }
+            - { t: "Thần kinh trung ương: sốt kéo dài, đổi tri giác, cổ gượng" }
+          dh:
+            - { t: "Áp-xe: hình ảnh học ngực" }
+            - { t: "Viêm não - màng não: chọc dò dịch não tủy" }
+  - title: "C. Các trục phân loại"
+    columns:
+      - { id: nhom, label: "Các nhóm" }
+      - { id: yn, label: "Ý nghĩa định hướng" }
+    rows:
+      - name: "Nơi mắc"
+        cells:
+          nhom:
+            - { t: "Cộng đồng; bệnh viện (sau 48 giờ nhập viện); thở máy (sau 48 giờ đặt nội khí quản)" }
+          yn:
+            - { t: "Thay đổi phổ tác nhân" }
+      - name: "Cơ địa"
+        cells:
+          nhom:
+            - { t: "Không bệnh phổi nền; có bệnh đường thở mạn; suy giảm miễn dịch" }
+          yn:
+            - { t: "Quyết định bệnh cảnh và tác nhân" }
+      - name: "Vị trí tổn thương"
+        cells:
+          nhom:
+            - { t: "Đường thở (viêm phế quản, đợt cấp); nhu mô (viêm phổi)" }
+          yn:
+            - { t: "Phân biệt bằng hình ảnh học" }
+      - name: "Mức độ nặng viêm phổi"
+        cells:
+          nhom:
+            - { t: "Ngoại trú; nội trú; hồi sức tích cực" }
+          yn:
+            - { t: "Nơi điều trị và tác nhân theo kinh nghiệm" }
+```
+
+## Bảng 3. Chẩn đoán phân biệt
+
+```matrix
+title: "Viêm phổi cộng đồng và viêm phế quản cấp"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Ho, khạc đàm và đàm mủ gặp ở cả hai, không giúp phân biệt."
+columns:
+  - { id: vp, label: "Viêm phổi cộng đồng", dot: red }
+  - { id: vpq, label: "Viêm phế quản cấp", dot: blue }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      vp:
+        - { k: LS, t: "Ho và ≥ 1: dấu khu trú mới, sốt, khó thở hoặc thở nhanh" }
+        - { k: CLS, t: "Bắt buộc có hình mờ phổi mới" }
+      vpq:
+        - { k: LS, t: "Không bệnh phổi mạn; ho kèm triệu chứng nhiễm khuẩn hô hấp; không chẩn đoán khác phù hợp" }
+        - { k: CLS, t: "X-quang (nếu chụp) không tổn thương nhu mô" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      vp:
+        - { k: LS, t: "Sốt cao, lạnh run, đau ngực kiểu màng phổi" }
+        - { k: LS, t: "Thở nhanh, ran nổ, âm phế quản" }
+      vpq:
+        - { k: LS, t: "Viêm hô hấp trên đi trước, sốt nhẹ hoặc không sốt" }
+        - { k: LS, t: "Ho thường 1–3 tuần" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      vp:
+        - { k: CLS, t: "Không có hình mờ mới làm ít khả năng; lâm sàng nghi mạnh thì chụp CT ngực" }
+      vpq:
+        - { k: CLS, t: "Có hình mờ phổi mới phù hợp nhiễm khuẩn" }
+```
+
+```matrix
+title: "Viêm phổi trên nền COPD và đợt cấp COPD đơn thuần"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Tăng khó thở, tăng đàm và đàm mủ gặp ở cả hai, không giúp phân biệt."
+columns:
+  - { id: vp, label: "Viêm phổi trên nền COPD", dot: red }
+  - { id: copd, label: "Đợt cấp COPD", dot: amber }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      vp:
+        - { k: LS, t: "Người bệnh COPD có biểu hiện cấp của nhiễm khuẩn hô hấp dưới" }
+        - { k: CLS, t: "Hình mờ phổi mới phù hợp nhiễm khuẩn" }
+      copd:
+        - { k: LS, t: "Triệu chứng nền xấu đi vượt dao động hằng ngày, cần đổi điều trị" }
+        - { k: CLS, t: "Bệnh nền: FEV₁/FVC < 0,7 sau thuốc giãn phế quản (Bài 8)" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      vp:
+        - { k: LS, t: "Sốt cao, lạnh run, đau ngực kiểu màng phổi" }
+        - { k: LS, t: "Ran nổ khu trú, âm phế quản" }
+      copd:
+        - { k: LS, t: "Khò khè, ran rít ngáy lan tỏa hai bên, thở ra kéo dài" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      vp:
+        - { k: CLS, t: "Không có hình mờ mới so với phim cũ (khí phế thũng làm giảm độ nhạy X-quang)" }
+      copd:
+        - { k: CLS, t: "Có hình mờ mới: xếp vào viêm phổi, không còn là đợt cấp đơn thuần" }
+```
+
+```matrix
+title: "Viêm phổi cộng đồng và phù phổi cấp do tim"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Khó thở, ran nổ và hình mờ phổi gặp ở cả hai. Hai bệnh có thể cùng tồn tại, vì nhiễm khuẩn là yếu tố thúc đẩy suy tim cấp."
+columns:
+  - { id: vp, label: "Viêm phổi cộng đồng", dot: red }
+  - { id: ppc, label: "Phù phổi cấp do tim", dot: red }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      vp:
+        - { k: CLS, t: "Hình mờ phổi mới phù hợp nhiễm khuẩn, kèm lâm sàng phù hợp" }
+      ppc:
+        - { k: CLS, t: "NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1.800 pg/mL (> 75) ở người khó thở cấp (Bài 3)" }
+        - { k: CLS, t: "Siêu âm tim có bất thường cấu trúc hoặc chức năng (Bài 3)" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      vp:
+        - { k: LS, t: "Sốt, lạnh run, đàm mủ, đau ngực kiểu màng phổi" }
+        - { k: CLS, t: "Đông đặc khu trú, bạch cầu trung tính tăng" }
+      ppc:
+        - { k: LS, t: "Gallop T3 (LR+ 11), phản hồi bụng - tĩnh mạch cảnh (LR+ 6,4) (Bài 3)" }
+        - { k: CLS, t: "Bóng tim to, tái phân bố tuần hoàn phổi, đường Kerley B" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      vp:
+        - { k: CLS, t: "Không có hình mờ nhu mô (lưu ý âm tính giả giai đoạn sớm)" }
+      ppc:
+        - { k: CLS, t: "BNP < 100 pg/mL trong khó thở cấp: suy tim ít khả năng (TCVĐ)" }
+        - { k: CLS, t: "NT-proBNP < 300 pg/mL trong bối cảnh cấp*" }
+```
+
+```matrix
+title: "Viêm phổi cộng đồng và thuyên tắc phổi có nhồi máu phổi"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Sốt, ho ra máu, đau ngực kiểu màng phổi và tăng bạch cầu có thể gặp ở cả hai."
+columns:
+  - { id: vp, label: "Viêm phổi cộng đồng", dot: red }
+  - { id: ttp, label: "Thuyên tắc phổi", dot: red }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      vp:
+        - { k: CLS, t: "Hình mờ phổi mới phù hợp nhiễm khuẩn, kèm lâm sàng phù hợp" }
+      ttp:
+        - { k: CLS, t: "Huyết khối trên CT mạch máu phổi có cản quang (TCVĐ)" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      vp:
+        - { k: LS, t: "Sốt cao, lạnh run, đàm mủ" }
+      ttp:
+        - { k: LS, t: "Khó thở đột ngột; bất động, hậu phẫu, ung thư, sưng một chân" }
+        - { k: CLS, t: "Giảm oxy máu bất thường dù X-quang gần bình thường (Bài 6)" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      vp:
+        - { k: CLS, t: "Không có hình mờ nhu mô (lưu ý âm tính giả giai đoạn sớm)" }
+      ttp:
+        - { k: CLS, t: "Wells < 2 (nguy cơ thấp) và D-dimer âm tính (TCVĐ)" }
+        - { k: CLS, t: "D-dimer dương tính không khẳng định; nguy cơ trung bình hoặc cao không dùng D-dimer để loại trừ (TCVĐ)" }
+```
+
+## Bảng 4. Trình tự chẩn đoán và kết luận
+
+```matrix
+title: "Trình tự chẩn đoán dùng khi làm bệnh án"
+note: "Mẫu câu: Viêm phổi (vị trí) mắc phải cộng đồng, nghĩ do (tác nhân), mức độ (nhẹ, trung bình, nặng; CURB-65 … điểm), biến chứng (…), trên cơ địa (bệnh đồng mắc). Đợt cấp: Đợt cấp COPD, Anthonisen loại …, yếu tố thúc đẩy (nhiễm khuẩn hô hấp dưới), nhóm (A, B, C, D), biến chứng (…)."
+sections:
+  - title: "A. Trình tự từng bước"
+    columns:
+      - { id: pt, label: "Phương tiện" }
+      - { id: cc, label: "Căn cứ quyết định" }
+      - { id: ghi, label: "Ghi vào chẩn đoán" }
+    rows:
+      - name: "1. Xác định hội chứng"
+        cells:
+          pt:
+            - { t: "Hỏi bệnh, khám" }
+          cc:
+            - { t: "Hội chứng nhiễm khuẩn và triệu chứng hô hấp dưới" }
+          ghi:
+            - { t: "Nhiễm khuẩn hô hấp dưới" }
+      - name: "2. Diễn tiến"
+        cells:
+          pt:
+            - { t: "Thời điểm khởi phát, bệnh phổi sẵn có" }
+          cc:
+            - { t: "Cấp khi ≤ 21 ngày; đợt cấp trên nền mạn" }
+          ghi:
+            - { t: "Cấp, hoặc đợt cấp" }
+      - name: "3. Phân thể"
+        cells:
+          pt:
+            - { t: "X-quang ngực, CT khi cần; tiền căn" }
+          cc:
+            - { t: "Hình mờ mới: viêm phổi" }
+            - { t: "Không hình mờ: viêm phế quản, cúm, hoặc đợt cấp theo bệnh nền" }
+          ghi:
+            - { t: "Tên thể bệnh, vị trí tổn thương" }
+      - name: "4. Mức độ"
+        cells:
+          pt:
+            - { t: "Sinh hiệu, SpO₂, urea, khí máu" }
+          cc:
+            - { t: "CURB-65 hoặc PSI; ATS/IDSA hoặc SMART-COP" }
+            - { t: "Đợt cấp COPD: Anthonisen, mức suy hô hấp" }
+          ghi:
+            - { t: "Mức độ nặng, điểm số" }
+      - name: "5. Biến chứng"
+        cells:
+          pt:
+            - { t: "Khám, khí máu, siêu âm, cấy máu" }
+          cc:
+            - { t: "Suy hô hấp, tràn dịch hoặc mủ màng phổi, nhiễm khuẩn huyết, áp-xe" }
+          ghi:
+            - { t: "Biến chứng cụ thể" }
+      - name: "6. Bệnh nguyên"
+        cells:
+          pt:
+            - { t: "Dịch tễ, cơ địa, vi sinh" }
+          cc:
+            - { t: "Vi sinh dương tính phù hợp; chưa có thì theo mức độ và yếu tố nguy cơ" }
+          ghi:
+            - { t: "«Do …» hoặc «nghĩ do …»" }
+      - name: "7. Yếu tố thuận lợi, thúc đẩy"
+        cells:
+          pt:
+            - { t: "Tiền căn, thói quen" }
+          cc:
+            - { t: "Hút thuốc, nghiện rượu, hít sặc, tắc phế quản, giãn phế quản, kháng sinh trong 90 ngày" }
+          ghi:
+            - { t: "Yếu tố thúc đẩy" }
+      - name: "8. Bệnh đồng mắc"
+        cells:
+          pt:
+            - { t: "Tiền căn, hồ sơ cũ, xét nghiệm thường quy" }
+          cc:
+            - { t: "Ung thư, bệnh gan, suy tim, bệnh mạch máu não, bệnh thận, đái tháo đường, COPD" }
+          ghi:
+            - { t: "«Trên cơ địa …»" }
+  - title: "B. Cận lâm sàng theo hướng bệnh nguyên"
+    columns:
+      - { id: gy, label: "Gợi ý lâm sàng và dịch tễ" }
+      - { id: xn, label: "Cận lâm sàng" }
+    rows:
+      - name: "Vi khuẩn điển hình"
+        cells:
+          gy:
+            - { t: "Khởi phát cấp, sốt cao, đau ngực kiểu màng phổi, đàm mủ" }
+          xn:
+            - { t: "Soi nhuộm Gram và cấy đàm, cấy máu, cấy dịch màng phổi" }
+            - { t: "CRP, procalcitonin (không dùng đơn độc để quyết định kháng sinh)" }
+      - name: "Vi khuẩn không điển hình"
+        cells:
+          gy:
+            - { t: "Lymphô bào có thể tăng; hạ natri máu gợi ý Legionella" }
+          xn:
+            - { t: "Huyết thanh chẩn đoán" }
+            - { t: "PCR; kháng nguyên Legionella trong nước tiểu*" }
+      - name: "Virus"
+        cells:
+          gy:
+            - { t: "Mùa dịch, tiếp xúc, triệu chứng toàn thân; giảm lymphô bào" }
+          xn:
+            - { t: "Xét nghiệm nhanh hoặc RT-PCR*" }
+      - name: "Lao"
+        cells:
+          gy:
+            - { t: "Diễn tiến mạn, vùng lưu hành cao; tổn thương thùy trên, giữa (có thể khác ở người suy giảm miễn dịch)" }
+          xn:
+            - { t: "AFB đàm, PCR lao, cấy (Bài 6)" }
+      - name: "Hít sặc, áp-xe, tác nhân cơ hội"
+        cells:
+          gy:
+            - { t: "Hít sặc, tạo hang; suy giảm miễn dịch, tiếp xúc chất thải dơi, chim" }
+          xn:
+            - { t: "CT ngực; soi cấy bệnh phẩm đường hô hấp dưới (vi khuẩn, nấm)" }
+            - { t: "Nội soi phế quản khi nghi tắc nghẽn hoặc không đáp ứng*" }
+```
+
+### Ghi chú
+
+**Nguồn:** Bài 9, bổ sung Bài 3, 6, 7, 8 và TCVĐ Bài 3.
+
+**Điểm cần đối chiếu trong tài liệu**
+
+- Bài 9 viết tiêu chuẩn sốc theo Sepsis-3 là cần vận mạch «hoặc» tăng lactate. Định nghĩa gốc yêu cầu cả hai: vận mạch để giữ huyết áp trung bình ≥ 65 mmHg và lactate > 2 mmol/L sau bù đủ dịch.*
+- Ngưỡng NT-proBNP < 125 pg/mL ở Bài 3 không nên dùng để loại trừ trong bối cảnh cấp.*
+
+**Cần kiểm chứng**
+
+- Bảng 3, phù phổi cấp, hàng Tiêu chuẩn loại trừ: NT-proBNP < 300 pg/mL.
+- Bảng 4, mục B: kháng nguyên *Legionella* trong nước tiểu, xét nghiệm virus, chỉ định nội soi phế quản.
+
+**Cặp chưa lập:** viêm phổi với lao phổi, ung thư phổi và viêm phổi tổ chức hóa.
+
+## Phân thể và tiêu chuẩn chẩn đoán
+
 ```matrix
 title: "Nhiễm khuẩn hô hấp dưới cấp mắc phải trong cộng đồng (người lớn): phân thể và tiêu chuẩn chẩn đoán"
 tabs:
