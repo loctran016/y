@@ -1,3 +1,263 @@
+## Tiếp cận
+
+```matrix
+title: "Bảng 1. Xác định hội chứng và mức độ khẩn"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "«Odds» là cách ghi của Bài 8, tài liệu không nói rõ là LR hay OR. Dấu * là ý chưa có trong tài liệu."
+sections:
+  - title: "A. Xác định hội chứng"
+    columns:
+      - { id: ls, label: "Lâm sàng" }
+      - { id: cls, label: "Cận lâm sàng" }
+    rows:
+      - name: "Tiêu chuẩn xác định"
+        cells:
+          ls:
+            - { t: "Khó thở (thường thì thở ra), khò khè hoặc thở rít" }
+            - { t: "Ứ khí ở phổi, ran rít, ran ngáy" }
+          cls:
+            - { t: "Hô hấp ký: FEV1/FVC < 0,7 hoặc dưới LLN" }
+            - { t: "Đường cong lưu lượng thể tích: định vị tắc nghẽn" }
+      - name: "Dấu hiệu có giá trị chẩn đoán cao"
+        cells:
+          ls:
+            - { t: "Có 3–4 triệu chứng tắc nghẽn: odds tăng 60–200 lần" }
+            - { t: "Ran nổ đầu thì hít vào (odds 14–20), mất diện đục tim (16), gõ vang hai bên (9,5)" }
+            - { t: "Dấu Hoover: nhạy 58%, đặc hiệu 86% (odds 5); thở chúm môi (5)" }
+            - { t: "Thở ra gắng sức > 6 giây (nhạy) hoặc > 9 giây (đặc hiệu)" }
+          cls:
+            - { t: "Xương đòn di chuyển > 5 mm ứng với FEV1 < 600 mL (dấu khám, đối chiếu hô hấp ký)" }
+      - name: "Phân biệt ban đầu"
+        cells:
+          ls:
+            - { t: "Suy tim, phù phổi (hen tim)" }
+            - { t: "Khò khè thanh quản do cảm xúc (giả hen)" }
+          cls:
+            - { t: "X quang gần bình thường: ít nghĩ viêm phổi, lao, u; nghĩ tắc nghẽn hoặc thuyên tắc phổi" }
+            - { t: "FEV1/FVC bình thường kèm thể tích giảm: nghĩ rối loạn hạn chế*" }
+  - title: "B. Tình trạng đe dọa tính mạng"
+    columns:
+      - { id: nhan, label: "Nhận diện" }
+      - { id: huong, label: "Định hướng tiếp theo" }
+    rows:
+      - name: "Dấu hiệu chung"
+        sub: "TCVĐ Bài 3"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Nhịp thở > 30, mạch > 120, SpO2 < 90%, co kéo cơ phụ, không nói được thành câu" }
+            - { k: LS, t: "Nguy cơ ngưng thở: rối loạn tri giác, xanh tím, không hít thở nổi" }
+          huong:
+            - { t: "Bảo đảm đường thở và oxy trước, hỏi bệnh và khám chi tiết sau" }
+            - { k: CLS, t: "Khí máu động mạch; PaCO2 «bình thường» khi đang thở nhanh là dấu sắp suy hô hấp" }
+      - name: "Tắc đường thở trung tâm"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Thở rít, thở nhanh, không đáp ứng giãn phế quản hít" }
+          huong:
+            - { t: "Đặt nội khí quản hoặc mở khí quản" }
+      - name: "Sốc phản vệ"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Sau thức ăn, thuốc, côn trùng đốt: mề đay, phù, thở rít, tụt huyết áp" }
+          huong:
+            - { t: "Adrenalin ngay, không chờ cận lâm sàng" }
+      - name: "Dị vật đường thở"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Hội chứng xâm nhập; ngạt nếu tắc hoàn toàn" }
+          huong:
+            - { t: "Lấy dị vật; nội soi phế quản khi nghi ngờ (TCVĐ)" }
+      - name: "Cơn hen nặng"
+        sub: "TCVĐ Bài 3"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Nói ngắt quãng, co kéo, vã mồ hôi, kích thích, kém đáp ứng điều trị" }
+            - { k: LS, t: "Báo động ngưng thở: mệt lả, xanh tím, lơ mơ, lồng ngực im lặng*" }
+          huong:
+            - { t: "Cấp cứu giãn phế quản, sẵn sàng hỗ trợ thông khí" }
+      - name: "Đợt cấp COPD đe dọa"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Nhịp thở > 30, dùng cơ phụ, thay đổi tri giác cấp" }
+            - { k: CLS, t: "pH ≤ 7,25, PaCO2 > 60 mmHg, hoặc cần FiO2 > 40%" }
+          huong:
+            - { t: "Hỗ trợ thông khí, chuyển hồi sức*" }
+  - title: "C. Các trục phân loại"
+    columns:
+      - { id: the, label: "Các thể" }
+      - { id: cancu, label: "Căn cứ phân loại" }
+    rows:
+      - name: "Vị trí"
+        cells:
+          the:
+            - { t: "Ngoài lồng ngực; đường lớn trong lồng ngực; đường dẫn khí nhỏ" }
+          cancu:
+            - { t: "Thì khó thở, loại tiếng thở, nơi nghe rõ nhất" }
+      - name: "Phân bố"
+        cells:
+          the:
+            - { t: "Khu trú hoặc lan tỏa; đối xứng hoặc không" }
+          cancu:
+            - { t: "Nghe phổi, hình ảnh học" }
+      - name: "Tính chất tắc"
+        cells:
+          the:
+            - { t: "Cố định hoặc thay đổi theo thì hô hấp" }
+            - { t: "Hồi phục hoặc không hồi phục" }
+          cancu:
+            - { t: "Đường cong lưu lượng thể tích" }
+            - { t: "Test giãn phế quản" }
+      - name: "Diễn tiến"
+        cells:
+          the:
+            - { t: "Cấp, mạn, hoặc đợt cấp trên nền mạn" }
+          cancu:
+            - { t: "Cấp: vài giờ đến vài ngày; mạn: trên 4–8 tuần (TCVĐ)" }
+      - name: "Mức độ"
+        cells:
+          the:
+            - { t: "Không suy hô hấp; suy hô hấp; đe dọa tính mạng" }
+          cancu:
+            - { t: "Lâm sàng và khí máu động mạch" }
+```
+
+```matrix
+title: "Bảng 4. Trình tự chẩn đoán và kết luận"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Mẫu câu: [Suy hô hấp: cấp hay cấp trên mạn, thể khí máu, mức độ] – [Đợt cấp hoặc cơn cấp, mức độ] của [bệnh nguyên, nhóm hoặc mức kiểm soát] – yếu tố thúc đẩy [...] – biến chứng [...] – bệnh đồng mắc [...]."
+sections:
+  - title: "A. Trình tự (có suy hô hấp thì xử trí trước)"
+    columns:
+      - { id: pt, label: "Phương tiện" }
+      - { id: cc, label: "Căn cứ quyết định" }
+      - { id: ghi, label: "Ghi vào chẩn đoán" }
+    rows:
+      - name: "1. Xác định hội chứng"
+        cells:
+          pt:
+            - { k: LS, t: "Hỏi bệnh, nghe phổi" }
+          cc:
+            - { t: "Khò khè hoặc rít, ứ khí, ran rít, ran ngáy" }
+          ghi:
+            - { t: "Hội chứng tắc nghẽn hô hấp dưới" }
+      - name: "2. Diễn tiến"
+        cells:
+          pt:
+            - { k: LS, t: "Bệnh sử, tiền căn" }
+          cc:
+            - { t: "Thời gian khởi phát, các đợt tương tự trước đó" }
+          ghi:
+            - { t: "Cấp, mạn, đợt cấp" }
+      - name: "3. Phân thể"
+        cells:
+          pt:
+            - { k: LS, t: "Thì khó thở, loại ran" }
+            - { k: CLS, t: "Hô hấp ký, đường cong lưu lượng thể tích" }
+          cc:
+            - { t: "Vị trí, khu trú hay lan tỏa, khả năng hồi phục" }
+          ghi:
+            - { t: "Vị trí tắc nghẽn" }
+      - name: "4. Mức độ"
+        cells:
+          pt:
+            - { k: LS, t: "Sinh hiệu, SpO2, tri giác" }
+            - { k: CLS, t: "Khí máu động mạch" }
+          cc:
+            - { t: "COPD: ba mức suy hô hấp (Bảng 2)" }
+            - { t: "Hen: dấu hiệu cơn nặng (mục B, Bảng 1)" }
+          ghi:
+            - { t: "Suy hô hấp, mức độ; độ nặng đợt cấp" }
+      - name: "5. Bệnh nguyên"
+        cells:
+          pt:
+            - { k: CLS, t: "X quang ngực, sau đó theo mục B" }
+          cc:
+            - { t: "Tiêu chuẩn Bảng 2 và Bảng 3" }
+          ghi:
+            - { t: "Tên bệnh, GOLD và nhóm, hoặc mức kiểm soát hen" }
+      - name: "6. Yếu tố thúc đẩy"
+        cells:
+          pt:
+            - { k: LS, t: "Hỏi phơi nhiễm, tuân thủ thuốc, sốt, đàm" }
+            - { k: CLS, t: "Công thức máu, CRP, procalcitonin, cấy đàm" }
+          cc:
+            - { t: "Nhiễm khuẩn, khói thuốc, dị nguyên, thời tiết, bỏ thuốc" }
+            - { t: "COPD: Anthonisen (khó thở, lượng đàm, đàm mủ) (Bài 9)" }
+          ghi:
+            - { t: "Yếu tố thúc đẩy nghĩ nhiều" }
+      - name: "7. Bệnh đồng mắc, biến chứng"
+        cells:
+          pt:
+            - { k: LS, t: "Tiền căn" }
+            - { k: CLS, t: "ECG, đường huyết, chức năng thận, điện giải" }
+          cc:
+            - { t: "Tim mạch, trào ngược, béo phì, viêm mũi xoang" }
+            - { t: "Tâm phế mạn, tràn khí màng phổi*" }
+          ghi:
+            - { t: "Biến chứng và bệnh kèm" }
+  - title: "B. Cận lâm sàng theo hướng bệnh nguyên"
+    columns:
+      - { id: cd, label: "Chỉ định" }
+      - { id: kq, label: "Kết quả định hướng" }
+    rows:
+      - name: "Hen"
+        cells:
+          cd:
+            - { k: CLS, t: "Hô hấp ký và test giãn phế quản; PEF tại nhà; thách thức phế quản" }
+          kq:
+            - { t: "Luồng khí thở ra dao động (ngưỡng ở Bảng 2)" }
+      - name: "COPD"
+        cells:
+          cd:
+            - { k: CLS, t: "Hô hấp ký sau giãn phế quản; CT khi cần" }
+          kq:
+            - { t: "FEV1/FVC < 0,7; khí phế thũng" }
+      - name: "Giãn phế quản"
+        cells:
+          cd:
+            - { k: CLS, t: "X quang, CT ngực, cấy đàm" }
+          kq:
+            - { t: "Hình đường ray, chùm nho, hình nhẫn; tìm Pseudomonas (Bài 9)" }
+      - name: "U, lao phế quản, dị vật"
+        cells:
+          cd:
+            - { k: CLS, t: "CT, nội soi phế quản; AFB, PCR lao" }
+          kq:
+            - { t: "Sang thương nội phế quản, mô học, vi trùng học" }
+      - name: "Viêm tiểu phế quản"
+        cells:
+          cd:
+            - { k: CLS, t: "CT ngực" }
+          kq:
+            - { t: "Hình khảm; nghĩ đến viêm phổi quá mẫn" }
+      - name: "Suy tim"
+        cells:
+          cd:
+            - { k: CLS, t: "NT-proBNP, ECG, siêu âm tim" }
+          kq:
+            - { t: "Peptid lợi niệu tăng, bất thường cấu trúc hoặc chức năng tim" }
+      - name: "Thuyên tắc phổi"
+        cells:
+          cd:
+            - { k: CLS, t: "D-dimer hoặc CT mạch máu phổi theo xác suất lâm sàng" }
+          kq:
+            - { t: "Huyết khối trong động mạch phổi" }
+```
+
+### Ghi chú
+
+**Nguồn:** Bài 8, Bài 9, và TCVĐ Bài 3.
+
+**Đính chính Bảng 2:** tôi đã ghi «độ nặng cơn hen cấp: tài liệu chưa nêu tiêu chuẩn». TCVĐ Bài 3 có nêu các dấu hiệu cơn hen nặng và dấu báo động ngưng thở (đã đưa vào Bảng 1, mục B). Tuy vậy, đó chưa phải bảng phân độ với ngưỡng cụ thể.
+
+**Cần kiểm chứng:** các mục có dấu `*` ở Bảng 1 (mục A, B) và Bảng 4 (bước 7).
+
 ## Phân thể và tiêu chuẩn chẩn đoán
 
 ```matrix
