@@ -211,3 +211,153 @@ tabs:
 **Không lập cột riêng:** giãn phế quản, viêm tiểu phế quản, u hoặc lao phế quản, dị vật (nằm ở hàng bệnh nguyên).
 
 **Bước tiếp theo:** Bảng 3 với các cặp hen và COPD, tắc đường thở lớn và hen, khò khè do suy tim và hen.
+
+## Phân biệt
+
+```matrix
+title: "Cặp 1. Hen và COPD"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Không phân biệt được: khò khè, ho, khó thở, FEV1/FVC giảm trước test giãn phế quản. Hai bệnh có thể cùng tồn tại (*: cần kiểm chứng)."
+columns:
+  - { id: hen, label: "Hen" }
+  - { id: copd, label: "COPD" }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      hen:
+        - { k: LS, t: "Triệu chứng điển hình và ít nhất một bằng chứng luồng khí dao động" }
+        - { k: CLS, t: "Sau giãn phế quản FEV1 tăng > 12% và > 200 mL; hoặc PEF dao động ngày > 10% trong 2 tuần; hoặc thách thức phế quản dương tính" }
+      copd:
+        - { k: CLS, t: "FEV1/FVC < 0,7 sau giãn phế quản" }
+        - { k: LS, t: "Kèm triệu chứng phù hợp và phơi nhiễm yếu tố nguy cơ" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      hen:
+        - { k: LS, t: "Triệu chứng thay đổi theo thời gian, nặng về đêm hoặc sáng sớm" }
+        - { k: LS, t: "Khởi phát do dị nguyên, vận động, virus, thời tiết" }
+        - { k: CLS, t: "DLCO bình thường hoặc tăng" }
+      copd:
+        - { k: LS, t: "> 40 tuổi, hút thuốc lá, khói chất đốt, bụi nghề nghiệp" }
+        - { k: LS, t: "Khó thở dai dẳng, tiến triển dần; ho khạc đàm mạn" }
+        - { k: CLS, t: "DLCO giảm (kiểu hình khí phế thũng)" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      hen:
+        - { k: CLS, t: "Thách thức phế quản âm tính khi chưa dùng ICS: hen ít khả năng*" }
+      copd:
+        - { k: CLS, t: "FEV1/FVC ≥ 0,7 sau giãn phế quản" }
+```
+
+```matrix
+title: "Cặp 2. Tắc đường thở lớn và hen"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "X quang ngực bình thường không loại trừ tắc đường thở lớn. Khó thở và tiếng thở bất thường gặp ở cả hai."
+columns:
+  - { id: lon, label: "Tắc đường thở lớn", sub: "Dị vật, u, hẹp, phù thanh quản" }
+  - { id: hen, label: "Hen" }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      lon:
+        - { k: CLS, t: "Nội soi hoặc CT thấy tổn thương gây hẹp" }
+        - { k: CLS, t: "Đường cong lưu lượng thể tích kiểu tắc cố định hoặc thay đổi" }
+      hen:
+        - { k: LS, t: "Triệu chứng điển hình kèm bằng chứng luồng khí dao động" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      lon:
+        - { k: LS, t: "Thở rít, hoặc khò khè đơn âm khu trú cố định một vùng" }
+        - { k: LS, t: "Hít dị vật, khàn tiếng, ho ra máu, không đáp ứng giãn phế quản" }
+        - { k: CLS, t: "P(A-a)O2 bình thường" }
+      hen:
+        - { k: LS, t: "Khò khè đa âm, lan tỏa hai bên, rõ thì thở ra" }
+        - { k: LS, t: "Từng cơn, giảm khi dùng thuốc giãn phế quản" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      lon:
+        - { k: CLS, t: "Nội soi đường thở không thấy chỗ hẹp (loại nguyên nhân thực thể)*" }
+      hen: "chưa nêu"
+```
+
+```matrix
+title: "Cặp 3. Cơn hen cấp và suy tim cấp (hen tim)"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Không phân biệt được: khò khè đơn thuần, khó thở và ho về đêm. NT-proBNP còn tăng trong COPD, thuyên tắc phổi, suy thận, tuổi cao."
+columns:
+  - { id: hen, label: "Cơn hen cấp" }
+  - { id: tim, label: "Suy tim cấp" }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      hen:
+        - { k: LS, t: "Bệnh nhân hen có triệu chứng nặng lên, cần đổi điều trị" }
+        - { k: CLS, t: "PEF hoặc FEV1 giảm so với trước đó hoặc giá trị dự đoán" }
+      tim:
+        - { k: LS, t: "Triệu chứng suy tim kèm bất thường cấu trúc hoặc chức năng tim" }
+        - { k: CLS, t: "Kèm ít nhất một: peptid lợi niệu tăng, hoặc bằng chứng sung huyết" }
+        - { k: CLS, t: "Khó thở cấp, NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1800 pg/mL (> 75)" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      hen:
+        - { k: LS, t: "Tiền sử hen, khởi phát do dị nguyên, virus, thời tiết" }
+      tim:
+        - { k: LS, t: "T3 (LR+ 11), phản hồi bụng cảnh dương (LR+ 6,4)" }
+        - { k: LS, t: "Tiền sử suy tim (LR+ 5,8), tĩnh mạch cổ nổi (LR+ 5,1)" }
+        - { k: CLS, t: "X quang: bóng tim to, tái phân bố tuần hoàn phổi, đường Kerley B" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      hen: "chưa nêu"
+      tim:
+        - { k: CLS, t: "BNP < 100 pg/mL trong khó thở cấp (TCVĐ)" }
+        - { k: CLS, t: "NT-proBNP < 300 pg/mL trong khó thở cấp*" }
+```
+
+```matrix
+title: "Cặp 4. Đợt cấp COPD và thuyên tắc phổi"
+filters: [display]
+columnStyle: box
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+note: "Không phân biệt được: khó thở tăng, nhịp tim nhanh, giảm oxy máu. Thuyên tắc phổi có thể đi kèm đợt cấp."
+columns:
+  - { id: copd, label: "Đợt cấp COPD" }
+  - { id: ttp, label: "Thuyên tắc phổi" }
+rows:
+  - name: "Tiêu chuẩn khẳng định"
+    cells:
+      copd:
+        - { k: LS, t: "Triệu chứng hô hấp xấu đi cấp, vượt dao động hằng ngày, cần thêm điều trị" }
+      ttp:
+        - { k: CLS, t: "CT mạch máu phổi thấy huyết khối" }
+  - name: "Đặc điểm gợi ý"
+    cells:
+      copd:
+        - { k: LS, t: "Đàm tăng lượng, hóa mủ" }
+        - { k: LS, t: "Sau nhiễm virus hoặc vi khuẩn hô hấp" }
+      ttp:
+        - { k: LS, t: "Không đáp ứng điều trị chuẩn của đợt cấp (TCVĐ)" }
+        - { k: LS, t: "Đau ngực kiểu màng phổi đột ngột, ho ra máu, sưng một chân" }
+        - { k: LS, t: "Bất động, mới phẫu thuật, ung thư, tiền sử huyết khối (thang Wells)" }
+  - name: "Tiêu chuẩn loại trừ"
+    cells:
+      copd: "chưa nêu"
+      ttp:
+        - { k: CLS, t: "D-dimer âm tính khi xác suất lâm sàng thấp hoặc trung bình (Bài 6)" }
+```
+
+### Ghi chú
+
+**Nguồn:** Bài 8, Bài 3 (suy tim), Bài 6 (ho ra máu), và TCVĐ Bài 3 (khó thở).
+
+**Điểm cần đối chiếu**
+
+- D-dimer: TCVĐ chỉ dùng khi nguy cơ thấp, Bài 6 nêu thấp và trung bình. Bảng theo Bài 6; khi áp dụng cần loại D-dimer độ nhạy cao*.
+- Ba ngưỡng NT-proBNP theo tuổi dùng để hướng đến suy tim, không dùng để loại trừ.
+- Khò khè làm giảm khả năng suy tim (LR+ 0,22, Bài 3) nhưng không loại trừ được hen tim.
+
+**Cần kiểm chứng:** các mục có dấu `*` ở cặp 1, 2, 3 và ý về D-dimer độ nhạy cao.
