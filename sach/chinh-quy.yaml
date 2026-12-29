@@ -1,0 +1,8 @@
+# Danh sách sách chính quy — người dùng tự điền.
+# Mỗi mục là đường dẫn tương đối từ repo root tới thư mục hoặc file sách.
+# Ví dụ: "sach/Lí thuyết Y khoa/Bài giảng hệ Tim mạch.md"
+# Nếu danh sách trống, chuyển xuống tầng (b) và ghi chú chưa cấu hình sách chính quy.
+chinh_quy: []
+
+# Ghi chú tùy chọn
+ghi_chu: "Tầng (b) gồm các sách còn lại trong sach/Lí thuyết Y khoa/ chưa được liệt kê ở trên."

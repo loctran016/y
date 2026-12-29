@@ -1,0 +1,6 @@
+# Ghi chú xử lý ảnh nguồn
+
+- Danh sách ảnh trong `sources/`:
+- Nội dung đã trích xuất:
+- Chỗ không đọc rõ / cần xác nhận:
+- Định danh đã loại bỏ:
