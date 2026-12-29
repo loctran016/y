@@ -427,3 +427,181 @@ rows:
 **Cần kiểm chứng:** tài liệu không lập tiêu chuẩn loại trừ riêng, nên nhiều ý ở hàng này là suy luận (có dấu `*`). Ngoài ra còn các ý có dấu `*` ở cặp 1 (khẳng định) và cặp 2 (gợi ý).
 
 **Bước tiếp theo:** Bảng 4, trình tự chẩn đoán và mẫu câu kết luận cho bệnh án.
+
+## Chẩn đoán
+
+```matrix
+title: "Tổn thương thận cấp: trình tự chẩn đoán và kết luận"
+note: "Mẫu câu: Tổn thương thận cấp [thể tích nước tiểu], giai đoạn [1–3] theo KDIGO, [trước, tại hoặc sau thận], nghĩ do [bệnh nguyên], yếu tố thúc đẩy [...], biến chứng [...], trên nền [bệnh đồng mắc]. Kali máu, điện tâm đồ và SpO2 cần kiểm tra ngay từ đầu, không chờ hết trình tự*. Dấu * là ý cần kiểm chứng."
+cellStyle: fill
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+layout: { min: 720 }
+sections:
+  - title: "A. Trình tự từng bước"
+    columns:
+      - { id: pt, label: "Phương tiện" }
+      - { id: cc, label: "Căn cứ quyết định" }
+      - { id: ghi, label: "Ghi vào chẩn đoán", highlight: true }
+    rows:
+      - name: "1. Xác định hội chứng"
+        cells:
+          pt:
+            - { k: CLS, t: "Creatinin huyết thanh hiện tại và mức cơ bản" }
+            - { k: LS, t: "Đo nước tiểu theo giờ" }
+          cc:
+            - { t: "Đạt ít nhất 1 tiêu chí KDIGO về creatinin hoặc nước tiểu" }
+            - { t: "Không có mức cơ bản: theo dõi creatinin lặp lại*" }
+          ghi:
+            - { t: "Tổn thương thận cấp" }
+      - name: "2. Diễn tiến"
+        cells:
+          pt:
+            - { k: LS, t: "Bệnh sử, hồ sơ creatinin cũ" }
+            - { k: CLS, t: "Siêu âm: kích thước thận, giới hạn vỏ tủy" }
+          cc:
+            - { t: "Trong 7 ngày: cấp; trên 3 tháng: mạn" }
+            - { t: "Creatinin cơ bản đã cao: đợt cấp trên nền mạn" }
+          ghi:
+            - { t: "«Trên nền bệnh thận mạn» nếu có" }
+      - name: "3. Phân thể"
+        cells:
+          pt:
+            - { k: CLS, t: "Siêu âm bụng, nước tiểu tồn lưu" }
+            - { k: CLS, t: "Tổng phân tích, cặn lắng, chỉ số niệu" }
+          cc:
+            - { t: "Loại trừ sau thận trước" }
+            - { t: "Sau đó phân biệt trước thận với tại thận" }
+          ghi:
+            - { t: "Trước thận, tại thận hoặc sau thận" }
+      - name: "4. Mức độ"
+        cells:
+          pt:
+            - { k: CLS, t: "Creatinin so với mức cơ bản" }
+            - { k: LS, t: "Nước tiểu theo cân nặng và thời gian" }
+          cc:
+            - { t: "Lấy theo tiêu chí nặng nhất*" }
+          ghi:
+            - { t: "Giai đoạn KDIGO 1, 2 hoặc 3" }
+            - { t: "Không thiểu niệu, thiểu niệu hoặc vô niệu" }
+      - name: "5. Bệnh nguyên"
+        cells:
+          pt:
+            - { k: LS, t: "Bệnh sử, thuốc đang dùng, khám toàn thân" }
+            - { k: CLS, t: "Xét nghiệm theo hướng (mục B)" }
+          cc:
+            - { t: "Lâm sàng và cận lâm sàng phù hợp nhau" }
+            - { t: "Chưa rõ, nghi có điều trị đặc hiệu: sinh thiết thận" }
+          ghi:
+            - { t: "«Nghĩ do...», kèm chẩn đoán phân biệt" }
+      - name: "6. Yếu tố thúc đẩy"
+        cells:
+          pt:
+            - { k: LS, t: "Sinh hiệu, cân bằng dịch, rà soát thuốc" }
+          cc:
+            - { t: "Giảm thể tích, thay đổi huyết áp, nhiễm khuẩn" }
+            - { t: "Tắc nghẽn, thuốc độc thận, biến chứng mạch máu thận" }
+          ghi:
+            - { t: "Liệt kê yếu tố tìm được" }
+      - name: "7. Biến chứng"
+        cells:
+          pt:
+            - { k: CLS, t: "Điện giải đồ, khí máu, điện tâm đồ, công thức máu" }
+            - { k: LS, t: "Khám phổi, tim, thần kinh, dấu xuất huyết" }
+          cc:
+            - { t: "Tăng kali, toan chuyển hóa, quá tải dịch, phù phổi cấp" }
+            - { t: "Viêm màng ngoài tim, rối loạn tri giác, xuất huyết, nhiễm khuẩn" }
+          ghi:
+            - { t: "Biến chứng cụ thể, hoặc «chưa ghi nhận»" }
+      - name: "8. Bệnh đồng mắc"
+        cells:
+          pt:
+            - { k: LS, t: "Tiền căn" }
+          cc:
+            - { t: "Bệnh thận mạn, đái tháo đường, tăng huyết áp, suy tim, xơ gan" }
+          ghi:
+            - { t: "«Trên nền...»" }
+  - title: "B. Cận lâm sàng theo hướng bệnh nguyên"
+    columns:
+      - { id: xn, label: "Chỉ định" }
+      - { id: kq, label: "Kết quả định hướng" }
+    rows:
+      - name: "Trước thận"
+        cells:
+          xn:
+            - { k: CLS, t: "BUN, creatinin, FENa, Na niệu, tỉ trọng" }
+            - { k: CLS, t: "Theo nguồn gốc: công thức máu, albumin, chức năng gan, siêu âm tim" }
+          kq:
+            - { t: "FENa < 1%, Na niệu < 20 mmol/L" }
+            - { t: "Hồi phục sau khôi phục tưới máu" }
+      - name: "Sau thận"
+        cells:
+          xn:
+            - { k: CLS, t: "Siêu âm bụng, đo tồn lưu" }
+            - { k: CLS, t: "KUB, CT (cân nhắc nguy cơ thuốc cản quang)" }
+          kq:
+            - { t: "Ứ nước, cầu bàng quang, sỏi, u" }
+      - name: "Hoại tử ống thận cấp"
+        cells:
+          xn:
+            - { k: CLS, t: "Cặn lắng, FENa" }
+            - { k: CLS, t: "CPK, myoglobin, hemoglobin niệu, acid uric, kali, phospho" }
+          kq:
+            - { t: "Trụ hạt nâu bùn" }
+            - { t: "Gợi ý ly giải cơ, tán huyết hoặc ly giải bướu" }
+      - name: "Viêm thận mô kẽ cấp"
+        cells:
+          xn:
+            - { k: CLS, t: "Cặn lắng, công thức máu" }
+            - { k: CLS, t: "Sinh thiết thận" }
+          kq:
+            - { t: "Bạch cầu niệu, trụ bạch cầu, có thể tăng bạch cầu ái toan máu" }
+      - name: "Viêm đài bể thận cấp hai bên"
+        cells:
+          xn:
+            - { k: CLS, t: "Cấy nước tiểu, cấy máu" }
+          kq:
+            - { t: "Bạch cầu niệu, cấy dương tính" }
+      - name: "Cầu thận, viêm mạch"
+        cells:
+          xn:
+            - { k: CLS, t: "C3, C4, ANA, anti-dsDNA, ANCA, ASO, anti-GBM" }
+            - { k: CLS, t: "HBsAg, anti-HCV, anti-HIV; sinh thiết thận" }
+          kq:
+            - { t: "Hồng cầu biến dạng, trụ hồng cầu, protein niệu" }
+      - name: "HUS/TTP"
+        cells:
+          xn:
+            - { k: CLS, t: "Công thức máu, phết máu ngoại biên, LDH" }
+          kq:
+            - { t: "Thiếu máu, giảm tiểu cầu, mảnh vỡ hồng cầu, LDH tăng" }
+      - name: "Tăng huyết áp ác tính"
+        cells:
+          xn:
+            - { k: CLS, t: "Soi đáy mắt, điện tâm đồ, X quang ngực" }
+          kq:
+            - { t: "Phù gai thị, xuất huyết võng mạc, phì đại thất trái" }
+      - name: "Paraprotein (đa u tủy)"
+        cells:
+          xn:
+            - { k: CLS, t: "Điện di miễn dịch máu và nước tiểu, chuỗi nhẹ tự do" }
+          kq:
+            - { t: "Protein đơn dòng" }
+            - { t: "Que nhúng protein âm tính nhưng định lượng cao" }
+      - name: "Mạch máu lớn"
+        cells:
+          xn:
+            - { k: CLS, t: "Siêu âm Doppler mạch thận*" }
+            - { k: CLS, t: "Cộng hưởng từ mạch máu" }
+          kq:
+            - { t: "Hẹp hoặc tắc động mạch, tĩnh mạch thận" }
+```
+
+### Ghi chú
+
+**Ví dụ câu chẩn đoán** (tình huống 1, Bài 17): Tổn thương thận cấp, nước tiểu khoảng 400 mL/ngày, giai đoạn 3 theo KDIGO, nghĩ trước thận do nôn ói và giảm lượng nhập, phân biệt với hoại tử ống thận cấp, trên nền tăng huyết áp.
+
+**Nguồn:** Bài 17 (mục 4, 5, 6; Bảng 17.3), Bài 16, Bài 18 (mục 5.1), khuyến cáo KDIGO 2012.
+
+**Cần kiểm chứng:** các ý có dấu `*` ở mục A (bước 1 và 4), siêu âm Doppler ở mục B và câu về kiểm tra kali ngay từ đầu.
+
+**Bước tiếp theo:** còn Bảng 1 (xác định hội chứng và mức độ khẩn) là đủ bộ bốn bảng.

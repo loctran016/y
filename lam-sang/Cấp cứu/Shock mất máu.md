@@ -1,3 +1,51 @@
+Mình đã viết lại hai skill theo kế hoạch. Mỗi skill có hai thẻ tệp cùng nội dung, bạn chỉ cần lấy một bản `tiep-can-hoi-chung` và một bản `nhan-benh-theo-doi`. Mình chưa chạy thử trọn một hội chứng.
+
+- **Hội chứng:** thêm Bảng 5 cận lâm sàng, bỏ mục cận lâm sàng cũ ở Bảng 4. Nếu không nói rõ, skill vẫn chỉ làm Bảng 2.
+- **Nhận bệnh:** gồm danh sách rà chẩn đoán, Bảng 1 rà bất thường và Bảng 2 không đỡ, rà phác đồ.
+- **Màu chấm:** định dạng hiện tại không cho chọn đúng xanh lá hay đỏ, trình hiển thị tự quyết định màu. «Loại trừ» có trong chú giải nhưng không có nút lọc.
+
+Bạn xem thử kiểu chấm của Bảng 5:
+
+```matrix
+filters: [course]
+legend: [a, c, n, x]
+courseLabels: { a: "CĐ: Chẩn đoán", c: "TD: Theo dõi", n: "PB: Phân biệt", x: "LT: Loại trừ" }
+note: "CĐ = chẩn đoán, LT = loại trừ, PB = phân biệt, TD = theo dõi. Dấu * = cần kiểm chứng."
+cellStyle: fill
+layout: { head: 92, min: 520 }
+sections:
+  - title: "Hình ảnh học"
+    columns:
+      - { id: ynghia, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Không làm được" }
+    rows:
+      - name: "CLVT bụng"
+        cells:
+          ynghia:
+            - { c: a, t: "Quai dãn cạnh quai xẹp, vùng chuyển tiếp, nguyên nhân" }
+            - { c: x, t: "Không có vùng chuyển tiếp: ít nghĩ tắc cơ học*" }
+            - { c: n, t: "Liệt ruột, giả tắc, nhồi máu mạc treo" }
+            - { c: c, t: "Chụp lại khi lâm sàng xấu đi, tìm thiếu máu ruột*" }
+          thay:
+            - { t: "Suy thận, dị ứng cản quang, thai: cân nhắc siêu âm hoặc cộng hưởng từ" }
+  - title: "Xét nghiệm"
+    columns:
+      - { id: ynghia, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Không làm được" }
+    rows:
+      - name: "LDH, khí máu"
+        cells:
+          ynghia:
+            - { c: n, t: "Toan chuyển hóa, LDH tăng gợi ý thắt nghẹt" }
+            - { c: c, t: "Tăng dần: đánh giá lại chỉ định mổ*" }
+          thay: []
+      - name: "Amylase, lipase"
+        cells:
+          ynghia:
+            - { c: n, t: "Phân biệt với viêm tụy cấp" }
+          thay: []
+```
+
 Dưới đây là lưu đồ tiếp cận và xử trí nhằm ngăn chặn sốc mất máu ở bệnh nhân tai nạn giao thông, tổng hợp theo nguyên tắc ATLS (ABCDE) và phác đồ xử trí chấn thương chỉnh hình trong tài liệu của bạn:
 [BỆNH NHÂN TAI NẠN GIAO THÔNG / ĐA CHẤN THƯƠNG]
 (Áp dụng liên tục: Tại hiện trường -> Vận chuyển -> Phòng cấp cứu)
