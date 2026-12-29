@@ -1,3 +1,169 @@
+## Xác định hội chứng và mức độ khẩn
+
+```matrix
+title: "Tổn thương thận cấp: xác định hội chứng và mức độ khẩn"
+note: "Gặp creatinin tăng hoặc thiểu niệu, tìm tình trạng đe dọa tính mạng (mục B) trước khi truy tìm bệnh nguyên*. Dấu * là ý cần kiểm chứng."
+cellStyle: fill
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+layout: { min: 640 }
+sections:
+  - title: "A. Xác định hội chứng"
+    columns:
+      - { id: nd, label: "Nội dung" }
+      - { id: dg, label: "Lưu ý diễn giải" }
+    rows:
+      - name: "Triệu chứng chỉ điểm"
+        cells:
+          nd:
+            - { k: LS, t: "Tiểu ít hoặc vô niệu, phù, tăng cân" }
+            - { k: LS, t: "Mệt, buồn nôn, rối loạn tri giác trong bối cảnh bệnh cấp" }
+          dg:
+            - { t: "Có thể không triệu chứng, chỉ phát hiện qua creatinin*" }
+            - { t: "Nước tiểu bình thường không loại trừ" }
+      - name: "Tiêu chuẩn xác định (KDIGO 2012)"
+        sub: "ít nhất 1 tiêu chí*"
+        cells:
+          nd:
+            - { k: CLS, t: "Creatinin tăng ≥ 0,3 mg/dL trong 48 giờ" }
+            - { k: CLS, t: "Creatinin ≥ 1,5 lần mức cơ bản trong 7 ngày" }
+            - { k: LS, t: "Nước tiểu < 0,5 mL/kg/giờ trên 6 giờ" }
+          dg:
+            - { t: "Cần so với mức cơ bản; chưa có thì đo lặp lại*" }
+            - { t: "Chức năng thận chưa ổn định: công thức ước đoán GFR không chính xác*" }
+      - name: "Dấu hiệu có giá trị chẩn đoán cao"
+        cells:
+          nd:
+            - { k: CLS, t: "Creatinin tăng dần qua các lần đo liên tiếp" }
+            - { k: LS, t: "Nước tiểu giảm rõ khi đo theo giờ" }
+          dg:
+            - { t: "Tài liệu không nêu tỉ số khả dĩ" }
+      - name: "Chẩn đoán phân biệt ban đầu"
+        cells:
+          nd:
+            - { t: "Bệnh thận mạn, bệnh thận cấp (AKD)" }
+            - { t: "Bí tiểu; thiểu niệu do đáp ứng sinh lý (TCVĐ)" }
+          dg:
+            - { t: "BUN tăng đơn độc: xuất huyết tiêu hóa, dị hóa đạm, corticoid*" }
+            - { t: "Creatinin tăng nhưng GFR không giảm: trimethoprim, cimetidin*" }
+  - title: "B. Tình trạng đe dọa tính mạng"
+    columns:
+      - { id: nhan, label: "Nhận diện", dot: red }
+      - { id: huong, label: "Định hướng tiếp theo" }
+    rows:
+      - name: "Tăng kali máu"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Yếu cơ, dị cảm, suy hô hấp; có thể không triệu chứng" }
+            - { k: CLS, t: "Sóng T cao nhọn, PR dài, QRS giãn; hoặc kali ≥ 6,5 mmol/L*" }
+          huong:
+            - { t: "Đo điện tâm đồ ngay, theo dõi nhịp tim, xử trí cấp cứu*" }
+            - { t: "Điện tâm đồ bình thường không loại trừ nguy cơ*" }
+      - name: "Phù phổi cấp, quá tải dịch"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Khó thở phải ngồi, ran ẩm hai đáy, tĩnh mạch cổ nổi" }
+            - { k: CLS, t: "SpO2 giảm, X quang ngực" }
+          huong:
+            - { t: "Đánh giá oxy máu; ngừng dịch truyền không cần thiết*" }
+      - name: "Toan chuyển hóa nặng"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Thở nhanh sâu (Kussmaul)" }
+          huong:
+            - { t: "Khí máu động mạch, khoảng trống anion" }
+            - { t: "Tìm toan lactic, nhiễm ceton đi kèm" }
+      - name: "Biến chứng urê huyết"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Tiếng cọ màng ngoài tim, chèn ép tim" }
+            - { k: LS, t: "Rối loạn tri giác, co giật, xuất huyết" }
+          huong:
+            - { t: "Xét điều trị thay thế thận khẩn*" }
+      - name: "Sốc, nhiễm khuẩn huyết"
+        dot: red
+        cells:
+          nhan:
+            - { k: LS, t: "Tụt huyết áp, mạch nhanh, sốt, giảm tưới máu ngoại biên" }
+          huong:
+            - { t: "Hồi sức huyết động, tìm ổ nhiễm, cấy máu*" }
+      - name: "Tắc nghẽn kèm nhiễm khuẩn"
+        dot: amber
+        cells:
+          nhan:
+            - { k: LS, t: "Sốt, đau hông lưng, cầu bàng quang, vô niệu" }
+          huong:
+            - { t: "Siêu âm khẩn; giải áp đường tiểu*" }
+      - name: "Viêm cầu thận tiến triển nhanh, hội chứng phổi thận"
+        dot: amber
+        cells:
+          nhan:
+            - { k: LS, t: "Ho ra máu, phát ban, đau khớp" }
+            - { k: CLS, t: "Hồng cầu biến dạng, trụ hồng cầu" }
+          huong:
+            - { t: "Huyết thanh chẩn đoán và sinh thiết thận sớm, hội chẩn chuyên khoa thận*" }
+  - title: "C. Các trục phân loại"
+    columns:
+      - { id: the, label: "Các thể" }
+      - { id: cc, label: "Căn cứ phân" }
+      - { id: yn, label: "Ý nghĩa" }
+    rows:
+      - name: "Vị trí tổn thương"
+        cells:
+          the:
+            - { t: "Trước thận, tại thận, sau thận" }
+          cc:
+            - { t: "Bệnh sử, cặn lắng, chỉ số niệu, siêu âm" }
+          yn:
+            - { t: "Định hướng bệnh nguyên; trục quyết định xử trí" }
+      - name: "Mức độ"
+        cells:
+          the:
+            - { t: "KDIGO giai đoạn 1, 2, 3" }
+          cc:
+            - { t: "Creatinin, thể tích nước tiểu" }
+          yn:
+            - { t: "Phân tầng độ nặng" }
+      - name: "Thể tích nước tiểu"
+        cells:
+          the:
+            - { t: "Không thiểu niệu, thiểu niệu, vô niệu" }
+          cc:
+            - { t: "Mốc 400 và 100 mL/ngày" }
+          yn:
+            - { t: "Nguy cơ quá tải dịch; gợi ý bệnh nguyên" }
+      - name: "Diễn tiến"
+        cells:
+          the:
+            - { t: "Cấp, bệnh thận cấp (AKD), đợt cấp trên nền mạn" }
+          cc:
+            - { t: "Mốc 7 ngày và 3 tháng" }
+          yn:
+            - { t: "Khả năng hồi phục, kế hoạch theo dõi*" }
+      - name: "Nơi mắc phải"
+        cells:
+          the:
+            - { t: "Cộng đồng, bệnh viện, ICU" }
+          cc:
+            - { t: "Thời điểm và nơi khởi phát" }
+          yn:
+            - { t: "Khác nhau về bệnh nguyên và tiên lượng" }
+```
+
+### Ghi chú
+
+**Nguồn:** Bài 17 (định nghĩa, Bảng 17.1 và 17.2, mục 6), Bài 18, TCVĐ (Bài 10), khuyến cáo KDIGO 2012.
+
+**Điểm cần đối chiếu:** Bài 17 dùng mốc thiểu niệu < 400 mL/ngày, còn Bảng 17.1 chẩn đoán theo mL/kg/giờ. Hai mốc dùng cho hai mục đích và không thay thế nhau.
+
+**Cần kiểm chứng:**
+
+- Mục A: tiêu chuẩn «ít nhất 1», giới hạn của GFR ước đoán, các nguyên nhân làm BUN hoặc creatinin tăng.
+- Mục B: ngưỡng kali, thay đổi điện tâm đồ và phần lớn cột định hướng.
+
 ## Phân thể và tiêu chuẩn chẩn đoán
 
 ```matrix
