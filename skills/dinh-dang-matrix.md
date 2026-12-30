@@ -1,6 +1,6 @@
 # Định dạng ma trận (`matrix`)
 
-Dùng khi skill tiep-can-trieu-chung cần xuất bảng. Bảng được vẽ bởi renderer ClinicalMatrix từ YAML trong khối mã có ngôn ngữ `matrix`.
+Dùng khi skill tiep-can-trieu-chung (tiep-can-trieu-chung.skill.md) hoặc tiep-can-hoi-chung (tiep-can-hoi-chung.skill.md) hoặc nhan-benh-theo-doi (nhan-benh-theo-doi.skill.md) cần xuất bảng. Bảng được vẽ bởi renderer ClinicalMatrix từ YAML trong khối mã có ngôn ngữ `matrix`.
 
 ## Quy tắc đầu ra
 
