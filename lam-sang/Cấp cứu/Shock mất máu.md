@@ -1,4 +1,15 @@
 ```matrix
+- name: "CLVT bụng"
+  cells:
+    y:
+      - { cls: cd, t: "Có tắc cơ học không? Ruột dãn cạnh ruột xẹp, có vùng chuyển tiếp → xác nhận tắc, định vị trí, tìm nguyên nhân" }
+      - { cls: pb, t: "Đơn thuần hay thắt nghẹt? Thành bắt cản quang kém, mạc treo phù, dấu xoáy nước → gợi ý thắt nghẹt, đánh giá mổ khẩn" }
+    thay:
+      - "Chống chỉ định: suy thận, dị ứng cản quang, có thai"
+      - 
+``` 
+
+```matrix
 filters: [cls]
 columns:
   - { id: y, label: "Ý nghĩa cận lâm sàng" }

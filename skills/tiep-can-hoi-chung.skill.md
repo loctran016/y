@@ -76,30 +76,76 @@ Giữ bảng đủ ngắn khi ôn:
 Bảng dùng khi làm bệnh án: xác định hội chứng → diễn tiến → phân thể → mức độ → bệnh nguyên → yếu tố thúc đẩy → bệnh đồng mắc. Cột: phương tiện, căn cứ quyết định, nội dung ghi vào chẩn đoán. `note`: mẫu câu chẩn đoán đầy đủ.
 
 ### Bảng 5. Cận lâm sàng theo vai trò
-Một khối, chia `sections` theo nhóm cận lâm sàng. Mỗi xét nghiệm là một hàng, chỉ xuất hiện một lần.
 
-Sections gợi ý (bỏ section không dùng):
+Bảng giúp người học hiểu vì sao chỉ định, kết quả trả lời câu hỏi gì, đổi suy luận và quyết định ra sao, và có giới hạn gì.
+
+Một khối, chia `sections` theo nhóm cận lâm sàng. Mỗi xét nghiệm hoặc phương tiện là một hàng, chỉ xuất hiện một lần, dù có nhiều vai trò. Chỉ đưa vào cận lâm sàng liên quan trực tiếp đến hội chứng.
+
+Sections nền (bỏ section không dùng, chỉ đổi nhãn khi thật cần):
 1. Tổng phân tích tế bào máu (hàng: hồng cầu, bạch cầu, tiểu cầu).
 2. Đánh giá chức năng gan.
 3. Chức năng thận và điện giải.
-4. Hình ảnh học (mỗi phương tiện một hàng; ghi cấu trúc cần xem).
-5. Xét nghiệm: gom mọi xét nghiệm đơn lẻ khác (men tụy, LDH, khí máu, đông máu, ECG...), mỗi loại một hàng.
+4. Hình ảnh học (mỗi phương tiện một hàng).
+5. Xét nghiệm: các xét nghiệm đơn lẻ khác (men tụy, LDH, khí máu, đông máu, ECG...), mỗi loại một hàng.
 
-Cột:
-- `Ý nghĩa cận lâm sàng`: mỗi vai trò một mục, ghi rõ trả lời câu gì và kết quả nào đổi quyết định. Chỉ ghi vai trò mà xét nghiệm thật sự có.
-- `Không làm được`: khi nào và thay bằng gì. Không áp dụng thì `[]`.
+Gốc khối khai báo `filters: [cls]`.
 
-Mỗi mục ghi vai trò bằng trường `cls`: `cd` chẩn đoán, `lt` loại trừ, `pb` phân biệt, `td` theo dõi. Trình hiển thị tự thêm chấm màu và chữ «Chẩn đoán:», «Loại trừ:»..., nên không viết lại tên vai trò trong `t`, không dùng `c`, `legend`, `courseLabels` cho việc này. Gốc khối khai báo `filters: [cls]`.
+#### Cột `Ý nghĩa cận lâm sàng`
+
+Mỗi mục trả lời một câu hỏi lâm sàng, viết theo dạng:
+
+«Câu hỏi? Kết quả cần tìm → ảnh hưởng đến suy luận hoặc bước tiếp theo»
+
+- Kết quả cần tìm là dấu hiệu, kiểu bất thường, tổ hợp kết quả hoặc ngưỡng. Không chỉ liệt kê tên bất thường.
+- Gộp các kết quả cùng trả lời một câu hỏi; không tách từng chỉ số.
+- Sắp xếp theo giá trị đối với quyết định, không theo thứ tự trong giáo trình.
+- Với hình ảnh học, ghi rõ cấu trúc cần khảo sát và dấu hiệu cần tìm.
+- Ngưỡng phải có đơn vị, chiều bất đẳng thức, bối cảnh và ý nghĩa sử dụng.
+
+#### Vai trò `cls`
+
+Chỉ ghi vai trò có căn cứ, không cố gán đủ bốn.
+
+- `cd`, chẩn đoán: căn cứ xác định hội chứng hoặc chẩn đoán đang xét.
+- `lt`, loại trừ: loại một bệnh hoặc tình trạng cụ thể. Nói rõ loại điều gì, trong điều kiện nào. Kết quả bình thường chỉ làm bệnh ít khả năng hơn thì không gán `lt`.
+- `pb`, phân biệt: nêu rõ phân biệt những khả năng nào, bằng dấu hiệu nào.
+- `td`, theo dõi: diễn tiến, mức độ nặng, đáp ứng điều trị hoặc biến chứng. Chú ý xu hướng và thời điểm đo; một trị số bất thường đơn lẻ không đồng nghĩa diễn tiến xấu.
+
+Trình hiển thị tự thêm chấm màu và tên vai trò, nên không viết lại tên vai trò trong `t`, không dùng `c`, `legend`, `courseLabels` thay cho `cls`.
+
+#### Cột `Giới hạn và thay thế`
+
+Ghi khi phù hợp:
+- Hạn chế về độ nhạy, độ đặc hiệu, khả năng phát hiện.
+- Thời điểm thực hiện làm kết quả chưa có giá trị hoặc dễ âm tính giả.
+- Yếu tố gây nhiễu, chống chỉ định, tình huống khó diễn giải.
+- Khi nào không nên chỉ định hoặc không được dựa vào kết quả.
+- Phương tiện thay thế.
+
+Giới hạn, chống chỉ định, hiệu năng và phương tiện thay thế chỉ lấy từ tài liệu. Tài liệu không đề cập thì ghi `"chưa nêu"`; không áp dụng về y khoa thì `[]`.
+
+#### Tránh diễn giải quá mức
+
+- Một kết quả bất thường không đủ xác lập chẩn đoán nếu tiêu chuẩn còn đòi dữ kiện khác.
+- Kết quả âm tính không đủ loại trừ nếu tài liệu không chứng minh.
+- Phân biệt dấu hiệu đặc hiệu, gợi ý và không đặc hiệu.
+- Kết quả phụ thuộc thời điểm lấy mẫu, giai đoạn bệnh hoặc điều kiện thực hiện thì ghi rõ bối cảnh.
+- Nội dung ngoài tài liệu (trừ các mục chỉ được lấy từ tài liệu ở trên) đánh dấu `*`.
+
+#### Ví dụ một hàng
 
 ```
 - name: "CLVT bụng"
   cells:
-    y-nghia:
-      - { cls: cd, t: "Quai dãn cạnh quai xẹp, có vùng chuyển tiếp" }
-      - { cls: pb, t: "Liệt ruột, giả tắc đại tràng, nhồi máu mạc treo" }
+    y:
+      - { cls: cd, t: "Có tắc cơ học không? Ruột dãn cạnh ruột xẹp, có vùng chuyển tiếp → xác nhận tắc, định vị trí, tìm nguyên nhân" }
+      - { cls: pb, t: "Đơn thuần hay thắt nghẹt? Thành bắt cản quang kém, mạc treo phù, dấu xoáy nước → gợi ý thắt nghẹt, đánh giá mổ khẩn" }
+    thay:
+      - "Chống chỉ định: suy thận, dị ứng cản quang, có thai"
+      - "Siêu âm khi huyết động không ổn định hoặc cần tránh tia X"
 ```
 
-Vai trò «Loại trừ» chỉ ghi khi kết quả thật sự loại được; nói rõ loại được gì.
+Khai báo cột: `{ id: y, label: "Ý nghĩa cận lâm sàng" }`, `{ id: thay, label: "Giới hạn và thay thế" }`.
 
 ## Thuật ngữ
 
