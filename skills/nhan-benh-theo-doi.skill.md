@@ -9,17 +9,19 @@ Phần này nối sau phần `tiep-can-hoi-chung` hoặc `tiep-can-benh-hoc` và
 
 Chưa có phần 1 cho hội chứng hoặc bệnh này thì nói một câu và đề nghị làm trước.
 
-## Đầu vào
+## Sản phẩm mặc định
 
-- Tên hội chứng và bệnh; giấy chuyển viện, y lệnh, kết quả nếu có.
-- Ca thật: nhắc xóa họ tên, số hồ sơ, địa chỉ.
-- Ca cụ thể: mở đầu bằng 3 dòng tóm tắt và việc cần làm ngay; ghi rõ mục *đã có*, *còn thiếu*, *mâu thuẫn*. Không tự điền dữ kiện.
+Matrix hướng dẫn cho một hội chứng, dùng để ôn và tra khi nhận bệnh. Không xử lý một ca cụ thể, không yêu cầu dữ kiện bệnh nhân, không viết tóm tắt ca.
+
+## Mở rộng theo ca (chỉ khi được yêu cầu)
+
+Người dùng đưa một ca thật và yêu cầu phân tích hoặc bổ sung điều học được: nhắc xóa họ tên, số hồ sơ, địa chỉ; ghi rõ mục đã có, còn thiếu, mâu thuẫn; không tự điền dữ kiện. Phần học được từ ca ghi riêng, đánh dấu `*`, chỉ sửa matrix hướng dẫn khi người dùng yêu cầu.
 
 ## Nguyên tắc
 
 1. Không chép lại kết luận nơi chuyển; kiểm lại chẩn đoán và phân độ tại thời điểm nhận.
 2. Mốc giờ tính từ lúc khởi phát và lúc bắt đầu điều trị, không tính lại từ lúc nhận.
-3. Đọc xu hướng, không đọc một trị số đơn lẻ.
+3. Đánh giá xu hướng, không đọc một trị số đơn lẻ: đối chiếu lúc khởi phát → trước điều trị → trong điều trị → lúc nhận bệnh. Chỉ có một kết quả thì ghi là chưa đánh giá được xu hướng, không suy diễn.
 4. Cận lâm sàng không thay được khám lại.
 
 ## Đầu ra, theo thứ tự
@@ -35,8 +37,10 @@ TODO (cần trình hiển thị hỗ trợ): mục lục sáng theo vị trí cu
 - `sections`: «Lâm sàng», rồi các nhóm cận lâm sàng như Bảng 5 của phần 1 (Tổng phân tích tế bào máu; Đánh giá chức năng gan; Chức năng thận và điện giải; Hình ảnh học; Xét nghiệm).
 - Hàng lâm sàng: sinh hiệu và nước tiểu; triệu chứng chính; dấu khám; ống thông, dẫn lưu; hô hấp và cơ quan khác.
 - Cột: `Đang đỡ` | `Bất thường cần bắt` | `Nghĩ đến`.
-- Cột `Nghĩ đến`: mỗi mục mở đầu bằng «Bệnh:» hoặc «Điều trị:» để tách biến chứng.
-- Bất thường đòi xử trí ngay đặt đầu ô.
+- `Đang đỡ`: dấu hiệu cải thiện, đáp ứng điều trị, mô tả theo chiều thay đổi so với trước. Một dấu hiệu cải thiện không đồng nghĩa đã khỏi.
+- `Bất thường cần bắt`: dấu hiệu còn tồn tại, mới xuất hiện hoặc diễn tiến xấu.
+- `Nghĩ đến`: nguyên nhân có thể gây ra bất thường ở cột trước. Mở đầu bằng «Bệnh:» (biến chứng do bệnh hoặc diễn tiến bệnh) hoặc «Điều trị:» (do thuốc, thủ thuật, phẫu thuật, can thiệp hỗ trợ). Có cả hai khả năng thì ghi thành hai mục. Nguồn chưa đủ căn cứ thì không suy diễn nguyên nhân, ghi «chưa nêu».
+- Dấu hiệu đe dọa tính mạng hoặc gợi ý biến chứng cấp đặt đầu ô `Bất thường cần bắt`, kèm ngay trong mục đó hướng xử trí hoặc hội chẩn khẩn khi có căn cứ. Không để chờ đến mốc theo dõi định kỳ.
 - `layout: { head: 92, min: 640 }`.
 
 ### C. Bảng 2: Không đỡ và rà phác đồ
@@ -46,7 +50,9 @@ Không đưa đề nghị cận lâm sàng vào đây; cần theo dõi bằng g�
 1. «Vì sao không đỡ»: hàng sai chẩn đoán, nguyên nhân chưa giải quyết, biến chứng mới, điều trị chưa đủ. Cột `Gợi ý` | `Việc cần làm`.
 2. «Rà phác đồ»: hàng kiểm soát nguyên nhân; thuốc chính; dịch và hỗ trợ cơ quan; thuốc nền và tương tác; thủ thuật đã làm, còn chờ; mốc và người quyết định. Cột `Cần kiểm` | `Phải sửa khi`.
 
-Mỗi mục «Phải sửa khi» dẫn tới một hành động. Chỉ ghi liều khi có nguồn.
+Mỗi mục «Phải sửa khi» viết theo dạng «điều kiện: hành động cụ thể», nêu rõ đổi phác đồ theo hướng nào (bắt đầu, ngưng, thay, tăng, giảm, chuyển can thiệp, hội chẩn khẩn). Không dùng câu chung chung như «cân nhắc điều chỉnh», «theo dõi thêm». Không tự bổ sung liều thuốc, ngưỡng can thiệp hay mốc điều trị ngoài nguồn; nguồn không nêu hướng thay đổi thì nói rõ «chưa nêu».
+
+Dấu hiệu nguy hiểm trong bảng này cũng xử trí ngay, không chờ đủ mốc.
 
 ### D. Ngoài bảng
 Ngắn gọn: nguồn, mục `*` và «chưa nêu», chỗ nguồn mâu thuẫn. Không vẽ lưu đồ.
@@ -57,3 +63,5 @@ Ngắn gọn: nguồn, mục `*` và «chưa nêu», chỗ nguồn mâu thuẫn.
 - Biến chứng đã tách do bệnh và do điều trị chưa?
 - Có dấu nguy hiểm nào bị để chờ lần đánh giá sau không?
 - Số, đơn vị, chiều bất đẳng thức đúng chưa?
+- Có xu hướng nào được kết luận từ chỉ một kết quả không?
+- Mỗi mục «Phải sửa khi» đã có hành động cụ thể chưa?
