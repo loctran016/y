@@ -1,13 +1,13 @@
 ---
 name: nhan-benh-theo-doi
-description: "Biên soạn phần 2 của file hội chứng: nhận bệnh nhân đã được chẩn đoán hoặc đang điều trị từ bác sĩ, khoa hay bệnh viện khác, rà chẩn đoán, đánh giá đáp ứng, thuyên giảm, biến chứng và rà phác đồ. Dùng khi người dùng nói «nhận bệnh», «theo dõi nhận bệnh», «bàn giao», «chuyển viện», «chuyển khoa», «theo dõi tiếp», «đánh giá đáp ứng», «rà phác đồ», kể cả khi không gọi tên skill. Không dùng cho bệnh nhân mới tiếp cận từ đầu (dùng tiep-can-hoi-chung)."
+description: "Biên soạn phần 2 của file hội chứng: nhận bệnh nhân đã được chẩn đoán hoặc đang điều trị từ bác sĩ, khoa hay bệnh viện khác, rà chẩn đoán, đánh giá đáp ứng, thuyên giảm, biến chứng và rà phác đồ. Dùng khi người dùng nói «nhận bệnh», «theo dõi nhận bệnh», «bàn giao», «chuyển viện», «chuyển khoa», «theo dõi tiếp», «đánh giá đáp ứng», «rà phác đồ», kể cả khi không gọi tên skill. Không dùng cho bệnh nhân mới tiếp cận từ đầu (dùng tiep-can-hoi-chung hoặc tiep-can-benh-hoc)."
 ---
 
 # Nhận bệnh và theo dõi tiếp
 
-Phần này nối sau phần `tiep-can-hoi-chung` và tận dụng nó: không lập lại bảng phân thể, chẩn đoán phân biệt hay đề nghị cận lâm sàng. Định dạng theo `references/dinh-dang-matrix.md` của skill `tiep-can-hoi-chung`. Nguồn, nhãn `*`, thuật ngữ và cách xử lý nguồn mâu thuẫn cũng theo skill đó.
+Phần này nối sau phần `tiep-can-hoi-chung` hoặc `tiep-can-benh-hoc` và tận dụng nó: không lập lại bảng phân thể, chẩn đoán phân biệt hay đề nghị cận lâm sàng. Định dạng theo `references/dinh-dang-matrix.md` của skill `tiep-can-hoi-chung`. Nguồn, nhãn `*`, thuật ngữ và cách xử lý nguồn mâu thuẫn cũng theo skill đó.
 
-Chưa có phần 1 cho hội chứng này thì nói một câu và đề nghị làm trước.
+Chưa có phần 1 cho hội chứng hoặc bệnh này thì nói một câu và đề nghị làm trước.
 
 ## Đầu vào
 

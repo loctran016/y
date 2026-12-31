@@ -1,6 +1,6 @@
 ---
 name: tiep-can-hoi-chung
-description: "Biên soạn phần 1 của file hội chứng: ghi chú ma trận (Markdown, khối matrix YAML cho Isolde) ở mức Hội chứng và Chẩn đoán, nội khoa hoặc ngoại khoa, gồm bảng phân thể, chẩn đoán phân biệt và cận lâm sàng theo vai trò. Dùng khi người dùng yêu cầu lập bảng, ma trận hoặc ghi chú cho một hội chứng (suy tim, hội chứng mạch vành cấp, tắc ruột...), đề nghị cận lâm sàng cho hội chứng đó, kể cả khi chỉ nói «làm hội chứng X» hoặc «tạo bảng cho bài X». Không dùng cho một triệu chứng đơn lẻ, bệnh học chi tiết, điều trị, hay nhận bệnh đã được chẩn đoán (dùng nhan-benh-theo-doi)."
+description: "Biên soạn phần 1 của file hội chứng: ghi chú ma trận (Markdown, khối matrix YAML cho Isolde) ở mức Hội chứng và Chẩn đoán, nội khoa hoặc ngoại khoa, gồm bảng phân thể, chẩn đoán phân biệt và cận lâm sàng theo vai trò. Dùng khi người dùng yêu cầu lập bảng, ma trận hoặc ghi chú cho một hội chứng (suy tim, hội chứng mạch vành cấp, tắc ruột...), đề nghị cận lâm sàng cho hội chứng đó, kể cả khi chỉ nói «làm hội chứng X» hoặc «tạo bảng cho bài X». Không dùng cho một triệu chứng đơn lẻ, một bệnh cụ thể (dùng tiep-can-benh-hoc), điều trị, hay nhận bệnh đã được chẩn đoán (dùng nhan-benh-theo-doi)."
 ---
 
 # Ma trận tiếp cận hội chứng
