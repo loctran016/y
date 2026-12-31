@@ -855,6 +855,500 @@ note: "Mẫu câu: «NMCT cấp ST chênh lên vùng dưới, thất phải, gi�
 
 **Bước tiếp theo:** đối chiếu toàn văn Định nghĩa lần V trước khi học thuộc Bảng 3.4.
 
+
+## Ý nghĩa CLS
+
+Mình đọc lại hai skill trong project để làm đúng theo mẫu.
+
+Dưới đây là Bảng 5 (hoàn tất phần 1) và toàn bộ phần 2 «Nhận bệnh và theo dõi».
+
+⚠️ Giáo trình điều trị ghi enoxaparin **«1 mg/kg/giờ mỗi 12 giờ»**. Đây là lỗi đơn vị, đúng phải là **1 mg/kg mỗi 12 giờ**.
+
+## Phần 1
+
+```matrix
+title: "Bảng 5. Cận lâm sàng theo vai trò"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+filters: [cls]
+layout: { head: 92, min: 640 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Có thiếu máu gây mất cân bằng cung cầu oxy? Hb giảm → tìm nguyên nhân, xét NMCT thứ phát*" }
+            - { cls: td, t: "Có chảy máu khi dùng thuốc chống huyết khối? Hb giảm dần → tìm nguồn chảy máu, rà thuốc*" }
+          thay: "chưa nêu"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Có nhiễm trùng thúc đẩy? Tăng kèm sốt, ổ nhiễm → tìm và xử trí; tăng nhẹ đơn thuần không đặc hiệu*" }
+          thay: "chưa nêu"
+      - name: "Tiểu cầu"
+        cells:
+          y:
+            - { cls: td, t: "Có giảm tiểu cầu do heparin hoặc thuốc ức chế GP IIb/IIIa? Giảm so với trước điều trị → đánh giá lại thuốc*" }
+          thay: "chưa nêu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "AST, ALT"
+        cells:
+          y:
+            - { cls: td, t: "Gan có dung nạp statin cường độ cao? Trị số nền và theo dõi; tăng rõ → xét lại statin*" }
+          thay: "chưa nêu"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Creatinin, eGFR"
+        cells:
+          y:
+            - { cls: td, t: "Có cần đổi thuốc chống đông? eGFR < 30 mL/phút → giảm liều enoxaparin, không dùng fondaparinux" }
+            - { cls: td, t: "Có tổn thương thận sau chụp mạch? Creatinin tăng so với nền → rà metformin, ức chế SGLT2, thể tích*" }
+          thay: "chưa nêu"
+      - name: "Kali, magie"
+        cells:
+          y:
+            - { cls: td, t: "Điện giải có làm dễ loạn nhịp thất? Ngoài kali 4,5–5 mmol/L hoặc magie thấp → điều chỉnh" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Siêu âm tim"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu cục bộ khi ECG không điển hình? Rối loạn vận động vùng mới → ủng hộ chẩn đoán, gửi chụp mạch" }
+            - { cls: td, t: "Có biến chứng? EF < 40%, hở hai lá cấp, thủng vách liên thất, tràn dịch → xử trí theo tổn thương" }
+            - { cls: pb, t: "Có nguyên nhân đau ngực khác? Tìm bóc tách động mạch chủ, tràn dịch màng tim, thuyên tắc phổi nặng" }
+          thay:
+            - { t: "Âm tính qua thành ngực không đủ loại bóc tách động mạch chủ (TCVĐ)" }
+      - name: "X quang ngực"
+        cells:
+          y:
+            - { cls: td, t: "Có sung huyết phổi? Tái phân bố mạch máu, phù mô kẽ, phế nang → phân độ suy tim*" }
+            - { cls: pb, t: "Có nguyên nhân khác? Tràn khí, viêm phổi, trung thất dãn rộng → đổi hướng chẩn đoán*" }
+          thay: "chưa nêu"
+      - name: "Chụp mạch vành"
+        cells:
+          y:
+            - { cls: cd, t: "Có tổn thương thủ phạm? Tắc, hẹp, huyết khối → xác định NMCT và can thiệp" }
+            - { cls: pb, t: "Có tắc nghẽn không? Không hẹp ≥ 50% → hướng MINOCA, khảo sát thêm" }
+          thay:
+            - { t: "Mạch vành không tắc nghẽn không loại NMCT" }
+            - { t: "Đang dùng metformin hoặc ức chế SGLT2: kiểm chức năng thận ít nhất sau 3 ngày chụp" }
+      - name: "Hình ảnh trong lòng mạch (IVUS, OCT)"
+        cells:
+          y:
+            - { cls: pb, t: "Nứt vỡ mảng xơ vữa, bóc tách hay máu tụ trong thành? Hình thái thành mạch → xác định cơ chế*" }
+          thay: "chưa nêu"
+      - name: "Cộng hưởng từ tim"
+        cells:
+          y:
+            - { cls: pb, t: "NMCT thật hay viêm cơ tim, bệnh cơ tim? Kiểu ngấm thuốc muộn → định hướng nguyên nhân MINOCA*" }
+          thay: "chưa nêu"
+      - name: "Cắt lớp mạch máu ngực"
+        cells:
+          y:
+            - { cls: pb, t: "Bóc tách động mạch chủ hay thuyên tắc phổi? Lớp nội mạc bóc tách hoặc huyết khối → đổi hướng xử trí (TCVĐ)" }
+          thay: "chưa nêu"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Điện tâm đồ 12 chuyển đạo"
+        cells:
+          y:
+            - { cls: cd, t: "Có ST chênh lên đạt ngưỡng? Ở ≥ 2 chuyển đạo liên tiếp → tái tưới máu khẩn" }
+            - { cls: pb, t: "Vùng nào, có thất phải? NMCT vùng dưới đo V3R, V4R; ST chênh > 1 mm ở V4R → gợi ý NMCT thất phải" }
+            - { cls: td, t: "Tiêu sợi huyết có thành công? ST giảm chênh > 50% sau 60–90 phút; không đạt → chụp mạch ngay" }
+          thay:
+            - { t: "Biến đổi theo thời gian, cần đo lặp lại khi đau hoặc loạn nhịp" }
+            - { t: "Block nhánh trái làm khó đọc: dùng tiêu chuẩn Sgarbossa" }
+      - name: "Troponin tim độ nhạy cao"
+        cells:
+          y:
+            - { cls: cd, t: "Có tổn thương cơ tim cấp? Tăng và/hoặc giảm, > bách phân vị 99 → cùng bằng chứng thiếu máu xác định NMCT" }
+            - { cls: lt, t: "Loại NMCT được không? cTnT Elecsys 0 giờ < 5, hoặc < 12 và Δ 1 giờ < 3 ng/L → theo lưu đồ 0h/1h; không loại đau thắt ngực không ổn định" }
+            - { cls: td, t: "Mức độ và tiên lượng? Tăng càng cao, tử vong do tim càng cao" }
+          thay:
+            - { t: "Chưa phát hiện được trong 1–2 giờ đầu" }
+            - { t: "Ngưỡng riêng cho từng bộ xét nghiệm; cTnT có thể tăng do tổn thương cơ xương" }
+      - name: "CK-MB"
+        cells:
+          y:
+            - { cls: td, t: "Có tái nhồi máu? Đã giảm rồi tăng trở lại → đánh giá lại ECG, mạch vành" }
+          thay:
+            - { t: "Độ nhạy và độ đặc hiệu kém hơn troponin" }
+      - name: "Đông máu (aPTT, INR)"
+        cells:
+          y:
+            - { cls: td, t: "Heparin không phân đoạn đủ liều? aPTT 1,5–2 lần chứng (sau tiêu sợi huyết) → chỉnh tốc độ truyền" }
+            - { cls: td, t: "Đang dùng kháng vitamin K? INR → cân nhắc nguy cơ chảy máu và thời điểm thủ thuật*" }
+          thay: "chưa nêu"
+      - name: "Lipid máu"
+        cells:
+          y:
+            - { cls: td, t: "Đạt đích chưa? LDL-C ≥ 70 mg/dL dù statin cường độ cao → xét thêm ezetimibe" }
+          thay: "chưa nêu"
+      - name: "Đường huyết, HbA1c"
+        cells:
+          y:
+            - { cls: td, t: "Đường huyết có cần kiểm soát? > 180 mg/dL → cân nhắc điều trị, tránh < 70 mg/dL" }
+          thay:
+            - { t: "Không kiểm soát quá chặt ở người lớn tuổi, nhiều bệnh kèm" }
+      - name: "SpO2, khí máu động mạch"
+        cells:
+          y:
+            - { cls: td, t: "Có cần thở oxy? SpO2 < 90% hoặc PaO2 < 60 mmHg → cho oxy" }
+          thay: "chưa nêu"
+      - name: "D-dimer"
+        cells:
+          y:
+            - { cls: lt, t: "Loại thuyên tắc phổi được không? Âm tính khi xác suất lâm sàng thấp → ngừng tìm thuyên tắc phổi (TCVĐ)" }
+          thay:
+            - { t: "Chỉ dùng để loại trừ khi xác suất lâm sàng thấp (TCVĐ)" }
+note: "Dấu * cần kiểm chứng."
+```
+
+## Phần 2: Nhận bệnh và theo dõi
+
+**A. Rà soát chẩn đoán chuyển đến**
+
+1. Đúng là hội chứng mạch vành cấp không? → Bảng 1A.
+2. Có đang đe dọa tính mạng không? → Bảng 1B.
+3. Thể nào? → Bảng 2, tab «Thể lâm sàng».
+4. Mức độ, vùng, nguy cơ? → Bảng 2, tab «Nguy cơ», «Killip», «Vùng nhồi máu».
+5. Giờ thứ mấy, đã tái tưới máu lúc nào? → Bảng 4A.
+6. Nguyên nhân và yếu tố thúc đẩy? → Bảng 4B, Bảng 5.
+7. Đã loại chẩn đoán nguy hiểm khác chưa? → Bảng 3.1–3.4.
+8. Bệnh đồng mắc nào đổi điều trị? → Bảng 4A.
+
+```matrix
+title: "Bảng 1. Rà soát bất thường khi nhận bệnh"
+layout: { head: 92, min: 640 }
+sections:
+  - title: "Lâm sàng"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Sinh hiệu, nước tiểu"
+        cells:
+          do:
+            - { t: "Huyết áp, mạch ổn; nước tiểu đủ*" }
+          bat:
+            - { t: "Huyết áp tâm thu < 90 mmHg, chi lạnh, thiểu niệu: xử trí ngay" }
+            - { t: "Nhịp rất nhanh, chậm hoặc không đều" }
+          bc:
+            - { t: "Bệnh: choáng tim, loạn nhịp, NMCT thất phải" }
+            - { t: "Điều trị: nitrate, chẹn beta, morphin, chảy máu" }
+      - name: "Triệu chứng chính"
+        cells:
+          do:
+            - { t: "Hết đau ngực, hết khó thở" }
+          bat:
+            - { t: "Đau tái phát hoặc không giảm: đo ECG ngay" }
+            - { t: "Đau đổi tính chất, tăng khi nằm, hít sâu" }
+          bc:
+            - { t: "Bệnh: tái nhồi máu, viêm màng ngoài tim, biến chứng cơ học" }
+            - { t: "Điều trị: huyết khối trong stent*" }
+      - name: "Dấu khám"
+        cells:
+          do:
+            - { t: "Phổi trong dần, không âm thổi mới" }
+          bat:
+            - { t: "Âm thổi mới, tĩnh mạch cổ nổi, tiếng tim mờ: siêu âm khẩn" }
+            - { t: "Ran ẩm tăng, gallop T3" }
+          bc:
+            - { t: "Bệnh: hở hai lá, thủng vách, vỡ thành tự do, suy bơm" }
+            - { t: "Điều trị: quá tải dịch*" }
+      - name: "Ống thông, dẫn lưu, chỗ chọc mạch"
+        cells:
+          do:
+            - { t: "Chỗ chọc khô, mạch ngọn chi rõ*" }
+          bat:
+            - { t: "Máu tụ lan, mất mạch ngọn chi, đau lưng kèm tụt huyết áp: xử trí ngay*" }
+          bc:
+            - { t: "Điều trị: chảy máu, giả phình, tắc mạch, xuất huyết sau phúc mạc*" }
+      - name: "Hô hấp, cơ quan khác"
+        cells:
+          do:
+            - { t: "SpO2 ≥ 90% khí trời" }
+          bat:
+            - { t: "Yếu liệt, đổi tri giác, đau đầu dữ dội: nghĩ xuất huyết não, xử trí ngay*" }
+            - { t: "Tiêu phân đen, nôn máu" }
+            - { t: "Khó thở mới sau dùng ticagrelor" }
+          bc:
+            - { t: "Bệnh: phù phổi, đột quỵ do huyết khối buồng tim*" }
+            - { t: "Điều trị: chảy máu, khó thở do ticagrelor" }
+  - title: "Tổng phân tích tế bào máu"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Hồng cầu, tiểu cầu"
+        cells:
+          do:
+            - { t: "Hb, tiểu cầu ổn định so với nền*" }
+          bat:
+            - { t: "Hb giảm dần, tiểu cầu giảm nhiều*" }
+          bc:
+            - { t: "Điều trị: chảy máu, giảm tiểu cầu do heparin hoặc GP IIb/IIIa*" }
+      - name: "Bạch cầu"
+        cells:
+          do:
+            - { t: "Giảm dần về bình thường*" }
+          bat:
+            - { t: "Tăng lại kèm sốt*" }
+          bc:
+            - { t: "Bệnh: viêm màng ngoài tim*" }
+            - { t: "Điều trị: nhiễm trùng đường truyền, viêm phổi mắc phải*" }
+  - title: "Đánh giá chức năng gan"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "AST, ALT"
+        cells:
+          do:
+            - { t: "Giảm dần hoặc ổn định*" }
+          bat:
+            - { t: "Tăng cao mới*" }
+          bc:
+            - { t: "Bệnh: gan sung huyết hoặc thiếu máu do choáng*" }
+            - { t: "Điều trị: statin*" }
+  - title: "Chức năng thận và điện giải"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Creatinin, eGFR"
+        cells:
+          do:
+            - { t: "Ổn định so với nền*" }
+          bat:
+            - { t: "Creatinin tăng, eGFR < 30: rà liều thuốc ngay" }
+          bc:
+            - { t: "Bệnh: giảm tưới máu thận*" }
+            - { t: "Điều trị: thuốc cản quang, lợi tiểu, ức chế men chuyển*" }
+      - name: "Kali, magie"
+        cells:
+          do:
+            - { t: "Kali 4,5–5 mmol/L" }
+          bat:
+            - { t: "Kali hoặc magie thấp kèm ngoại tâm thu thất: bù ngay" }
+            - { t: "Kali tăng" }
+          bc:
+            - { t: "Điều trị: lợi tiểu, kháng aldosterone, ức chế men chuyển*" }
+  - title: "Hình ảnh học"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Siêu âm tim"
+        cells:
+          do:
+            - { t: "Vận động vùng và EF cải thiện*" }
+          bat:
+            - { t: "Dịch màng tim gây chèn ép, thủng vách, đứt cơ nhú: hội chẩn phẫu thuật ngay" }
+            - { t: "EF < 40%" }
+          bc:
+            - { t: "Bệnh: biến chứng cơ học, rối loạn chức năng thất trái" }
+            - { t: "Điều trị: tràn máu màng tim do thủng mạch vành*" }
+      - name: "X quang ngực"
+        cells:
+          do:
+            - { t: "Sung huyết phổi giảm*" }
+          bat:
+            - { t: "Phù phổi tăng, bóng tim to nhanh*" }
+          bc:
+            - { t: "Bệnh: suy tim cấp, tràn dịch màng tim*" }
+            - { t: "Điều trị: quá tải dịch*" }
+  - title: "Xét nghiệm"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Điện tâm đồ"
+        cells:
+          do:
+            - { t: "ST giảm chênh > 50% sau tái tưới máu, rồi về đẳng điện" }
+          bat:
+            - { t: "Nhanh thất, rung thất, block nhĩ thất độ II Mobitz II hoặc độ III: xử trí ngay" }
+            - { t: "ST chênh lại: chụp mạch ngay" }
+            - { t: "Rung nhĩ mới" }
+          bc:
+            - { t: "Bệnh: tái nhồi máu, loạn nhịp, viêm màng ngoài tim" }
+            - { t: "Điều trị: nhịp chậm do chẹn beta*" }
+      - name: "Troponin, CK-MB"
+        cells:
+          do:
+            - { t: "Qua đỉnh rồi giảm dần" }
+          bat:
+            - { t: "Tăng trở lại sau khi đã giảm: đối chiếu đau và ECG ngay" }
+          bc:
+            - { t: "Bệnh: tái nhồi máu" }
+            - { t: "Điều trị: nhồi máu quanh thủ thuật*" }
+      - name: "Đông máu"
+        cells:
+          do:
+            - { t: "aPTT trong đích khi truyền heparin" }
+          bat:
+            - { t: "aPTT vượt đích kèm chảy máu: ngưng truyền, đánh giá ngay*" }
+          bc:
+            - { t: "Điều trị: quá liều chống đông*" }
+note: "Theo dõi bằng phương tiện nào: xem các mục «Theo dõi» ở Bảng 5. Dấu * cần kiểm chứng."
+```
+
+```matrix
+title: "Bảng 2. Không đỡ và rà phác đồ"
+layout: { head: 92, min: 640 }
+sections:
+  - title: "1. Vì sao không đỡ"
+    columns:
+      - { id: goiy, label: "Gợi ý" }
+      - { id: lam, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          goiy:
+            - { t: "Đau xé, mất mạch, hoặc khó thở đột ngột" }
+            - { t: "Troponin không động học, ECG không theo vùng" }
+          lam:
+            - { t: "Ngưng thêm thuốc chống huyết khối khi nghi bóc tách, chụp cắt lớp khẩn*" }
+            - { t: "Rà lại Bảng 3.1–3.4" }
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          goiy:
+            - { t: "Đau dai dẳng, ST không giảm" }
+            - { t: "Chưa tái tưới máu hoặc tái tưới máu không hoàn toàn" }
+          lam:
+            - { t: "Đo ECG, hội chẩn can thiệp và chụp mạch ngay" }
+      - name: "Biến chứng mới"
+        cells:
+          goiy:
+            - { t: "Tụt huyết áp, phù phổi, đau lại, âm thổi mới" }
+            - { t: "Loạn nhịp, chảy máu" }
+          lam:
+            - { t: "Siêu âm tim khẩn, theo dõi ECG liên tục" }
+            - { t: "Choáng tim: noradrenalin, dobutamin giữ huyết áp tâm thu > 90 mmHg, can thiệp sớm" }
+      - name: "Điều trị chưa đủ"
+        cells:
+          goiy:
+            - { t: "Thiếu thuốc nền, sai liều, trễ giờ dùng" }
+          lam:
+            - { t: "Đối chiếu y lệnh với phần rà phác đồ, bổ sung nếu không chống chỉ định" }
+  - title: "2. Rà phác đồ"
+    columns:
+      - { id: kiem, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          kiem:
+            - { t: "STEMI: giờ khởi phát, đã can thiệp hay tiêu sợi huyết" }
+            - { t: "Không ST chênh lên: nhóm nguy cơ, hạn can thiệp < 2 giờ hoặc < 24 giờ" }
+          sua:
+            - { t: "STEMI ≤ 12 giờ chưa tái tưới máu → can thiệp thì đầu; không làm được thì tiêu sợi huyết nếu không chống chỉ định" }
+            - { t: "Tiêu sợi huyết thất bại → chụp mạch ngay, không lặp lại thuốc" }
+            - { t: "Tiêu sợi huyết thành công → chụp mạch trong 2–24 giờ" }
+            - { t: "Không ST chênh lên mà có y lệnh tiêu sợi huyết → hủy" }
+      - name: "Thuốc chính: kháng tiểu cầu"
+        cells:
+          kiem:
+            - { t: "Aspirin: nạp 150–300 mg, duy trì 75–100 mg/ngày" }
+            - { t: "Ticagrelor: nạp 180 mg, rồi 90 mg × 2/ngày" }
+            - { t: "Clopidogrel khi can thiệp: nạp 600 mg, rồi 75 mg/ngày" }
+            - { t: "Prasugrel (can thiệp): nạp 60 mg, rồi 10 mg/ngày; ≤ 60 kg dùng 5 mg" }
+          sua:
+            - { t: "Thiếu một trong hai thuốc, không chống chỉ định → bổ sung" }
+            - { t: "Tiền căn đột quỵ mà dùng prasugrel → đổi thuốc" }
+            - { t: "Đã tiêu sợi huyết mà dùng ticagrelor hoặc prasugrel trước 48 giờ → dùng clopidogrel" }
+      - name: "Thuốc chính: chống đông"
+        cells:
+          kiem:
+            - { t: "Enoxaparin không ST chênh lên: 1 mg/kg tiêm dưới da mỗi 12 giờ" }
+            - { t: "Fondaparinux: 2,5 mg/ngày" }
+            - { t: "Heparin không ST chênh lên: 60 IU/kg (tối đa 4.000), rồi 12 IU/kg/giờ (tối đa 1.000/giờ)" }
+            - { t: "Giờ liều cuối, loại đang dùng" }
+          sua:
+            - { t: "eGFR < 30 → giảm enoxaparin còn 1 mg/kg/24 giờ, không dùng fondaparinux" }
+            - { t: "≥ 75 tuổi có tiêu sợi huyết → enoxaparin không bolus, 0,75 mg/kg mỗi 12 giờ" }
+            - { t: "Đang fondaparinux mà đi can thiệp → thêm heparin không phân đoạn 85 đơn vị/kg" }
+      - name: "Dịch và hỗ trợ cơ quan"
+        cells:
+          kiem:
+            - { t: "SpO2, huyết áp, tổng dịch vào ra" }
+            - { t: "Nitrate đang truyền, NMCT thất phải" }
+          sua:
+            - { t: "Huyết áp tâm thu < 90, NMCT thất phải, hoặc ức chế PDE5 trong 24 giờ → ngưng nitrate" }
+            - { t: "Thở oxy mà SpO2 ≥ 90%, không suy hô hấp → ngưng oxy thường quy" }
+            - { t: "NMCT thất phải tụt huyết áp → bù dịch thận trọng, tránh lợi tiểu*" }
+      - name: "Thuốc nền và tương tác"
+        cells:
+          kiem:
+            - { t: "Statin: atorvastatin 40–80 mg hoặc rosuvastatin 20–40 mg" }
+            - { t: "Chẹn beta, ức chế men chuyển hoặc ức chế thụ thể, kháng aldosterone" }
+            - { t: "Ức chế bơm proton, thuốc chống đông uống, NSAID" }
+          sua:
+            - { t: "Suy tim cấp, nguy cơ choáng, PR > 0,24 giây, block độ II–III, hen đang hoạt động → hoãn chẹn beta" }
+            - { t: "Đang dùng NSAID hoặc nifedipin tác dụng nhanh → ngưng" }
+            - { t: "EF ≤ 40% thiếu thuốc nền → bổ sung khi ổn định" }
+            - { t: "Suy thận hoặc tăng kali → không dùng kháng aldosterone" }
+            - { t: "Nguy cơ xuất huyết tiêu hóa cao chưa bảo vệ → thêm ức chế bơm proton" }
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          kiem:
+            - { t: "Kết quả chụp mạch, vị trí stent, đường vào" }
+            - { t: "Tổn thương còn lại, kế hoạch can thiệp tiếp hoặc bắc cầu" }
+          sua:
+            - { t: "Thiếu tường trình thủ thuật → yêu cầu nơi chuyển gửi bổ sung*" }
+            - { t: "Thân chung hoặc nhiều nhánh chưa có kế hoạch → hội chẩn tim mạch can thiệp, phẫu thuật" }
+      - name: "Mốc và người quyết định"
+        cells:
+          kiem:
+            - { t: "Giờ khởi phát, giờ liều nạp, giờ tái tưới máu" }
+            - { t: "Ai quyết định can thiệp, hạn đánh giá lại" }
+          sua:
+            - { t: "Không rõ đã cho liều nạp chưa → xác nhận với nơi chuyển trước khi cho thêm*" }
+            - { t: "Quá hạn can thiệp → báo ngay người quyết định*" }
+note: "Theo dõi đáp ứng: xem Bảng 5. Dấu * cần kiểm chứng."
+```
+
+### Ghi chú
+
+**Nguồn:** Chẩn đoán Nội khoa, Bài 4; Điều trị Nội khoa, Bài 3; TCVĐ ở các mục có ghi.
+
+**Điểm cần đối chiếu trong tài liệu**
+
+- Magie ghi «> 2 mmol/L», nhiều khả năng là **2 mg/dL**\*; trong bảng mình không ghi ngưỡng.
+- CK-MB ghi về bình thường sau 24–36 giờ, các tài liệu khác thường là 48–72 giờ\*.
+- Atorvastatin: Bảng 3.3 ghi 40 mg, phần khác ghi 40–80 mg; mình chọn 40–80 mg.
+- Clopidogrel: liều nạp 600 mg khi can thiệp, 300 mg khi không tái tưới máu. Với tiêu sợi huyết sách không nêu liều\*.
+- Eptifibatid truyền ghi theo µg/phút, đúng ra là µg/kg/phút\*.
+- Lưu đồ 0h/1h không ghi đơn vị; mình dùng ng/L\*.
+
+**Cần kiểm chứng:** mọi mục có `*`, nhất là Bảng 5 phần tổng phân tích máu và hình ảnh trong lòng mạch, cùng Bảng 1 phần 2 về biến chứng do điều trị.
+
+Khi có ca thật, bạn gửi giấy chuyển viện và y lệnh (đã xóa họ tên, số hồ sơ, địa chỉ), mình sẽ rà trực tiếp theo hai bảng này.
+
 ## Đại cương & Sinh lý bệnh
 
 Hội chứng mạch vành cấp (Acute Coronary Syndrome - ACS) là một tình trạng tổn thương cấp tính ở động mạch vành, gây ra do sự nứt/vỡ *mảng xơ vữa* dẫn đến sự hình thành huyết khối làm tắc nghẽn một phần hoặc toàn bộ lòng động mạch vành một cách đột ngột.
