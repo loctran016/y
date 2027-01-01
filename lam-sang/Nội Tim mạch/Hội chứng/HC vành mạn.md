@@ -299,3 +299,491 @@ sections:
 
 - **Đau tăng dần:** Bài 4 viết «tăng ít nhất 1 độ CCS **hoặc** ít nhất CCS III». Định nghĩa thường dùng là tăng ít nhất 1 độ **và đạt** ít nhất CCS III*.
 - **Thang GRACE:** các số ở Bảng 4.8 giống hệ số hơn là điểm cộng trực tiếp, nên tính GRACE bằng công cụ tính điểm.
+
+Mình sẽ mở lại hai hướng dẫn trong project để làm Bảng 5 và phần nhận bệnh – theo dõi cho hội chứng mạch vành mạn.
+
+## Bảng 5. Cận lâm sàng theo vai trò
+
+```matrix
+title: "Bảng 5. Cận lâm sàng trong hội chứng mạch vành mạn"
+filters: [cls]
+layout: { head: 92, min: 600 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Có yếu tố làm tăng đau thắt ngực không? Hemoglobin giảm → xử trí thiếu máu, tìm nguyên nhân" }
+            - { cls: td, t: "Có chảy máu khi dùng thuốc chống huyết khối không? Hemoglobin giảm so với trước → tìm chảy máu tiêu hóa, xét lại phác đồ; người ổn định > 1 năm làm mỗi 2 năm" }
+          thay: "chưa nêu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Chức năng gan"
+        cells:
+          y:
+            - { cls: td, t: "Có suy gan làm tăng nguy cơ chảy máu không? Có → thận trọng khi phối hợp thuốc chống huyết khối" }
+            - { cls: td, t: "Theo dõi dài hạn khi đang dùng thuốc: mỗi 2 năm ở người ổn định > 1 năm" }
+          thay: "chưa nêu"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Creatinine, eGFR"
+        cells:
+          y:
+            - { cls: td, t: "Thuốc nào phải tránh? eGFR < 30: không dùng ranolazine, trimetazidine; eGFR < 45: thận trọng spironolactone, eplerenone" }
+            - { cls: td, t: "Nguy cơ thế nào? eGFR 15–59: tăng nguy cơ thiếu máu cục bộ; eGFR < 15 hoặc lọc máu: nguy cơ chảy máu cao (mL/phút/1,73 m²)" }
+          thay: "chưa nêu"
+      - name: "Điện giải, kali"
+        cells:
+          y:
+            - { cls: td, t: "Dùng kháng aldosterone được không? Kali ≥ 5 mmol/L → thận trọng" }
+            - { cls: pb, t: "Trước ECG gắng sức: có rối loạn điện giải không? Có → chống chỉ định tương đối" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Siêu âm tim lúc nghỉ"
+        cells:
+          y:
+            - { cls: cd, t: "Có rối loạn vận động vùng không? Thấy trong hoặc ngay sau cơn → ủng hộ thiếu máu cục bộ" }
+            - { cls: pb, t: "Nguyên nhân khác hay bệnh đi kèm? Tìm bệnh van tim, bệnh cơ tim, suy tim" }
+            - { cls: td, t: "Chức năng thất trái? Rối loạn trước đó: đánh giá lại sau 8–12 tuần; ổn định: mỗi 3–5 năm" }
+          thay:
+            - "Cửa sổ kém: dùng chất cản âm"
+            - "Không kết luận được: cộng hưởng từ tim"
+      - name: "Siêu âm tim gắng sức"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu cục bộ khi gắng sức không? Rối loạn vận động vùng xuất hiện → chẩn đoán, đồng thời đánh giá sống còn cơ tim" }
+            - { cls: td, t: "Nguy cơ cao? Giảm động hoặc vô động ≥ 3/16 vùng → xét chụp mạch vành, tái thông" }
+          thay:
+            - "Độ nhạy / đặc hiệu (%): thể lực 80–85 / 80–88; dobutamine 79–83 / 82–86; giãn mạch 72–79 / 92–95"
+            - "Không phát hiện hẹp nhẹ không gây thiếu máu"
+      - name: "Cộng hưởng từ tim"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu khi gắng sức, có sẹo nhồi máu không? Giảm tưới máu, tăng cản từ muộn → xác định tổn thương" }
+            - { cls: td, t: "Nguy cơ cao? Giảm tưới máu ≥ 2/16 vùng hoặc ≥ 3 vùng rối loạn với dobutamine" }
+          thay:
+            - "Xem xét khi siêu âm tim đã cản âm vẫn không kết luận; loại trừ người có chống chỉ định"
+            - "Độ nhạy / đặc hiệu (%): dobutamine 79–88 / 81–91; giãn mạch 67–94 / 61–85"
+      - name: "SPECT, PET gắng sức"
+        cells:
+          y:
+            - { cls: cd, t: "Có vùng giảm tưới máu khi gắng sức không? Có → thiếu máu cục bộ" }
+            - { cls: td, t: "Vùng thiếu máu rộng? > 10% thất trái → nguy cơ cao, cân nhắc tái thông" }
+          thay:
+            - "Độ nhạy / đặc hiệu (%): SPECT thể lực 73–92 / 63–87; SPECT giãn mạch 90–91 / 75–84; PET 81–97 / 74–91"
+      - name: "CCTA"
+        cells:
+          y:
+            - { cls: cd, t: "Có hẹp ≥ 50% hay mảng xơ vữa không? Hẹp 50–90% → thăm dò chức năng thêm" }
+            - { cls: lt, t: "Nghi co thắt: không có hẹp đáng kể → loại trừ hẹp cố định, không loại trừ co thắt hay bệnh vi mạch" }
+            - { cls: td, t: "Ba nhánh hẹp đoạn gần, thân chung, đoạn gần liên thất trước → nguy cơ cao" }
+          thay:
+            - "Tránh khi vôi hóa lan tỏa, nhịp không đều, béo phì nặng, không nín thở được; cần thuốc cản quang"
+            - "Không dùng theo dõi hình thái ở người đã biết bệnh, trừ cầu nối"
+      - name: "Chụp mạch vành xâm lấn (CAG)"
+        cells:
+          y:
+            - { cls: cd, t: "Giải phẫu hẹp ra sao? Ưu tiên khi khả năng mắc cao kèm triệu chứng kháng trị, đau ở gắng sức thấp hoặc rối loạn chức năng thất trái" }
+            - { cls: lt, t: "Nghi co thắt: loại trừ hẹp cố định" }
+            - { cls: td, t: "Đang theo dõi: chỉ định khi thăm dò không xâm lấn nguy cơ cao hoặc đau CCS III–IV" }
+          thay:
+            - "Biến chứng nặng đường đùi 0,5–2%; tử vong, nhồi máu, đột quỵ 0,1–0,2%"
+            - "Không làm khi người bệnh từ chối, hoặc tái thông không cải thiện chức năng, chất lượng sống"
+      - name: "X-quang ngực"
+        cells:
+          y:
+            - { cls: pb, t: "Có suy tim hay bệnh hô hấp không? Làm khi triệu chứng không điển hình hoặc nghi các bệnh này" }
+          thay:
+            - "Không đặc hiệu cho hội chứng mạch vành mạn, không phân tầng nguy cơ"
+      - name: "Siêu âm động mạch cảnh"
+        cells:
+          y:
+            - { cls: cd, t: "Có xơ vữa ở mạch khác không? Có mảng xơ vữa → ủng hộ bệnh nguyên xơ vữa" }
+          thay:
+            - "Xem xét khi chưa biết bệnh xơ vữa trước đó"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "ECG lúc nghỉ"
+        cells:
+          y:
+            - { cls: cd, t: "Có ST thay đổi động trong cơn không? Có → ủng hộ thiếu máu; chênh thoáng qua lúc nghỉ → nghĩ co thắt" }
+            - { cls: pb, t: "Có sóng Q, block nhánh trái, block nhĩ thất, rung nhĩ không? Gợi ý gián tiếp, ảnh hưởng chọn nghiệm pháp và thuốc" }
+            - { cls: td, t: "Làm mỗi lần khám: nhịp tim, rối loạn nhịp, thiếu máu cục bộ mới" }
+          thay:
+            - "Bình thường không loại trừ bệnh mạch vành"
+            - "ST chênh xuống trong nhịp nhanh trên thất không phải bằng chứng"
+      - name: "Troponin độ nhạy cao"
+        cells:
+          y:
+            - { cls: lt, t: "Nghi hội chứng mạch vành cấp: có nhồi máu không? Không có động học theo phác đồ → loại trừ nhồi máu" }
+          thay:
+            - "Không loại trừ đau thắt ngực không ổn định"
+      - name: "ECG gắng sức"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu do gắng sức không? ST chênh xuống > 1 mm đi ngang hoặc dốc xuống tại J80 → dương tính" }
+            - { cls: td, t: "Nguy cơ và đáp ứng điều trị? Duke > 3%/năm, gắng sức kém, rối loạn nhịp, huyết áp đáp ứng bất thường" }
+          thay:
+            - "Độ nhạy 45–50%, đặc hiệu 85–90%; nữ hay dương tính giả, cao tuổi hay âm tính giả"
+            - "Không diễn giải được khi block nhánh trái, máy tạo nhịp, Wolff-Parkinson-White, digitalis, ST chênh xuống ≥ 0,1 mV lúc nghỉ"
+            - "Chống chỉ định: nhồi máu cấp, đau không ổn định chưa điều trị, loạn nhịp gây rối loạn huyết động, hẹp chủ nặng, suy tim có triệu chứng, thuyên tắc phổi, viêm cơ tim hoặc màng ngoài tim, bóc tách chủ"
+      - name: "Holter ECG"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu thầm lặng hay co thắt không? ST thay đổi thoáng qua → ủng hộ" }
+            - { cls: pb, t: "Đau ngực kèm nghi rối loạn nhịp: xác định loại loạn nhịp" }
+          thay:
+            - "Không thay nghiệm pháp gắng sức, không làm thường quy"
+      - name: "Lipid máu"
+        cells:
+          y:
+            - { cls: td, t: "LDL-C đạt đích chưa? < 1,4 mmol/L (55 mg/dL) và giảm ≥ 50%; chưa đạt → tăng cường điều trị" }
+          thay: "chưa nêu"
+      - name: "Đường huyết đói, HbA1c"
+        cells:
+          y:
+            - { cls: cd, t: "Có đái tháo đường type 2 đi kèm không? Có → đổi mức nguy cơ và chọn thuốc" }
+          thay:
+            - "Không kết luận được: nghiệm pháp dung nạp glucose"
+      - name: "TSH"
+        cells:
+          y:
+            - { cls: pb, t: "Có cường giáp làm nặng triệu chứng không? Có → điều trị, chọn thuốc giảm nhịp" }
+          thay:
+            - "Chỉ làm khi lâm sàng nghi bệnh giáp"
+      - name: "BNP, NT-proBNP"
+        cells:
+          y:
+            - { cls: lt, t: "Khó thở ngoài bối cảnh cấp có do suy tim không? NT-proBNP < 125 hoặc BNP < 35 pg/mL → loại trừ (Bài 3)" }
+          thay:
+            - "Tăng do tuổi, suy thận, rung nhĩ; thấp giả khi béo phì (TCVĐ)"
+      - name: "FFR, iwFR"
+        cells:
+          y:
+            - { cls: cd, t: "Chỗ hẹp có ảnh hưởng huyết động không? FFR ≤ 0,8 hoặc iwFR ≤ 0,89 → có, cân nhắc tái thông" }
+          thay:
+            - "Xâm lấn, đo khi CAG; thay bằng thăm dò chức năng không xâm lấn"
+      - name: "CFR, kháng lực vi mạch"
+        cells:
+          y:
+            - { cls: cd, t: "Có rối loạn vi mạch không khi mạch vành không hẹp đáng kể? CFR < 2,0 hoặc IMR ≥ 25 → ủng hộ*" }
+          thay: "chưa nêu"
+      - name: "Nghiệm pháp kích thích co thắt"
+        cells:
+          y:
+            - { cls: cd, t: "Có co thắt mạch vành không? Tiêm acetylcholine hoặc ergonovine gây co thắt → xác nhận" }
+          thay:
+            - "Chỉ thực hiện trong CAG"
+```
+
+## Phần 2. Nhận bệnh và theo dõi
+
+### A. Rà soát chẩn đoán chuyển đến
+
+1. Có đúng hội chứng mạch vành mạn không? → Bảng 4, bước 1.
+2. Có đang chuyển thành hội chứng mạch vành cấp không? → Bảng 4, bước 2; Bảng 5, ECG và troponin.
+3. Thể tắc nghẽn, vi mạch hay co thắt, bằng chứng nào? → Bảng 2, tab Cơ chế.
+4. CCS mấy, nguy cơ tử vong mỗi năm cao (≥ 3%), trung bình (1–2,9%) hay thấp (< 1%)? → Bảng 2, hàng phân tầng.
+5. Bệnh nguyên và yếu tố thúc đẩy đã rõ chưa? → Bảng 4, phần B.
+6. Còn chẩn đoán nào giải thích tốt hơn? → Bảng 2, hàng yếu tố gây nhiễu.
+7. Biến chứng và bệnh đồng mắc nào? → Bảng 4, bước 8.
+8. Hội chứng mạch vành cấp hoặc tái thông cách đây < 1 năm hay > 1 năm? → mốc ở Bảng 2 bên dưới.
+
+```matrix
+title: "Nhận bệnh, Bảng 1: rà soát bất thường"
+layout: { head: 92, min: 640 }
+sections:
+  - title: "Lâm sàng"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Sinh hiệu, nước tiểu"
+        cells:
+          do:
+            - "Nhịp nghỉ 55–60 lần/phút nếu dùng chẹn beta"
+            - "Huyết áp kiểm soát, không dưới 130/80 mmHg"
+          bat:
+            - "Tụt huyết áp, mạch không đều"
+            - "Nhịp ≤ 50–55 lần/phút"
+          bc:
+            - "Bệnh: rối loạn nhịp, sốc tim"
+            - "Điều trị: chậm nhịp, tụt huyết áp do thuốc"
+      - name: "Triệu chứng chính"
+        cells:
+          do:
+            - "Cơn thưa hơn, gắng sức được nhiều hơn, CCS giảm"
+            - "Ít phải dùng nitrate tác dụng ngắn"
+          bat:
+            - "Đau lúc nghỉ > 20 phút, mới xuất hiện từ CCS III hoặc tăng dần: xử trí như hội chứng mạch vành cấp"
+            - "Khó thở mới hoặc tăng"
+          bc:
+            - "Bệnh: hội chứng mạch vành cấp, suy tim"
+            - "Điều trị: huyết khối trong stent, nhất là khi ngưng sớm ức chế P2Y12"
+      - name: "Dấu khám"
+        cells:
+          do:
+            - "Phổi không ran, không phù, tim đều"
+          bat:
+            - "Ran ẩm, tiếng T3, âm thổi mới"
+            - "Phù mới"
+          bc:
+            - "Bệnh: suy tim, biến chứng cơ học sau nhồi máu"
+            - "Điều trị: phù cổ chân do amlodipine"
+      - name: "Ống thông, vị trí chọc mạch"
+        cells:
+          do:
+            - "Khô, không khối máu tụ, mạch xa rõ"
+          bat:
+            - "Chảy máu, máu tụ lớn dần, mất mạch xa"
+          bc:
+            - "Điều trị: xuất huyết hoặc tổn thương mạch sau thủ thuật"
+      - name: "Hô hấp, cơ quan khác"
+        cells:
+          do:
+            - "Không khó thở, không dấu thần kinh hay tiêu hóa mới"
+          bat:
+            - "Tiêu phân đen, yếu liệt mới"
+            - "Khò khè"
+          bc:
+            - "Điều trị: xuất huyết tiêu hóa hoặc nội sọ do chống huyết khối"
+            - "Điều trị: co thắt phế quản do chẹn beta"
+            - "Bệnh: đột quỵ do xơ vữa hoặc rung nhĩ"
+  - title: "Tổng phân tích tế bào máu"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Hemoglobin"
+        cells:
+          do:
+            - "Ổn định so với nền"
+          bat:
+            - "Giảm so với lần trước"
+          bc:
+            - "Điều trị: chảy máu do chống huyết khối"
+  - title: "Đánh giá chức năng gan"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Men gan"
+        cells:
+          do:
+            - "Không tăng so với nền"
+          bat:
+            - "Tăng mới*"
+          bc:
+            - "Điều trị: độc tính gan do statin*"
+  - title: "Chức năng thận và điện giải"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Creatinine, kali"
+        cells:
+          do:
+            - "eGFR và kali ổn định"
+          bat:
+            - "Kali ≥ 5 mmol/L"
+            - "eGFR giảm, nhất là xuống < 30"
+          bc:
+            - "Điều trị: ức chế men chuyển, kháng aldosterone"
+            - "Điều trị: tổn thương thận do thuốc cản quang*"
+  - title: "Hình ảnh học"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Siêu âm tim"
+        cells:
+          do:
+            - "Phân suất tống máu ổn định hoặc cải thiện"
+          bat:
+            - "Tràn dịch màng tim sau thủ thuật*"
+            - "Vùng rối loạn vận động mới, phân suất tống máu giảm"
+          bc:
+            - "Bệnh: nhồi máu mới, suy tim"
+            - "Điều trị: thủng mạch vành, chèn ép tim*"
+      - name: "Thăm dò gắng sức"
+        cells:
+          do:
+            - "Gắng sức tốt hơn, vùng thiếu máu không rộng thêm"
+          bat:
+            - "Thiếu máu > 10% thất trái, ST chênh ở công tải thấp"
+          bc:
+            - "Bệnh: xơ vữa tiến triển"
+            - "Điều trị: tái hẹp stent hoặc tắc cầu nối*"
+  - title: "Xét nghiệm"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "ECG"
+        cells:
+          do:
+            - "Không thay đổi ST-T mới"
+          bat:
+            - "ST thay đổi mới, sóng Q mới"
+            - "Block, rung nhĩ, QT dài"
+          bc:
+            - "Bệnh: nhồi máu, rối loạn nhịp"
+            - "Điều trị: block do thuốc giảm nhịp, QT dài do ranolazine"
+      - name: "Troponin"
+        cells:
+          do:
+            - "Không có động học"
+          bat:
+            - "Tăng hoặc giảm có động học"
+          bc:
+            - "Bệnh: nhồi máu cơ tim"
+            - "Điều trị: nhồi máu quanh thủ thuật*"
+      - name: "LDL-C, HbA1c"
+        cells:
+          do:
+            - "Đạt đích"
+          bat:
+            - "LDL-C ≥ 1,4 mmol/L, HbA1c tăng"
+          bc: []
+```
+
+```matrix
+title: "Nhận bệnh, Bảng 2: không đỡ và rà phác đồ"
+layout: { head: 92, min: 600 }
+sections:
+  - title: "Vì sao không đỡ"
+    columns:
+      - { id: goi, label: "Gợi ý" }
+      - { id: lam, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          goi:
+            - "Đau không liên quan gắng sức, < 1 phút"
+            - "Còn đau dù không hẹp đáng kể"
+          lam:
+            - "Khai thác lại; tìm co thắt thực quản, hẹp chủ, bệnh cơ tim phì đại"
+            - "Xét vi mạch, co thắt: CFR, Holter, nghiệm pháp kích thích"
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          goi:
+            - "Còn hút thuốc; huyết áp, đường huyết, LDL-C chưa đạt"
+            - "Thiếu máu, cường giáp, rung nhĩ nhanh"
+          lam:
+            - "Điều trị từng yếu tố rồi đánh giá lại"
+      - name: "Biến chứng mới"
+        cells:
+          goi:
+            - "Cơn đổi tính chất, khó thở, loạn nhịp"
+          lam:
+            - "ECG, troponin, siêu âm tim; hướng hội chứng mạch vành cấp thì hội chẩn ngay"
+      - name: "Điều trị chưa đủ"
+        cells:
+          goi:
+            - "Còn đau sau 2–4 tuần; quên thuốc; nhịp nghỉ > 60 lần/phút"
+          lam:
+            - "Kiểm tra tuân thủ, chỉnh liều, phối hợp thuốc"
+            - "Thất bại điều trị nội khoa tối ưu: chụp mạch vành, xét tái thông"
+  - title: "Rà phác đồ"
+    columns:
+      - { id: can, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          can:
+            - "Thuốc lá, BMI < 23, vận động 30–60 phút, rượu < 100 g/tuần, tiêm cúm"
+            - "Statin, LDL-C, huyết áp, HbA1c"
+          sua:
+            - "LDL-C chưa đạt: tăng statin tối đa dung nạp, thêm ezetimibe, rồi ức chế PCSK9 nếu nguy cơ rất cao"
+            - "Có biến cố thứ hai trong 2 năm: hạ đích còn < 1,0 mmol/L"
+            - "Còn hút thuốc: tư vấn cai, thay thế nicotine"
+      - name: "Thuốc chính: chống đau"
+        cells:
+          can:
+            - "Nitroglycerin ngậm 0,3–0,6 mg mỗi 5 phút, tối đa 1,2 mg trong 15 phút"
+            - "Chẹn beta và/hoặc chẹn kênh calci"
+          sua:
+            - "Chưa kiểm soát: phối hợp chẹn beta với chẹn calci DHP, rồi thuốc hàng hai"
+            - "Nhịp ≤ 50–55: giảm hoặc ngưng thuốc giảm nhịp, dùng DHP, nitrate"
+            - "Rối loạn chức năng thất trái: ngưng verapamil, diltiazem"
+            - "Co thắt mạch vành: ngưng chẹn beta, dùng chẹn calci, nitrate tác dụng dài"
+      - name: "Thuốc chính: phòng biến cố"
+        cells:
+          can:
+            - "Aspirin 75–100 mg/ngày; không dung nạp thì clopidogrel 75 mg/ngày"
+            - "Sau stent: aspirin với clopidogrel 6 tháng"
+          sua:
+            - "Nguy cơ chảy máu đe dọa tính mạng: rút DAPT còn 1–3 tháng"
+            - "Nguy cơ xuất huyết tiêu hóa cao: thêm ức chế bơm proton"
+            - "Rung nhĩ có chỉ định theo CHA2DS2-VASc: thêm kháng đông, ưu tiên NOAC, chỉnh lại kháng tiểu cầu"
+      - name: "Dịch, hỗ trợ cơ quan"
+        cells:
+          can:
+            - "Sung huyết, phân suất tống máu, eGFR, kali"
+          sua:
+            - "Phân suất tống máu ≤ 40%: thêm ức chế men chuyển và chẹn beta nếu chưa có"
+            - "Sau nhồi máu, đã dùng hai thuốc trên, EF ≤ 35% kèm đái tháo đường hoặc suy tim: thêm spironolactone hoặc eplerenone"
+      - name: "Thuốc nền, tương tác"
+        cells:
+          can:
+            - "Thuốc ức chế PDE-5, omeprazole, thuốc ảnh hưởng CYP3A, thuốc kéo dài QT"
+          sua:
+            - "Có dùng PDE-5: không dùng nitrate"
+            - "Clopidogrel kèm omeprazole, esomeprazole: đổi thuốc ức chế bơm proton"
+            - "Ivabradine kèm rung nhĩ, verapamil hoặc diltiazem: ngưng ivabradine"
+            - "Parkinson: ngưng trimetazidine"
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          can:
+            - "Kết quả CCTA, CAG, FFR; vị trí và ngày đặt stent, cầu nối"
+          sua:
+            - "Nguy cơ cao mà chưa chụp mạch: hội chẩn tim mạch can thiệp"
+            - "Hẹp > 90%, FFR ≤ 0,8, thiếu máu > 10% hoặc EF ≤ 35% do mạch vành: cân nhắc tái thông"
+            - "Cần mổ ngoài tim sau stent: hoãn mổ chương trình, thường 6 tháng"
+      - name: "Mốc, người quyết định"
+        cells:
+          can:
+            - "Ngày biến cố, tái thông, khởi trị; bác sĩ điều trị, tim mạch can thiệp, lựa chọn của người bệnh"
+          sua:
+            - "Mới khởi trị: hẹn đánh giá đáp ứng sau 2–4 tuần"
+            - "< 1 năm: tái khám ít nhất 2 lần; rối loạn thất trái thì siêu âm lại sau 8–12 tuần"
+            - "> 1 năm: khám hằng năm, xét nghiệm mỗi 2 năm, siêu âm tim mỗi 3–5 năm"
+```
+
+### Ghi chú
+
+**Nguồn:** Chẩn đoán Bài 5 (và Bài 3, 4); Điều trị Bài 2 «Tiếp cận điều trị hội chứng mạch vành mạn»; TCVĐ.
+
+**Điểm cần đối chiếu**
+
+- Vùng thiếu máu nguy cơ cao: Bài 5 ghi > 10%, bài Điều trị Bảng 2.2 ghi ≥ 10%. Mình dùng > 10% vì khớp Lưu đồ 2.2.
+- Bảng 2.5 có hai dòng clopidogrel 3 tháng gần giống nhau nhưng khác mức khuyến cáo. Dòng sau có thể là 1 tháng*.
+- Đoạn PEGASUS ghi «prasugrel 90 hoặc 60 mg × 2», đúng ra là ticagrelor (khớp Bảng 2.6).
+
+**Cần kiểm chứng:** ngưỡng CFR và IMR; các mục có dấu * trong phần nhận bệnh (độc tính gan do statin, tổn thương thận do cản quang, biến chứng thủ thuật, tái hẹp).
+
+Bảng 1 và Bảng 3 của phần 1 chưa làm; nếu cần đủ bộ thì mình làm tiếp hai bảng này.
