@@ -771,3 +771,511 @@ sections:
 **Cần kiểm chứng:** các ý có dấu `*` ở mục A (bước 1 và 4), siêu âm Doppler ở mục B và câu về kiểm tra kali ngay từ đầu.
 
 **Bước tiếp theo:** còn Bảng 1 (xác định hội chứng và mức độ khẩn) là đủ bộ bốn bảng.
+
+## Ý nghĩa CLS
+
+```matrix
+title: "Tổn thương thận cấp: cận lâm sàng theo vai trò"
+filters: [cls]
+cellStyle: fill
+layout: { min: 720 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu, phết máu"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh vi mạch huyết khối không? Thiếu máu, giảm tiểu cầu, mảnh vỡ hồng cầu → hướng HUS/TTP, làm thêm LDH" }
+            - { cls: td, t: "Có biến chứng thiếu máu, xuất huyết không? Hemoglobin giảm dần → tìm chảy máu, tán huyết, pha loãng" }
+          thay:
+            - "Thiếu máu do suy thận thường xuất hiện từ tuần thứ 2, không đủ để phân biệt nguyên nhân"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Có gợi ý viêm thận mô kẽ cấp không? Bạch cầu ái toan máu tăng, đi cùng thuốc mới dùng → ủng hộ, xét sinh thiết" }
+            - { cls: td, t: "Có nhiễm khuẩn không? Bạch cầu tăng kèm sốt → cấy bệnh phẩm, tìm ổ nhiễm*" }
+          thay:
+            - "Tăng bạch cầu ái toan chỉ có giá trị gợi ý"
+      - name: "Tiểu cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Giảm tiểu cầu có đi cùng thiếu máu tán huyết không? → hướng HUS/TTP" }
+          thay:
+            - "Số lượng bình thường không loại trừ chảy máu do rối loạn chức năng tiểu cầu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "AST, ALT, bilirubin, INR"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh gan nền không? Bằng chứng xơ gan → xét hội chứng gan thận bên cạnh trước thận, hoại tử ống thận, sau thận*" }
+          thay:
+            - "Không tự xác định hội chứng gan thận, cần đủ tiêu chuẩn ICA"
+      - name: "Albumin máu"
+        cells:
+          y:
+            - { cls: pb, t: "Có giảm thể tích tuần hoàn hiệu quả do giảm albumin không? Albumin thấp → nghĩ xơ gan, hội chứng thận hư" }
+          thay: "chưa nêu"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Creatinin máu"
+        cells:
+          y:
+            - { cls: cd, t: "Có tổn thương thận cấp không? Tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần mức cơ bản trong 7 ngày → đạt tiêu chuẩn KDIGO 2012" }
+            - { cls: td, t: "Nặng lên hay hồi phục? Xu hướng qua các lần đo → phân giai đoạn lại, xét điều trị thay thế thận" }
+          thay:
+            - "Tăng chậm nên eGFR ước đoán cao hơn thực tế"
+            - "Người đái tháo đường dùng ức chế hệ renin-angiotensin: tăng đến 30%, không giảm thể tích, chưa hẳn là tổn thương cấp"
+      - name: "BUN, urê máu"
+        cells:
+          y:
+            - { cls: pb, t: "Trước thận hay hoại tử ống thận? BUN/creatinin > 20 gợi ý trước thận; 10–15 gợi ý hoại tử ống thận" }
+            - { cls: td, t: "Có hội chứng urê huyết không? BUN > 100 mg/dL kèm triệu chứng → xét điều trị thay thế thận" }
+          thay:
+            - "Xuất huyết tiêu hóa, tăng dị hóa đạm làm BUN tăng nhiều hơn creatinin"
+      - name: "Kali máu"
+        cells:
+          y:
+            - { cls: td, t: "Có tăng kali đe dọa tính mạng không? Kali tăng → làm điện tâm đồ và xử trí ngay" }
+            - { cls: td, t: "Thể không thiểu niệu do thuốc có hạ kali không? → bù và rà thuốc" }
+          thay:
+            - "Mức nhẹ có thể không có triệu chứng"
+      - name: "Natri máu"
+        cells:
+          y:
+            - { cls: td, t: "Có rối loạn natri không? Hạ natri khi thiểu niệu, tăng natri khi đa niệu → chỉnh lượng và loại dịch" }
+          thay: "chưa nêu"
+      - name: "Calci, phospho, magne"
+        cells:
+          y:
+            - { cls: td, t: "Có biến chứng chuyển hóa không? Phospho, magne tăng, calci giảm → chỉnh chế độ ăn, thuốc" }
+            - { cls: pb, t: "Cấp hay mạn? Rối loạn calci, phospho kèm PTH tăng ủng hộ bệnh thận mạn" }
+          thay:
+            - "Tổn thương thận cấp cũng có thể tăng phospho, hạ calci"
+      - name: "Acid uric máu"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh thận do urat, ly giải bướu không? Acid uric tăng nhiều kèm kali, phospho tăng → hướng ly giải bướu" }
+          thay:
+            - "Tăng nhẹ thường gặp, không có ý nghĩa lâm sàng"
+      - name: "Tổng phân tích nước tiểu"
+        cells:
+          y:
+            - { cls: pb, t: "Tổn thương ở đâu? Protein, hồng cầu → cầu thận; bạch cầu → mô kẽ, nhiễm khuẩn" }
+            - { cls: pb, t: "Có sắc tố niệu không? Máu dương tính nhưng không thấy hồng cầu → myoglobin, hemoglobin" }
+          thay:
+            - "Có thể bình thường trong HUS/TTP, tăng huyết áp ác tính"
+      - name: "Soi cặn lắng"
+        cells:
+          y:
+            - { cls: pb, t: "Trước thận, hoại tử ống thận hay cầu thận? Sạch, trụ trong → trước thận; trụ hạt nâu bùn → hoại tử ống thận; trụ hồng cầu → cầu thận, viêm mạch" }
+          thay:
+            - "Cặn lắng sạch còn gặp trong sau thận, tắc mạch, HUS/TTP, viêm mạch"
+            - "Bạch cầu ái toan niệu ít giá trị chẩn đoán"
+      - name: "Chỉ số sinh hóa niệu"
+        sub: "FENa, Na niệu, thẩm thấu, tỉ trọng"
+        cells:
+          y:
+            - { cls: pb, t: "Ống thận còn tái hấp thu không (người thiểu niệu)? FENa < 1%, Na niệu < 20 mmol/L, thẩm thấu > 500 → trước thận; FENa > 2%, Na niệu > 40 mmol/L → hoại tử ống thận" }
+            - { cls: pb, t: "Đã dùng lợi tiểu? FEUrea < 35% gợi ý trước thận, > 50% gợi ý hoại tử ống thận" }
+          thay:
+            - "Lợi tiểu làm FENa > 1%; thuốc cản quang, ly giải cơ, nhiễm khuẩn huyết sớm có thể cho FENa < 1%"
+            - "Kém tin cậy khi có bệnh thận mạn nền"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Siêu âm thận, bàng quang"
+        cells:
+          y:
+            - { cls: pb, t: "Có tắc nghẽn không? Thận ứ nước, sỏi, u; tồn lưu từ 100–150 mL → nghĩ tắc đường thoát bàng quang, giải áp" }
+            - { cls: pb, t: "Cấp hay mạn? Thận teo, mất giới hạn vỏ tủy → nghĩ có bệnh thận mạn" }
+          thay:
+            - "Có thể bỏ sót tắc nghẽn khi giảm thể tích, xơ hóa sau phúc mạc, khối u bao quanh"
+      - name: "X quang bụng (KUB)"
+        cells:
+          y:
+            - { cls: pb, t: "Có sỏi cản quang gây tắc không? → định hướng giải quyết tắc nghẽn" }
+          thay:
+            - "Phối hợp siêu âm, CT khi cần định vị"
+      - name: "CT hệ niệu"
+        cells:
+          y:
+            - { cls: pb, t: "Nguyên nhân tắc là gì? Sỏi, u chèn ép, di căn → chọn can thiệp" }
+          thay:
+            - "Thuốc cản quang nên tránh; chỉ cân nhắc khi lợi ích rõ"
+      - name: "MRI mạch thận"
+        cells:
+          y:
+            - { cls: pb, t: "Có hẹp động mạch thận không? → hội chẩn can thiệp mạch" }
+          thay:
+            - "Gadolinium có nguy cơ gây xơ hóa hệ thống do thận, hạn chế tối đa khi tổn thương nặng"
+      - name: "X quang ngực"
+        cells:
+          y:
+            - { cls: td, t: "Có phù phổi, viêm phổi không? → chỉnh dịch, xét lợi tiểu hoặc siêu lọc, tìm ổ nhiễm*" }
+          thay: "chưa nêu"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Điện tâm đồ"
+        cells:
+          y:
+            - { cls: td, t: "Tim đã bị ảnh hưởng chưa? Loạn nhịp, dấu tăng kali, QT dài → xử trí ngay" }
+          thay:
+            - "Bình thường không loại trừ tăng kali máu*"
+      - name: "Khí máu, khoảng trống anion"
+        cells:
+          y:
+            - { cls: td, t: "Toan nặng không? pH < 7,2 → xét bicarbonat; không đáp ứng → điều trị thay thế thận" }
+          thay: "chưa nêu"
+      - name: "CPK, myoglobin, hemoglobin niệu"
+        cells:
+          y:
+            - { cls: pb, t: "Có độc chất nội sinh không? CPK tăng kèm myoglobin niệu → ly giải cơ; hemoglobin niệu → tán huyết" }
+          thay: "chưa nêu"
+      - name: "LDH"
+        cells:
+          y:
+            - { cls: pb, t: "Có tán huyết vi mạch không? LDH tăng kèm mảnh vỡ hồng cầu, giảm tiểu cầu → hướng HUS/TTP" }
+          thay:
+            - "Đơn độc không đủ chẩn đoán"
+      - name: "Cấy máu, cấy nước tiểu"
+        cells:
+          y:
+            - { cls: cd, t: "Nhiễm khuẩn có là nguyên nhân không? Cấy dương tính, bệnh cảnh phù hợp → viêm đài bể thận, nhiễm khuẩn huyết; chỉnh kháng sinh" }
+          thay: "chưa nêu"
+      - name: "Huyết thanh miễn dịch"
+        sub: "C3, C4, ANA, anti-dsDNA, ANCA, anti-GBM, ASO"
+        cells:
+          y:
+            - { cls: pb, t: "Bệnh cầu thận nào khi có trụ hồng cầu, protein niệu? Kiểu bổ thể và kháng thể → định hướng, xét ức chế miễn dịch" }
+          thay:
+            - "Chỉ làm theo bối cảnh; có thể cần sinh thiết thận"
+      - name: "HBsAg, anti-HCV, anti-HIV, cryoglobulin"
+        cells:
+          y:
+            - { cls: pb, t: "Bệnh cầu thận có thứ phát do virus không? → điều trị nguyên nhân*" }
+          thay: "chưa nêu"
+      - name: "Điện di protein máu, niệu"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh thận do đa u tủy không? Protein đơn dòng → hội chẩn huyết học, xét sinh thiết" }
+          thay: "chưa nêu"
+      - name: "Soi đáy mắt"
+        cells:
+          y:
+            - { cls: pb, t: "Có tăng huyết áp ác tính không? Xuất huyết võng mạc, phù gai → kiểm soát huyết áp cấp" }
+          thay: "chưa nêu"
+      - name: "Dấu ấn sinh học"
+        sub: "cystatin C, NGAL, KIM-1"
+        cells:
+          y:
+            - { cls: pb, t: "Được đề xuất để phát hiện sớm, phân biệt nguyên nhân, tiên lượng" }
+          thay:
+            - "Chưa được lượng giá để dùng thường quy"
+      - name: "Sinh thiết thận"
+        cells:
+          y:
+            - { cls: cd, t: "Có bệnh tại thận cần điều trị đặc hiệu không? Đã loại trừ trước thận, sau thận, độc chất, thiếu máu → xác định bằng mô học" }
+          thay:
+            - "Đa số trường hợp không cần"
+```
+
+## Phần 2: Nhận bệnh và theo dõi
+
+Trước khi dùng cho ca thật, cần xóa họ tên, số hồ sơ, địa chỉ.
+
+### A. Rà soát chẩn đoán chuyển đến
+
+1. Có đúng tổn thương thận cấp, mức cơ bản là bao nhiêu? → Bảng 1, mục A.
+2. Còn tình trạng đe dọa tính mạng không? → Bảng 1, mục B.
+3. Trước, tại hay sau thận, đã loại trừ tắc nghẽn chưa? → Bảng 2, tab Vị trí.
+4. Giai đoạn KDIGO và thể tích nước tiểu lúc nhận? → Bảng 2, tab KDIGO.
+5. Bệnh nguyên đã đủ căn cứ chưa? → Bảng 2, tab Tại thận.
+6. Còn khả năng nào chưa loại trừ? → Bảng 3.
+7. Bệnh đồng mắc, yếu tố thúc đẩy đã ghi đủ chưa? → Bảng 4.
+
+### B. Bảng 1: Rà soát bất thường
+
+```matrix
+title: "Nhận bệnh: đáp ứng, thuyên giảm, biến chứng"
+note: "Mốc giờ tính từ lúc khởi phát và lúc bắt đầu điều trị. Đọc xu hướng và khám lại, không dựa vào một trị số."
+cellStyle: fill
+layout: { head: 92, min: 640 }
+sections:
+  - title: "Lâm sàng"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Sinh hiệu, nước tiểu"
+        cells:
+          do:
+            - { t: "Huyết động ổn, nước tiểu tăng dần, cân nặng hợp với cân bằng dịch*" }
+          bt:
+            - { t: "Tụt huyết áp, vô niệu" }
+            - { t: "Đa niệu (có thể 4–5 L/ngày) kèm mạch nhanh, hạ huyết áp tư thế" }
+          bc:
+            - { t: "Điều trị: giảm thể tích do bù không đủ khi đa niệu" }
+            - { t: "Bệnh: sốc, nhiễm khuẩn, tắc nghẽn" }
+      - name: "Triệu chứng chính"
+        cells:
+          do:
+            - { t: "Hết buồn nôn, ăn được, tỉnh táo*" }
+          bt:
+            - { t: "Lơ mơ, co giật" }
+            - { t: "Đau ngực, khó thở, nôn nhiều, đi tiêu phân đen" }
+          bc:
+            - { t: "Bệnh: hội chứng urê huyết, hạ natri máu, xuất huyết tiêu hóa" }
+            - { t: "Điều trị: rối loạn natri do dịch truyền" }
+      - name: "Dấu khám"
+        cells:
+          do:
+            - { t: "Giảm phù, tĩnh mạch cổ không nổi, phổi giảm ran*" }
+          bt:
+            - { t: "Ran ẩm tăng, tĩnh mạch cổ nổi, tiếng cọ màng tim" }
+            - { t: "Môi lưỡi khô, tĩnh mạch cổ xẹp" }
+          bc:
+            - { t: "Bệnh: quá tải do thiểu niệu, viêm màng ngoài tim" }
+            - { t: "Điều trị: quá tải do truyền dịch, giảm thể tích do lợi tiểu hoặc siêu lọc" }
+      - name: "Ống thông, dẫn lưu"
+        cells:
+          do:
+            - { t: "Thông tiểu, dẫn lưu chảy đều; chân catheter sạch*" }
+          bt:
+            - { t: "Nước tiểu giảm đột ngột: kiểm tra tắc thông tiểu ngay" }
+            - { t: "Sốt, đỏ hoặc chảy máu chân catheter lọc máu" }
+          bc:
+            - { t: "Điều trị: nhiễm khuẩn, chảy máu do catheter; tắc thông" }
+      - name: "Hô hấp, cơ quan khác"
+        cells:
+          do:
+            - { t: "SpO2 ổn, giảm nhu cầu oxy*" }
+          bt:
+            - { t: "Suy hô hấp, ho ra máu" }
+            - { t: "Yếu cơ, dị cảm, vọp bẻ" }
+            - { t: "Sốt, ho đàm, tiểu đục" }
+          bc:
+            - { t: "Bệnh: phù phổi, hội chứng phổi thận, rối loạn kali, calci" }
+            - { t: "Điều trị: nhiễm khuẩn bệnh viện" }
+  - title: "Tổng phân tích tế bào máu"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Ba dòng tế bào"
+        cells:
+          do:
+            - { t: "Hemoglobin, tiểu cầu ổn; bạch cầu về bình thường*" }
+          bt:
+            - { t: "Hemoglobin giảm nhanh" }
+            - { t: "Giảm tiểu cầu, bạch cầu tăng mới" }
+          bc:
+            - { t: "Bệnh: xuất huyết, tán huyết, nhiễm khuẩn" }
+            - { t: "Điều trị: pha loãng máu, mất máu khi lọc máu*" }
+  - title: "Đánh giá chức năng gan"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Men gan, bilirubin, albumin"
+        sub: "khi có bệnh gan hoặc sốc"
+        cells:
+          do:
+            - { t: "Ổn định hoặc cải thiện*" }
+          bt:
+            - { t: "Men gan, bilirubin tăng; albumin giảm thêm*" }
+          bc:
+            - { t: "Bệnh: gan thiếu máu, suy đa cơ quan*" }
+            - { t: "Điều trị: độc gan do thuốc*" }
+  - title: "Chức năng thận và điện giải"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Creatinin, BUN"
+        cells:
+          do:
+            - { t: "Giảm dần, hướng về mức cơ bản" }
+          bt:
+            - { t: "BUN > 100 mg/dL hoặc creatinin > 10 mg/dL: xét lọc máu ngay" }
+            - { t: "Tiếp tục tăng, hoặc giảm rồi tăng lại" }
+          bc:
+            - { t: "Bệnh: nguyên nhân còn tiếp diễn" }
+            - { t: "Điều trị: thuốc độc thận, giảm thể tích" }
+      - name: "Kali, natri"
+        cells:
+          do:
+            - { t: "Trong giới hạn, không cần xử trí lặp lại*" }
+          bt:
+            - { t: "Tăng kali hoặc hạ natri nặng" }
+            - { t: "Hạ kali, tăng natri khi đa niệu" }
+          bc:
+            - { t: "Bệnh: thiểu niệu, ly giải tế bào" }
+            - { t: "Điều trị: dịch nhược trương, lợi tiểu, thuốc giữ kali" }
+      - name: "Toan kiềm, calci, phospho"
+        cells:
+          do:
+            - { t: "pH, bicarbonat cải thiện; calci, phospho ổn*" }
+          bt:
+            - { t: "pH < 7,2" }
+            - { t: "Phospho tăng, calci giảm có triệu chứng" }
+          bc:
+            - { t: "Bệnh: nhiễm khuẩn huyết, toan ceton, ly giải cơ" }
+            - { t: "Điều trị: kiềm chuyển hóa, quá tải dịch do bicarbonat" }
+  - title: "Hình ảnh học"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Siêu âm, X quang ngực"
+        cells:
+          do:
+            - { t: "Hết ứ nước, phổi sáng hơn*" }
+          bt:
+            - { t: "Phù phổi" }
+            - { t: "Ứ nước còn hoặc tái phát" }
+          bc:
+            - { t: "Bệnh: quá tải, tắc nghẽn chưa giải quyết" }
+            - { t: "Điều trị: tắc dẫn lưu, tràn khí sau đặt catheter tĩnh mạch trung tâm*" }
+  - title: "Xét nghiệm"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bt, label: "Bất thường cần bắt", dot: red }
+      - { id: bc, label: "Nghĩ do biến chứng", dot: amber }
+    rows:
+      - name: "Điện tâm đồ, cấy, nước tiểu"
+        cells:
+          do:
+            - { t: "Nhịp ổn, cấy âm tính, cặn lắng sạch dần*" }
+          bt:
+            - { t: "Loạn nhịp, dấu tăng kali, QT dài" }
+            - { t: "Cấy dương tính, trụ mới xuất hiện" }
+          bc:
+            - { t: "Bệnh: rối loạn điện giải, nhiễm khuẩn huyết" }
+            - { t: "Điều trị: nhiễm khuẩn từ catheter, thông tiểu" }
+```
+
+### C. Bảng 2: Không đỡ và rà phác đồ
+
+```matrix
+title: "Không đỡ và rà phác đồ"
+note: "Cần theo dõi bằng gì: xem vai trò «Theo dõi» ở Bảng 5 phần 1."
+cellStyle: fill
+layout: { min: 600 }
+sections:
+  - title: "1. Vì sao không đỡ"
+    columns:
+      - { id: gy, label: "Gợi ý" }
+      - { id: vl, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          gy:
+            - { t: "Diễn tiến không hợp thể đã ghi; có trụ hồng cầu, ho ra máu" }
+            - { t: "Thận teo, creatinin cao từ trước" }
+          vl:
+            - { t: "Mở lại Bảng 3; hội chẩn thận, xét sinh thiết" }
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          gy:
+            - { t: "Còn giảm tưới máu, nhiễm khuẩn, tắc nghẽn, thuốc độc thận" }
+          vl:
+            - { t: "Tối ưu huyết động, kiểm soát ổ nhiễm, giải áp, ngưng thuốc" }
+      - name: "Biến chứng mới"
+        cells:
+          gy:
+            - { t: "Đang hồi phục rồi creatinin tăng lại" }
+          vl:
+            - { t: "Tìm giảm thể tích khi đa niệu, nhiễm khuẩn, độc chất mới" }
+      - name: "Điều trị chưa đủ"
+        cells:
+          gy:
+            - { t: "Còn quá tải, toan, tăng kali dù đã điều trị nội" }
+          vl:
+            - { t: "Xét điều trị thay thế thận (AEIOU)" }
+  - title: "2. Rà phác đồ"
+    columns:
+      - { id: kt, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          kt:
+            - { t: "Nguồn mất dịch, ổ nhiễm, tắc nghẽn, độc chất" }
+          sua:
+            - { t: "Còn tác nhân → ngưng hoặc giải quyết ngay" }
+      - name: "Thuốc chính"
+        sub: "theo biến chứng"
+        cells:
+          kt:
+            - { t: "Kali: calci gluconat hoặc clorid 1 g; insulin thường 10 đơn vị với 50 mL dextrose 50%; đồng vận beta, lợi tiểu quai" }
+            - { t: "Toan: bicarbonat khi pH < 7,2, đích bicarbonat > 15 mmol/L" }
+          sua:
+            - { t: "Kali còn cao → lặp đánh giá, xét lọc máu" }
+            - { t: "Hạ đường huyết sau insulin → bù glucose, theo dõi đường huyết*" }
+            - { t: "Quá tải do bicarbonat → ngưng, xét lọc máu" }
+      - name: "Dịch, hỗ trợ cơ quan"
+        cells:
+          kt:
+            - { t: "Loại dịch theo dịch đã mất; cân bằng xuất nhập; vận mạch" }
+          sua:
+            - { t: "Quá tải → hạn chế muối nước, lợi tiểu, siêu lọc" }
+            - { t: "Đa niệu, thiếu dịch → tăng bù dịch, điện giải" }
+            - { t: "Hạ natri → hạn chế nước, dịch nhược trương" }
+      - name: "Thuốc nền, tương tác"
+        cells:
+          kt:
+            - { t: "NSAIDs, ức chế men chuyển, chẹn thụ thể, aminoglycosid, lợi tiểu giữ kali, thuốc chứa magne" }
+            - { t: "Liều và khoảng cách liều theo chức năng thận" }
+          sua:
+            - { t: "Còn thuốc độc thận → ngưng hoặc thay" }
+            - { t: "Chức năng thận đổi → chỉnh liều lại; không chỉ dựa eGFR" }
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          kt:
+            - { t: "Thông tiểu, giải áp, catheter lọc máu, sinh thiết" }
+          sua:
+            - { t: "Catheter nghi nhiễm → đánh giá rút, cấy*" }
+            - { t: "Không còn chỉ định → rút sớm*" }
+      - name: "Mốc, người quyết định"
+        cells:
+          kt:
+            - { t: "Giờ đánh giá lại, ngưỡng gọi, bác sĩ phụ trách*" }
+            - { t: "Dinh dưỡng 20–30 kcal/kg/ngày, đủ đạm" }
+          sua:
+            - { t: "Không đạt mục tiêu ở mốc hẹn → báo bác sĩ điều trị, hội chẩn thận*" }
+```
+
+### Ghi chú
+
+**Nguồn:** sách Chẩn đoán, Bài 17; sách Điều trị, Bài 22 và phần tổn thương thận cấp ở người đái tháo đường.
+
+**Nguồn không thống nhất:**
+
+- Hoại tử ống thận cấp: Bảng 17.3 ghi FENa > 1%, Bảng 17.4 và 22.4 ghi > 2%. Tôi dùng > 2% để phân biệt, còn 1–2% coi là vùng không phân định*.
+- Áp lực thẩm thấu niệu trong hoại tử ống thận: khoảng 300 (Bài 17) hoặc < 350 (Bài 22).
+- Bảng 22.5 gợi ý dung dịch keo, trong khi chỗ khác trong sách Điều trị cảnh báo dextran, gelatin tăng nguy cơ tổn thương thận cấp. Tôi không đưa dung dịch keo vào bảng.
+
+**Cần kiểm chứng:**
+
+- Các ý có dấu `*`, nhất là cột «Đang đỡ» vì tài liệu không nêu tiêu chuẩn đáp ứng.
+- Calci clorid và calci gluconat cùng 1 g không tương đương: clorid chứa calci nguyên tố khoảng gấp 3*.
+- Bảng 22.5 khuyên acetylcystein dự phòng bệnh thận do cản quang. Nghiên cứu mới hơn không thấy lợi ích*.

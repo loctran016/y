@@ -658,3 +658,379 @@ sections:
 **Thể không lập cột:** viêm dạ dày, ợ nóng chức năng, loét do bệnh Crohn. Biến chứng loét đã đặt ở Bảng 1 B.
 
 **Bước tiếp theo:** có thể tách riêng ma trận «biến chứng loét dạ dày – tá tràng» nếu bạn muốn ôn sâu phần cấp cứu.
+
+File `nhan-benh` trong project khác bản bạn gửi lúc nãy (bản gửi có thêm quy tắc xu hướng và «Phải sửa khi»), nên phần 2 mình theo bản bạn gửi.
+
+## Bảng 5. Cận lâm sàng theo vai trò
+
+```matrix
+title: "Bảng 5. Cận lâm sàng theo vai trò"
+filters: [cls]
+layout: { head: 92, min: 640 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu (Hb, Hct, MCV)"
+        cells:
+          y:
+            - { cls: td, t: "Có mất máu và còn tiếp diễn không? Hb, Hct giảm qua các lần đo → đánh giá lại xuất huyết ngay" }
+            - { cls: pb, t: "Có mất máu mạn không? Thiếu máu thiếu sắt → dấu cảnh báo, tìm loét chảy rỉ rả hoặc ung thư" }
+          thay:
+            - "Giờ đầu chưa phản ánh đúng lượng máu mất; dựa vào mạch, huyết áp (TCVĐ, Bài 7)"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: td, t: "Có biến chứng kèm nhiễm khuẩn không? Bạch cầu tăng cùng đau bụng, sốt → tìm thủng, viêm phổi hít*" }
+          thay: "chưa nêu"
+      - name: "Tiểu cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh gan nền không? Tiểu cầu giảm → nghĩ xơ gan, chảy máu do tăng áp cửa (Bài 12)" }
+          thay: "chưa nêu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "AST, ALT, bilirubin"
+        cells:
+          y:
+            - { cls: pb, t: "Đau thượng vị có do gan mật không? Men gan, bilirubin tăng → chuyển hướng bệnh gan mật (Bài 10, 11)" }
+          thay:
+            - "Mức tăng men gan tương quan kém với mức tổn thương (Bài 10)"
+      - name: "Albumin"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh gan mạn làm đổi nguồn chảy máu không? Albumin giảm → nghĩ xơ gan, giãn tĩnh mạch (Bài 12)" }
+          thay:
+            - "Giảm còn do suy dinh dưỡng, mất qua thận hoặc ruột (Bài 10)"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "BUN, creatinin"
+        cells:
+          y:
+            - { cls: td, t: "Đã có tổn thương thận cấp chưa? Creatinin tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần nền trong 7 ngày → rà dịch và thuốc (Bài 17)" }
+            - { cls: pb, t: "BUN tăng không tương xứng creatinin? → giảm tưới máu hoặc máu trong ống tiêu hóa*" }
+          thay:
+            - "BUN/creatinin > 20 cũng gặp ở tổn thương thận cấp trước thận (Bài 17)"
+      - name: "Natri, kali, clo, magnesi"
+        cells:
+          y:
+            - { cls: td, t: "Nôn, tiêu chảy hoặc PPI kéo dài có gây rối loạn không? Hạ kali, hạ magnesi → bù, theo dõi nhịp tim*" }
+          thay: "chưa nêu"
+      - name: "Calci máu"
+        cells:
+          y:
+            - { cls: pb, t: "Có gợi ý Zollinger–Ellison hoặc nguyên nhân chuyển hóa không? Loét hay khó tiêu kèm tăng calci → định lượng gastrin, xét cường cận giáp" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Nội soi tiêu hóa trên"
+        cells:
+          y:
+            - { cls: cd, t: "Có loét hoặc viêm thực quản trào ngược không? Mất chất qua lớp cơ niêm, vết trợt theo Los Angeles → xác lập chẩn đoán" }
+            - { cls: pb, t: "Loét lành hay ung thư? Bờ dày, nhô cao, nếp niêm mạc cụt → sinh thiết" }
+            - { cls: td, t: "Còn chảy máu, loét đã lành chưa? Forrest, máu đang chảy, ổ loét nhỏ dần khoảng 3 mm mỗi tuần → can thiệp hoặc đổi hướng" }
+          thay:
+            - "Độ nhạy với loét khoảng 90%, tùy vị trí và người soi"
+            - "Chỉ khoảng 1/3 bệnh trào ngược có tổn thương: bình thường không loại trừ"
+            - "Không soi an toàn được: X-quang dạ dày cản quang"
+      - name: "X-quang dạ dày cản quang"
+        cells:
+          y:
+            - { cls: cd, t: "Có loét không khi không soi được? Ổ đọng thuốc → nghĩ loét; loét dạ dày cần nội soi loại trừ ung thư*" }
+          thay:
+            - "Đối quang kép phát hiện khoảng 80% loét tá tràng"
+            - "Dương tính giả do baryt đọng giữa nếp niêm mạc"
+            - "Không dùng baryt khi nghi thủng (Bài 10)"
+      - name: "X-quang thực quản cản quang"
+        cells:
+          y:
+            - { cls: pb, t: "Trào ngược hay rối loạn vận động? Hình ảnh co thắt tâm vị, co thắt lan tỏa → chuyển hướng" }
+          thay: "chưa nêu"
+      - name: "X-quang ngực, bụng không chuẩn bị"
+        cells:
+          y:
+            - { cls: td, t: "Loét đã thủng chưa? Liềm hơi dưới hoành → hội chẩn ngoại khẩn*" }
+          thay:
+            - "Phim ngực thẳng thấy liềm hơi tốt hơn phim bụng (Bài 10)"
+      - name: "CT bụng"
+        cells:
+          y:
+            - { cls: td, t: "Có thủng không? Khí, dịch ngoài lòng ống → xử trí ngoại khoa khẩn*" }
+            - { cls: pb, t: "Đau do bệnh khác không, u gastrin ở đâu? Tổn thương mật tụy, khối trong tam giác u gastrin → đổi hướng hoặc định vị" }
+          thay:
+            - "Xạ hình somatostatin nhạy hơn CT khi tìm u gastrin"
+      - name: "MRI"
+        cells:
+          y:
+            - { cls: pb, t: "U gastrin ở đâu? Khối ở tụy, gan → định vị và đánh giá lan rộng*" }
+          thay:
+            - "Kém nhạy hơn xạ hình somatostatin"
+      - name: "Siêu âm bụng"
+        cells:
+          y:
+            - { cls: pb, t: "Có bệnh gan mật tụy giải thích đau không? Sỏi mật, tổn thương gan, tụy → đổi hướng" }
+          thay:
+            - "Ít vai trò với bệnh ống tiêu hóa"
+            - "Bụng nhiều hơi làm khó khảo sát (Bài 10)"
+      - name: "Siêu âm nội soi"
+        cells:
+          y:
+            - { cls: pb, t: "U gastrin ở đâu? Khối ở đầu, thân tụy, thành tá tràng → định vị, phân giai đoạn" }
+          thay:
+            - "Phối hợp xạ hình somatostatin: độ nhạy 93%"
+      - name: "Xạ hình thụ thể somatostatin"
+        cells:
+          y:
+            - { cls: pb, t: "U gastrin ở đâu? Ổ tăng bắt xạ → định vị u" }
+          thay:
+            - "Chưa có ở Việt Nam"
+      - name: "Chụp mạch máu"
+        cells:
+          y:
+            - { cls: td, t: "Chảy máu không kiểm soát được từ đâu? Thuốc thoát mạch → định vị, thuyên tắc (Bài 10)" }
+            - { cls: pb, t: "Đau sau ăn có do thiếu máu ruột mạn không? Hẹp động mạch mạc treo → đổi hướng" }
+          thay:
+            - "Chỉ thấy thoát mạch khi tốc độ chảy ≥ 0,5–1 mL/phút (Bài 10)"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Urease nhanh"
+        cells:
+          y:
+            - { cls: cd, t: "Loét có do H. pylori không? Dương tính trên mẫu sinh thiết → ghi nguyên nhân loét" }
+          thay:
+            - "Độ nhạy 80–95%, độ đặc hiệu 95–100%"
+            - "PPI, kháng sinh, bismuth gây âm tính giả"
+            - "Loét chảy máu mà âm tính: thêm xét nghiệm khác"
+      - name: "Mô bệnh học"
+        cells:
+          y:
+            - { cls: cd, t: "Có ung thư, Barrett không? Tế bào ác tính, biến đổi biểu mô thực quản → xác lập chẩn đoán" }
+            - { cls: cd, t: "Có H. pylori không? Thấy vi khuẩn → ghi nguyên nhân" }
+            - { cls: pb, t: "Có viêm thực quản bạch cầu ái toan không? Thâm nhiễm ái toan → đổi hướng" }
+          thay:
+            - "Với H. pylori: độ nhạy 80–90%, độ đặc hiệu > 95%, tùy người đọc và cách nhuộm"
+            - "Không giúp xác lập bệnh trào ngược"
+      - name: "Nuôi cấy H. pylori"
+        cells:
+          y:
+            - { cls: td, t: "Còn nhạy kháng sinh nào? Sau 2 lần tiệt trừ thất bại, làm kháng sinh đồ → chọn kháng sinh" }
+          thay:
+            - "Độ nhạy 83%, độ đặc hiệu 100%"
+            - "Tốn thời gian, đắt, tùy kinh nghiệm"
+      - name: "Hơi thở C13 hoặc C14"
+        cells:
+          y:
+            - { cls: cd, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
+            - { cls: td, t: "Đã tiệt trừ được chưa? Âm tính sau khi ngưng thuốc đủ lâu → đạt" }
+          thay:
+            - "Độ nhạy, độ đặc hiệu đều > 90%"
+            - "Ngưng kháng sinh, bismuth ≥ 4 tuần; PPI ≥ 2 tuần"
+            - "C14 mang liều phóng xạ thấp"
+      - name: "Kháng nguyên trong phân"
+        cells:
+          y:
+            - { cls: cd, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
+            - { cls: td, t: "Đã tiệt trừ được chưa? Âm tính đúng điều kiện → đạt" }
+          thay:
+            - "Độ nhạy, độ đặc hiệu đều > 90%"
+            - "Kiểm tra sau tiệt trừ kém chính xác hơn hơi thở"
+            - "Ngưng kháng sinh ≥ 8 tuần"
+      - name: "Huyết thanh H. pylori"
+        cells:
+          y:
+            - { t: "Đã từng phơi nhiễm chưa? Kháng thể dương tính → chỉ để tầm soát, cần xét nghiệm khác khẳng định hiện nhiễm" }
+          thay:
+            - "Độ nhạy > 80%, độ đặc hiệu > 90%"
+            - "Không dùng sau điều trị tiệt trừ"
+      - name: "Đo pH thực quản 24 giờ"
+        cells:
+          y:
+            - { cls: cd, t: "Triệu chứng còn dù dùng PPI có do trào ngược acid không? Phơi nhiễm acid bất thường → xác nhận*" }
+          thay:
+            - "Không chỉ định thường quy, chỉ một số cơ sở trong nước thực hiện"
+      - name: "Đo trở kháng thực quản"
+        cells:
+          y:
+            - { cls: pb, t: "Nội soi bình thường, nuốt nghẹn: có phải trào ngược không? Các đợt trào ngược gắn với triệu chứng → ủng hộ*" }
+          thay:
+            - "Không chỉ định thường quy"
+      - name: "Đo áp lực thực quản"
+        cells:
+          y:
+            - { cls: pb, t: "Có rối loạn vận động giống trào ngược không? Kiểu co thắt tâm vị → chuyển hướng*" }
+          thay: "chưa nêu"
+      - name: "Gastrin đói và pH dạ dày"
+        cells:
+          y:
+            - { cls: cd, t: "Có Zollinger–Ellison không? Gastrin > 1.000 pg/mL kèm pH < 2,0 → ủng hộ chẩn đoán, định vị u*" }
+          thay:
+            - "Độ nhạy của tiêu chuẩn thấp (bài ghi 5–9%)"
+            - "Khoảng 40% người bệnh có gastrin < 500 pg/mL, mức này kém đặc hiệu"
+            - "Ngưng PPI ≥ 1 tuần; tăng còn do viêm teo, suy thận, tắc dạ dày"
+      - name: "Kích thích secretin"
+        cells:
+          y:
+            - { cls: cd, t: "Gastrin chưa kết luận được? Đáp ứng dương tính với secretin → thiết lập Zollinger–Ellison" }
+          thay:
+            - "Độ nhạy cao, ít tác dụng phụ"
+            - "Chưa có ở Việt Nam"
+      - name: "Điện tâm đồ"
+        cells:
+          y:
+            - { cls: pb, t: "Đau ngực, thượng vị có do tim không? ST chênh, sóng T đảo mới → xử trí theo hội chứng mạch vành cấp (Bài 4)" }
+          thay:
+            - "Cần đo lặp lại khi còn đau (Bài 4)"
+      - name: "Troponin tim"
+        cells:
+          y:
+            - { cls: cd, t: "Có nhồi máu cơ tim không? Tăng và/hoặc giảm, ≥ 1 giá trị > bách phân vị 99, kèm bằng chứng thiếu máu → xác lập (Bài 4)" }
+            - { cls: lt, t: "Loại nhồi máu cơ tim được chưa? Đạt tiêu chuẩn loại trừ của phác đồ 0/1 hoặc 0/2 giờ → loại nhồi máu, chưa loại đau thắt ngực (Bài 4)" }
+          thay:
+            - "Ngưỡng tùy loại xét nghiệm"
+            - "Lấy quá sớm có thể chưa tăng (Bài 4)"
+      - name: "Đông máu (prothrombin, INR)"
+        cells:
+          y:
+            - { cls: pb, t: "Có rối loạn đông máu góp phần chảy máu không? INR tăng → tìm bệnh gan, thuốc kháng đông" }
+          thay:
+            - "Không đánh giá chính xác nguy cơ chảy máu ở xơ gan (Bài 10)"
+      - name: "Amylase, lipase"
+        cells:
+          y:
+            - { cls: pb, t: "Đau thượng vị có do tụy không? Men tụy tăng phù hợp lâm sàng → đổi hướng*" }
+          thay: "chưa nêu"
+      - name: "Đường huyết, TSH"
+        cells:
+          y:
+            - { cls: pb, t: "Khó tiêu có do bệnh toàn thân không? Đái tháo đường, bệnh tuyến giáp → điều chỉnh hướng tìm nguyên nhân" }
+          thay: "chưa nêu"
+```
+
+## Phần 2. Nhận bệnh và theo dõi tiếp
+
+Danh sách A và Bảng 1 ở bản trên giữ nguyên, chỉ mở thêm Bảng 5 ở bước 5 và 6. Bảng 2 xuất lại để dẫn sang mục theo dõi của Bảng 5.
+
+```matrix
+title: "Bảng 2. Không đỡ và rà phác đồ"
+layout: { head: 92, min: 640 }
+sections:
+  - title: "1. Vì sao không đỡ"
+    columns:
+      - { id: gy, label: "Gợi ý" }
+      - { id: vl, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          gy:
+            - "Ợ nóng không giảm dù dùng PPI, thực quản bình thường"
+            - "Đau liên quan gắng sức, hoặc có dấu cảnh báo"
+          vl:
+            - "Đau ngực chưa loại trừ mạch vành: xử trí ngay theo Bài 4"
+            - "Mở lại Bảng 3 và Bảng 5 phần 1 để xét lại chẩn đoán"
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          gy:
+            - "Còn H. pylori; còn dùng NSAID, aspirin"
+            - "Còn hút thuốc, rượu bia, thừa cân"
+            - "Loét kháng trị, vị trí lạ, kèm tiêu chảy"
+          vl:
+            - "Rà tiền căn thuốc và kết quả kiểm tra tiệt trừ"
+            - "Loét kháng trị: xét Zollinger–Ellison theo Bảng 2 phần 1"
+            - "Loét do stress: kiểm soát bệnh nền"
+      - name: "Biến chứng mới"
+        cells:
+          gy:
+            - "Nôn máu, phân đen trở lại; đau đột ngột"
+            - "Nôn sau ăn, nuốt khó"
+          vl:
+            - "Xử trí ngay theo Bảng 1 B phần 1, không chờ đủ mốc"
+            - "Hội chẩn khẩn nội soi hoặc ngoại khoa theo biến chứng*"
+      - name: "Điều trị chưa đủ"
+        cells:
+          gy:
+            - "Uống không đều, ngưng sớm"
+            - "Triệu chứng trở lại sau khi ngưng PPI"
+          vl:
+            - "Đối chiếu thuốc thực dùng và số ngày đã dùng"
+            - "Liều và thời gian chuẩn: chưa nêu"
+  - title: "2. Rà phác đồ"
+    columns:
+      - { id: ck, label: "Cần kiểm" }
+      - { id: ps, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          ck:
+            - "H. pylori đã được xét nghiệm đúng điều kiện chưa"
+            - "NSAID, aspirin còn dùng không"
+            - "Theo dõi: Bảng 5 phần 1, hàng hơi thở và kháng nguyên phân"
+          ps:
+            - "Loét có H. pylori dương tính chưa điều trị: bắt đầu tiệt trừ*"
+            - "Còn dùng NSAID khi đang loét: ngưng NSAID*"
+            - "Tiệt trừ thất bại 2 lần: cấy, chọn kháng sinh theo kháng sinh đồ"
+            - "Loét do stress: điều trị bệnh nền"
+      - name: "Thuốc chính"
+        cells:
+          ck:
+            - "Tên thuốc, ngày bắt đầu, số ngày đã dùng, tuân trị"
+            - "Theo dõi: triệu chứng ở Bảng 1; Bảng 5 phần 1, hàng nội soi"
+          ps:
+            - "Còn triệu chứng dù dùng PPI: xét lại chẩn đoán; đổi liều hay đổi thuốc chưa nêu"
+            - "Chuẩn bị kiểm tra H. pylori: ngưng PPI ≥ 2 tuần; kháng sinh, bismuth ≥ 4 tuần (kháng nguyên phân: kháng sinh ≥ 8 tuần)"
+            - "Loét vừa chảy máu hoặc nghi Zollinger–Ellison: không ngưng PPI chỉ để xét nghiệm, hội chẩn chuyên khoa*"
+      - name: "Dịch và hỗ trợ cơ quan"
+        cells:
+          ck:
+            - "Dịch và máu đã truyền"
+            - "Theo dõi: Bảng 5 phần 1, hàng hồng cầu, thận, điện giải"
+          ps:
+            - "Còn dấu mất máu, tụt huyết áp: bù thể tích ngay, hội chẩn khẩn nội soi*"
+            - "Ngưỡng truyền máu: chưa nêu"
+      - name: "Thuốc nền và tương tác"
+        cells:
+          ck:
+            - "NSAID, aspirin, kháng đông, corticoid (TCVĐ, Bài 7)"
+            - "Chẹn kênh calci, kháng cholinergic, bisphosphonat, tetracyclin, kali"
+            - "Clopidogrel nếu đang dùng PPI (tương tác)*"
+          ps:
+            - "Đang chảy máu mà dùng aspirin, kháng đông: hội chẩn tim mạch khẩn về ngưng và dùng lại*"
+            - "Trào ngược nặng lên do thuốc: thay thuốc cùng bác sĩ kê đơn*"
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          ck:
+            - "Kết quả nội soi: vị trí, kích thước, Forrest, đã cầm máu chưa"
+            - "Kết quả sinh thiết, CLO-test còn chờ"
+          ps:
+            - "Chảy máu lại sau cầm máu: hội chẩn khẩn nội soi lại, can thiệp mạch hoặc ngoại khoa*"
+            - "Loét dạ dày chưa có mô bệnh học: không ghi là lành tính, hoàn tất theo Bảng 3b phần 1"
+      - name: "Mốc và người quyết định"
+        cells:
+          ck:
+            - "Ngày khởi phát, ngày bắt đầu PPI và tiệt trừ"
+            - "Lịch kiểm tra tiệt trừ, nội soi lại"
+            - "Ai quyết định bước tiếp theo"
+          ps:
+            - "Loét dạ dày chỉ thấy trên X-quang: đặt lịch nội soi, không để quá lâu*"
+            - "Người quyết định: chưa nêu"
+```
+
+### Ghi chú
+
+- **Bảng 5 thay mục B của Bảng 4** (cận lâm sàng theo hướng bệnh nguyên). Bạn xoá mục B để khỏi trùng.
+- **Sửa một chỗ sai của mình:** bản trước ghi «muộn nhất sau 12 tuần». Bài 13 viết là có thể *hoãn* nội soi đến sau 12 tuần điều trị nếu không có dấu cảnh báo. Mình khuyên không hoãn lâu*.
+- **Cần kiểm chứng:** các mục `*`, nhất là ngưỡng gastrin, đo pH, đo trở kháng, đo áp lực thực quản và các xử trí cấp ở phần 2.
+- **Nguồn:** Bài 13 là chính; thêm Bài 4, 10, 11, 12, 17 và TCVĐ Bài 7.

@@ -621,3 +621,426 @@ rows:
 - Khò khè làm giảm khả năng suy tim (LR+ 0,22, Bài 3) nhưng không loại trừ được hen tim.
 
 **Cần kiểm chứng:** các mục có dấu `*` ở cặp 1, 2, 3 và ý về D-dimer độ nhạy cao.
+
+## Ý nghĩa của các CLS
+
+```matrix
+title: "Bảng 5. Ý nghĩa cận lâm sàng"
+filters: [cls]
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa" }
+      - { id: thay, label: "Giới hạn, chống chỉ định và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        sub: "Hb, Hct"
+        cells:
+          y:
+            - { cls: td, t: "Đa hồng cầu kèm PaO2 55–60 mmHg? Có: chỉ định oxy dài hạn" }
+          thay: "chưa nêu"
+      - name: "Bạch cầu"
+        sub: "công thức, eosinophil"
+        cells:
+          y:
+            - { cls: pb, t: "Nhiễm khuẩn? Tăng, neutrophil ưu thế: ủng hộ viêm phổi vi khuẩn; lympho biến đổi: nghĩ virus, vi khuẩn không điển hình" }
+            - { cls: td, t: "COPD: cân nhắc ICS khi eosinophil ≥ 300, hoặc ≥ 100 kèm đợt cấp nhiều (2 trung bình hoặc 1 nhập viện/năm)" }
+          thay:
+            - "Người già, suy giảm miễn dịch có thể không tăng; viêm phổi virus có thể bình thường"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa" }
+      - { id: thay, label: "Giới hạn, chống chỉ định và thay thế" }
+    rows:
+      - name: "Ion đồ"
+        sub: "Na, K, Mg, phospho"
+        cells:
+          y:
+            - { cls: td, t: "Rối loạn làm nặng suy hô hấp? K, Mg, phospho bất thường: điều chỉnh" }
+            - { cls: pb, t: "Hạ Na kèm viêm phổi: gợi ý Legionella" }
+          thay: "chưa nêu"
+      - name: "Urea, creatinin, men gan"
+        cells:
+          y:
+            - { cls: pb, t: "Manh mối nguyên nhân hoặc biến chứng của suy hô hấp? Bất thường: tìm tiếp cơ quan tổn thương" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa" }
+      - { id: thay, label: "Giới hạn, chống chỉ định và thay thế" }
+    rows:
+      - name: "X quang ngực thẳng"
+        cells:
+          y:
+            - { cls: pb, t: "Có nguyên nhân khác hoặc yếu tố thúc đẩy? Đông đặc, u, dị vật, giãn phế quản: đổi hướng" }
+            - { cls: td, t: "Có tràn khí màng phổi? Chưa dẫn lưu thì chống chỉ định thở không xâm lấn" }
+          thay:
+            - "Độ nhạy 75% với nhiễm khuẩn hô hấp dưới; giảm khi khí phế thũng, béo phì, giai đoạn sớm"
+            - "Đáp ứng trên phim chậm hơn lâm sàng"
+      - name: "CT ngực"
+        sub: "lát mỏng, tái tạo khí đạo"
+        cells:
+          y:
+            - { cls: cd, t: "Tắc ở đâu, hẹp bao nhiêu, dài bao nhiêu? Quyết định can thiệp" }
+            - { cls: pb, t: "Dày thành phế quản, khí phế thũng, giãn phế quản, hình khảm: xác định bệnh nền" }
+          thay:
+            - "Liều chiếu xạ cao"
+      - name: "Siêu âm phổi"
+        cells:
+          y:
+            - { cls: td, t: "Có tràn dịch, tràn khí màng phổi đi kèm?" }
+          thay:
+            - "Cần bác sĩ chuyên; hữu ích với tổn thương sát thành ngực, khi khó di chuyển bệnh nhân"
+      - name: "Siêu âm tim"
+        cells:
+          y:
+            - { cls: pb, t: "Khò khè do tim? Bất thường cấu trúc, chức năng: ủng hộ suy tim" }
+          thay: "chưa nêu"
+      - name: "CT mạch máu phổi"
+        cells:
+          y:
+            - { cls: cd, t: "Có thuyên tắc phổi? Thấy huyết khối: chuyển hướng điều trị" }
+          thay: "chưa nêu"
+      - name: "Nội soi phế quản"
+        cells:
+          y:
+            - { cls: cd, t: "Lao phế quản, u, hẹp dạng vòng? Mô tả chỗ hẹp và sinh thiết" }
+          thay: "chưa nêu"
+  - title: "5. Xét nghiệm và thăm dò chức năng"
+    columns:
+      - { id: y, label: "Ý nghĩa" }
+      - { id: thay, label: "Giới hạn, chống chỉ định và thay thế" }
+    rows:
+      - name: "Hô hấp ký, test giãn phế quản"
+        cells:
+          y:
+            - { cls: cd, t: "Có tắc nghẽn? FEV1/FVC < 0,7 hoặc dưới LLN" }
+            - { cls: pb, t: "Hen hay COPD? FEV1 tăng > 12% và > 200 mL ủng hộ hen; còn < 0,7 sau giãn: COPD" }
+            - { cls: td, t: "Mức độ: GOLD theo FEV1; ở hen, FEV1 < 60% là nguy cơ đợt cấp" }
+          thay:
+            - "Ngưng SABA ≥ 4 giờ, LABA ≥ 15 giờ trước đo"
+            - "Không tắc nghẽn mà vẫn nghi hen: thách thức phế quản hoặc theo dõi PEF"
+      - name: "Đường cong lưu lượng thể tích"
+        cells:
+          y:
+            - { cls: pb, t: "Tắc trong hay ngoài lồng ngực, cố định hay thay đổi? Định vị để soi, chụp" }
+          thay: "chưa nêu"
+      - name: "PEF"
+        cells:
+          y:
+            - { cls: cd, t: "Dao động ngày > 10% trong 2 tuần: ủng hộ hen" }
+            - { cls: td, t: "Đợt cấp: PEF ≤ 50% là cơn nặng" }
+          thay: "chưa nêu"
+      - name: "Thách thức phế quản"
+        cells:
+          y:
+            - { cls: cd, t: "Có tăng phản ứng đường thở? Dương tính: ủng hộ hen" }
+          thay:
+            - "Dành cho người nghi hen nhưng hô hấp ký không tắc nghẽn"
+      - name: "DLCO"
+        cells:
+          y:
+            - { cls: pb, t: "Giảm: nghĩ khí phế thũng; bình thường hoặc tăng: hợp với hen" }
+          thay:
+            - "Thường dùng khi SpO2 thấp, khó thở không tương xứng hoặc nhu mô bất thường"
+      - name: "FeNO"
+        cells:
+          y:
+            - { cls: td, t: "Có viêm type 2? Tăng là yếu tố nguy cơ đợt cấp hen" }
+          thay:
+            - "Tài liệu nêu cho người lớn hen dị ứng đang dùng ICS"
+      - name: "SpO2"
+        cells:
+          y:
+            - { cls: td, t: "Đích 88–92% nếu nguy cơ tăng CO2, còn lại 94–98%; < 90% cần can thiệp" }
+          thay:
+            - "Ảnh hưởng bởi tưới máu, sơn móng; không cho biết PaCO2, cần khí máu"
+      - name: "Khí máu động mạch"
+        cells:
+          y:
+            - { cls: cd, t: "Suy hô hấp? PaO2 < 60 và/hoặc PaCO2 > 45 mmHg" }
+            - { cls: td, t: "pH ≤ 7,35 và PaCO2 ≥ 45 ở COPD: xét thở không xâm lấn" }
+            - { cls: pb, t: "P(A-a)O2 bình thường: nghĩ tắc đường thở trung tâm" }
+          thay:
+            - "Lấy lại sau 30–60 phút; trong 1 giờ sau khi tăng oxy"
+      - name: "CRP, procalcitonin"
+        cells:
+          y:
+            - { cls: pb, t: "Tăng: ủng hộ nhiễm khuẩn; dùng kèm lâm sàng để quyết định kháng sinh" }
+          thay:
+            - "ATS 2019 không khuyến cáo dùng procalcitonin để quyết định kháng sinh"
+      - name: "Đàm"
+        sub: "Gram, cấy, AFB, PCR lao"
+        cells:
+          y:
+            - { cls: pb, t: "Tác nhân thúc đẩy hoặc lao? Dương tính: chọn thuốc theo tác nhân" }
+          thay: "chưa nêu"
+      - name: "NT-proBNP hoặc BNP"
+        cells:
+          y:
+            - { cls: lt, t: "BNP < 100 pg/mL: ít nghĩ suy tim sung huyết" }
+          thay:
+            - "Tăng cả trong COPD, thuyên tắc phổi, suy thận, tuổi cao"
+      - name: "D-dimer"
+        cells:
+          y:
+            - { cls: pb, t: "Xét khi nguy cơ thuyên tắc phổi thấp–trung bình; âm tính thì ít nghĩ*" }
+          thay:
+            - "Không đặc hiệu, tăng trong viêm"
+      - name: "Troponin I"
+        cells:
+          y:
+            - { cls: lt, t: "Giúp loại trừ nhồi máu cơ tim cấp" }
+          thay: "chưa nêu"
+      - name: "ECG"
+        cells:
+          y:
+            - { cls: td, t: "Loạn nhịp, QT dài do thuốc? Cần xem lại β2, azithromycin" }
+          thay: "chưa nêu"
+```
+
+## Phần 2. Nhận bệnh và theo dõi
+
+### A. Rà soát chẩn đoán chuyển đến
+
+1. Đúng là tắc nghẽn hô hấp dưới không? (Bảng 1A)
+2. Có đe dọa tính mạng: phản vệ, dị vật, tắc trung tâm, cơn nặng? (Bảng 1B) Có thì xử trí trước.
+3. Tắc ở đâu? (Bảng 2, tab Vị trí)
+4. Nặng mức nào? (Bảng 2, tab Suy hô hấp; cơn hen xem mục D)
+5. Bệnh nguyên đã đủ tiêu chuẩn chưa? (Bảng 2 tab Hen và COPD, Bảng 5)
+6. Đã loại suy tim, thuyên tắc phổi, tắc đường thở lớn chưa? (Bảng 3)
+7. Yếu tố thúc đẩy và bệnh đồng mắc là gì? (Bảng 4)
+
+```matrix
+title: "Theo dõi 1. Rà bệnh nhân hằng ngày"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+layout: { head: 92, min: 640 }
+columns:
+  - { id: do, label: "Đang đỡ", dot: green }
+  - { id: bat, label: "Bất thường cần bắt", dot: red }
+  - { id: bc, label: "Nghĩ do biến chứng" }
+rows:
+  - name: "Sinh hiệu, nước tiểu"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Nhịp thở, mạch giảm; SpO2 đạt đích với oxy giảm dần*" }
+      bat:
+        - { k: LS, t: "Nhịp thở > 30, SpO2 giảm, cần tăng oxy" }
+        - { k: LS, t: "Mạch > 120, tụt huyết áp" }
+      bc:
+        - "Bệnh: suy hô hấp tiến triển"
+        - "Điều trị: nhịp nhanh do β2; bí tiểu do kháng cholinergic*"
+  - name: "Triệu chứng chính"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Bớt khó thở, bớt khò khè, nói được cả câu" }
+      bat:
+        - { k: LS, t: "Nói từng từ, phải ngồi cúi ra trước" }
+        - { k: LS, t: "Đàm tăng, hóa mủ, sốt" }
+      bc:
+        - "Bệnh: bội nhiễm, viêm phổi"
+        - "Điều trị: khàn tiếng, nấm miệng do ICS"
+  - name: "Khám phổi"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Giảm ran rít, phế âm rõ hơn, bớt co kéo" }
+      bat:
+        - { k: LS, t: "Hết khò khè nhưng lồng ngực im lặng: đang nguy kịch" }
+        - { k: LS, t: "Giảm phế âm một bên" }
+      bc:
+        - "Bệnh: tràn khí màng phổi, xẹp phổi*"
+  - name: "Tri giác, cơ quan khác"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Tỉnh, tiếp xúc tốt*" }
+      bat:
+        - { k: LS, t: "Lơ mơ, ngủ gà, đau đầu, run vẩy, nóng bừng mặt" }
+      bc:
+        - "Bệnh: ứ CO2, thiếu oxy"
+        - "Điều trị: ứ CO2 do thở oxy quá mức"
+  - name: "Mặt nạ, đường thở"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Dung nạp mặt nạ, khạc được đàm*" }
+      bat:
+        - { k: LS, t: "Không bảo vệ được đường thở, đàm quá nhiều" }
+      bc:
+        - "Điều trị: thở không xâm lấn không còn phù hợp"
+  - name: "Nếu do phản vệ"
+    group: "Lâm sàng"
+    cells:
+      do:
+        - { k: LS, t: "Hết thở rít, huyết áp tâm thu ≥ 90, hết nôn" }
+      bat:
+        - { k: LS, t: "Thở rít hoặc tụt huyết áp trở lại" }
+      bc:
+        - "Bệnh: phản vệ tái diễn"
+        - "Điều trị: tim nhanh, tăng huyết áp do adrenalin*"
+  - name: "Bạch cầu"
+    group: "Tổng phân tích tế bào máu"
+    cells:
+      do:
+        - { k: CLS, t: "Giảm dần cùng lâm sàng nếu có nhiễm khuẩn*" }
+      bat:
+        - { k: CLS, t: "Tăng kèm sốt, đàm mủ" }
+      bc:
+        - "Bệnh: nhiễm khuẩn"
+        - "Điều trị: tăng bạch cầu do corticoid*"
+  - name: "Điện giải"
+    group: "Thận và điện giải"
+    cells:
+      do:
+        - { k: CLS, t: "K, Mg, phospho trong giới hạn" }
+      bat:
+        - { k: CLS, t: "Hạ K, Mg, phospho" }
+      bc:
+        - "Điều trị: hạ K do β2 liều cao*"
+  - name: "X quang ngực"
+    group: "Hình ảnh học"
+    cells:
+      do:
+        - { k: CLS, t: "Không có tổn thương mới" }
+      bat:
+        - { k: CLS, t: "Tràn khí, đông đặc mới" }
+      bc:
+        - "Bệnh: viêm phổi, tràn khí"
+        - "Điều trị: viêm phổi liên quan ICS"
+  - name: "Khí máu"
+    group: "Xét nghiệm"
+    cells:
+      do:
+        - { k: CLS, t: "pH về ≥ 7,35, PaCO2 giảm về nền, PaO2 ≥ 60" }
+      bat:
+        - { k: CLS, t: "pH < 7,35 kèm PaCO2 > 45" }
+        - { k: CLS, t: "Cơn hen: PaCO2 trở về 'bình thường' khi bệnh nhân đang mệt*" }
+      bc:
+        - "Bệnh: suy hô hấp tăng CO2"
+        - "Điều trị: oxy quá mức"
+  - name: "PEF hoặc FEV1"
+    group: "Xét nghiệm"
+    cells:
+      do:
+        - { k: CLS, t: "Tăng so với lúc vào*" }
+      bat:
+        - { k: CLS, t: "PEF ≤ 50% hoặc giảm thêm" }
+      bc: []
+  - name: "Đường huyết, ECG"
+    group: "Xét nghiệm"
+    cells:
+      do:
+        - { k: CLS, t: "Đường huyết ổn, không loạn nhịp*" }
+      bat:
+        - { k: CLS, t: "Tăng đường huyết, loạn nhịp, QT dài" }
+      bc:
+        - "Điều trị: đường huyết do corticoid; loạn nhịp do β2; QT do azithromycin"
+```
+
+```matrix
+title: "Theo dõi 2. Khi không đỡ và rà phác đồ"
+kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
+sections:
+  - title: "A. Vì sao không đỡ"
+    columns:
+      - { id: goiy, label: "Gợi ý" }
+      - { id: lam, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          goiy:
+            - "Không đáp ứng giãn phế quản, thở rít, khò khè một chỗ, dấu suy tim"
+          lam:
+            - "Quay lại Bảng 3; khí máu, CT hoặc nội soi theo Bảng 5"
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          goiy:
+            - "Còn nhiễm trùng, dị nguyên, thuốc khởi kích, dị vật"
+          lam:
+            - "Tìm lại yếu tố thúc đẩy, cấy đàm, loại phơi nhiễm"
+      - name: "Biến chứng mới"
+        cells:
+          goiy:
+            - "Xấu đi đột ngột, giảm phế âm một bên, sốt mới"
+          lam:
+            - "Khám lại, X quang hoặc siêu âm phổi, khí máu"
+      - name: "Điều trị chưa đủ"
+        cells:
+          goiy:
+            - "Còn triệu chứng sau khí dung, khí máu không cải thiện"
+          lam:
+            - "Rà mục B, nâng bậc hỗ trợ hô hấp"
+  - title: "B. Rà phác đồ"
+    columns:
+      - { id: kiem, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          kiem:
+            - "Yếu tố thúc đẩy, dấu nhiễm trùng, thuốc đang dùng"
+          sua:
+            - "Có nhiễm trùng mà chưa có kháng sinh: thêm"
+            - "Hen đang dùng chẹn beta hoặc NSAID: xem xét ngừng"
+      - name: "Thuốc chính"
+        cells:
+          kiem:
+            - "Khí dung: salbutamol ± ipratropium, 3 lần cách 20 phút, rồi đánh giá lại"
+            - "Corticoid toàn thân: COPD prednison 40 mg × 5 ngày; hen 1 mg/kg (tối đa 50 mg) × 5–7 ngày"
+          sua:
+            - "Chưa đỡ: xem lại chẩn đoán, bệnh kèm, yếu tố thúc đẩy"
+            - "Đã ổn: giãn thành 4–6 lần hoặc khi cần; ngừng corticoid đúng ngày"
+            - "Phản vệ mà chưa có adrenalin tiêm bắp: tiêm ngay"
+      - name: "Oxy và hỗ trợ hô hấp"
+        cells:
+          kiem:
+            - "Đích SpO2, FiO2, khí máu, chỉ định và chống chỉ định thở máy"
+          sua:
+            - "Nguy cơ tăng CO2 mà SpO2 > 92%: giảm FiO2"
+            - "pH ≤ 7,35 và PaCO2 ≥ 45: thở không xâm lấn nếu không chống chỉ định"
+            - "GCS ≤ 8, không bảo vệ được đường thở, thở > 35 kèm mệt cơ: đặt nội khí quản"
+      - name: "Thuốc nền và tương tác"
+        cells:
+          kiem:
+            - "Thuốc hít nền, kỹ thuật hít, tuân thủ, số lọ SABA"
+          sua:
+            - "Hen chỉ dùng SABA: thêm ICS"
+            - "Viêm phổi do ICS: xem xét giảm; dùng kèm itraconazol: coi chừng ức chế thượng thận"
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          kiem:
+            - "Đường thở, nội soi, hô hấp ký"
+          sua:
+            - "Tắc trung tâm chưa bảo đảm đường thở: đặt nội khí quản hoặc mở khí quản"
+            - "Chưa có hô hấp ký xác nhận: hẹn đo khi ổn định*"
+      - name: "Mốc và người quyết định"
+        cells:
+          kiem:
+            - "Giờ khởi phát, giờ dùng từng thuốc, người quyết định nâng bậc"
+            - "Ngoài đợt cấp: đánh giá kiểm soát hen mỗi lần khám"
+          sua:
+            - "Tăng oxy mà chưa có khí máu sau 1 giờ: lấy ngay"
+            - "Phản vệ: chưa theo dõi đủ 24 giờ thì chưa cho về"
+            - "Hen ổn 3 tháng: xét giảm bậc; tăng bậc thì đánh giá lại sau 2–3 tháng"
+```
+
+### D. Đính chính và ghi chú
+
+**Cần sửa ở các bảng trước**
+
+- **Độ nặng cơn hen:** Tiếp cận điều trị, Bài 16, **có** phân độ, khác với điều mình ghi ở Bảng 2:
+  - Nhẹ–trung bình: nói cụm từ, mạch 100–120, SpO2 90–95%, PEF > 50%.
+  - Nặng: nói từng từ, nhịp thở > 30, mạch > 120, SpO2 < 90%, PEF ≤ 50%.
+  - Đe dọa tính mạng: lơ mơ, lú lẫn hoặc lồng ngực im lặng.
+- **Nguồn «TCVĐ»:** giáo trình này không có trong tệp dự án. Những ý mình gắn TCVĐ ở Bảng 1 và 3 nên coi là chưa kiểm chứng. Riêng ngưỡng BNP < 100 pg/mL có trong Tiếp cận điều trị.
+
+**Tài liệu mâu thuẫn nhau**
+
+- **Đường tiêm adrenalin:** Bài 8 và mục 1.4 của Bài 16 ghi tiêm dưới da, còn phần trích Thông tư 51/2017 ghi **tiêm bắp**. Bảng theo tiêm bắp.
+- **Suy hô hấp COPD chưa đe dọa:** Bài 8 ghi *có* cải thiện với venturi 28–35%, còn Bài 16 ghi *không* cải thiện với venturi 25–30%. Bảng 2 đang theo Bài 8.
+
+**Cần kiểm chứng:** mọi mục có dấu `*`. Liều thuốc trong bảng rà phác đồ lấy từ Bài 16, cần đối chiếu phác đồ bệnh viện trước khi dùng.
