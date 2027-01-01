@@ -1,5 +1,3 @@
-## Tiếp cận ban đầu
-
 ## Bảng 1. Xác định hội chứng và mức độ khẩn
 
 ```matrix
@@ -369,257 +367,516 @@ sections:
 
 **Cặp chưa lập:** viêm phổi với lao phổi, ung thư phổi và viêm phổi tổ chức hóa.
 
-## Phân thể và tiêu chuẩn chẩn đoán
+**Bước tiếp theo:** có thể làm tiếp hội chứng tắc nghẽn hô hấp dưới (Bài 8) hoặc tràn dịch màng phổi (Bài 7).
+
+## Ý nghĩa CLS
 
 ```matrix
-title: "Nhiễm khuẩn hô hấp dưới cấp mắc phải trong cộng đồng (người lớn): phân thể và tiêu chuẩn chẩn đoán"
-tabs:
-  - label: "Không bệnh phổi nền"
-    sub: "Viêm phổi, cúm và COVID-19, viêm phế quản"
-    caption: "Nhiễm khuẩn hô hấp dưới cấp: bệnh ≤ 21 ngày, thường ho là chính, kèm ≥ 1 triệu chứng hô hấp dưới khác (khạc đàm, khó thở, khò khè, đau ngực), không có chẩn đoán khác phù hợp. Hội chứng đáp ứng viêm toàn thân: ≥ 2/4 tiêu chuẩn (nhiệt độ < 36 hoặc > 38 °C; nhịp tim > 90 lần/phút; nhịp thở > 20 lần/phút; bạch cầu < 4.000 hoặc > 12.000/mm³)."
+title: "Bảng 5. Cận lâm sàng theo vai trò: nhiễm khuẩn hô hấp dưới cấp tính mắc phải trong cộng đồng"
+filters: [cls]
+layout: { head: 92, min: 640 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
     columns:
-      - { id: vp, label: "Viêm phổi cộng đồng", dot: red, highlight: true }
-      - { id: cum, label: "Cúm và COVID-19", dot: amber }
-      - { id: vpq, label: "Viêm phế quản cấp", dot: blue }
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
     rows:
-      - name: "Triệu chứng chỉ điểm"
-        group: "Định hướng lâm sàng"
+      - name: "Bạch cầu"
         cells:
-          vp:
-            - { t: "Sốt cao, lạnh run, ho đàm đục hoặc lẫn máu, khó thở, đau ngực kiểu màng phổi" }
-            - { t: "Người cao tuổi: có thể chỉ rối loạn tri giác" }
-          cum:
-            - { t: "Cúm: sốt, ho, đau họng, đau đầu, đau cơ trong mùa dịch" }
-            - { t: "COVID-19: ho, sốt, khó thở kèm yếu tố dịch tễ" }
-          vpq:
-            - { t: "Ho nổi bật, nặng và kéo dài hơn cảm lạnh, thường 1–3 tuần" }
-            - { t: "Triệu chứng viêm hô hấp trên; sốt nhẹ hoặc không sốt" }
-      - name: "Dấu hiệu cảnh báo"
-        group: "Định hướng lâm sàng"
+          y:
+            - { cls: pb, t: "Vi khuẩn, virus hay không điển hình? Tăng, neutrophil ưu thế → nghiêng về vi khuẩn; giảm lympho → cúm, SARS-CoV-2; tăng lympho → có thể Mycoplasma, Chlamydia, Coxiella" }
+            - { cls: td, t: "Nặng đến đâu? < 4.000/mm³ → 1 tiêu chuẩn phụ ICU (ATS/IDSA); < 4.000 hoặc > 12.000/mm³ → 1 tiêu chuẩn SIRS" }
+          thay:
+            - "Người cao tuổi, suy giảm miễn dịch có thể không tăng bạch cầu"
+            - "Viêm phổi do virus có thể có bạch cầu bình thường"
+      - name: "Tiểu cầu"
         cells:
-          vp:
-            - { t: "Sốc nhiễm khuẩn, suy hô hấp, suy đa cơ quan" }
-            - { t: "qSOFA ≥ 2/3: nhịp thở ≥ 22 lần/phút, thay đổi tri giác, huyết áp tâm thu < 100 mmHg" }
-          cum:
-            - { t: "Khó thở, SpO₂ giảm: nghĩ viêm phổi do virus" }
-            - { t: "COVID-19: CRP, LDH, ferritin, D-dimer tăng gợi ý tiên lượng nặng" }
-          vpq:
-            - { t: "Sốt cao, thở nhanh hoặc ran nổ: không còn phù hợp, cần X-quang ngực" }
-      - name: "Đặc điểm lâm sàng phân biệt"
-        group: "Định hướng lâm sàng"
+          y:
+            - { cls: td, t: "Có tiêu chuẩn nặng? < 100.000/mm³ → 1 tiêu chuẩn phụ ICU (ATS/IDSA)" }
+          thay: "chưa nêu"
+      - name: "Hồng cầu (Hct)"
         cells:
-          vp:
-            - { t: "Âm phế quản (LR+ 3,5), gõ đục (LR+ 2,2)" }
-            - { t: "Ran nổ, âm phế bào giảm" }
-          cum:
-            - { t: "Triệu chứng toàn thân nổi trội, có yếu tố dịch tễ" }
-            - { t: "Mất mùi, mất vị, nôn, tiêu chảy gợi ý COVID-19" }
-          vpq:
-            - { t: "Thường không lạnh run, không đau ngực kiểu màng phổi" }
-            - { t: "Thường không thở nhanh, không ran nổ" }
-      - name: "Cận lâm sàng ban đầu"
-        group: "Chẩn đoán xác định"
+          y:
+            - { cls: td, t: "Tăng nguy cơ tử vong? Hct < 30% → cộng 10 điểm PSI" }
+          thay: "chưa nêu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "AST, ALT, phosphatase kiềm, bilirubin"
         cells:
-          vp:
-            - { t: "X-quang ngực thẳng (độ nhạy 75%)" }
-            - { t: "CT ngực khi lâm sàng gợi ý mà X-quang không rõ" }
-          cum:
-            - { t: "Công thức máu: giảm lympho bào" }
-            - { t: "Xét nghiệm phát hiện virus (kháng nguyên nhanh, RT-PCR)*" }
-          vpq:
-            - { t: "X-quang (nếu chụp) không tổn thương nhu mô" }
-            - { t: "Thường không cần tìm tác nhân" }
-      - name: "Tiêu chuẩn chẩn đoán và giá trị ngưỡng"
-        group: "Chẩn đoán xác định"
+          y:
+            - { cls: td, t: "Có ảnh hưởng ngoài phổi? Tăng → gặp được trong viêm phổi; kèm tụt huyết áp → đánh giá suy đa cơ quan do nhiễm khuẩn huyết" }
+          thay: "chưa nêu"
+      - name: "Albumin"
         cells:
-          vp:
-            - { t: "Ho và ≥ 1: dấu khu trú lồng ngực mới, sốt, khó thở hoặc thở nhanh" }
-            - { t: "Bắt buộc kèm hình mờ phổi mới trên X-quang" }
-          cum:
-            - { t: "Cúm: bệnh cấp, thường sốt, ≥ 1 (đau đầu, đau cơ, ho, đau họng) và dịch tễ cúm" }
-            - { t: "COVID-19: bệnh cấp, thường ho, sốt hoặc khó thở và dịch tễ" }
-          vpq:
-            - { t: "Không mắc bệnh phổi mạn" }
-            - { t: "Ho có hoặc không đàm, kèm triệu chứng gợi ý nhiễm khuẩn hô hấp" }
-            - { t: "Không có chẩn đoán khác phù hợp (viêm xoang, hen)" }
-      - name: "Phân độ và phân tầng nguy cơ"
-        group: "Chẩn đoán xác định"
+          y:
+            - { cls: td, t: "Có cần hồi sức? < 3,5 g/dL → cộng 1 điểm SMART-COP" }
+          thay: "chưa nêu"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Urea máu (BUN)"
         cells:
-          vp:
-            - { t: "CURB-65, PSI, ATS/IDSA, SMART-COP (xem thẻ Mức độ nặng)" }
-          cum: "chưa nêu"
-          vpq:
-            - { t: "Không có thang điểm; thường tự giới hạn" }
-      - name: "Bệnh nguyên thường gặp"
-        group: "Bệnh nguyên và phân biệt"
+          y:
+            - { cls: td, t: "Nơi điều trị nào? Urea > 7 mmol/L → 1 điểm CURB-65; BUN ≥ 20 mg/dL → 1 tiêu chuẩn phụ ICU; BUN > 30 mg/dL → 20 điểm PSI" }
+          thay: "chưa nêu"
+      - name: "Natri máu"
         cells:
-          vp:
-            - { t: "S. pneumoniae, H. influenzae, vi khuẩn không điển hình" }
-            - { t: "Virus; lao khi diễn tiến mạn [bổ sung từ Bệnh học]" }
-          cum:
-            - { t: "Virus cúm; SARS-CoV-2 [bổ sung từ Bệnh học]" }
-          vpq:
-            - { t: "Virus chiếm khoảng 80% [bổ sung từ Bệnh học]" }
-      - name: "Yếu tố gây nhiễu chẩn đoán"
-        group: "Bệnh nguyên và phân biệt"
+          y:
+            - { cls: td, t: "Tăng nguy cơ tử vong? Na < 130 mmol/L → cộng 20 điểm PSI" }
+            - { cls: pb, t: "Có gợi ý Legionella? Hạ natri do tiết ADH không thích hợp → nghĩ thêm Legionella, không đủ xác định tác nhân" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "X-quang ngực thẳng"
         cells:
-          vp:
-            - { t: "X-quang âm tính giả: giai đoạn sớm, khí phế thũng, béo phì, mất nước nặng, giảm bạch cầu hạt" }
-            - { t: "Hình mờ không do nhiễm khuẩn: phù phổi, nhồi máu phổi, xuất huyết phế nang, ung thư" }
-          cum:
-            - { t: "Có hình mờ phổi mới: đánh giá là viêm phổi" }
-            - { t: "COVID-19: tổn thương trên X-quang có thể muộn hơn CT" }
-          vpq:
-            - { t: "Đàm mủ gặp ở 50% người bệnh dù không nhiễm khuẩn" }
-            - { t: "Ho kéo dài: khoảng 50% chỉ hết ho sau ngày 18" }
+          y:
+            - { cls: cd, t: "Có viêm phổi không? Hình mờ phổi mới (đông đặc có khí phế quản đồ, kính mờ, mô kẽ) kèm lâm sàng phù hợp → xác định viêm phổi" }
+            - { cls: pb, t: "Viêm phế quản hay viêm phổi? Không tổn thương nhu mô → nghiêng viêm phế quản; hình mờ mới trên COPD, giãn phế quản → viêm phổi trên bệnh nền" }
+            - { cls: td, t: "Nặng, biến chứng, diễn tiến? Nhiều thùy, tạo hang, tràn dịch → nâng mức độ nặng; so phim theo thời gian" }
+          thay:
+            - "Độ nhạy 75%: phim bình thường không đủ loại trừ"
+            - "Giảm nhạy: khí phế thũng, bóng khí, béo phì, giai đoạn sớm, mất nước, giảm bạch cầu hạt"
+            - "Không xác định tác nhân; cải thiện trên phim chậm hơn lâm sàng"
+            - "COPD, giãn phế quản: cần phim cũ để so sánh"
+      - name: "Cắt lớp vi tính ngực"
+        cells:
+          y:
+            - { cls: cd, t: "Lâm sàng gợi ý nhưng X-quang không rõ? Tổn thương nhu mô nhỏ, COVID-19 sớm → phát hiện viêm phổi bị bỏ sót" }
+            - { cls: pb, t: "Có bệnh nền hay chẩn đoán khác? Khảo sát giãn phế quản, khí phế thũng, tổn thương không do nhiễm khuẩn → đổi hướng" }
+            - { cls: td, t: "Không đáp ứng lâm sàng? Tìm tổn thương lan rộng, biến chứng → đổi xử trí" }
+          thay:
+            - "Liều chiếu xạ cao"
+      - name: "Siêu âm phổi, màng phổi"
+        cells:
+          y:
+            - { cls: cd, t: "Có đông đặc sát thành ngực? Hữu ích khi khó di chuyển (tụt huyết áp, thở máy) → hỗ trợ xác định" }
+            - { cls: td, t: "Có biến chứng màng phổi? Tràn dịch, vách hóa, tràn khí → chọc dịch, dẫn lưu" }
+          thay:
+            - "Độ nhạy 60-90%, độ đặc hiệu 90%"
+            - "Do bác sĩ chuyên khoa thực hiện; hữu ích cho tổn thương sát thành ngực"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Khí máu động mạch, SpO₂"
+        cells:
+          y:
+            - { cls: td, t: "Suy hô hấp nặng không? Cần FiO₂ 35% để giữ SpO₂ > 90% hoặc PaO₂ 60 mmHg, hay PaCO₂ > 50 mmHg → hỗ trợ hô hấp" }
+            - { cls: td, t: "Cần ICU? PaO₂/FiO₂ ≤ 250 (ATS/IDSA); pH < 7,35 → 2 điểm SMART-COP, 30 điểm PSI" }
+            - { cls: td, t: "Điểm oxy? PSI: PaO₂ < 60 mmHg hoặc SpO₂ < 90%; SMART-COP: tuổi ≤ 50 thì PaO₂ < 70 mmHg hoặc SpO₂ ≤ 93%, tuổi > 50 thì PaO₂ < 60 mmHg hoặc SpO₂ ≤ 90%" }
+          thay: "chưa nêu"
+      - name: "CRP"
+        cells:
+          y:
+            - { cls: pb, t: "Có nghiêng về vi khuẩn? Tăng → ủng hộ, không đủ xác định" }
+            - { cls: td, t: "Đáp ứng ra sao? Theo xu hướng → đánh giá diễn tiến" }
+            - { cls: td, t: "Viêm phế quản cấp có cần kháng sinh? > 50 mg/L → xem xét kháng sinh" }
+          thay:
+            - "Không dựa đơn độc để bắt đầu hay ngưng kháng sinh"
+      - name: "Procalcitonin"
+        cells:
+          y:
+            - { cls: pb, t: "Có nghiêng về vi khuẩn? Tăng → ủng hộ, thường được cho là đặc hiệu hơn CRP" }
+            - { cls: td, t: "Diễn tiến ra sao? Theo xu hướng, đọc cùng lâm sàng" }
+          thay:
+            - "ATS 2019 không khuyến cáo dùng để quyết định kháng sinh: chưa xác định điểm cắt"
+            - "Chứng cứ còn mâu thuẫn"
+      - name: "LDH, ferritin, D-dimer"
+        cells:
+          y:
+            - { cls: td, t: "COVID-19 có tiên lượng nặng? Tăng → theo dõi sát" }
+          thay:
+            - "Chỉ dấu viêm không đặc hiệu"
+      - name: "Lactate máu"
+        cells:
+          y:
+            - { cls: td, t: "Có sốc nhiễm khuẩn? Lactate tăng kèm tụt huyết áp cần vận mạch → hội chẩn hồi sức" }
+          thay: "chưa nêu"
+      - name: "Đường huyết"
+        cells:
+          y:
+            - { cls: td, t: "Tăng nguy cơ tử vong? Glucose > 250 mg/dL → cộng 10 điểm PSI" }
+          thay: "chưa nêu"
+      - name: "Soi, nhuộm Gram đàm"
+        cells:
+          y:
+            - { cls: cd, t: "Định hướng tác nhân nào? Hình thái vi khuẩn ưu thế → chọn kháng sinh ban đầu" }
+          thay:
+            - "Độ nhạy, độ đặc hiệu có giới hạn"
+      - name: "Cấy đàm, kháng sinh đồ"
+        cells:
+          y:
+            - { cls: cd, t: "Tác nhân và độ nhạy cảm? Vi khuẩn phù hợp bệnh cảnh → chuyển điều trị đích" }
+            - { cls: pb, t: "Lấy mẫu trước liều kháng sinh đầu nếu không làm trễ điều trị*" }
+          thay:
+            - "Cần thời gian"
+            - "COPD ổn định có thể cư trú vi khuẩn: cấy dương chưa chứng minh nhiễm khuẩn"
+      - name: "Cấy máu, kháng sinh đồ"
+        cells:
+          y:
+            - { cls: cd, t: "Có vi khuẩn huyết? Mọc tác nhân phù hợp → xác định căn nguyên, chỉnh kháng sinh" }
+          thay: "chưa nêu"
+      - name: "Huyết thanh vi khuẩn không điển hình"
+        cells:
+          y:
+            - { cls: cd, t: "Có Mycoplasma, Chlamydia, Legionella? Dương tính phù hợp lâm sàng → điều chỉnh kháng sinh" }
+          thay: "chưa nêu"
+      - name: "Xét nghiệm virus (PCR, test nhanh)"
+        cells:
+          y:
+            - { cls: cd, t: "Cúm hay COVID-19? Dương tính trong bối cảnh dịch tễ → cách ly, xét thuốc kháng virus*" }
+          thay: "chưa nêu"
+      - name: "Kháng nguyên nước tiểu"
+        cells:
+          y:
+            - { cls: cd, t: "Có phế cầu hoặc Legionella? Dương tính → định hướng điều trị đích*" }
+          thay: "chưa nêu"
+      - name: "Phân tích dịch màng phổi"
+        cells:
+          y:
+            - { cls: cd, t: "Cần đặt dẫn lưu? Một trong: mủ, nhuộm hoặc cấy dương, glucose < 60 mg/dL, pH < 7,2, LDH > 1.000 U/L, vách hóa → đặt ống dẫn lưu" }
+            - { cls: pb, t: "Có nghĩ lao? Dịch tiết, lympho ưu thế, ADA > 40 U/L → tìm lao" }
+          thay:
+            - "ADA cũng tăng trong cận viêm, mủ màng phổi"
+            - "Glucose thấp có thể không do nhiễm khuẩn (thấp khớp)"
+      - name: "Dịch não tủy"
+        cells:
+          y:
+            - { cls: cd, t: "Có viêm não – màng não? Sốt kéo dài, đổi tri giác, cổ gượng → chọc dò xác định" }
+          thay: "chưa nêu"
+      - name: "Hô hấp ký (FEV₁)"
+        cells:
+          y:
+            - { cls: pb, t: "Đợt cấp COPD phức tạp không? FEV₁ < 50% dự đoán → nghĩ tác nhân kháng thuốc" }
+          thay: "chưa nêu"
+```
 
-  - label: "Có bệnh đường thở mạn"
-    sub: "Đợt cấp COPD, đợt cấp giãn phế quản"
-    caption: "Đợt cấp: triệu chứng nền (khó thở, ho, đàm) xấu đi vượt dao động hằng ngày đến mức cần đổi điều trị. Ba triệu chứng này gặp ở cả hai bệnh nên không giúp phân biệt. Có hình mờ mới trên X-quang phù hợp nhiễm khuẩn thì được coi là viêm phổi cộng đồng."
-    columns:
-      - { id: copd, label: "Đợt cấp bệnh phổi tắc nghẽn mạn tính (COPD)", dot: red, highlight: true }
-      - { id: gpq, label: "Đợt cấp giãn phế quản", dot: amber }
-    rows:
-      - name: "Triệu chứng chỉ điểm"
-        group: "Định hướng lâm sàng"
-        cells:
-          copd:
-            - { t: "Tăng khó thở, tăng lượng đàm, đàm chuyển mủ" }
-          gpq:
-            - { t: "Tăng ho, tăng đàm, sốt > 38 °C" }
-            - { t: "Mệt lả, giảm khả năng gắng sức" }
-      - name: "Dấu hiệu cảnh báo"
-        group: "Định hướng lâm sàng"
-        cells:
-          copd:
-            - { t: "Thay đổi tri giác cấp, giảm oxy máu không đáp ứng hoặc cần FiO₂ > 40% (Bài 8)" }
-            - { t: "PaCO₂ > 60 mmHg hoặc pH ≤ 7,25 (Bài 8)" }
-          gpq:
-            - { t: "Suy hô hấp tăng CO₂" }
-            - { t: "Ho ra máu lượng nhiều, > 100 mL/24 giờ (Bài 6)" }
-      - name: "Đặc điểm lâm sàng phân biệt"
-        group: "Định hướng lâm sàng"
-        cells:
-          copd:
-            - { t: "Hút thuốc lá, phơi nhiễm khói bụi; khó thở tiến triển" }
-            - { t: "Lồng ngực hình thùng, gõ vang, khò khè" }
-          gpq:
-            - { t: "Đàm mạn lượng nhiều (> 100 mL/24 giờ), phân ba lớp; ho ra máu" }
-            - { t: "Ran nổ hai thì; ngón tay dùi trống (3%)" }
-      - name: "Cận lâm sàng ban đầu"
-        group: "Chẩn đoán xác định"
-        cells:
-          copd:
-            - { t: "Khí máu động mạch" }
-            - { t: "X-quang ngực, so với phim cũ" }
-          gpq:
-            - { t: "X-quang ngực, so với phim cũ" }
-            - { t: "CT ngực khi chưa xác định bệnh nền" }
-      - name: "Tiêu chuẩn chẩn đoán và giá trị ngưỡng"
-        group: "Chẩn đoán xác định"
-        cells:
-          copd:
-            - { t: "Bệnh nền: FEV₁/FVC < 0,7 sau thuốc giãn phế quản (Bài 8)" }
-          gpq:
-            - { t: "Bệnh nền: giãn phế quản trên CT ngực" }
-            - { t: "Số dấu hiệu tối thiểu của đợt cấp: tài liệu không nêu" }
-      - name: "Phân độ và phân tầng nguy cơ"
-        group: "Chẩn đoán xác định"
-        cells:
-          copd:
-            - { t: "Anthonisen: loại 1 đủ 3 triệu chứng chính; loại 2 có 2/3; loại 3 có 1/3 và ≥ 1 dấu hiệu phụ" }
-            - { t: "Nhóm phức tạp: > 65 tuổi, FEV₁ < 50%, ≥ 4 đợt cấp/năm, bệnh tim mạch, oxy tại nhà, kháng sinh trong 90 ngày" }
-          gpq:
-            - { t: "Theo bệnh nền và toàn trạng, không chỉ dựa vào nhiễm khuẩn; không nêu thang điểm" }
-      - name: "Bệnh nguyên thường gặp"
-        group: "Bệnh nguyên và phân biệt"
-        cells:
-          copd:
-            - { t: "Nhóm không phức tạp: vi khuẩn ít đề kháng" }
-            - { t: "Nhóm phức tạp: tác nhân đề kháng, như Pseudomonas [bổ sung từ Bệnh học]" }
-          gpq:
-            - { t: "Chưa từng nhiễm Pseudomonas: H. influenzae, S. aureus" }
-            - { t: "Từng nhiễm: P. aeruginosa [bổ sung từ Bệnh học]" }
-      - name: "Yếu tố gây nhiễu chẩn đoán"
-        group: "Bệnh nguyên và phân biệt"
-        cells:
-          copd:
-            - { t: "Thuyên tắc phổi: 25% đợt cấp, nghĩ đến khi không đáp ứng điều trị chuẩn (TCVĐ)" }
-          gpq:
-            - { t: "Giãn phế quản thùy trên có thể 'khô': ít đàm, chủ yếu ho ra máu" }
+## Nhận bệnh và theo dõi
 
-  - label: "Mức độ nặng viêm phổi"
-    sub: "Định hướng nơi điều trị"
-    default: true
-    caption: "CURB-65 (mỗi ý 1 điểm): mất định hướng; urea máu > 7 mmol/L; nhịp thở ≥ 30; huyết áp tâm thu ≤ 90 hoặc tâm trương ≤ 60 mmHg; tuổi > 65. ATS/IDSA, tiêu chuẩn phụ: rối loạn tri giác; nhịp thở > 30; BUN ≥ 20 mg/dL; PaO₂/FiO₂ ≤ 250; bạch cầu < 4.000/mm³; tiểu cầu < 100.000/mm³; nhiệt độ < 36 °C; tụt huyết áp cần bù dịch; tổn thương nhiều thùy. SMART-COP: 2 điểm cho mỗi ý huyết áp tâm thu < 90, oxy máu thấp theo tuổi, pH < 7,35; 1 điểm cho mỗi ý tổn thương nhiều thùy, albumin < 3,5 g/dL, nhịp thở nhanh (≥ 25 nếu ≤ 50 tuổi, ≥ 30 nếu > 50 tuổi), nhịp tim ≥ 125, lú lẫn mới. Oxy máu thấp: ≤ 50 tuổi khi PaO₂ < 70 mmHg, SaO₂ ≤ 93% hoặc PaO₂/FiO₂ < 333; > 50 tuổi khi PaO₂ < 60 mmHg, SaO₂ ≤ 90% hoặc PaO₂/FiO₂ < 250."
+### A. Rà soát chẩn đoán chuyển đến
+
+1. Có đúng nhiễm khuẩn hô hấp dưới cấp (≤ 21 ngày)? → Bảng 1, mục A
+2. Có suy hô hấp, sốc, rối loạn tri giác? → Bảng 1, mục B (xử trí ngay)
+3. Thể nào: viêm phế quản, viêm phổi, cúm/COVID-19, đợt cấp COPD hay giãn phế quản? → Bảng 2
+4. Mức độ lúc khởi phát và hiện tại? → Bảng 2, Bảng 5
+5. Tác nhân là gì, mẫu lấy trước hay sau kháng sinh? → Bảng 5
+6. Có bệnh giống viêm phổi bị bỏ sót? → Bảng 3
+7. Bệnh đồng mắc, nguy cơ kháng thuốc, mốc khởi phát và liều kháng sinh đầu? → Bảng 4
+
+### B. Bảng 1
+
+```matrix
+title: "Bảng 1. Rà soát bất thường khi nhận bệnh"
+layout: { head: 92, min: 640 }
+sections:
+  - title: "Lâm sàng"
     columns:
-      - { id: ngoai, label: "Ngoại trú", dot: blue }
-      - { id: noi, label: "Nội trú (khoa Nội phổi)", dot: amber }
-      - { id: icu, label: "Hồi sức tích cực", dot: red, highlight: true }
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
     rows:
-      - name: "Tiêu chuẩn chẩn đoán và giá trị ngưỡng"
-        group: "Chẩn đoán xác định"
+      - name: "Sinh hiệu, nước tiểu"
         cells:
-          ngoai:
-            - { t: "CURB-65: 0–1 điểm" }
-            - { t: "PSI: nhóm I–III (≤ 90 điểm)" }
-          noi:
-            - { t: "CURB-65: 2 điểm" }
-            - { t: "PSI: nhóm IV–V (> 90 điểm)" }
-          icu:
-            - { t: "CURB-65: 3–5 điểm" }
-            - { t: "ATS/IDSA: ≥ 1 tiêu chuẩn chính (thở máy xâm lấn; sốc nhiễm khuẩn cần vận mạch)" }
-            - { t: "Hoặc ≥ 3 tiêu chuẩn phụ" }
-      - name: "Phân độ và phân tầng nguy cơ"
-        group: "Chẩn đoán xác định"
+          do:
+            - "Nhiệt độ, mạch, nhịp thở giảm dần"
+            - "Huyết áp ổn định, giảm nhu cầu vận mạch"
+          bat:
+            - "Tụt huyết áp không đáp ứng bù dịch: vận mạch, hội chẩn hồi sức ngay"
+            - "Sốt kéo dài hoặc sốt trở lại"
+          nghi:
+            - "Bệnh: nhiễm khuẩn huyết, sốc nhiễm khuẩn"
+            - "Bệnh: mủ màng phổi, áp xe phổi"
+            - "Điều trị: sốt do thuốc*"
+      - name: "Triệu chứng chính"
         cells:
-          ngoai:
-            - { t: "Tử vong 30 ngày theo CURB-65: 0,7–2,1%" }
-            - { t: "PSI I–III: 0,1–2,8%" }
-          noi:
-            - { t: "Tử vong 30 ngày theo CURB-65: 9,2%" }
-            - { t: "PSI IV: 8,2–9,3%; PSI V: 27–29,2%" }
-          icu:
-            - { t: "Tử vong 30 ngày theo CURB-65: 14,5–57%" }
-            - { t: "SMART-COP (nhu cầu thông khí hoặc vận mạch): 0–2 thấp; 3–4 trung bình; 5–6 cao; ≥ 7 rất cao" }
-      - name: "Bệnh nguyên thường gặp"
-        group: "Bệnh nguyên và phân biệt"
+          do:
+            - "Ho, đàm, khó thở, đau ngực giảm"
+            - "Viêm phế quản cấp: ho còn trong 1-3 tuần chưa phải thất bại"
+          bat:
+            - "Khó thở tăng: đo SpO₂, khí máu ngay"
+            - "Đàm tăng đột ngột, ộc mủ, ho ra máu"
+          nghi:
+            - "Bệnh: tổn thương lan rộng, áp xe phổi"
+            - "Bệnh: chẩn đoán khác (phù phổi, nhồi máu phổi)"
+            - "Điều trị: quá tải dịch*"
+      - name: "Dấu khám"
         cells:
-          ngoai:
-            - { t: "S. pneumoniae, M. pneumoniae, C. pneumoniae, H. influenzae" }
-            - { t: "Virus, nấm [bổ sung từ Bệnh học]" }
-          noi:
-            - { t: "S. pneumoniae, H. influenzae, vi khuẩn không điển hình" }
-            - { t: "Thêm trực khuẩn Gram âm đường ruột, Legionella, vi khuẩn kỵ khí [bổ sung từ Bệnh học]" }
-          icu:
-            - { t: "S. pneumoniae, Legionella, trực khuẩn Gram âm đường ruột" }
-            - { t: "Thêm S. aureus, P. aeruginosa [bổ sung từ Bệnh học]" }
-      - name: "Yếu tố gây nhiễu chẩn đoán"
-        group: "Bệnh nguyên và phân biệt"
+          do:
+            - "Ran nổ giảm, hết co kéo cơ hô hấp phụ"
+          bat:
+            - "Cổ gượng, đổi tri giác: hội chẩn, đánh giá chọc dò dịch não tủy ngay"
+            - "Gõ đục, giảm âm phế bào mới hoặc tăng: siêu âm màng phổi"
+          nghi:
+            - "Bệnh: viêm não – màng não"
+            - "Bệnh: tràn dịch cận viêm, mủ màng phổi"
+      - name: "Ống thông, dẫn lưu"
         cells:
-          ngoai:
-            - { t: "Vẫn cần nhập viện nếu không uống được, neo đơn hoặc có vấn đề tâm lý xã hội" }
-          noi:
-            - { t: "PSI có thể đánh giá không đúng độ nặng ở người trẻ" }
-          icu:
-            - { t: "CURB-65 và PSI không tiên lượng chính xác nhu cầu hồi sức" }
+          do:
+            - "Dịch dẫn lưu giảm, trong dần*"
+          bat:
+            - "Còn sốt, còn dịch dù ống ngưng ra: kiểm ống, siêu âm, hội chẩn ngoại"
+            - "Chân đường truyền đỏ, đau*"
+          nghi:
+            - "Bệnh: ổ mủ vách hóa"
+            - "Điều trị: ống tắc hoặc lệch*"
+            - "Điều trị: nhiễm khuẩn catheter*"
+      - name: "Hô hấp, cơ quan khác"
+        cells:
+          do:
+            - "SpO₂ cải thiện, giảm nhu cầu oxy"
+            - "Tri giác về mức nền"
+          bat:
+            - "Cần tăng FiO₂, lơ mơ: khí máu, hội chẩn ICU ngay"
+            - "Khó thở, đau ngực đột ngột: loại tràn khí, thuyên tắc phổi ngay*"
+            - "Tiêu chảy mới hoặc tăng: xét nghiệm Clostridioides difficile*"
+          nghi:
+            - "Bệnh: suy hô hấp tiến triển"
+            - "Bệnh: triệu chứng tiêu hóa của viêm phổi"
+            - "Điều trị: viêm đại tràng do kháng sinh*"
+  - title: "Tổng phân tích tế bào máu"
+    columns:
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
+    rows:
+      - name: "Bạch cầu"
+        cells:
+          do:
+            - "Bạch cầu, neutrophil dần về bình thường"
+          bat:
+            - "< 4.000/mm³: đánh giá ngay tiêu chuẩn ICU"
+            - "Tăng trở lại hoặc không giảm"
+          nghi:
+            - "Bệnh: nhiễm khuẩn huyết, ổ mủ, tác nhân chưa bao phủ"
+            - "Điều trị: giảm bạch cầu do thuốc*"
+      - name: "Tiểu cầu, Hct"
+        cells:
+          do:
+            - "Tiểu cầu hồi phục, Hct ổn định"
+          bat:
+            - "Tiểu cầu < 100.000/mm³ hoặc giảm dần: đánh giá nhiễm khuẩn huyết ngay"
+            - "Hct giảm"
+          nghi:
+            - "Bệnh: nhiễm khuẩn huyết"
+            - "Điều trị: pha loãng do dịch, giảm tiểu cầu do thuốc*"
+  - title: "Đánh giá chức năng gan"
+    columns:
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
+    rows:
+      - name: "Men gan, bilirubin"
+        cells:
+          do:
+            - "Giảm dần so với trước"
+          bat:
+            - "Tăng mới hoặc tăng dần"
+          nghi:
+            - "Bệnh: suy đa cơ quan"
+            - "Điều trị: độc gan do thuốc*"
+  - title: "Chức năng thận và điện giải"
+    columns:
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
+    rows:
+      - name: "Urea, creatinine"
+        cells:
+          do:
+            - "Giảm về mức nền"
+          bat:
+            - "Tăng dần: đánh giá huyết động và xem lại liều thuốc ngay*"
+          nghi:
+            - "Bệnh: suy thận trong nhiễm khuẩn huyết"
+            - "Điều trị: độc thận do aminoglycoside, vancomycin*"
+      - name: "Natri"
+        cells:
+          do:
+            - "Về bình thường"
+          bat:
+            - "< 130 mmol/L hoặc giảm dần"
+          nghi:
+            - "Bệnh: tiết ADH không thích hợp, lưu ý Legionella"
+            - "Điều trị: rối loạn do dịch truyền*"
+  - title: "Hình ảnh học"
+    columns:
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
+    rows:
+      - name: "X-quang ngực"
+        cells:
+          do:
+            - "Tổn thương thu hẹp; chậm hơn lâm sàng"
+          bat:
+            - "Dịch mới: siêu âm, chọc dịch trong 24 giờ"
+            - "Lan thêm thùy, tạo hang: làm cắt lớp vi tính"
+          nghi:
+            - "Bệnh: biến chứng, tác nhân kháng thuốc, sai chẩn đoán"
+            - "Điều trị: tràn khí sau thủ thuật*"
+      - name: "Siêu âm, cắt lớp vi tính"
+        cells:
+          do:
+            - "Ổ đông đặc, lượng dịch giảm"
+          bat:
+            - "Dịch vách hóa: dẫn lưu, hội chẩn sớm"
+          nghi:
+            - "Bệnh: mủ màng phổi, áp xe phổi"
+  - title: "Xét nghiệm"
+    columns:
+      - { id: do, label: "Đang đỡ" }
+      - { id: bat, label: "Bất thường cần bắt" }
+      - { id: nghi, label: "Nghĩ đến" }
+    rows:
+      - name: "CRP, procalcitonin"
+        cells:
+          do:
+            - "Giảm so với đỉnh"
+          bat:
+            - "Tăng lại hoặc không giảm, đọc cùng lâm sàng"
+          nghi:
+            - "Bệnh: ổ nhiễm chưa kiểm soát"
+            - "Điều trị: bội nhiễm*"
+      - name: "Khí máu, lactate"
+        cells:
+          do:
+            - "PaO₂/FiO₂ tăng, lactate giảm*"
+          bat:
+            - "pH < 7,35, PaO₂/FiO₂ ≤ 250 hoặc lactate tăng: hội chẩn ICU ngay"
+          nghi:
+            - "Bệnh: suy hô hấp, sốc nhiễm khuẩn"
+            - "Điều trị: tăng CO₂ do thở oxy ở người bệnh COPD*"
+      - name: "Vi sinh"
+        cells:
+          do:
+            - "Cấy máu lại âm tính nếu trước đó dương*"
+          bat:
+            - "Kháng thuốc đang dùng: đổi theo kháng sinh đồ ngay"
+          nghi:
+            - "Điều trị: phác đồ chưa bao phủ"
+            - "Bệnh: vi khuẩn cư trú ở COPD, cần đối chiếu lâm sàng"
+```
+
+## C. Bảng 2
+
+```matrix
+title: "Bảng 2. Không đỡ và rà phác đồ"
+sections:
+  - title: "1. Vì sao không đỡ"
+    columns:
+      - { id: goi, label: "Gợi ý" }
+      - { id: viec, label: "Việc cần làm" }
+    rows:
+      - name: "Sai chẩn đoán"
+        cells:
+          goi:
+            - "Diễn tiến, hình ảnh không phù hợp nhiễm khuẩn"
+          viec:
+            - "Xét phù phổi, nhồi máu phổi, xuất huyết phổi, ung thư, xẹp phổi"
+            - "Xét viêm phổi tổ chức hóa, tăng eosinophil, viêm mạch; làm cắt lớp vi tính"
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          goi:
+            - "Pseudomonas, MRSA, Burkholderia pseudomallei (đái tháo đường, mùa mưa)"
+            - "Lao, nấm, virus; hít sặc, tắc nội phế quản"
+          viec:
+            - "Đối chiếu vi sinh, lấy lại bệnh phẩm"
+            - "Nghi tắc: cắt lớp vi tính, hội chẩn nội soi phế quản*"
+      - name: "Biến chứng mới"
+        cells:
+          goi:
+            - "Sốt dai dẳng, đàm mủ tăng đột ngột, đau ngực, đổi tri giác"
+          viec:
+            - "Siêu âm, chọc dịch màng phổi sớm"
+            - "Tìm áp xe; chọc dò dịch não tủy khi nghi"
+      - name: "Điều trị chưa đủ"
+        cells:
+          goi:
+            - "Dùng trễ, chưa bao phủ tác nhân, liều thấp, không uống được"
+          viec:
+            - "Kiểm giờ liều đầu, liều, đường dùng, tuân trị"
+  - title: "2. Rà phác đồ"
+    columns:
+      - { id: kiem, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          kiem:
+            - "Bệnh phẩm, ổ mủ, tắc nghẽn đường thở"
+          sua:
+            - "Dịch màng phổi mủ, vi sinh dương, glucose < 60 mg/dL, pH < 7,2, LDH > 1.000 U/L hoặc vách hóa: đặt ống dẫn lưu"
+            - "Đặt ống dẫn lưu thất bại: hội chẩn ngoại khoa ngay"
+      - name: "Thuốc chính"
+        cells:
+          kiem:
+            - "Phác đồ hợp nơi điều trị và yếu tố nguy cơ"
+            - "Viêm phổi: liều đầu trong 8 giờ; có sốc: trong 1 giờ"
+          sua:
+            - "Có kháng sinh đồ phù hợp bệnh cảnh: chuyển điều trị đích"
+            - "Ngoại trú nghi không điển hình: dùng macrolide (azithromycin, clarithromycin)"
+            - "Dị ứng betalactam: thay fluoroquinolone hô hấp"
+            - "Nghi phế cầu kháng thuốc: dùng betalactam liều cao"
+            - "Nội trú thường đang chỉ dùng betalactam: phối hợp macrolide hoặc quinolone hô hấp"
+            - "ICU: betalactam phổ rộng hoặc ertapenem phối hợp macrolide hoặc quinolone hô hấp tĩnh mạch"
+            - "Có nguy cơ Pseudomonas hoặc MRSA mà chưa bao phủ: thêm thuốc bao phủ"
+            - "Nhiễm khuẩn màng phổi đang dùng aminoglycoside: ngưng, thay thuốc; chưa bao phủ kỵ khí: bổ sung"
+            - "Đợt cấp COPD nhẹ, không viêm phổi: ngưng kháng sinh"
+            - "Viêm phế quản cấp không có chỉ định kháng sinh: ngưng"
+      - name: "Dịch, hỗ trợ cơ quan"
+        cells:
+          kiem:
+            - "Oxy, thông khí, huyết động, cân bằng dịch"
+          sua:
+            - "Giảm oxy máu: tăng hỗ trợ oxy, làm lại khí máu"
+            - "Tụt huyết áp không đáp ứng bù dịch: dùng vận mạch, chuyển ICU"
+            - "Tăng CO₂ kèm toan: hội chẩn hồi sức, đánh giá thông khí hỗ trợ*"
+      - name: "Thuốc nền, tương tác"
+        cells:
+          kiem:
+            - "Corticoid, thuốc ức chế miễn dịch, kháng sinh trong 90 ngày, chức năng thận"
+          sua:
+            - "Suy thận: chỉnh liều thuốc thải qua thận*"
+            - "Macrolide hoặc quinolone kèm thuốc kéo dài QT: đo ECG, đổi thuốc nếu QT dài*"
+            - "Suy giảm miễn dịch: mở rộng tìm tác nhân cơ hội, hội chẩn*"
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          kiem:
+            - "Chọc dịch, dẫn lưu, kết quả còn chờ"
+          sua:
+            - "Dịch do viêm phổi chưa được chọc: chọc trong 24 giờ"
+            - "Đặt ống dẫn lưu mà chưa có phim kiểm tra: chụp X-quang ngực"
+      - name: "Mốc và người quyết định"
+        cells:
+          kiem:
+            - "Ngày khởi phát, giờ liều đầu, bác sĩ phụ trách"
+          sua:
+            - "Đạt 1 tiêu chuẩn chính hoặc ≥ 3 tiêu chuẩn phụ ATS/IDSA: chuyển ICU ngay"
 ```
 
 ### Ghi chú
 
-**Nguồn:** chủ yếu Bài 9 (Bảng 9.3–9.12, Sơ đồ 9.1), bổ sung Bài 6, Bài 8 và TCVĐ.
+**Nguồn:** Bài 9 (chẩn đoán), bài Tiếp cận điều trị nhiễm khuẩn hô hấp dưới, và phần tràn dịch màng phổi của hai giáo trình.
 
-**Điểm cần đối chiếu trong tài liệu**
+**Chỗ cần đối chiếu:**
 
-- Câu 5 đáp án ghi CURB-65 là 4 điểm, nhưng tính theo Bảng 9.5 là 5 điểm. Bảng trên theo Bảng 9.5.
-- Bản gốc CURB-65 dùng huyết áp tâm thu < 90 mmHg và tuổi ≥ 65; bản gốc ATS/IDSA dùng nhịp thở ≥ 30.*
-- Bảng 9.6 ghi điểm tuổi «nam: tuổi − 10, nữ: + 10». Bản gốc PSI là nam bằng số tuổi, nữ bằng tuổi − 10.*
-- Phân nhóm PSI ghi «< 70» và «71–90», bỏ sót mốc 70; nơi điều trị nhóm III trình bày không rõ. Bản gốc đề nghị theo dõi ngắn hạn cho nhóm III.*
-- Bảng 9.10 đề cột nặng là «ngoại trú»; được hiểu là hồi sức tích cực.
-- Câu 3 cho rằng soi nhuộm Gram đàm không phù hợp với *Moraxella catarrhalis*, trong khi đây là song cầu Gram âm có thể thấy trên tiêu bản.*
+- Đợt cấp COPD phức tạp: Bài 9 ghi tuổi > 65, ≥ 4 đợt/năm, kháng sinh trong 90 ngày. Bài điều trị ghi ≥ 65, ≥ 3 đợt/năm, 3 tháng. Khi rà kháng sinh, mình tạm chọn bài điều trị.
+- Câu về FiO₂, PaO₂, PaCO₂ trong Bài 9 viết không rõ; Bảng 5 là cách mình hiểu.
+- Sốc nhiễm khuẩn: Bài 9 ghi tụt huyết áp dù vận mạch «hoặc» tăng lactate. Theo Sepsis-3 cần cả cần vận mạch để giữ huyết áp trung bình ≥ 65 mmHg và lactate > 2 mmol/L*.
+- CURB-65 trong bài ghi tuổi > 65; bản gốc là ≥ 65*.
+- Đáp án câu 3 xem soi Gram không phù hợp với *M. catarrhalis*, trong khi vi khuẩn này thấy được trên phết Gram*.
 
-**Cần kiểm chứng:** Bảng 2, thẻ Không bệnh phổi nền, hàng Cận lâm sàng ban đầu: xét nghiệm phát hiện virus.
+**Cần kiểm chứng:** các mục có dấu * tại Bảng 5 (cấy đàm, xét nghiệm virus, kháng nguyên nước tiểu), Bảng 1 và Bảng 2 của phần nhận bệnh.
 
-**Thể không lập cột:** người suy giảm miễn dịch; viêm phổi bệnh viện và thở máy; viêm tiểu phế quản ở trẻ em.
+**Chưa nêu:** thời điểm đánh giá đáp ứng và thời gian dùng kháng sinh.
 
-**Bước tiếp theo:** có thể làm Bảng 3, gồm viêm phổi với viêm phế quản cấp, viêm phổi với đợt cấp COPD, và viêm phổi với phù phổi cấp hoặc nhồi máu phổi.
+**Bước tiếp:** nên đối chiếu số bảng ở mục A với Bảng 1-4 bạn đang lưu.

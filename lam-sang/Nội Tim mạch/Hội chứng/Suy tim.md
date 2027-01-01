@@ -633,3 +633,550 @@ sections:
 - Suy tim trơ (giai đoạn D).
 
 **Bước tiếp theo:** đối chiếu 4 điểm trên với bản sách in trước khi đưa vào ôn tập.
+
+## Bảng 5. Cận lâm sàng theo vai trò
+
+```matrix
+title: "Bảng 5. Suy tim: cận lâm sàng theo vai trò"
+note: "Dấu * = chưa có trong tài liệu, cần kiểm chứng. (ĐT) = giáo trình Tiếp cận điều trị bệnh Nội khoa."
+filters: [cls]
+cellStyle: fill
+layout: { head: 112, min: 760 }
+sections:
+  - title: "1. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        cells:
+          y:
+            - { cls: cd, t: "Thiếu máu có thúc đẩy hoặc gây suy tim cung lượng cao? Hemoglobin giảm → tìm nguyên nhân thiếu máu, xử trí song song" }
+          thay:
+            - "Thiếu máu cũng làm tăng NT-proBNP"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: cd, t: "Nhiễm trùng có thúc đẩy đợt cấp? Bạch cầu, neutrophil tăng kèm sốt hoặc đông đặc → tìm ổ nhiễm" }
+          thay: "chưa nêu"
+  - title: "2. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Bộ xét nghiệm chức năng gan"
+        cells:
+          y:
+            - { cls: pb, t: "Ứ dịch do tim hay do gan? Suy tế bào gan kèm tăng áp lực tĩnh mạch cửa → hướng xơ gan (đối chiếu Bảng 3)" }
+            - { cls: td, t: "Có tổn thương gan do sung huyết? Bilirubin trực tiếp và gián tiếp cùng tăng → biểu hiện muộn, suy tim nặng" }
+            - { cls: cd, t: "Có bệnh cơ tim do độc chất? GGT, chức năng gan bất thường → khai thác rượu và độc chất" }
+          thay:
+            - "Xơ gan báng bụng cũng làm tăng NT-proBNP"
+  - title: "3. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Creatinin, BUN, eGFR"
+        cells:
+          y:
+            - { cls: td, t: "Thận có xấu đi khi dùng lợi tiểu, ức chế men chuyển, kháng aldosterone? Creatinin tăng so với nền → đánh giá lại thể tích và thuốc" }
+            - { cls: cd, t: "Chức năng thận ảnh hưởng chọn thuốc? eGFR < 30 mL/phút → lợi tiểu thiazide ít hiệu quả (ĐT)" }
+          thay:
+            - "Suy thận làm tăng NT-proBNP"
+            - "Một trị số đơn lẻ không phân biệt được giảm tưới máu, sung huyết hay quá tải lợi tiểu*"
+      - name: "Điện giải đồ"
+        cells:
+          y:
+            - { cls: td, t: "Có an toàn khi dùng kháng aldosterone? Kali > 5,0 mmol/L → thận trọng, theo dõi sát (ĐT)" }
+            - { cls: td, t: "Lợi tiểu có gây rối loạn điện giải? Hạ natri, hạ kali máu → chỉnh lợi tiểu, bù điện giải" }
+          thay: "chưa nêu"
+  - title: "4. Hình ảnh học"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Siêu âm tim qua thành ngực"
+        cells:
+          y:
+            - { cls: cd, t: "Có bất thường cấu trúc, chức năng tim? LVEF ≤ 40%, 41–49% hoặc ≥ 50% kèm bằng chứng → xác định và phân nhóm suy tim" }
+            - { cls: pb, t: "Nguyên nhân hoặc yếu tố thúc đẩy nào? Bệnh van, rối loạn vận động vùng, dịch màng tim, biến chứng cơ học → định hướng can thiệp" }
+            - { cls: td, t: "Chức năng thất trái thay đổi thế nào? LVEF từ ≤ 40% lên > 40% → phân suất tống máu cải thiện" }
+          thay:
+            - "Hạn chế đánh giá chức năng tâm trương; phân suất tống máu bình thường không loại trừ phù phổi cấp do suy tim (ĐT)"
+            - "Không đánh giá sự sống còn cơ tim; không khảo sát được qua thành ngực thì dùng đường thực quản"
+      - name: "X-quang ngực thẳng"
+        cells:
+          y:
+            - { cls: cd, t: "Có sung huyết phổi? Tái phân bố tuần hoàn, Kerley B, mờ hình cánh bướm, tỉ số tim – ngực > 0,5 → ủng hộ suy tim" }
+            - { cls: pb, t: "Phù phổi do tim hay không? Cuống mạch > 70 mm, thâm nhiễm trung tâm → do tim; ≤ 70 mm, thâm nhiễm ngoại biên → không do tim (ĐT)" }
+            - { cls: pb, t: "Có bệnh phổi, màng phổi? Đông đặc, tổn thương màng phổi → chẩn đoán khác hoặc yếu tố thúc đẩy" }
+          thay:
+            - "Bóng tim không to không loại trừ, nhất là biến cố cấp trên tim trước đó bình thường (ĐT)"
+            - "Tổn thương có thể chỉ ở thùy dưới hoặc một bên (ĐT)"
+      - name: "Siêu âm phổi"
+        cells:
+          y:
+            - { cls: pb, t: "Khó thở có do phù phổi do tim? Từ 3 đường B, sâu 13–15 cm, di động theo nhịp thở → ủng hộ; độ nhạy 95%, độ đặc hiệu 97% (ĐT)" }
+          thay:
+            - "Đường B còn gặp trong tổn thương phổi mô kẽ khác*"
+      - name: "Siêu âm tim qua thực quản hoặc gắng sức"
+        cells:
+          y:
+            - { cls: cd, t: "Bệnh van tim có là nguyên nhân? Hình thái và mức độ tổn thương van → cân nhắc can thiệp" }
+          thay: "chưa nêu"
+      - name: "Chụp mạch vành hoặc CT mạch vành"
+        cells:
+          y:
+            - { cls: cd, t: "Bệnh mạch vành có gây suy tim? Hẹp mạch vành → xét tái thông" }
+          thay: "chưa nêu"
+      - name: "Nghiệm pháp gắng sức hình ảnh"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu máu cơ tim? Bất thường khi gắng sức → hướng nguyên nhân mạch vành" }
+          thay: "chưa nêu"
+      - name: "CT mạch máu phổi"
+        cells:
+          y:
+            - { cls: pb, t: "Khó thở có do thuyên tắc phổi? Huyết khối trong lòng động mạch phổi → xác định thuyên tắc phổi*" }
+          thay:
+            - "Thận trọng khi suy thận, dị ứng thuốc cản quang*"
+      - name: "Cộng hưởng từ tim"
+        cells:
+          y:
+            - { cls: cd, t: "Bệnh cơ tim, viêm cơ tim hay thâm nhiễm? Đặc điểm mô cơ tim → xác định bệnh nguyên" }
+          thay:
+            - "Sinh thiết cơ tim khi cần xác định mô học"
+      - name: "Xạ hình xương"
+        cells:
+          y:
+            - { cls: cd, t: "Có bệnh cơ tim amyloid? Bắt xạ tại tim → phối hợp điện di và chuỗi nhẹ tự do*" }
+          thay: "chưa nêu"
+  - title: "5. Xét nghiệm"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "NT-proBNP hoặc BNP"
+        cells:
+          y:
+            - { cls: lt, t: "Bối cảnh không cấp: NT-proBNP < 125 hoặc BNP < 35 pg/mL → ngưỡng loại trừ, tìm nguyên nhân khác" }
+            - { cls: cd, t: "Khó thở cấp: NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1.800 (> 75) pg/mL → ủng hộ suy tim cấp" }
+            - { cls: pb, t: "Phù phổi do tim? BNP < 100 pg/mL ít nghĩ suy tim; > 500 rất gợi ý; 100–500 không phân biệt được (ĐT)" }
+            - { cls: td, t: "Đáp ứng và tiên lượng? Giảm đáng kể sau điều trị → tiên lượng tốt; không có mức đích bắt buộc" }
+          thay:
+            - "Bị ảnh hưởng bởi tuổi, giới, béo phì, rung nhĩ, suy thận, COPD, nhiễm khuẩn nặng, thuyên tắc phổi, hội chứng vành cấp"
+            - "Phù phổi thoáng qua do cơn tăng huyết áp: BNP có thể không tăng (ĐT)"
+            - "Rất nghi ngờ hoặc không đo được: siêu âm tim ngay"
+      - name: "Điện tâm đồ"
+        cells:
+          y:
+            - { cls: cd, t: "Có tăng khả năng suy tim? Rung nhĩ, sóng Q bệnh lý, tăng gánh thất trái, QRS rộng → ủng hộ; bình thường → ít khả năng" }
+            - { cls: cd, t: "Yếu tố thúc đẩy tối cấp? Thay đổi thiếu máu, nhồi máu, rối loạn nhịp → xử trí ngay" }
+            - { cls: pb, t: "Nhồi máu vùng dưới có lan thất phải? ST chênh lên > 1 mm ở V4R → gợi ý, tránh nitrate" }
+            - { cls: td, t: "Có loạn nhịp, dẫn truyền chậm do thuốc? Loạn nhịp khi dùng dobutamin, nhịp chậm hoặc block khi dùng chẹn beta → chỉnh thuốc" }
+          thay:
+            - "Chỉ làm thay đổi xác suất, không tự xác định hội chứng suy tim"
+      - name: "Troponin"
+        cells:
+          y:
+            - { cls: cd, t: "Nhồi máu cơ tim cấp có thúc đẩy? Troponin tăng trong bệnh cảnh phù hợp → tiếp cận hội chứng vành cấp" }
+          thay:
+            - "Tăng cả trong nhiễm trùng nặng dù mạch vành bình thường (ĐT)"
+      - name: "SpO₂ và khí máu động mạch"
+        cells:
+          y:
+            - { cls: td, t: "Có cần oxy? SpO₂ < 92% → thở oxy, đích 92–96%; COPD đích 88–92% (ĐT)" }
+            - { cls: td, t: "Có cần hỗ trợ thông khí? Suy hô hấp, toan, giảm oxy mô dù thở oxy → thông khí không xâm lấn (ĐT)" }
+          thay:
+            - "Khí máu không xác định nguyên nhân phù phổi*"
+      - name: "Chức năng tuyến giáp"
+        cells:
+          y:
+            - { cls: cd, t: "Rối loạn tuyến giáp có thúc đẩy hoặc gây suy tim? TSH giảm trong bệnh cảnh cường giáp → điều trị nguyên nhân" }
+          thay: "chưa nêu"
+      - name: "Đường huyết, HbA1c, bilan lipid"
+        cells:
+          y:
+            - { cls: cd, t: "Có bệnh đồng mắc, yếu tố nguy cơ? Đái tháo đường, rối loạn lipid → ghi vào chẩn đoán, điều trị kèm" }
+          thay: []
+      - name: "Sắt, ferritin, độ bão hòa transferrin"
+        cells:
+          y:
+            - { cls: cd, t: "Có thiếu sắt hoặc ứ sắt? Thiếu máu thiếu sắt là bệnh đồng mắc; quá tải sắt → nghĩ bệnh cơ tim do ứ sắt" }
+          thay: "chưa nêu"
+      - name: "Holter điện tâm đồ, thăm dò điện sinh lý"
+        cells:
+          y:
+            - { cls: cd, t: "Rối loạn nhịp có là nguyên nhân? Nhịp nhanh nhĩ hoặc thất kéo dài, tái diễn → xử trí nhịp" }
+          thay:
+            - "Thăm dò điện sinh lý chỉ khi có chỉ định"
+      - name: "Thông tim phải, đo áp lực mao mạch phổi bít"
+        cells:
+          y:
+            - { cls: pb, t: "Phù phổi do tim hay không? Áp lực bít > 18 mmHg → do tim hoặc quá tải; bình thường hoặc thấp → ngoài tim (ĐT)" }
+            - { cls: td, t: "Huyết động đáp ứng ra sao? Theo dõi áp lực đổ đầy, cung lượng tim, kháng lực mạch hệ thống (ĐT)" }
+          thay:
+            - "Xâm lấn, biến chứng thủ thuật 4,5–9,5% (ĐT)"
+            - "Ưu tiên siêu âm tim trước khi lâm sàng, xét nghiệm, X-quang chưa kết luận được (ĐT)"
+      - name: "Điện di huyết thanh, chuỗi nhẹ tự do"
+        cells:
+          y:
+            - { cls: cd, t: "Thâm nhiễm amyloid? Protein đơn dòng, chuỗi nhẹ bất thường → khảo sát tiếp, sinh thiết" }
+          thay: "chưa nêu"
+      - name: "ANA, ANCA, huyết thanh học, xét nghiệm gen"
+        cells:
+          y:
+            - { cls: cd, t: "Nguyên nhân tự miễn, nhiễm trùng, di truyền? Chỉ định theo bối cảnh → xác định bệnh nguyên" }
+          thay: "chưa nêu"
+```
+
+## Nhận bệnh và theo dõi tiếp: suy tim
+
+### A. Rà soát chẩn đoán chuyển đến
+
+1. Có đúng hội chứng suy tim? → Bảng 1.A, Bảng 4 bước 1.
+2. Hiện còn đe dọa tính mạng? → Bảng 1.B.
+3. Diễn tiến, buồng tim, phân suất tống máu nào? → Bảng 2.
+4. NYHA và giai đoạn ACC/AHA tại lúc nhận? → Bảng 4 bước 5.
+5. Bệnh nguyên, yếu tố thúc đẩy đã xác định và xử trí chưa? → Bảng 1.B, Bảng 4 bước 6–7, Bảng 5.
+6. Còn chẩn đoán nào chưa loại? → Bảng 3.
+7. Bệnh đồng mắc nào đổi cách theo dõi, dùng thuốc? → Bảng 4 bước 8.
+
+Mốc giờ tính từ lúc khởi phát và lúc bắt đầu điều trị.
+
+### Bảng 1. Rà soát bất thường khi nhận bệnh
+
+```matrix
+title: "Suy tim: rà soát bất thường khi nhận bệnh"
+note: "So theo xu hướng: lúc khởi phát → trước điều trị → trong điều trị → lúc nhận. Chỉ có một kết quả thì chưa đánh giá được xu hướng. Dấu * = cần kiểm chứng."
+cellStyle: fill
+layout: { head: 92, min: 640 }
+sections:
+  - title: "Lâm sàng"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "Sinh hiệu và nước tiểu"
+        cells:
+          do:
+            - "Nhịp tim, nhịp thở giảm; SpO₂ tăng, nhu cầu oxy giảm"
+            - "Huyết áp ổn định, nước tiểu tăng, cân nặng giảm dần theo ngày"
+          bat:
+            - "Tụt huyết áp kèm chi lạnh, lơ mơ, thiểu niệu: ngưng nitrate, hội chẩn hồi sức – tim mạch khẩn*"
+            - "SpO₂ < 92% hoặc thở gắng sức tăng: thở oxy, đánh giá thông khí không xâm lấn"
+            - "Nước tiểu không tăng, cân nặng không giảm dù dùng lợi tiểu"
+          nghi:
+            - "Bệnh: choáng tim, hội chứng vành cấp, rối loạn nhịp, biến chứng cơ học"
+            - "Điều trị: hạ huyết áp do giãn mạch, lợi tiểu quá mức, sacubitril/valsartan"
+            - "Điều trị: nhịp chậm do chẹn beta, ivabradine"
+      - name: "Triệu chứng chính"
+        cells:
+          do:
+            - "Hết khó thở khi nghỉ; hết cơn khó thở kịch phát về đêm; nằm đầu thấp hơn được"
+            - "Gắng sức được nhiều hơn, NYHA giảm"
+          bat:
+            - "Khó thở tăng đột ngột, khạc bọt hồng: cho ngồi, thở oxy, xử trí phù phổi cấp ngay"
+            - "Đau ngực mới: đo điện tâm đồ, troponin, hội chẩn tim mạch khẩn"
+            - "Ngất, hồi hộp mới: gắn theo dõi nhịp liên tục*"
+            - "Còn khó thở khi nằm, về đêm"
+          nghi:
+            - "Bệnh: hội chứng vành cấp, rối loạn nhịp, thuyên tắc phổi, còn sung huyết"
+            - "Điều trị: ho khan do ức chế men chuyển"
+      - name: "Dấu khám"
+        cells:
+          do:
+            - "Ran phổi giảm, tĩnh mạch cảnh bớt nổi, hết T3"
+            - "Phù, gan to, báng bụng giảm"
+          bat:
+            - "Âm thổi mới kèm huyết động xấu: siêu âm khẩn, hội chẩn phẫu thuật tim"
+            - "Tụt huyết áp, tĩnh mạch cảnh nổi, tiếng tim mờ: siêu âm khẩn, xét dẫn lưu màng tim*"
+            - "Còn tĩnh mạch cảnh nổi, phản hồi bụng – cảnh, ran, phù"
+            - "Môi khô, tĩnh mạch cảnh xẹp, hạ huyết áp tư thế"
+          nghi:
+            - "Bệnh: biến chứng cơ học, chèn ép tim, còn quá tải"
+            - "Điều trị: giảm thể tích do lợi tiểu"
+            - "Điều trị: phù cổ chân do chẹn kênh calci nhóm DHP"
+      - name: "Ống thông, dẫn lưu"
+        cells:
+          do:
+            - "Thông và đường truyền sạch; dịch đã tháo không tái lập*"
+          bat:
+            - "Khó thở tăng sau chọc dịch màng phổi: khám lại, chụp X-quang ngay"
+            - "Chảy máu, khối máu tụ nơi thông tim: băng ép, gọi ê-kíp thủ thuật*"
+            - "Sốt, sưng đỏ chân ống thông*"
+            - "Dịch màng phổi tái lập"
+          nghi:
+            - "Điều trị: tràn khí màng phổi, biến chứng thông tim, nhiễm trùng ống thông"
+            - "Bệnh: suy tim chưa kiểm soát"
+      - name: "Hô hấp và cơ quan khác"
+        cells:
+          do:
+            - "Tỉnh táo, hết co kéo cơ hô hấp"
+            - "Hết chán ăn, buồn nôn, đau hạ sườn phải"
+          bat:
+            - "Lơ mơ hoặc mỏi cơ hô hấp: xem xét đặt nội khí quản ngay"
+            - "Sưng môi, lưỡi, khàn tiếng: ngưng ức chế men chuyển, bảo vệ đường thở khẩn*"
+            - "Yếu liệt, nói khó: hội chẩn đột quỵ khẩn*"
+            - "Sốt, ho đàm mủ, đau ngực kiểu màng phổi"
+            - "Vú to ở nam"
+          nghi:
+            - "Bệnh: suy hô hấp do phù phổi, biến cố mạch máu não, nhiễm trùng, thuyên tắc phổi"
+            - "Điều trị: phù mạch do ức chế men chuyển"
+            - "Điều trị: vú to do spironolactone"
+  - title: "Tổng phân tích tế bào máu"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "Hồng cầu, bạch cầu"
+        cells:
+          do:
+            - "Hemoglobin ổn định; bạch cầu về dần bình thường nếu trước đó nhiễm trùng*"
+          bat:
+            - "Hemoglobin giảm nhanh, nhất là sau thủ thuật hoặc đang dùng kháng đông: tìm chảy máu ngay*"
+            - "Bạch cầu tăng mới hoặc tăng tiếp"
+          nghi:
+            - "Bệnh: thiếu máu đồng mắc, nhiễm trùng thúc đẩy"
+            - "Điều trị: chảy máu, nhiễm trùng liên quan ống thông*"
+  - title: "Đánh giá chức năng gan"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "Men gan, bilirubin"
+        cells:
+          do:
+            - "Giảm dần theo mức giảm sung huyết*"
+          bat:
+            - "Men gan tăng vọt kèm tụt huyết áp: đánh giá giảm tưới máu khẩn*"
+            - "Bilirubin còn cao hoặc tăng thêm"
+          nghi:
+            - "Bệnh: gan sung huyết, giảm oxy tế bào gan"
+  - title: "Chức năng thận và điện giải"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "Creatinin"
+        cells:
+          do:
+            - "Ổn định hoặc trở về mức nền"
+          bat:
+            - "Tăng so với trước: đánh giá lại thể tích, huyết áp, liều lợi tiểu và thuốc ức chế hệ renin"
+          nghi:
+            - "Bệnh: giảm tưới máu thận (tổn thương thận cấp trước thận)"
+            - "Điều trị: lợi tiểu quá mức, ức chế men chuyển hoặc thụ thể, kháng viêm không steroid"
+      - name: "Kali, natri"
+        cells:
+          do:
+            - "Trong giới hạn bình thường khi tiếp tục thuốc*"
+          bat:
+            - "Kali > 5,0 mmol/L: đo điện tâm đồ ngay, ngưng nguồn kali và kháng aldosterone, xử trí tăng kali*"
+            - "Hạ kali, hạ natri: chỉnh lợi tiểu, bù theo mức độ*"
+          nghi:
+            - "Điều trị: tăng kali do kháng aldosterone, ức chế men chuyển"
+            - "Điều trị: hạ natri, hạ kali do lợi tiểu"
+            - "Bệnh: suy thận"
+  - title: "Hình ảnh học"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "X-quang, siêu âm phổi"
+        cells:
+          do:
+            - "Hình ảnh sung huyết, tràn dịch giảm; đường B giảm*"
+          bat:
+            - "Tràn khí màng phổi: xử trí khẩn*"
+            - "Sung huyết không giảm hoặc có đám mờ mới"
+          nghi:
+            - "Bệnh: còn sung huyết, viêm phổi, phù phổi không do tim phối hợp"
+            - "Điều trị: tràn khí sau chọc dò"
+      - name: "Siêu âm tim"
+        cells:
+          do:
+            - "Chức năng thất cải thiện, áp lực động mạch phổi giảm*"
+          bat:
+            - "Hở van cấp, thủng vách, dịch màng tim đè sụp buồng tim: hội chẩn tim mạch – phẫu thuật khẩn"
+            - "LVEF giảm thêm so với trước"
+          nghi:
+            - "Bệnh: biến chứng cơ học, chèn ép tim, bệnh nền tiến triển"
+            - "Điều trị: tràn máu màng tim sau can thiệp*"
+  - title: "Xét nghiệm"
+    columns:
+      - { id: do, label: "Đang đỡ", dot: green }
+      - { id: bat, label: "Bất thường cần bắt", dot: red }
+      - { id: nghi, label: "Nghĩ đến", dot: amber }
+    rows:
+      - name: "NT-proBNP hoặc BNP"
+        cells:
+          do:
+            - "Giảm đáng kể so với lúc vào"
+          bat:
+            - "Không giảm hoặc tăng lại"
+          nghi:
+            - "Bệnh: còn sung huyết, hội chứng vành cấp, rung nhĩ, suy thận"
+            - "Điều trị: BNP tăng do sacubitril/valsartan, ưu tiên theo dõi NT-proBNP*"
+      - name: "Điện tâm đồ, troponin"
+        cells:
+          do:
+            - "Nhịp và tần số được kiểm soát; troponin giảm sau đỉnh*"
+          bat:
+            - "ST thay đổi mới, troponin tăng tiếp: hội chẩn can thiệp mạch vành khẩn*"
+            - "Nhịp nhanh thất, block cao độ: theo dõi liên tục, xử trí ngay*"
+          nghi:
+            - "Bệnh: hội chứng vành cấp, rung nhĩ, nhiễm trùng nặng"
+            - "Điều trị: loạn nhịp do dobutamin; nhịp chậm, block do chẹn beta"
+      - name: "Khí máu"
+        cells:
+          do:
+            - "Hết toan, oxy máu cải thiện"
+          bat:
+            - "Toan, tăng CO₂ hoặc giảm oxy dù thông khí không xâm lấn: đặt nội khí quản"
+          nghi:
+            - "Bệnh: phù phổi nặng, mỏi cơ hô hấp, đợt cấp COPD*"
+            - "Điều trị: ứ CO₂ do oxy quá mức ở người COPD*"
+```
+
+### Bảng 2. Không đỡ và rà phác đồ
+
+```matrix
+title: "Suy tim: không đỡ và rà phác đồ"
+note: "Chỉ số và phương tiện theo dõi: xem vai trò «Theo dõi» ở Bảng 5. Dấu hiệu nguy hiểm xử trí ngay, không chờ đủ mốc. Dấu * = cần kiểm chứng."
+cellStyle: fill
+layout: { head: 112, min: 640 }
+sections:
+  - title: "1. Vì sao không đỡ"
+    columns:
+      - { id: goi-y, label: "Gợi ý" }
+      - { id: lam, label: "Việc cần làm" }
+    rows:
+      - name: "Sai hoặc thiếu chẩn đoán"
+        cells:
+          goi-y:
+            - "Sung huyết đã giảm mà khó thở không giảm*"
+            - "Sốt, khò khè, đau ngực kiểu màng phổi"
+          lam:
+            - "Rà lại Bảng 3: COPD, thuyên tắc phổi, chèn ép tim, xơ gan"
+            - "Tìm bệnh phối hợp, không quy hết cho suy tim"
+      - name: "Nguyên nhân chưa giải quyết"
+        cells:
+          goi-y:
+            - "Tái sung huyết sớm sau khi đỡ"
+            - "Còn đau ngực, loạn nhịp, huyết áp rất cao"
+          lam:
+            - "Rà đủ CHAMPIT và các yếu tố thúc đẩy ở Bảng 1.B"
+            - "Hỏi lại tuân thủ, chế độ muối*, thuốc tự dùng"
+      - name: "Biến chứng mới"
+        cells:
+          goi-y:
+            - "Xấu đi sau giai đoạn đang đỡ: tụt huyết áp, âm thổi mới, sốt, creatinin tăng"
+          lam:
+            - "Khám lại ngay, đối chiếu Bảng 1 phần này"
+            - "Tách do bệnh hay do điều trị trước khi đổi thuốc"
+      - name: "Điều trị chưa đủ"
+        cells:
+          goi-y:
+            - "Còn quá tải, cân nặng và nước tiểu không đổi"
+          lam:
+            - "Kiểm liều thực nhận, đường dùng, giờ dùng lợi tiểu*"
+            - "Tăng bậc theo mục Dịch và hỗ trợ cơ quan"
+  - title: "2. Rà phác đồ"
+    columns:
+      - { id: kiem, label: "Cần kiểm" }
+      - { id: sua, label: "Phải sửa khi" }
+    rows:
+      - name: "Kiểm soát nguyên nhân"
+        cells:
+          kiem:
+            - "Nguyên nhân và yếu tố thúc đẩy đã xử trí đến đâu"
+          sua:
+            - "Hội chứng vành cấp hoặc biến chứng cơ học: hội chẩn can thiệp, phẫu thuật khẩn"
+            - "Rung nhĩ kèm huyết động không ổn định: sốc điện chuyển nhịp"
+            - "Cơn tăng huyết áp gây phù phổi: hạ áp bằng giãn mạch tĩnh mạch*"
+            - "Chèn ép tim: dẫn lưu khẩn*"
+            - "Thuyên tắc phổi, nhiễm trùng, cường giáp: khởi trị đặc hiệu song song*"
+      - name: "Thuốc chính"
+        cells:
+          kiem:
+            - "LVEF ≤ 40%: ức chế men chuyển, thụ thể hoặc sacubitril/valsartan; chẹn beta; kháng aldosterone; ức chế SGLT2*"
+            - "Liều đang dùng, mức dung nạp: huyết áp, nhịp tim, kali, creatinin"
+          sua:
+            - "Ho khan do ức chế men chuyển: thay bằng ức chế thụ thể"
+            - "LVEF giảm, còn triệu chứng dù đã tối ưu: thay ức chế men chuyển bằng sacubitril/valsartan, ngưng ức chế men chuyển ít nhất 36 giờ trước*"
+            - "LVEF ≤ 35%, còn triệu chứng, chưa có kháng aldosterone: thêm spironolactone hoặc eplerenone"
+            - "Còn sung huyết hoặc chưa ổn định, chưa dùng chẹn beta: chưa khởi đầu"
+            - "Hết sung huyết, huyết động ổn định: khởi đầu chẹn beta liều thấp, tăng dần"
+            - "Nhịp xoang > 70/phút dù chẹn beta tối ưu: thêm ivabradine"
+            - "Sau phù phổi cấp, huyết động ổn định: bắt đầu ức chế men chuyển hoặc thụ thể sau nhập viện 24–48 giờ"
+            - "LVEF ≥ 50%: kiểm soát huyết áp, tần số hoặc nhịp, lợi tiểu khi sung huyết"
+      - name: "Dịch và hỗ trợ cơ quan"
+        cells:
+          kiem:
+            - "Cân nặng mỗi ngày, xuất nhập, nước tiểu, chức năng thận"
+            - "Oxy, thông khí, thuốc tăng co bóp đang dùng"
+          sua:
+            - "Quá tải kháng trị: phối hợp lợi tiểu quai với thiazide hoặc metolazone"
+            - "Giảm thể tích: giảm hoặc tạm ngưng lợi tiểu*"
+            - "Huyết áp tâm thu < 90 mmHg, nhồi máu thất phải, hẹp chủ nặng, mới dùng ức chế phosphodiesterase (24–48 giờ): ngưng hoặc không dùng nitrate"
+            - "Hạ huyết áp và giảm tưới máu, thất trái suy: thêm dobutamin; có loạn nhịp thất hoặc rung nhĩ nhanh thì không dùng"
+            - "Kém đáp ứng lợi tiểu, giãn mạch, tăng co bóp: siêu lọc"
+            - "Vẫn giảm oxy, tăng CO₂ hoặc toan dù thông khí không xâm lấn: đặt nội khí quản"
+            - "Tràn dịch màng phổi lượng nhiều gây khó thở: chọc tháo"
+            - "Đang dùng morphine thường quy: ngưng"
+      - name: "Thuốc nền và tương tác"
+        cells:
+          kiem:
+            - "Kháng viêm không steroid, chẹn kênh calci non-DHP, thuốc độc cho tim"
+            - "Phối hợp thuốc làm tăng kali; tình trạng thai"
+          sua:
+            - "Đang dùng kháng viêm không steroid: ngưng*"
+            - "LVEF giảm đang dùng verapamil hoặc diltiazem: ngưng, thay thuốc*"
+            - "Dùng đồng thời ức chế men chuyển và sacubitril/valsartan: ngưng ức chế men chuyển ngay"
+            - "Có thai hoặc cho con bú: ngưng ức chế men chuyển, thụ thể và sacubitril/valsartan*"
+      - name: "Thủ thuật đã làm, còn chờ"
+        cells:
+          kiem:
+            - "Can thiệp mạch vành, chọc dịch, nội khí quản, bóng nội động mạch chủ"
+            - "Còn chờ: phẫu thuật van, tái đồng bộ tim, máy phá rung*"
+          sua:
+            - "Đang đặt bóng nội động mạch chủ: xác định phương án xử trí nguyên nhân, vì bóng chỉ hỗ trợ tạm"
+            - "QRS rộng, LVEF giảm, còn triệu chứng dù điều trị tối ưu: hội chẩn đặt máy tái đồng bộ*"
+            - "Bệnh van nặng là nguyên nhân: hội chẩn tim mạch – phẫu thuật"
+      - name: "Mốc và người quyết định"
+        cells:
+          kiem:
+            - "Giờ khởi phát, giờ bắt đầu lợi tiểu, giãn mạch, tăng co bóp"
+            - "Cân nặng nền, người quyết định tăng bậc"
+          sua:
+            - "Không đáp ứng lợi tiểu ở lần đánh giá sớm: tăng liều hoặc phối hợp ngay*"
+            - "Đến hạn xuất viện mà còn sung huyết: hoãn xuất viện, chỉnh lợi tiểu*"
+            - "Dùng lợi tiểu tiết kiệm kali với ức chế men chuyển: hẹn đo creatinin, kali sau 1 tuần"
+            - "Suy tim trơ (giai đoạn D): hội chẩn chuyên sâu về thiết bị hỗ trợ, ghép tim*"
+```
+
+### Ghi chú (Bảng 5 và phần nhận bệnh)
+
+**Nguồn**
+
+- Tiếp cận chẩn đoán bệnh Nội khoa: Bài 3 (Bảng 3.1–3.11, Sơ đồ 3.2, đáp án câu 9), Bài 4 (V4R).
+- Tiếp cận điều trị bệnh Nội khoa (ĐT): bài điều trị suy tim mạn, phù phổi cấp, tràn dịch màng phổi, thuốc hạ áp.
+
+**Điểm cần đối chiếu trong tài liệu**
+
+- Bài suy tim mạn (ĐT) ghi không cần ngưng ức chế men chuyển trước khi bắt đầu sacubitril/valsartan, nhưng ngay sau đó lại chống chỉ định phối hợp. Chọn: ngưng ít nhất 36 giờ vì nguy cơ phù mạch*.
+- Áp lực mao mạch phổi bít: phần chữ ghi > 18 mmHg là do tim; Lưu đồ 6.1 ghi ≥ 18 cho do tim và ≤ 18 cho không do tim. Chọn > 18.
+- BNP < 35, NT-proBNP < 125: Bảng 3.10 gọi là ngưỡng loại trừ, Sơ đồ 3.2 ghi «ít khả năng».
+- Kháng aldosterone: bài suy tim mạn ghi LVEF ≤ 35%; bài phù phổi cấp và hội chứng vành ghi ≤ 40% trong bối cảnh sau nhồi máu. Khuyến cáo hiện hành dùng ngưỡng ≤ 40% cho suy tim phân suất tống máu giảm*.
+- Bài suy tim mạn không nêu ức chế SGLT2, trong khi khuyến cáo từ 2021 xếp vào nhóm thuốc nền*.
+
+**Cần kiểm chứng**
+
+- Mọi mục có dấu *, nhất là các hướng xử trí khẩn (tăng kali, phù mạch, chèn ép tim, đột quỵ).
