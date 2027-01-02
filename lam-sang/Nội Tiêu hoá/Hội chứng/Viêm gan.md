@@ -818,27 +818,7 @@ title: "Bảng 5. Cận lâm sàng theo vai trò"
 filters: [cls]
 kinds: { LS: "Lâm sàng", CLS: "Cận lâm sàng" }
 sections:
-  - title: "1. Tổng phân tích tế bào máu"
-    columns:
-      - { id: y, label: "Ý nghĩa cận lâm sàng" }
-      - { id: thay, label: "Giới hạn và thay thế" }
-    rows:
-      - name: "Hồng cầu"
-        cells:
-          y:
-            - { cls: pb, t: "Vàng da do tán huyết? Thiếu máu kèm bilirubin gián tiếp tăng → hướng sang tán huyết, bệnh Wilson*" }
-          thay: "chưa nêu"
-      - name: "Bạch cầu"
-        cells:
-          y:
-            - { cls: pb, t: "Có nhiễm khuẩn không? Bạch cầu đa nhân trung tính tăng cao, kèm sốt → cấy máu, khảo sát đường mật" }
-          thay: "chưa nêu"
-      - name: "Tiểu cầu"
-        cells:
-          y:
-            - { cls: pb, t: "Đã có tăng áp cửa? Tiểu cầu giảm kèm lách to → nghiêng về bệnh gan mạn, xơ gan" }
-          thay: "chưa nêu"
-  - title: "2. Đánh giá chức năng gan"
+  - title: "1. Đánh giá chức năng gan"
     columns:
       - { id: y, label: "Ý nghĩa cận lâm sàng" }
       - { id: thay, label: "Giới hạn và thay thế" }
@@ -847,8 +827,9 @@ sections:
         cells:
           y:
             - { cls: cd, t: "Có tổn thương tế bào gan không? ALT, AST trên ULN → xác định hội chứng khi đã loại nguồn ngoài gan" }
-            - { cls: pb, t: "Mức tăng gợi ý gì? Trên 1.000 U/L → virus cấp, thuốc, độc chất, thiếu máu cục bộ, tự miễn, Wilson, tắc mật cấp" }
-            - { cls: pb, t: "Tỉ số AST/ALT? Từ 2 trở lên → gợi ý rượu; trên 1 ở bệnh gan mạn → xơ hóa tiến triển; trên 4 → Wilson bùng phát" }
+            - { cls: nn, t: "Mức tăng thu hẹp nguyên nhân nào? Trên 1.000 U/L → virus cấp, thuốc, độc chất, thiếu máu cục bộ, tự miễn, Wilson, tắc mật cấp" }
+            - { cls: nn, t: "Tỉ số AST/ALT? Từ 2 trở lên → nghĩ đến rượu; trên 4 → nghĩ đến Wilson bùng phát" }
+            - { cls: md, t: "Bệnh mạn đã tiến triển chưa? AST/ALT trên 1 → gợi ý xơ hóa tiến triển" }
             - { cls: td, t: "Diễn tiến thế nào? Men giảm cùng bilirubin, INR cải thiện → hồi phục; men giảm mà INR xấu đi → nghi hoại tử lan rộng*" }
           thay:
             - "Mức tăng tương quan kém với mức tổn thương"
@@ -857,15 +838,16 @@ sections:
       - name: "Bilirubin"
         cells:
           y:
-            - { cls: pb, t: "Vàng da do cơ chế nào? Gián tiếp ưu thế → tán huyết, Gilbert; trực tiếp → tế bào gan hoặc tắc mật" }
-            - { cls: td, t: "Mức độ và xu hướng? Bilirubin toàn phần tăng dần (bình thường 0,8–1,2 mg/dL) → đánh giá lại suy gan, tắc mật" }
+            - { cls: pb, t: "Tán huyết, Gilbert hay bệnh gan mật? Gián tiếp ưu thế → tán huyết, Gilbert; trực tiếp ưu thế → tế bào gan hoặc tắc mật" }
+            - { cls: md, t: "Rối loạn bài tiết đến mức nào? Bilirubin toàn phần tăng cao (bình thường 0,8–1,2 mg/dL) → đánh giá thêm chức năng gan" }
+            - { cls: td, t: "Vàng da đang lui hay tăng? So các lần đo → tăng tiếp thì tìm suy gan, tắc mật" }
           thay:
             - "Giảm chậm sau khi hết tắc mật do phần gắn albumin"
       - name: "ALP"
         cells:
           y:
-            - { cls: pb, t: "Ứ mật hay tế bào gan? Tỉ số R từ 2 trở xuống → ứ mật; từ 5 trở lên → tế bào gan" }
-            - { cls: pb, t: "Có tắc mật không? Tăng 3–10 lần ULN → khảo sát đường mật trong và ngoài gan" }
+            - { cls: pb, t: "Tổn thương tế bào gan hay ứ mật? Tỉ số R từ 5 trở lên → tế bào gan; từ 2 trở xuống → ứ mật" }
+            - { cls: pb, t: "Viêm gan hay tắc mật? Tăng 3–10 lần ULN → nghiêng về ứ mật, khảo sát đường mật" }
           thay:
             - "Tăng cả do xương, thai 3 tháng cuối, trẻ đang lớn"
             - "Có thể bình thường giai đoạn đầu viêm mủ đường mật"
@@ -873,47 +855,34 @@ sections:
       - name: "GGT"
         cells:
           y:
-            - { cls: pb, t: "ALP tăng có nguồn gốc gan mật? GGT tăng cùng → gan mật; GGT bình thường → tìm nguồn từ xương" }
-            - { cls: td, t: "Còn uống rượu không? GGT duy trì cao (bình thường nam đến 50, nữ đến 30 U/L) → hỏi lại việc uống rượu" }
+            - { cls: pb, t: "ALP tăng từ gan mật hay từ xương? GGT tăng cùng → gan mật; GGT bình thường → tìm nguồn từ xương" }
+            - { cls: nn, t: "Có yếu tố rượu không? GGT tăng (nam trên 50, nữ trên 30 U/L) → khai thác việc uống rượu" }
+            - { cls: td, t: "Còn uống rượu không? GGT duy trì cao → hỏi lại việc uống rượu" }
           thay:
             - "Rất nhạy nhưng không đặc hiệu: bệnh tụy, đái tháo đường, suy thận, thuốc chống động kinh"
       - name: "Albumin"
         cells:
           y:
-            - { cls: pb, t: "Bệnh đã mạn chưa? Albumin dưới 33 g/L → nghiêng về bệnh gan mạn hoặc tổn thương rất nặng" }
+            - { cls: pb, t: "Bệnh cấp hay mạn? Albumin dưới 33 g/L → nghiêng về bệnh gan mạn hoặc tổn thương rất nặng" }
+            - { cls: md, t: "Chức năng tổng hợp suy đến đâu? Albumin giảm dần → dùng phân tầng Child-Turcotte-Pugh khi đã xơ gan" }
           thay:
             - "Bán hủy 18–20 ngày, không phản ánh bệnh cấp"
             - "Giảm cả trong suy dinh dưỡng, hội chứng thận hư, mất qua ruột"
       - name: "Điện di protein"
         cells:
           y:
-            - { cls: pb, t: "Gợi ý bệnh mạn nào? A/G dưới 1 → xơ gan; IgG đa dòng → tự miễn; cầu β–γ → rượu" }
+            - { cls: pb, t: "Viêm gan cấp hay bệnh gan mạn? A/G dưới 1, γ-globulin tăng → nghiêng về mạn, xơ gan" }
+            - { cls: nn, t: "Gợi ý căn nguyên nào? IgG đa dòng → tự miễn; cầu β–γ → rượu" }
           thay:
             - "Có thể bình thường trong viêm gan cấp"
       - name: "Amoniac máu"
         cells:
           y:
-            - { cls: td, t: "Có ứ độc chất do suy gan? Trên 69 µg/dL → hỗ trợ đánh giá, đối chiếu tri giác" }
+            - { cls: md, t: "Chức năng khử độc còn không? Trên 69 µg/dL → hỗ trợ đánh giá suy gan, đối chiếu tri giác" }
           thay:
             - "Không đáng tin cậy để chẩn đoán bệnh não gan"
             - "Máu động mạch chính xác hơn máu tĩnh mạch"
-  - title: "3. Chức năng thận và điện giải"
-    columns:
-      - { id: y, label: "Ý nghĩa cận lâm sàng" }
-      - { id: thay, label: "Giới hạn và thay thế" }
-    rows:
-      - name: "Creatinin, ure"
-        cells:
-          y:
-            - { cls: td, t: "Có biến chứng thận không? Creatinin tăng ở người xơ gan báng bụng → tìm yếu tố thúc đẩy, phân biệt hội chứng gan thận" }
-          thay:
-            - "Chẩn đoán hội chứng gan thận cần loại trừ tổn thương cấu trúc thận"
-      - name: "Natri, kali"
-        cells:
-          y:
-            - { cls: td, t: "Có rối loạn do bệnh hoặc lợi tiểu? Natri dưới 125 mmol/L, kali dưới 3 hoặc trên 6 mmol/L → ngưng lợi tiểu ở người báng bụng" }
-          thay: "chưa nêu"
-  - title: "4. Hình ảnh học"
+  - title: "2. Hình ảnh học"
     columns:
       - { id: y, label: "Ý nghĩa cận lâm sàng" }
       - { id: thay, label: "Giới hạn và thay thế" }
@@ -921,39 +890,97 @@ sections:
       - name: "Siêu âm bụng"
         cells:
           y:
-            - { cls: pb, t: "Có tắc mật ngoài gan? Đường mật dãn, sỏi, u → chuyển hướng tắc mật" }
-            - { cls: pb, t: "Bệnh đã mạn hoặc nhiễm mỡ? Gan teo, bờ nốt, lách to, báng → xơ gan; phản âm dày → gan nhiễm mỡ" }
-            - { cls: td, t: "Có ung thư gan? Nốt khu trú trên nền viêm gan mạn, xơ gan → kiểm tra mỗi 6 tháng cùng AFP" }
+            - { cls: pb, t: "Viêm gan hay tắc mật? Đường mật dãn, sỏi, u → hướng sang tắc mật" }
+            - { cls: lt, t: "Loại được tắc mật ngoài gan chưa? Người vàng da mà đường mật không dãn, không sỏi, không u → hỗ trợ loại tắc mật ngoài gan" }
+            - { cls: md, t: "Đã xơ gan, tăng áp cửa? Gan teo, bờ nốt, lách to, báng bụng → phân giai đoạn, tìm biến chứng" }
+            - { cls: nn, t: "Có gan nhiễm mỡ? Gan phản âm dày, giảm âm vùng sâu → nghĩ đến thoái hóa mỡ" }
+            - { cls: td, t: "Xuất hiện nốt mới? Khảo sát nhu mô mỗi 6 tháng cùng AFP ở viêm gan mạn, xơ gan" }
           thay:
             - "Phụ thuộc người làm; khí ruột che ống mật chủ, tụy"
             - "Siêu âm qua nội soi, CT, MRI"
-      - name: "Siêu âm Doppler"
-        cells:
-          y:
-            - { cls: pb, t: "Bệnh mạch máu gan? Tắc tĩnh mạch gan hoặc tĩnh mạch cửa → hướng Budd-Chiari, huyết khối" }
-          thay: "chưa nêu"
-      - name: "CT bụng"
-        cells:
-          y:
-            - { cls: pb, t: "Nguyên nhân tắc mật, khối u ở đâu? Vị trí tắc, khối bắt thuốc thì động mạch và thải thuốc thì tĩnh mạch → nghi ung thư tế bào gan" }
-          thay:
-            - "Chi phí cao, tiếp xúc tia X"
-            - "Không bị cản trở bởi béo phì, khí ruột như siêu âm"
-      - name: "MRI, cộng hưởng từ mật tụy"
-        cells:
-          y:
-            - { cls: pb, t: "Đường mật, u, nhiễm mỡ, quá tải sắt? Hình dãn hoặc hẹp đường mật, tín hiệu bất thường nhu mô → định hướng nguyên nhân" }
-          thay:
-            - "Chi phí cao, dễ mờ khi người bệnh không nằm yên"
-            - "Không dùng khi có máy tạo nhịp, dụng cụ kim loại"
       - name: "Đo độ đàn hồi gan"
         cells:
           y:
-            - { cls: td, t: "Xơ hóa đến mức nào? F0–F4 → phân giai đoạn, quyết định theo dõi biến chứng" }
+            - { cls: md, t: "Xơ hóa đến mức nào? Giai đoạn F0–F4 → phân tầng, quyết định tầm soát biến chứng" }
+            - { cls: td, t: "Xơ hóa tiến triển hay thoái lui? So các lần đo → đánh giá hiệu quả kiểm soát nguyên nhân" }
           thay:
             - "Xơ gan F4: FibroScan độ nhạy 87%, đặc hiệu 91%; ARFI 90% và 87%"
             - "Không xâm nhập, lặp lại được"
-  - title: "5. Xét nghiệm"
+      - name: "MRI, cộng hưởng từ mật tụy"
+        cells:
+          y:
+            - { cls: pb, t: "Tắc do sỏi, u hay hẹp đường mật? Hình khuyết, khối, hẹp đoạn đường mật → định hướng xử trí" }
+            - { cls: nn, t: "Có nhiễm mỡ, quá tải sắt? Tín hiệu bất thường của nhu mô → tìm căn nguyên" }
+          thay:
+            - "Chi phí cao, dễ mờ khi người bệnh không nằm yên"
+            - "Không dùng khi có máy tạo nhịp, dụng cụ kim loại"
+      - name: "CT bụng"
+        cells:
+          y:
+            - { cls: pb, t: "Khối khu trú là gì? Bắt thuốc mạnh thì động mạch, thải thuốc thì tĩnh mạch → nghi ung thư tế bào gan" }
+            - { cls: md, t: "Tổn thương lan đến đâu? Xâm lấn, di căn trong ổ bụng → xác định phạm vi" }
+          thay:
+            - "Chi phí cao, tiếp xúc tia X"
+            - "Không bị cản trở bởi béo phì, khí ruột như siêu âm"
+      - name: "Siêu âm Doppler"
+        cells:
+          y:
+            - { cls: nn, t: "Có nguyên nhân mạch máu? Tắc tĩnh mạch gan hoặc tĩnh mạch cửa → hướng Budd-Chiari, huyết khối" }
+          thay: "chưa nêu"
+  - title: "3. Giải phẫu bệnh"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Sinh thiết gan"
+        cells:
+          y:
+            - { cls: cd, t: "Có viêm gan trên mô học? Tế bào viêm và hoại tử ở nhu mô, khoảng cửa → xác định" }
+            - { cls: nn, t: "Bệnh nguyên còn nghi ngờ? Mô học đặc trưng → hướng đến mỡ, tự miễn, sắt, đồng" }
+            - { cls: md, t: "Viêm hoại tử và xơ hóa mức nào? Điểm hoạt động và giai đoạn xơ → tiên lượng, chọn điều trị" }
+          thay:
+            - "Không bắt buộc trong viêm gan cấp"
+            - "Chống chỉ định: rối loạn đông máu, không hợp tác, nhiễm khuẩn vùng chọc, nghi u mạch máu, tắc mật ngoài gan nặng"
+  - title: "4. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        cells:
+          y:
+            - { cls: pb, t: "Vàng da do tán huyết hay bệnh gan? Thiếu máu kèm bilirubin gián tiếp tăng → nghiêng về tán huyết" }
+            - { cls: md, t: "Có biến chứng xuất huyết? Hemoglobin giảm → tìm nguồn chảy máu" }
+          thay: "chưa nêu"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: nn, t: "Có nhiễm khuẩn gây bệnh hoặc thúc đẩy? Bạch cầu đa nhân trung tính tăng, kèm sốt → cấy máu, khảo sát đường mật" }
+          thay: "chưa nêu"
+      - name: "Tiểu cầu"
+        cells:
+          y:
+            - { cls: md, t: "Đã có tăng áp cửa? Tiểu cầu giảm kèm lách to → nghĩ đến xơ gan" }
+          thay: "chưa nêu"
+  - title: "5. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Creatinin, ure"
+        cells:
+          y:
+            - { cls: md, t: "Có rối loạn chức năng thận kèm theo? Creatinin tăng ở người xơ gan báng bụng → đánh giá hội chứng gan thận" }
+            - { cls: td, t: "Thận xấu đi hay hồi phục? Creatinin so với mức nền → chỉnh lợi tiểu, thuốc" }
+          thay:
+            - "Chẩn đoán hội chứng gan thận cần loại trừ tổn thương cấu trúc thận"
+      - name: "Natri, kali"
+        cells:
+          y:
+            - { cls: md, t: "Có biến chứng điện giải? Natri giảm trên nền xơ gan → đánh giá mất bù" }
+            - { cls: td, t: "Lợi tiểu còn an toàn? Natri dưới 125 mmol/L, kali dưới 3 hoặc trên 6 mmol/L → ngưng lợi tiểu ở người báng bụng" }
+          thay: "chưa nêu"
+  - title: "6. Xét nghiệm"
     columns:
       - { id: y, label: "Ý nghĩa cận lâm sàng" }
       - { id: thay, label: "Giới hạn và thay thế" }
@@ -962,8 +989,9 @@ sections:
         group: "Đông máu và men"
         cells:
           y:
-            - { cls: td, t: "Có suy gan không? INR từ 1,5 trong viêm gan cấp → theo dõi sát tri giác, nghĩ đến suy gan cấp*" }
+            - { cls: md, t: "Có suy gan không? INR từ 1,5 trong viêm gan cấp → đánh giá tri giác, nghĩ đến suy gan cấp*" }
             - { cls: pb, t: "Suy gan hay thiếu vitamin K? PT cải thiện sau tiêm 10 mg vitamin K → thiếu vitamin K; yếu tố V giảm → suy gan" }
+            - { cls: td, t: "Suy gan đang tiến triển? Đo lặp lại yếu tố V → giúp tiên lượng suy gan bùng phát" }
           thay:
             - "PT kéo dài cả do thiếu yếu tố bẩm sinh, đông máu nội mạch lan tỏa"
             - "Không đánh giá được nguy cơ chảy máu ở xơ gan"
@@ -971,31 +999,35 @@ sections:
         group: "Đông máu và men"
         cells:
           y:
-            - { cls: pb, t: "Thiếu máu cục bộ hay virus? ALT/LDH dưới 1,5 → thiếu máu cục bộ; từ 1,5 trở lên → virus" }
+            - { cls: pb, t: "Thiếu máu cục bộ hay virus cấp? ALT/LDH dưới 1,5 → thiếu máu cục bộ; từ 1,5 trở lên → virus" }
+            - { cls: nn, t: "Có thâm nhiễm ác tính? LDH tăng kèm ALP tăng kéo dài → khảo sát khối, thâm nhiễm" }
           thay:
             - "Có ở nhiều cơ quan, ít giá trị nếu đứng riêng"
       - name: "Anti-HAV"
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Có nhiễm A cấp? IgM dương tính → xác định" }
-            - { cls: pb, t: "Nhiễm cũ hay mới? Chỉ IgG dương tính → nhiễm cũ, tìm nguyên nhân khác" }
+            - { cls: nn, t: "Nguyên nhân là virus A? IgM dương tính → nhiễm cấp" }
+            - { cls: pb, t: "Nhiễm cấp hay đã miễn dịch? Chỉ IgG dương tính → nhiễm cũ, tìm nguyên nhân khác" }
           thay:
             - "IgM còn dương tính 3–6 tháng"
       - name: "HBsAg, anti-HBs"
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Đang nhiễm B? HBsAg dương tính → đang nhiễm; trên 6 tháng → mạn" }
-            - { cls: td, t: "Đã khỏi chưa? HBsAg âm, anti-HBs dương → thải trừ" }
+            - { cls: nn, t: "Có nhiễm virus B? HBsAg dương tính → đang nhiễm" }
+            - { cls: lt, t: "Loại được viêm gan B cấp? HBsAg đã dương trên 6 tháng → nhiễm mạn, không phải nhiễm cấp" }
+            - { cls: lt, t: "Cần tìm virus D không? HBsAg âm → loại viêm gan D" }
+            - { cls: pb, t: "Tiêm ngừa hay đã nhiễm? Anti-HBs dương, anti-HBc âm → do tiêm ngừa" }
+            - { cls: td, t: "Đã thải trừ chưa? HBsAg âm, anti-HBs dương → khỏi" }
           thay:
             - "HBsAg âm trong giai đoạn cửa sổ; làm thêm IgM anti-HBc"
       - name: "Anti-HBc"
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Nhiễm cấp? IgM dương tính → giai đoạn cấp, kể cả cửa sổ" }
-            - { cls: pb, t: "Đã phơi nhiễm? Anti-HBc toàn phần dương, IgM âm → nhiễm cũ hoặc mạn" }
+            - { cls: nn, t: "Nhiễm B cấp? IgM dương tính → giai đoạn cấp, kể cả cửa sổ" }
+            - { cls: pb, t: "Nhiễm cũ, mạn hay chưa phơi nhiễm? Anti-HBc toàn phần dương, IgM âm → nhiễm cũ hoặc mạn" }
           thay:
             - "IgM có thể tăng lại trong đợt bùng phát mạn"
       - name: "HBeAg, anti-HBe"
@@ -1009,21 +1041,22 @@ sections:
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Có nhiễm thể tiềm ẩn? HBV DNA dương khi dấu ấn thường âm → xác định" }
-            - { cls: td, t: "Cần điều trị, có đáp ứng, kháng thuốc? Tải lượng và xu hướng → quyết định điều trị" }
+            - { cls: nn, t: "Nhiễm thể tiềm ẩn hoặc đột biến? HBV DNA dương khi dấu ấn thường âm → quy cho virus B" }
+            - { cls: td, t: "Có đáp ứng hay kháng thuốc? Xu hướng tải lượng → điều chỉnh điều trị" }
           thay: "chưa nêu"
       - name: "Anti-HCV"
         group: "Virus"
         cells:
           y:
-            - { t: "Đã từng phơi nhiễm C? Dương tính → làm HCV RNA" }
+            - { cls: nn, t: "Đã từng phơi nhiễm virus C? Dương tính → làm HCV RNA" }
           thay:
             - "Không cho biết đang nhiễm; còn dương sau khi khỏi"
       - name: "HCV RNA, HCV core Ag"
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Đang nhiễm C? Dương tính → xác định" }
+            - { cls: nn, t: "Đang nhiễm virus C? Dương tính → xác định căn nguyên" }
+            - { cls: lt, t: "Anti-HCV dương có phải đang bệnh? HCV RNA âm → loại nhiễm C đang hoạt động tại thời điểm lấy mẫu" }
             - { cls: td, t: "Đáp ứng thuốc kháng virus? Tải lượng giảm đến không phát hiện → đáp ứng" }
           thay:
             - "HCV core Ag kém nhạy hơn HCV RNA"
@@ -1031,87 +1064,79 @@ sections:
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Đồng nhiễm hoặc bội nhiễm D? Chỉ tìm khi HBsAg dương; IgM hoặc RNA dương → xác định" }
+            - { cls: nn, t: "Đồng nhiễm hoặc bội nhiễm D? Ở người HBsAg dương, IgM hoặc RNA dương → xác định" }
           thay:
             - "IgM chỉ thoáng qua"
       - name: "Anti-HEV, HEV RNA"
         group: "Virus"
         cells:
           y:
-            - { cls: cd, t: "Nhiễm E? IgM dương → cấp; nghi mạn → HEV RNA" }
+            - { cls: nn, t: "Nguyên nhân là virus E? IgM dương → cấp; nghi mạn → HEV RNA" }
           thay:
             - "IgG không chắc chắn trong chẩn đoán thể mạn"
       - name: "Tự kháng thể, IgG"
         group: "Miễn dịch, chuyển hóa"
         cells:
           y:
-            - { cls: cd, t: "Viêm gan tự miễn? ANA, SMA, anti-LKM1 trên 1/80 (người lớn) kèm IgG tăng, đã loại virus → xác định" }
-            - { cls: pb, t: "Bệnh đường mật tự miễn? AMA dương tính → hướng xơ gan ứ mật nguyên phát" }
+            - { cls: nn, t: "Viêm gan tự miễn? ANA, SMA, anti-LKM1 trên 1/80 (người lớn) kèm IgG tăng, đã loại virus → xác định căn nguyên" }
+            - { cls: pb, t: "Viêm gan tự miễn hay xơ gan ứ mật nguyên phát? AMA dương tính → hướng xơ gan ứ mật nguyên phát" }
           thay:
             - "Tự kháng thể dương tính đơn độc không đủ"
       - name: "Ceruloplasmin, đồng niệu"
         group: "Miễn dịch, chuyển hóa"
         cells:
           y:
-            - { cls: cd, t: "Bệnh Wilson? Ceruloplasmin dưới 20 mg/dL, đồng niệu trên 100 µg/24 giờ → phối hợp khám mắt, sinh thiết" }
+            - { cls: nn, t: "Bệnh Wilson? Ceruloplasmin dưới 20 mg/dL, đồng niệu trên 100 µg/24 giờ → khám mắt, sinh thiết" }
           thay:
             - "Ceruloplasmin giảm cả trong hội chứng thận hư, bệnh gan giai đoạn cuối, thiếu đồng"
       - name: "Bộ sắt, gen HFE"
         group: "Miễn dịch, chuyển hóa"
         cells:
           y:
-            - { cls: cd, t: "Ứ sắt di truyền? Ferritin, độ bão hòa transferrin trên 45% → xét nghiệm gen HFE, nhuộm Perls" }
+            - { cls: nn, t: "Ứ sắt di truyền? Ferritin tăng, độ bão hòa transferrin trên 45% → xét nghiệm gen HFE, nhuộm Perls" }
           thay:
             - "Ferritin tăng cả trong ung thư, viêm, nhiễm khuẩn, bệnh máu"
       - name: "α1-antitrypsin"
         group: "Miễn dịch, chuyển hóa"
         cells:
           y:
-            - { cls: cd, t: "Thiếu α1-antitrypsin? Nồng độ giảm thấp kèm bệnh gan, khí phế thủng → xác định" }
+            - { cls: nn, t: "Thiếu α1-antitrypsin? Nồng độ giảm thấp kèm bệnh gan, khí phế thủng → xác định căn nguyên" }
           thay: "chưa nêu"
       - name: "Đường huyết, lipid máu"
         group: "Miễn dịch, chuyển hóa"
         cells:
           y:
-            - { cls: pb, t: "Có nền gan nhiễm mỡ? Đái tháo đường, tăng triglycerid → nghiêng về thoái hóa mỡ không do rượu" }
+            - { cls: nn, t: "Có yếu tố liên quan gan nhiễm mỡ? Đái tháo đường, tăng triglycerid → nghĩ đến thoái hóa mỡ không do rượu" }
           thay: "chưa nêu"
       - name: "Cấy máu, huyết thanh vi khuẩn"
         group: "Khác"
         cells:
           y:
-            - { cls: cd, t: "Viêm gan do vi khuẩn? Cấy máu dương tính → xác định tác nhân" }
+            - { cls: nn, t: "Viêm gan do vi khuẩn? Cấy máu dương tính → xác định tác nhân" }
           thay:
             - "Widal, Martin-Petit theo bệnh cảnh"
       - name: "Paracetamol máu"
         group: "Khác"
         cells:
           y:
-            - { cls: cd, t: "Ngộ độc paracetamol? Nồng độ đối chiếu giờ uống → quyết định giải độc*" }
+            - { cls: nn, t: "Ngộ độc paracetamol? Có nồng độ trong máu kèm bệnh sử phù hợp → xác định độc chất*" }
+            - { cls: md, t: "Nguy cơ tổn thương gan? Nồng độ đối chiếu giờ uống → quyết định giải độc*" }
           thay: "chưa nêu"
       - name: "Tổng phân tích nước tiểu"
         group: "Khác"
         cells:
           y:
-            - { cls: pb, t: "Loại bilirubin và mức tắc? Bilirubin niệu dương → tăng trực tiếp; urobilinogen mất → tắc mật hoàn toàn" }
+            - { cls: pb, t: "Tán huyết hay bệnh gan mật? Bilirubin niệu dương → tăng bilirubin trực tiếp; mất urobilinogen → tắc mật hoàn toàn" }
           thay:
             - "Bilirubin niệu dương sớm trước vàng da, âm trước khi máu giảm"
       - name: "AFP"
         group: "Khác"
         cells:
           y:
-            - { cls: td, t: "Tầm soát ung thư gan? AFP tăng dần trên nền gan mạn → hình ảnh học động" }
+            - { cls: td, t: "Có ung thư gan mới xuất hiện? AFP tăng dần trên nền gan mạn → chụp hình ảnh động học" }
           thay:
             - "Tăng thoáng qua trong bệnh gan cấp, tăng nhẹ ở gan mạn"
             - "Bộ AFP, AFP-L3, PIVKA II nhạy và chuyên hơn"
-      - name: "Sinh thiết gan"
-        group: "Khác"
-        cells:
-          y:
-            - { cls: cd, t: "Bệnh nguyên còn nghi ngờ? Mô học đặc trưng → xác định mỡ, tự miễn, sắt, đồng" }
-            - { cls: td, t: "Mức viêm hoại tử, xơ hóa? → phân giai đoạn" }
-          thay:
-            - "Chống chỉ định: rối loạn đông máu, không hợp tác, nhiễm khuẩn vùng chọc, nghi u mạch máu, tắc mật ngoài gan nặng"
-            - "Đo độ đàn hồi gan để đánh giá xơ hóa"
 ```
 
 ## Phần 2A. Rà soát chẩn đoán chuyển đến

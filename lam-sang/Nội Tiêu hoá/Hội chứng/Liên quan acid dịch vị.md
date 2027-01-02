@@ -1,5 +1,3 @@
-Bài 13 là một nhóm bệnh hơn là một hội chứng đơn, nên mình lấy **triệu chứng tiêu hóa trên (ợ nóng, ợ trớ, khó tiêu)** làm điểm chỉ điểm.
-
 ## Bảng 1. Xác định hội chứng và mức độ khẩn
 
 ```matrix

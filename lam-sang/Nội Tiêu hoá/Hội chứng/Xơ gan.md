@@ -852,6 +852,7 @@ sections:
             - { cls: cd, t: "Có hình ảnh phù hợp? Gan bờ không đều hoặc teo, lách to, giãn tĩnh mạch cửa, bàng hệ → ủng hộ xơ gan" }
             - { cls: md, t: "Có báng, huyết khối tĩnh mạch cửa, khối khu trú? → đánh giá biến chứng" }
             - { cls: nn, t: "Tắc mật, tắc tĩnh mạch gan? → hướng bệnh nguyên" }
+            - { cls: lt, t: "Khi tổn thương thận cấp: siêu âm thận có bất thường cấu trúc → loại hội chứng gan thận theo tiêu chuẩn chẩn đoán" }
             - { cls: td, t: "Xuất hiện nốt mới? → tầm soát ung thư gan mỗi 6 tháng" }
           thay:
             - "Phụ thuộc người làm; hơi ruột gây khó khảo sát"
@@ -959,6 +960,7 @@ sections:
         cells:
           y:
             - { cls: md, t: "Có tổn thương thận cấp? Tăng ≥ 0,3 mg/dL/48 giờ hoặc ≥ 1,5 lần/7 ngày → tìm nguyên nhân" }
+            - { cls: lt, t: "Creatinin đáp ứng sau 2 ngày ngưng lợi tiểu và truyền albumin 1 g/kg → loại hội chứng gan thận ở đợt này" }
             - { cls: td, t: "Đáp ứng? Creatinin giảm → tiếp tục; không giảm → xét hội chứng gan thận" }
           thay:
             - "Teo cơ làm creatinin thấp giả*"
@@ -972,10 +974,12 @@ sections:
       - name: "Tổng phân tích nước tiểu"
         cells:
           y:
-            - { cls: pb, t: "Tổn thương cấu trúc thận? Protein niệu, hồng cầu niệu, trụ → không phù hợp gan thận" }
+            - { cls: lt, t: "Khi tổn thương thận cấp: protein niệu > 500 mg/ngày hoặc > 50 hồng cầu/quang trường → loại hội chứng gan thận theo tiêu chuẩn chẩn đoán" }
+            - { cls: pb, t: "Tổn thương cấu trúc thận? Trụ niệu → nghĩ bệnh thận thực thể hơn gan thận*" }
             - { cls: nn, t: "Nhiễm khuẩn tiểu? Bạch cầu, nitrit → yếu tố thúc đẩy" }
           thay:
             - "Cặn lắng sạch không phân biệt được gan thận với trước thận"
+            - "Protein niệu theo mg/ngày cần định lượng nước tiểu 24 giờ*"
       - name: "Natri niệu, FENa"
         cells:
           y:
