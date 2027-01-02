@@ -980,61 +980,7 @@ sections:
 title: "Bệnh van tim: cận lâm sàng theo vai trò"
 filters: [cls]
 sections:
-  - title: "1. Tổng phân tích tế bào máu"
-    columns:
-      - { id: y, label: "Ý nghĩa cận lâm sàng" }
-      - { id: thay, label: "Giới hạn và thay thế" }
-    rows:
-      - name: "Hồng cầu"
-        cells:
-          y:
-            - { cls: pb, t: "Âm thổi có phải do tăng cung lượng? Hb giảm kèm âm thổi giữa tâm thu nhẹ → tìm nguyên nhân thiếu máu*" }
-            - { cls: td, t: "Thiếu máu có thúc đẩy mất bù? Hb giảm → xử trí đồng thời*" }
-          thay: "chưa nêu"
-      - name: "Bạch cầu"
-        cells:
-          y:
-            - { cls: pb, t: "Có nhiễm khuẩn đi kèm? Bạch cầu, neutrophil tăng ở người sốt → cấy máu, tìm viêm nội tâm mạc hoặc viêm phổi*" }
-          thay: "chưa nêu"
-      - name: "Tiểu cầu"
-        cells:
-          y:
-            - { cls: td, t: "Dùng kháng đông có an toàn? Tiểu cầu giảm → cân nhắc nguy cơ chảy máu, giảm tiểu cầu do heparin*" }
-          thay: "chưa nêu"
-
-  - title: "2. Đánh giá chức năng gan"
-    columns:
-      - { id: y, label: "Ý nghĩa cận lâm sàng" }
-      - { id: thay, label: "Giới hạn và thay thế" }
-    rows:
-      - name: "AST, ALT, bilirubin"
-        cells:
-          y:
-            - { cls: td, t: "Có sung huyết gan? Tăng cả bilirubin trực tiếp và gián tiếp → suy tim muộn, tìm xơ gan tim" }
-          thay: "chưa nêu"
-
-  - title: "3. Chức năng thận và điện giải"
-    columns:
-      - { id: y, label: "Ý nghĩa cận lâm sàng" }
-      - { id: thay, label: "Giới hạn và thay thế" }
-    rows:
-      - name: "BUN, creatinin"
-        cells:
-          y:
-            - { cls: td, t: "Thận có chịu được điều trị? Creatinin tăng dần khi dùng lợi tiểu, ức chế men chuyển → chỉnh thuốc" }
-          thay: "chưa nêu"
-      - name: "Natri, kali"
-        cells:
-          y:
-            - { cls: td, t: "Có rối loạn điện giải do thuốc? Hạ hoặc tăng kali → nguy cơ loạn nhịp, chỉnh thuốc" }
-          thay: "chưa nêu"
-      - name: "Nước tiểu, C3"
-        cells:
-          y:
-            - { cls: pb, t: "Viêm nội tâm mạc có tổn thương thận? Tiểu máu, đạm niệu, C3 giảm → ủng hộ viêm cầu thận do nhiễm khuẩn" }
-          thay: "chưa nêu"
-
-  - title: "4. Hình ảnh học"
+  - title: "1. Hình ảnh học"
     columns:
       - { id: y, label: "Ý nghĩa cận lâm sàng" }
       - { id: thay, label: "Giới hạn và thay thế" }
@@ -1042,45 +988,118 @@ sections:
       - name: "Siêu âm tim qua thành ngực"
         cells:
           y:
-            - { cls: cd, t: "Van nào tổn thương? Hạn chế mở và tăng vận tốc (hẹp), dòng phụt ngược (hở) → xác định bệnh van" }
-            - { cls: pb, t: "Nguyên nhân gì? Dính mép, dày co rút (hậu thấp), vôi hóa, sa van, sùi → định bệnh nguyên" }
-            - { cls: td, t: "Hẹp nặng? Hai lá ≤ 1,5 cm² (rất nặng ≤ 1 cm²); chủ Vmax ≥ 4 m/s, chênh áp trung bình ≥ 40 mmHg, diện tích ≤ 1 cm² → xét can thiệp" }
-            - { cls: td, t: "Hở nặng? Hai lá nguyên phát: EROA ≥ 0,4 cm², VC ≥ 7 mm; chủ: EROA ≥ 0,3 cm², VC > 6 mm; cả hai: thể tích hở ≥ 60 mL, phân suất hở ≥ 50% → xét mổ" }
-            - { cls: td, t: "Tim đã bị ảnh hưởng? LVEF, đường kính thất trái, nhĩ trái, áp lực động mạch phổi → quyết định thời điểm mổ" }
+            - { cls: cd, t: "Van nào tổn thương? Hạn chế mở kèm tăng vận tốc, hoặc dòng phụt ngược → xác định hẹp hay hở" }
+            - { cls: pb, t: "Âm thổi do van, thông liên thất hay bệnh cơ tim phì đại? Luồng thông, vách dày gây tắc đường ra → tách khỏi bệnh van*" }
+            - { cls: lt, t: "Có bệnh van đáng kể không? Hình ảnh đủ chất lượng, van mở tốt, không có dòng hở đáng kể → loại trừ*" }
+            - { cls: nn, t: "Tổn thương do đâu? Dính mép và co rút (hậu thấp), vôi hóa, sa van, sùi → định bệnh nguyên" }
+            - { cls: md, t: "Hẹp hai lá nặng đến đâu? ≤ 1,5 cm² (PHT ≥ 150 ms) là nặng, ≤ 1 cm² (PHT ≥ 220 ms) là rất nặng → xét can thiệp" }
+            - { cls: md, t: "Hẹp chủ nặng không? Vmax ≥ 4 m/s, chênh áp trung bình ≥ 40 mmHg, diện tích ≤ 1 cm² → đối chiếu triệu chứng để xét thay van" }
+            - { cls: md, t: "Hở nặng không? Hai lá nguyên phát: EROA ≥ 0,4 cm², VC ≥ 7 mm; chủ: EROA ≥ 0,3 cm², VC > 6 mm; cả hai: thể tích hở ≥ 60 mL, phân suất hở ≥ 50% → xét mổ" }
+            - { cls: md, t: "Tim bị ảnh hưởng ra sao? LVEF, đường kính thất trái, nhĩ trái, áp lực động mạch phổi → phân tầng, định thời điểm mổ" }
+            - { cls: td, t: "Bệnh có tiến triển, can thiệp có hiệu quả? So diện tích van, chênh áp, chức năng thất với lần trước → giữ hoặc đổi kế hoạch" }
           thay:
-            - "Không nhất thiết lặp hằng năm nếu bệnh nhẹ, triệu chứng không đổi"
-            - "Không khảo sát được thì siêu âm qua thực quản"
+            - "Triệu chứng không đổi ở hẹp hai lá, hở hai lá nhẹ: không nhất thiết lặp hằng năm"
+            - "Không khảo sát được qua thành ngực: siêu âm qua thực quản"
       - name: "Siêu âm tim qua thực quản"
         cells:
           y:
-            - { cls: lt, t: "Có huyết khối nhĩ trái? Không thấy → cho phép sốc điện chuyển nhịp kèm heparin; có → không nong van" }
-            - { cls: cd, t: "Có sùi, áp xe quanh van khi qua thành ngực chưa rõ? Thấy tổn thương → ủng hộ viêm nội tâm mạc*" }
+            - { cls: lt, t: "Có huyết khối nhĩ trái không? Không thấy → cho phép sốc điện chuyển nhịp kèm heparin; thấy → không nong van, dùng kháng đông" }
+            - { cls: cd, t: "Có viêm nội tâm mạc khi qua thành ngực chưa rõ? Sùi, áp xe quanh van → ủng hộ chẩn đoán*" }
+            - { cls: md, t: "Nhiễm khuẩn đã phá hủy đến đâu? Áp xe, thủng lá van → hội chẩn phẫu thuật*" }
           thay: "chưa nêu"
-      - name: "Nghiệm pháp hoặc siêu âm gắng sức"
-        cells:
-          y:
-            - { cls: td, t: "Triệu chứng và van có tương xứng? Hẹp hai lá > 1,5 cm² có PCWP > 25 mmHg khi gắng sức → xét nong van" }
-            - { cls: td, t: "Người không triệu chứng dung nạp gắng sức ra sao? Dung nạp kém → đánh giá lại chỉ định can thiệp*" }
-          thay:
-            - "Chống chỉ định tuyệt đối: hẹp chủ nặng có triệu chứng, suy tim có triệu chứng (Bài 5)"
       - name: "X quang ngực"
         cells:
           y:
-            - { cls: pb, t: "Khó thở do tim hay phổi? Bóng tim to, động mạch phổi nổi, ứ huyết phổi → ủng hộ tim; tổn thương nhu mô → nghĩ phổi" }
+            - { cls: pb, t: "Khó thở do tim hay phổi? Bóng tim to, ứ huyết → nghiêng về tim; tổn thương nhu mô, màng phổi → tìm bệnh phổi" }
+            - { cls: md, t: "Sung huyết và lớn buồng tim đến đâu? Phù phổi, lớn nhĩ thất, động mạch phổi nổi → đánh giá độ nặng" }
+            - { cls: td, t: "Sung huyết có cải thiện? So với phim trước, ứ huyết giảm → ủng hộ đáp ứng*" }
           thay: "chưa nêu"
       - name: "CLVT hoặc cộng hưởng từ động mạch chủ"
         cells:
           y:
-            - { cls: cd, t: "Có bóc tách? Thấy lớp nội mạc bị tách → mổ cấp cứu khi gây hở chủ cấp*" }
-            - { cls: td, t: "Gốc chủ giãn đến ngưỡng mổ? ≥ 45 mm (Marfan), ≥ 50 mm (van hai mảnh), ≥ 55 mm (khác) → xét mổ" }
+            - { cls: cd, t: "Có bóc tách gây hở chủ cấp? Lớp nội mạc bị tách → mổ cấp cứu*" }
+            - { cls: nn, t: "Hở chủ có do bệnh gốc động mạch chủ? Giãn gốc, phình → tìm Marfan, van hai mảnh, tăng huyết áp*" }
+            - { cls: md, t: "Gốc giãn đến ngưỡng mổ? ≥ 45 mm (Marfan), ≥ 50 mm (van hai mảnh), ≥ 55 mm (khác) → xét mổ" }
           thay: "chưa nêu"
       - name: "Chụp mạch vành"
         cells:
           y:
-            - { cls: cd, t: "Có bệnh mạch vành kèm theo? Hẹp đáng kể → mổ van phối hợp bắc cầu" }
+            - { cls: nn, t: "Có bệnh mạch vành gây hở hai lá hoặc đi kèm? Hẹp đáng kể → xử trí mạch vành, mổ phối hợp bắc cầu" }
+          thay:
+            - "Có thể dùng CLVT động mạch vành (Bài 3)"
+
+  - title: "2. Thăm dò chức năng"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Nghiệm pháp hoặc siêu âm gắng sức"
+        cells:
+          y:
+            - { cls: pb, t: "Triệu chứng có do hẹp hai lá > 1,5 cm²? PCWP > 25 mmHg khi gắng sức, không có nguyên nhân khác → xét nong van" }
+            - { cls: md, t: "Người không triệu chứng dung nạp ra sao? Dung nạp kém, áp lực động mạch phổi tăng khi gắng sức → đánh giá lại nguy cơ" }
+          thay:
+            - "Chống chỉ định tuyệt đối: hẹp chủ nặng có triệu chứng, suy tim có triệu chứng, bóc tách động mạch chủ cấp (Bài 5)"
+
+  - title: "3. Tổng phân tích tế bào máu"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "Hồng cầu"
+        cells:
+          y:
+            - { cls: nn, t: "Thiếu máu có gây tăng cung lượng hoặc thúc đẩy suy tim? Hb giảm → tìm nguyên nhân và xử trí" }
+            - { cls: td, t: "Có chảy máu khi dùng kháng đông? Hb giảm dần → tìm nguồn chảy máu*" }
+          thay: "chưa nêu"
+      - name: "Bạch cầu"
+        cells:
+          y:
+            - { cls: nn, t: "Nhiễm trùng có thúc đẩy đợt này? Bạch cầu, neutrophil tăng → tìm ổ nhiễm, viêm nội tâm mạc" }
+            - { cls: td, t: "Nhiễm khuẩn có được kiểm soát? Bạch cầu giảm dần → ủng hộ đáp ứng*" }
+          thay: "chưa nêu"
+      - name: "Tiểu cầu"
+        cells:
+          y:
+            - { cls: td, t: "Có giảm tiểu cầu khi dùng heparin? Số lượng giảm nhanh → xét ngừng, đổi kháng đông*" }
           thay: "chưa nêu"
 
-  - title: "5. Xét nghiệm"
+  - title: "4. Đánh giá chức năng gan"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "AST, ALT, bilirubin"
+        cells:
+          y:
+            - { cls: md, t: "Suy tim đã ảnh hưởng gan? Tăng bilirubin trực tiếp và gián tiếp → sung huyết gan muộn" }
+            - { cls: td, t: "Gan có hồi phục khi hết sung huyết? Men, bilirubin giảm dần → ủng hộ đáp ứng*" }
+          thay: "chưa nêu"
+
+  - title: "5. Chức năng thận và điện giải"
+    columns:
+      - { id: y, label: "Ý nghĩa cận lâm sàng" }
+      - { id: thay, label: "Giới hạn và thay thế" }
+    rows:
+      - name: "BUN, creatinin"
+        cells:
+          y:
+            - { cls: md, t: "Có rối loạn chức năng thận kèm theo? Creatinin tăng → nguy cơ cao hơn, chỉnh thuốc" }
+            - { cls: td, t: "Thận chịu được điều trị không? Creatinin tăng dần khi dùng lợi tiểu, ức chế men chuyển → giảm hoặc chỉnh thuốc" }
+          thay: "chưa nêu"
+      - name: "Natri, kali"
+        cells:
+          y:
+            - { cls: nn, t: "Loạn nhịp có do rối loạn điện giải? Kali bất thường → điều chỉnh yếu tố thúc đẩy" }
+            - { cls: td, t: "Thuốc có gây rối loạn? Hạ hoặc tăng kali, hạ natri khi điều trị → chỉnh thuốc" }
+          thay: "chưa nêu"
+      - name: "Tổng phân tích nước tiểu"
+        cells:
+          y:
+            - { cls: md, t: "Viêm nội tâm mạc có tổn thương thận? Tiểu máu, đạm niệu → biến chứng thận, đánh giá thêm" }
+          thay: "chưa nêu"
+
+  - title: "6. Xét nghiệm"
     columns:
       - { id: y, label: "Ý nghĩa cận lâm sàng" }
       - { id: thay, label: "Giới hạn và thay thế" }
@@ -1088,9 +1107,11 @@ sections:
       - name: "Điện tâm đồ"
         cells:
           y:
-            - { cls: cd, t: "Có rung nhĩ? Mất sóng P, RR không đều → xét kháng đông, kiểm soát tần số" }
-            - { cls: pb, t: "Buồng nào quá tải? Lớn nhĩ trái không phì đại thất trái → hợp hẹp hai lá; phì đại thất trái → nghĩ tổn thương khác hoặc phối hợp" }
-            - { cls: td, t: "Có rối loạn dẫn truyền? Block nhĩ thất, nhất là ở bệnh van chủ → theo dõi sát" }
+            - { cls: cd, t: "Có rung nhĩ? Mất sóng P, RR không đều → xác định, xét kháng đông và kiểm soát tần số" }
+            - { cls: pb, t: "Buồng nào quá tải? Lớn nhĩ trái không phì đại thất trái → hợp hẹp hai lá; có phì đại → tìm tổn thương khác hoặc phối hợp" }
+            - { cls: nn, t: "Loạn nhịp hay thiếu máu cục bộ thúc đẩy đợt này? Nhịp nhanh, đổi ST → xử trí nguyên nhân" }
+            - { cls: md, t: "Có biến chứng dẫn truyền? Block nhĩ thất mới → theo dõi sát, tìm áp xe quanh van chủ*" }
+            - { cls: td, t: "Nhịp có được kiểm soát? So tần số, nhịp với lần trước → chỉnh thuốc" }
           thay:
             - "Rung nhĩ kịch phát: Holter 24 giờ khi có hồi hộp"
       - name: "NT-proBNP hoặc BNP"
@@ -1098,24 +1119,27 @@ sections:
           y:
             - { cls: lt, t: "Ngoại trú, không cấp: có suy tim không? NT-proBNP < 125 pg/mL hoặc BNP < 35 pg/mL → loại trừ" }
             - { cls: pb, t: "Khó thở cấp do tim? NT-proBNP > 450 (< 50 tuổi), > 900 (50–75), > 1800 pg/mL (> 75) → ủng hộ suy tim" }
-            - { cls: td, t: "Đáp ứng điều trị? Giảm rõ theo thời gian → tiên lượng tốt" }
+            - { cls: md, t: "Nguy cơ cao đến đâu? Mức cao trong bối cảnh suy tim → tiên lượng xấu hơn, theo dõi sát*" }
+            - { cls: td, t: "Điều trị có đáp ứng? Giảm rõ theo thời gian → tiên lượng tốt" }
           thay:
-            - "Bị ảnh hưởng bởi tuổi, suy thận, béo phì, rung nhĩ, thiếu máu"
+            - "Bị ảnh hưởng bởi tuổi, giới, béo phì, suy thận, rung nhĩ, thiếu máu"
             - "Không có mức đích điều trị bắt buộc"
       - name: "Troponin"
         cells:
           y:
-            - { cls: pb, t: "Có nhồi máu gây hở hai lá cấp? Tăng giảm động học kèm thiếu máu cục bộ → xử trí mạch vành" }
+            - { cls: nn, t: "Nhồi máu có gây hở hai lá cấp? Tăng giảm động học kèm thiếu máu cục bộ → xử trí mạch vành" }
+            - { cls: pb, t: "Đau ngực do hội chứng vành cấp hay do van? Động học điển hình → ưu tiên tìm hội chứng vành cấp*" }
           thay:
             - "Tăng cả trong suy tim, bệnh thận mạn, nhiễm trùng huyết (CS)"
       - name: "Cấy máu"
         cells:
           y:
-            - { cls: cd, t: "Viêm nội tâm mạc? Vi khuẩn điển hình ở nhiều mẫu kèm sùi → đủ tiêu chuẩn Duke cải biên*" }
+            - { cls: cd, t: "Có viêm nội tâm mạc? Vi khuẩn điển hình ở nhiều mẫu, kèm tổn thương trên siêu âm → tiêu chuẩn Duke cải biên*" }
+            - { cls: nn, t: "Tác nhân nào làm tổn thương van? Định danh, kháng sinh đồ → chọn kháng sinh*" }
             - { cls: td, t: "Đã sạch khuẩn? Còn dương tính → đổi kháng sinh, tìm áp xe*" }
           thay:
             - "Phải lấy mẫu trước khi dùng kháng sinh"
-      - name: "PT, INR, aPTT"
+      - name: "PT, INR"
         cells:
           y:
             - { cls: td, t: "Kháng vitamin K đạt đích? INR 2–3 ở hẹp hai lá có chỉ định kháng đông → giữ; ngoài đích → chỉnh liều" }
@@ -1123,24 +1147,35 @@ sections:
       - name: "TSH, FT4"
         cells:
           y:
-            - { cls: pb, t: "Cường giáp gây rung nhĩ hoặc tăng cung lượng? TSH giảm, FT4 tăng → điều trị nguyên nhân*" }
+            - { cls: nn, t: "Cường giáp có gây rung nhĩ, tăng cung lượng, đợt cấp? TSH giảm, FT4 tăng → điều trị nguyên nhân" }
           thay: "chưa nêu"
       - name: "ASO"
         cells:
           y:
-            - { cls: cd, t: "Nghi thấp tái hoạt: có nhiễm liên cầu gần đây? Hiệu giá tăng → bổ sung vào tiêu chuẩn Jones*" }
+            - { cls: nn, t: "Thấp tim tái hoạt có thúc đẩy đợt này? Hiệu giá tăng kèm tiêu chuẩn Jones → điều trị, phòng thấp*" }
           thay: "chưa nêu"
       - name: "ANA, xét nghiệm thấp khớp"
         cells:
           y:
-            - { cls: pb, t: "Có bệnh tự miễn? Dương tính kèm biểu hiện phù hợp → nghĩ lupus, viêm khớp dạng thấp" }
+            - { cls: nn, t: "Tổn thương van có do bệnh tự miễn? Dương tính kèm biểu hiện phù hợp → nghĩ lupus, viêm khớp dạng thấp" }
           thay: "chưa nêu"
       - name: "Khí máu động mạch"
         cells:
           y:
-            - { cls: td, t: "Phù phổi cấp nặng đến đâu? PaO2 giảm, toan máu → tăng mức hỗ trợ hô hấp*" }
+            - { cls: md, t: "Phù phổi cấp nặng đến đâu? PaO2 giảm, toan máu → tăng mức hỗ trợ hô hấp*" }
+            - { cls: td, t: "Hô hấp có cải thiện? Oxy hóa máu, pH trở về bình thường → giảm dần hỗ trợ*" }
           thay: "chưa nêu"
 ```
+
+### Ghi chú
+
+**Thay đổi chính:** nguyên nhân và yếu tố thúc đẩy chuyển sang `nn`; ngưỡng độ nặng, biến chứng và phân tầng chuyển sang `md`; nghiệm pháp gắng sức tách thành nhóm riêng. Tôi bỏ nhóm giải phẫu bệnh và C3 vì không liên quan trực tiếp.
+
+**Nguồn:** Chẩn đoán Bài 1, 3, 5; Điều trị Bài 4; cheat sheet (CS). Ngưỡng hẹp chủ theo CS và ACC/AHA 2020.
+
+**Cần kiểm chứng:** các mục có `*`, nhất là ở hàng siêu âm tim, cấy máu, ASO và khí máu.
+
+Skill nhận bệnh bản mới cũng đã đổi (cột thứ ba thành «Nghĩ đến», nhóm cận lâm sàng kế thừa Bảng 5). Nếu bạn muốn, tôi sẽ sửa phần 2 cho khớp.
 
 ## Phần 2: Nhận bệnh và theo dõi
 
