@@ -81,12 +81,14 @@ Bảng giúp người học hiểu vì sao chỉ định, kết quả trả lờ
 
 Một khối, chia `sections` theo nhóm cận lâm sàng. Mỗi xét nghiệm hoặc phương tiện là một hàng, chỉ xuất hiện một lần, dù có nhiều vai trò. Chỉ đưa vào cận lâm sàng liên quan trực tiếp đến hội chứng.
 
-Sections nền (bỏ section không dùng, chỉ đổi nhãn khi thật cần):
-1. Tổng phân tích tế bào máu (hàng: hồng cầu, bạch cầu, tiểu cầu).
-2. Đánh giá chức năng gan.
-3. Chức năng thận và điện giải.
-4. Hình ảnh học (mỗi phương tiện một hàng).
-5. Xét nghiệm: các xét nghiệm đơn lẻ khác (men tụy, LDH, khí máu, đông máu, ECG...), mỗi loại một hàng.
+Sections (bỏ section không dùng; section chứa phương tiện khẳng định đặt đầu):
+1. Nội soi và thăm dò chức năng.
+2. Hình ảnh học.
+3. Giải phẫu bệnh.
+4. Tổng phân tích tế bào máu.
+5. Đánh giá chức năng gan.
+6. Chức năng thận và điện giải.
+7. Xét nghiệm: các xét nghiệm đơn lẻ khác (men tụy, LDH, khí máu, đông máu, ECG...), mỗi loại một hàng.
 
 Gốc khối khai báo `filters: [cls]`.
 

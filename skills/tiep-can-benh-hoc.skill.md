@@ -98,7 +98,7 @@ Sections (bỏ section không dùng; section chứa phương tiện khẳng đ�
 4. Tổng phân tích tế bào máu.
 5. Đánh giá chức năng gan.
 6. Chức năng thận và điện giải.
-7. Xét nghiệm khác.
+7. Xét nghiệm: các xét nghiệm đơn lẻ khác (men tụy, LDH, khí máu, đông máu, ECG...), mỗi loại một hàng.
 
 Cột: `{ id: y, label: "Ý nghĩa cận lâm sàng" }`, `{ id: thay, label: "Giới hạn và thay thế" }`. Gốc khối khai báo `filters: [cls]`.
 
