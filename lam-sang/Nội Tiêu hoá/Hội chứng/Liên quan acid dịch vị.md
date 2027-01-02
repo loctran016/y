@@ -674,14 +674,15 @@ sections:
       - name: "Hồng cầu (Hb, Hct, MCV)"
         cells:
           y:
-            - { cls: td, t: "Có mất máu và còn tiếp diễn không? Hb, Hct giảm qua các lần đo → đánh giá lại xuất huyết ngay" }
-            - { cls: pb, t: "Có mất máu mạn không? Thiếu máu thiếu sắt → dấu cảnh báo, tìm loét chảy rỉ rả hoặc ung thư" }
+            - { cls: md, t: "Mất máu nặng đến mức nào? Hb, Hct giảm nhiều → biến chứng xuất huyết nặng, ưu tiên hồi sức*" }
+            - { cls: td, t: "Còn chảy máu tiếp diễn không? Hb, Hct giảm qua các lần đo → đánh giá lại xuất huyết ngay" }
+            - { cls: md, t: "Có mất máu mạn không? Thiếu máu thiếu sắt → dấu cảnh báo, tìm loét chảy rỉ rả hoặc ung thư" }
           thay:
             - "Giờ đầu chưa phản ánh đúng lượng máu mất; dựa vào mạch, huyết áp (TCVĐ, Bài 7)"
       - name: "Bạch cầu"
         cells:
           y:
-            - { cls: td, t: "Có biến chứng kèm nhiễm khuẩn không? Bạch cầu tăng cùng đau bụng, sốt → tìm thủng, viêm phổi hít*" }
+            - { cls: md, t: "Có biến chứng kèm nhiễm khuẩn không? Bạch cầu tăng cùng đau bụng, sốt → tìm thủng, viêm phổi hít*" }
           thay: "chưa nêu"
       - name: "Tiểu cầu"
         cells:
@@ -713,19 +714,20 @@ sections:
       - name: "BUN, creatinin"
         cells:
           y:
-            - { cls: td, t: "Đã có tổn thương thận cấp chưa? Creatinin tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần nền trong 7 ngày → rà dịch và thuốc (Bài 17)" }
+            - { cls: md, t: "Đã có tổn thương thận cấp chưa? Creatinin tăng ≥ 0,3 mg/dL trong 48 giờ hoặc ≥ 1,5 lần nền trong 7 ngày → rà dịch và thuốc (Bài 17)" }
             - { cls: pb, t: "BUN tăng không tương xứng creatinin? → giảm tưới máu hoặc máu trong ống tiêu hóa*" }
           thay:
             - "BUN/creatinin > 20 cũng gặp ở tổn thương thận cấp trước thận (Bài 17)"
       - name: "Natri, kali, clo, magnesi"
         cells:
           y:
-            - { cls: td, t: "Nôn, tiêu chảy hoặc PPI kéo dài có gây rối loạn không? Hạ kali, hạ magnesi → bù, theo dõi nhịp tim*" }
+            - { cls: md, t: "Nôn, tiêu chảy có gây rối loạn điện giải không? Hạ kali → bù, theo dõi nhịp tim*" }
+            - { cls: td, t: "Dùng PPI kéo dài có gây tác dụng phụ không? Hạ magnesi → bù, xem lại chỉ định PPI*" }
           thay: "chưa nêu"
       - name: "Calci máu"
         cells:
           y:
-            - { cls: pb, t: "Có gợi ý Zollinger–Ellison hoặc nguyên nhân chuyển hóa không? Loét hay khó tiêu kèm tăng calci → định lượng gastrin, xét cường cận giáp" }
+            - { cls: nn, t: "Loét có do Zollinger–Ellison hoặc nguyên nhân chuyển hóa không? Loét hay khó tiêu kèm tăng calci → định lượng gastrin, xét cường cận giáp" }
           thay: "chưa nêu"
   - title: "4. Hình ảnh học"
     columns:
@@ -735,9 +737,11 @@ sections:
       - name: "Nội soi tiêu hóa trên"
         cells:
           y:
-            - { cls: cd, t: "Có loét hoặc viêm thực quản trào ngược không? Mất chất qua lớp cơ niêm, vết trợt theo Los Angeles → xác lập chẩn đoán" }
+            - { cls: cd, t: "Có loét hoặc viêm thực quản trào ngược không? Mất chất qua lớp cơ niêm, vết trợt thực quản → xác lập chẩn đoán" }
             - { cls: pb, t: "Loét lành hay ung thư? Bờ dày, nhô cao, nếp niêm mạc cụt → sinh thiết" }
-            - { cls: td, t: "Còn chảy máu, loét đã lành chưa? Forrest, máu đang chảy, ổ loét nhỏ dần khoảng 3 mm mỗi tuần → can thiệp hoặc đổi hướng" }
+            - { cls: md, t: "Tổn thương nặng đến đâu? Viêm thực quản độ A–D theo Los Angeles; Forrest, máu đang chảy → phân tầng, chỉ định can thiệp" }
+            - { cls: nn, t: "Vị trí, số ổ loét gợi ý nguyên nhân gì? Loét D2, hỗng tràng → tìm Zollinger–Ellison; đa ổ, nhiều hình dạng → nghĩ NSAID (Bài 13)" }
+            - { cls: td, t: "Loét đã lành chưa? Ổ loét nhỏ dần khoảng 3 mm mỗi tuần → tiếp tục hoặc đổi hướng điều trị" }
           thay:
             - "Độ nhạy với loét khoảng 90%, tùy vị trí và người soi"
             - "Chỉ khoảng 1/3 bệnh trào ngược có tổn thương: bình thường không loại trừ"
@@ -758,20 +762,22 @@ sections:
       - name: "X-quang ngực, bụng không chuẩn bị"
         cells:
           y:
-            - { cls: td, t: "Loét đã thủng chưa? Liềm hơi dưới hoành → hội chẩn ngoại khẩn*" }
+            - { cls: md, t: "Loét đã thủng chưa? Liềm hơi dưới hoành → hội chẩn ngoại khẩn*" }
           thay:
             - "Phim ngực thẳng thấy liềm hơi tốt hơn phim bụng (Bài 10)"
       - name: "CT bụng"
         cells:
           y:
-            - { cls: td, t: "Có thủng không? Khí, dịch ngoài lòng ống → xử trí ngoại khoa khẩn*" }
-            - { cls: pb, t: "Đau do bệnh khác không, u gastrin ở đâu? Tổn thương mật tụy, khối trong tam giác u gastrin → đổi hướng hoặc định vị" }
+            - { cls: md, t: "Có biến chứng thủng không? Khí, dịch ngoài lòng ống → xử trí ngoại khoa khẩn*" }
+            - { cls: pb, t: "Đau có do bệnh khác không? Tổn thương mật tụy → đổi hướng" }
+            - { cls: nn, t: "U gastrin ở đâu? Khối trong tam giác u gastrin → định vị" }
           thay:
             - "Xạ hình somatostatin nhạy hơn CT khi tìm u gastrin"
       - name: "MRI"
         cells:
           y:
-            - { cls: pb, t: "U gastrin ở đâu? Khối ở tụy, gan → định vị và đánh giá lan rộng*" }
+            - { cls: nn, t: "U gastrin ở đâu? Khối ở tụy → định vị u*" }
+            - { cls: md, t: "U gastrin đã lan rộng chưa? Tổn thương ở gan → đánh giá phạm vi bệnh*" }
           thay:
             - "Kém nhạy hơn xạ hình somatostatin"
       - name: "Siêu âm bụng"
@@ -784,19 +790,20 @@ sections:
       - name: "Siêu âm nội soi"
         cells:
           y:
-            - { cls: pb, t: "U gastrin ở đâu? Khối ở đầu, thân tụy, thành tá tràng → định vị, phân giai đoạn" }
+            - { cls: nn, t: "U gastrin ở đâu? Khối ở đầu, thân tụy, thành tá tràng → định vị" }
+            - { cls: md, t: "U đang ở giai đoạn nào? Kích thước, mức xâm lấn → phân giai đoạn trước mổ*" }
           thay:
             - "Phối hợp xạ hình somatostatin: độ nhạy 93%"
       - name: "Xạ hình thụ thể somatostatin"
         cells:
           y:
-            - { cls: pb, t: "U gastrin ở đâu? Ổ tăng bắt xạ → định vị u" }
+            - { cls: nn, t: "U gastrin ở đâu? Ổ tăng bắt xạ → định vị u" }
           thay:
             - "Chưa có ở Việt Nam"
       - name: "Chụp mạch máu"
         cells:
           y:
-            - { cls: td, t: "Chảy máu không kiểm soát được từ đâu? Thuốc thoát mạch → định vị, thuyên tắc (Bài 10)" }
+            - { cls: md, t: "Chảy máu không kiểm soát được từ đâu? Thuốc thoát mạch → định vị, thuyên tắc (Bài 10)" }
             - { cls: pb, t: "Đau sau ăn có do thiếu máu ruột mạn không? Hẹp động mạch mạc treo → đổi hướng" }
           thay:
             - "Chỉ thấy thoát mạch khi tốc độ chảy ≥ 0,5–1 mL/phút (Bài 10)"
@@ -808,7 +815,7 @@ sections:
       - name: "Urease nhanh"
         cells:
           y:
-            - { cls: cd, t: "Loét có do H. pylori không? Dương tính trên mẫu sinh thiết → ghi nguyên nhân loét" }
+            - { cls: nn, t: "Loét có do H. pylori không? Dương tính trên mẫu sinh thiết → ghi nguyên nhân loét" }
           thay:
             - "Độ nhạy 80–95%, độ đặc hiệu 95–100%"
             - "PPI, kháng sinh, bismuth gây âm tính giả"
@@ -816,8 +823,9 @@ sections:
       - name: "Mô bệnh học"
         cells:
           y:
-            - { cls: cd, t: "Có ung thư, Barrett không? Tế bào ác tính, biến đổi biểu mô thực quản → xác lập chẩn đoán" }
-            - { cls: cd, t: "Có H. pylori không? Thấy vi khuẩn → ghi nguyên nhân" }
+            - { cls: pb, t: "Có ung thư không? Tế bào ác tính → chuyển hướng ung thư" }
+            - { cls: md, t: "Trào ngược đã biến chứng Barrett chưa? Biến đổi biểu mô thực quản → xác nhận biến chứng" }
+            - { cls: nn, t: "Có H. pylori không? Thấy vi khuẩn → ghi nguyên nhân" }
             - { cls: pb, t: "Có viêm thực quản bạch cầu ái toan không? Thâm nhiễm ái toan → đổi hướng" }
           thay:
             - "Với H. pylori: độ nhạy 80–90%, độ đặc hiệu > 95%, tùy người đọc và cách nhuộm"
@@ -832,7 +840,7 @@ sections:
       - name: "Hơi thở C13 hoặc C14"
         cells:
           y:
-            - { cls: cd, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
+            - { cls: nn, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
             - { cls: td, t: "Đã tiệt trừ được chưa? Âm tính sau khi ngưng thuốc đủ lâu → đạt" }
           thay:
             - "Độ nhạy, độ đặc hiệu đều > 90%"
@@ -841,7 +849,7 @@ sections:
       - name: "Kháng nguyên trong phân"
         cells:
           y:
-            - { cls: cd, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
+            - { cls: nn, t: "Đang nhiễm H. pylori không? Dương tính → ghi nguyên nhân" }
             - { cls: td, t: "Đã tiệt trừ được chưa? Âm tính đúng điều kiện → đạt" }
           thay:
             - "Độ nhạy, độ đặc hiệu đều > 90%"
@@ -850,7 +858,7 @@ sections:
       - name: "Huyết thanh H. pylori"
         cells:
           y:
-            - { t: "Đã từng phơi nhiễm chưa? Kháng thể dương tính → chỉ để tầm soát, cần xét nghiệm khác khẳng định hiện nhiễm" }
+            - { cls: nn, t: "Đã từng phơi nhiễm chưa? Kháng thể dương tính → chỉ để tầm soát, cần xét nghiệm khác khẳng định hiện nhiễm" }
           thay:
             - "Độ nhạy > 80%, độ đặc hiệu > 90%"
             - "Không dùng sau điều trị tiệt trừ"
@@ -875,6 +883,7 @@ sections:
         cells:
           y:
             - { cls: cd, t: "Có Zollinger–Ellison không? Gastrin > 1.000 pg/mL kèm pH < 2,0 → ủng hộ chẩn đoán, định vị u*" }
+            - { cls: nn, t: "Loét kháng trị, không H. pylori, không NSAID có do tăng tiết gastrin không? Gastrin đói tăng kèm tăng tiết acid → tìm u gastrin (Bài 13)" }
           thay:
             - "Độ nhạy của tiêu chuẩn thấp (bài ghi 5–9%)"
             - "Khoảng 40% người bệnh có gastrin < 500 pg/mL, mức này kém đặc hiệu"
@@ -895,7 +904,7 @@ sections:
       - name: "Troponin tim"
         cells:
           y:
-            - { cls: cd, t: "Có nhồi máu cơ tim không? Tăng và/hoặc giảm, ≥ 1 giá trị > bách phân vị 99, kèm bằng chứng thiếu máu → xác lập (Bài 4)" }
+            - { cls: pb, t: "Đau thượng vị có phải nhồi máu cơ tim không? Tăng và/hoặc giảm, ≥ 1 giá trị > bách phân vị 99, kèm bằng chứng thiếu máu → nhồi máu cơ tim (Bài 4)" }
             - { cls: lt, t: "Loại nhồi máu cơ tim được chưa? Đạt tiêu chuẩn loại trừ của phác đồ 0/1 hoặc 0/2 giờ → loại nhồi máu, chưa loại đau thắt ngực (Bài 4)" }
           thay:
             - "Ngưỡng tùy loại xét nghiệm"
@@ -903,7 +912,7 @@ sections:
       - name: "Đông máu (prothrombin, INR)"
         cells:
           y:
-            - { cls: pb, t: "Có rối loạn đông máu góp phần chảy máu không? INR tăng → tìm bệnh gan, thuốc kháng đông" }
+            - { cls: nn, t: "Có rối loạn đông máu góp phần chảy máu không? INR tăng → tìm bệnh gan, thuốc kháng đông" }
           thay:
             - "Không đánh giá chính xác nguy cơ chảy máu ở xơ gan (Bài 10)"
       - name: "Amylase, lipase"
@@ -914,7 +923,7 @@ sections:
       - name: "Đường huyết, TSH"
         cells:
           y:
-            - { cls: pb, t: "Khó tiêu có do bệnh toàn thân không? Đái tháo đường, bệnh tuyến giáp → điều chỉnh hướng tìm nguyên nhân" }
+            - { cls: nn, t: "Khó tiêu có do bệnh toàn thân không? Đái tháo đường, bệnh tuyến giáp → điều chỉnh hướng tìm nguyên nhân" }
           thay: "chưa nêu"
 ```
 
