@@ -23,6 +23,9 @@ Người dùng đưa một ca thật và yêu cầu phân tích hoặc bổ sung
 2. Mốc giờ tính từ lúc khởi phát và lúc bắt đầu điều trị, không tính lại từ lúc nhận.
 3. Đánh giá xu hướng, không đọc một trị số đơn lẻ: đối chiếu lúc khởi phát → trước điều trị → trong điều trị → lúc nhận bệnh. Chỉ có một kết quả thì ghi là chưa đánh giá được xu hướng, không suy diễn.
 4. Cận lâm sàng không thay được khám lại.
+5. Khi rà soát cận lâm sàng, kế thừa nhóm xét nghiệm, nội dung và vai trò đã xác định ở Bảng 5 của phần 1; không lập lại danh sách chỉ định hoặc tự gán lại vai trò CLS.
+
+**Quy ước vai trò CLS:** nếu cần dẫn lại vai trò từ phần 1, dùng thống nhất sáu mã: `cd` (Chẩn đoán), `pb` (Phân biệt), `lt` (Loại trừ), `md` (Đánh giá mức độ), `nn` (Tìm nguyên nhân), `td` (Theo dõi). Một xét nghiệm có thể có nhiều vai trò. Không gắn `cls` cho ba cột `Đang đỡ` | `Bất thường cần bắt` | `Nghĩ đến` của Bảng 1: đây là các góc nhìn khi đánh giá tình trạng tại thời điểm nhận bệnh, không phải vai trò của xét nghiệm. Khi đánh giá xu hướng hoặc đáp ứng, đối chiếu với mục `td` ở Bảng 5 phần 1 nếu có.
 
 ## Đầu ra, theo thứ tự
 
@@ -34,7 +37,7 @@ TODO (cần trình hiển thị hỗ trợ): mục lục sáng theo vị trí cu
 ### B. Bảng 1: Rà soát bất thường khi nhận bệnh
 Đánh giá tình trạng hiện tại: đáp ứng, thuyên giảm, biến chứng.
 
-- `sections`: «Lâm sàng», rồi các nhóm cận lâm sàng như Bảng 5 của phần 1 (Tổng phân tích tế bào máu; Đánh giá chức năng gan; Chức năng thận và điện giải; Hình ảnh học; Xét nghiệm).
+- `sections`: «Lâm sàng», rồi các nhóm cận lâm sàng kế thừa từ Bảng 5 của phần 1 (ví dụ: Tổng phân tích tế bào máu; Đánh giá chức năng gan; Chức năng thận và điện giải; Hình ảnh học; Nội soi/thăm dò chức năng; Giải phẫu bệnh; Xét nghiệm khác). Chỉ dùng nhóm có liên quan; giữ tên nhóm phù hợp với phần 1, không tạo nhóm chỉ để đủ khuôn.
 - Hàng lâm sàng: sinh hiệu và nước tiểu; triệu chứng chính; dấu khám; ống thông, dẫn lưu; hô hấp và cơ quan khác.
 - Cột: `Đang đỡ` | `Bất thường cần bắt` | `Nghĩ đến`.
 - `Đang đỡ`: dấu hiệu cải thiện, đáp ứng điều trị, mô tả theo chiều thay đổi so với trước. Một dấu hiệu cải thiện không đồng nghĩa đã khỏi.

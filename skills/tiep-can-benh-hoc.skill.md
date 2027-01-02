@@ -115,11 +115,16 @@ Mục không nhằm chẩn đoán (loại trừ, theo dõi) thì không cần c�
 Gộp các kết quả cùng trả lời một câu hỏi. Sắp theo giá trị đối với quyết định. Với hình ảnh học và nội soi, ghi rõ cấu trúc cần khảo sát và dấu hiệu cần tìm.
 
 #### Vai trò `cls`
-Chỉ ghi vai trò có căn cứ. Một mục không thuộc vai trò nào thì không gán `cls`.
-- `cd`: căn cứ xác định bệnh.
-- `lt`: loại một bệnh hoặc tình trạng cụ thể, nói rõ loại gì, trong điều kiện nào. Kết quả bình thường chỉ làm bệnh ít khả năng hơn thì không gán.
-- `pb`: nêu rõ phân biệt những khả năng nào, bằng dấu hiệu nào.
-- `td`: diễn tiến, độ nặng, đáp ứng điều trị hoặc biến chứng.
+Dùng thống nhất sáu vai trò dưới đây trong tất cả các bảng CLS của Isolde. Chỉ gán vai trò có căn cứ; một xét nghiệm có thể mang nhiều vai trò, nhưng không cố gán đủ sáu. Nếu không thuộc vai trò nào thì không gán `cls`.
+
+- `cd`, **Chẩn đoán**: cung cấp căn cứ xác định bệnh đang xét.
+- `pb`, **Phân biệt**: giúp phân biệt rõ những bệnh/chẩn đoán cụ thể nào, dựa vào dấu hiệu hoặc kiểu kết quả nào.
+- `lt`, **Loại trừ**: hỗ trợ loại một bệnh hoặc tình trạng cụ thể; phải nói rõ loại điều gì và trong điều kiện nào. Kết quả bình thường chỉ làm bệnh ít khả năng hơn thì không gán `lt`.
+- `md`, **Đánh giá mức độ**: đánh giá mức độ nặng, phạm vi tổn thương, rối loạn chức năng cơ quan, biến chứng hoặc phân tầng nguy cơ khi nguồn có căn cứ.
+- `nn`, **Tìm nguyên nhân**: tìm căn nguyên, yếu tố liên quan hoặc yếu tố thúc đẩy có ý nghĩa giải thích bệnh/đợt bệnh. Chỉ đưa bệnh đồng mắc vào vai trò này khi nó có liên quan đến câu hỏi lâm sàng đang xét.
+- `td`, **Theo dõi**: đánh giá diễn tiến, đáp ứng điều trị, thuyên giảm, tái phát hoặc biến chứng. Chú ý xu hướng và thời điểm đo; một trị số bất thường đơn lẻ không đồng nghĩa diễn tiến xấu.
+
+Không đồng nhất vai trò với mức độ trực tiếp của bằng chứng: dấu hiệu gián tiếp không tự động trở thành căn cứ `cd`; chỉ gán theo câu hỏi lâm sàng mà xét nghiệm thực sự trả lời.
 
 Không viết lại tên vai trò trong `t`; không dùng `c`, `legend`, `courseLabels` thay cho `cls`.
 

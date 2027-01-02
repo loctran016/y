@@ -104,12 +104,16 @@ Mỗi mục trả lời một câu hỏi lâm sàng, viết theo dạng:
 
 #### Vai trò `cls`
 
-Chỉ ghi vai trò có căn cứ, không cố gán đủ bốn.
+Dùng thống nhất sáu vai trò dưới đây trong tất cả các bảng CLS của Isolde. Chỉ gán vai trò có căn cứ; một xét nghiệm có thể mang nhiều vai trò, nhưng không cố gán đủ sáu. Nếu không thuộc vai trò nào thì không gán `cls`.
 
-- `cd`, chẩn đoán: căn cứ xác định hội chứng hoặc chẩn đoán đang xét.
-- `lt`, loại trừ: loại một bệnh hoặc tình trạng cụ thể. Nói rõ loại điều gì, trong điều kiện nào. Kết quả bình thường chỉ làm bệnh ít khả năng hơn thì không gán `lt`.
-- `pb`, phân biệt: nêu rõ phân biệt những khả năng nào, bằng dấu hiệu nào.
-- `td`, theo dõi: diễn tiến, mức độ nặng, đáp ứng điều trị hoặc biến chứng. Chú ý xu hướng và thời điểm đo; một trị số bất thường đơn lẻ không đồng nghĩa diễn tiến xấu.
+- `cd`, **Chẩn đoán**: cung cấp căn cứ xác định hội chứng hoặc chẩn đoán đang xét.
+- `pb`, **Phân biệt**: giúp phân biệt rõ những chẩn đoán/khả năng cụ thể nào, dựa vào dấu hiệu hoặc kiểu kết quả nào.
+- `lt`, **Loại trừ**: hỗ trợ loại một bệnh hoặc tình trạng cụ thể; phải nói rõ loại điều gì và trong điều kiện nào. Kết quả bình thường chỉ làm bệnh ít khả năng hơn thì không gán `lt`.
+- `md`, **Đánh giá mức độ**: đánh giá mức độ nặng, phạm vi tổn thương, rối loạn chức năng cơ quan, biến chứng hoặc phân tầng nguy cơ khi nguồn có căn cứ.
+- `nn`, **Tìm nguyên nhân**: tìm căn nguyên, yếu tố liên quan, yếu tố thúc đẩy hoặc bệnh đồng mắc có ý nghĩa giải thích hội chứng/đợt bệnh.
+- `td`, **Theo dõi**: đánh giá diễn tiến, đáp ứng điều trị, thuyên giảm, tái phát hoặc biến chứng. Chú ý xu hướng và thời điểm đo; một trị số bất thường đơn lẻ không đồng nghĩa diễn tiến xấu.
+
+Không đồng nhất vai trò với mức độ trực tiếp của bằng chứng: dấu hiệu gián tiếp không tự động trở thành căn cứ `cd`; chỉ gán theo câu hỏi lâm sàng mà xét nghiệm thực sự trả lời.
 
 Trình hiển thị tự thêm chấm màu và tên vai trò, nên không viết lại tên vai trò trong `t`, không dùng `c`, `legend`, `courseLabels` thay cho `cls`.
 
